@@ -1,0 +1,7 @@
+# Xiangqi Knowledge Library V5
+
+Nhánh codex/xiangqi-knowledge-library-v5 tách từ studio/v3-van02 tại b0ed2eaf72fc632117cdc7800b7e14a06fc7fd70, hơn main hai commit. Không ghi vào dữ liệu gốc. Chỉ dùng out/v5 và cache/v5. Xem lịch sử theo tên commit KLIB-CPxx. Hồ sơ chờ duyệt không đủ điều kiện thương mại.
+
+## KLIB-CP01 • Đạt hồi quy dữ liệu
+
+4 CPU theo quota, 16 GiB RAM, khoảng 30 GiB trống. Python 3.12 và pyffish 0.0.91. Chạy python -m klib.regression khớp từng nước và từng FEN trên 4 sheet gốc. AI đấu AI có 152 nửa nước, 153 thế. Danh trận có 33 nửa nước, 34 thế. Phát lại hợp lệ các nhánh ở 10, 27, 30, 44, 48, 65, 90, 148. Chưa tái dựng video V3. Danh sách chi tiết 12 nhóm, tên 18 bảng, 17 sheet chưa có trong commit nền, dùng định danh dự thảo nếu chưa nhận đặc tả.
