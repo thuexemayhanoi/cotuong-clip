@@ -1,0 +1,9 @@
+pyffish==0.0.91
+piper-tts==1.9.2
+av==19.1.0
+numpy==2.3.5
+scipy==1.17.0
+Pillow==13.0.0
+py7zr
+openpyxl
+requests

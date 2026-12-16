@@ -1,0 +1,28 @@
+name: Private review render
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [arena, classic]
+        required: true
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-core fonts-noto-cjk
+      - run: bash run.sh "${{ inputs.mode }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: review
+          retention-days: 1
+          path: |
+            out/**
+            !out/*.wav
