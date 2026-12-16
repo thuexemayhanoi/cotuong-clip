@@ -1,0 +1,1 @@
+{"players":["Hỏa Vân","Bích Hải"],"Hỏa Vân":{"pika":true,"limit":"nodes 3000","threads":1,"skill":20},"Bích Hải":{"pika":false,"limit":"nodes 12500","threads":1,"skill":20},"openings":["h2e2","g0e2","c3c4","b0c2","h2f2"]}
