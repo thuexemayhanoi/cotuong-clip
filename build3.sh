@@ -36,4 +36,5 @@ python master.py
 bash limit.sh
 python v3.py test
 python v3.py
+python finish3.py
 python qa3.py

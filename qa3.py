@@ -1,6 +1,6 @@
 from v3 import *
 from master import scan
-p='out/Van02-V3.mp4'
+p='out/NhatTot-V3.mp4'
 v,a=json.loads(subprocess.check_output(['ffprobe','-v','error','-of','json','-show_streams',p]))['streams']
 assert v['color_space']=='bt709' and v['codec_name']=='h264' and int(v['nb_frames'])==T['events'][-1][2] and v['avg_frame_rate']=='30/1'
 assert abs(float(v['duration'])-float(a['duration']))<.08 and a['sample_rate']=='48000' and a['codec_name']=='aac'
