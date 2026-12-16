@@ -1,0 +1,87 @@
+0|Sấm động Vân Các!|Đêm nay, có một vị khách đến muộn gần ba mươi hiệp.|Không mang theo xe. Chẳng cưỡi ngựa. Đến cái quyền đi lùi cũng không có.|Thế mà đến cuối trận, cả một tòa thành phải đóng cửa vì ông khách ấy!
+0|Chư vị thử đoán xem, là quân nào?|Bên đỏ, Bích Hải. Bên đen, Hỏa Vân.|Hai kỳ thủ tối nay đều là trí tuệ nhân tạo. Riêng cái tính ham ăn thì lát nữa chư vị xem, giống chúng ta như đúc!
+1|Bích Hải gõ cửa bằng pháo đầu. Dọc con đường này, hai con tốt đang đứng giữa pháo và tướng đen.|Muốn tiếng pháo vọng tới tận cung, phải bớt đi một ngòi.
+4|Hỏa Vân cho mã giữ tốt giữa, rồi đưa xe sang ngay sau lưng pháo.|Chiếc xe này muốn xuất quan, chỉ còn chờ ông pháo phía trước chịu nhích người.
+6|Đấy, mời ông sang bên!|Từ góc phải trên màn hình xuống tới bờ sông, đường đã thênh thang.
+9|Ồ, vừa qua sông đã có người đến đón!|Tốt đỏ ăn tốt. Nếu nó trụ được ở đây, nó có thể tiến thêm, chen thẳng vào nơi mã đen còn chưa kịp ra.
+10|Nhưng chiếc xe vừa được mở đường đã tới ngang mặt.|Chư vị có tiếc con tốt này không? Thử cứu một chuyến nhé.
+10:c5c6|Trong nhánh thử, ta cho tốt chạy thẳng lên. Tưởng thế là xe không với tới nữa.
+10:c5c6,h5c5|Xe đen cứ bình sang, chiếm ngay chỗ tốt vừa bỏ.|Chú tốt có chạy tiếp đi đâu, đường sau lưng cũng đã có xe đen chặn. Cứu được một nhịp, lại để đối phương chiếm đường dài.
+11|Trở về ván chính. Bích Hải tranh thủ kéo mã biên lên, dọn chỗ cho chiếc xe còn nằm ở góc trái.|Có những lúc bỏ một quân đi bộ còn rẻ hơn để cả đoàn người phía sau đứng đợi.
+12|Hỏa Vân thu tốt. Ghi sổ cho rõ nhé, cột dọc bên trái này giờ thuộc về xe đen.|Cuối đường, tận dưới đáy, là con tượng đỏ. Cứ để nó đứng đấy đã.
+15|Bên kia, xe đỏ vượt sông như gió!|Một bên chiếm con đường nhìn về hậu phương, một bên vào tận hàng tốt để kiếm ăn. Qua vài hiệp, hai chiếc xe đã chọn hai nghề khác hẳn nhau.
+17|Một tốt vào túi Bích Hải. Xe đỏ đứng ngay dưới mã đen.|Có điều, mã ấy đang được ai giữ? Dóng ngang sang trái. Pháo đen mượn con mã bên trái làm ngòi, xuyên cả bàn để giữ con mã bên phải.
+20|Hỏa Vân nhấc chiếc xe thứ hai lên rồi kéo ngang qua trước cửa cung.|Nó không chạy theo con xe đỏ. Nó đi tìm đồng đội.
+22|Mã đen nhảy ra gần sông. Xin nhìn lại chỗ nó vừa rời.|Vừa rồi trên đường vào đáy thành còn vướng một con mã nhà. Giờ thì lối ấy đã được dọn.
+24|Đến đây, xe đỏ vẫn lượn quanh hàng tốt. Bắt thêm một con thì có quà mang về.|Chỉ e lúc trở về, địa chỉ nhà mình đã đổi chủ!
+26|Song xa điệp lộ! Một xe đen đứng sát sông, một xe đen lùi sâu phía sau.|Hai chiếc xe giống hai đợt thủy triều. Đỡ được đợt đầu, chớ vội đem chăn chiếu ra phơi.|Chư vị nhìn xuống cuối đường. Con tượng ta gửi ở đấy từ đầu, vẫn chưa đi một bước.
+27|Bích Hải bất ngờ nổ pháo giữa thành! Chiếu tướng!|Pháo mượn tốt nhà làm ngòi để ăn tốt giữa. Ăn xong, nó lại mượn tượng đen làm ngòi để chiếu.|Một tiếng pháo, đổi ngòi tới hai lần. Người đứng ngoài nhìn còn thấy chóng mặt!
+27:d9e8|Nếu Hỏa Vân chỉ chống sĩ lên thế này, giữa pháo và tướng sẽ có hai quân. Hết chiếu.
+27:d9e8,e6e4|Nhưng pháo đỏ được đường rút về. Ăn xong còn ung dung phủi áo ra về, chẳng phải trả đồng nào.|Hỏa Vân trong ván thực lại chọn cách tiếp khách khác hẳn.
+28|Mã ăn pháo!|Đừng vội mừng cho bên đen. Xe đỏ đang đứng cùng hàng, chỉ cách con mã đúng hai bước.
+29|Xe lấy lại mã. Đỏ đổi pháo lấy mã, kèm thêm một tốt. Nghe cũng xuôi tai đấy chứ?|Bây giờ xin mời chư vị quay sang trái. Hai đợt thủy triều tới rồi!
+30|Ầm! Xe đầu lấy tượng, chiếu thẳng vào đáy cung!|Đỏ có ba cách đỡ. Có thể dùng sĩ, có thể dùng pháo, cũng có thể đem xe ra ăn.|Nhà có ba cánh cửa mà mở sai một cánh là mất luôn cả xe. Thử cánh cửa trông hiền nhất trước.
+30:d2d0|Ta kéo pháo về che. Tướng an toàn. Xe đỏ trong góc vẫn nguyên vẹn.|Phải rồi, nguyên vẹn cho tới lúc người ta đưa tay ra lấy.
+30:d2d0,c0a0|Đây! Xe đen rẽ ngang, xơi luôn xe góc.|Bích Hải mà đỡ thế này thì chủ quán chỉ việc tính tiền trà. Khỏi cần châm ấm mới.
+31|Trong ván chính, Bích Hải dùng xe chém thẳng vào xe. Đó là cách vừa hết chiếu, vừa lấy được một quân nặng.|Đổi lại, xe đỏ vừa tự bước vào đường ngắm của chiếc xe thứ hai.
+32|Đợt sóng thứ hai! Lại chiếu!|Cùng một giao điểm, trong ba lượt liền đổi chủ ba lần.|Đến bây giờ lùi pháo mới hợp lý. Xe góc đã đổi rồi, không còn món quà nào để bên đen tiện tay lấy nữa.
+33|Cũng là một nước lùi pháo. Làm sớm hai lượt thì mất xe, làm bây giờ lại vừa khít.|Đây mới là chỗ đáng nhớ của đoạn khai cuộc này.
+34|Một khẩu pháo đen đã lẻn xuống sát mã biên. Bên kia sông, xe đỏ vẫn đang mải mê thu chiến lợi phẩm.|Đến đoạn này xin mời chư vị xem hai bên đổi hàng. Ta thử im lặng xem ai buôn khéo hơn ai.
+39|Đỏ lấy được pháo!|Nếu chỉ nhìn nửa trên màn hình, Bích Hải đánh đẹp như tranh. Bây giờ nhìn nửa dưới xem sao.
+40|Mã đen vồ luôn mã biên. Một bên được pháo, một bên được mã.|Nhưng con mã thắng trận ở đây chỉ còn cách điểm hẹn của xe đen đúng một bước nhảy. Xe đỏ thì xa nhà đến mấy con sông!
+43|Nói dứt lời thì xe đỏ đã về. Một hơi chạy suốt dọc bàn, đứng chen giữa pháo đen và sĩ đỏ.|Đến đây có một câu đố. Làm thế nào nhử chiếc xe vừa về đứng lên đúng cái ô mà xe đen có thể ăn?
+44|Mời mã vào!|Hàng ngang này có đủ mặt cả pháo, mã, xe, sĩ. Đứng đông như thế, xin chư vị nhìn thêm một quân nữa. Xe đen ngay bên dưới con mã.|Mã nhảy vào chỗ xe đỏ có thể bắt. Nếu bắt thì chính xe đỏ sẽ đứng kề miệng xe đen.
+44:e1d2|Không bắt thì sao? Thử dời sĩ lên, dọn đường ngang cho pháo đối phương. Nghe đã thấy bất an rồi đấy.
+44:e1d2,b1d1|Pháo đen mượn chính mã đen làm ngòi, nhảy qua ăn xe!|Thế mới đau. Có bắt mã thì dính xe. Đứng yên đấy lại dính pháo.|Đây là hai đường ta vừa tính, chứ chưa phải lời tuyên bố mọi nước khác đều thua ngay.
+45|Bích Hải chọn mang theo con mã. Đằng nào cũng phải trả tiền phòng, ít nhất còn kịp ăn bữa sáng!
+46|Xe đen lấy lại. Sau cuộc hỗn chiến, đếm xe thôi đã thấy chênh lệch. Đỏ hết cả đôi. Đen còn nguyên một chiếc.|Vậy mà từ đây tới khi hạ màn còn hơn trăm lượt đi. Cái khó bây giờ là làm sao dùng chiếc xe ấy mở được cửa cung.
+48|Chiếu! Đen đưa pháo xuống đáy. Giữa pháo đen và tướng đỏ, quân làm ngòi lại chính là pháo đỏ.|Gặp pháo chiếu, người mới chơi hay tìm cách nhét thêm một quân vào giữa. Ở đây còn có một cách khác rẻ hơn.
+48:e2c0|Thử cách thứ nhất. Tượng về, thành hai ngòi. Hết chiếu, nhưng ngay trên đầu tượng vẫn lù lù một chiếc xe đen.|Cả tượng lẫn pháo cùng chen chúc dưới đáy. Đỏ còn muốn đánh trả thì phải tìm đường cho pháo đi.
+49|Ván thật chọn cách thứ hai. Rút hẳn ngòi ra!|Pháo đỏ vọt ngược tám bước. Hôm nay gặp được một vị cao nhân, dùng khinh công chạy trốn mà chạy thẳng vào nhà đối thủ.
+51|Bích Hải thu pháo về gần sông. Quân này vừa được rảnh tay một chút, lát nữa sẽ bị gọi về trực đêm.|Còn nhớ vị khách tôi nhắc lúc đầu chứ? Sắp đến lượt ông ấy rồi.
+54|Đây rồi. Tốt biên đen, ngoài cùng bên trái. Đánh đến lượt thứ năm mươi tư, bây giờ mới chịu nhấc chân.|Trong lúc hai xe đỏ đã rời khỏi cuộc chơi, vị này mới thong thả bước ra khỏi cổng.|Từ đây, xin chư vị thỉnh thoảng liếc mắt sang mép trái. Hễ ông ấy nhúc nhích, việc lớn lại gần thêm một chút.
+56|Xe đen về đáy, chiếu! Nhưng khoan, đằng sau xe là khẩu pháo cùng màu.|Hiện giờ xe trực tiếp chiếu tướng. Hãy chờ xem Đỏ dùng gì để chắn.
+57|Pháo đỏ lại phải về. Lúc này giữa pháo đen với tướng có hai quân, một xe đen, một pháo đỏ.|Hỏa Vân chỉ cần nhấc xe lên. Chư vị đoán xem ai sẽ chiếu?
+58|Chính là pháo đen!|Xe đã đi xa mà tướng vẫn phải ứng phó. Đòn này giống hệt một người kéo rèm, người kia đã chờ sẵn sau bức rèm ấy.
+59|Lại rút ngòi. Khẩu pháo đỏ được điều lên điều xuống suốt đêm, ai trả tiền công cho nó đây?|Ta cứ để hai cao thủ xoay xở một lúc. Để ý xem bao giờ pháo đỏ được tự mình ra đòn.
+64|Tướng đen vừa sang trái. Cạnh tướng có một con tượng đứng trên hàng đáy.|Đấy là lúc người làm thuê suốt đêm tìm được cơ hội đòi lương. Đỏ có nước chiếu nào? Mời chư vị tìm trong ba giây.
+65|Pháo vút lên tận cùng, lấy tượng đen làm ngòi. Chiếu!|Thú vị ở chỗ tướng đen không nhất thiết phải động thân. Muốn dập tiếng pháo, có thể đưa chính con tượng ấy đi.
+65:c9a7|Ví dụ bay tượng ra biên. Giữa pháo và tướng không còn gì. Hai vị đứng nhìn nhau, gần đến mức nói chuyện không cần lớn tiếng, vậy mà pháo không ăn được tướng.
+66|Còn Hỏa Vân chọn đưa tướng lên một hàng. Vẫn giữ tượng ở chỗ cũ, đồng thời ra khỏi đường chiếu.|Bích Hải vừa giành được một nhịp phản công. Tiếc là có tiếng vang mà thiếu người tiếp ứng. Tìm đâu ra một chiếc xe đỏ nữa bây giờ?
+70|Đen quay xuống lấy tốt giữa. Xe vừa ăn xong đã đứng ngay trên đường dọc trước mặt tướng đỏ.|Ở đó còn tượng chắn. Sang bên phải hai lộ lại là con mã cuối cùng của Bích Hải.
+72|Quả nhiên xe rẽ sang. Bên trên là tốt, bên dưới là mã. Đi chợ mà được chọn hai món thế này, Hỏa Vân chọn món nào?
+74|Chọn mã. Quân có thể nhảy về quấy phá quanh cung đen đã biến mất.|Đỏ chỉ còn một khẩu pháo với mấy chú tốt để đánh lên. Còn bên đen, xe và pháo đều ở sâu trong đất khách.
+78|Xe đen quét sang tận biên lấy nốt tốt cánh trái. Nhìn lên phía trên nó xem.|Con đường của vị khách đến muộn vừa bớt đi một chướng ngại. Phía trước giờ chỉ còn xe nhà. Xe nhà thì biết nhường đường.
+82|Tốt đen qua sông! Từ giờ vị này có thể đi ngang.|Nhưng xin đừng nhìn mỗi bên trái. Mép bên kia, Bích Hải đã đưa được hai tốt đỏ sang đứng sát nhau. Hai người đồng hành ấy có một món lợi rất thực tế.
+84|Tượng đen bay xuống lấy một tốt. Người bạn bên cạnh có thể ăn lại bằng đúng một bước ngang.|Thử nghĩ nếu hai tốt cách nhau đến hai lộ, giờ bên đỏ chỉ còn biết nhìn con tượng đi qua.
+88|Khoan ăn lại! Xe đen vừa lách xuống bên dưới. Bích Hải còn phải coi chừng cánh trái.|Con tượng đứng đó cũng chẳng chạy đi đâu trong mấy nước vừa rồi. Giang hồ có câu, để nguội chưa chắc đã mất phần.
+90|Giờ mới tới lúc chọn đường. Tốt đỏ có thể bỏ qua con tượng, cứ nhắm cung đen mà tiến. Liệu có nhanh hơn không?
+90:h5h6|Ta thử cho tốt đi thẳng. Gần cung thêm một hàng, nhưng vẫn ở tít ngoài cánh.|Tượng đen thì còn nguyên, trong khi bên trái tốt đen đã xuống rất sâu.
+90:h5h6,a3b3|Đen cũng có thể rẽ vào. Đến đây mà thi chạy, phải tính cả quãng đường đi ngang để chạm được cửa cung.|Chạy nhanh đến cuối bàn mà đứng ngoài phố, người trong thành cũng chẳng buồn mở cửa.
+91|Trong ván đấu, Bích Hải rẽ sang lấy tượng. Vừa loại được một quân phòng thủ, vừa nhích vào gần trục giữa.|Từ lúc này mỗi bên chỉ còn một tốt. Xin dành cho hai vị ấy một đoạn đường yên tĩnh.
+96|Pháo đen rời hàng đáy sau một ca trực dài, vòng lên trung lộ. Đến đây thế trận đã đổi.|Khi còn đông quân, ngòi pháo chỗ nào cũng có. Bây giờ trên bàn thưa thớt, tìm được người đứng giữa còn khó hơn tìm người đứng ra trả tiền rượu.
+98|Để ý chiếc xe đen. Lúc nãy nó đi trước mở đường cho tốt, giờ lại lẻn sát vào sườn sĩ đỏ.|Đỏ phải vừa lo cho tướng, vừa giữ đường cho quân tốt duy nhất còn lại. Mà hai nơi ấy lại cách nhau gần hết bàn cờ.
+103|Tốt đỏ đã lên tới cửa cung! Chỉ cần thêm một dịp áp sát, nó có thể làm tướng đen mất ngủ.|Chư vị còn nhớ lúc sang sông, nó có một người bạn đi cùng không? Đến tận đây thì chẳng còn ai đứng ngang vai nữa.
+108|Nhìn xuống dưới một chút. Xe đen áp đáy, khẩu pháo đỏ nằm giữa xe và tướng nhà.|Giờ pháo đỏ muốn đi xa cũng phải ngoảnh lại. Nếu nó rời hàng ngang mà không có ai thế chỗ, tướng sẽ phơi mình trước xe.|Thế là một chiếc xe chưa hề bắt pháo, mà đã buộc pháo ở nhà.
+111|Bích Hải dời tướng về giữa. Tốt đỏ vẫn ở phía trên. Chỉ tiếc cánh tay của khẩu pháo chưa vươn tới để tiếp ứng.|Ta cho bàn cờ yên tiếng một lát. Thử dõi theo hai chú tốt. Một bên vội tìm đường vào, một bên như còn đang thong dong ngắm cảnh.
+119|Tốt đỏ đã ngang mặt tướng. Còn đúng một khoảng trống ở giữa!|Cứ nhích sang trái là chiếu được rồi. Thế sao lại còn chần chừ? Chư vị thử nhìn xem nếu nó bước vào, có quân đỏ nào giữ cho nó không?
+122|Đúng lúc này, vị khách bên trái lại nhích thêm một bước. Đã xuống tới hàng pháo ban đầu của đối phương.|Điều đáng ngại là nó chưa vội xuống sát đáy. Cứ ở đây, nó còn có thể rẽ, rồi chọn cửa mà vào.
+126|Xe đen từ phía trên lao xuống tận góc phải. Trước mặt xe là tượng, sau tượng mới đến tướng đỏ.|Một bên dùng tốt để gây sức ép lên tướng. Bên kia mang cả xe xuống phụ họa. Nhìn qua tưởng hai người cùng thi chạy, hóa ra có người đi cùng đoàn hộ tống!
+128|Tốt đen rẽ lần thứ nhất. Xin mời chư vị tự đếm từ đây, xem mất bao nhiêu bước để sang tới bên cạnh cung đỏ.
+130|Lại bước xuống. Dưới chân là hàng đáy. Bây giờ chỉ cần đi ngang, mỗi ô ngang qua đều có thể uy hiếp một điểm ngay phía dưới.|Và nếu có một chiếc xe đứng ở điểm đó thì sao? Cứ giữ câu hỏi ấy đến cuối ván.
+132|Tốt đen lại nhích sang phải. Hai bên giờ đều trông thấy cửa thành. Đỏ quyết định lên tiếng trước!
+133|Chiếu!|Tới được tận đây, giá mà có một quân bạn đứng sau lưng. Cả bàn cờ im phăng phắc. Ai sẽ ra mặt bắt con tốt này?
+134|Đích thân tướng đen!|Cũng phải phục anh tốt đỏ. Từ tận mép phải, qua sông, lấy tượng, lặn lội tới tận nơi để được gặp tướng. Gặp đúng một lần.|Bây giờ bên Đỏ hết tốt. Còn vị khách đến muộn thì đã ở ngay ngoài cửa.
+136|Đến nơi rồi! Dừng đúng bên sườn cung, trên đầu khẩu pháo đỏ.|Từ giờ xin chư vị nhớ lấy ô ngay dưới chân con tốt. Để giữ ô ấy, nó không cần nhúc nhích thêm lần nào nữa.
+140|Hỏa Vân chuyển pháo sang tận biên trái. Bích Hải kéo sĩ về giữa. Đếm quân bảo vệ, Đỏ vẫn còn đủ hai sĩ và một tượng.|Thoạt trông cửa đóng then cài. Cái khó là mỗi lần một vị bước ra, cả trật tự bên trong sẽ đổi.
+143|Đỏ đưa pháo về chính giữa. Liệu bây giờ xe đen đã được phép lấy tượng chưa?|Hãy xem tướng đỏ đứng ở đâu. Tượng và tướng cùng một hàng, ăn tượng xong là có chiếu. Đen có thể buộc đối phương làm theo ý mình.
+144|Xe nuốt tượng! Chiếu!|Lần này Bích Hải chỉ có đúng một nước hợp lệ. Sĩ giữa phải thoái về. Chư vị thử nghĩ xem Hỏa Vân sẽ ép tiếp bên này, hay đảo sang cánh bên kia?
+146|Xe nhấc lên. Nó không bám lấy cửa vừa mở. Từ đây nó có thể chuyển ngang, hễ thông đường là vòng qua phía còn lại.|Và trên đường ngang ấy đang có một khẩu pháo đỏ.
+147|Bích Hải rút pháo xuống. Cánh cửa thứ hai vừa mở!
+148|Xe sang trái. Xin dừng tại đây.|Bài toán cuối đêm. Đỏ có hai sĩ canh bên phải. Nếu một trong hai ông về tâm cung, Đen có cách nào kết thúc trong hai nước đi của mình?|Mời chư vị tính thử. Tôi xin im lặng.
+148:f2e1|Thử trước với ông sĩ ở trên. Kéo về giữa. Bây giờ tới lượt Hỏa Vân.
+148:f2e1,c3c0|Xe thọc xuống đáy! Chiếu! Tướng muốn ăn xe cũng không tới. Muốn chạy lên thì sao?|Con tốt đen ở bên cạnh khống chế luôn ô trước mặt tướng. Đường sang phải lại có sĩ nhà đứng mất rồi.
+148:f2e1,c3c0,e1d0|Duy nhất một cách. Đưa sĩ xuống chắn. Đấy, ông vừa về giữa chưa kịp ngồi, đã phải chạy đi mở cửa.
+148:f2e1,c3c0,e1d0,c0d0|Xe bắt sĩ, hết cờ. Tướng ngay sát chiếc xe mà không ăn được, vì tốt đen đang giữ.|Đây là đường ta thử với ông sĩ phía trên. Bây giờ trả lại bàn cho Bích Hải. Xem ông phía dưới có cứu nổi không.
+149|Trong ván thật, ông sĩ phía dưới mới là người về giữa. Đội hình đã khác. Thế nhưng đường xe vẫn còn nguyên.|Ba lượt cuối, xin nhường tiếng cho bàn cờ.
+152|Chiếu bí!|Hỏa Vân thắng!|Người tới muộn nhất lại là người giữ chiếc xe ở giây phút cuối. Không cần phong hậu, chẳng cần bay qua đầu ai. Chỉ đứng đó, giữ đúng một bước chân.|Cả đêm hai bên tranh nhau những con đường dài. Đến lúc định thắng thua, thứ Bích Hải thiếu, lại chỉ là một ô trống để tướng bước ra.|Trên kỳ đài Vân Các, xin dành chén rượu đầu tiên cho vị khách đi bộ!
