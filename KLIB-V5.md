@@ -4,8 +4,12 @@ Nhánh codex/xiangqi-knowledge-library-v5 tách từ studio/v3-van02 tại b0ed2
 
 ## KLIB-CP01 • Đạt hồi quy dữ liệu
 
-4 CPU theo quota, 16 GiB RAM, khoảng 30 GiB trống. Python 3.12 và pyffish 0.0.91. Chạy python -m klib.regression khớp từng nước và từng FEN trên 4 sheet gốc. AI đấu AI có 152 nửa nước, 153 thế. Danh trận có 33 nửa nước, 34 thế. Phát lại hợp lệ các nhánh ở 10, 27, 30, 44, 48, 65, 90, 148. Chưa tái dựng video V3. Danh sách chi tiết 12 nhóm, tên 18 bảng, 17 sheet chưa có trong commit nền, dùng định danh dự thảo nếu chưa nhận đặc tả.
+4 CPU theo quota, 16 GiB RAM, khoảng 30 GiB trống. Python 3.12 và pyffish 0.0.91. Chạy python -m klib.regression khớp từng nước và từng FEN trên 4 sheet gốc. AI đấu AI có 152 nửa nước, 153 thế. Danh trận có 33 nửa nước, 34 thế. Phát lại hợp lệ các nhánh ở 10, 27, 30, 44, 48, 65, 90, 148. Chưa tái dựng video V3. Danh sách chi tiết 12 nhóm, tên 18 bảng, 17 sheet chưa có trong commit nền, tất cả đều là DRAFT. Hoãn nhập sách theo chỉ đạo, không coi tên dự thảo là đặc tả gốc.
 
 ## KLIB-CP02 • Sổ quyền, duyệt một phần
 
-16 nguồn vận hành, 84 mục thư mục thuộc 12 nhóm dự thảo, 8.287 tệp XQF phát hiện trong các mục này. Không lấy nội dung sách. SHA cây số được ghi theo chỉ mục gốc, không suy đoán ấn bản giấy. Xem LICENSE_REGISTER.md và chạy python -m klib.sources để tái tạo SOURCE_REGISTER.xlsx. Gói Felicity 1–0 qua kiểm SHA, CRC đủ 324 tệp, chưa dùng phán quyết DTM. Fairy 14 không nạp được mạng. Bản LB biên dịch tại 4779441 nạp đúng mạng CC0 và tìm 500.000 nodes hai thế thành công.
+16 nguồn vận hành, 84 mục thư mục thuộc 12 nhóm DRAFT, 8.287 tệp XQF phát hiện trong các mục này. Không lấy nội dung sách. SHA cây số được ghi theo chỉ mục gốc, không suy đoán ấn bản giấy. Xem LICENSE_REGISTER.md và chạy python -m klib.sources để tái tạo SOURCE_REGISTER.xlsx. Gói Felicity 1–0 qua kiểm SHA, CRC đủ 324 tệp, chưa dùng phán quyết DTM. Fairy 14 không nạp được mạng. Bản LB biên dịch tại 4779441 nạp đúng mạng CC0 và tìm 500.000 nodes hai thế thành công.
+
+## KLIB-CP03 • SQLite DRAFT và kiểm thử phục hồi
+
+Cả 12 nhóm sách, 18 bảng chính và 17 sheet mới là DRAFT. Hoãn nhập sách. Ba kiểm thử qua 5 định dạng, hai trình tự chuyển vị, chống trùng, nhiều nguồn, khóa ngoại, từ chối nước và FEN lỗi, backup và khôi phục sang tệp khác. Ba bảng liên kết và lịch sử ngoài 18 bảng chính, thêm _scope bảo vệ phạm vi. XQF chưa hỗ trợ.

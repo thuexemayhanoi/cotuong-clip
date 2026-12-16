@@ -55,12 +55,12 @@ def export():
     head=['ID','Tên gốc','Nguồn','Trạng thái','Căn cứ và phạm vi']
     sheet(wb.active,head,SRC)
     books=list(catalog())
-    sheet(wb.create_sheet('12 nhóm dự thảo'),head+['Nhóm','Chủ đề','Tác giả cần đối chiếu','SHA cây số','Tệp XQF phát hiện'],books)
+    sheet(wb.create_sheet('12 nhóm DRAFT'),head+['Nhóm','Chủ đề','Tác giả cần đối chiếu','SHA cây số','Tệp XQF phát hiện'],books)
     wb.save(OUT/'SOURCE_REGISTER.xlsx')
     lines=['# Sổ quyền V5','','Chỉ dùng USE đúng phạm vi. REVIEW và BLOCKED không vào kho thương mại. Kiểm riêng quyền đầu ra trước phát hành.','']
     for k,title,url,state,note in SRC:
         lines+=['## '+k+' • '+title+' • '+state,'',url,'',note,'']
-    lines+=['## Sách và tuyển tập','',f'Có {len(books)} thư mục được phát hiện, {sum(r[-1] for r in books)} tệp XQF theo chỉ mục. Không phải số ván độc lập. Chưa nhập tệp nào. Mọi tác giả là gợi ý thư mục, SHA phiên bản số không xác nhận ấn bản giấy. Chờ đối chiếu 12 nhóm gốc.','']
+    lines+=['## Sách và tuyển tập','',f'Có {len(books)} thư mục được phát hiện, {sum(r[-1] for r in books)} tệp XQF theo chỉ mục. Không phải số ván độc lập. Chưa nhập tệp nào. Mọi tác giả là gợi ý thư mục, SHA phiên bản số không xác nhận ấn bản giấy. DRAFT. Chưa có đặc tả 12 nhóm gốc.','']
     lines+=[f'- {r[0]} • {r[6]} • [{r[1]}]({r[2]}) • {r[7]} • REVIEW' for r in books]
     Path('LICENSE_REGISTER.md').write_text('\n'.join(lines)+'\n')
 

@@ -100,11 +100,11 @@ Hồi quy. Bản cũ có dùng Pikafish. Không nhập sản xuất.
 
 ## Sách và tuyển tập
 
-Có 84 thư mục được phát hiện, 8287 tệp XQF theo chỉ mục. Không phải số ván độc lập. Chưa nhập tệp nào. Mọi tác giả là gợi ý thư mục, SHA phiên bản số không xác nhận ấn bản giấy. Chờ đối chiếu 12 nhóm gốc.
+Có 84 thư mục được phát hiện, 8287 tệp XQF theo chỉ mục. Không phải số ván độc lập. Chưa nhập tệp nào. Mọi tác giả là gợi ý thư mục, SHA phiên bản số không xác nhận ấn bản giấy. DRAFT. Chưa có đặc tả 12 nhóm gốc.
 
-- B001 • Cổ phổ toàn cục • [全局/事林广记（总2局）](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E4%BA%8B%E6%9E%97%E5%B9%BF%E8%AE%B0%EF%BC%88%E6%80%BB2%E5%B1%80%EF%BC%89) • 陈元靓 • REVIEW
-- B002 • Họ Mai Hoa • [全局/反梅花谱](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E5%8F%8D%E6%A2%85%E8%8A%B1%E8%B0%B1) • 巴吉人 • REVIEW
-- B003 • Họ Mai Hoa • [全局/吴氏梅花谱](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E5%90%B4%E6%B0%8F%E6%A2%85%E8%8A%B1%E8%B0%B1) • 吴梅圣 • REVIEW
+- B001 • Cổ phổ toàn cục • [全局/事林广记（总2局）](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E4%BA%8B%E6%9E%97%E5%B9%BF%E8%AE%B0%EF%BC%88%E6%80%BB2%E5%B1%80%EF%BC%89) • Chưa xác minh • REVIEW
+- B002 • Họ Mai Hoa • [全局/反梅花谱](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E5%8F%8D%E6%A2%85%E8%8A%B1%E8%B0%B1) • Chưa xác minh • REVIEW
+- B003 • Họ Mai Hoa • [全局/吴氏梅花谱](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E5%90%B4%E6%B0%8F%E6%A2%85%E8%8A%B1%E8%B0%B1) • Chưa xác minh • REVIEW
 - B004 • Cổ phổ toàn cục • [全局/吴绍龙象棋谱](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E5%90%B4%E7%BB%8D%E9%BE%99%E8%B1%A1%E6%A3%8B%E8%B0%B1) • Chưa xác minh • REVIEW
 - B005 • Họ Mai Hoa • [全局/善庆堂重订梅花变](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E5%96%84%E5%BA%86%E5%A0%82%E9%87%8D%E8%AE%A2%E6%A2%85%E8%8A%B1%E5%8F%98) • Chưa xác minh • REVIEW
 - B006 • Cổ phổ toàn cục • [全局/奕乘](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E5%A5%95%E4%B9%98) • Chưa xác minh • REVIEW
@@ -112,9 +112,9 @@ Có 84 thư mục được phát hiện, 8287 tệp XQF theo chỉ mục. Không
 - B008 • Họ Mai Hoa • [全局/无双品梅花谱](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E6%97%A0%E5%8F%8C%E5%93%81%E6%A2%85%E8%8A%B1%E8%B0%B1) • Chưa xác minh • REVIEW
 - B009 • Cổ phổ toàn cục • [全局/林兴荣遗局](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E6%9E%97%E5%85%B4%E8%8D%A3%E9%81%97%E5%B1%80) • Chưa xác minh • REVIEW
 - B010 • Họ Mai Hoa • [全局/梅花变法谱](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E6%A2%85%E8%8A%B1%E5%8F%98%E6%B3%95%E8%B0%B1) • Chưa xác minh • REVIEW
-- B011 • Họ Mai Hoa • [全局/梅花泉](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E6%A2%85%E8%8A%B1%E6%B3%89) • 童圣公 • REVIEW
-- B012 • Họ Mai Hoa • [全局/梅花谱](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E6%A2%85%E8%8A%B1%E8%B0%B1) • 王再越 • REVIEW
-- B013 • Cổ phổ toàn cục • [全局/橘中秘](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E6%A9%98%E4%B8%AD%E7%A7%98) • 朱晋桢 • REVIEW
+- B011 • Họ Mai Hoa • [全局/梅花泉](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E6%A2%85%E8%8A%B1%E6%B3%89) • Chưa xác minh • REVIEW
+- B012 • Họ Mai Hoa • [全局/梅花谱](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E6%A2%85%E8%8A%B1%E8%B0%B1) • Chưa xác minh • REVIEW
+- B013 • Cổ phổ toàn cục • [全局/橘中秘](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E6%A9%98%E4%B8%AD%E7%A7%98) • Chưa xác minh • REVIEW
 - B014 • Cổ phổ toàn cục • [全局/石杨遗局](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E7%9F%B3%E6%9D%A8%E9%81%97%E5%B1%80) • Chưa xác minh • REVIEW
 - B015 • Cổ phổ toàn cục • [全局/胜象棋大师III之法](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E8%83%9C%E8%B1%A1%E6%A3%8B%E5%A4%A7%E5%B8%88III%E4%B9%8B%E6%B3%95) • Chưa xác minh • REVIEW
 - B016 • Cổ phổ toàn cục • [全局/自出洞来无敌手](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E5%85%A8%E5%B1%80/%E8%87%AA%E5%87%BA%E6%B4%9E%E6%9D%A5%E6%97%A0%E6%95%8C%E6%89%8B) • Chưa xác minh • REVIEW
@@ -176,7 +176,7 @@ Có 84 thư mục được phát hiện, 8287 tệp XQF theo chỉ mục. Không
 - B072 • Sát cục và bài thế • [残局/蕉窗逸品](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E6%AE%8B%E5%B1%80/%E8%95%89%E7%AA%97%E9%80%B8%E5%93%81) • Chưa xác minh • REVIEW
 - B073 • Sát cục và bài thế • [残局/象局汇存](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E6%AE%8B%E5%B1%80/%E8%B1%A1%E5%B1%80%E6%B1%87%E5%AD%98) • Chưa xác minh • REVIEW
 - B074 • Tàn cuộc thực dụng • [残局/车马专集](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E6%AE%8B%E5%B1%80/%E8%BD%A6%E9%A9%AC%E4%B8%93%E9%9B%86) • Chưa xác minh • REVIEW
-- B075 • Sát cục và bài thế • [残局/适情雅趣](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E6%AE%8B%E5%B1%80/%E9%80%82%E6%83%85%E9%9B%85%E8%B6%A3) • 徐芝 • REVIEW
+- B075 • Sát cục và bài thế • [残局/适情雅趣](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E6%AE%8B%E5%B1%80/%E9%80%82%E6%83%85%E9%9B%85%E8%B6%A3) • Chưa xác minh • REVIEW
 - B076 • Giải đội, liên đoàn • [比赛对局/2004将军杯象棋甲级联赛](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E6%AF%94%E8%B5%9B%E5%AF%B9%E5%B1%80/2004%E5%B0%86%E5%86%9B%E6%9D%AF%E8%B1%A1%E6%A3%8B%E7%94%B2%E7%BA%A7%E8%81%94%E8%B5%9B) • Chưa xác minh • REVIEW
 - B077 • Giải đội, liên đoàn • [比赛对局/2004年全国团体赛](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E6%AF%94%E8%B5%9B%E5%AF%B9%E5%B1%80/2004%E5%B9%B4%E5%85%A8%E5%9B%BD%E5%9B%A2%E4%BD%93%E8%B5%9B) • Chưa xác minh • REVIEW
 - B078 • Tuyển đấu và vô địch • [比赛对局/互联星空杯电子竞技大会象棋赛](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E6%AF%94%E8%B5%9B%E5%AF%B9%E5%B1%80/%E4%BA%92%E8%81%94%E6%98%9F%E7%A9%BA%E6%9D%AF%E7%94%B5%E5%AD%90%E7%AB%9E%E6%8A%80%E5%A4%A7%E4%BC%9A%E8%B1%A1%E6%A3%8B%E8%B5%9B) • Chưa xác minh • REVIEW
