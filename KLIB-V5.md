@@ -13,3 +13,7 @@ Nhánh codex/xiangqi-knowledge-library-v5 tách từ studio/v3-van02 tại b0ed2
 ## KLIB-CP03 • SQLite DRAFT và kiểm thử phục hồi
 
 Cả 12 nhóm sách, 18 bảng chính và 17 sheet mới là DRAFT. Hoãn nhập sách. Ba kiểm thử qua 5 định dạng, hai trình tự chuyển vị, chống trùng, nhiều nguồn, khóa ngoại, từ chối nước và FEN lỗi, backup và khôi phục sang tệp khác. Ba bảng liên kết và lịch sử ngoài 18 bảng chính, thêm _scope bảo vệ phạm vi. XQF chưa hỗ trợ.
+
+## KLIB-CP07 • Kiểm chứng Fairy, lịch sử và bestmove chính thức
+
+Ưu tiên thử AI đấu AI, đưa bộ điều khiển vào trước các hạng mục dữ liệu. 6 kiểm thử UCI và 3 kiểm thử SQLite đạt. Hai chế độ xác nhận chuỗi NNUE hoặc classical trong từng tìm kiếm. Mạng vắng hay SHA không khớp thì mặc định tắt. Dùng cache cho phân tích có xác minh log, không dùng khi đấu đồng hồ. Thử 500.000 nodes là đối chứng ngắn, không phải FULL STRENGTH. Cài trên máy cùng kiến trúc bằng bash klib/setup.sh. Bản này dùng tiến trình Fairy độc lập.
