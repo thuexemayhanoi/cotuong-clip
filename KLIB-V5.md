@@ -41,3 +41,7 @@ Lời gắn với PGN theo SHA, 12 nhánh khác nước đấu được đối c
 ## KLIB-CP09a • Tuyển ván theo chiến thuật và lưu chuỗi cần trọng tài
 
 Selector kiểm seal, nhật ký UCI, diễn biến và kết quả trước khi chấm. Điểm phục vụ biên tập, không thay Elo. Ván 10+5 lượt đi 76, lượt về 63. Ván 187 lượt tạm loại theo WXF. Ván Pikafish nội bộ tách riêng. Xem klib/evidence/ranking.json. Chuỗi 175–179–183–187 có chiếu xen kẽ, WXF 20.2 cần người xác nhận. Phân tích đuổi dựa trên danh tính quân, so tập nước bắt trước và sau, trả lời hợp lệ và căn thật. Chưa tự động xử trọn bộ ngoại lệ đuổi hoặc sát.
+
+## KLIB-CP08 • Định nghĩa 16 hồ sơ chưa kiểm chứng
+
+16 cấu hình riêng, ứng viên khai cuộc hợp lệ, tên preset, biểu tượng, màu và trọng số dự kiến. Chỉ hai nhân vật đầu có hình thực tế. Phong cách chưa kiểm chứng, không thay bestmove. Bảng chỉ số tích lũy theo hồ sơ được tách khỏi NNUE.
