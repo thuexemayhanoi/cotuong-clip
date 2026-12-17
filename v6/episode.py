@@ -192,7 +192,26 @@ def build(code, f0, f1, *, width=576, height=928, theme="hanso", spawn=False):
         "units": units, "events": events, "segments": segments, "players": tl["players"],
     }
     ep["shots"] = plan_shots(ep)
+    ep["replays"] = plan_replays(ep)
     return ep
+
+
+def plan_replays(ep, speed=0.3):
+    """Phát lại chậm pha Pháo bắn qua ngòi. Trên bàn 2D quân chạm 16 khung sau đầu cảnh, nên 3D phải nén
+    pha ném và đường bay vào ~0,5 s để giữ đồng bộ. Ngay sau cú trúng, chiếu lại đoạn đó chậm ×0,3 (nước đã đi,
+    không lộ nước sau). Chỉ đặt khi khoảng trống tới nước kế tiếp đủ dài."""
+    out = []
+    moves = sorted((e for e in ep["events"] if e["kind"] == "move"), key=lambda e: e["t0"])
+    for i, e in enumerate(moves):
+        if e["type"] != "c" or not e.get("victim"):
+            continue
+        s0, s1 = e["t0"] + 0.001, e["tHit"] + 0.45
+        r0 = e["tHit"] + 2.4
+        r1 = r0 + (s1 - s0) / speed
+        nxt = min((m["t0"] for m in moves[i + 1:]), default=ep["duration"])
+        if r1 + 0.3 <= nxt and r1 <= ep["duration"] - 0.5:
+            out.append({"t0": round(r0, 4), "t1": round(r1, 4), "s0": round(s0, 4), "s1": round(s1, 4), "id": e["id"], "ply": e["ply"]})
+    return out
 
 
 def state_at(scenes, idx):

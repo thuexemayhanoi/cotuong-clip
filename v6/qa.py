@@ -85,8 +85,9 @@ def measured(ep: dict, probe: list | None, compose: dict | None) -> dict:
     # 3. âm thanh: -14 LUFS ±1, true peak <= -1 dBTP
     if compose and compose.get("loudness"):
         L = compose["loudness"]
-        good = abs(L["lufs"] + 14) <= 1.0 and L["tp"] <= -1.0
-        res["am_thanh"] = {"diem": 9 if good else 4, "bang_chung": f"{L['lufs']:.1f} LUFS, TP {L['tp']:.1f} dBTP"}
+        tp = L.get("tp", L.get("true_peak"))
+        good = abs(L["lufs"] + 14) <= 1.0 and tp <= -1.0
+        res["am_thanh"] = {"diem": 9 if good else 4, "bang_chung": f"{L['lufs']:.1f} LUFS, TP {tp:.1f} dBTP"}
     else:
         res["am_thanh"] = {"diem": 0, "bang_chung": "chưa đo"}
     # 4. bản quyền: thủy vân giải mã được và hồ sơ SHA-256

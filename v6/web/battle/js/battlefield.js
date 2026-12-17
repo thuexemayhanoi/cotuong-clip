@@ -864,7 +864,7 @@ export function buildBattlefield(scene, renderer, name = 'hanso', opts = {}) {
   const dustPos = new Float32Array(ND * 3);
   const dustGeo = new THREE.BufferGeometry();
   dustGeo.setAttribute('position', new THREE.BufferAttribute(dustPos, 3).setUsage(THREE.DynamicDrawUsage));
-  const dust = new THREE.Points(dustGeo, new THREE.PointsMaterial({ size: 0.045, map: softTex, color: new THREE.Color(def.dustColor ?? 0xffd9a0), transparent: true, opacity: 0.55, depthWrite: false, blending: THREE.AdditiveBlending }));
+  const dust = new THREE.Points(dustGeo, new THREE.PointsMaterial({ size: 0.018, map: softTex, color: new THREE.Color(def.dustColor ?? 0xffd9a0), transparent: true, opacity: 0.3, depthWrite: false, blending: THREE.AdditiveBlending }));
   dust.frustumCulled = false; dust.name = 'dust';
   group.add(dust);
 

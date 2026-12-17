@@ -121,8 +121,16 @@ function hideOccluders(params, target) {
   return out;
 }
 
-window.renderAt = function (t, quality = 0.92) {
+// slow-motion replay windows (episode.py:plan_replays): inside [t0, t1] the 3D world (units, fx, camera)
+// is shown at source time s0..s1; the 2D board and the hit frames are untouched
+function worldTime(t) {
+  for (const r of S.ep.replays || []) if (t >= r.t0 && t < r.t1) return r.s0 + (t - r.t0) * (r.s1 - r.s0) / (r.t1 - r.t0);
+  return t;
+}
+
+window.renderAt = function (tReal, quality = 0.92) {
   const { renderer, scene, camera, director, field, fx, choreo, units } = S;
+  const t = worldTime(tReal);
   field.update(t);
   choreo.apply(t);
   for (const [id, ch] of Object.entries(units)) if (ch.object.visible) S.lastPos[id] = ch.object.position.clone();
@@ -143,7 +151,7 @@ window.renderAt = function (t, quality = 0.92) {
   const hidden = S.ep.noOccluders ? [] : hideOccluders(s.params || {}, pose && pose.target);
   renderer.render(scene, camera);
   for (const o of hidden) { if (o.restore) o.restore(); else o.visible = true; }
-  window.lastStats = { t, shot: s.shot, triangles: renderer.info.render.triangles, calls: renderer.info.render.calls,
+  window.lastStats = { t: tReal, tWorld: +t.toFixed(3), shot: s.shot, triangles: renderer.info.render.triangles, calls: renderer.info.render.calls,
     cam: camera.position.toArray().map(v => +v.toFixed(2)), hidden: hidden.length };
   return renderer.domElement.toDataURL('image/jpeg', quality);
 };

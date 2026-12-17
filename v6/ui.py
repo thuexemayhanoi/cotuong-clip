@@ -138,7 +138,7 @@ def draw_panel(d, ctx):
         label(d, cx, y - 6, ("Hiệp " + str((ply + 1) // 2) + "   •   Lượt " + str(ply)) if ply else "KHAI CUỘC", 28, gold, 1)
         label(d, cx, y + 30, ctx["move_text"] or "—", 30, cream)
     # last moves
-    y = 486
+    y = 492
     label(d, cx, y, "CÁC NƯỚC GẦN NHẤT", 19, BRONZE_HI)
     for k, (n, text, side, cur) in enumerate(ctx["recent"]):
         yy = y + 28 + k * 29
@@ -148,7 +148,7 @@ def draw_panel(d, ctx):
         d.ellipse((x0 + 96, yy - 7, x0 + 110, yy + 7), fill="#c8402c" if side == "r" else "#23374a", outline=cream)
         d.text((x0 + 122, yy), text, font=font(21), fill=cream if cur else "#cfe3d9", anchor="lm")
     # evaluation bar + graph (real engine data, red-relative)
-    y = 670
+    y = 678
     ev = ctx["eval"]
     d.rounded_rectangle((x0 + 22, y - 18, W - 32, y + 18), 8, fill="#1b1b1b", outline=BRONZE, width=2)
     if ev:
@@ -159,18 +159,27 @@ def draw_panel(d, ctx):
         d.rectangle((bx0, y - 15, split, y + 15), fill="#c8402c")
         d.rectangle((split, y - 15, bx1, y + 15), fill="#27364a")
         d.line((int((bx0 + bx1) / 2), y - 18, int((bx0 + bx1) / 2), y + 18), fill=gold, width=2)
-        label(d, cx, y, "Đỏ " + eval_text(kind, value) if kind == "cp" else eval_text(kind, value), 20, cream)
+        txt = "Đỏ " + eval_text(kind, value) if kind == "cp" else eval_text(kind, value)
+        tw = font(21).getlength(txt)
+        d.rounded_rectangle((cx - tw / 2 - 12, y - 14, cx + tw / 2 + 12, y + 14), 7, fill="#0b1712", outline=gold, width=1)
+        label(d, cx, y, txt, 21, cream)
     gx0, gx1, gy0, gy1 = x0 + 24, W - 34, y + 26, y + 96
     d.rectangle((gx0, gy0, gx1, gy1), fill="#0b201b", outline="#2b5a4c")
-    d.line((gx0, (gy0 + gy1) // 2, gx1, (gy0 + gy1) // 2), fill="#3f6f60", width=1)
+    d.line((gx0, (gy0 + gy1) // 2, gx1, (gy0 + gy1) // 2), fill="#5f8f80", width=2)
+    d.text((gx0 + 6, (gy0 + gy1) // 2 - 2), "0", font=font(14), fill="#8fb8a8", anchor="lb")
+    d.text((gx0 + 6, gy0 + 3), "Đỏ", font=font(13), fill="#e0806a", anchor="lt")
+    d.text((gx0 + 6, gy1 - 3), "Đen", font=font(13), fill="#8fa8c8", anchor="lb")
     pts = ctx["graph"]
     if len(pts) >= 2:
         n = max(ctx["graph_span"], len(pts))
-        xy = [(gx0 + (gx1 - gx0) * i / (n - 1), (gy0 + gy1) / 2 - (gy1 - gy0) / 2 * max(-1, min(1, v / 600))) for i, v in enumerate(pts)]
+        # trục Y tự co giãn theo biên độ thật (tối thiểu ±150 cp) để đường không phẳng lì
+        span = max(150, 1.15 * max(abs(v) for v in pts))
+        xy = [(gx0 + 30 + (gx1 - gx0 - 36) * i / (n - 1), (gy0 + gy1) / 2 - (gy1 - gy0) / 2 * max(-1, min(1, v / span))) for i, v in enumerate(pts)]
         d.line(xy, fill=BRONZE_HI, width=3)
         lx, ly = xy[-1]
         d.ellipse((lx - 5, ly - 5, lx + 5, ly + 5), fill=gold)
-    label(d, cx, gy1 + 18, ctx["engine_line"], 16, "#bcd8cc")
+    el = ctx["engine_line"]
+    label(d, cx, gy1 + 18, el, min(18, int(17 * 430 / max(1, font(17).getlength(el)))), "#d2e8de")
     label(d, cx, gy1 + 42, ctx["best_line"], 19, gold)
     # alerts / comparison
     y = 872
@@ -197,6 +206,19 @@ def art_tag():
     d.rounded_rectangle((0, 0, w - 1, 29), 8, fill=(6, 19, 15, 170), outline=(181, 138, 76, 200), width=1)
     d.text((w // 2, 15), text, font=f, fill=(255, 246, 219, 235), anchor="mm")
     return im, (HOLE[0] + 10, HOLE[3] - 40)
+
+
+def replay_tag():
+    """Nhãn khi khung 3D đang phát lại chậm một pha đã diễn ra."""
+    text = "PHÁT LẠI · CHẬM"
+    f = font(22)
+    w = int(f.getlength(text)) + 44
+    im = Image.new("RGBA", (w, 38), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((0, 0, w - 1, 37), 9, fill=(120, 24, 16, 215), outline=(224, 181, 110, 255), width=2)
+    d.polygon([(14, 11), (14, 27), (27, 19)], fill=(255, 246, 219, 255))
+    d.text((w // 2 + 9, 19), text, font=f, fill=(255, 246, 219, 255), anchor="mm")
+    return im, (HOLE[0] + 12, HOLE[1] + 12)
 
 
 def battle_caption(d, ctx):

@@ -54,3 +54,26 @@ Ngân sách API V6: 30 USD riêng, sổ `v6/evidence/api_cost_ledger.jsonl`, n�
 - Bảng phải: người chơi, giải, năm, khai cuộc, hiệp, lượt, nước hiện tại, 5 nước gần nhất, thanh điểm, đồ thị, độ sâu, nước máy chọn, cảnh báo CHIẾU TƯỚNG đúng thế cờ (Pháo b9 có đúng một ngòi Sĩ d9 trước Tướng e9).
 
 **Còn lại**: mẫu 60–90 s có thủy vân + niêm phong, Vision QA, benchmark, tài liệu tổng (CP10–CP13).
+
+## CP10–CP13 · Mẫu, Vision QA, benchmark, tài liệu (2026-12-17)
+
+**Đã thực hiện**
+- 3 mẫu có thủy vân: `TH01_v6_mau70` (XQ-00000001, khung 5989–8095), `TH01_v6_mau75` (XQ-00000002), `TH01_v6_mau75b` (XQ-00000003, khung 5855–8095, **bản giao**). Mỗi mẫu có bản 720p.
+- Phát lại chậm ×0,3 cho pha Pháo bắn qua ngòi (`episode.plan_replays`, `main.js worldTime`, nhãn "PHÁT LẠI · CHẬM").
+- Máy quay: shot Pháo mới, shot va chạm 3/4 có rung, máy giữ trong sân, tự lùi để không cắt đầu.
+- Phe Đỏ đỏ son, vòng đế son/bạc dày gấp đôi, áo chàm phe Đen sáng hơn; chân ngựa dày hơn; mắt và mày đậm hơn.
+- Bảng phải: số điểm có nền, đồ thị co giãn có vạch 0 và nhãn phe, chữ máy to hơn.
+- `v6.make` tự chạy cổng đồng bộ và cổng tên MC sau khi dựng; `v6.matrix` sinh `V6_MASTER_MATRIX.xlsx` từ dữ liệu đo.
+- Tài liệu: V6_QA_REPORT.md, V6_BENCHMARK.md, API_COST.md, SKILL.md và AGENTS.md (mục V6).
+
+**Đã xác minh**
+- Bản giao: 2.240 khung, 74,7 s, 1920×1080, 30 fps, BT.709; −14,5 LUFS, −1,6 dBTP; 14/14 sự kiện lệch 0 khung; cổng tên MC PASS (OCR 38 khung, ASR 17 đoạn); thủy vân giải mã khớp cả 1080p và 720p, SHA-256 khớp sổ.
+- Vision QA 3/3 vòng: thị giác TB 5,73 → 5,64 → 5,73; logic 10, đồng bộ 10, âm thanh 9, bản quyền 10.
+
+**Chưa đạt (OWNER_REVIEW)**
+- BASIC thị giác ≥6 mọi mục chưa đạt. Thiết kế quân 5, động tác 5, giao chiến 4, máy quay 5, điện ảnh 5. Đã dùng hết 3 vòng.
+- Đề xuất vòng sau ở V6_QA_REPORT.md, chờ chủ sở hữu xem mẫu và quyết định. Chưa mở rộng Tam Quốc, Chiến Quốc.
+
+**Chi phí API V6**: 10,98 / 30 USD (sổ `v6/evidence/api_cost_ledger.jsonl`).
+
+**Phiên sau bắt đầu từ đây**: đọc V6_QA_REPORT.md, mục "Đề xuất vòng sau". Dựng lại bằng `python -m v6.make TH01 --from 5855 --to 8095 --tag TH01_v6_mau75c`, rồi chạy `python -m v6.qa … --round 1` của chu kỳ mới.

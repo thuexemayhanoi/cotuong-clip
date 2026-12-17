@@ -17,6 +17,11 @@ export class CameraDirector6 {
     const pose = this[shot.shot] ? this[shot.shot](u, P, ctx, t) : this.establish(u, P, ctx, t);
     const cam = this.camera;
     if (pose.pos.y < 0.28) pose.pos.y = 0.28;               // never under the ground
+    if (!['establish', 'victory'].includes(shot.shot)) {     // stay over the field: props stand just outside it
+      pose.pos.x = clamp(pose.pos.x, -4.7, 4.7);
+      pose.pos.z = clamp(pose.pos.z, -5.2, 6.4);
+    }
+    if (pose.shake) pose.target.add(pose.shake);
     cam.position.copy(pose.pos);
     cam.fov = pose.fov || 40;
     cam.aspect = this.aspect;
@@ -24,7 +29,46 @@ export class CameraDirector6 {
     cam.lookAt(pose.target);
     if (pose.roll) cam.rotateZ(pose.roll);
     cam.updateProjectionMatrix();
+    this.fit(shot, pose, ctx);
     return pose;
+  }
+
+  // keep the heads (and, for two-shots, both bodies) of the shot's subjects inside the vertical frame:
+  // pull the camera back along its own line of sight until they fit, so no shot crops a head
+  fit(shot, pose, ctx) {
+    const P = shot.params || {};
+    if (!ctx || !ctx.pos || ['establish', 'victory', 'cannon'].includes(shot.shot)) return;
+    const ids = [P.id, ['impact', 'ots'].includes(shot.shot) ? (P.victim || P.look) : null].filter(Boolean);
+    if (!ids.length) return;
+    const cam = this.camera, pts = [];
+    const right = V(1, 0, 0).applyQuaternion(cam.quaternion); right.y = 0; right.normalize();
+    for (const id of ids) {
+      const p = id === P.victim && ctx.lastPos ? ctx.lastPos(id) : ctx.pos(id);
+      const h = this.unitH(ctx, id);
+      pts.push(p.clone().add(V(0, 1.08 * h, 0)));                                   // top of head / banner pole
+      if (ids.length > 1) for (const sx of [-1, 1]) pts.push(p.clone().addScaledVector(right, 0.42 * sx).add(V(0, 0.55 * h, 0)));
+    }
+    const away = cam.position.clone().sub(pose.target);
+    for (let it = 0; it < 10; it++) {
+      cam.updateMatrixWorld(true);
+      let worst = 0;
+      for (const q of pts) {
+        const n = q.clone().project(cam);
+        if (n.z > 1) { worst = 2; break; }
+        worst = Math.max(worst, Math.abs(n.x) / 0.9, n.y / 0.88);
+      }
+      if (worst <= 1) break;
+      away.multiplyScalar(1.1);
+      cam.position.copy(pose.target).add(away);
+      if (cam.position.y < 0.28) cam.position.y = 0.28;
+      if (!['establish', 'victory'].includes(shot.shot)) {
+        cam.position.x = clamp(cam.position.x, -4.7, 4.7);
+        cam.position.z = clamp(cam.position.z, -5.2, 6.4);
+      }
+      cam.lookAt(pose.target);
+      if (pose.roll) cam.rotateZ(pose.roll);
+    }
+    pose.pos = cam.position.clone();
   }
 
   dirOf(a, b) { const d = b.clone().sub(a); d.y = 0; return d.lengthSq() > 1e-6 ? d.normalize() : V(0, 0, -1); }
@@ -34,7 +78,7 @@ export class CameraDirector6 {
   establish(u, P) {
     const s = P.side === 'b' ? -1 : 1;
     const a = (P.a0 ?? -0.18) + ((P.a1 ?? 0.18) - (P.a0 ?? -0.18)) * smooth(u);
-    const R = 12.2 - 0.6 * smooth(u), H = 10.8 - 0.5 * smooth(u);
+    const R = 10.4 - 0.6 * smooth(u), H = 8.6 - 0.5 * smooth(u);   // half-board framing: units read as soldiers, not pins
     return { pos: V(Math.sin(a) * R, H, s * Math.cos(a) * R), target: V(0, 0, -s * 0.9), fov: 46 };
   }
 
@@ -44,7 +88,7 @@ export class CameraDirector6 {
     const d = this.dirOf(from, to); const side = V(-d.z, 0, d.x).multiplyScalar(P.flip ? -1 : 1);
     const h = this.unitH(ctx, P.id);
     const back = 2.4 + 0.25 * h, up = 1.35 + 0.35 * h;
-    const pos = p.clone().addScaledVector(d, -back).addScaledVector(side, 0.75).add(V(0, up, 0));
+    const pos = p.clone().addScaledVector(d, -back * 0.85).addScaledVector(side, 0.6).add(V(0, up, 0));
     const target = p.clone().addScaledVector(d, 1.3).add(V(0, 0.45 * h, 0));
     return { pos, target, fov: 44 };
   }
@@ -63,11 +107,17 @@ export class CameraDirector6 {
   impact(u, P, ctx) {
     const a = ctx.pos(P.id), b = P.victim ? ctx.lastPos(P.victim) : sqToVec(P.to);
     const m = a.clone().lerp(b, 0.5);
-    const d = this.dirOf(a, b); const n = V(-d.z, 0, d.x).multiplyScalar(P.flip ? -1 : 1);
-    const dist = 2.45 - 0.45 * smoother(u);
-    const pos = m.clone().addScaledVector(n, dist).addScaledVector(d, -0.35).add(V(0, 0.42, 0));
-    const target = m.clone().add(V(0, 0.55, 0));
-    return { pos, target, fov: 40, roll: (P.flip ? -1 : 1) * 0.04 * (1 - u) };
+    const d = this.dirOf(a, b);
+    // side of the line of attack that faces the middle of the board: the camp stays behind the camera
+    let n = V(-d.z, 0, d.x);
+    if (n.dot(V(-m.x, 0, -m.z)) < 0) n.negate();
+    n.negate();
+    const dist = 1.95 - 0.3 * smoother(u);
+    const pos = m.clone().addScaledVector(n, -dist).addScaledVector(d, -0.3).add(V(0, 1.15, 0));
+    const target = m.clone().add(V(0, 0.5, 0));
+    const k = Math.max(0, 1 - u * 6);                              // ~0.3 s shake right after contact
+    const shake = V(Math.sin(u * 90) * 0.05 * k, Math.cos(u * 70) * 0.04 * k, 0);
+    return { pos, target, fov: 42, roll: (P.flip ? -1 : 1) * 0.03 * (1 - u), shake };
   }
 
   // hero low angle in front of a unit
@@ -108,12 +158,14 @@ export class CameraDirector6 {
 
   // trebuchet shot: from behind and above the engine, down the line of fire so the arc rises over the screen
   cannon(u, P, ctx) {
-    const from = sqToVec(P.from), to = sqToVec(P.to), scr = sqToVec(P.screen);
+    // behind the engine and off to one side, low enough that the engine sits in the lower third and the
+    // screen and the target line up above it: the whole arc reads inside the vertical frame
+    const from = sqToVec(P.from), to = sqToVec(P.to);
     const d = this.dirOf(from, to); const side = V(-d.z, 0, d.x);
     const span = from.distanceTo(to);
-    const pos = from.clone().addScaledVector(d, -2.3 + 0.5 * smooth(u)).addScaledVector(side, 0.9).add(V(0, 2.5 + 0.12 * span, 0));
-    const target = scr.clone().lerp(to, 0.45).add(V(0, 1.0, 0));
-    return { pos, target, fov: 48 };
+    const pos = from.clone().addScaledVector(d, -3.5 + 0.4 * smooth(u)).addScaledVector(side, 0.85).add(V(0, 1.75 + 0.05 * span, 0));
+    const target = from.clone().lerp(to, 0.55).add(V(0, 0.55, 0));
+    return { pos, target, fov: 50 };
   }
 
   victory(u, P, ctx) {

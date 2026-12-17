@@ -27,7 +27,7 @@ export const SIDES = {
     hide: { color: 0x83522f, roughness: 0.55 },                       // chestnut horses
     wood: { color: 0x7a5232, roughness: 0.78 },
     hair: { color: 0x17110d, roughness: 0.7 },
-    glow: 0xffbe55, sheen: 0xfff0d0,
+    glow: 0xff5a26, sheen: 0xfff0d0,   // vermilion ember ring
     glyph: { fg: '#f6d47c', bg: '#a3231a', border: '#e3b04c' },
   },
   b: {
@@ -35,13 +35,13 @@ export const SIDES = {
     primary: { color: 0x3a4250, metalness: 0.95, roughness: 0.3 },    // blued dark steel
     secondary: { color: 0xd3d9e2, metalness: 1.0, roughness: 0.18 },  // bright silver edges
     lacquer: { color: 0x15161f, roughness: 0.28 },                    // near-black lacquer
-    cloth: { color: 0x27306a, roughness: 0.84 },                      // indigo
+    cloth: { color: 0x34489a, roughness: 0.84 },                      // indigo (lifted for 480p)
     cape: { color: 0x1b2150, roughness: 0.8 },                        // deep indigo cloth
     dark: { color: 0x17130f, roughness: 0.55 },                       // black leather
     hide: { color: 0x2e2a2c, roughness: 0.5 },                        // black horses
     wood: { color: 0x47362a, roughness: 0.78 },
     hair: { color: 0x0f0c0a, roughness: 0.7 },
-    glow: 0x9cc8ff, sheen: 0xb8c4ff,
+    glow: 0x7fd8ff, sheen: 0xb8c4ff,   // ice-silver ring
     glyph: { fg: '#e6ebf2', bg: '#232a5c', border: '#c9d0da' },
   },
 };
@@ -268,10 +268,10 @@ function head(R, o, { r = 0.118, expr = 'stern', beard = null, moustache = false
   for (const sx of [-1, 1]) {
     const e = Q(sx * 0.31, 0.05);
     R.ball('ivory', boneName, [e[0], e[1], e[2] - r * 0.06], r * 0.15, { seg: 10, scale: [1.2, 0.7, 0.75] });
-    R.ball('hair', boneName, [x0 + (e[0] - x0) * 0.96, e[1] - r * 0.005, e[2] + r * 0.035], r * 0.075, { seg: 8, scale: [1, 1, 0.4] });
+    R.ball('hair', boneName, [x0 + (e[0] - x0) * 0.96, e[1] - r * 0.005, e[2] + r * 0.035], r * 0.1, { seg: 8, scale: [1, 1, 0.45] });
     R.box('skin', boneName, [e[0], e[1] + r * 0.1, e[2] - r * 0.02], [r * 0.36, r * 0.07, r * 0.1], [0, 0, sx * F.browTilt * 0.5]);
     const b = Q(sx * 0.31, 0.25);
-    R.box('hair', boneName, [b[0], b[1], b[2] + r * 0.01], [r * 0.44, r * 0.1, r * 0.12], [0, 0, sx * F.browTilt]);
+    R.box('hair', boneName, [b[0], b[1], b[2] + r * 0.015], [r * 0.48, r * 0.14, r * 0.13], [0, 0, sx * F.browTilt]);
     R.ball('skin', boneName, [x0 + sx * r * 0.87, y - r * 0.05, z - r * 0.1], r * 0.2, { seg: 8, scale: [0.45, 1.25, 0.8] });
   }
   if (hair) R.ball('hair', boneName, [x0, y + r * 0.12, z - r * 0.12], r * 1.02, { seg: 14, thetaLen: PI * 0.5, scale: [0.9, 1.0, 1.0], rot: [-0.5, 0, 0] });
@@ -472,10 +472,10 @@ function horse(R, pre, side, { k = 1, cloth = 'cape', cloth2 = 'secondary', sadd
   for (const s of ['FL', 'FR', 'BL', 'BR']) {
     const U = W[N.leg(s + '.u')], L = W[N.leg(s + '.l')];
     const back = s[0] === 'B', x = U.x, z = U.z;
-    const ru = (back ? 0.125 : 0.105) * k;
-    R.add('hide', muscleLimb([x, U.y + 0.12 * k, z], [x, L.y, L.z + (back ? -0.05 : 0.02) * k], ru, 0.048 * k, { belly: 0.2, at: 0.2, seg: R.seg(12), rings: 9 }), N.leg(s + '.u'));
-    R.ball('hide', N.leg(s + '.l'), [x, L.y, L.z + (back ? -0.05 : 0.02) * k], 0.05 * k, { seg: 10, scale: [0.9, 1.1, 1] });
-    R.add('hide', muscleLimb([x, L.y, L.z + (back ? -0.05 : 0.02) * k], [x, 0.14 * k, z], 0.046 * k, 0.036 * k, { belly: 0.04, seg: R.seg(10) }), N.leg(s + '.l'));
+    const ru = (back ? 0.14 : 0.12) * k;
+    R.add('hide', muscleLimb([x, U.y + 0.12 * k, z], [x, L.y, L.z + (back ? -0.05 : 0.02) * k], ru, 0.058 * k, { belly: 0.26, at: 0.22, seg: R.seg(12), rings: 9 }), N.leg(s + '.u'));
+    R.ball('hide', N.leg(s + '.l'), [x, L.y, L.z + (back ? -0.05 : 0.02) * k], 0.062 * k, { seg: 10, scale: [0.9, 1.1, 1] });
+    R.add('hide', muscleLimb([x, L.y, L.z + (back ? -0.05 : 0.02) * k], [x, 0.14 * k, z], 0.056 * k, 0.044 * k, { belly: 0.08, seg: R.seg(10) }), N.leg(s + '.l'));
     R.ball('hide', N.leg(s + '.l'), [x, 0.13 * k, z + 0.012 * k], 0.044 * k, { seg: 8, scale: [0.95, 1, 1.15] });
     R.cyl('dark', N.leg(s + '.l'), [x, 0.055 * k, z + 0.025 * k], 0.046 * k, 0.062 * k, 0.1 * k, { seg: 10 });
     R.cyl(cloth2, N.leg(s + '.l'), [x, 0.2 * k, z], 0.05 * k, 0.05 * k, 0.03 * k, { seg: 10 });   // fetlock band
@@ -769,7 +769,7 @@ function pedestal(R, type) {
   const base = new THREE.CylinderGeometry(1, 1.04, 0.06, 8);
   R.add('lacquer', base, 'root', { pos: [0, 0.03, 0], scale: [sx, 1, sz] });
   R.add('secondary', new THREE.CylinderGeometry(1.0, 1.0, 0.012, 8, 1, true), 'root', { pos: [0, 0.062, 0], scale: [sx * 1.005, 1, sz * 1.005] });
-  const ring = new THREE.TorusGeometry(0.94, 0.016, 4, 8);
+  const ring = new THREE.TorusGeometry(0.94, 0.032, 4, 8);
   ring.rotateX(PI / 2);
   R.add('glow', ring, 'root', { pos: [0, 0.066, 0], scale: [sx, 1, sz] });
 }

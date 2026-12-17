@@ -11,6 +11,8 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
+import subprocess
 import time
 from pathlib import Path
 
@@ -35,9 +37,27 @@ def make(code, f0=None, f1=None, jobs=4, watermark=True, tag=None):
     battle, bench = render(ep_path, jobs=jobs)
     res = compose(ep_path, watermark=watermark)
     res["bench"] = bench
+    res["gates"] = gates(name, ep)
     res["total_s"] = round(time.time() - t0, 1)
     (OUT / f"{name}.make.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
     return res
+
+
+def gates(name, ep):
+    """Kiểm tra bắt buộc sau dựng: đồng bộ 3D–2D (≤1 khung) và cổng tên MC trên bản giao."""
+    env = dict(os.environ, PATH="/opt/node22/bin:" + os.environ.get("PATH", ""))
+    probe = OUT / f"{name}.probe.json"
+    subprocess.run(["node", str(ROOT / "v6/render/capture.mjs"), "probe", "--episode", str(OUT / f"{name}.ep.json"), "--out", str(probe)],
+                   check=True, env=env, cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    pr = json.loads(probe.read_text())
+    offs = [ep["f0"] + round((p["tImpact"] if p.get("tImpact") is not None else p["tArrive"]) * ep["fps"]) - p["hit_frame"] for p in pr]
+    sync = {"events": len(offs), "max_offset_frames": max(map(abs, offs)) if offs else 0}
+    sync["pass"] = sync["max_offset_frames"] <= 1
+    subprocess.run(["python3", "-m", "klib.namegate", "post", str(OUT / f"{name}.mp4")], check=False, cwd=ROOT,
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    ng = OUT / f"{name}.namegate.json"
+    status = json.loads(ng.read_text()).get("status") if ng.exists() else "MISSING"
+    return {"sync": sync, "namegate": status, "deliverable": sync["pass"] and status == "PASS"}
 
 
 if __name__ == "__main__":
