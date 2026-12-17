@@ -4,6 +4,7 @@ from pathlib import Path
 import json, re, sys, hashlib
 from . import CACHE, digest
 from .vo import direction, raw, script, STYLES
+from .public_guard import require_public
 
 
 def voice_file(text):
@@ -31,6 +32,20 @@ def voiced(text):
 
 def generate(src, shard=(0, 1)):
     """shard=(k, n): chỉ tổng hợp câu có i % n == k, seed giữ theo chỉ số câu như khi chạy một tiến trình."""
+    # Kiểm toàn bộ đầu vào trước khi tải model hoặc dùng lại WAV cache.
+    if str(src) in STYLES:
+        style = str(src)
+        scenes = script(style)
+    elif Path(src).suffix == ".txt":
+        style = None
+        scenes = [dict(text=l.split("|", 1)[1]) for l in Path(src).read_text().splitlines() if l]
+    else:
+        plan = json.loads(Path(src).read_text())
+        require_public(plan, str(src), allow_preset=True)
+        style = plan.get("style")
+        scenes = plan["scenes"]
+    require_public(scenes, str(src), allow_preset=True)
+
     from offline import isolate
 
     isolate()
@@ -48,16 +63,6 @@ def generate(src, shard=(0, 1)):
         backbone_repo=str(CACHE / "model"), onnx_dir=str(CACHE / "model/onnx_int8"), threads=1
     )
     (CACHE / "speech").mkdir(exist_ok=True)
-    if str(src) in STYLES:
-        style = str(src)
-        scenes = script(style)
-    elif Path(src).suffix == ".txt":
-        style = None
-        scenes = [dict(text=l.split("|", 1)[1]) for l in Path(src).read_text().splitlines() if l]
-    else:
-        plan = json.loads(Path(src).read_text())
-        style = plan.get("style")
-        scenes = plan["scenes"]
     for i, c in enumerate(scenes):
         s = c["text"]
         if not s or i % shard[1] != shard[0]:

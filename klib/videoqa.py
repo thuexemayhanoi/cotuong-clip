@@ -7,6 +7,7 @@ import numpy as np
 from scipy.signal import correlate, correlation_lags
 from scipy.io import wavfile
 from .audit import require, audit
+from .public_guard import require_public
 from .studio import image_size, BLOCK, RATE, HIT, table, subtitles, caption
 from . import save, digest, CACHE, OUT
 from engine import step, board, V, ff, up
@@ -87,6 +88,7 @@ def sequence(plan, g):
 
 def verify(src):
     plan = json.loads(src.with_suffix(".timeline.json").read_text())
+    require_public(plan, str(src.with_suffix(".timeline.json")), allow_preset=True)
     from .preview import source
 
     g = source(plan)
@@ -100,7 +102,9 @@ def verify(src):
         require(40 * 30 <= plan["frames"] <= 60 * 30, "Shorts")
     report = sequence(plan, g)
     scenes = plan["scenes"]
-    require(src.with_suffix(".srt").read_text() == subtitles(scenes), "Sai SRT")
+    srt = src.with_suffix(".srt").read_text()
+    require_public(srt, str(src.with_suffix(".srt")))
+    require(srt == subtitles(scenes), "Sai SRT")
     streams = json.loads(
         subprocess.check_output(
             ["ffprobe", "-v", "error", "-show_streams", "-of", "json", str(src)]

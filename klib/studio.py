@@ -13,6 +13,7 @@ from jade import jade, drop
 from .speech import voice_file
 from . import CACHE, save
 from .audit import require
+from .public_guard import require_public
 
 FPS = 30
 RATE = 48000
@@ -571,12 +572,15 @@ def encode(plan, tmp):
 def render(src, preview=False):
     start = time.monotonic()
     plan = json.loads(src.read_text())
+    require_public(plan, str(src), allow_preset=True)
     tmp = CACHE / (src.stem + ".mp4")
     wav = tmp.with_suffix(".wav")
     sound(plan, wav)
     audio_done = time.monotonic()
     save(src.with_suffix(".timeline.json"), plan)
-    src.with_suffix(".srt").write_text(subtitles(plan["scenes"]))
+    srt = subtitles(plan["scenes"])
+    require_public(srt, str(src.with_suffix(".srt")))
+    src.with_suffix(".srt").write_text(srt)
     if preview:
         for i in [0, min(len(plan["scenes"]) - 1, 5), len(plan["scenes"]) - 1]:
             c = plan["scenes"][i]
