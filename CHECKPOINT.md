@@ -21,3 +21,5 @@ Nhánh codex/xiangqi-knowledge-library-v5. Tái kiểm biên bản đã chạy v
 - KLIB-CP03b • Xác minh chỉ mục và thử đọc XQF v10 với nhánh riêng — xem KLIB-V5.md.
 
 - KLIB-CP11b • Kỳ Đài Phong Vân và ba Shorts kiểm hình tiếng — xem KLIB-V5.md.
+
+- KLIB-CP09a • Tuyển ván theo chiến thuật và lưu chuỗi cần trọng tài — xem KLIB-V5.md.

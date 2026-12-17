@@ -37,3 +37,7 @@ Xác nhận 84 cây số, 8.287 blob XQF riêng biệt, tổng 16.104.536 byte t
 ## KLIB-CP11b • Kỳ Đài Phong Vân và ba Shorts kiểm hình tiếng
 
 Lời gắn với PGN theo SHA, 12 nhánh khác nước đấu được đối chiếu với MultiPV. Kiểm ngòi pháo, số đường thoát, điểm kết thúc đếm. Ba bản dọc 1.322, 1.298, 1.298 khung qua giải mã, đối chiếu tổng 63 mẫu bàn và âm thanh. Mốc 8, 16 và cuối cảnh đều kiểm theo bàn tham chiếu. Ván thử S01 chưa có phán quyết WXF, chỉ dùng đoạn chiến thuật. Bản dài đang mã hóa, chưa nghiệm thu. Xem README.md.
+
+## KLIB-CP09a • Tuyển ván theo chiến thuật và lưu chuỗi cần trọng tài
+
+Selector kiểm seal, nhật ký UCI, diễn biến và kết quả trước khi chấm. Điểm phục vụ biên tập, không thay Elo. Ván 10+5 lượt đi 76, lượt về 63. Ván 187 lượt tạm loại theo WXF. Ván Pikafish nội bộ tách riêng. Xem klib/evidence/ranking.json. Chuỗi 175–179–183–187 có chiếu xen kẽ, WXF 20.2 cần người xác nhận. Phân tích đuổi dựa trên danh tính quân, so tập nước bắt trước và sau, trả lời hợp lệ và căn thật. Chưa tự động xử trọn bộ ngoại lệ đuổi hoặc sát.
