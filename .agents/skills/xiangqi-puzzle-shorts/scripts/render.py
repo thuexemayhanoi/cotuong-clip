@@ -3,6 +3,8 @@ import argparse, json, re, subprocess, sys, tempfile
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[4]))
 import engine
+from klib.copyright_guard import Watermark, load_owner, register, seal, write_evidence
+import os
 
 def validate(spec):
     fen=spec['fen']
@@ -22,6 +24,9 @@ p=argparse.ArgumentParser()
 p.add_argument('spec',type=Path); p.add_argument('--out',type=Path,required=True)
 a=p.parse_args(); spec=json.loads(a.spec.read_text()); red_moves=validate(spec)
 a.out.mkdir(parents=True,exist_ok=True)
+load_owner()
+if (a.out/'short.mp4').exists() or (a.out/'short.copyright.json').exists():
+    raise ValueError('Đầu ra đã có; dùng thư mục mới')
 B={(ord(k[0])-97,int(k[1])):v for k,v in engine.board(spec['fen']).items()}
 import numpy as np, math, wave
 W,H=1080,1920
@@ -77,5 +82,17 @@ wav*=np.minimum(1,t*9)*np.minimum(1,(dur-t)*2.1)
 tmp=tempfile.TemporaryDirectory(); music=Path(tmp.name)/'music.wav'
 with wave.open(str(music),'wb') as f:f.setparams((1,2,sr,0,'NONE',''));f.writeframes(np.int16(wav*30000).tobytes())
 
-subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-loop','1','-framerate','30','-i',str(still),'-i',str(music),'-t',str(dur),'-af','volume=6dB','-c:v','libx264','-preset','veryfast','-crf','21','-threads','4','-c:a','aac','-b:a','128k','-pix_fmt','yuv420p','-movflags','+faststart',str(a.out/'short.mp4')],check=True)
-(a.out/'qa.json').write_text(json.dumps({'legal_plies':2*red_moves-1,'red_moves_in_book_line':red_moves,'checkmate':True,'forced_or_minimal_proven':False,'source':spec['source_url']},ensure_ascii=False,indent=2))
+raw=register('puzzle:'+a.spec.stem)
+marked_still=Path(tmp.name)/'marked.png'
+Watermark(raw,W,H).apply(im).save(marked_still)
+marked_mp4=Path(tmp.name)/'marked.mp4'
+subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-loop','1','-framerate','30','-i',str(marked_still),'-i',str(music),'-t',str(dur),'-af','volume=6dB','-c:v','libx264','-preset','veryfast','-crf','21','-threads','4','-c:a','aac','-b:a','128k','-pix_fmt','yuv420p','-movflags','+faststart',str(marked_mp4)],check=True)
+proof=seal(marked_mp4,raw,'puzzle:'+a.spec.stem)
+# Copy to a temporary name in the destination to allow cross-filesystem promotion.
+with tempfile.TemporaryDirectory(dir=a.out) as destdir:
+    import shutil
+    dest=Path(destdir)/'marked.mp4'
+    shutil.copyfile(marked_mp4,dest)
+    os.link(dest,a.out/'short.mp4')
+write_evidence(a.out/'short.mp4',proof)
+(a.out/'qa.json').write_text(json.dumps({'legal_plies':2*red_moves-1,'red_moves_in_book_line':red_moves,'checkmate':True,'forced_or_minimal_proven':False,'source':spec['source_url'],'copyright_video_id':proof['video_id']},ensure_ascii=False,indent=2))
