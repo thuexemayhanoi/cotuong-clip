@@ -61,3 +61,7 @@ Bảng KR-k tự tính có 8.748 thế, 8.640 chứng minh Đỏ thắng (kể c
 ## KLIB-CP12 • Dựng phim 18 phút 22 giây và ba đoạn AI đấu AI
 
 Đã dựng Bốn lần chiếu từ 276 lượt của ván 10+5 lượt đi. Phim 1.101,8 giây, 33.054 khung 1080p30, 256 câu VieNeu, 12 nhánh MultiPV và 12 lần hoàn nguyên. Giải mã trọn vẹn, 924 mẫu kiểm bàn cờ. Ba Shorts S02–S04 từ ba ván có kết quả đạt 43,27 / 43,27 / 45,23 giây. Đã sửa vị trí nhân vật khi đổi màu. Bìa và metadata để REVIEW. S01 chỉ là thử nghiệm trên ván chờ trọng tài. Chưa duyệt thủ công hay phát hành. Xem klib/evidence/*.qa.json và levels.json.
+
+## KLIB-CP06 • Giữ danh trận chờ duyệt và phục hồi kỳ phổ AI có chứng cứ
+
+Mẫu 33 lượt gốc qua phát lại. Nguồn xqipu cần xác minh người truy cập, Paper Generals khác trình tự hiệp 12–13. Giữ REVIEW và hoãn nhập danh trận, chưa nhận đủ quyền. Thử nhập lại ba kỳ phổ AI nội bộ từ PGN và nhật ký gốc vào thư mục tạm, so với SHA lưu riêng trên nhánh, đạt 820 lượt. Phục hồi bản sao SQLite được ba ván, integrity_check trả ok và không có lỗi khóa ngoại.
