@@ -1,0 +1,1 @@
+{"cached": false, "cost_usd": 1.3e-05, "label": "v6_connectivity", "model": "claude-haiku-5-5", "request_sha": "69d194f7c2b66eab", "seconds": 0.59, "stop_reason": "end_turn", "task": "simple", "ts": 1797538064.8135855, "usage": {"cache_creation_input_tokens": 0, "cache_read_input_tokens": 0, "input_tokens": 34, "output_tokens": 19}, "worst_case_usd": 5.4e-05}
