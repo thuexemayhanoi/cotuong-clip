@@ -1,0 +1,180 @@
+{
+ "code": "TH04",
+ "source": "history/TH04",
+ "history": "TH04",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Dương Quan Lân hòa Hồ Vinh Hoa năm 1962: máy ngày nay nhìn lại thấy gì?",
+ "opening": "",
+ "seconds": [
+  1020,
+  1500
+ ],
+ "want": 1200,
+ "chapters": {
+  "0": "Hồ sơ ván có thật",
+  "1": "Pháo giữa đối mặt",
+  "11": "Xe sang lấy tốt",
+  "27": "Đổi xe chớp nhoáng",
+  "36": "Pháo mã giao tranh",
+  "46": "Kim máy đổi chiều",
+  "51": "Xe xuyên sĩ Đen",
+  "56": "Mã Đen phản kích",
+  "63": "Xe Đỏ gom tốt",
+  "69": "Pháo chiếu, mã ăn",
+  "76": "Tướng rời trung lộ",
+  "82": "Tàn cuộc xe pháo",
+  "93": "Xe chiếu góc đáy",
+  "98": "Mã ăn tốt, pháo chiếu",
+  "107": "Chuỗi nước chệch nhịp",
+  "115": "Kỳ phổ dừng lại"
+ },
+ "windows": [
+  [
+   27,
+   32
+  ],
+  [
+   36,
+   41
+  ],
+  [
+   46,
+   51
+  ],
+  [
+   58,
+   63
+  ],
+  [
+   65,
+   70
+  ],
+  [
+   98,
+   103
+  ]
+ ],
+ "branches": {
+  "28": {
+   "line": [
+    "g8b8",
+    "f3d3"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo 7 bình 2, máy thử một cách thu quân khác cho Đen.",
+    "Đỏ đáp Xe 4 bình 6, và theo máy thế cờ nghiêng hẳn về Đỏ."
+   ],
+   "back": "Trở lại ván thật, Xe 4 bình 2 giữ cán cân gần như nguyên vẹn."
+  },
+  "50": {
+   "line": [
+    "e8f8",
+    "d4d9"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo 5 bình 6 như máy gợi ý, Pháo Đen ở lại gần cung tướng.",
+    "Đỏ vẫn đáp Xe 6 tiến 5, nhưng theo máy lợi thế Đỏ nhỏ hơn hẳn."
+   ],
+   "back": "Trở lại ván thật, Pháo 5 bình 9 đã đi, và cung Đen chịu sức ép lớn."
+  },
+  "53": {
+   "line": [
+    "c4c7",
+    "g7f5"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo 7 tiến 3, máy cho thấy Đỏ ép mạnh hơn.",
+    "Đen đáp Mã sau tiến 6, và theo máy thế cờ vẫn nghiêng hẳn về Đỏ."
+   ],
+   "back": "Trở lại ván thật, Pháo 7 bình 3 để lợi thế Đỏ co lại phần nào."
+  },
+  "56": {
+   "line": [
+    "i9i3",
+    "g4g7"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Pháo 9 tiến 6, máy thử một đòn pháo xuyên sâu.",
+    "Đỏ đáp Pháo 3 tiến 3, và theo máy Đen rơi vào thế rất xấu."
+   ],
+   "back": "Trở lại ván thật, Mã trước tiến 5 mới là lối giữ thế cho Đen."
+  },
+  "58": {
+   "line": [
+    "e4g3",
+    "d3f4"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 5 tiến 7, máy cho thấy con mã đi chệch hướng.",
+    "Đỏ đáp Mã 6 tiến 4, và theo máy thế Đỏ trở nên áp đảo."
+   ],
+   "back": "Trở lại ván thật, Mã 5 tiến 3 cướp tốt và kéo cán cân lại gần."
+  },
+  "62": {
+   "line": [
+    "g7h5",
+    "d6e6"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 7 tiến 8, máy thử một hướng mã khác cho Đen.",
+    "Đỏ đáp Xe 6 bình 5, và theo máy Đỏ chiếm ưu thế lớn hơn nhiều."
+   ],
+   "back": "Trở lại ván thật, Mã 7 tiến 6 giữ Đen ở lại trong cuộc đấu."
+  },
+  "66": {
+   "line": [
+    "f5g3",
+    "d3f2"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 6 tiến 7 thay vì ăn mã, máy thử một nhánh khác.",
+    "Đỏ đáp Mã 6 thoái 4, và theo máy Đỏ chiếm thế áp đảo."
+   ],
+   "back": "Trở lại ván thật, Xe 4 tiến 1 ăn mã mới là nước chuẩn xác."
+  },
+  "94": {
+   "line": [
+    "e7g9",
+    "i9g9"
+   ],
+   "text": [
+    "Nếu Đen giải chiếu bằng Tượng 5 thoái 7, máy cho thấy cung Đen sụp đổ.",
+    "Đỏ đáp Xe 1 bình 3, và theo máy thế cờ nghiêng tuyệt đối về Đỏ."
+   ],
+   "back": "Trở lại ván thật, Sĩ 5 thoái 6 khép góc cung an toàn hơn nhiều."
+  },
+  "98": {
+   "line": [
+    "i3h3",
+    "h1f1"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 9 bình 8, máy cho thấy Đen giữ được thế.",
+    "Đỏ đáp Pháo 2 bình 4, và theo máy thế cờ gần cân bằng."
+   ],
+   "back": "Trở lại ván thật, Mã 8 tiến 9 ăn tốt và máy chấm đây là sai lầm."
+  },
+  "99": {
+   "line": [
+    "h1h5",
+    "e7g9"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Pháo 2 tiến 4, máy thử một đường pháo nhẹ nhàng hơn.",
+    "Đen đáp Tượng 5 thoái 7, và theo máy thế cờ trở về gần cân bằng."
+   ],
+   "back": "Trở lại ván thật, Pháo 2 tiến 8 chiếu thẳng mới giữ được lợi thế."
+  },
+  "101": {
+   "line": [
+    "h9h5",
+    "e8d9"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Pháo 2 thoái 4, máy cho thấy lợi thế tan biến.",
+    "Đen đáp Sĩ 5 thoái 4, và theo máy thế cờ về gần cân bằng."
+   ],
+   "back": "Trở lại ván thật, Pháo 2 bình 1 giữ chặt ưu thế cho Đỏ."
+  }
+ }
+}

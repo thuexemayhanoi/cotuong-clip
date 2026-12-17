@@ -1,0 +1,180 @@
+{
+ "code": "TH17",
+ "source": "history/TH17",
+ "history": "TH17",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Cùng đội Trung Quốc vẫn đối đầu ở Manila 1977: Dương Quan Lân cầm Đen thắng ra sao?",
+ "opening": "",
+ "seconds": [
+  1020,
+  1500
+ ],
+ "want": 1200,
+ "chapters": {
+  "0": "Manila năm ấy",
+  "1": "Khai cuộc tượng giữa",
+  "8": "Pháo Đen chồm sớm",
+  "16": "Xe Đen xuyên sâu",
+  "22": "Xe vượt sông thu tốt",
+  "33": "Đổi tốt bất lợi",
+  "39": "Thế Đen dâng cao",
+  "45": "Pháo chiếu, mã đổi",
+  "50": "Giằng co đôi xe",
+  "53": "Mã lùi, Pháo vượt",
+  "57": "Tướng Đỏ dạt cánh",
+  "61": "Sai sót đan xen",
+  "74": "Đổi pháo giữa trận",
+  "80": "Pháo Đen chiếu tướng",
+  "86": "Đỏ gượng phản kích",
+  "93": "Tốt Đen khép lưới"
+ },
+ "windows": [
+  [
+   22,
+   27
+  ],
+  [
+   33,
+   38
+  ],
+  [
+   42,
+   47
+  ],
+  [
+   50,
+   55
+  ],
+  [
+   74,
+   79
+  ],
+  [
+   91,
+   96
+  ]
+ ],
+ "branches": {
+  "22": {
+   "line": [
+    "b8c8",
+    "h2g2"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo 2 bình 3, máy cho thấy Đen giữ được thế cân bằng.",
+    "Đỏ đáp Pháo 2 bình 3, đôi pháo đối mặt và điểm máy về mức cân bằng."
+   ],
+   "back": "Còn ván thật, Xe 8 tiến 6 đã lao xuống và mở cơ hội cho Đỏ."
+  },
+  "42": {
+   "line": [
+    "i5i0",
+    "f1f0"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 9 tiến 5, máy thử và thấy Đen vẫn hơn nhưng kém nước sĩ.",
+    "Đỏ đáp Pháo 4 thoái 1, thế Đen hụt bớt ưu thế so với ván thật."
+   ],
+   "back": "Trở lại ván thật, Sĩ 4 tiến 5 vẫn là lựa chọn máy xếp đầu."
+  },
+  "45": {
+   "line": [
+    "b3b4",
+    "c3c2"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 8 tiến 1, máy cho thấy Đỏ còn khó khăn hơn.",
+    "Đen đáp Tốt 3 tiến 1, tốt lấn sâu thêm và thế cờ nghiêng nặng hơn về Đen."
+   ],
+   "back": "Về ván thật, Pháo 8 tiến 3 chiếu tướng mới là nước máy chọn."
+  },
+  "47": {
+   "line": [
+    "b3b8",
+    "c3c2"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 8 tiến 5, máy cho thấy xe Đỏ dừng lại mà không ăn mã.",
+    "Đen đáp Tốt 3 tiến 1, thế cờ nghiêng hẳn về Đen."
+   ],
+   "back": "Trở lại ván thật, Xe 8 tiến 6 đã ăn mã đúng như máy chọn."
+  },
+  "53": {
+   "line": [
+    "b9b8",
+    "c8d8"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 8 thoái 1, máy cho thấy Đỏ giữ thế đỡ hơn nhiều.",
+    "Đen đáp Pháo 3 bình 4, Đen vẫn hơn nhưng không nghiêng hẳn như ván thật."
+   ],
+   "back": "Nhưng trong ván thật, Mã 7 thoái 9 đã được đi."
+  },
+  "54": {
+   "line": [
+    "c3d3",
+    "b9b8"
+   ],
+   "text": [
+    "Nếu thay bằng Tốt 3 bình 4, máy cho thấy Đen còn hơn rõ rệt.",
+    "Đỏ đáp Xe 8 thoái 1, thế cờ vẫn nghiêng hẳn về Đen."
+   ],
+   "back": "Về ván thật, Pháo 5 tiến 4 đã ăn tốt."
+  },
+  "55": {
+   "line": [
+    "b9b8",
+    "c8d8"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 8 thoái 1, máy cho thấy Đỏ giảm được thiệt hại.",
+    "Đen đáp Pháo 3 bình 4, Đen vẫn hơn nhưng Đỏ còn đường chống đỡ."
+   ],
+   "back": "Trở lại ván thật, Mã 4 thoái 2 khiến thế Đỏ nặng thêm."
+  },
+  "61": {
+   "line": [
+    "f1f9",
+    "e4f4"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo 4 tiến 8, máy cho thấy Đỏ bớt thua thiệt.",
+    "Đen đáp Tốt 5 bình 6, Đen vẫn hơn hẳn nhưng nhẹ hơn ván thật."
+   ],
+   "back": "Về ván thật, Tượng 7 tiến 9 được đi và điểm máy tụt sâu."
+  },
+  "64": {
+   "line": [
+    "i5h5",
+    "f1f4"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 9 bình 8, máy cho thấy Đen giữ ưu thế lớn hơn.",
+    "Đỏ đáp Pháo 4 tiến 3, thế cờ nghiêng nặng về Đen."
+   ],
+   "back": "Trở lại ván thật, Pháo 3 bình 6 đã được đi."
+  },
+  "86": {
+   "line": [
+    "f7e7",
+    "f6f5"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo 6 bình 5, máy cho thấy Đen ép mạnh hơn.",
+    "Đỏ đáp Xe 4 thoái 1, thế cờ nghiêng nặng hơn về Đen."
+   ],
+   "back": "Về ván thật, Tốt 3 bình 2 được đi, cho Đỏ chút cơ hội."
+  },
+  "93": {
+   "line": [
+    "f2h2",
+    "h3i3"
+   ],
+   "text": [
+    "Nếu thay bằng Xe sau bình 2, máy cho thấy Đỏ chống đỡ khá hơn.",
+    "Đen đáp Xe 8 bình 9, Đen vẫn thắng thế nhưng bớt áp đảo."
+   ],
+   "back": "Về ván thật, Xe sau bình 1 được đi và thế Đỏ nặng thêm."
+  }
+ }
+}

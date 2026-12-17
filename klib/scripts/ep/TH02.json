@@ -1,0 +1,143 @@
+{
+ "code": "TH02",
+ "source": "history/TH02",
+ "history": "TH02",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Vương Gia Lương gặp Hồ Vinh Hoa năm 1962: kỵ binh Đen đã đi đường nào?",
+ "opening": "",
+ "seconds": [
+  900,
+  1350
+ ],
+ "want": 1050,
+ "chapters": {
+  "0": "Ván giao hữu có thật",
+  "1": "Pháo đầu khai cuộc",
+  "9": "Pháo Đỏ dạt cánh",
+  "15": "Mã Đỏ lui bước",
+  "22": "Kỵ binh đoạt tốt",
+  "23": "Pháo Đỏ vượt sông",
+  "25": "Pháo Đỏ đoạt mã",
+  "28": "Mã Đen tung vó",
+  "31": "Pháo Đỏ chiếu tướng",
+  "34": "Tướng Đỏ rời đáy",
+  "37": "Đôi xe vào trận",
+  "42": "Pháo Đen chiếu giữa",
+  "43": "Bước ngoặt trung cuộc",
+  "46": "Mã Đen liên hoàn chiếu",
+  "50": "Xe Đen đoạt mã",
+  "54": "Kỳ phổ khép lại"
+ },
+ "windows": [
+  [
+   22,
+   27
+  ],
+  [
+   31,
+   36
+  ],
+  [
+   41,
+   46
+  ],
+  [
+   48,
+   53
+  ],
+  [
+   54,
+   56
+  ]
+ ],
+ "branches": {
+  "10": {
+   "line": [
+    "h7h5",
+    "i0h0"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo 8 tiến 2, máy cho thấy pháo Đen giữ được thế chủ động.",
+    "Đỏ đáp Xe 1 bình 2, thế cờ về sát mức cân bằng, tốt hơn cho Đen."
+   ],
+   "back": "Trở về ván thật, Đen đã đi Pháo 8 thoái 1."
+  },
+  "13": {
+   "line": [
+    "a0a1",
+    "f9e8"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 9 tiến 1, máy cho thấy xe góc Đỏ sớm vào trận.",
+    "Đen đáp Sĩ 6 tiến 5, Đỏ vẫn giữ ưu thế rõ hơn nước đã đi."
+   ],
+   "back": "Trở về ván thật, Đỏ đã đẩy Tốt 5 tiến 1."
+  },
+  "23": {
+   "line": [
+    "e5d5",
+    "c5c4"
+   ],
+   "text": [
+    "Nếu thay bằng Tốt 5 bình 6, máy cho thấy trung lộ Đỏ vững hơn.",
+    "Đen đáp Tốt 3 tiến 1, thế cờ chỉ nhích nhẹ về Đen."
+   ],
+   "back": "Trở về ván thật, Đỏ đã đẩy Pháo 6 tiến 5."
+  },
+  "25": {
+   "line": [
+    "e2e1",
+    "i9h9"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo 5 thoái 1, máy cho thấy Đỏ bỏ lỡ con mã.",
+    "Đen đáp Xe 9 bình 8, thế cờ còn nghiêng nặng hơn về Đen."
+   ],
+   "back": "Trở về ván thật, Pháo 6 bình 3 mới là nước tốt."
+  },
+  "43": {
+   "line": [
+    "h3e3",
+    "f9f6"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 2 bình 5, máy cho thấy xe Đỏ chặn trung lộ.",
+    "Đen đáp Xe 6 tiến 3, Đen chỉ hơn rõ chứ chưa áp đảo."
+   ],
+   "back": "Trở về ván thật, Đỏ đã nhảy Mã 5 tiến 4."
+  },
+  "45": {
+   "line": [
+    "d1d2",
+    "d6d2"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 6 tiến 1, máy cho thấy Đỏ giữ được hàng phòng thủ.",
+    "Đen đáp Xe 4 tiến 4, Đen vẫn hơn nhiều nhưng nhẹ hơn ván thật."
+   ],
+   "back": "Trở về ván thật, Đỏ đã bình Xe 6 bình 7."
+  },
+  "48": {
+   "line": [
+    "f9f7",
+    "h3h5"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 6 tiến 2, máy cho thấy Đen vẫn giữ thế mạnh.",
+    "Đỏ đáp Xe 2 tiến 2, Đen vẫn áp đảo nhưng kém nước đã đi."
+   ],
+   "back": "Trở về ván thật, Mã 5 tiến 6 vẫn là nước tốt hơn."
+  },
+  "51": {
+   "line": [
+    "h3e3",
+    "f4f7"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 2 bình 5, máy cho thấy xe Đỏ về trung lộ.",
+    "Đen đáp Xe 6 thoái 3, thế cờ Đỏ còn nặng nề hơn."
+   ],
+   "back": "Trở về ván thật, Xe 7 tiến 2 là nước giữ được nhiều nhất."
+  }
+ }
+}
