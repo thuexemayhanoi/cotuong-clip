@@ -2,3 +2,10 @@ cache/
 out/
 __pycache__/
 *.pyc
+
+# Private copyright configuration and local evidence
+copyright-owner.local.json
+*.copyright.json
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm

@@ -170,3 +170,6 @@ Nhánh codex/xiangqi-knowledge-library-v5. Tái kiểm biên bản đã chạy v
 - KLIB-CP09b • Đối chứng bốn cấu hình và tối ưu tra khai cuộc — xem KLIB-V5.md.
 
 - KLIB-CP13 • Bàn giao Autopilot từng dòng, Matrix, báo cáo và chứng cứ QA — xem KLIB-V5.md.
+
+## COPYRIGHT-GUARD • 18/12/2026
+Bổ sung watermark thử nghiệm XQW1 chạy CPU: nhúng tên, điện thoại, mã số tự tăng; kiểm giải mã MP4 trước QA V5; lập hồ sơ SHA-256/dHash/UTC. Không thay đổi phim đã đăng. Xem COPYRIGHT-GUARD.md về cấu hình riêng, giới hạn và kiểm thử; chưa thử qua YouTube thực tế.

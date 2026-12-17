@@ -1,6 +1,6 @@
 """Phim trường V5 dùng quân và bàn V3. Mọi mốc thời gian là số khung hình."""
 
-import json, math, sys, subprocess, time
+import json, math, os, sys, subprocess, tempfile, time
 from functools import lru_cache
 from pathlib import Path
 from PIL import Image, ImageDraw
@@ -13,6 +13,7 @@ from jade import jade, drop
 from .speech import voice_file
 from . import CACHE, save
 from .audit import require
+from .copyright_guard import Watermark, load_owner, register, seal, write_evidence
 
 FPS = 30
 RATE = 48000
@@ -539,7 +540,7 @@ def frames(plan, c):
         h += n
 
 
-def encode(plan, tmp):
+def encode(plan, tmp, watermark=None):
     with av.open(str(tmp), "w") as out:
         st = out.add_stream("libx264", rate=FPS)
         st.codec_context.width, st.codec_context.height = image_size(plan)
@@ -554,6 +555,8 @@ def encode(plan, tmp):
         count = 0
         for i, c in enumerate(plan["scenes"]):
             for im, n in frames(plan, c):
+                if watermark is not None:
+                    im = watermark.apply(im)
                 v = av.VideoFrame.from_ndarray(np.asarray(im), format="rgb24").reformat(
                     format="yuv420p", dst_colorspace="ITU709"
                 )
@@ -574,6 +577,9 @@ def render(src, preview=False):
 
     pre(src)  # QA Gate trước render: tên MC không được có trong bất kỳ chữ/lời nào của plan
     plan = json.loads(src.read_text())
+    if not preview:
+        load_owner()  # Fail before expensive work if private configuration is absent.
+        require(not src.with_suffix(".mp4").exists() and not src.with_suffix(".copyright.json").exists(), "Bản dựng đã tồn tại")
     tmp = CACHE / (src.stem + ".mp4")
     wav = tmp.with_suffix(".wav")
     sound(plan, wav)
@@ -594,32 +600,24 @@ def render(src, preview=False):
 
         sequence(plan, source(plan))
     checked = time.monotonic()
-    encode(plan, tmp)
+    raw = register(src.stem)
+    encode(plan, tmp, Watermark(raw, *image_size(plan)))
     encoded = time.monotonic()
-    subprocess.run(
-        [
-            "ffmpeg",
-            "-y",
-            "-loglevel",
-            "error",
-            "-i",
-            str(tmp),
-            "-i",
-            str(wav),
-            "-c:v",
-            "copy",
-            "-c:a",
-            "aac",
-            "-ar",
-            "48000",
-            "-b:a",
-            "160k",
-            "-movflags",
-            "+faststart",
-            str(src.with_suffix(".mp4")),
-        ],
-        check=True,
-    )
+    final = src.with_suffix(".mp4")
+    with tempfile.TemporaryDirectory(dir=src.parent) as folder:
+        marked = Path(folder) / "sealed.mp4"
+        subprocess.run(
+            [
+                "ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-i", str(wav),
+                "-c:v", "copy", "-c:a", "aac", "-ar", "48000", "-b:a", "160k",
+                "-movflags", "+faststart", str(marked),
+            ],
+            check=True,
+        )
+        muxed = time.monotonic()
+        evidence = seal(marked, raw, src.stem)
+        os.link(marked, final)  # atomic no-overwrite promotion on same filesystem
+        write_evidence(final, evidence)
 
     stop = time.monotonic()
     save(
@@ -628,7 +626,8 @@ def render(src, preview=False):
             mix=audio_done - start,
             proof=checked - audio_done,
             animation_encode=encoded - checked,
-            mux=stop - encoded,
+            mux=muxed - encoded,
+            copyright_qa=stop - muxed,
             total=stop - start,
         ),
     )
