@@ -85,6 +85,12 @@ def package(path):
         release="REVIEW",
         manual=qa["manual"],
     )
+    proof = path.with_suffix(".copyright.json")
+    if proof.is_file():
+        evidence = json.loads(proof.read_text())
+        if evidence["sha256"] != qa["sha256"]:
+            raise ValueError("Hồ sơ bản quyền khác MP4 đã kiểm")
+        meta["copyright_video_id"] = evidence["video_id"]
     save(path.with_suffix(".seo.json"), meta)
     return meta
 
