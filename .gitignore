@@ -13,3 +13,5 @@ copyright-owner.local.json
 # V6 three.js
 v6/web/node_modules/
 v6/__pycache__/
+v6/ref/
+v6/web/stubtest/

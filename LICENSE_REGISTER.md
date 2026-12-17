@@ -238,3 +238,27 @@ Có 84 thư mục được phát hiện, 8287 tệp XQF theo chỉ mục. Không
 - B082 • Giải đội, liên đoàn • [比赛对局/象甲联赛22轮](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E6%AF%94%E8%B5%9B%E5%AF%B9%E5%B1%80/%E8%B1%A1%E7%94%B2%E8%81%94%E8%B5%9B22%E8%BD%AE) • Chưa xác minh • REVIEW
 - B083 • Tuyển đấu và vô địch • [比赛对局/越南队访华实录](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E6%AF%94%E8%B5%9B%E5%AF%B9%E5%B1%80/%E8%B6%8A%E5%8D%97%E9%98%9F%E8%AE%BF%E5%8D%8E%E5%AE%9E%E5%BD%95) • Chưa xác minh • REVIEW
 - B084 • Tuyển đấu và vô địch • [比赛对局/雷霆最新五大赛棋谱](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E6%AF%94%E8%B5%9B%E5%AF%B9%E5%B1%80/%E9%9B%B7%E9%9C%86%E6%9C%80%E6%96%B0%E4%BA%94%E5%A4%A7%E8%B5%9B%E6%A3%8B%E8%B0%B1) • Chưa xác minh • REVIEW
+
+---
+
+# Bổ sung V6 · Hán Sở Tranh Hùng
+
+Mọi tài sản trong video V6 phải có nguồn và quyền rõ ràng. Không dùng mô hình, ảnh, âm thanh, nhạc hay phông chữ của bên thứ ba ngoài các mục dưới đây.
+
+| Hạng mục | Nguồn | Giấy phép / quyền | Ghi chú |
+|---|---|---|---|
+| three.js 0.187.0 | npm `three` | MIT | Thư viện dựng hình, không kèm mô hình mẫu |
+| Chromium + SwiftShader | Playwright có sẵn trong môi trường | BSD / Apache-2.0 | Dựng WebGL bằng CPU |
+| FFmpeg, PyAV, libx264 | Có sẵn | LGPL / GPL (công cụ, không nhúng vào sản phẩm) | Mã hóa video |
+| Pillow, numpy | pip | HPND / BSD | Ghép khung, tổng hợp âm thanh |
+| Phông Noto Sans, Noto Serif, Noto Serif CJK TC | Có sẵn trong hệ thống | SIL OFL 1.1 | Chữ Việt và chữ Hán trên bảng phải, phụ đề, quân cờ 3D |
+| Fairy-Stockfish NNUE | Bản đã cài từ CP trước (ngoài Git) | GPL-3.0 (công cụ phân tích, không phân phối kèm) | Số liệu đánh giá trên bảng phải |
+| Khung xương, công cụ điêu khắc, hạt FX | Mã covua-clip V3.1 của chủ kênh, chép sang (không sửa repo gốc) | Mã của chủ kênh | `rig.js`, `sculpt.js`, `fx.js` |
+| Mô hình 7 loại quân, chiến trường, động tác | Sinh thủ tục bằng mã, do Claude API viết theo đặc tả `v6/prompts/` | Mã của chủ kênh | Không tải mô hình ngoài |
+| Hiệu ứng âm thanh (trống, vó ngựa, xe, giáp, kiếm, nỏ, máy bắn đá, gió cờ, quân xa, voi, nước) | Tổng hợp bằng numpy trong `v6/sfx.py` | Mã của chủ kênh | Không dùng mẫu thu âm |
+| Nhạc nền phong cách cổ phong | Bản mix V5 (`cache/v5/<mã>.wav`), tổng hợp nguyên bản ở các CP trước | Mã của chủ kênh | Không dùng nhạc ngoài |
+| Giọng MC | Preset VieNeu-TTS nội bộ (CP trước) | Apache-2.0 (mô hình), giọng tổng hợp | Không đọc hay hiện tên MC (cổng namegate) |
+| Kỳ phổ TH01 | Ván lịch sử, đối chiếu 3 nguồn ở CP trước | Dữ kiện ván cờ (sự kiện), không sao chép bình luận của nguồn | Không bịa lời kỳ thủ |
+| Bàn cờ 2D | Mã V5 đã duyệt (`klib.studio.table`) | Mã của chủ kênh | Giữ nguyên, không đổi |
+| Dấu bản quyền XQW1, watermark ẩn | `klib.copyright_guard` | Của chủ kênh | Không tắt cổng |
+| Sử liệu Hán Sở | Sử ký (Tư Mã Thiên), Tả truyện; tham khảo Wikipedia, World History Encyclopedia, historyofwar.org | Dữ kiện lịch sử | Tách sử liệu và hư cấu trong `CHARACTER_BIBLE.md` |
