@@ -1,40 +1,56 @@
 # Matrix 100 tập • Cờ Tướng – Kỳ Đài Phong Vân
 
-Chủ kênh gửi ngày 17/12/2026. [MATRIX_100.xlsx](MATRIX_100.xlsx) là bản gốc, giữ nguyên từng byte. Có 9 sheet, số liệu vidIQ ngày 16/12/2026. File này là kế hoạch nội dung và SEO. [MASTER_MATRIX.xlsx](MASTER_MATRIX.xlsx) vẫn là sổ kỹ thuật về ván, engine và dựng. Hai file bổ sung cho nhau, không thay thế nhau.
+[MATRIX_100.xlsx](MATRIX_100.xlsx) là kế hoạch nội dung và SEO cho 100 tập. Số liệu lấy từ vidIQ ngày 16/12/2026. File gốc chủ kênh gửi nằm ở commit 3857da1. [MASTER_MATRIX.xlsx](MASTER_MATRIX.xlsx) vẫn là sổ kỹ thuật về ván, engine và dựng.
 
-## Đã kiểm • 17/12/2026
+## Đã duyệt và áp dụng • 17/12/2026
 
-- 100 tập, 8 hub: A 16, B 18, C 18, D 12, E 10, F 12, G 8, H 6. Lô P1 12 tập, P2 28, P3 60. Tổng 1.931 phút. Số tập, số tập P1 và số phút từng hub khớp sheet SEO_Hub.
-- 468 công thức tính lại bằng LibreOffice, 0 lỗi. Mã tập và tiêu đề không trùng. Cột Xem tiếp không trỏ tới mã nào thiếu.
-- Trạng thái hiện tại: 93 Ý tưởng, 6 Chờ nguồn (H01–H06), 1 Chờ bình chọn (A16). Cột URL, Mã ván và QA còn trống ở cả 100 dòng.
+Chủ kênh duyệt ba điểm. Nội dung chọn dựa trên số liệu đã kiểm bằng mã, Claude API chỉ dùng để chấm phương án. File được sửa thẳng trong XML nên giữ nguyên định dạng, danh sách chọn và định dạng có điều kiện. Có đúng 43 ô thay đổi.
+
+1. **Tên kỳ thủ.** Đổi Hỏa Vân thành Huyền Cơ, Bích Hải thành Xích Long ở 14 chuỗi. Các chuỗi này xuất hiện ở Matrix_100, Do_luong, SEO_Hub và Ten_kenh. Khi nêu cả cặp, Đỏ đứng trước: "Xích Long đấu Huyền Cơ". Riêng A05 không đổi máy móc mà sửa thành "Xích Long tái đấu Huyền Cơ", vì ở ván lượt về Xích Long cầm Đen.
+2. **P1 tối đa 20 phút.** C01 và A02 giảm từ 21 xuống 20 phút. A01 ghi 17 phút theo ước lượng của PV01M. Tổng toàn kế hoạch còn 1.926 phút. Hub A còn 328 phút, hub C còn 346 phút. P2 và P3 còn 26 tập trên 20 phút, chỉ nâng giới hạn bộ dựng khi có số liệu giữ chân.
+3. **A01 là PV01M (CP15).** Trạng thái `Viết lời`, QA `Chưa kiểm`. Mã ván: rapid/first.
+
+## Ghép ván V5 vào Matrix
+
+| Tập | Ván | Độ khớp | Đã kiểm | Trạng thái |
+|---|---|---|---|---|
+| A01 | rapid/first | Khớp | Huyền Cơ cầm Đen, đi g5g0 chiếu ở các lượt 68, 74, 78, 88. Mỗi lần Đỏ chỉ có một nước giải. Hòa sau 276 lượt. | Viết lời |
+| A05 | rapid/return | Cao | 15 nửa nước đầu trùng A01, rẽ ở lượt 16 (g9e7 so với i9i8). Đổi màu quân, cùng đồng hồ 10+5. Hòa sau 256 lượt. | Đã kiểm luật |
+| A07 | masters | Vừa | Huyền Cơ cầm Đen thắng 0–1 ở lượt 288. Chưa xác định lúc Đen chịu sức ép, nên chưa đủ căn cứ để gọi là "phản công". | Ý tưởng, ghi ứng viên |
+
+## Gói đăng A01
+
+- **Tiêu đề A:** Cờ tướng hay – Xe Huyền Cơ chiếu bốn lần, Xích Long thoát thế nào? (66 ký tự)
+- **Tiêu đề B:** Cờ tướng hay – Bốn lần chiếu cùng một nước, vì sao ván vẫn hòa? (63 ký tự)
+- **Chữ ảnh bìa:** CHỈ MỘT NƯỚC GIẢI?
+- **Ảnh bìa:** thế cờ lượt 88. Xe đen vừa chiếu lần thứ tư ở ô g0, mũi tên chỉ nước giải duy nhất của Đỏ.
+- **Mô tả:** chỉ dùng sự kiện đã kiểm.
+
+> Xe của Huyền Cơ (Đen) đi cùng một nước g5g0 chiếu tướng ở các lượt 68, 74, 78 và 88. Mỗi lần như vậy, Xích Long (Đỏ) chỉ có đúng một nước giải. Đến lượt 90, xe đen ăn xe đỏ và chiếu tiếp, lượt 91 Đỏ ăn lại xe. Ván kết thúc hòa sau 138 hiệp, theo luật đếm nước từ lần ăn quân cuối ở lượt 176.
+>
+> Đây là ván AI tự đấu. Hai kỳ thủ hư cấu do máy Fairy-Stockfish NNUE điều khiển, đồng hồ 10 phút cộng 5 giây mỗi nước, không phải người thật. Ván có 11 lần chiếu và 18 lần ăn quân. Trong tập có các đoạn "Nếu đổi nước" so biến phụ do máy phân tích sâu, tách khỏi ván chính. Hãy dừng ở mỗi lần chiếu, thử tìm nước giải trước rồi xem Xích Long đáp thế nào.
+
+## Đã kiểm
+
+- 100 tập, 8 hub, P1 12 tập, P2 28, P3 60. Mã tập và tiêu đề không trùng. Cột Xem tiếp không trỏ tới mã nào thiếu.
+- Sau khi sửa, LibreOffice tính lại 468 công thức, 0 lỗi. Bat_dau tự tính tổng ra 1.926 phút.
+- Trạng thái: 91 Ý tưởng, 6 Chờ nguồn, 1 Chờ bình chọn, 1 Viết lời, 1 Đã kiểm luật.
 - Bat_dau đếm theo đúng chữ: Q = `Chờ nguồn` hoặc `Đã đăng`, T = `Đạt`. Phải ghi đúng các chữ này thì bộ đếm mới chạy.
-
-## Cần chủ kênh quyết
-
-1. **Tên kỳ thủ.** Matrix dùng Hỏa Vân và Bích Hải ở 17 chỗ, kể cả mô tả kênh. Repo đã đổi sang Huyền Cơ và Xích Long từ V3 ([QA-V3](QA-V3.md)). Các ván V5 và tập CP15 đều dùng tên mới. Ở V2, Hỏa Vân gắn với Pikafish, engine chỉ dùng cho nghiên cứu. Đề xuất: dùng Xích Long (Đỏ) và Huyền Cơ (Đen) trong Matrix.
-2. **Thời lượng.** 28 tập dự kiến dài hơn 20 phút, trong P1 có C01 và A02 cùng 21 phút. Bộ dựng hiện chặn tập dài ngoài khoảng 900–1.200 giây. Đề xuất: P1 giữ 15–20 phút. Chỉ nâng giới hạn lên 1.500 giây khi số liệu giữ chân cho thấy cần.
-3. **Tập đầu tiên.** Không tiêu đề nào trong 100 dòng khớp ván đã dựng. A01 hỏi "ai dám thí Xe trước?", nhưng ván rapid/first không có nước thí Xe. Đề xuất đặt PV01M ([CP15](CHECKPOINT.md), khoảng 17:16) vào vị trí A01, đặt tiêu đề theo ván thật:
-   - Cờ tướng hay – Bốn lần chiếu cùng một nước, vì sao ván vẫn hòa? (63 ký tự)
-   - Cờ tướng hay – Xích Long đấu Huyền Cơ, chiếu bốn lần vẫn chưa hết cờ (68 ký tự)
-   - Chữ ảnh bìa: CHIẾU 4 LẦN VẪN HÒA?
-
-   Sự kiện đã kiểm trong [first.pgn](klib/evidence/first.pgn): Huyền Cơ cầm Đen, đi g5g0 ở các lượt 68, 74, 78 và 88. Ván hòa sau 276 lượt.
 
 ## Repo đáp ứng được đến đâu
 
 | Hub | Matrix cần | Repo hiện có |
 |---|---|---|
-| A • Kỳ đài AI | Ván AI trọn vẹn có bình luận | 3 ván V5 dùng được: rapid/first (đã có kịch bản CP15), rapid/return, masters. Mỗi tập mới cần lời bình riêng và kiểm từng lượt. |
+| A • Kỳ đài AI | Ván AI trọn vẹn có bình luận | 3 ván V5 đã ghép ở bảng trên. Mỗi tập mới cần lời bình riêng và kiểm từng lượt. |
 | B • Cờ thế | FEN, bên đi, phản bác | Có Shorts đố thế. Chưa có bộ dựng tập dài cho cờ thế. |
 | C • Khai cuộc | Ván từ một thế khai cuộc | Arena chạy được ván AI. Cần xác thực tên khai cuộc. |
-| D–G | Thế trung cuộc, đòn phối hợp, tàn cuộc, nhập môn | Chưa có. |
-| H • Kỳ phổ | Bản phổ có nguồn và quyền dùng | Chờ nguồn, đúng như Matrix ghi. |
+| D–G | Trung cuộc, đòn phối hợp, tàn cuộc, nhập môn | Chưa có. |
+| H • Kỳ phổ | Bản phổ có nguồn và quyền dùng | Chờ nguồn. |
 
-Hiện `story.episode` chỉ dựng được tập dài từ ván rapid/first, vì kiểm cứng các lượt của ván đó. Muốn làm tập A02 trở đi, cần tách phần kiểm này ra để áp dụng cho từng ván đã xác minh. Làm từng tập một, có duyệt, không chạy hàng loạt.
+Hiện `story.episode` chỉ dựng được tập dài từ ván rapid/first, vì kiểm cứng các lượt của ván đó. Muốn làm A05, cần tách phần kiểm này ra để áp dụng cho từng ván đã xác minh. Làm từng tập một, có duyệt, không chạy hàng loạt.
 
 ## Bước tiếp
 
-1. Chủ kênh chốt ba điểm ở trên.
-2. Trên máy dựng: render PV01M, nghe trọn tập, chạy videoqa. Sau đó ghi vào dòng A01 của Matrix_100: S = `rapid/first • PV01M`. T chỉ ghi `Đạt` sau khi người duyệt đã nghe. Q chỉ ghi `Đã đăng` khi chủ kênh tự đăng.
-3. Tách `story.episode` khỏi rapid/first, rồi chọn ván cho A02 (rapid/return hoặc masters) sau khi kiểm ván có đúng đề bài.
-4. Đủ 7 ngày sau khi đăng thì điền sheet Do_luong.
+1. Trên máy dựng: render PV01M, nghe trọn tập, chạy videoqa. T chỉ ghi `Đạt` sau khi người duyệt đã nghe. Q chỉ ghi `Đã đăng` khi chủ kênh tự đăng.
+2. Tách `story.episode` khỏi rapid/first, rồi viết lời cho A05. Đặt hai bàn cờ cạnh nhau tại nước rẽ ở lượt 16.
+3. Đủ 7 ngày sau khi đăng thì điền sheet Do_luong.

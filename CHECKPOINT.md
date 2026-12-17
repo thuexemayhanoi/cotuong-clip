@@ -8,7 +8,7 @@ Tiếp nối CP14 (43b6989) trên nhánh claude/charming-thompson-ggiotd. Chủ 
 - Kiểm thử: 38 đạt, 2 bỏ qua vì cần out/v5. Chạy khô từ klib/evidence/first.pgn: 326 cảnh, 8 chiêu đúng lượt, validate đạt và bắt được giọng sai. Hiệu chỉnh tốc độ Hải Đăng từ PV01 đã render (324 cảnh, 1101,8 giây): 4,37 từ/giây. Mô phỏng phối tiếng M: 1036,4 giây (17:16), thời lượng A 62,8% / B 27,1% / C 10,1%, 12 lần đổi nền. Vượt 20 phút nếu giọng chậm hơn khoảng 17%.
 - Kịch bản viết bằng Claude API từ lời PV01 đã kiểm, đọc soát các lượt 0, 12, 42, 68, 74, 78, 88, 90, 99, 178 và 276. Người duyệt cần đọc hết lời trước khi tổng hợp giọng.
 - Sửa KLIB-V5.md: ván masters Đen thắng ở lượt 288 bằng xe chiếu bí sau khi pháo dạt biên, đối chiếu editorial.py và QA-V5.
-- Nhận [Matrix 100 tập](MATRIX_100.md) của chủ kênh, lưu bản gốc MATRIX_100.xlsx. Đã kiểm: 0 lỗi công thức. Chờ chủ kênh quyết ba điểm: tên kỳ thủ, trần 20 phút, tiêu đề A01 cho PV01M.
+- [Matrix 100 tập](MATRIX_100.md): chủ kênh duyệt ba điểm. Đã đổi tên kỳ thủ sang Xích Long và Huyền Cơ, đặt trần 20 phút cho P1, gắn PV01M vào A01, rapid/return vào A05. 43 ô đổi, 0 lỗi công thức, giữ nguyên định dạng.
 - BLOCKED trong container cloud: thiếu out/v5/rapid/first và out/v5/first-deep (gói duyệt), model VieNeu, Fairy. Chưa có MP4, chưa nghe, chưa phát hành, không chạy hàng loạt.
 
 # KLIB-CP14 • 17/12/2026 • Chờ duyệt A/B/C
