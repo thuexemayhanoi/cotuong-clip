@@ -1,0 +1,293 @@
+0|A|Vì sao giữa bao ván đấu của giải năm 1964, ván cờ này lại được bình chọn hay nhất giải?
+0|A|Xin chào quý vị, chào mừng quý vị đến với Tam Hùng Kỳ Đài trên kênh Kỳ Đài Phong Vân.
+0|A|Đây là một ván đấu có thật, giữa những kỳ thủ thật, được dựng lại từ kỳ phổ lịch sử.
+0|A|Cầm quân Đỏ là Hồ Vinh Hoa của đội Thượng Hải, cầm quân Đen là Dương Quan Lân của đội Quảng Đông.
+0|A|Ván cờ thuộc Giải cá nhân toàn quốc Trung Quốc năm 1964, tổ chức tại Hàng Châu.
+0|A|Kỳ phổ dài 97 lượt, dừng ở hiệp 49, và kết quả ghi nhận là Đỏ thắng.
+0|A|Về nguồn, kỳ phổ được tôi đối chiếu từ 2 nguồn độc lập trên mạng.
+0|A|Mỗi nước đi đều có ít nhất 2 nguồn trùng khớp, điểm dừng và kết quả cũng có 2 nguồn.
+0|A|Riêng cách ván cờ khép lại thì chưa đủ 2 nguồn xác nhận, nên tôi chỉ kể đến điểm dừng.
+0|A|Máy Fairy-Stockfish NNUE chỉ chấm điểm sau ván, với 1000000 nút cho mỗi thế cờ.
+0|A|Máy không chọn nước nào, mọi nước đi quý vị sắp xem đều là nước đi trong ván đấu thật.
+0|A|Các nhãn đánh giá của máy là cái nhìn từ máy tính ngày nay, không phải lời phán xét kỳ thủ.
+0|A|Về bối cảnh đã kiểm, giải năm 1964 tổ chức tại Hàng Châu, và Hồ Vinh Hoa giành chức vô địch.
+0|A|Giữa giải, Hồ Vinh Hoa từng để thua Vương Gia Lương, rồi vẫn vượt lên đoạt ngôi vô địch.
+0|A|Theo tài liệu lịch sử cờ vùng Trường Giang, ván Hồ Vinh Hoa thắng Dương Quan Lân được bình chọn hay nhất giải.
+0|A|Tam Hùng Kỳ Đài là loạt tập tái hiện các ván có thật giữa Dương Quan Lân, Hồ Vinh Hoa và Vương Gia Lương.
+0|A|Cả ván có 22 lần ăn quân, lần cuối cùng ở lượt 95, nên xin quý vị giữ chặt bàn cờ.
+0|A|Giờ mời quý vị cùng tôi bày quân, và tiếng trống khai cuộc xin được bắt đầu.
+1|A|Hồ Vinh Hoa mở màn bằng Pháo 2 bình 5, khẩu Pháo đầu nhắm thẳng vào trục giữa bàn cờ.
+1|A|Máy chấm thế cờ nhích nhẹ về Đỏ, và chỉ thích Pháo 8 bình 5 hơn đôi chút.
+1|A|Nhịp khai cuộc chậm rãi, quân cờ đôi bên như những mũi kiếm còn đang dò đường.
+2|A|Dương Quan Lân đáp Mã 8 tiến 7, đúng nước máy chọn, che chở trung lộ bên Đen.
+2|A|Con Mã đen đứng vững trước khẩu Pháo đầu, thế trận lúc này phẳng lặng như mặt hồ.
+3|A|Đỏ đẩy Tốt 3 tiến 1, một bước nhỏ mở đường cho quân phía sau.
+3|A|Máy thích Mã 2 tiến 3 hơn, nhưng thế cờ vẫn chỉ nhích nhẹ về Đỏ.
+4|A|Đen cũng đẩy Tốt 3 tiến 1, đôi bên dựng thế đối xứng nơi ven sông.
+4|A|Theo máy, Xe 9 bình 8 sẽ nhỉnh hơn một chút, khác biệt rất nhỏ.
+5|A|Hồ Vinh Hoa tung Pháo 8 tiến 4, khẩu Pháo đỏ vươn sâu sang phần sân bên Đen.
+5|A|Máy thích Mã 2 tiến 3 hơn, và thế cờ lúc này gần như cân bằng.
+5|B|Pháo đỏ sớm rời hàng, như mũi ám khí phóng trước, rình rập hàng Tốt bên kia sông.
+6|A|Đen đáp Xe 9 bình 8, thanh kiếm đầu tiên của Đen rời góc, chiếm lấy một đường dọc mới.
+6|A|Máy vẫn thích Mã 2 tiến 3 hơn, cán cân nhích nhẹ về Đỏ.
+7|A|Hồ Vinh Hoa nhảy Mã 2 tiến 3, trùng nước máy chọn, quân cánh Đỏ dần chỉnh tề.
+8|A|Đen đưa Pháo 8 bình 9 ra biên, máy thích Mã 2 tiến 3 hơn, thế cờ gần cân bằng.
+8|A|Pháo dạt biên nhường đường dọc cho chiếc Xe đen vừa ra, nhưng con Mã bên kia vẫn chưa xuất trận.
+9|A|Đỏ tiếp tục Mã 8 tiến 7, lại trùng nước máy chọn, cặp Mã đỏ đã cùng xuất trận.
+9|A|Hàng quân Đỏ giờ đã gọn gàng: Pháo đầu giữ trục, cặp Mã hai cánh, Pháo kia đứng sâu bên sông.
+10|A|Đen lên Tượng 3 tiến 5 củng cố cung, nhưng máy thích Mã 2 tiến 3 hơn.
+10|A|Sau nước này, máy chấm ưu thế Đỏ nhích lên rõ hơn, khẩu Pháo đỏ bên kia sông bắt đầu có việc.
+11|B|Đỏ tung Pháo 8 bình 3, khẩu Pháo mượn một Tốt đen làm ngòi, bắn ngang ăn gọn Tốt cùng hàng!
+11|B|Kênh gọi thế cờ này là Dẫn Binh Phá Binh, Pháo mượn binh địch để phá binh địch.
+11|A|Nước này trùng nước máy chọn, Đỏ còn 5 tốt, Đen còn 4 tốt, các quân khác vẫn đủ.
+11|B|Từ đây, Pháo đỏ cắm sâu trong sân Đen, như mũi ám khí găm sẵn chờ thời.
+12|A|Dương Quan Lân nhảy Mã 2 tiến 3, đúng nước máy chọn, đưa nốt con Mã còn lại vào trận.
+12|A|Dù vậy, máy vẫn chấm thế cờ nghiêng về Đỏ, nhờ con Tốt vừa kiếm được.
+13|A|Đỏ đi Xe 9 bình 8, trùng nước máy chọn, chiếc Xe rời góc bàn bước vào trận.
+13|A|Xe đỏ nhập cuộc, giờ mọi quân lớn bên Đỏ đều đã sẵn sàng.
+14|B|Đen đẩy Pháo 2 tiến 2, nhưng máy thích Xe 1 bình 2 hơn, để chiếc Xe góc sớm nhập cuộc.
+14|A|Sau nước này, ưu thế Đỏ theo máy tăng thêm một nấc, chiếc Xe góc của Đen vẫn nằm im.
+15|B|Hồ Vinh Hoa đáp Xe 8 tiến 4, trùng nước máy chọn, Xe đỏ dâng lên như lưỡi kiếm chắn ngang đường.
+15|A|Đỏ tiếp tục dồn quân, ưu thế theo máy giữ vững ở mức rõ rệt.
+16|B|Đen đẩy Tốt 1 tiến 1 ở biên, và máy đánh giá đây là nước kém chính xác.
+16|A|Máy thích Sĩ 4 tiến 5 hơn, một nước củng cố cung tướng trước khi giao tranh nổ ra.
+16|A|Điểm máy đổi chiều mạnh, cán cân nghiêng hẳn về Đỏ ngay sau bước Tốt biên ấy.
+16|B|Một bước Tốt tưởng vô hại, nhưng máy cho thấy cửa cung Đen vẫn chưa kịp đóng lại.
+17|B|Đỏ đẩy Tốt 7 tiến 1, trùng nước máy chọn, con Tốt đỏ xông thẳng ra mặt trận.
+17|B|Con Tốt đứng giữa vòng vây, như mồi nhử đặt ngay trước mũi quân Đen.
+18|B|Dương Quan Lân cho Tốt 3 tiến 1 ăn Tốt đỏ, đôi bên lại bằng nhau với 4 tốt mỗi bên.
+18|A|Máy thích Xe 8 tiến 3 hơn, nhưng chênh lệch rất nhỏ, thế cờ vẫn nghiêng hẳn về Đỏ.
+19|C|Xe 8 bình 7 vung lên, Xe đỏ quét ngang như kiếm khí xé trời, chém gọn một Tốt đen!
+19|A|Máy đánh giá đây là nước hay, trùng nước máy chọn và hơn hẳn các phương án khác.
+19|A|Đỏ lại dẫn trước về Tốt, Đỏ còn 4 tốt, còn Đen chỉ còn 3 tốt.
+19|A|Quý vị hãy ghi nhớ chiếc Xe đỏ vừa bình ngang này, nó đang đứng ngay trên đất Đen.
+20|B|Đen nhảy Mã 3 tiến 4, con Mã tung mình như khinh công vọt về phía trước.
+20|A|Máy thích Mã 7 thoái 9 hơn, một nước lui về để giữ thế, ưu thế Đỏ vẫn lớn.
+20|B|Trung cuộc chuyển sang đấu trí, từng nhịp Mã, từng nhịp Xe đều nặng như đá tảng.
+21|B|Hồ Vinh Hoa nhảy Mã 7 tiến 6, nhưng máy đánh giá đây là nước kém chính xác.
+21|A|Máy thích Xe 7 bình 6 hơn, chiếc Xe dạt ngang để giữ nhịp tấn công.
+21|A|Điểm máy đổi chiều mạnh, ưu thế Đỏ co lại khá nhiều sau bước Mã này.
+21|B|Con Mã lao lên đầy khí thế, nhưng máy cho thấy chiếc Xe mới là quân đáng đi hơn.
+22|C|Xe 8 tiến 3 phóng tới, Xe đen như mũi thương bạc chọc thẳng vào khe hở vừa lộ ra!
+22|A|Máy đánh giá đây là nước hay, trùng nước máy chọn, kéo cán cân về chỉ còn nhích nhẹ cho Đỏ.
+22|B|Một đòn phản kích gọn gàng, chiếc Xe đen bắt đầu lên tiếng giữa trận tiền.
+23|C|Pháo 3 tiến 3 xé gió, ám khí đỏ nhảy qua ngòi Mã, ăn Tượng đen, chiếu thẳng vào cung!
+23|C|Trời đất rung chuyển, Tướng đen chỉ còn 3 nước đáp, lưới sấm đã giăng kín quanh cung.
+23|A|Nước này trùng nước máy chọn, điểm máy đổi chiều mạnh, ưu thế Đỏ lại phình lên rõ rệt.
+23|A|Kiểm quân lúc này, Đỏ vẫn đủ 2 pháo, còn Đen chỉ còn 1 tượng.
+24|C|Tượng 5 thoái 7 giáng xuống, Tượng đen lùi về hàng đáy, nuốt luôn khẩu Pháo đỏ giữa cơn bão lửa!
+24|C|Kênh gọi thế này là Tượng Giữ Chân Thành, con Tượng lui về đáy cứu Tướng như tấm khiên vàng.
+24|A|Máy đánh giá đây là nước hay, trùng nước máy chọn, giờ Đỏ còn 1 pháo, Đen còn 2 pháo.
+24|A|Pháo đổi Tượng xong xuôi, nhưng theo máy, Đỏ vẫn nắm ưu thế rõ rệt.
+25|B|Hồ Vinh Hoa đáp Xe 7 tiến 1, một nhát kiếm nhỏ nhưng sắc lẹm.
+25|A|Máy đánh giá đây là nước hay, trùng nước máy chọn và hơn hẳn các lựa chọn còn lại.
+25|B|Không vội vàng, Xe đỏ nhích lên đúng một bước, giữ nguyên sức ép lên thế trận Đen.
+26|B|Dương Quan Lân đẩy Pháo 2 tiến 3, khẩu Pháo đen vươn ra đáp trả.
+26|A|Máy cũng đánh giá đây là nước hay, trùng nước máy chọn, thế cờ vẫn nghiêng về Đỏ.
+26|B|Cả Đỏ lẫn Đen liên tiếp đi trùng nước máy, quân cờ chạm nhau như kiếm chạm kiếm từng nhát.
+27|C|Xe 7 bình 6 lia ngang, lưỡi kiếm đỏ lóe sáng, chém đứt một con Mã đen!
+27|A|Nước này trùng nước máy chọn, Đen chỉ còn 1 mã, trong khi Đỏ vẫn đủ 2 mã.
+27|B|Lưỡi kiếm chém trúng huyệt, nhưng khẩu Pháo đen phía sau vẫn đang rình rập.
+28|C|Pháo 2 bình 7 bay vút, ám khí đen nhảy qua ngòi Pháo, đáp lễ bằng một con Mã đỏ!
+28|B|Nhưng máy đánh giá đây là nước kém chính xác, và máy thích Pháo 2 bình 4 hơn.
+28|A|Điểm máy đổi chiều mạnh, giờ Đỏ còn 1 mã, 1 pháo, còn Đen còn 1 mã, 2 pháo.
+28|A|Máy cho thấy Pháo 2 bình 4 giữ thế tốt hơn, còn nước ăn Mã lại để ưu thế Đỏ phình ra.
+29|B|Hồ Vinh Hoa đi Xe 1 tiến 2, và máy đánh giá đây là nước kém chính xác.
+29|A|Máy thích Tốt 3 tiến 1 hơn, sau nước Xe này ưu thế Đỏ chỉ còn nhích nhẹ.
+29|B|Điểm máy đổi chiều mạnh, ván cờ chao đảo như con thuyền giữa sóng dữ.
+30|B|Dương Quan Lân rút Pháo 7 thoái 1, và máy đánh giá đây là sai lầm.
+30|A|Máy thích Pháo 7 tiến 1 hơn, điểm máy đổi chiều mạnh, thế cờ nghiêng hẳn về Đỏ.
+30|B|Chỉ một bước lùi của khẩu Pháo, cán cân lại đổ ập về phía Đỏ.
+31|A|Đỏ đi Xe 1 bình 3, máy thích Tốt 3 tiến 1 hơn, nhưng ưu thế Đỏ vẫn lớn.
+32|C|Pháo 7 bình 1 phóng ra, ám khí đen lại bay, mượn ngòi Tốt ăn gọn một Tốt đỏ!
+32|A|Máy thích Xe 8 tiến 3 hơn, giờ Đỏ còn 3 tốt, Đen cũng còn 3 tốt.
+32|B|Đen gỡ lại con Tốt, nhưng theo máy, Đỏ vẫn nắm ưu thế lớn.
+33|B|Hồ Vinh Hoa đẩy Tốt 3 tiến 1, trùng nước máy chọn, con Tốt đỏ lầm lũi tiến lên.
+33|A|Con Tốt từng bước áp sát hàng phòng thủ Đen, chậm mà chắc.
+34|B|Đen đi Xe 1 bình 3, và máy đánh giá đây là sai lầm.
+34|A|Máy thích Xe 8 tiến 5 hơn, điểm máy đổi chiều mạnh, ưu thế Đỏ phình to.
+34|B|Chiếc Xe đen dạt ngang, nhưng nước này để lộ khe hở mà máy chấm rất nặng.
+35|B|Đỏ đáp Tốt 3 tiến 1, con Tốt lại bước thêm như mũi dùi lì lợm.
+35|A|Máy đánh giá đây là nước hay, trùng nước máy chọn và hơn hẳn các lựa chọn khác.
+35|B|Con Tốt đỏ giờ đã tiến sâu, như mũi khoan xoáy thẳng vào thế trận Đen.
+36|B|Dương Quan Lân đưa Xe 8 tiến 5, và máy đánh giá đây là nước kém chính xác.
+36|A|Máy thích Xe 8 tiến 6 hơn, điểm máy đổi chiều mạnh, cán cân nghiêng hẳn về Đỏ.
+36|B|Chiếc Xe đen lao xuống, nhưng dừng lại ngắn hơn ô mà máy ưa thích.
+37|C|Mã 6 tiến 4 tung vó, con Mã đỏ vọt lên, nhưng cả thế trận bỗng rung chuyển như trời đổi gió!
+37|B|Máy đánh giá đây là sai lầm nặng, và máy thích Tượng 7 tiến 9 hơn.
+37|A|Điểm máy đổi chiều mạnh, cán cân lật từ nghiêng hẳn về Đỏ sang nhích nhẹ về Đen.
+37|A|Đây là bước ngoặt của trung cuộc, ưu thế lớn theo máy tan biến chỉ sau một nước.
+38|C|Xe 3 tiến 9 bổ xuống, Xe đen phi thẳng tới đáy thành, chém gọn Tượng đỏ như đao chẻ tre!
+38|C|Kênh gọi thế cờ này là Truy Ngà Tới Đáy, lưỡi kiếm đen đã cắm vào hậu cung Đỏ.
+38|A|Máy thích Pháo 1 tiến 3 hơn, Đỏ còn 1 tượng, thế cờ nhích về Đen.
+38|B|Hàng đáy Đỏ mở toang một góc, gió lạnh đã lùa vào tận cung.
+39|C|Mã 4 tiến 3 vung vó, Mã đỏ ăn con Mã đen cuối cùng, nhưng gió ngược đã thổi tới!
+39|B|Máy đánh giá đây là sai lầm, và máy thích Pháo 5 bình 9 hơn.
+39|A|Điểm máy đổi chiều mạnh, thế cờ nghiêng rõ về Đen, bên Đen giờ còn 2 xe, 2 pháo.
+39|A|Đỏ ăn được Mã, nhưng máy cho thấy cái giá về thế trận còn lớn hơn quân thu được.
+40|B|Dương Quan Lân đáp Pháo 1 tiến 3, khẩu Pháo đen tiến sát, giữ trọn sức ép.
+40|A|Máy đánh giá đây là nước hay, trùng nước máy chọn và hơn hẳn phương án kế tiếp.
+40|B|Khẩu Pháo đen như mũi tên đặt sẵn trên dây cung, thế trận Đen đang dâng cao.
+41|B|Hồ Vinh Hoa đi Xe 3 bình 4, trùng nước máy chọn, Xe đỏ dạt ngang tìm chỗ đứng.
+41|A|Theo máy, thế cờ vẫn nhích về Đen, mọi chuyện còn treo trên sợi tóc.
+42|B|Đen lên Sĩ 6 tiến 5, và máy đánh giá đây là sai lầm nặng.
+42|A|Máy thích Pháo 9 thoái 2 hơn, điểm máy đổi chiều mạnh, cán cân lật hẳn sang nghiêng về Đỏ.
+42|B|Chỉ một bước Sĩ, máy cho thấy cánh cửa cung Đen đã hé mở.
+43|C|Pháo 5 tiến 4 nổ vang, ám khí đỏ mượn ngòi Tốt ăn Tốt đen, sấm sét giáng thẳng vào cung!
+43|C|Kênh gọi thế này là Cờ Hồng Vượt Ải, Pháo đỏ ăn quân mà vẫn đứng vững nơi ô đích.
+43|A|Máy đánh giá đây là nước hay, trùng nước máy chọn, và Đen giờ chỉ còn 2 tốt.
+43|B|Tướng đen buộc phải giải chiếu, thế trận lật hẳn về phía Đỏ.
+44|A|Dương Quan Lân đáp Sĩ 5 tiến 6, trùng nước máy chọn, hóa giải nước chiếu.
+45|B|Hồ Vinh Hoa đi Xe 4 bình 6, Xe đỏ chiếm đường dọc mới như thanh kiếm dựng sẵn.
+45|A|Máy đánh giá đây là nước hay, trùng nước máy chọn và hơn hẳn các lựa chọn khác.
+45|A|Đỏ không vội ăn quân, mà chọn một nước xếp đặt lặng lẽ đúng như máy chọn.
+46|B|Xe 3 thoái 9 quay đầu, Xe đen lùi về chiếu tướng, Đỏ chỉ còn 1 nước đáp duy nhất!
+46|A|Nước này trùng nước máy chọn, nhưng sau đó máy chấm ưu thế Đỏ còn lớn hơn trước.
+46|B|Một đòn hồi mã thương sắc gọn, buộc Đỏ chỉ có đúng đường đáp ấy.
+47|A|Hồ Vinh Hoa đáp Sĩ 6 tiến 5, trùng nước máy chọn, che chắn cho Tướng đỏ.
+47|B|Sĩ đỏ chắn ngay đường chiếu, tấm khiên duy nhất đã kịp dựng lên.
+48|A|Đen lùi Xe 8 thoái 6, máy thích Xe 3 tiến 9 hơn, thế cờ vẫn nghiêng hẳn về Đỏ.
+48|A|Chiếc Xe đen thu về, nhịp cờ chậm lại trước những đợt sóng mới.
+49|B|Hồ Vinh Hoa đi Tướng 5 bình 6, vị chủ soái đỏ dạt sang lộ bên, rời khỏi trục giữa đầy gió.
+49|A|Máy đánh giá đây là nước hay, trùng nước máy chọn và hơn hẳn phương án kế tiếp.
+49|A|Ở hiệp 25 này, máy chấm thế cờ vẫn nghiêng hẳn về Đỏ, dù quân đôi bên còn khá đông.
+49|B|Một bước Tướng nhỏ, nhưng theo máy đó là đáp án chuẩn xác nhất của thế cờ này.
+50|C|Pháo 9 bình 7 rít lên, ám khí đen nhảy qua ngòi Xe, nuốt gọn con Mã đỏ cuối cùng!
+50|A|Máy đánh giá đây cũng là nước hay, trùng nước máy chọn và hơn hẳn phương án kế tiếp.
+50|A|Kiểm quân lúc này, Đỏ còn 2 xe, 1 pháo, 3 tốt, 2 sĩ, 1 tượng.
+50|A|Bên Đen còn 2 xe, 2 pháo, 2 tốt, 2 sĩ, 1 tượng, nhỉnh hơn Đỏ về quân.
+50|B|Thế nhưng theo máy, điều quyết định nằm ở vị trí của cặp Xe đỏ quanh cung Đen.
+51|C|Xe trước tiến 4 lao vút như sao băng, kiếm đỏ đâm thẳng vào cung, chém Sĩ đen và chiếu tướng!
+51|C|Tướng đen chỉ còn 2 nước đáp, giữa luồng kiếm khí đang cuộn xoáy quanh cung thành.
+51|A|Nước này trùng nước máy chọn, Đen chỉ còn 1 sĩ, ưu thế Đỏ theo máy càng lớn hơn.
+51|B|Chiếc Xe đỏ đứng ngay trong cung Đen, sức ép dồn lên từng ô quanh Tướng.
+52|C|Xe 3 bình 4 quét ngang, kiếm đen chém trả, hạ luôn chiếc Xe đỏ vừa xông vào cung!
+52|A|Nước này trùng nước máy chọn, Đỏ giờ còn 1 xe, còn Đen vẫn còn 2 xe, 2 pháo.
+52|B|Trên mặt quân số Đen dẫn trước, nhưng máy vẫn chấm thế cờ nghiêng hẳn về Đỏ.
+53|C|Xe 6 tiến 7 giáng xuống như sét đánh ngang trời, kiếm đỏ cắm tới đáy, bắt Xe đen và chiếu tướng!
+53|C|Kênh gọi thế này là Giáng Kiếm Bắt Xe, một nhát vừa đoạt quân vừa phong tỏa Tướng đen.
+53|A|Tướng đen chỉ còn 1 nước đáp, và máy đánh giá đây là nước hay, trùng nước máy chọn.
+53|A|Kiểm quân, Đỏ còn 1 xe, 1 pháo, 3 tốt, 2 sĩ, 1 tượng.
+53|A|Đen còn 1 xe, 2 pháo, 2 tốt, 1 sĩ, 1 tượng, thế cờ theo máy nghiêng hẳn về Đỏ.
+53|B|Đen nhiều hơn về Pháo, nhưng quanh Tướng đen chỉ còn 1 sĩ, 1 tượng che chắn.
+54|C|Tướng 5 tiến 1 rời trướng, Tướng đen buộc bước lên một bậc giữa vòng kiếm đỏ vây quanh!
+54|A|Nước này trùng nước máy chọn, Tướng đen rời hàng đáy để thoát khỏi nước chiếu.
+54|B|Tướng rời đáy thì hậu cung trống trải hơn, từng ô quanh Tướng đều thành mục tiêu.
+55|C|Xe 6 thoái 1 hồi đao, kiếm đỏ lùi một bước mà vẫn chiếu, Tướng đen lại bị dồn vào thế hiểm!
+55|A|Tướng đen còn 2 nước đáp, nhưng máy thích Tốt 3 bình 4 hơn nước chiếu này.
+55|A|Theo máy, khác biệt chỉ rất nhỏ, thế cờ vẫn nghiêng hẳn về Đỏ.
+55|B|Chiếu liên tiếp là cách giữ nhịp, nhưng máy gợi ý một bước Tốt lặng lẽ còn sâu hơn.
+56|B|Dương Quan Lân đáp Tướng 5 thoái 1, Tướng đen thu về chính giữa hàng đáy.
+56|A|Máy đánh giá đây là nước hay, trùng nước máy chọn và hơn hẳn phương án kế tiếp.
+56|A|Theo máy, nếu Tướng đen leo cao thêm, ưu thế Đỏ sẽ còn áp đảo hơn nhiều.
+56|B|Giữa vòng vây, bước lui này là cách giữ thành bền bỉ nhất theo máy.
+57|A|Hồ Vinh Hoa lên Tượng 3 tiến 5, củng cố cung Đỏ trước những đợt giao tranh tiếp theo.
+57|A|Máy thích Tốt 3 bình 4 hơn, nhưng khác biệt nhỏ, thế cờ vẫn nghiêng hẳn về Đỏ.
+57|B|Con Tượng về giữa, tấm khiên trước cung Đỏ thêm phần vững chãi.
+58|B|Đen đưa Pháo 1 bình 2, khẩu Pháo đen dạt ngang tìm đường phản công.
+58|A|Máy thích Tốt 1 tiến 1 hơn, sau nước này ưu thế Đỏ theo máy nhích thêm.
+59|B|Đỏ đáp Xe 6 tiến 1 chiếu tướng, Xe đỏ trở lại hàng đáy Đen, Tướng đen chỉ còn 1 nước đáp.
+59|A|Nước này trùng nước máy chọn, cán cân theo máy nghiêng về Đỏ thêm một nấc.
+59|B|Lưỡi kiếm đỏ nằm dọc hàng đáy, như một vạch ranh giới khép kín cửa thành.
+60|A|Dương Quan Lân lại đưa Tướng 5 tiến 1, đúng nước máy chọn, tránh khỏi nước chiếu.
+60|B|Tướng đen thêm một lần rời đáy, hàng đáy Đen để lại khoảng trống cho Xe đỏ.
+61|B|Hồ Vinh Hoa đi Xe 6 bình 3, Xe đỏ quét ngang ăn nốt con Tượng đen.
+61|B|Kênh gọi thế này là Quét Ngà Qua Sông, chiếc Xe đã ở đất địch thì càng quét càng sắc.
+61|A|Nước này trùng nước máy chọn, Đen giờ còn 1 xe, 2 pháo, 2 tốt, 1 sĩ.
+61|A|Đỏ vẫn còn 1 xe, 1 pháo, 3 tốt, 2 sĩ, 1 tượng, hàng phòng thủ đầy đặn hơn hẳn.
+61|A|Cung Đen không còn Tượng nào, chỉ 1 sĩ đứng gác bên cạnh Tướng.
+62|A|Đen rút Pháo 2 thoái 7, trùng nước máy chọn, khẩu Pháo lui về gần cung để phòng thủ.
+62|B|Thu Pháo về giữ nhà, Đen dựng lại một lớp chắn mỏng trước lưỡi kiếm đỏ.
+63|B|Đỏ tiếp tục Xe 3 thoái 1 chiếu tướng, Tướng đen còn 2 nước đáp.
+63|A|Nước này trùng nước máy chọn, ưu thế Đỏ theo máy giữ vững ở mức rất lớn.
+64|A|Dương Quan Lân đáp Tướng 5 thoái 1, và máy đánh giá đây là nước hay, trùng nước máy chọn.
+64|A|Theo máy, nếu Tướng 5 tiến 1, Đỏ đáp Pháo 5 bình 9 và ưu thế Đỏ còn lớn hơn.
+64|B|Trong thế bị dồn ép, Đen liên tiếp tìm ra nước giữ thành chuẩn xác theo máy.
+65|A|Hồ Vinh Hoa đẩy Tốt 3 bình 4, trùng nước máy chọn, con Tốt đỏ dạt ngang áp sát cung Đen.
+65|B|Con Tốt đã qua sông thì đi ngang được, trở thành thêm một mũi dùi cạnh Xe và Pháo đỏ.
+66|B|Đen đẩy Pháo 2 tiến 2, khẩu Pháo đen vươn ra tìm chỗ đứng linh hoạt hơn.
+66|A|Máy thích Tốt 1 tiến 1 hơn, sau nước này ưu thế Đỏ theo máy nhích thêm.
+67|A|Đỏ đẩy Tốt 5 tiến 1, con Tốt giữa bắt đầu nhích lên khỏi hàng.
+67|A|Máy thích Pháo 5 thoái 1 hơn, nhưng thế cờ vẫn nghiêng hẳn về Đỏ.
+68|B|Đen đáp Pháo 2 bình 7, khẩu Pháo đen lại dạt ngang, tiếp tục cuộc dò đường.
+68|A|Máy vẫn thích Tốt 1 tiến 1 hơn, con Tốt biên của Đen chưa được dùng tới.
+69|A|Hồ Vinh Hoa đưa Xe 3 bình 4, máy thích Xe 3 bình 9 hơn, khác biệt rất nhỏ.
+69|B|Xe đỏ đổi đường dọc, lưỡi kiếm xoay góc tìm khe hở mới quanh cung Đen.
+70|B|Đen đi Pháo trước bình 6, trùng nước máy chọn, khẩu Pháo đen dạt sang lộ mới.
+70|A|Theo máy, thế cờ vẫn nghiêng hẳn về Đỏ, dù cặp Pháo đen hoạt động khá rộn ràng.
+71|A|Đỏ rút Pháo 5 thoái 1, máy thích Xe 4 bình 3 hơn, thế cờ vẫn nghiêng hẳn về Đỏ.
+71|B|Khẩu Pháo đỏ lùi một bước, như cung thủ lùi lại để kéo căng dây cung.
+72|B|Dương Quan Lân đẩy Pháo 7 tiến 2, trùng nước máy chọn, khẩu Pháo đen tiến lên áp sát.
+72|A|Sau nước này, máy chấm ưu thế Đỏ còn lớn hơn một chút.
+73|C|Pháo 5 bình 3 nổ vang như sấm, ám khí đỏ nhảy qua ngòi Pháo, bắn hạ luôn khẩu Pháo đen!
+73|C|Pháo ăn Pháo giữa trời mây vần vũ, cặp ám khí đen giờ chỉ còn trơ lại 1 pháo.
+73|A|Máy thích Xe 4 bình 3 hơn, nhưng thế cờ vẫn nghiêng hẳn về Đỏ.
+73|A|Kiểm quân, Đỏ còn 1 xe, 1 pháo, 3 tốt, 2 sĩ, 1 tượng, Đen còn 1 xe, 1 pháo, 2 tốt, 1 sĩ.
+73|B|Quân số đã ngả về Đỏ, và sự trống trải của cung Đen càng lộ rõ.
+74|B|Đen đáp Xe 8 tiến 1, trùng nước máy chọn, chiếc Xe đen nhích lên giữ thế.
+74|A|Theo máy, cán cân vẫn nghiêng hẳn về Đỏ sau nước này.
+75|A|Hồ Vinh Hoa đẩy Tốt 5 tiến 1, trùng nước máy chọn, con Tốt giữa lại bước thêm.
+75|B|Con Tốt giữa chậm rãi tiến lên, như người lính bộ lặng lẽ tiến về phía cổng thành.
+76|C|Xe 8 bình 6 chém ngang, kiếm đen lóe sáng giữa cơn giông, hạ gục một Tốt đỏ!
+76|A|Máy đánh giá đây là nước hay, trùng nước máy chọn và hơn hẳn phương án kế tiếp.
+76|A|Đỏ giờ còn 2 tốt, Đen còn 1 xe, 1 pháo, 2 tốt, 1 sĩ.
+76|A|Theo máy, nếu Xe 8 tiến 3, Đỏ đáp Tốt 5 bình 4 và ưu thế Đỏ còn lớn hơn nữa.
+77|C|Tốt 5 bình 4 xông ngang, con Tốt đỏ vung giáo đâm thẳng, hạ khẩu Pháo đen cuối cùng!
+77|A|Nước này trùng nước máy chọn, Đen giờ chỉ còn 1 xe, 2 tốt, 1 sĩ.
+77|B|Con Tốt nhỏ bé đổi được cả khẩu Pháo, quân lực Đen mỏng đi trông thấy.
+78|C|Xe 6 tiến 1 lao tới, kiếm đen phản đòn, ăn thêm một Tốt đỏ giữa trận tiền!
+78|A|Máy đánh giá đây là nước hay, trùng nước máy chọn và hơn hẳn phương án kế tiếp.
+78|A|Đỏ còn 1 xe, 1 pháo, 1 tốt, 2 sĩ, 1 tượng, Đen còn 1 xe, 2 tốt, 1 sĩ.
+78|B|Đen gỡ được Tốt, nhưng theo máy, thế cờ vẫn nghiêng hẳn về Đỏ.
+79|A|Hồ Vinh Hoa rút Pháo 3 thoái 3, trùng nước máy chọn, khẩu Pháo đỏ lui về vị trí an toàn.
+79|A|Ván cờ bước vào tàn cuộc, nhịp kể chậm lại, mỗi nước đều cần chính xác từng ô.
+80|A|Đen đáp Xe 6 tiến 2, trùng nước máy chọn, Xe đen đi sâu thêm vào sân Đỏ.
+80|B|Chiếc Xe đen đơn độc mà vẫn sắc, như lữ khách cầm kiếm lùng sục hậu phương.
+81|A|Đỏ đi Xe 4 bình 6, máy thích Xe 4 bình 9 hơn, nhưng chênh lệch không đáng kể.
+82|B|Dương Quan Lân đưa Xe 6 bình 9, Xe đen quét ngang ăn nốt con Tốt đỏ cuối cùng.
+82|A|Máy thích Xe 6 bình 7 hơn, giờ Đỏ còn 1 xe, 1 pháo, 2 sĩ, 1 tượng, không còn Tốt.
+82|A|Đen còn 1 xe, 2 tốt, 1 sĩ, theo máy thế cờ vẫn nghiêng hẳn về Đỏ.
+83|B|Hồ Vinh Hoa đáp Xe 6 tiến 1 chiếu tướng, Tướng đen chỉ còn 1 nước đáp.
+83|A|Máy thích Tượng 5 thoái 3 hơn, nhưng nước chiếu này vẫn giữ ưu thế lớn cho Đỏ.
+84|A|Đen đưa Tướng 5 tiến 1, trùng nước máy chọn, Tướng đen lại rời hàng đáy.
+85|A|Đỏ lùi Xe 6 thoái 3, máy thích Xe 6 thoái 1 hơn, ưu thế Đỏ co lại đôi chút.
+85|B|Xe đỏ lui sâu, nhường cho Tướng đen một chút khoảng trống để xoay xở.
+86|B|Dương Quan Lân đáp Tướng 5 thoái 1, và máy đánh giá đây là nước kém chính xác.
+86|A|Máy thích Xe 9 bình 5 hơn, điểm máy đổi chiều mạnh, ưu thế Đỏ lại phình ra.
+86|A|Nếu thay bằng Xe 9 bình 5, máy cho thấy Đỏ đáp Tượng 5 thoái 3, và Đen bớt căng hơn.
+87|A|Hồ Vinh Hoa lùi Tượng 5 thoái 3, máy thích Xe 6 bình 5 hơn, thế cờ vẫn nghiêng hẳn về Đỏ.
+87|A|Con Tượng về đáy, hàng phòng thủ Đỏ lại kín kẽ như tường thành.
+88|A|Đen đẩy Tốt 1 tiến 1, trùng nước máy chọn, con Tốt biên lần đầu nhích lên.
+88|B|Con Tốt biên lặng lẽ qua lượt, như một quân nhỏ còn đang tìm đường xa.
+89|B|Đỏ tung Xe 6 bình 5 chiếu tướng, Xe đỏ chiếm lấy trục giữa, Tướng đen còn 2 nước đáp.
+89|B|Kênh gọi thế này là Hoành Xa Ép Chính Môn, lưỡi kiếm bình ngang chặn ngay cửa chính.
+89|A|Nước này trùng nước máy chọn, ưu thế Đỏ theo máy tiếp tục tăng.
+90|A|Dương Quan Lân lùi Sĩ 6 thoái 5, trùng nước máy chọn, con Sĩ đen về giữa chắn đường chiếu.
+90|B|Tấm khiên mỏng manh đứng chắn giữa cung, ngay trước mũi kiếm đỏ.
+91|A|Hồ Vinh Hoa đưa Pháo 3 bình 5, trùng nước máy chọn, khẩu Pháo đỏ trở về trục giữa.
+91|B|Xe và Pháo đỏ cùng nhắm vào trục giữa, như kiếm và ám khí cùng chỉ một hướng.
+92|B|Đen đáp Xe 9 bình 4 chiếu tướng, Xe đen phản kích, Tướng đỏ còn 3 nước đáp.
+92|A|Máy thích Xe 9 bình 1 hơn, sau nước chiếu này ưu thế Đỏ theo máy nhích thêm.
+93|A|Hồ Vinh Hoa đáp Tướng 6 bình 5, trùng nước máy chọn, Tướng đỏ trở về chính giữa.
+93|B|Tướng đỏ về trục giữa, hóa giải nước chiếu mà vẫn giữ nguyên thế ép.
+94|B|Dương Quan Lân đưa Tướng 5 bình 4, và máy đánh giá đây là nước kém chính xác.
+94|A|Máy thích Xe 4 thoái 5 hơn, điểm máy đổi chiều mạnh, cán cân càng nghiêng hẳn về Đỏ.
+94|B|Tướng đen dạt sang lộ bên, nhưng nước này để lộ con Sĩ giữa cung.
+95|B|Hồ Vinh Hoa đáp Xe 5 tiến 2, Xe đỏ xuyên thẳng vào giữa cung, ăn gọn con Sĩ đen.
+95|B|Kênh gọi thế này là Xé Bức Rèm Son, Xe lấy Sĩ giữa cung mà không bị bắt lại ngay.
+95|A|Nước này trùng nước máy chọn, điểm máy đổi chiều mạnh, thế cờ nghiêng hẳn về Đỏ.
+95|A|Đây là lần ăn quân cuối cùng trong 22 lần ăn quân của cả ván cờ.
+95|A|Kiểm quân, Đỏ còn 1 xe, 1 pháo, 2 sĩ, 1 tượng, còn Đen chỉ còn 1 xe, 2 tốt.
+96|A|Đen đẩy Xe 4 tiến 2, máy thích Xe 4 thoái 5 hơn, ưu thế Đỏ theo máy tiếp tục tăng.
+96|B|Chiếc Xe đen đơn độc vẫn tìm đường xông tới, nhưng Tướng đen đã không còn quân che chở.
+97|A|Hồ Vinh Hoa đi Xe 5 thoái 4, máy thích Pháo 5 bình 7 hơn, nhưng thế cờ đã nghiêng hẳn về Đỏ.
+97|A|Sau nước này, điểm máy đổi chiều mạnh, ưu thế Đỏ theo máy lên mức rất lớn.
+97|A|Kỳ phổ dừng ở đây, lượt 97, hiệp 49, và kết quả ghi nhận theo kỳ phổ là Đỏ thắng.
+97|A|Cách ván cờ khép lại chưa đủ 2 nguồn xác nhận, nên tôi xin dừng đúng tại điểm này.
+97|A|Ở giải năm 1964 tại Hàng Châu, Hồ Vinh Hoa là người giành chức vô địch.
+97|A|Theo tài liệu lịch sử cờ vùng Trường Giang, ván này được bình chọn hay nhất giải năm 1964.
+97|A|Xin nhắc lại, các nhãn sai lầm hay nước hay là cái nhìn của máy ngày nay, không phải phán xét kỳ thủ.
+97|A|Theo quý vị, nước đi nào đáng nhớ nhất trong ván cờ này?
+97|A|Hãy để lại bình luận bên dưới để chúng ta cùng bàn luận thêm nhé.
+97|A|Cảm ơn quý vị đã theo dõi Tam Hùng Kỳ Đài trên kênh Kỳ Đài Phong Vân.
+97|A|Hẹn gặp lại quý vị ở tập sau, tôi xin chào và hẹn ngày tái ngộ.

@@ -1,0 +1,126 @@
+{
+ "id": "TH20",
+ "red": {
+  "name": "Hồ Vinh Hoa",
+  "zh": "胡荣华",
+  "team": "Thượng Hải"
+ },
+ "black": {
+  "name": "Dương Quan Lân",
+  "zh": "杨官璘",
+  "team": "Quảng Đông"
+ },
+ "event": "Cúp Ngũ Dương lần thứ tư, năm 1984",
+ "event_zh": "第04届五羊杯",
+ "year": 1984,
+ "date": null,
+ "place": "Quảng Châu",
+ "round": null,
+ "result": "1/2-1/2",
+ "moves": [
+  "c3c4",
+  "b7c7",
+  "h2e2",
+  "c9e7",
+  "e2e6",
+  "d9e8",
+  "c0e2",
+  "h9g7",
+  "e6e5",
+  "i9h9",
+  "h0g2",
+  "b9d8",
+  "i0i1",
+  "a9b9",
+  "b0d1",
+  "g7e6",
+  "a0b0",
+  "c6c5",
+  "b2a2",
+  "b9b0",
+  "d1b0",
+  "h7h1",
+  "g3g4",
+  "c5c4",
+  "g2f4",
+  "c4d4",
+  "a2d2",
+  "c7c1",
+  "i1i2",
+  "h9h5",
+  "i2h2",
+  "h5h2",
+  "d2h2",
+  "g6g5",
+  "b0c2",
+  "d4c4",
+  "e2c4",
+  "g5g4",
+  "f4e6",
+  "d8e6",
+  "c2d4",
+  "e6g5",
+  "d4f5",
+  "g5f7",
+  "e5e6",
+  "g4f4",
+  "d0e1",
+  "f7g5",
+  "e6e5",
+  "g5f3",
+  "h2h6",
+  "h1h3",
+  "h6e6",
+  "c1d1",
+  "e5d5",
+  "h3e3",
+  "e0d0",
+  "f4e4",
+  "e6f6",
+  "d1d3",
+  "f5h6",
+  "e4d4",
+  "d5d3",
+  "d4d3",
+  "h6f5",
+  "f3e5",
+  "f5e3"
+ ],
+ "sources": [
+  {
+   "site": "wxf.ca",
+   "url": "https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb",
+   "note": "Kho 43.878 ván cao thủ lấy từ wxf.ca, bản sao trong wukong-xiangqi (MIT), tệp games_html/865.html: 5 Ram Cup Xiangqi Championship 1984, China-Shanghai HU RongHua (D) China-Guangdong YANG GuanLin, 67 lượt.",
+   "moves": "c3c4b7c7h2e2c9e7e2e6d9e8c0e2h9g7e6e5i9h9h0g2b9d8i0i1a9b9b0d1g7e6a0b0c6c5b2a2b9b0d1b0h7h1g3g4c5c4g2f4c4d4a2d2c7c1i1i2h9h5i2h2h5h2d2h2g6g5b0c2d4c4e2c4g5g4f4e6d8e6c2d4e6g5d4f5g5f7e5e6g4f4d0e1f7g5e6e5g5f3h2h6h1h3h6e6c1d1e5d5h3e3e0d0f4e4e6f6d1d3f5h6e4d4d5d3d4d3h6f5f3e5f5e3",
+   "ends_at": 67,
+   "result": "1/2-1/2"
+  },
+  {
+   "site": "xqipu.com",
+   "url": "https://www.xqipu.com/qipu/23567739-b08c-4d76-b055-89a55723ba0f",
+   "note": "Trang xqipu.com '胡荣华 先和 杨官璘 -第04届五羊杯': Cúp Ngũ Dương lần thứ tư, ngày 1984-01-04, 67 bước, kết quả Đỏ hòa. Đọc qua chỉ mục tìm kiếm (bộ nhớ đệm), không truy cập trực tiếp; không chép chú thích.",
+   "moves": "c3c4b7c7h2e2c9e7e2e6d9e8c0e2h9g7e6e5i9h9h0g2b9d8i0i1a9b9b0d1g7e6a0b0c6c5b2a2b9b0d1b0h7h1g3g4c5c4g2f4c4d4a2d2c7c1i1i2h9h5i2h2h5h2d2h2g6g5b0c2d4c4e2c4g5g4f4e6d8e6c2d4e6g5d4f5g5f7e5e6g4f4d0e1f7g5e6e5g5f3h2h6h1h3h6e6c1d1e5d5h3e3e0d0f4e4e6f6d1d3f5h6e4d4d5d3d4d3h6f5f3e5f5e3",
+   "ends_at": 67,
+   "result": "1/2-1/2"
+  }
+ ],
+ "context": [
+  {
+   "text": "Tháng 11 năm 1983 ở Côn Minh, Hồ Vinh Hoa giành lại chức vô địch cá nhân toàn quốc.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Cúp Ngũ Dương lần thứ tư tổ chức tháng 1 năm 1984, có Hồ Vinh Hoa, Dương Quan Lân, Liễu Đại Hoa và Lý Lai Quần; Lý Lai Quần vô địch.",
+   "url": "https://www.ourgame.com/news/db/46/45929.html"
+  },
+  {
+   "text": "Từ Cúp Ngũ Dương lần thứ năm năm 1985, danh sách dự giải là Hồ Vinh Hoa, Liễu Đại Hoa, Lý Lai Quần và Lữ Khâm, không còn Dương Quan Lân.",
+   "url": "https://www.ourgame.com/news/db/46/45929.html"
+  }
+ ],
+ "notes": [
+  "Nguồn thứ hai: wxf 865: 67 lượt | nguồn đọc được 67 lượt | trùng 67 | lệch đầu tiên None | dừng đọc None. xqipu.com là cơ sở dữ liệu kỳ phổ riêng (có ngày, tên khai cuộc không có trong wxf), không ghi lấy từ wxf.ca.",
+  "Ngày, vòng đấu chỉ có ở một nguồn nên không nêu trong lời bình.",
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn. Chủ kênh cần duyệt mục nguồn trong LICENSE_REGISTER.md trước phát hành."
+ ]
+}

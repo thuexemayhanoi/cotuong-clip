@@ -1,12 +1,12 @@
 0|A|Pháo đầu gặp Bình Phong Mã, lộ Xe vừa mở, vậy ai nên là người chủ động đổi Xe trước?
-0|A|Kỳ Đài Phong Vân xin kính chào chư vị, Hải Đăng xin dẫn chư vị vào một ván AI đấu AI.
+0|A|Kỳ Đài Phong Vân xin kính chào chư vị, mời chư vị bước vào một ván AI đấu AI.
 0|A|Xích Long cầm quân Đỏ, Huyền Cơ cầm quân Đen, cả đôi thực chất là cùng một máy Fairy-Stockfish NNUE.
 0|A|Mỗi nước đi, máy được tính trong ngân sách 1200000 nút, không có bàn tay con người can thiệp.
 0|A|Thế xuất phát được dựng sẵn qua 3 hiệp, để vào đúng khai cuộc Pháo đầu gặp Bình Phong Mã.
 0|A|Đỏ mở màn bằng Pháo 2 bình 5, khẩu pháo đầu nhắm thẳng vào trung lộ.
 0|A|Đen đáp bằng thế Bình Phong Mã, lên đôi Mã với Mã 8 tiến 7 và Mã 2 tiến 3.
 0|A|Rồi Xe 1 bình 2 và Xe 9 bình 8 lần lượt ra trận, các lộ Xe đã bắt đầu nhìn nhau.
-0|A|Ván này có 16 lần ăn quân, chư vị hãy cùng Hải Đăng đếm từng lần ăn quân.
+0|A|Ván này có 16 lần ăn quân, chư vị hãy cùng đếm từng lần ăn quân.
 0|A|Từ đây máy tự chọn mọi nước, ta hãy xem lộ mở rốt cuộc thuộc về ai.
 1|A|Hiệp 4, Xích Long khởi động bằng Tốt 7 tiến 1, máy chấm nhích nhẹ về Đỏ.
 1|A|Một nước tốt điềm đạm, như kiếm khách thử bước chân trước khi xuất chiêu.
@@ -136,7 +136,7 @@
 56|C|Bão tan mây tạnh, trên bàn chỉ còn mỗi bên 1 xe, 2 tốt, 2 sĩ, 2 tượng.
 56|A|Tàn cuộc Xe tốt đối Xe tốt, quân số đôi bên ngang nhau tuyệt đối.
 56|A|Từ đây không còn ăn quân, luật đếm 100 lượt bắt đầu chạy.
-56|A|Phần sau của ván, Hải Đăng sẽ kể chậm rãi vì sao thế cờ khóa lại.
+56|A|Phần sau của ván, ta sẽ kể chậm rãi vì sao thế cờ khóa lại.
 57|A|Hiệp 32, Xích Long mở đầu tàn cuộc bằng Tượng 3 tiến 5, máy chấm nhích nhẹ về Đỏ.
 57|A|Không còn mã, không còn pháo, cuộc đấu thu gọn về một chiếc Xe và vài quân giữ nhà.
 58|B|Huyền Cơ đáp Xe 9 bình 6, chiếc Xe Đen rời biên quay về lộ cũ, máy chấm trở về cân bằng.
@@ -248,5 +248,5 @@
 156|A|Ván cờ kết thúc ở hiệp 81, hòa theo luật đếm tự nhiên, sau 156 lượt máy tự đi.
 156|A|Trở lại câu hỏi của tiêu đề, Huyền Cơ chủ động đổi Xe là đúng, và từ đó thế cờ giữ gần cân bằng.
 156|A|Kỳ Đài Phong Vân xin cảm ơn chư vị đã kiên nhẫn theo dõi tới nước cuối cùng.
-156|A|Hải Đăng xin hẹn chư vị ở tập tiếp theo, cùng mổ xẻ thêm một thế khai cuộc cờ tướng khác.
+156|A|Xin hẹn chư vị ở tập tiếp theo, cùng mổ xẻ thêm một thế khai cuộc cờ tướng khác.
 156|A|Kỳ Đài Phong Vân xin chào và hẹn gặp lại chư vị!

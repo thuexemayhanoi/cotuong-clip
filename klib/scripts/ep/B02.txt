@@ -1,5 +1,5 @@
 0|A|Đang bị chiếu, Đỏ có nước nào vừa đỡ được, vừa chiếu ngược lại Tướng Đen không?
-0|A|Chào chư vị, Hải Đăng đây, chào mừng trở lại Kỳ Đài Phong Vân với một tập cờ thế.
+0|A|Chào chư vị, chào mừng trở lại Kỳ Đài Phong Vân với một tập cờ thế.
 0|A|Hôm nay là trận AI đấu AI, Xích Long cầm quân Đỏ, Huyền Cơ cầm quân Đen.
 0|A|Cả hai thực chất là cùng một máy Fairy-Stockfish NNUE, tên gọi chỉ là vai diễn trên kỳ đài.
 0|A|Mỗi nước đi, máy được tính 1200000 nút, và tự chọn mọi nước sau thế xuất phát.
@@ -250,4 +250,4 @@
 107|A|Nhớ lại câu đố đầu tập, có nước vừa đỡ vừa chiếu lại, nhưng nó kém xa nước ăn quân chiếu.
 107|A|Bài học là khi bị chiếu, trước hết hãy xem có ăn được quân đang chiếu không.
 107|A|Chư vị đã chọn phương án nào, hãy để lại bình luận để cùng so với đáp án của máy.
-107|A|Hải Đăng xin chào tạm biệt, hẹn gặp lại chư vị ở thế cờ tiếp theo trên Kỳ Đài Phong Vân.
+107|A|Xin chào tạm biệt, hẹn gặp lại chư vị ở thế cờ tiếp theo trên Kỳ Đài Phong Vân.

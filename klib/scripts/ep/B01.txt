@@ -1,5 +1,5 @@
 0|A|Xe đỏ đứng ngay trong tầm Mã đen, ăn được ngay lập tức, vậy Đen có dám ăn hay không?
-0|A|Chào mừng chư vị đến với Kỳ Đài Phong Vân, tôi là Hải Đăng, hôm nay chúng ta cùng nhau giải một thế cờ.
+0|A|Chào mừng chư vị đến với Kỳ Đài Phong Vân, hôm nay chúng ta cùng nhau giải một thế cờ.
 0|A|Đây là một trận AI đấu AI, Xích Long cầm quân Đỏ, còn Huyền Cơ cầm quân Đen.
 0|A|Cả Xích Long lẫn Huyền Cơ đều là Fairy-Stockfish NNUE, mỗi nước được suy tính 1300000 nút.
 0|A|Sau thế xuất phát, máy tự chọn mọi nước đi, không có bàn tay người nào can thiệp vào ván cờ.
@@ -218,5 +218,5 @@
 152|A|Đã tròn 100 lượt không ăn quân kể từ lần ăn quân cuối ở lượt 52, nên ván được xử hòa theo luật đếm tự nhiên.
 152|A|Xin nhắc lại bài học của câu đố hôm nay, quân cho không mà đối phương đặt sẵn Pháo phía sau, hãy đếm ngòi trước khi ăn.
 152|B|Ăn chiếc Xe ấy là chiếu bí ngay, còn né đường Pháo thì Đen đứng vững suốt cả ván!
-152|A|Chư vị đã chọn đáp án nào, hãy để lại trong phần bình luận cho Hải Đăng cùng mọi người được biết.
+152|A|Chư vị đã chọn đáp án nào, hãy để lại trong phần bình luận cho mọi người cùng biết.
 152|A|Cảm ơn chư vị đã đồng hành cùng Kỳ Đài Phong Vân, hẹn gặp lại ở thế cờ tiếp theo.

@@ -1,19 +1,19 @@
 0|A|Một kỳ thủ 15 tuổi cầm quân Đen, đối diện nhà vô địch nhiều kỳ, sẽ thắng bằng những nước nào?
 0|A|Và máy tính hiện đại, nhìn lại từ hôm nay, sẽ chấm từng nước của ván cờ ấy ra sao?
-0|A|Xin chào quý vị, Hải Đăng trở lại cùng loạt Tam Hùng Kỳ Đài trên kênh Kỳ Đài Phong Vân.
+0|A|Xin chào quý vị, chào mừng quý vị trở lại với loạt Tam Hùng Kỳ Đài trên kênh Kỳ Đài Phong Vân.
 0|A|Loạt tập này tái hiện những ván đấu có thật giữa các danh thủ, theo kỳ phổ đã được đối chiếu cẩn thận.
 0|A|Ván hôm nay là một ván cờ có thật, ghi lại từ kỳ phổ lịch sử, giữa 2 kỳ thủ bằng xương bằng thịt.
 0|A|Cầm quân Đỏ là Dương Quan Lân của đội Quảng Đông.
 0|A|Cầm quân Đen là Hồ Vinh Hoa của đội Thượng Hải.
 0|A|Đây là ván đấu ở vòng 3 Giải cá nhân toàn quốc Trung Quốc năm 1960, tổ chức tại Bắc Kinh.
 0|A|Kỳ phổ có 152 lượt và dừng ở hiệp 76, kết quả được ghi nhận là Đen thắng.
-0|A|Cách ván cờ kết thúc chưa có đủ 2 nguồn xác nhận, nên Hải Đăng chỉ kể đến đúng điểm dừng của kỳ phổ.
+0|A|Cách ván cờ kết thúc chưa có đủ 2 nguồn xác nhận, nên tập này chỉ kể đến đúng điểm dừng của kỳ phổ.
 0|A|Kỳ phổ được đối chiếu từ 3 nguồn độc lập, và mỗi nước đi có ít nhất 2 nguồn trùng khớp.
 0|A|Điểm dừng của ván có 2 nguồn xác nhận, còn kết quả có đủ 3 nguồn ghi nhận.
 0|A|Phần chấm điểm do máy Fairy-Stockfish NNUE thực hiện sau ván, mỗi thế cờ được tính 1000000 nút.
 0|A|Xin nhấn mạnh, máy chỉ chấm sau ván, không chọn nước, mọi nước trên bàn đều là nước đã đi trong ván thật.
 0|A|Mọi nhận xét của máy là cái nhìn của máy tính ngày nay, không phải lời phán xét dành cho kỳ thủ.
-0|A|Hải Đăng sẽ đọc điểm máy bằng lời, như nhích về Đỏ hay nghiêng về Đen, để quý vị dễ theo dõi.
+0|A|Điểm máy sẽ được đọc bằng lời, như nhích về Đỏ hay nghiêng về Đen, để quý vị dễ theo dõi.
 0|A|Những nhánh biến lát nữa là biến máy thử, hoàn toàn không có trong ván thật.
 0|A|Về bối cảnh đã kiểm, giải năm 1960 là giải cá nhân toàn quốc lần thứ 5.
 0|A|Xếp hạng chung cuộc, Hồ Vinh Hoa đứng đầu, Hà Thuận An xếp thứ 2, còn Dương Quan Lân xếp thứ 3.
@@ -22,7 +22,7 @@
 0|A|Hồ Vinh Hoa 15 tuổi khi lần đầu dự giải toàn quốc năm 1960, và vô địch ngay trong lần ấy.
 0|A|Từ 1960 đến 1979, Hồ Vinh Hoa giành 10 chức vô địch cá nhân liên tiếp.
 0|A|Trong ván cờ này có tất cả 25 lần ăn quân, lần cuối cùng rơi vào lượt 145.
-0|A|Bàn cờ đã bày xong, mời quý vị cùng Hải Đăng bước vào nước đi đầu tiên.
+0|A|Bàn cờ đã bày xong, mời quý vị cùng bước vào nước đi đầu tiên.
 1|A|Hiệp 1, Dương Quan Lân mở màn bằng Pháo 2 bình 5, khẩu Pháo Đỏ vào thẳng trung lộ.
 1|A|Máy chấm thế cờ nhích nhẹ về Đỏ, dù máy thích Pháo 8 bình 5 hơn một chút.
 2|A|Hồ Vinh Hoa đáp Mã 8 tiến 7, con Mã Đen như khinh công đáp xuống che trung lộ, trùng nước máy chọn.
@@ -294,9 +294,9 @@
 151|A|Theo máy, Tướng 6 tiến 1 là nước máy thích hơn.
 152|B|Đen đáp Xe 1 bình 4, trùng nước máy chọn, và máy thấy chiếu bí có lợi cho Đen.
 152|A|Kỳ phổ dừng ở hiệp 76, sau 152 lượt, kết quả được ghi nhận là Đen thắng.
-152|A|Cách kết thúc chưa đủ 2 nguồn xác nhận, nên Hải Đăng chỉ kể đến đúng điểm dừng này.
+152|A|Cách kết thúc chưa đủ 2 nguồn xác nhận, nên tập này chỉ kể đến đúng điểm dừng này.
 152|A|Theo bối cảnh đã kiểm, năm 1960 Hồ Vinh Hoa vô địch giải cá nhân toàn quốc lần thứ 5.
 152|A|Từ 1960 đến 1979, Hồ Vinh Hoa giành 10 chức vô địch cá nhân liên tiếp.
 152|A|Xin nhắc lại, mọi nhãn sai lầm hay nước hay là cái nhìn của máy ngày nay, không phải phán xét kỳ thủ.
-152|A|Quý vị thấy nước nào đáng nhớ nhất trong ván cờ có thật này, hãy để lại bình luận cho Hải Đăng.
+152|A|Quý vị thấy nước nào đáng nhớ nhất trong ván cờ có thật này, hãy để lại bình luận bên dưới.
 152|A|Cảm ơn quý vị đã theo dõi Tam Hùng Kỳ Đài trên kênh Kỳ Đài Phong Vân, hẹn gặp lại ở tập sau.

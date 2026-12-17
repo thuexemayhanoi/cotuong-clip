@@ -1,5 +1,5 @@
 0|A|Mã Đỏ đã đứng sát cung Đen, chỉ cần một bước nhảy nữa thôi, vậy Huyền Cơ sẽ đỡ thế nào đây?
-0|A|Kỳ Đài Phong Vân xin chào chư vị, tôi là Hải Đăng, hôm nay ta xem một ván AI đấu AI.
+0|A|Kỳ Đài Phong Vân xin chào chư vị, hôm nay ta xem một ván AI đấu AI.
 0|A|Xích Long cầm quân Đỏ, Huyền Cơ cầm quân Đen, cả hai thực ra cùng là máy Fairy-Stockfish NNUE, chỉ khác tên vai.
 0|A|Mỗi nước đi, mỗi bên được tính 1200000 nút, và sau thế xuất phát thì máy tự chọn mọi nước.
 0|A|Đề tài của tập là khai cuộc Pháo đầu Mã đội, có bài hướng dẫn còn gọi là giáp mã pháo.
@@ -205,4 +205,4 @@
 234|A|Bài học khai cuộc của tập: Mã vào cung sớm thì phải có quân đỡ phía sau.
 234|A|Trước khi cho Mã nhảy, hãy đếm số quân bảo vệ ô Mã sẽ nhảy vào, đừng chỉ nhìn ô chân Mã.
 234|A|Chư vị đã chọn cách đỡ nào cho Huyền Cơ, đổi Pháo, đẩy Tốt hay lên Tượng, xin để lại bình luận nhé.
-234|A|Cảm ơn chư vị đã theo dõi Kỳ Đài Phong Vân, tôi là Hải Đăng, hẹn gặp lại ở tập khai cuộc tiếp theo.
+234|A|Cảm ơn chư vị đã theo dõi Kỳ Đài Phong Vân, hẹn gặp lại ở tập khai cuộc tiếp theo.

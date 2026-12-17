@@ -10,17 +10,17 @@ INK = {"A": ("#123b38", "#b9ffdf"), "B": ("#662018", "#ffca8a"), "C": ("#362750"
 
 def header(plan, draw, c=None):
     k = plan["style"]
-    # Tập phối: biển màu theo mã của câu đang đọc, tên và giọng MC chung cho cả tập.
+    # Tập phối: biển màu theo mã của câu đang đọc; giọng MC chung cho cả tập, không in tên lên hình.
     tone = (c or {}).get("tone", "A") if k == "M" else k
     dark, light = INK[tone]
-    title, voice = (MIX if k == "M" else STYLES[k])[:2]
+    title = (MIX if k == "M" else STYLES[k])[0]
     draw.rounded_rectangle((22, 20, 94, 73), 8, fill=dark, outline=light, width=2)
     label(draw, 58, 45, tone, 33, light, 1)
     label(draw, 307, 45, title, 32, cream, 1)
     h = plan.get("history")
     label(draw, 1652, 28, plan["brand"].upper() if h else "KỲ ĐÀI PHONG VÂN", 30, gold, 1)
     kind = f"KỲ PHỔ THẬT {h['year']}" if h else "AI  ĐẤU  AI"
-    label(draw, 1652, 68, kind + "    •    " + voice.upper(), 23, light)
+    label(draw, 1652, 68, kind, 23, light)  # không in tên MC lên hình
 
 
 def flourish(im, plan, c, h):

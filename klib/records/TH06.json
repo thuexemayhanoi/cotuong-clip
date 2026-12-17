@@ -1,0 +1,138 @@
+{
+ "id": "TH06",
+ "red": {
+  "name": "Hồ Vinh Hoa",
+  "zh": "胡荣华",
+  "team": "Thượng Hải"
+ },
+ "black": {
+  "name": "Vương Gia Lương",
+  "zh": "王嘉良",
+  "team": "Hắc Long Giang"
+ },
+ "event": "Giải cá nhân toàn quốc Trung Quốc năm 1960",
+ "event_zh": "1960年全国象棋个人赛",
+ "year": 1960,
+ "date": null,
+ "place": "Bắc Kinh",
+ "round": null,
+ "result": "0-1",
+ "moves": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "i9h9",
+  "i0h0",
+  "g6g5",
+  "h0h6",
+  "b9c7",
+  "c3c4",
+  "g7f5",
+  "b0c2",
+  "c9e7",
+  "b2b3",
+  "g5g4",
+  "h6f6",
+  "f5g3",
+  "e2d2",
+  "h7h2",
+  "c0e2",
+  "b7b5",
+  "c2d4",
+  "d9e8",
+  "b3c3",
+  "b5g5",
+  "a0b0",
+  "g3e2",
+  "g0e2",
+  "h2i2",
+  "f0e1",
+  "i2i0",
+  "e0f0",
+  "h9h0",
+  "f0f1",
+  "h0h1",
+  "f1f0",
+  "a9d9",
+  "d4f3",
+  "g5g2",
+  "d2g2",
+  "g4g3",
+  "c3c2",
+  "h1h0",
+  "f0f1",
+  "h0h5",
+  "b0b7",
+  "h5h1",
+  "f1f0",
+  "h1h0",
+  "f0f1",
+  "i0d0",
+  "f3g5",
+  "d0f0",
+  "f6g6",
+  "g3g2",
+  "c2g2",
+  "h0h1",
+  "f1f0",
+  "h1e1",
+  "g2g0",
+  "d9d1",
+  "g6f6",
+  "e1g1",
+  "f0e0",
+  "d1e1",
+  "e0d0",
+  "g1g5"
+ ],
+ "sources": [
+  {
+   "site": "wxf.ca",
+   "url": "https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb",
+   "note": "Kho 43.878 ván cao thủ lấy từ wxf.ca, bản sao trong wukong-xiangqi (MIT), tệp games_html/6228.html: Chinese National Champion 1960, China-Shanghai HU RongHua (L) China-HeilongJiang WANG JiaLiang, 66 lượt.",
+   "moves": "h2e2h9g7h0g2i9h9i0h0g6g5h0h6b9c7c3c4g7f5b0c2c9e7b2b3g5g4h6f6f5g3e2d2h7h2c0e2b7b5c2d4d9e8b3c3b5g5a0b0g3e2g0e2h2i2f0e1i2i0e0f0h9h0f0f1h0h1f1f0a9d9d4f3g5g2d2g2g4g3c3c2h1h0f0f1h0h5b0b7h5h1f1f0h1h0f0f1i0d0f3g5d0f0f6g6g3g2c2g2h0h1f1f0h1e1g2g0d9d1g6f6e1g1f0e0d1e1e0d0g1g5",
+   "ends_at": 66,
+   "result": "0-1"
+  },
+  {
+   "site": "xqipu.com",
+   "url": "https://www.xqipu.com/qipu/75eba47a-73e6-4186-8840-532cecfd97ea",
+   "note": "Trang xqipu '上海 胡荣华 负 黑龙江 王嘉良-1960年全国象棋个人赛 | 象棋谱': 比赛名称 1960年全国象棋个人赛, 地点 北京, 轮次 để trống, 日期 1960-10-29, 步数 70, 棋局结果 红先负, 红方单位 上海, 黑方单位 黑龙江, 开局 中炮过河车互进七兵对屏风马左马盘河 (红七路马高左炮对黑飞右象). Đọc qua chỉ mục tìm kiếm (bộ nhớ đệm), không truy cập trực tiếp; không chép chú thích.",
+   "moves": "h2e2h9g7h0g2i9h9i0h0b9c7c3c4g6g5h0h6g7f5b0c2c9e7b2b3g5g4h6f6f5g3e2d2h7h2c0e2b7b5c2d4b5g5a0b0d9e8b3c3g3e2g0e2h2i2f0e1i2i0e0f0h9h0f0f1h0h1f1f0a9d9d4f3g5g2d2g2g4g3c3c2h1h0f0f1h0h5b0b7h5h1f1f0h1h0f0f1i0d0f3g5d0f0f6g6g3g2c2g2h0h1f1f0h1e1g2g0d9d1g6f6e1g1f0e0d1e1e0d0g1g5b7b1g5d5b1d1d5d1",
+   "ends_at": 70,
+   "result": "0-1"
+  },
+  {
+   "site": "xiangqiqipu.com",
+   "url": "https://www.xiangqiqipu.com/Category/View-12581.html",
+   "note": "Trang xiangqiqipu.com 'Category/View-12581' (bộ 胡荣华妙局精萃, 第4局：中炮过河车对左马盘河 胡荣华先负王嘉良), dữ liệu DhtmlXQ tải trực tiếp (robots.txt cho phép, crawl-delay 120 giây), 66 lượt, Đen thắng. Không chép chú thích.",
+   "moves": "h2e2h9g7h0g2i9h9i0h0b9c7c3c4g6g5h0h6g7f5b0c2c9e7b2b3g5g4h6f6f5g3e2d2h7h2c0e2b7b5c2d4b5g5a0b0d9e8b3c3g3e2g0e2h2i2f0e1i2i0e0f0h9h0f0f1h0h1f1f0a9d9d4f3g5g2d2g2g4g3c3c2h1h0f0f1h0h5b0b7h5h1f1f0h1h0f0f1i0d0f3g5d0f0f6g6g3g2c2g2h0h1f1f0h1e1g2g0d9d1g6f6e1g1f0e0d1e1e0d0g1g5",
+   "ends_at": 66,
+   "result": "0-1"
+  },
+  {
+   "site": "xiangqiqipu.com/9269",
+   "url": "http://www.xiangqiqipu.com/Category/View-9269.html",
+   "note": "Trang xiangqiqipu.com View-9269 (sách 王嘉良棋路 131局), DhtmlXQ đọc qua excerpt tìm kiếm: date 10/29/1960, 红 胡荣华, 黑 王嘉良, 黑胜, 66 lượt, trùng wxf 66/66. Khác sách với View-12581 (胡荣华妙局精萃) nên tính riêng.",
+   "moves": "h2e2h9g7h0g2i9h9i0h0g6g5h0h6b9c7c3c4g7f5b0c2c9e7b2b3g5g4h6f6f5g3e2d2h7h2c0e2b7b5c2d4d9e8b3c3b5g5a0b0g3e2g0e2h2i2f0e1i2i0e0f0h9h0f0f1h0h1f1f0a9d9d4f3g5g2d2g2g4g3c3c2h1h0f0f1h0h5b0b7h5h1f1f0h1h0f0f1i0d0f3g5d0f0f6g6g3g2c2g2h0h1f1f0h1e1g2g0d9d1g6f6e1g1f0e0d1e1e0d0g1g5",
+   "ends_at": 66,
+   "result": "0-1"
+  }
+ ],
+ "context": [
+  {
+   "text": "Giải năm 1960 tổ chức tại Bắc Kinh; nhất Hồ Vinh Hoa, nhì Hà Thuận An, ba Dương Quan Lân.",
+   "url": "http://m.gdchess.com/Show.asp?id=15539"
+  },
+  {
+   "text": "Ở vòng chung kết năm 1960, Hồ Vinh Hoa thắng 5, hòa 4, thua 1, ván thua duy nhất là trước Vương Gia Lương.",
+   "url": "https://baike.baidu.com/item/%E5%85%A8%E5%9B%BD%E8%B1%A1%E6%A3%8B%E4%B8%AA%E4%BA%BA%E9%94%A6%E6%A0%87%E8%B5%9B/12757924"
+  }
+ ],
+ "notes": [
+  "Nguồn thứ hai: wxf 6228: 66 lượt | nguồn đọc được 70 lượt | trùng 58 | lệch đầu tiên 6 | dừng đọc None. xqipu.com là nguồn thứ hai theo brief (không phải sachess/mistboard; trang không ghi lấy từ wxf.ca). Có hai bản xqipu cùng tiêu đề, tính là MỘT nguồn; chọn 75eba47a vì excerpt có 简介. Thứ tự nước khác wxf ở hai chỗ (hoán vị) và dài hơn 4 lượt nên không phải bản chép trực tiếp từ wxf.",
+  "Lưu ý đối chiếu: Hai chỗ hoán vị, không phải biến khác: lượt 6–9 wxf g6g5 h0h6 b9c7 c3c4, nguồn b9c7 c3c4 g6g5 h0h6 (cùng tập nước, cùng thế cờ sau lượt 9); lượt 22–25 wxf d9e8 b3c3 b5g5 a0b0, nguồn b5g5 a0b0 d9e8 b3c3 (cùng thế cờ sau lượt 25). Ngoài hai khối này, 58 lượt còn lại trùng đúng vị trí; toàn bộ 66 lượt wxf đều có trong nguồn. Nguồn dài thêm 4 lượt sau lượt 66 của wxf: b7b1 g5d5 b1d1 d5d1 (đoạn kết, Đen thắng). Ngày: xqipu ghi 1960-10-29, nhưng 《胡荣华口述历史》 (tidenews) nói ván 3 với 杨官璘 là 10-29 và ván với 王嘉良 là hôm sau (ván 4, khoảng 10-30); 季本涵 (PDF wxf-xiangqi.org) lại gọi là vòng 5. Vòng và ngày chưa xác định chắc. Bản sách 胡荣华妙局精萃 第4局 trên xiangqiqipu (View-12581) chưa lấy được excerpt có nước đi. | Bổ sung nguồn thứ ba xiangqiqipu.com View-12581 (sách 胡荣华妙局精萃): thứ tự nước ở lượt 6–9 và 22–25 trùng xqipu, 66 lượt, Đen thắng. Kỳ phổ chuẩn theo thứ tự của hai nguồn này; wxf.ca đổi thứ tự hai khối (cùng thế cờ), xqipu ghi thêm 4 lượt sau lượt 66. | Thêm View-9269 (sách 王嘉良棋路): trùng thứ tự của wxf 66/66. Như vậy có hai cặp nguồn cho hai thứ tự ở lượt 6–9 và 22–25 (wxf + 王嘉良棋路 / xqipu + 胡荣华妙局精萃), cùng thế cờ sau mỗi khối. Kỳ phổ chuẩn giữ thứ tự wxf; lời bình không khẳng định thứ tự ở hai khối này.",
+  "Ngày, vòng đấu chỉ có ở một nguồn nên không nêu trong lời bình.",
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn. Chủ kênh cần duyệt mục nguồn trong LICENSE_REGISTER.md trước phát hành."
+ ]
+}

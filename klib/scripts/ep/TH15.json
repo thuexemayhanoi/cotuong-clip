@@ -1,0 +1,179 @@
+{
+ "code": "TH15",
+ "source": "history/TH15",
+ "history": "TH15",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Năm vô địch 1975: quân Đỏ Hồ Vinh Hoa vượt loạt chiếu của Dương Quan Lân",
+ "opening": "",
+ "seconds": [
+  1020,
+  1500
+ ],
+ "want": 1200,
+ "chapters": {
+  "0": "Khai cuộc Pháo đầu",
+  "16": "Sĩ chậm nhịp",
+  "19": "Đổi xe trong cung",
+  "36": "Pháo đen ăn tốt",
+  "41": "Thế cờ đảo chiều",
+  "50": "Pháo chiếu hụt nhịp",
+  "55": "Đổi quân liên hoàn",
+  "58": "Xe đen chiếu liên tiếp",
+  "64": "Đỏ giành ưu thế",
+  "78": "Tướng đen dời cung",
+  "88": "Xe săn tốt tượng",
+  "104": "Xe đen phá sĩ",
+  "113": "Mã đỏ vào chiếu",
+  "120": "Xe đen lui hụt",
+  "130": "Tàn cuộc khép lưới"
+ },
+ "windows": [
+  [
+   19,
+   24
+  ],
+  [
+   36,
+   41
+  ],
+  [
+   52,
+   57
+  ],
+  [
+   58,
+   63
+  ],
+  [
+   91,
+   96
+  ],
+  [
+   116,
+   121
+  ]
+ ],
+ "branches": {
+  "16": {
+   "line": [
+    "b3f3",
+    "c2b4"
+   ],
+   "text": [
+    "Nếu thay Sĩ 4 tiến 5 bằng Pháo 2 bình 6, máy thử một biến khác.",
+    "Đỏ đáp Mã 7 tiến 8, thế cờ chỉ nhích nhẹ về Đỏ, dễ thở hơn cho Đen."
+   ],
+   "back": "Trở lại ván thật, Đen đã chọn Sĩ 4 tiến 5."
+  },
+  "19": {
+   "line": [
+    "h0h1",
+    "g5g4"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Xe 2 tiến 1, máy cho thấy một biến kém hẳn.",
+    "Đen đáp Tốt 7 tiến 1, cán cân nghiêng hẳn về Đen."
+   ],
+   "back": "Về ván thật, Xe 6 tiến 8 lao vào cung ăn xe."
+  },
+  "36": {
+   "line": [
+    "d4d3",
+    "e3g4"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Xe 4 tiến 1, máy thử một biến chặt chẽ hơn.",
+    "Đỏ đáp Mã 5 tiến 3, thế cờ chỉ còn nhích nhẹ về Đỏ."
+   ],
+   "back": "Trong ván thật, Pháo 2 bình 9 đã ăn tốt."
+  },
+  "39": {
+   "line": [
+    "g2i3",
+    "h5i5"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Mã 3 tiến 1, máy cho thấy một hướng khác.",
+    "Đen đáp Pháo 8 bình 9, Đỏ vẫn giữ ưu thế rõ rệt."
+   ],
+   "back": "Quay về ván thật, Đỏ đã chọn Xe 2 tiến 4."
+  },
+  "47": {
+   "line": [
+    "e4e2",
+    "d3d6"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Pháo 5 thoái 2, máy thử một biến phòng thủ.",
+    "Đen đáp Xe 4 thoái 3, thế cờ vẫn nghiêng về Đen nhưng nhẹ hơn."
+   ],
+   "back": "Ván thật đi tiếp với Mã 7 tiến 8."
+  },
+  "50": {
+   "line": [
+    "d3b3",
+    "d2e2"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Xe 4 bình 2, máy cho thấy biến giữ được thế.",
+    "Đỏ đáp Pháo 6 bình 5, cán cân vẫn nghiêng hẳn về Đen."
+   ],
+   "back": "Về ván thật, Pháo trước tiến 5 chiếu tướng."
+  },
+  "59": {
+   "line": [
+    "g7g0",
+    "h0g0"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Xe 3 thoái 7, máy thử ngay một biến nguy hiểm.",
+    "Đen đáp Xe 8 bình 7, thế cờ đổ hẳn về Đen."
+   ],
+   "back": "Trở lại ván thật, Sĩ 5 thoái 4 đã giải chiếu."
+  },
+  "79": {
+   "line": [
+    "e1d2",
+    "d1d2"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Sĩ 5 tiến 6, máy cho thấy một đường mạnh hơn.",
+    "Đen đáp Xe 4 thoái 1, Đỏ giữ ưu thế lớn hơn nhiều."
+   ],
+   "back": "Ván thật lại đi Xe 5 thoái 1."
+  },
+  "120": {
+   "line": [
+    "d0d1",
+    "e1e0"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Xe 4 thoái 1, máy thử một biến cầm cự.",
+    "Đỏ đáp Tướng 5 thoái 1, Đỏ vẫn hơn nhưng Đen đứng vững hơn."
+   ],
+   "back": "Về ván thật, Xe 4 thoái 8 đã lui sâu."
+  },
+  "121": {
+   "line": [
+    "e5b5",
+    "d8c8"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Xe 5 bình 8, máy thấy một đòn ép mạnh hơn.",
+    "Đen đáp Xe 4 bình 3, ưu thế Đỏ còn lớn hơn nữa."
+   ],
+   "back": "Trong ván thật, Đỏ chọn Tốt 7 tiến 1."
+  },
+  "124": {
+   "line": [
+    "h8h7",
+    "e5a5"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Pháo 8 tiến 1, máy thử một biến cầm cự.",
+    "Đỏ đáp Xe 5 bình 9, Đỏ vẫn áp đảo nhưng chưa dứt điểm."
+   ],
+   "back": "Trong ván thật, Xe 4 tiến 7 lao vào chiếu."
+  }
+ }
+}

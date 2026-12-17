@@ -1,0 +1,168 @@
+{
+ "code": "TH16",
+ "source": "history/TH16",
+ "history": "TH16",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Hồ Vinh Hoa giữ ngôi năm 1977: ván thắng Vương Gia Lương lật ngược ra sao?",
+ "opening": "",
+ "seconds": [
+  1020,
+  1500
+ ],
+ "want": 1200,
+ "chapters": {
+  "0": "Khai cuộc Thái Nguyên",
+  "14": "Pháo Đen dạt biên",
+  "23": "Pháo Đỏ lùi bước",
+  "26": "Xe Đen đúng nhịp",
+  "34": "Cán cân lật ngược",
+  "37": "Xe Đỏ thu pháo",
+  "39": "Hai bên trao đổi",
+  "50": "Kỵ binh qua sông",
+  "54": "Xe Đen lạc hướng",
+  "58": "Đổi xe trung lộ",
+  "68": "Mã đổi pháo",
+  "74": "Tàn cuộc tranh tốt",
+  "95": "Tượng tiến, xe xuống",
+  "100": "Cung Đen rạn vỡ",
+  "105": "Đòn chiếu kết thúc"
+ },
+ "windows": [
+  [
+   33,
+   38
+  ],
+  [
+   39,
+   44
+  ],
+  [
+   54,
+   59
+  ],
+  [
+   69,
+   74
+  ],
+  [
+   95,
+   100
+  ],
+  [
+   102,
+   107
+  ]
+ ],
+ "branches": {
+  "23": {
+   "line": [
+    "c3c4",
+    "e7d7"
+   ],
+   "text": [
+    "Nếu thay bằng Tốt 7 tiến 1, máy cho thấy Đỏ giữ được thế chủ động.",
+    "Đen đáp Pháo 5 bình 4, thế cờ vẫn nhích nhẹ về Đỏ thay vì nghiêng sang Đen."
+   ],
+   "back": "Trở lại ván thật, Pháo 8 thoái 2 đã được đi, và điểm máy đổi chiều."
+  },
+  "26": {
+   "line": [
+    "b9b4",
+    "d4b4"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Xe 2 tiến 5, máy cho thấy một đường kiếm trực diện hơn.",
+    "Đỏ đáp Xe 6 bình 8, thế cờ nghiêng hẳn về Đỏ, nên nước thật tốt hơn hẳn."
+   ],
+   "back": "Quay lại ván thật, Xe 2 bình 1 vẫn là nước máy chấm cao nhất."
+  },
+  "34": {
+   "line": [
+    "c7d5",
+    "b7b5"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 3 tiến 4, máy cho thấy Đen vẫn giữ được thế cờ.",
+    "Đỏ đáp Pháo 8 thoái 2, thế cờ gần cân bằng, còn hơi nhích về Đen."
+   ],
+   "back": "Nhưng trong ván thật, Xe 2 bình 3 đã được đi, và cán cân lật hẳn."
+  },
+  "35": {
+   "line": [
+    "c8c9",
+    "e7c9"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Xe 7 tiến 1, máy cho thấy cú đâm này hụt hơi.",
+    "Đen đáp Tượng 5 thoái 3, ưu thế Đỏ tan biến, thế cờ về gần cân bằng."
+   ],
+   "back": "Ván thật đi Xe 7 bình 9, nước máy chấm hay hơn hẳn."
+  },
+  "39": {
+   "line": [
+    "d2b2",
+    "b9b7"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo 6 bình 8, máy cho thấy Đỏ giữ nguyên ưu thế lớn.",
+    "Đen đáp Xe 2 tiến 2, thế cờ vẫn nghiêng hẳn về Đỏ."
+   ],
+   "back": "Trở lại ván thật, xe Đỏ đã chọn ăn tốt bằng Xe 9 thoái 2."
+  },
+  "40": {
+   "line": [
+    "b9b7",
+    "b0b7"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Xe 2 tiến 2, máy cho thấy Đen kéo lại được nhiều.",
+    "Đỏ đáp Xe 8 tiến 7, Đỏ chỉ còn nhỉnh hơn ở mức vừa phải."
+   ],
+   "back": "Còn trong ván thật, pháo Đen đã bắn qua ngòi mã ăn pháo Đỏ."
+  },
+  "54": {
+   "line": [
+    "g3i2",
+    "d2d1"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 7 tiến 9, máy cho thấy Đen hạn chế được thiệt hại.",
+    "Đỏ đáp Pháo 6 thoái 1, Đỏ vẫn hơn rõ nhưng không áp đảo như ván thật."
+   ],
+   "back": "Quay về ván thật, Xe 8 bình 6 đã được đi."
+  },
+  "59": {
+   "line": [
+    "b4b6",
+    "b9b6"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Xe 8 tiến 2, máy cho thấy một cái bẫy rất nguy hiểm.",
+    "Đen đáp Xe 2 tiến 3, và thế cờ lật hẳn sang phía Đen."
+   ],
+   "back": "Trong ván thật, Xe 8 tiến 5 ăn xe Đen, đúng nước máy chọn."
+  },
+  "96": {
+   "line": [
+    "d9c7",
+    "e6c6"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Mã 4 tiến 3, máy cho thấy thế thủ chặt hơn đôi chút.",
+    "Đỏ đáp Xe 5 bình 7, Đỏ vẫn hơn rất nhiều, chênh lệch chỉ nhỏ."
+   ],
+   "back": "Trở lại ván thật, xe Đen đã tiến xuống đáy ăn tượng."
+  },
+  "100": {
+   "line": [
+    "g3e3",
+    "e6e3"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 7 bình 5, máy cho thấy Đen chống đỡ bền hơn.",
+    "Đỏ đáp Xe 5 thoái 3, Đỏ vẫn áp đảo nhưng nhẹ tay hơn."
+   ],
+   "back": "Ván thật đi Sĩ 5 tiến 6, nước máy gắn nhãn sai lầm."
+  }
+ }
+}
