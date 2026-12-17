@@ -18,6 +18,18 @@ Chủ kênh duyệt ba điểm. Nội dung chọn dựa trên số liệu đã k
 | A05 | rapid/return | Cao | 15 nửa nước đầu trùng A01, rẽ ở lượt 16 (g9e7 so với i9i8). Đổi màu quân, cùng đồng hồ 10+5. Hòa sau 256 lượt. | Đã kiểm luật |
 | A07 | masters | Vừa | Huyền Cơ cầm Đen thắng 0–1 ở lượt 288. Chưa xác định lúc Đen chịu sức ép, nên chưa đủ căn cứ để gọi là "phản công". | Ý tưởng, ghi ứng viên |
 
+## Lô 1 • CP16 • 17/12/2026
+
+Năm tập P1 đã render và qua kiểm máy. Cột Sản xuất trong file xlsx chuyển sang `Đã render`, cột nguồn ghi mã ván. Cột QA vẫn `Chưa kiểm` vì chưa có người nghe từng câu và duyệt nội dung.
+
+| Tập | Ván | Dài | Videoqa | Master | Ghi chú cần duyệt |
+|---|---|---|---|---|---|
+| A01 | rapid/first (PV01M) | 17:32 | 276/276 nước | −14,2 LUFS / −1,0 dBFS | Dựng từ PGN niêm phong, thiếu nhật ký UCI gốc |
+| B01 | b01, thế tự dựng từ ván tập free2 | 18:22 | 152/152 | −14,4 / −1,1 | Đen ăn Xe thì bị chiếu bí ngay (kiểm 3 triệu nút) |
+| C01 | c01b | 18:47 | 156/156 | −14,4 / −1,1 | Ván mới, khai cuộc dựng sẵn 3 hiệp |
+| C02 | c02b, đội hình kênh dựng 13 lượt | 18:53 | 234/234 | −14,4 / −1,4 | Nguồn online không có thứ tự nước chuẩn của "Pháo đầu Mã đội": cần chủ kênh xác nhận |
+| B02 | b02, thế tự dựng từ ván tập free3 | 18:32 | 107/107 | −14,3 / −1,4 | Thế tự dựng, lời đã ghi rõ |
+
 ## Gói đăng A01
 
 - **Tiêu đề A:** Cờ tướng hay – Xe Huyền Cơ chiếu bốn lần, Xích Long thoát thế nào? (66 ký tự)

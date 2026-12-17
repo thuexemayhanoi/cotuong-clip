@@ -39,7 +39,7 @@
 2|B|Con Mã Đen vốn đứng đó để chặn chiếu, giờ lại hóa thành ngòi cho Pháo Đỏ!
 2|A|Kiểm quân lúc này, Đỏ vẫn còn 2 pháo, còn Huyền Cơ chỉ còn 1 pháo.
 3|C|Huyền Cơ đáp lời tức khắc, Pháo 8 bình 5 cũng mượn Mã làm ngòi, ăn lại Pháo Đỏ và chiếu trả!
-3|C|Chiếu đáp chiếu, Pháo đổi Pháo, trung lộ vừa nổ tung như sấm đã lại lặng đi trong chớp mắt.
+3|B|Chiếu đáp chiếu, Pháo đổi Pháo, trung lộ vừa nổ tung như sấm đã lại lặng đi trong chớp mắt.
 3|A|Giờ mỗi bên chỉ còn 1 pháo, quân số trên bàn trở lại ngang nhau.
 3|B|Nhưng xin chư vị nhìn kỹ, khẩu Pháo Đen vừa ăn lại đang đứng đúng ô Mã Đỏ muốn nhảy vào!
 4|C|Kỵ Binh Lạc Tuyến! Hiệp 9, Mã 4 tiến 5 xé gió lao vào cung, ăn nốt khẩu Pháo cuối cùng của Đen!
@@ -47,7 +47,7 @@
 4|A|Đen giờ không còn khẩu Pháo nào, trong khi Đỏ vẫn giữ 1 pháo.
 4|C|Nhưng một con Mã đơn độc giữa cung địch, giữa vòng vây Sĩ Tượng, liệu sống được bao lâu?
 5|C|Lưỡng Giác Cản Kỵ! Tượng 3 tiến 5 từ hàng đáy vụt lên, chém gọn con Mã vừa vào cung!
-5|C|Mã Đỏ vào được cung thật, nhưng chỉ sống đúng một lượt rồi tan vào cát bụi.
+5|B|Mã Đỏ vào được cung thật, nhưng chỉ sống đúng một lượt rồi tan vào cát bụi.
 5|A|Sau loạt đổi quân này, Đỏ còn 2 xe, 1 mã, 1 pháo, còn Đen có 2 xe, 2 mã.
 5|A|Đỏ đã mất Pháo và Mã để lấy trọn đôi Pháo Đen, nên về quân số coi như ngang nhau.
 5|A|Thế nhưng máy vẫn chấm Đen hơn rõ, thế xuất phát của Đỏ chưa được cứu vãn.
@@ -85,7 +85,7 @@
 34|A|Đen giờ chỉ còn 1 mã, còn Đỏ vẫn giữ 1 xe, 1 mã, 1 pháo.
 34|B|Nhưng khẩu Pháo đã rời chỗ an toàn, Huyền Cơ có bắt lại được không?
 35|C|Vượt Hà Hái Lửa! Xe 4 tiến 3 vượt sông bắt lại Pháo Đỏ, lửa trận bùng lên rồi tắt!
-35|C|Chỉ trong vài hiệp, Xe, Mã, Pháo lần lượt rời bàn, khói lửa trung cuộc tan dần.
+35|B|Chỉ trong vài hiệp, Xe, Mã, Pháo lần lượt rời bàn, khói lửa trung cuộc tan dần.
 35|A|Giờ mỗi bên còn 1 xe, 1 mã, nhưng Đỏ còn 3 tốt, Đen còn 4 tốt.
 35|A|Máy vẫn chấm Đen hơn khá rõ ở thời điểm này.
 37|B|Xe 4 bình 9, Huyền Cơ lại ăn thêm Tốt Đỏ!
@@ -114,7 +114,7 @@
 65|B|Xe 9 tiến 3, Huyền Cơ dồn Xe lên, máy thấy Đen hơn trở lại!
 66|B|Xích Long cho Mã 9 tiến 7, con Mã Đỏ cũng xuất kích!
 67|C|Hiệp 40, Tốt 6 tiến 1 đâm thẳng vào cung, ăn Sĩ Đỏ, lá chắn của Xích Long rạn vỡ!
-67|C|Một con Tốt nhỏ, kiên nhẫn suốt bao hiệp, cuối cùng chạm tới cửa cung Tướng!
+67|B|Một con Tốt nhỏ, kiên nhẫn suốt bao hiệp, cuối cùng chạm tới cửa cung Tướng!
 67|A|Đỏ giờ chỉ còn 1 sĩ, còn Đen vẫn giữ 2 sĩ.
 67|A|Máy lại nghiêng về Đen rõ hơn sau đòn này.
 68|A|Xích Long đưa Xe 6 bình 5 về lộ giữa.
@@ -130,7 +130,7 @@
 76|A|Xích Long chuyển Xe 5 bình 6 sang cánh có Tướng Đen.
 77|A|Huyền Cơ dựng Sĩ sau tiến 5, che chắn trước Tướng.
 78|C|Mã 6 thoái 5 lùi mà vẫn chiếu, lần nữa Huyền Cơ chỉ còn 2 nước đáp!
-78|C|Một con Mã vờn Tướng liên tiếp, bóng kỵ binh phủ kín cung Đen!
+78|B|Một con Mã vờn Tướng liên tiếp, bóng kỵ binh phủ kín cung Đen!
 78|A|Nhánh rẽ cho thấy nếu Mã lùi lối khác, thế Đỏ sẽ sụp hẳn.
 80|A|Xích Long rút Mã 5 thoái 3 về.
 81|B|Hiệp 47, Tượng 5 tiến 3 ăn Tốt Đỏ, Huyền Cơ lại nhặt thêm Tốt!
