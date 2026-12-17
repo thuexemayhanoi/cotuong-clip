@@ -286,7 +286,7 @@ def banner(plan, c):
     if plan.get("style"):
         from .stage import header
 
-        header(plan, d)
+        header(plan, d, c)
     text = {"main": "THỰC CHIẾN", "return": "VỀ THẾ GỐC", "variation": "BIẾN MINH HỌA"}[c["kind"]]
     label(d, 268, 836, text, 26, col)
     n = c["ply"]

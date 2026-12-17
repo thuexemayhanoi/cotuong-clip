@@ -12,12 +12,15 @@ STYLES = {
     "C": ("Phong Thần sử thi", "Thanh Bình", 84, (1.0, 0.95, 0.97)),
 }
 ROLES = ("analysis", "story", "climax")
+# Tập dài phối 60/30/10 (mã M): một MC đọc cả ba chất giọng, tốc độ theo vai trò câu.
+MC = "Hải Đăng"
+MIX = ("Phong Vân hợp kích", MC, None, (1.0, 1.05, 0.96))
 BEATS = "ssasa aacaa ssaaa caaas".replace(" ", "")
 PARTS = [{"a": ROLES[0], "s": ROLES[1], "c": ROLES[2]}[x] for x in BEATS]
 
 
 def direction(style, role):
-    _, voice, _, speed = STYLES[style]
+    _, voice, _, speed = MIX if style == "M" else STYLES[style]
     i = ROLES.index(role)
     return voice, speed[i], (0.60, 0.69, 0.76)[i]
 

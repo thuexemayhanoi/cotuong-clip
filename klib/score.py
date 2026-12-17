@@ -290,9 +290,12 @@ def mix(plan, path):
     rng = np.random.default_rng(118)
     frame = 0
     chunks = []
+    previous = None
     for i, c in enumerate(plan["scenes"]):
+        # Tập phối M: giọng theo vai trò câu, nhạc và hiệu ứng theo diễn biến (c["theme"]).
+        tone = c["theme"] if style == "M" else style
         accent = c["role"] == "climax"
-        lead = (9 if style == "C" else 6) if accent else (6 if c["move"] else 4)
+        lead = (9 if tone == "C" else 6) if accent else (6 if c["move"] else 4)
         if sample:
             c["slot"] = DURATIONS[i]
         voice = narration(c, style, lead)
@@ -308,12 +311,17 @@ def mix(plan, path):
         start = lead * BLOCK
         stop = start + len(voice)
         require(stop <= total, "Thoại tràn cảnh")
-        music = bed(style, frame, total, accent, rng)
+        music = bed(tone, frame, total, accent, rng)
+        if previous not in (None, tone):
+            # Đổi chủ đề nhạc: vào mềm 0,4 giây để không gãy sóng ở biên cảnh.
+            ramp = min(total, round(0.4 * RATE))
+            music[:ramp] *= np.linspace(0, 1, ramp)
+        previous = tone
         if len(voice):
             # Chuyển mức mềm trước và sau giọng, giữ nhạc bên dưới lời.
             gain = np.interp(np.arange(total), [0, start, stop, total], [1, 0.285, 0.285, 1])
             music *= gain
-        fx(music, c, style, rng)
+        fx(music, c, tone, rng)
         music[start:stop] += voice
         if i == 0:
             music[: BLOCK * 3] *= np.linspace(0, 1, BLOCK * 3)
@@ -331,6 +339,12 @@ def mix(plan, path):
         frame += duration
         chunks.append(np.int16(30000 * np.tanh(music)))
     plan["frames"] = frame
+    if style == "M":
+        from .mix import shares, SHARE
+
+        plan["mix"] = shares(plan)
+        for k, (a, b) in SHARE.items():
+            require(a <= plan["mix"][k] <= b, ("Tỷ lệ phối", k, plan["mix"][k]))
     low, high = {"sample": (60, 90), "long": (900, 1200), "short": (40, 60)}[plan["format"]]
     require(low * FPS <= frame <= high * FPS, ("Thời lượng", frame / FPS))
     wavfile.write(path, RATE, np.concatenate(chunks))

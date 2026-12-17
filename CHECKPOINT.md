@@ -1,3 +1,15 @@
+# KLIB-CP15 • 17/12/2026 • Tập phối 60/30/10 • REVIEW, chưa render
+
+Tiếp nối CP14 (43b6989) trên nhánh claude/charming-thompson-ggiotd. Chủ kênh duyệt phối ba chất: 60% A kiếm hiệp phân tích, 30% B phim chưởng đấu trí, 10% C Phong Thần sát cục. Hải Đăng làm MC xuyên suốt. Cùng ván rapid/first AI đấu AI (Xích Long gặp Huyền Cơ), 276 lượt, cùng mốc và nhánh biến PV01. Không đổi nước, cấu hình thi đấu, luật hay biên bản.
+
+- [Kịch bản M](klib/scripts/vo/M.txt): 222 câu, 3363 từ, tỷ lệ từ A 59,1% / B 30,5% / C 10,4%. Câu C chỉ ở 6 cửa sổ sát cục (42–47, 68–91, 99, 176–179, 231–233, 274–276). 8 tên chiêu lấy từ [chieu.csv](klib/evidence/CP14/chieu.csv), mỗi tên đúng lượt trong bảng. Không có số liệu ngoài lời PV01 cùng lượt. Câu mở đầu ghi hai cao thủ máy.
+- Giọng một MC, tốc độ theo vai trò câu 1,00 / 1,05 / 0,96, nhiệt độ như CP14. Nhạc: lượt dưới 20 và từ 176 nền A, trung cuộc nền B, cửa sổ có câu C chuyển nền C, đổi nền vào mềm 0,4 giây.
+- Mã: `klib/mix.py` kiểm kịch bản, gắn mã và đo tỷ lệ thời lượng. `story.episode("M")`, stage, studio, score, videoqa nhận style M. score.mix dừng nếu thời lượng ngoài A 55–65%, B 25–35%, C 7–13% hoặc ngoài 900–1200 giây.
+- Kiểm thử: 38 đạt, 2 bỏ qua vì cần out/v5. Chạy khô từ klib/evidence/first.pgn: 326 cảnh, 8 chiêu đúng lượt, validate đạt và bắt được giọng sai. Hiệu chỉnh tốc độ Hải Đăng từ PV01 đã render (324 cảnh, 1101,8 giây): 4,37 từ/giây. Mô phỏng phối tiếng M: 1036,4 giây (17:16), thời lượng A 62,8% / B 27,1% / C 10,1%, 12 lần đổi nền. Vượt 20 phút nếu giọng chậm hơn khoảng 17%.
+- Kịch bản viết bằng Claude API từ lời PV01 đã kiểm, đọc soát các lượt 0, 12, 42, 68, 74, 78, 88, 90, 99, 178 và 276. Người duyệt cần đọc hết lời trước khi tổng hợp giọng.
+- Sửa KLIB-V5.md: ván masters Đen thắng ở lượt 288 bằng xe chiếu bí sau khi pháo dạt biên, đối chiếu editorial.py và QA-V5.
+- BLOCKED trong container cloud: thiếu out/v5/rapid/first và out/v5/first-deep (gói duyệt), model VieNeu, Fairy. Chưa có MP4, chưa nghe, chưa phát hành, không chạy hàng loạt.
+
 # KLIB-CP14 • 17/12/2026 • Chờ duyệt A/B/C
 
 Tiếp nối main 9bcb213 sau PR #1 trên nhánh codex/phong-van-commentary-cp14. Giữ V5 CP13 và Shorts đố thế. Không can thiệp lựa chọn nước, cấu hình thi đấu hoặc luật.

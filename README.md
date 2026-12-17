@@ -1,5 +1,23 @@
 # Kỳ Đài Phong Vân • V5
 
+## CP15 • Phong Vân hợp kích (60/30/10)
+
+Tập dài 15–20 phút cùng ván PV01, một MC Hải Đăng đọc ba chất giọng: A phân tích kỳ nghệ, B đấu trí phản công, C sát cục sử thi. Nhạc nền đi theo diễn biến: khai cuộc thăm dò nội lực, trung cuộc quần hùng tranh bá, sát cục thiên địa nổi phong ba. Xem [checkpoint](CHECKPOINT.md) và [kịch bản M](klib/scripts/vo/M.txt).
+
+Trên máy dựng có môi trường V5 và VieNeu, chép out/v5/rapid/first và out/v5/first-deep từ gói duyệt như CP14, rồi chạy từng bước. Không ghi đè MP4 đã có.
+
+```bash
+source cache/v5/env/bin/activate
+export OPENBLAS_NUM_THREADS=1
+python -m klib.mix                                     # kiểm kịch bản M
+python -m klib.story M                                 # out/v5/PV01M.json
+cache/v5/tts/bin/python -m klib.speech out/v5/PV01M.json
+python -m klib.studio out/v5/PV01M.json                # out/v5/PV01M.mp4
+python -m klib.videoqa out/v5/PV01M.mp4
+```
+
+Studio dừng nếu tỷ lệ thời lượng hoặc tổng thời lượng lệch khung. Videoqa so lời, mã, nhạc, tên chiêu và giọng với kịch bản. Giữ REVIEW cho tới khi chủ kênh nghe toàn tập.
+
 ## CP14 • Một xe, hai ngòi
 
 Ba bản [duyệt MC](QA-CP14.md) cùng 80 giây. Xem [số liệu](klib/evidence/CP14/compare.json), [108 chiêu có minh chứng](klib/evidence/CP14/chieu.csv), [Matrix CP14](klib/evidence/CP14/MASTER_MATRIX.xlsx) và [kịch bản](klib/scripts/vo). Giải nén gói duyệt riêng rồi mở index.html để nghe A/B/C cùng mốc. Không lưu MP4, giọng hay model trong Git.

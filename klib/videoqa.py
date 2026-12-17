@@ -74,6 +74,10 @@ def sequence(plan, g):
 
         validate(plan, g)
         require(stats == dict(main=8, variation=4, returns=2) and frame == 2400, "Đoạn đối chiếu")
+    elif plan.get("style") == "M":
+        from .mix import validate
+
+        validate(plan, g)
     elif plan.get("style"):
         from .narrator import validate
 

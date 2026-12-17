@@ -3,24 +3,26 @@
 import math
 from PIL import ImageDraw
 from film import label, font, cream, gold
-from .vo import STYLES
+from .vo import STYLES, MIX
 
 INK = {"A": ("#123b38", "#b9ffdf"), "B": ("#662018", "#ffca8a"), "C": ("#362750", "#e3c6ff")}
 
 
-def header(plan, draw):
+def header(plan, draw, c=None):
     k = plan["style"]
-    dark, light = INK[k]
-    title = STYLES[k][0]
+    # Tập phối: biển màu theo mã của câu đang đọc, tên và giọng MC chung cho cả tập.
+    tone = (c or {}).get("tone", "A") if k == "M" else k
+    dark, light = INK[tone]
+    title, voice = (MIX if k == "M" else STYLES[k])[:2]
     draw.rounded_rectangle((22, 20, 94, 73), 8, fill=dark, outline=light, width=2)
-    label(draw, 58, 45, k, 33, light, 1)
+    label(draw, 58, 45, tone, 33, light, 1)
     label(draw, 307, 45, title, 32, cream, 1)
     label(draw, 1652, 28, "KỲ ĐÀI PHONG VÂN", 30, gold, 1)
-    label(draw, 1652, 68, "AI  ĐẤU  AI    •    " + STYLES[k][1].upper(), 23, light)
+    label(draw, 1652, 68, "AI  ĐẤU  AI    •    " + voice.upper(), 23, light)
 
 
 def flourish(im, plan, c, h):
-    k = plan["style"]
+    k = c.get("theme", "A") if plan["style"] == "M" else plan["style"]
     dark, light = INK[k]
     d = ImageDraw.Draw(im)
     side = int(c["before"].split()[1] == "b")
