@@ -1,3 +1,23 @@
+# KLIB-CP18 • 17/12/2026 • Bỏ tên MC • Tam Hùng 20 tập đủ nguồn • REVIEW, chưa phát hành
+
+Tiếp nối CP17. Chủ kênh yêu cầu không nói tên MC trong clip và sửa lại 5 clip lô 1 (cùng TH01).
+
+- **Bỏ tên MC**: `stage.header` không còn in tên MC lên đầu hình; lời B01, B02, C01, C02, TH01 bỏ câu nêu tên. Giọng đọc giữ nguyên preset. [test_noname.py](klib/test_noname.py) chặn tên MC trong mọi kịch bản tập và trên đầu hình; mẫu brief và bộ kiểm lời của các tập mới cũng cấm người dẫn xưng tên.
+- Dựng lại cả 6 clip, qua videoqa và master (báo cáo QA cập nhật trong evidence CP16/CP17):
+
+| Clip | Nước kiểm | Dài (giây) | Tương quan tiếng | Sai số ô tối đa | LUFS | True peak |
+|---|---|---|---|---|---|---|
+| PV01M | 276 | 1052,0 | 0,9895 | 8,50 | −14,5 | −1,1 |
+| C01 | 156 | 1125,4 | 0,9984 | 7,22 | −14,4 | −1,2 |
+| C02 | 234 | 1131,2 | 0,9885 | 8,00 | −14,5 | −1,4 |
+| B01 | 152 | 1101,0 | 0,9923 | 7,49 | −14,4 | −1,3 |
+| B02 | 107 | 1110,5 | 0,9978 | 7,39 | −14,3 | −1,3 |
+| TH01 | 152 | 1383,6 | 0,9978 | 7,89 | −14,4 | −1,6 |
+
+- **Tam Hùng**: cả 19 hồ sơ TH02–TH20 qua `history verify` (mỗi nước, điểm dừng, kết quả ≥2 nguồn khác site; bản sao cùng sách tính một nguồn). Chín ván kế hoạch đầu thiếu nguồn thứ hai đã được thay, không nới luật kiểm. Chi tiết, thông tin chỉ có một nguồn và thứ tự phát hành đề xuất trong [SERIES_TAMHUNG.md](SERIES_TAMHUNG.md).
+- Lời đã viết và qua `longform check`: TH02, TH03, TH06, TH07, TH08, TH09, TH11, TH14, TH15, TH16. Các tập còn lại đang chạy máy phân tích và viết lời; render từng tập theo hàng đợi.
+- Còn mở: nghe từng câu, xem trên điện thoại, chủ kênh duyệt nguồn/quyền (REVIEW) và thứ tự phát hành. Không tự đăng.
+
 # KLIB-CP17 • 17/12/2026 • Tam Hùng Kỳ Đài • pilot TH01 • REVIEW, chưa phát hành
 
 Tiếp nối CP16 trên nhánh claude/charming-thompson-ggiotd. Chủ kênh giao làm loạt 20 tập dài 15–30 phút về các ván có thật giữa Dương Quan Lân, Hồ Vinh Hoa và Vương Gia Lương, lời bình theo khuôn 60/30/10. Lô này làm nền móng và tập pilot TH01. Theo AGENTS.md, các tập còn lại chờ duyệt, không sản xuất hàng loạt.
