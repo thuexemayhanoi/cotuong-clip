@@ -1,6 +1,6 @@
 """Bằng chứng xét chuỗi theo WXF 19–20. Bảo toàn biên bản đã niêm phong."""
 
-from engine import board, legal, step
+from engine import board, legal
 from .referee import root, chase, poskey
 
 

@@ -2,7 +2,7 @@
 
 from pathlib import Path
 import struct, json, collections
-from engine import board, step
+from engine import step
 from . import CACHE, OUT, digest, save
 from .store import canonical, put
 from .sources import catalog

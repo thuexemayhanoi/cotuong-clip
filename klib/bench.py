@@ -1,11 +1,11 @@
 """So cùng thế và lịch sử với hash trắng. Thang cp riêng cho từng engine."""
 
-import time, sys, json
+import time, sys
 from pathlib import Path
 from engine import load
 from .uci import UCI
 from .audit import search_proof
-from . import save, OUT
+from . import save
 
 
 def bench(dest):

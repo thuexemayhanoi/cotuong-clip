@@ -1,9 +1,7 @@
 """Xếp hạng độ giàu tình huống, độc lập với tỷ lệ thắng hoặc danh hiệu."""
 
-from collections import Counter
 from statistics import median
-from pathlib import Path
-import json, sys, math
+import sys
 from engine import board, legal
 from . import save, OUT
 from .referee import poskey

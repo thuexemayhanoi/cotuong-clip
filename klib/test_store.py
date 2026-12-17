@@ -1,7 +1,6 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
-from engine import START
 from .store import put,ingest,export,library,check,backup,restore
 
 class TestStore(unittest.TestCase):

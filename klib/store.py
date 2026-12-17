@@ -2,7 +2,7 @@
 from pathlib import Path
 from contextlib import contextmanager
 import csv,json,re,sqlite3
-from engine import START,V,ff,up,step,load
+from engine import START,V,ff,step,load
 from . import OUT
 from .sources import SRC
 from .uci import key

@@ -1,6 +1,6 @@
 """WXF 2018 • không tự xử thắng khi còn nghi vấn về đuổi quân."""
 
-from engine import legal, step, board, V, ff, up
+from engine import legal, step, V, ff
 
 
 def poskey(f):

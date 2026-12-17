@@ -4,8 +4,8 @@ import json, argparse
 from pathlib import Path
 from engine import legal
 from .audit import audit, require, search_proof
-from .uci import UCI, key
-from . import save, digest
+from .uci import UCI
+from . import save
 
 
 def inspect(g, folder, plies, threads=1, minimum=650000, multi=1, exclude=False):

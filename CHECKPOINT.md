@@ -27,3 +27,5 @@ Nhánh codex/xiangqi-knowledge-library-v5. Tái kiểm biên bản đã chạy v
 - KLIB-CP08 • Định nghĩa 16 hồ sơ chưa kiểm chứng — xem KLIB-V5.md.
 
 - KLIB-CP10b • Ghi nhận ván 288 lượt kết thúc bằng chiếu bí — xem KLIB-V5.md.
+
+- KLIB-CP04 • Mở kho SQLite đã kiểm, phiên bản khai cuộc và tra cứu khi đấu — xem KLIB-V5.md.

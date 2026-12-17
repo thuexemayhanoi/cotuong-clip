@@ -1,9 +1,8 @@
 """Trận đấu độc lập. Cả hai ván cùng thế xuất phát, không ép khai cuộc."""
 
-from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import math, argparse, json
-from engine import V, START, ff, legal, board, step, up
+from engine import V, START, ff, board, step, up
 from . import OUT, save, digest
 from .referee import finish
 from .uci import UCI, CLOCKS
@@ -134,17 +133,36 @@ if __name__ == "__main__":
     a.add_argument("--hash-mb", type=int, default=512)
     a.add_argument("--nodes", type=int)
     a.add_argument("--single", action="store_true")
+    a.add_argument("--library", type=Path, help="Kho USE có sẵn, chỉ đọc")
     args = a.parse_args()
     names = ["Xích Long", "Huyền Cơ"]
-    if args.pilot:
-        trial(args.dest, names, nodes=500000)
-    else:
-        for key, direction in [("", 1)] if args.single else [("first", 1), ("return", -1)]:
+    from contextlib import ExitStack, closing
+
+    with ExitStack() as context:
+        lookup = None
+        if args.library:
+            import sqlite3
+            from .knowledge import hints
+
+            db = context.enter_context(
+                closing(sqlite3.connect(args.library.resolve().as_uri() + "?mode=ro", uri=True))
+            )
+            if db.execute("SELECT label FROM _scope").fetchall() != [("USE",)]:
+                raise PermissionError("Kho không đạt USE")
+            tb = json.loads((OUT / "krk.json").read_text()) if (OUT / "krk.json").exists() else None
+
+            def lookup(fen, moves, name):
+                return hints(db, fen, moves, name, tb)
+
+        for key, direction in (
+            [("", 1)] if args.single or args.pilot else [("first", 1), ("return", -1)]
+        ):
             trial(
                 args.dest / key,
                 names[::direction],
                 args.mode,
-                nodes=args.nodes,
+                lookup=lookup,
+                nodes=500000 if args.pilot else args.nodes,
                 engines=args.engines[::direction],
                 threads=args.threads,
                 hash_mb=args.hash_mb,

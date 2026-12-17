@@ -1,7 +1,7 @@
 from pathlib import Path
 import json
 import math
-from engine import load, board, step, ff, V, up, legal
+from engine import load, board, ff, V, up, legal
 from .uci import key, parse, CLOCKS, PIKA_NET, iccs, confirmation
 from .referee import finish
 from . import digest

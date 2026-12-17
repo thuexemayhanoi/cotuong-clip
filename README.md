@@ -40,3 +40,9 @@ Dùng bash klib/setup-voice.sh trong cùng môi trường hệ thống như V3 c
 - python -m klib.story dựng kịch bản chỉ khi đúng 3 PGN ở klib/evidence, log gốc và 15 hồ sơ phân tích ở out/v5/first-deep. Mã từ chối gắn nhầm lời khi đấu lại khác ván. Bản dựng mới cần chạy quy trình tuyển chọn riêng.
 - Phân tích bằng python -m klib.analysis out/v5/rapid/first out/v5/first-deep --plies 13 23 30 31 41 42 45 46 47 68 89 91 99 176 231 --threads 2 --minimum 5000000 --multi 3. Kết quả đa luồng có thể đổi PV. Giữ bằng chứng đi kèm mỗi lần dựng.
 - OPENBLAS_NUM_THREADS=1 cache/v5/tts/bin/python -m klib.speech out/v5/PV01.json rồi python -m klib.studio out/v5/PV01.json và OPENBLAS_NUM_THREADS=1 python -m klib.videoqa out/v5/PV01.mp4. Dùng S01, S02, S03 thay cho PV01 để dựng dọc. Không chỉnh tốc độ câu thoại để ép thời lượng.
+
+### Kho tư vấn
+
+python -m klib.tablebase giải ngược KR-k từ các nước hợp lệ. Chỉ tra thế mới, Đỏ còn xe và tướng, Đen còn tướng, không có lịch sử lặp hoặc bộ đếm cũ. Vị trí chưa giải trả về rỗng. Không ghép với Felicity hoặc coi điểm engine là kết luận tablebase.
+
+python -m klib.knowledge rapid/first rapid/return masters tạo mới out/v5/knowledge.sqlite và bản sao lưu, từ chối ghi đè. Nguồn là ván do dự án tự đấu, đã kiểm nhật ký, đúng mạng và có kết quả. python -m klib.match out/v5/next --library out/v5/knowledge.sqlite đọc kho ở chế độ chỉ đọc. Gợi ý được ghi riêng, tìm toàn diện vẫn quyết định. Không thay đổi trọng số. Thêm kỳ phổ qua klib.store.ingest sau khi có quyền, phục hồi qua klib.store.restore tới đường dẫn mới. Không gán USE cho tài liệu chưa được phép.

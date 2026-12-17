@@ -49,3 +49,7 @@ Selector kiểm seal, nhật ký UCI, diễn biến và kết quả trước khi
 ## KLIB-CP10b • Ghi nhận ván 288 lượt kết thúc bằng chiếu bí
 
 Đã hoàn thành thêm ván Fairy NNUE không ép khai cuộc, 4 luồng và 512 MiB mỗi bên, ngân sách 5 triệu nodes mỗi nửa nước. 288/288 lượt khớp bestmove. Đen thắng khi chiếu bí bằng pháo ở lượt 288, 38 lần chiếu và 28 lần ăn. Tổng 1.421.161.380 nodes, trung vị depth 23. Cùng cặp 10+5 đã xác minh được 820/820 nửa nước trong ba ván có kết quả, không suy ra cấp bậc cao thủ.
+
+## KLIB-CP04 • Mở kho SQLite đã kiểm, phiên bản khai cuộc và tra cứu khi đấu
+
+Đã phát lại và lưu 3 đường khai cuộc do máy tự đấu, 16 lượt mỗi đường. Qua thử đổi phiên bản, rollback rồi khôi phục, 9 phiên bản gồm cả lịch sử. 3 ván, 763 bố trí phân biệt theo bên đi và 823 bản ghi kể cả 3 thế đầu. Dữ liệu tra cứu chỉ tư vấn. Chưa huấn luyện NNUE. 12 thế chiến thuật có MultiPV, 3.834 thế KR-k bên Đỏ đi đưa tới thắng và 666 sát cục nằm trong số đó. Dữ liệu bên ngoài chưa nhập.
