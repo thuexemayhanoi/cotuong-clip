@@ -108,7 +108,7 @@ Mã MIT; kho ván lấy từ wxf.ca, MIT không bảo đảm quyền dữ liệu
 
 https://www.xqipu.com/qipu/1da318a5-f42d-432f-959a-44c2977c6e87
 
-Trang ván chặn truy cập tự động (/robotverify); chỉ đọc đoạn trích qua chỉ mục tìm kiếm. Không chép chú thích.
+Trang ván chặn truy cập tự động (/robotverify); chỉ đọc đoạn trích qua chỉ mục tìm kiếm, không truy cập trực tiếp. Dùng cho TH01, TH03, TH06, TH08, TH11, TH18, TH20 và tiêu đề TH17. Không chép chú thích.
 
 ## bili-th • bilibili opus 715731818739925063 • REVIEW
 
@@ -121,6 +121,34 @@ Bài người dùng (2022): 21 hiệp đầu bằng chữ, số hiệp và kết
 http://www.dpxq.com/hldcg/news_1426.html
 
 Bối cảnh năm, giải, xếp hạng; khớp gdchess.com, zh.wikipedia, sport.gov.cn. Chỉ dùng dữ kiện, không chép văn bản.
+
+## xqq-th • xiangqiqipu.com • kỳ phổ Tam Hùng • REVIEW
+
+https://www.xiangqiqipu.com/Category/View-12581.html
+
+robots.txt cho phép, crawl-delay 120 giây; tải từng trang cách nhau ≥125 giây, chỉ đọc chuỗi nước DhtmlXQ và tiêu đề ván. Các trang dùng: sách 胡荣华妙局精萃 (View-12571, 12575, 12516, 12581, 12464, 12452, 12413, 12349) và 王嘉良棋路 (View-9269), cùng View-8556 (Cúp Ngũ Dương 1981). Không chép chú thích, không phân phối dữ liệu trang.
+
+## xqdao-th • xqdao.com • sách 胡荣华妙局精萃 • REVIEW
+
+https://www.xqdao.com
+
+Bản chép cùng sách với xiangqiqipu; tính chung là MỘT nguồn. Chỉ đối chiếu chuỗi nước TH07.
+
+## jb-th • 季本涵, bài lịch sử cờ tướng (PDF, wxf-xiangqi.org) • REVIEW
+
+Bối cảnh: Lạc Sơn 1980, Cúp Ngũ Dương 1981–1985, chức vô địch 1983 Côn Minh. Chỉ dùng dữ kiện, không chép văn bản.
+
+## og-th • ourgame.com tin cờ tướng • REVIEW
+
+https://www.ourgame.com/news/db/46/45929.html
+
+Đối chiếu thứ hai cho các dữ kiện Cúp Ngũ Dương. Chỉ dùng dữ kiện.
+
+## bili-list-th • bilibili danh mục video BV1Te34zNEcv • REVIEW
+
+https://www.bilibili.com/video/BV1Te34zNEcv/
+
+Tiêu đề danh mục khớp cặp đấu, năm và kết quả TH02, TH04; không có nước đi nên không tính là nguồn chuỗi nước.
 
 ## Sách và tuyển tập
 
