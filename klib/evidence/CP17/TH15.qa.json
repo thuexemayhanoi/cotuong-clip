@@ -1,0 +1,28 @@
+{
+  "main": 137,
+  "variation": 22,
+  "returns": 11,
+  "file": "TH15.mp4",
+  "sha256": "014e0707f606c4530d4e2d1a8caf2146a3fce0adbe852747c94f919a1f3be48c",
+  "game": "history/TH15",
+  "plies_checked": 137,
+  "frames": 44280,
+  "size": "1920x1080",
+  "fps": 30,
+  "video": "H.264 BT.709",
+  "audio": "AAC 48000 Hz",
+  "seconds": 1476.0,
+  "scenes": 369,
+  "board_samples": 687,
+  "subtitles": 369,
+  "max_cell_error": 7.016,
+  "duration_or_start_delta_ms": 0.0,
+  "max_pcm_lag_ms": 0.0,
+  "min_audio_correlation": 0.9983,
+  "manual": [
+    "Nghe từng câu và kiểm phát âm",
+    "Xem trên điện thoại",
+    "Duyệt quyền hình và nội dung",
+    "Trọng tài WXF nếu có lặp"
+  ]
+}

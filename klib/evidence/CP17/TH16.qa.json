@@ -1,0 +1,28 @@
+{
+  "main": 107,
+  "variation": 20,
+  "returns": 10,
+  "file": "TH16.mp4",
+  "sha256": "f46fff1ebd3b0c0c84c202a72c8d3823b050fe913ba6fe7ade97980779ba75f3",
+  "game": "history/TH16",
+  "plies_checked": 107,
+  "frames": 39793,
+  "size": "1920x1080",
+  "fps": 30,
+  "video": "H.264 BT.709",
+  "audio": "AAC 48000 Hz",
+  "seconds": 1326.4333333333334,
+  "scenes": 320,
+  "board_samples": 574,
+  "subtitles": 320,
+  "max_cell_error": 7.128,
+  "duration_or_start_delta_ms": 0.333,
+  "max_pcm_lag_ms": 0.0,
+  "min_audio_correlation": 0.9973,
+  "manual": [
+    "Nghe từng câu và kiểm phát âm",
+    "Xem trên điện thoại",
+    "Duyệt quyền hình và nội dung",
+    "Trọng tài WXF nếu có lặp"
+  ]
+}

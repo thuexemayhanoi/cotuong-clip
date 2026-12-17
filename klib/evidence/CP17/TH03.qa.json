@@ -1,0 +1,28 @@
+{
+  "main": 147,
+  "variation": 22,
+  "returns": 11,
+  "file": "TH03.mp4",
+  "sha256": "c77d86476faa6751a736bbc1974fc005feb4a136b765a8d026d1fac8700e0d0a",
+  "game": "history/TH03",
+  "plies_checked": 147,
+  "frames": 41871,
+  "size": "1920x1080",
+  "fps": 30,
+  "video": "H.264 BT.709",
+  "audio": "AAC 48000 Hz",
+  "seconds": 1395.7,
+  "scenes": 359,
+  "board_samples": 697,
+  "subtitles": 359,
+  "max_cell_error": 7.311,
+  "duration_or_start_delta_ms": 0.0,
+  "max_pcm_lag_ms": 0.0,
+  "min_audio_correlation": 0.9984,
+  "manual": [
+    "Nghe từng câu và kiểm phát âm",
+    "Xem trên điện thoại",
+    "Duyệt quyền hình và nội dung",
+    "Trọng tài WXF nếu có lặp"
+  ]
+}

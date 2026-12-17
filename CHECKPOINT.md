@@ -1,3 +1,40 @@
+# KLIB-CP19 • 17/12/2026 • QA Gate tên MC (vĩnh viễn) • Tam Hùng 20/20 tập • REVIEW, chưa phát hành
+
+Tiếp nối CP18. Chủ kênh cấm tuyệt đối hiển thị hoặc đọc tên MC trong mọi video dài và Shorts (phụ đề, mở đầu, kết thúc, nhánh phân tích). Preset giọng giữ nguyên, chỉ dùng nội bộ. Luật ghi trong [AGENTS.md](AGENTS.md), áp dụng cả Autopilot.
+
+- **Cổng bắt buộc** [klib/namegate.py](klib/namegate.py). `pre` quét mọi chuỗi của plan và kịch bản tập trước khi tổng hợp giọng hoặc render; trường nội bộ `preset`/`voice` được bỏ qua. `post` quét video đã master: chuỗi timeline, plan và SEO, từng dòng SRT, OCR tiếng Việt (tesseract) trên ảnh bìa và khung hình (giữa mỗi cảnh, mỗi giây ở 12 giây đầu và 20 giây cuối, mỗi 10 giây, dải trên phóng 2 lần), ASR toàn bộ tiếng (faster-whisper base, xác nhận lại bằng small ±1,5 giây). So khớp mờ chịu dấu, tách chữ, viết liền, sai 1 ký tự; không bắt nhầm "Thượng Hải đang", "cả hai đang", "đăng quang". Có tên thì QA FAIL và dừng; báo cáo `.namegate.json` khóa theo sha256 của file.
+- **Gắn vào quy trình**: studio.render gọi `pre`; speech.generate chặn từng câu trước TTS; autopilot thêm bước `name_gate_pre` và `name_gate_post`; bundle từ chối giao gói khi báo cáo chưa PASS hoặc sha không khớp; skill Shorts đố thế thêm bước cổng. [test_namegate.py](klib/test_namegate.py) 21 ca. Toàn bộ kiểm thử: 79 đạt, 1 bỏ qua.
+- **Đối chứng dương**: bản xem TH01 cũ còn tên MC → QA FAIL, OCR thấy tên ở 169/169 khung, ASR bắt 6/6 lần đọc (5 xác nhận bằng small). [Biên bản](klib/evidence/CP18/control_OLDTH01.namegate.json).
+- **Rà toàn bộ 25 video đã sản xuất** (PV01M, C01, C02, B01, B02, TH01–TH20): 25/25 PASS, sha khớp bản giao, 0 lần trúng. Đã quét 11.908 khung OCR, 7.762 dòng phụ đề, 76.167 chuỗi timeline, 32.004,5 giây lời (khoảng 8,9 giờ). Quét chữ toàn kho kịch bản, plan, timeline, SRT: 129.870 chuỗi, 0 lần trúng. Biên bản từng video trong [klib/evidence/CP18](klib/evidence/CP18). Tên MC chỉ còn ở trường preset nội bộ, hằng số trong mã và tài liệu nội bộ.
+- **Tam Hùng đủ 20 tập**: 19 tập TH02–TH20 đã viết lời (API), qua `longform check`, render, videoqa, master, cổng tên MC; bản xem 720p đã gửi chủ kênh. Biên bản pgn, seal, QA và nhật ký UCI nén trong [klib/evidence/CP17](klib/evidence/CP17).
+
+| Tập | Nước kiểm | Dài | Tương quan tiếng | LUFS | True peak | Cổng tên MC |
+|---|---|---|---|---|---|---|
+| TH01 | 152 | 23:04 | 0,9978 | −14,4 | −1,6 | PASS |
+| TH02 | 56 | 19:13 | 0,9984 | −14,4 | −1,3 | PASS |
+| TH03 | 147 | 23:16 | 0,9984 | −14,4 | −1,1 | PASS |
+| TH04 | 118 | 23:23 | 0,998 | −14,3 | −1,2 | PASS |
+| TH05 | 103 | 22:11 | 0,9983 | −14,4 | −1,4 | PASS |
+| TH06 | 66 | 19:13 | 0,998 | −14,4 | −1,3 | PASS |
+| TH07 | 67 | 19:56 | 0,9976 | −14,4 | −1,6 | PASS |
+| TH08 | 97 | 23:26 | 0,998 | −14,4 | −1,6 | PASS |
+| TH09 | 127 | 24:06 | 0,9986 | −14,3 | −1,1 | PASS |
+| TH10 | 90 | 22:54 | 0,9983 | −14,5 | −1,3 | PASS |
+| TH11 | 91 | 22:35 | 0,9983 | −14,4 | −1,6 | PASS |
+| TH12 | 135 | 22:38 | 0,9981 | −14,4 | −1,5 | PASS |
+| TH13 | 90 | 22:02 | 0,998 | −14,4 | −1,4 | PASS |
+| TH14 | 59 | 18:59 | 0,9979 | −14,4 | −1,6 | PASS |
+| TH15 | 137 | 24:36 | 0,9983 | −14,4 | −1,4 | PASS |
+| TH16 | 107 | 22:06 | 0,9973 | −14,4 | −2,1 | PASS |
+| TH17 | 98 | 23:05 | 0,9984 | −14,3 | −1,0 | PASS |
+| TH18 | 172 | 25:44 | 0,9979 | −14,3 | −1,2 | PASS |
+| TH19 | 77 | 19:43 | 0,9983 | −14,5 | −1,0 | PASS |
+| TH20 | 67 | 19:07 | 0,9985 | −14,4 | −1,1 | PASS |
+
+- Sửa trong lô: giọng đọc đánh vần tên miền nguồn (`speech.voiced`) vì TH06 đọc quá nhanh ở câu có tên miền; master cho phép 6 vòng chỉnh (TH16 cần hơn 4); TH18 bỏ một tên chiêu vượt trần 8.
+- Chi phí Claude API toàn phiên: khoảng 39,1 trên 50 USD. Không cần gọi thêm.
+- Còn mở: nghe từng câu, xem trên điện thoại, chủ kênh duyệt nguồn và quyền (REVIEW), chốt thứ tự phát hành trong [SERIES_TAMHUNG.md](SERIES_TAMHUNG.md). Chín ván kế hoạch đầu đã được thay vì thiếu nguồn thứ hai; một số ngày, nơi, năm chỉ có một nguồn sách nên lời không khẳng định. Không tự đăng.
+
 # KLIB-CP18 • 17/12/2026 • Bỏ tên MC • Tam Hùng 20 tập đủ nguồn • REVIEW, chưa phát hành
 
 Tiếp nối CP17. Chủ kênh yêu cầu không nói tên MC trong clip và sửa lại 5 clip lô 1 (cùng TH01).

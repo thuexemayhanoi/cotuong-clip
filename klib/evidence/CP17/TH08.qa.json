@@ -1,0 +1,28 @@
+{
+  "main": 97,
+  "variation": 20,
+  "returns": 10,
+  "file": "TH08.mp4",
+  "sha256": "cb358e2c9538bd3941a807585f3192e1794e52112a8d47c7ebe9402fd5f9c261",
+  "game": "history/TH08",
+  "plies_checked": 97,
+  "frames": 42185,
+  "size": "1920x1080",
+  "fps": 30,
+  "video": "H.264 BT.709",
+  "audio": "AAC 48000 Hz",
+  "seconds": 1406.1666666666667,
+  "scenes": 323,
+  "board_samples": 557,
+  "subtitles": 323,
+  "max_cell_error": 7.446,
+  "duration_or_start_delta_ms": 0.667,
+  "max_pcm_lag_ms": 0.0,
+  "min_audio_correlation": 0.998,
+  "manual": [
+    "Nghe từng câu và kiểm phát âm",
+    "Xem trên điện thoại",
+    "Duyệt quyền hình và nội dung",
+    "Trọng tài WXF nếu có lặp"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+ "file": "PV01M_master.mp4",
+ "sha256": "9d07b596717d2215016c05f4352175868a356a1efe1c48974e76327cedb221dd",
+ "names": 1,
+ "layers": {
+  "timeline_strings": 3162,
+  "PV01M.json": 3162,
+  "srt_lines": 258,
+  "ocr_frames": 461,
+  "asr_segments": 209,
+  "asr_seconds": 1051.9
+ },
+ "hits": [],
+ "asr_text_sha256": "f566e0fe28418c1d74eb4bdc3fc589723e144315c88698b254910e149d9a679b",
+ "status": "PASS",
+ "complete": true,
+ "seconds": 622.0,
+ "tools": {
+  "ocr": "tesseract vie",
+  "asr": "faster-whisper base/small int8"
+ }
+}

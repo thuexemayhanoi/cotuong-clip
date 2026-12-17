@@ -1,0 +1,28 @@
+{
+  "main": 67,
+  "variation": 22,
+  "returns": 11,
+  "file": "TH20.mp4",
+  "sha256": "1f96296808ce6a751f77cbacdd0d58a4a4441df5022d880011468a10b82217ba",
+  "game": "history/TH20",
+  "plies_checked": 67,
+  "frames": 34406,
+  "size": "1920x1080",
+  "fps": 30,
+  "video": "H.264 BT.709",
+  "audio": "AAC 48000 Hz",
+  "seconds": 1146.8666666666666,
+  "scenes": 281,
+  "board_samples": 459,
+  "subtitles": 281,
+  "max_cell_error": 7.123,
+  "duration_or_start_delta_ms": 0.667,
+  "max_pcm_lag_ms": 0.0,
+  "min_audio_correlation": 0.9985,
+  "manual": [
+    "Nghe từng câu và kiểm phát âm",
+    "Xem trên điện thoại",
+    "Duyệt quyền hình và nội dung",
+    "Trọng tài WXF nếu có lặp"
+  ]
+}

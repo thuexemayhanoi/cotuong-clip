@@ -1,0 +1,28 @@
+{
+  "main": 67,
+  "variation": 22,
+  "returns": 11,
+  "file": "TH07.mp4",
+  "sha256": "3e70ba3b5e436c064b04bc44b392cfc80246041c440f07c3b642e3c3dbbbdd7b",
+  "game": "history/TH07",
+  "plies_checked": 67,
+  "frames": 35890,
+  "size": "1920x1080",
+  "fps": 30,
+  "video": "H.264 BT.709",
+  "audio": "AAC 48000 Hz",
+  "seconds": 1196.3333333333333,
+  "scenes": 286,
+  "board_samples": 464,
+  "subtitles": 286,
+  "max_cell_error": 7.262,
+  "duration_or_start_delta_ms": 0.333,
+  "max_pcm_lag_ms": 0.0,
+  "min_audio_correlation": 0.9976,
+  "manual": [
+    "Nghe từng câu và kiểm phát âm",
+    "Xem trên điện thoại",
+    "Duyệt quyền hình và nội dung",
+    "Trọng tài WXF nếu có lặp"
+  ]
+}
