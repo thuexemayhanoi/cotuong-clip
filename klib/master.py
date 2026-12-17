@@ -1,7 +1,7 @@
 """Master âm thanh trước khi giao: −14 LUFS tích hợp (±0,5), true peak ≤ −1 dBFS, giữ nguyên hình.
 
 Bản dựng gốc (đã qua videoqa) giữ nguyên; bản giao là <tên>_master.mp4. Tăng mức bằng volume rồi
-alimiter ở 192 kHz để chặn đỉnh liên mẫu, đo lại bằng ebur128 và chỉnh gain tối đa bốn lần.
+alimiter ở 192 kHz để chặn đỉnh liên mẫu, đo lại bằng ebur128 và chỉnh gain tối đa sáu lần.
 
     python -m klib.master out/v5/C01.mp4
 """
@@ -32,7 +32,7 @@ def master(src, dest=None):
     dest = Path(dest or src.with_name(src.stem + "_master.mp4"))
     loud, peak = measure(src)
     gain, limit = TARGET - loud + 1.0, 0.80
-    for _ in range(4):
+    for _ in range(6):
         subprocess.run(
             [
                 "ffmpeg", "-y", "-v", "error", "-i", str(src), "-map", "0", "-c:v", "copy",
