@@ -1,0 +1,400 @@
+"""Phim trường V5 dùng quân và bàn V3. Mọi mốc thời gian là số khung hình."""
+
+import json, math, sys, subprocess
+from functools import lru_cache
+from pathlib import Path
+from PIL import Image, ImageDraw
+import av
+import numpy as np
+from scipy.io import wavfile
+from engine import board, step, ff, V, up
+from film import font, label, gold, cream, pos
+from jade import jade, drop
+from .speech import voice_file
+from . import CACHE, save
+from .audit import require
+
+FPS = 30
+RATE = 48000
+BLOCK = RATE // FPS
+HIT = 16
+DARK = "#07121b"
+COL = ["#ff9272", "#80e8ee"]
+BRANCH = "#a1eeff"
+CHESS = {"K": "Tướng", "A": "Sĩ", "E": "Tượng", "H": "Mã", "R": "Xe", "C": "Pháo", "P": "Tốt"}
+
+
+def stamp(n):
+    t = round(n * 1000 / FPS)
+    return f"{t // 3600000:02}:{t // 60000 % 60:02}:{t // 1000 % 60:02},{t % 1000:03}"
+
+
+def subtitles(scenes):
+    return "".join(
+        f"{i}\n{stamp(c['from_frame'])} --> {stamp(c['to_frame'])}\n{c['text']}\n\n"
+        for i, c in enumerate(scenes, 1)
+        if c["text"]
+    )
+
+
+def sound(plan, path):
+    rng = np.random.default_rng(5)
+    track = []
+    frame = 0
+    for j, c in enumerate(plan["scenes"]):
+        text = c["text"]
+        voice = np.zeros(0)
+        if text:
+            hz, a = wavfile.read(voice_file(text))
+            require(hz == RATE and a.ndim == 1 and a.dtype == np.int16, "Sai âm thanh")
+            a = a.astype(float) / 32768
+            voice = a * min(0.135 / (np.mean(a * a) ** 0.5 + 1e-7), 0.87 / (np.max(abs(a)) + 1e-7))
+        lead = 10 if c["move"] else 6
+        duration = max(c.get("min_frames", 45), lead + math.ceil(len(voice) / BLOCK) + 14)
+        if j == len(plan["scenes"]) - 1:
+            duration += 26
+        mix = np.zeros(duration * BLOCK)
+        mix[lead * BLOCK : lead * BLOCK + len(voice)] = voice
+
+        def tone(at, hz, gain, decay, noise=0):
+            arr = mix[at * BLOCK : at * BLOCK + int(RATE * decay * 6)]
+            t = np.arange(len(arr)) / RATE
+            arr += (
+                gain
+                * np.minimum(1, t * 1200)
+                * np.exp(-t / decay)
+                * (np.sin(2 * math.pi * hz * t) + rng.standard_normal(t.size) * noise)
+            )
+
+        if c["move"]:
+            tone(HIT, 200 if c["capture"] else 365, 0.22, 0.035, 0.28)
+            tone(HIT, 948, 0.085, 0.025)
+            if c["check"]:
+                tone(HIT, 660, 0.075, 0.34)
+                tone(HIT + 4, 990, 0.044, 0.28)
+        if not j or c["kind"] == "return" or j == len(plan["scenes"]) - 1:
+            for k, hz in enumerate([220, 330, 440, 495, 660]):
+                tone(2 + 3 * k, hz, 0.042, 0.43)
+        c.update(
+            from_frame=frame,
+            to_frame=frame + duration,
+            voice_start=frame * BLOCK + lead * BLOCK,
+            voice_samples=len(voice),
+            hit_frame=frame + HIT if c["move"] else None,
+        )
+        frame += duration
+        track.append(np.int16(np.tanh(mix) * 31700))
+    wavfile.write(path, RATE, np.concatenate(track))
+    plan["frames"] = frame
+
+
+def character_parts():
+    sheet = Image.open("assets/rig.webp").convert("RGB")
+    for side in range(2):
+        pair = []
+        for y in (0, 627):
+            part = sheet.crop((627 * side, y, 627 * (side + 1), y + 627)).resize((428, 428))
+            a = np.array(part).astype(float)
+            other = np.maximum(a[:, :, 0], a[:, :, 2])
+            mask = np.uint8(np.clip((105 - a[:, :, 1] + other) * 3, 0, 255))
+            a[:, :, 1] = np.minimum(a[:, :, 1], other + 24)
+            img = Image.fromarray(a.astype("uint8"))
+            img.putalpha(Image.fromarray(mask))
+            pair.append(img)
+        yield pair
+
+
+PARTS = list(character_parts())
+
+
+@lru_cache(2)
+def dais(side):
+    y, x = np.mgrid[:565, :510]
+    r = np.hypot(x - 255, y - 274)
+    shade = np.exp(-(r**2) / 69000)[..., None]
+    base = [11, 19, 28] + shade * np.array([[119, 37, 18], [3, 68, 77]][side])
+    im = Image.fromarray(np.uint8(base))
+    d = ImageDraw.Draw(im)
+    col = ["#ab5f39", "#42898f"][side]
+    for radius in (192, 198, 228):
+        d.ellipse((255 - radius, 274 - radius, 255 + radius, 274 + radius), outline=col, width=2)
+    for i in range(72):
+        a = i * math.pi / 36
+        d.line(
+            [
+                (255 + k * math.sin(a), 274 + k * math.cos(a))
+                for k in (202, 224 if i % 3 == 0 else 211)
+            ],
+            col,
+            2,
+        )
+    return im
+
+
+@lru_cache(288)
+def actor(side, tick, action):
+    head, body = PARTS[side]
+    im = dais(side).copy()
+    d = ImageDraw.Draw(im)
+    sg = 1 - 2 * side
+    a = tick * math.pi / 24
+    for n in range(32):
+        x = int((n * 213 + 20 * math.sin(n + a)) % 500)
+        y = (n * 121 - tick * 12) % 576
+        d.ellipse((x, y, x + n % 4, y + n % 4), fill=COL[side])
+    breath = round(6 * math.sin(a))
+    im.paste(body, (41 + sg * action * 3, 294 + breath), body)
+    h = head.copy()
+    q = ImageDraw.Draw(h)
+    x, y = [(308, 210), (132, 220)][side]
+    q.ellipse((x - 16, y - 9, x + 16, y + 9), fill="#10131d")
+    if tick not in [11, 12]:
+        q.ellipse((x - 12, y - 6, x + 12, y + 5), fill=COL[side])
+        x += sg * round(4 + 4 * math.cos(a * 2))
+        q.ellipse((x - 4, y - 4, x + 4, y + 4), fill="white")
+    q.line(
+        (x - 17, y - 9 - sg * action * 2, x + 17, y - 9 + sg * action * 2),
+        fill=["#644937", "#738c9e"][side],
+        width=5,
+    )
+    h = h.rotate(
+        sg * (2.9 * math.sin(a + 0.3) + action * 2.6),
+        resample=Image.Resampling.BILINEAR,
+        center=(214, 320),
+    )
+    im.paste(h, (41 + sg * (11 + action * 6), 1 + breath // 2 - 5 * action), h)
+    return im
+
+
+def caption(s):
+    for size in range(52, 38, -2):
+        face = font(size)
+        words = s.split()
+        opts = [[" ".join(words[:i]), " ".join(words[i:])] for i in range(1, len(words))]
+        if face.getlength(s) < 1770:
+            return [s], size
+        best = min(opts, key=lambda row: max(map(len, row)))
+        if all(face.getlength(l) < 1770 for l in best):
+            return best, size
+    raise ValueError(s)
+
+
+def note(f, m):
+    san = ff.get_san(V, f, up(m), False, ff.NOTATION_XIANGQI_WXF)
+    return (
+        CHESS[san[0]]
+        + " "
+        + san[1:].replace("=", " bình ").replace("+", " tiến ").replace("-", " thoái ")
+    )
+
+
+def banner(plan, c):
+    im = Image.new("RGB", (1920, 1080), DARK)
+    d = ImageDraw.Draw(im)
+    var = c["kind"] == "variation"
+    col = BRANCH if var else gold
+    for side, x in enumerate((268, 1652)):
+        for y in (94, 665, 802, 918):
+            d.line((x - 243, y, x + 243, y), fill="#87693f", width=2)
+            d.polygon(((x - 9, y), (x, y + 5), (x + 9, y), (x, y - 5)), fill=gold)
+        label(d, x, 46, ("V Â N   C Á C", "AI  ĐẤU  AI")[side], 36, gold, 1)
+        label(d, x, 710, plan["players"][side], 51, COL[side], 1)
+        label(d, x, 768, ("QUÂN ĐỎ", "QUÂN ĐEN")[side], 24)
+    text = {"main": "THỰC CHIẾN", "return": "VỀ THẾ GỐC", "variation": "BIẾN MINH HỌA"}[c["kind"]]
+    label(d, 268, 836, text, 26, col)
+    n = c["ply"]
+    label(
+        d,
+        268,
+        880,
+        "Sau lượt " + str(n) if var else "Hiệp " + str((n + 1) // 2) + "   •   Lượt " + str(n),
+        34,
+    )
+    tag = "CHIẾU TƯỚNG" if c["check"] else c["label"]
+    label(d, 1652, 837, tag, min(34, int(448 * 34 / max(1, font(34).getlength(tag)))), col)
+    m = c["move"]
+    label(d, 1652, 882, note(c["before"], m) if m else plan["title"], 34)
+    d.rectangle((0, 936, 1919, 1079), fill="#05101a")
+    d.line((0, 936, 1919, 936), col, 3)
+    lines, z = caption(c["text"])
+    for i, s in enumerate(lines):
+        label(d, 960, 1003 + int((i - (len(lines) - 1) / 2) * z * 1.23), s, z, cream)
+    return im
+
+
+def mark(d, sq, col, r=43):
+    x, y = pos(sq)
+    d.ellipse((x - r, y - r, x + r, y + r), outline=col, width=5)
+
+
+def table(c):
+    grid = board(c["after"])
+    m = c["move"]
+    plate = jade.copy()
+    for k, p in grid.items():
+        if m and k == m[2:]:
+            continue
+        drop(plate, pos(k), p)
+    color = BRANCH if c["kind"] == "variation" else "#fff281"
+
+    def at(h):
+        im = plate.copy()
+        d = ImageDraw.Draw(im)
+        if m:
+            x, y = pos(m)
+            u, v = pos(m[2:])
+            dx, dy = u - x, v - y
+            L = math.hypot(dx, dy)
+            t = (1 - math.cos(math.pi * min(1, max(0, (h - 2) / (HIT - 2))))) / 2
+            if h < HIT and c["capture"]:
+                drop(im, (u, v), c["capture"])
+
+            def arrow(w, col):
+                # Tách nét đường đi để vẫn đọc được quân ở giữa.
+                for k in range(0, int((L - 42) * t), 20):
+                    if any(
+                        math.hypot(
+                            x + dx * (k + 5) / L - pos(q)[0], y + dy * (k + 5) / L - pos(q)[1]
+                        )
+                        < 39
+                        for q in grid
+                        if q != m[2:]
+                    ):
+                        continue
+                    a = k / L
+                    b = min(k + 11, L - 42) / L
+                    d.line((x + dx * a, y + dy * a, x + dx * b, y + dy * b), col, w)
+
+            arrow(9, "#113535")
+            arrow(5, color)
+            d.ellipse((x - 12, y - 12, x + 12, y + 12), fill=color, outline=DARK, width=3)
+            drop(im, (x + t * dx, y + t * dy), grid[m[2:]], round(16 * math.sin(t * math.pi)))
+            if h >= HIT:
+                ex, ey = u - 43 * dx / L, v - 43 * dy / L
+                d.polygon(
+                    [(ex, ey)]
+                    + [
+                        (ex + (-19 * dx + q * dy) / L, ey + (-19 * dy - q * dx) / L)
+                        for q in (-13, 13)
+                    ],
+                    fill=color,
+                )
+                mark(d, m[2:], color)
+                if h < HIT + 10:
+                    mark(d, m[2:], color, 43 + 2 * (h - HIT))
+                if c["check"]:
+                    king = "K" if c["after"].split()[1] == "w" else "k"
+                    mark(d, next(k for k, p in grid.items() if p == king), "#ff422e")
+        if not m or h >= HIT:
+            for sq in c["marks"]:
+                mark(d, sq, "#74fff3")
+        if c["kind"] == "variation":
+            d.rectangle((2, 2, 837, 927), outline=BRANCH, width=7)
+        return im
+
+    return at
+
+
+def frames(plan, c):
+    base = banner(plan, c)
+    at = table(c)
+    stop = c["to_frame"] - c["from_frame"]
+    end = at(28)
+    h = 0
+    while h < stop:
+        f = c["from_frame"] + h
+        n = 1 if c["move"] and h < 28 else min(4, stop - h)
+        for j in (0, 1):
+            lead = int(c["before"].split()[1] == "b")
+            act = (2 if 6 <= h < 23 else 1 if h < 36 else 0) if c["move"] and lead == j else 0
+            base.paste(actor(j, (f // 4 + 17 * j) % 48, act), (13 + j * 1384, 98))
+        if c.get("comparison"):
+            d = ImageDraw.Draw(base)
+            d.rounded_rectangle((1412, 456, 1894, 652), 15, fill=DARK, outline=gold, width=2)
+            label(
+                d,
+                1653,
+                483,
+                "Trước lượt " + str(c["ply"] + (c["kind"] == "return")) + "   •   Điểm Đỏ (cp)",
+                26,
+                gold,
+            )
+            for k, (move, cp) in enumerate(c["comparison"]):
+                label(d, 1575, 527 + 46 * k, note(c["root"], move), 32)
+                label(d, 1802, 527 + 46 * k, f"{cp:+d}", 32, BRANCH if cp > 0 else COL[0])
+        base.paste(at(h) if n == 1 and h < 28 else end, (540, 2))
+        yield base, n
+        h += n
+
+
+def encode(plan, tmp):
+    with av.open(str(tmp), "w") as out:
+        st = out.add_stream("libx264", rate=FPS)
+        st.width, st.height = 1920, 1080
+        st.pix_fmt = "yuv420p"
+        st.options = {
+            "preset": "veryfast",
+            "crf": "18",
+            "threads": "3",
+            "g": "150",
+            "x264-params": "colorprim=bt709:transfer=bt709:colormatrix=bt709",
+        }
+        count = 0
+        for i, c in enumerate(plan["scenes"]):
+            for im, n in frames(plan, c):
+                v = av.VideoFrame.from_image(im).reformat(format="yuv420p", dst_colorspace="ITU709")
+                for _ in range(n):
+                    v.pts = count
+                    count += 1
+                    for p in st.encode(v):
+                        out.mux(p)
+            print(i, count, c["label"], flush=True)
+        require(count == plan["frames"], "Khung hình")
+        for p in st.encode():
+            out.mux(p)
+
+
+def render(src, preview=False):
+    plan = json.loads(src.read_text())
+    tmp = CACHE / (src.stem + ".mp4")
+    wav = tmp.with_suffix(".wav")
+    sound(plan, wav)
+    save(src.with_suffix(".timeline.json"), plan)
+    src.with_suffix(".srt").write_text(subtitles(plan["scenes"]))
+    if preview:
+        for i in [0, 14, 17, 20]:
+            c = plan["scenes"][i]
+            for frame, n in frames(plan, c):
+                if n > 1:
+                    break
+            frame.save(CACHE / f"preview{i}.jpg", quality=93)
+        return
+    encode(plan, tmp)
+    subprocess.run(
+        [
+            "ffmpeg",
+            "-y",
+            "-loglevel",
+            "error",
+            "-i",
+            str(tmp),
+            "-i",
+            str(wav),
+            "-c:v",
+            "copy",
+            "-c:a",
+            "aac",
+            "-ar",
+            "48000",
+            "-b:a",
+            "160k",
+            "-movflags",
+            "+faststart",
+            str(src.with_suffix(".mp4")),
+        ],
+        check=True,
+    )
+
+
+if __name__ == "__main__":
+    render(Path(sys.argv[1]), "--preview" in sys.argv)

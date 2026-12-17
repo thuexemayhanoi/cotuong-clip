@@ -15,3 +15,5 @@ Nhánh codex/xiangqi-knowledge-library-v5. Tái kiểm biên bản đã chạy v
 - KLIB-CP10a • Lưu biên bản AI đấu AI và kiểm 719 lượt trên nền CP07 — xem KLIB-V5.md.
 
 - KLIB-CP07b • Đối chứng NNUE và tách hai tiến trình Pikafish — xem KLIB-V5.md.
+
+- KLIB-CP11a • Khôi phục đoạn bình cờ và đối chiếu tiếng hình với nhật ký — xem KLIB-V5.md.

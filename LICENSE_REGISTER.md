@@ -62,17 +62,17 @@ https://huggingface.co/datasets?search=xiangqi
 
 Không có giấy phép chung. Xét từng tập.
 
-## vie • VieNeu V3 Turbo • REVIEW
+## vie • VieNeu V3 Turbo • USE
 
 https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/tree/b5daee790bf7f94da74232259b4d8388dd2b80a7
 
-Card ghi Apache 2.0. Kiểm quyền giọng preset trước khi công bố.
+Model card, mục FAQ về preset và audio thương mại, cho phép dùng giọng có sẵn theo Apache 2.0. Chỉ tổng hợp cục bộ, Hải Đăng trong gói vieneu 3.8.7. Không clone.
 
-## moss • MOSS Audio tokenizer • REVIEW
+## moss • MOSS Audio tokenizer • USE
 
 https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX
 
-Card ghi Apache 2.0, đối chiếu storm.sha256. Không kèm model.
+Card ghi Apache 2.0, đối chiếu storm.sha256. Chỉ giải mã âm thanh. Không kèm model.
 
 ## rig • Tài sản V3 • REVIEW
 

@@ -25,3 +25,7 @@ Kế thừa mã cục bộ trên CP07 bbea3a2. Chạy lại python -m klib.audit
 ## KLIB-CP07b • Đối chứng NNUE và tách hai tiến trình Pikafish
 
 Đã chạy 32 phép đo 500 nghìn đến 10 triệu nodes, 1/2/4 luồng, 128/512/1024 MiB. 16 kiểm thử đạt. Kiểm từng nước của ván Pikafish đấu Pikafish bằng hai PID độc lập. Ghi cờ research, không dùng mạng này cho kho thương mại. Xem BENCHMARK.md. Các cấu hình theo đồng hồ và theo nút tách riêng.
+
+## KLIB-CP11a • Khôi phục đoạn bình cờ và đối chiếu tiếng hình với nhật ký
+
+Giữ bộ dựng cục bộ đã dùng cho Mượn ngòi. Ván control 187 lượt chờ trọng tài. Đoạn thử 119,73 giây gồm 15 nửa nước, 2 lượt giả định, 1 lần về gốc, 26 câu, 3.592 khung hình đã giải mã. Báo cáo klib/evidence/clip.qa.json. Giọng cài sẵn của VieNeu được xác nhận theo FAQ về thương mại trong model card. Quyền công bố ảnh và duyệt người thật còn mở. Không đưa media vào Git.

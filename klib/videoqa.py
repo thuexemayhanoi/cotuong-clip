@@ -1,0 +1,171 @@
+"""Đối chiếu biên bản, phụ đề, điểm hạ quân, hình cuối mỗi cảnh và mẫu âm sau giải mã."""
+
+import json, sys, subprocess
+from pathlib import Path
+import av
+import numpy as np
+from scipy.signal import correlate, correlation_lags
+from scipy.io import wavfile
+from .audit import require, audit
+from .studio import BLOCK, RATE, HIT, table, subtitles, caption
+from . import save, digest, CACHE, OUT
+from engine import step, board, V, ff, up
+
+
+def sequence(plan, g):
+    scenes = plan["scenes"]
+    rows = g["rows"]
+    require(plan["players"] == g["players"] and plan["result"] == g["result"], "Nhầm ván")
+    last = None
+    position = None
+    root = None
+    frame = 0
+    stats = dict(main=0, variation=0, returns=0)
+    for c in scenes:
+        f, curr, m, n = c["before"], c["after"], c["move"], c["ply"]
+        require(c["from_frame"] == frame and frame < c["to_frame"], "Timeline")
+        require(
+            frame * BLOCK <= c["voice_start"]
+            and c["voice_start"] + c["voice_samples"] <= c["to_frame"] * BLOCK,
+            "Lời bình",
+        )
+        require(c["hit_frame"] == (frame + HIT if m else None), "Nhịp hạ quân")
+        frame = c["to_frame"]
+        require((step(f, m) if m else f) == curr, "Sai diễn biến")
+        require(
+            c["check"] == bool(m and ff.gives_check(V, f, [up(m)]))
+            and c["capture"] == (board(f).get(m[2:]) if m else None),
+            "Chiếu / ăn",
+        )
+        caption(c["text"])
+        if c["kind"] == "variation":
+            require(f == position and n == last, "Sai nhánh")
+            if root is None:
+                root = f
+            stats["variation"] += bool(m)
+        else:
+            require(
+                0 <= n <= len(rows) and curr == (rows[n - 1]["after"] if n else g["start"]),
+                "Sai bàn",
+            )
+            if c["kind"] == "return":
+                require(root == curr == f and n == last and not m, "Sai thế hoàn nguyên")
+                root = None
+                stats["returns"] += 1
+            else:
+                require(
+                    c["kind"] == "main" and root is None and (not position or f == position),
+                    "Nhảy thế",
+                )
+                require(last is None or n == last + bool(m), "Thiếu lượt")
+                if m:
+                    require(
+                        n and m == rows[n - 1]["move"] and f == rows[n - 1]["before"],
+                        "Sai thực chiến",
+                    )
+                    stats["main"] += 1
+                last = n
+        position = curr
+    require(root is None and frame == plan["frames"], "Nhánh hở hoặc sai thời lượng")
+    return stats
+
+
+def verify(src):
+    plan = json.loads(src.with_suffix(".timeline.json").read_text())
+    g = audit(OUT / plan["source"])
+    report = sequence(plan, g)
+    scenes = plan["scenes"]
+    require(src.with_suffix(".srt").read_text() == subtitles(scenes), "Sai SRT")
+    streams = json.loads(
+        subprocess.check_output(
+            ["ffprobe", "-v", "error", "-show_streams", "-of", "json", str(src)]
+        )
+    )["streams"]
+    v, a = streams
+    require(
+        v["codec_name"] == "h264"
+        and v["width"] == 1920
+        and v["height"] == 1080
+        and v["avg_frame_rate"] == "30/1"
+        and v["pix_fmt"] == "yuv420p",
+        "Định dạng hình",
+    )
+    require(
+        all(v[k] == "bt709" for k in ["color_space", "color_transfer", "color_primaries"]), "BT.709"
+    )
+    require(a["codec_name"] == "aac" and int(a["sample_rate"]) == RATE, "Định dạng tiếng")
+    diff = 1000 * max(abs(float(v[k]) - float(a[k])) for k in ["start_time", "duration"])
+    require(diff < 80, "Lệch hình tiếng")
+    probes = {c["to_frame"] - 2: c for c in scenes}
+    mae = []
+    count = 0
+    with av.open(str(src)) as reader:
+        reader.streams.video[0].thread_count = 2
+        for img in reader.decode(video=0):
+            require(abs(float(img.pts * img.time_base) - count / 30) < 0.0001, "PTS")
+            if count in probes:
+                c = probes[count]
+                expected = np.array(table(c)(50), dtype=float)
+                decoded = img.reformat(format="rgb24", src_colorspace="ITU709").to_ndarray()[
+                    2:932, 540:1380
+                ]
+                err = np.abs(decoded - expected)
+                tiles = err[15:915, 15:825].reshape(10, 90, 9, 90, 3).mean(axis=(1, 3, 4))
+                require(tiles.max() < 14, ("Bàn cờ", count, tiles.max()))
+                mae.append(float(tiles.max()))
+            count += 1
+    require(count == plan["frames"] and len(mae) == len(scenes), "Giải mã thiếu")
+    hz, ref = wavfile.read(CACHE / (src.stem + ".wav"), mmap=True)
+    require(hz == RATE and len(ref) == count * BLOCK, "Độ dài WAV")
+    data = subprocess.check_output(
+        ["ffmpeg", "-v", "error", "-xerror", "-i", str(src), "-map", "0:a", "-f", "s16le", "-"]
+    )
+    got = np.frombuffer(data, dtype="<i2")
+    require(abs(len(ref) - len(got)) < 1024 and abs(got.astype(np.int32)).max() < 32768, "Mẫu âm")
+    lags = []
+    peaks = []
+    for c in scenes:
+        for t in [
+            c["voice_start"] if c["voice_samples"] else None,
+            c["hit_frame"] * BLOCK if c["move"] else None,
+        ]:
+            if t is None:
+                continue
+            start = t - 2800
+            stop = min(len(got), t + 26000)
+            x, y = ref[start:stop].astype(float), got[start:stop].astype(float)
+            corr = correlate(y, x, method="fft")
+            best = corr.argmax()
+            lags.append(1000 * abs(int(correlation_lags(len(y), len(x))[best])) / RATE)
+            peaks.append(float(corr[best] / np.linalg.norm(x) / np.linalg.norm(y)))
+    require(max(lags) < 80 and min(peaks) > 0.86, "Lệch âm sau mã hóa")
+    report.update(
+        file=src.name,
+        sha256=digest(src),
+        game=plan["source"],
+        plies_checked=len(g["rows"]),
+        frames=count,
+        size="1920x1080",
+        fps=30,
+        video="H.264 BT.709",
+        audio="AAC 48000 Hz",
+        seconds=count / 30,
+        scenes=len(mae),
+        subtitles=sum(bool(c["text"]) for c in scenes),
+        max_cell_error=round(max(mae), 3),
+        duration_or_start_delta_ms=round(diff, 3),
+        max_pcm_lag_ms=max(lags),
+        min_audio_correlation=round(min(peaks), 4),
+        manual=[
+            "Nghe từng câu và kiểm phát âm",
+            "Xem trên điện thoại",
+            "Duyệt quyền hình và nội dung",
+            "Trọng tài WXF nếu có lặp",
+        ],
+    )
+    save(src.with_suffix(".qa.json"), report)
+    print(report)
+
+
+if __name__ == "__main__":
+    verify(Path(sys.argv[1]))
