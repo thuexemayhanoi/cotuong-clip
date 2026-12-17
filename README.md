@@ -28,3 +28,7 @@ python -m klib.audit out/v5/rapid/return
 ```
 
 Hai ván đổi màu lần lượt, mỗi bên dùng một tiến trình. Tùy chọn --single chạy một ván trong chính thư mục đích. Bỏ --nodes để đấu theo đồng hồ. Dùng PIKA_RESEARCH=1 bash klib/setup.sh riêng cho nghiên cứu nội bộ và chạy python -m klib.bench out/v5/cpu hoặc python -m klib.match out/v5/pika-duel --single --engines pika pika --nodes 1000000. Không dùng mạng pikafish.nnue cho bản thương mại khi chưa có quyền. Phiên bản và SHA bị khóa. Chạy unittest với python -m unittest discover -s klib -t .
+
+### XQF
+
+Đối chiếu trường dữ liệu với read_xqf.py trong https://pypi.org/project/cchess/1.25.5/ (mục License của gói ghi LGPL, tệp kèm và đầu mã ghi GPL, không đóng gói hay phụ thuộc thư viện). klib.xqf tự đọc v10 không mã hóa. Đường chính và nhánh được phát lại riêng với pyffish. Bỏ chú thích. Tệp rỗng, thiếu trường, phiên bản chưa hỗ trợ, cây quá lớn và nước sai đều bị từ chối. Dùng approved_import với tệp tự tạo, source local, SHA-256 đã kiểm độc lập. Không gán local cho bản số hóa của bên thứ ba. Vẫn hoãn nhập sách. Chạy lại thống kê chỉ cần cây metadata lưu ở cache/v5/corpus.json lấy từ https://api.github.com/repos/weiyinfu/xqp/git/trees/7a9a02f0b52f51511513267de7b9ff31dc05e0c2?recursive=1 và python -m klib.xqf.

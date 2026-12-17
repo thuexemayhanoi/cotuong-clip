@@ -29,3 +29,7 @@ Kế thừa mã cục bộ trên CP07 bbea3a2. Chạy lại python -m klib.audit
 ## KLIB-CP11a • Khôi phục đoạn bình cờ và đối chiếu tiếng hình với nhật ký
 
 Giữ bộ dựng cục bộ đã dùng cho Mượn ngòi. Ván control 187 lượt chờ trọng tài. Đoạn thử 119,73 giây gồm 15 nửa nước, 2 lượt giả định, 1 lần về gốc, 26 câu, 3.592 khung hình đã giải mã. Báo cáo klib/evidence/clip.qa.json. Giọng cài sẵn của VieNeu được xác nhận theo FAQ về thương mại trong model card. Quyền công bố ảnh và duyệt người thật còn mở. Không đưa media vào Git.
+
+## KLIB-CP03b • Xác minh chỉ mục và thử đọc XQF v10 với nhánh riêng
+
+Xác nhận 84 cây số, 8.287 blob XQF riêng biệt, tổng 16.104.536 byte theo metadata. 12 nhóm DRAFT. Không tải nội dung sách, không suy từ blob sang số ván. 0 tệp được cấp quyền, nhập, QA hay tích hợp. Ba kiểm thử mẫu tự tạo đạt, gồm nhánh rẽ, từ chối tệp lỗi và chặn nguồn. Phạm vi hiện có là XQF v10 không mã hóa.
