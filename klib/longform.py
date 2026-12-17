@@ -245,7 +245,8 @@ def deep(code, plies=None, threads=2):
     folder.mkdir(parents=True, exist_ok=True)
     run = folder / f"deep{len(list(folder.glob('*.uci')))}.uci"
     with UCI(run, threads=threads, hash_mb=256) as engine:
-        for n in plies or candidates(g):
+        extra = [int(k) for k in data.get("alternatives", {})]
+        for n in plies or sorted(set(candidates(g)) | set(extra)):
             path = folder / f"{n:03}.json"
             if path.exists():
                 continue
@@ -431,13 +432,14 @@ def check(code):
     require(all(1 <= len(v.split()) <= 5 and max(chapters) <= n for v in chapters.values()), "Tên chương")
     arts = {k: v[0] for k, v in found_arts(g).items()}
     named = []
+    side_facts = branch_facts(data, g)  # lời chính được nhắc nước của nhánh đã đo ở cùng lượt
     for k, tone, text in lines:
         require("|" not in text and not re.search(r"[\u4e00-\u9fff]", text), ("Ký tự", k))
         require(6 <= words(spoken(text)) <= 34, ("Độ dài câu", k, words(spoken(text))))
         require(tone != "C" or any(a <= k <= b for a, b in windows), ("Câu C ngoài cao trào", k))
-        extra = numbers(text) - numbers(base[k]) - numbers(base[0])
+        extra = numbers(text) - numbers(base[k]) - numbers(base[0]) - numbers(side_facts.get(k, ""))
         require(not extra, ("Số liệu mới", k, dict(extra)))
-        claims(text, k, base, rows, 0)
+        claims(text, k, base, rows, 0, side_facts.get(k, ""))
         hit = [a for a in set(arts.values()) | set(_library()) if a.lower() in text.lower()]
         require(len(hit) <= 1, ("Hai tên chiêu", k))
         if hit:

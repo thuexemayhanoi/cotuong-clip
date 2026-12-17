@@ -1,0 +1,149 @@
+{
+ "code": "C02",
+ "source": "c02b",
+ "title": "Pháo đầu Mã đội",
+ "opening": "đội hình Pháo đầu Mã đội dựng sẵn cho Đỏ: Pháo 2 bình 5, Mã 2 tiến 3, Tốt 5 tiến 1, Mã 3 tiến 5 (Mã đứng trên trung lộ, trước Pháo), Tốt 5 tiến 1 đổi Tốt giữa, Pháo 5 tiến 3 ăn Tốt chiếu, rồi Mã 5 tiến 4 áp sát. Các nước của Đen trong phần dựng sẵn do máy tự chọn: Mã 8 tiến 7, Mã 2 tiến 3, Sĩ 4 tiến 5, Xe 9 bình 8, Tốt 5 tiến 1 ăn Tốt, Mã 3 tiến 5 chặn chiếu. Đến lượt Đen đi",
+ "prefix": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "b9c7",
+  "e3e4",
+  "d9e8",
+  "g2e3",
+  "i9h9",
+  "e4e5",
+  "e6e5",
+  "e2e5",
+  "c7e6",
+  "e3f5"
+ ],
+ "alternatives": {
+  "1": "g6g5"
+ },
+ "chapters": {
+  "0": "Mã sắp vào cung",
+  "1": "Đen đổi Pháo",
+  "4": "Mã vào cung",
+  "7": "Xe Đen lấn sân",
+  "25": "Điểm máy chao đảo",
+  "30": "Đổi Xe giữa trận",
+  "34": "Pháo Mã đổi nhau",
+  "46": "Xe Đỏ đòi Tốt",
+  "57": "Tốt Đen hành quân",
+  "67": "Tốt Đen ăn Sĩ",
+  "74": "Mã Đỏ chiếu dồn",
+  "81": "Tượng Tốt đổi nhau",
+  "92": "Mã rời bàn cờ",
+  "101": "Xe đơn đấu Xe",
+  "118": "Chiếu giữa chính môn",
+  "133": "Đổi nốt Xe",
+  "135": "Tàn cuộc trống trải",
+  "234": "Hòa đếm tự nhiên"
+ },
+ "windows": [
+  [
+   1,
+   5
+  ],
+  [
+   30,
+   35
+  ],
+  [
+   67,
+   71
+  ],
+  [
+   74,
+   78
+  ],
+  [
+   92,
+   96
+  ],
+  [
+   130,
+   134
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "g6g5",
+    "f5g7"
+   ],
+   "text": [
+    "Thay vì đổi Pháo, Huyền Cơ có thể đẩy Tốt 7 tiến 1, nước đứng đầu bảng của máy.",
+    "Xích Long đáp Mã 4 tiến 3 ăn Mã Đen bên cánh, nhưng máy vẫn chấm Đen hơn, còn rõ hơn cả nước đổi Pháo."
+   ],
+   "back": "Mất Mã trước mà máy vẫn chấm Đen giữ thế tốt. Còn ván thật, Huyền Cơ chọn đổi Pháo."
+  },
+  "2": {
+   "line": [
+    "f5e7",
+    "c9e7"
+   ],
+   "text": [
+    "Thay vì cho Pháo bắn, Xích Long có thể cho Mã 4 tiến 5 nhảy thẳng vào giữa cung.",
+    "Đen đáp Tượng 3 tiến 5 bắt lại ngay, và máy thấy Đỏ còn thiệt hơn nước đã đi."
+   ],
+   "back": "Ván thật, Pháo Đỏ bắn trước, ta quay lại bàn cờ chính."
+  },
+  "5": {
+   "line": [
+    "g9e7",
+    "b0a2"
+   ],
+   "text": [
+    "Huyền Cơ cũng có thể bắt lại Mã bằng Tượng 7 tiến 5 từ cánh bên kia.",
+    "Đỏ đáp Mã 8 tiến 9, và máy thấy Đen kém hơn nước Tượng 3 tiến 5 của ván thật."
+   ],
+   "back": "Huyền Cơ đã chọn đúng con Tượng, ta trở về ván chính."
+  },
+  "30": {
+   "line": [
+    "b9b3",
+    "d3f3"
+   ],
+   "text": [
+    "Xích Long có thể chưa đổi Xe mà rút Pháo 8 thoái 6 về phòng thủ.",
+    "Đen đáp Xe trước bình 6, và máy thấy thế Đỏ xấu đi rõ rệt."
+   ],
+   "back": "Ván thật, Xích Long chọn đổi Xe, ta trở lại trận tiền."
+  },
+  "67": {
+   "line": [
+    "g9e7",
+    "d3e3"
+   ],
+   "text": [
+    "Thay vì ăn Sĩ, Huyền Cơ có thể đưa Tượng 7 tiến 5 giữ nhà.",
+    "Đỏ đáp Xe 6 bình 5, máy chấm lối này sát nút nước ăn Sĩ, chỉ nhỉnh rất nhẹ cho Đen."
+   ],
+   "back": "Hai lối gần ngang nhau, Huyền Cơ chọn đòn ăn Sĩ, ta trở lại."
+  },
+  "78": {
+   "line": [
+    "d7b6",
+    "d9e9"
+   ],
+   "text": [
+    "Mã Đỏ có thể lùi theo lối khác, Mã 6 thoái 8.",
+    "Đen đáp Tướng 4 bình 5, và máy thấy thế Đỏ sụp hẳn, nghiêng nặng về Đen."
+   ],
+   "back": "Xích Long chọn đúng đường lùi có chiếu, ta quay về ván chính."
+  },
+  "134": {
+   "line": [
+    "e0f0",
+    "a2c2"
+   ],
+   "text": [
+    "Thay vì Tượng ăn Xe, Xích Long có thể đi Tướng 5 bình 4.",
+    "Đen đáp Xe 1 bình 3, và máy thấy chiếu bí, có lợi cho Đen."
+   ],
+   "back": "May thay, Tượng Đỏ đã ăn Xe, ta trở về tàn cuộc thật."
+  }
+ }
+}
