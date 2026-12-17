@@ -53,3 +53,7 @@ Selector kiểm seal, nhật ký UCI, diễn biến và kết quả trước khi
 ## KLIB-CP04 • Mở kho SQLite đã kiểm, phiên bản khai cuộc và tra cứu khi đấu
 
 Đã phát lại và lưu 3 đường khai cuộc do máy tự đấu, 16 lượt mỗi đường. Qua thử đổi phiên bản, rollback rồi khôi phục, 9 phiên bản gồm cả lịch sử. 3 ván, 763 bố trí phân biệt theo bên đi và 823 bản ghi kể cả 3 thế đầu. Dữ liệu tra cứu chỉ tư vấn. Chưa huấn luyện NNUE. 12 thế chiến thuật có MultiPV, 3.834 thế KR-k bên Đỏ đi đưa tới thắng và 666 sát cục nằm trong số đó. Dữ liệu bên ngoài chưa nhập.
+
+## KLIB-CP05 • Chứng cứ tàn cuộc và hậu kiểm chiến thuật
+
+Bảng KR-k tự tính có 8.748 thế, 8.640 chứng minh Đỏ thắng (kể cả thế đã hết nước), 108 để mở. Không dùng làm phán quyết khi có lịch sử hoặc đồng hồ đếm. Đối chiếu 33 lượt hậu kiểm sâu cho ba ván chính, ngân sách tăng so với ván gốc. Máy có thể dừng trước ngân sách ở thế sát hoặc buộc đi. Các lần tìm ở lượt 283–288 thuộc ván masters xác nhận đòn pháo mượn tướng rồi mở đường xe. Bản ghi gốc và kết quả xem klib/evidence/games.qa.json. Sổ tuyển cuối thêm ván masters sau khi đã chốt phim lượt đi.

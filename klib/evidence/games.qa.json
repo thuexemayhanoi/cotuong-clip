@@ -1,0 +1,2716 @@
+[
+  {
+    "game": "rapid/first",
+    "seal": "b6e397046e655d2b18e6ee81d144e390c0315e0b247c57e24294754e734bbdbb",
+    "players": [
+      "Xích Long",
+      "Huyền Cơ"
+    ],
+    "result": "1/2-1/2",
+    "reason": "WXF 3.2D / 8 đếm tự nhiên",
+    "mode": "rapid",
+    "budget": null,
+    "plies": 276,
+    "checks": 11,
+    "captures": 18,
+    "nodes": 1155949725,
+    "median_depth": 28.0,
+    "seconds": 2492.0650191760096,
+    "pid": [
+      5047,
+      5068
+    ],
+    "mate": false,
+    "reviews": {
+      "first-deep": {
+        "searches": 15,
+        "seconds": 140.04588725500017,
+        "details": [
+          {
+            "ply": 13,
+            "exclude": false,
+            "budget": 5000000,
+            "nodes": 5000234,
+            "bestmove": "b0b9",
+            "played": "b0b9",
+            "seconds": 12.253548272000018,
+            "token": "7ea9b97a4ad86faae3564958420ad9a96d22913708855e8048886d60675bec31"
+          },
+          {
+            "ply": 23,
+            "exclude": false,
+            "budget": 5000000,
+            "nodes": 5001221,
+            "bestmove": "e3e4",
+            "played": "d4e6",
+            "seconds": 11.157535577999994,
+            "token": "d6c023c9896017a9c87daae944b0d04d471c3ec788585053295426300a438945"
+          },
+          {
+            "ply": 30,
+            "exclude": false,
+            "budget": 5000000,
+            "nodes": 5000113,
+            "bestmove": "g7e6",
+            "played": "g7e6",
+            "seconds": 11.461997769000021,
+            "token": "365148397e13acdc9d1a9bf2fe436d0418850ae9c64dfb872c2bd8463b09742d"
+          },
+          {
+            "ply": 31,
+            "exclude": false,
+            "budget": 5000000,
+            "nodes": 5001448,
+            "bestmove": "e2e6",
+            "played": "e2e6",
+            "seconds": 10.096973372000036,
+            "token": "245b1f8a865ce93eae57eb0fb67ad8a51d078f15d40f9a4f257bbc6eea1646f4"
+          },
+          {
+            "ply": 41,
+            "exclude": false,
+            "budget": 6518375,
+            "nodes": 6519445,
+            "bestmove": "b4e4",
+            "played": "b4e4",
+            "seconds": 12.90591397999998,
+            "token": "8e3e8124146a5070f4091249bf063e00c3629060a2577bb3db9448165e65ba1a"
+          },
+          {
+            "ply": 42,
+            "exclude": false,
+            "budget": 5000000,
+            "nodes": 5002927,
+            "bestmove": "i4e4",
+            "played": "i4e4",
+            "seconds": 10.19945222199999,
+            "token": "da82513bd77b6e27126b53db7035ed1064eb462c508996733949da87a5afb571"
+          },
+          {
+            "ply": 45,
+            "exclude": false,
+            "budget": 5686161,
+            "nodes": 5688903,
+            "bestmove": "e5e7",
+            "played": "e5e7",
+            "seconds": 10.664907641000013,
+            "token": "e002bd5384d17e7dcfc13f3fa2fe27e1713bfae5fbc945479b44bc3c34d3601a"
+          },
+          {
+            "ply": 46,
+            "exclude": false,
+            "budget": 5000000,
+            "nodes": 5002223,
+            "bestmove": "e4e7",
+            "played": "e4e7",
+            "seconds": 8.069060999000044,
+            "token": "86188547e94eb0ef86f1a740f9ef8a1a12a4944ac2df50d540ec3d283d851bc1"
+          },
+          {
+            "ply": 47,
+            "exclude": false,
+            "budget": 7315481,
+            "nodes": 7316463,
+            "bestmove": "h0h3",
+            "played": "h0h3",
+            "seconds": 10.315045466000015,
+            "token": "8c2f63984223ea3868df85a98711cc829cf0349af30a16205ccd0cc055cc0267"
+          },
+          {
+            "ply": 68,
+            "exclude": false,
+            "budget": 5277147,
+            "nodes": 5279034,
+            "bestmove": "g5g0",
+            "played": "g5g0",
+            "seconds": 7.0700055739999925,
+            "token": "472c8b5dc8b2ca98a279c7806f8d28f91801feb9b7c3613f0062d59cd0d528ef"
+          },
+          {
+            "ply": 89,
+            "exclude": false,
+            "budget": 5000000,
+            "nodes": 5000664,
+            "bestmove": "f3f0",
+            "played": "f3f0",
+            "seconds": 7.78872783700001,
+            "token": "a31e9cbbed35522c1e52308bdb808b699317618fb589992abafc3e9317ca40e5"
+          },
+          {
+            "ply": 91,
+            "exclude": false,
+            "budget": 5000000,
+            "nodes": 5002511,
+            "bestmove": "e0f0",
+            "played": "e0f0",
+            "seconds": 9.555514343000027,
+            "token": "f4e40ffaa69534a60a08a747a7e5cb57a2887352115d0b78b64c7d7106eafbf4"
+          },
+          {
+            "ply": 99,
+            "exclude": false,
+            "budget": 5278056,
+            "nodes": 5281511,
+            "bestmove": "d5c7",
+            "played": "d5c7",
+            "seconds": 9.136912259000042,
+            "token": "d1e3b159fe988435e834a47dacd4e8842c40079794f2ddf44025962416f79ac2"
+          },
+          {
+            "ply": 176,
+            "exclude": false,
+            "budget": 5495617,
+            "nodes": 5495626,
+            "bestmove": "h3h4",
+            "played": "h3a3",
+            "seconds": 5.185139962999983,
+            "token": "2a6e09b14e9b83a8c68785b6d7b0de2c5f1f3e2e1b8237303b5166f6b77348f4"
+          },
+          {
+            "ply": 231,
+            "exclude": false,
+            "budget": 5000000,
+            "nodes": 5001495,
+            "bestmove": "f4g6",
+            "played": "f4g6",
+            "seconds": 4.1851519800000005,
+            "token": "3f770d7162f45e8928e0741f7dcea0db4a4cd6604006a51866e56211d493040b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "game": "rapid/return",
+    "seal": "0cd711f3b4d82169065d29444edb550dea63929f939e61c98d2ee1d9443f5af4",
+    "players": [
+      "Huyền Cơ",
+      "Xích Long"
+    ],
+    "result": "1/2-1/2",
+    "reason": "WXF 3.2D / 8 đếm tự nhiên",
+    "mode": "rapid",
+    "budget": null,
+    "plies": 256,
+    "checks": 6,
+    "captures": 19,
+    "nodes": 1128989664,
+    "median_depth": 26.0,
+    "seconds": 2382.011066727994,
+    "pid": [
+      5046,
+      5061
+    ],
+    "mate": false,
+    "reviews": {
+      "return-deep": {
+        "searches": 7,
+        "seconds": 59.92116013699956,
+        "details": [
+          {
+            "ply": 33,
+            "exclude": false,
+            "budget": 5362589,
+            "nodes": 5363267,
+            "bestmove": "h6h4",
+            "played": "h6h4",
+            "seconds": 6.764721380999845,
+            "token": "9c00cbe022d8ace5b89ef61a664d60b3e29f0285e0682b9967fe21c7e9c5f6f0"
+          },
+          {
+            "ply": 34,
+            "exclude": false,
+            "budget": 6177661,
+            "nodes": 6177834,
+            "bestmove": "h5h4",
+            "played": "h5h4",
+            "seconds": 7.840823135999926,
+            "token": "8109b5d772ca53326823b5ad3976db5f4b34efae9853bc5c3e0bdfe0cfc94189"
+          },
+          {
+            "ply": 35,
+            "exclude": false,
+            "budget": 5138519,
+            "nodes": 5141591,
+            "bestmove": "i0h0",
+            "played": "i0h0",
+            "seconds": 7.518627444999993,
+            "token": "5b46996c437aadea026efc5bb91f1cf72b90462c9ef388b6efcab272ad038ffc"
+          },
+          {
+            "ply": 36,
+            "exclude": false,
+            "budget": 5000000,
+            "nodes": 5003538,
+            "bestmove": "h4h0",
+            "played": "h4h0",
+            "seconds": 8.62728823999987,
+            "token": "e3bd153e0ce3cf3b19d6cb1a837f770e92e57b57f67ec95cd33af0deeb87fccb"
+          },
+          {
+            "ply": 37,
+            "exclude": false,
+            "budget": 6256802,
+            "nodes": 6257648,
+            "bestmove": "g2h0",
+            "played": "g2h0",
+            "seconds": 11.555181063999953,
+            "token": "9496f952885172998ae65897b5c070697f7eb71ec408e2fca414a37d16a9ede2"
+          },
+          {
+            "ply": 155,
+            "exclude": false,
+            "budget": 8650803,
+            "nodes": 8652890,
+            "bestmove": "d0e1",
+            "played": "f8e8",
+            "seconds": 11.818725659999927,
+            "token": "dfe0194d1fd8a19e4ed099cf6d84f8c7142f0d16c6aba72783e8173cd82010f5"
+          },
+          {
+            "ply": 156,
+            "exclude": false,
+            "budget": 5000000,
+            "nodes": 5002452,
+            "bestmove": "f7e8",
+            "played": "f7e8",
+            "seconds": 5.795793211000046,
+            "token": "72340cd03a910677cf963d22c585e6cb8c507d0411fc494ac779c0324f63d746"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "game": "masters",
+    "seal": "1c9152db37f5349430ddfdcd6b82979b24c5127fe1c0cdd0c1f5062313027560",
+    "players": [
+      "Xích Long",
+      "Huyền Cơ"
+    ],
+    "result": "0-1",
+    "reason": "WXF 3.1A hết nước",
+    "mode": "nodes",
+    "budget": 5000000,
+    "plies": 288,
+    "checks": 38,
+    "captures": 28,
+    "nodes": 1421161380,
+    "median_depth": 23.0,
+    "seconds": 1340.2195009620004,
+    "pid": [
+      1304,
+      1324
+    ],
+    "mate": true,
+    "reviews": {
+      "masters-deep": {
+        "searches": 11,
+        "seconds": 73.81526591700026,
+        "details": [
+          {
+            "ply": 169,
+            "exclude": false,
+            "budget": 10000000,
+            "nodes": 10001137,
+            "bestmove": "g9f9",
+            "played": "g9f9",
+            "seconds": 17.084094250999897,
+            "token": "ee78beea287787a6603bc5f174c4c8b36cb19e863646be79d31609af7ee2587b"
+          },
+          {
+            "ply": 170,
+            "exclude": false,
+            "budget": 10000000,
+            "nodes": 10002357,
+            "bestmove": "e9f9",
+            "played": "e9f9",
+            "seconds": 12.591578064000032,
+            "token": "041845d2b676084b556c5846d048ed5992e0a083835fe1ca76a6bb1e795a112a"
+          },
+          {
+            "ply": 171,
+            "exclude": false,
+            "budget": 10000000,
+            "nodes": 10000729,
+            "bestmove": "f4f7",
+            "played": "f4f7",
+            "seconds": 12.645316804000004,
+            "token": "35b5549354bea0fbd42496b1a95f849f793ba2dd233ac189b37a0650a8e0dc05"
+          },
+          {
+            "ply": 200,
+            "exclude": false,
+            "budget": 10000000,
+            "nodes": 10002241,
+            "bestmove": "e1b1",
+            "played": "f7f2",
+            "seconds": 9.016650294000101,
+            "token": "37458fa780c5adb87f7ec2a3ddafd0f893e3e678b1023b6cfc58f74dabef1bf6"
+          },
+          {
+            "ply": 215,
+            "exclude": false,
+            "budget": 10000000,
+            "nodes": 10000265,
+            "bestmove": "e5f5",
+            "played": "e5c5",
+            "seconds": 8.431080949000034,
+            "token": "384562fc814003a574f3da19a82291b9095038b3c8646525a6274386b54bcb53"
+          },
+          {
+            "ply": 283,
+            "exclude": false,
+            "budget": 10000000,
+            "nodes": 375280,
+            "bestmove": "b9b2",
+            "played": "b9b2",
+            "seconds": 0.15542993999997634,
+            "token": "d9ee5934811df656dcf0431738756f5068fc4a3669172dd48832e3a4b9d795a1"
+          },
+          {
+            "ply": 284,
+            "exclude": false,
+            "budget": 10000000,
+            "nodes": 10000845,
+            "bestmove": "e4f4",
+            "played": "e4f4",
+            "seconds": 6.438777801000015,
+            "token": "01a085001baf4392bf2e0121e556f10dcbbab76845b12e8246aa3ea2dc34f1d9"
+          },
+          {
+            "ply": 285,
+            "exclude": false,
+            "budget": 10000000,
+            "nodes": 18888,
+            "bestmove": "b2f2",
+            "played": "b2f2",
+            "seconds": 0.00973754500000723,
+            "token": "1aca4b5f81100d984222a3a5a09fa59dcaa33d7e073d1adbcb71fa075ecacb4d"
+          },
+          {
+            "ply": 286,
+            "exclude": false,
+            "budget": 10000000,
+            "nodes": 10001381,
+            "bestmove": "f0f2",
+            "played": "f0f2",
+            "seconds": 7.414340734000007,
+            "token": "515ba9774d1f41898215e73815edb0e9c0eb88ed814fbc96acfe94f5b1d1ad86"
+          },
+          {
+            "ply": 287,
+            "exclude": false,
+            "budget": 10000000,
+            "nodes": 1116,
+            "bestmove": "f1f0",
+            "played": "f1f0",
+            "seconds": 0.0029156260000036127,
+            "token": "b1bece89595ab367c69d397cdbd3f8c45adf7dbd173eb975859cac501e73d090"
+          },
+          {
+            "ply": 288,
+            "exclude": false,
+            "budget": 10000000,
+            "nodes": 39692,
+            "bestmove": "f2a2",
+            "played": "f2a2",
+            "seconds": 0.025343909000184794,
+            "token": "c35ddffb831722570c22a734ec7ee3babb097b99895ee1f97c0912792a370585"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "game": "control",
+    "seal": "a87311a05e1f6e896ac04ac241cb2b99e012432d6689fc136a20669baf59f0e6",
+    "players": [
+      "Xích Long",
+      "Huyền Cơ"
+    ],
+    "result": "*",
+    "reason": "WXF 3.2B / 19–20 cần xét chuỗi đuổi",
+    "mode": "nodes",
+    "budget": 500000,
+    "plies": 187,
+    "checks": 17,
+    "captures": 22,
+    "nodes": 93063819,
+    "median_depth": 20,
+    "seconds": 211.97696740600077,
+    "pid": [
+      5358,
+      5366
+    ],
+    "mate": false,
+    "reviews": {
+      "control-review": {
+        "searches": 187,
+        "seconds": 158.6205345399976,
+        "details": [
+          {
+            "ply": 1,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650060,
+            "bestmove": "h2e2",
+            "played": "b2e2",
+            "seconds": 1.4368082689998118,
+            "token": "055d8929e6bb8630c610636c796ca2f810973f9f1b7217da5291bfe12349992d"
+          },
+          {
+            "ply": 2,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650083,
+            "bestmove": "b9c7",
+            "played": "b9c7",
+            "seconds": 1.439154750999478,
+            "token": "62762b6dd0dfcbe6e35e88b35ced3d635d2ee9ef5ba667e2f6c8ae6844e3b313"
+          },
+          {
+            "ply": 3,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650648,
+            "bestmove": "b0c2",
+            "played": "b0c2",
+            "seconds": 1.3972764919999463,
+            "token": "28c46af8c2da85492d94cbe487f6a6ac5ccee9cddd0a9d0f704d5702489e1391"
+          },
+          {
+            "ply": 4,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650991,
+            "bestmove": "a9b9",
+            "played": "a9b9",
+            "seconds": 1.606498303999615,
+            "token": "628032dd93c434b7304a3e0546e92ff73a196e41bb2a3b263105a1be4d218fed"
+          },
+          {
+            "ply": 5,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650568,
+            "bestmove": "a0b0",
+            "played": "a0b0",
+            "seconds": 1.5545955329998833,
+            "token": "0589537e9b6befeb15557c9f0c2a0cbc88d6aa50acfcdfe22c6544cb902b455b"
+          },
+          {
+            "ply": 6,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651504,
+            "bestmove": "c6c5",
+            "played": "c6c5",
+            "seconds": 1.5318219219998355,
+            "token": "6bfc48173fe2e03dabddfc52ed21f41c7e9a926a5a7679ea731a9d0781417690"
+          },
+          {
+            "ply": 7,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651642,
+            "bestmove": "b0b6",
+            "played": "h0g2",
+            "seconds": 1.4914685849998932,
+            "token": "8cc132c0bb5a27a31bfc86ca1b4d89ef97e40a82985184f882307e88cb63ad0f"
+          },
+          {
+            "ply": 8,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651046,
+            "bestmove": "b7b3",
+            "played": "b7b3",
+            "seconds": 1.485169250000581,
+            "token": "2c4bfca06cfe4e3df6ecb1f90592e1a7089b921cc2acfa4f3c414ace7a030324"
+          },
+          {
+            "ply": 9,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650210,
+            "bestmove": "c2a1",
+            "played": "c2a1",
+            "seconds": 1.5698818979999487,
+            "token": "07fe47b443fdca6bf5b282351568061abec19ce1868f42e844c1dc039f6cfae4"
+          },
+          {
+            "ply": 10,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650817,
+            "bestmove": "b3b2",
+            "played": "b3b2",
+            "seconds": 1.8976512560002448,
+            "token": "11973ea24b9d4ad90edf34897b0e58524cf180fd2f9257c832ae461048f5a661"
+          },
+          {
+            "ply": 11,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650052,
+            "bestmove": "g3g4",
+            "played": "g3g4",
+            "seconds": 1.500501085999531,
+            "token": "7cf3c69d73e3bfc5ef7f53f4c4fdd0629367e3fc3dcd65ece91894a100c6fd18"
+          },
+          {
+            "ply": 12,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650634,
+            "bestmove": "b9b7",
+            "played": "b9b7",
+            "seconds": 1.3821899810000104,
+            "token": "750c9e8ac288cfb48cc3e2314512bf899de6030f357c33b8321b373752185bf5"
+          },
+          {
+            "ply": 13,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651489,
+            "bestmove": "a1c2",
+            "played": "h2h9",
+            "seconds": 1.5477325359997849,
+            "token": "f649a07075232c8b24d38aa3a93685152cac88daf8335a1e7bb746fddc46f7f9"
+          },
+          {
+            "ply": 14,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651156,
+            "bestmove": "b2g2",
+            "played": "b2g2",
+            "seconds": 2.012417560999893,
+            "token": "633fa5e8f951dec39c9c72154aec6d5ab146ed524414e2e786b74872bf2e8007"
+          },
+          {
+            "ply": 15,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650938,
+            "bestmove": "b0b7",
+            "played": "b0b7",
+            "seconds": 1.429906989000301,
+            "token": "b37141e785ef114d18cc83a9069a9a026f388b9a385d0dba86c07bf06df33356"
+          },
+          {
+            "ply": 16,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650523,
+            "bestmove": "h7b7",
+            "played": "h7b7",
+            "seconds": 1.4259959379996872,
+            "token": "cc464388a7d5e64bff2fa12ecca5354a04cd18ae12501790ed332b267ac17343"
+          },
+          {
+            "ply": 17,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650886,
+            "bestmove": "i0h0",
+            "played": "i0h0",
+            "seconds": 1.4510312700003851,
+            "token": "00666362c5f300f9fa19c7906adfb35808de70b5608168b8bb8f982f395bd47f"
+          },
+          {
+            "ply": 18,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650335,
+            "bestmove": "i9i7",
+            "played": "i9i7",
+            "seconds": 1.4163562599997022,
+            "token": "49c6be9cf0088a6fd14a64b78fef3b3a3178202f5dc09a8b9d7496a9dbe12247"
+          },
+          {
+            "ply": 19,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650528,
+            "bestmove": "h9h6",
+            "played": "h9h6",
+            "seconds": 1.4480248249992655,
+            "token": "870bd51cd913dbd109760a309a5ec31ed91004ac2db5e6e16f61666d72fd1324"
+          },
+          {
+            "ply": 20,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 652595,
+            "bestmove": "i7h7",
+            "played": "i7f7",
+            "seconds": 1.2105907100003606,
+            "token": "b15cc7a5ac2aaba181ba7f52d4e34c16a796fadfd5194ae4d9fa1298b8fefb06"
+          },
+          {
+            "ply": 21,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651822,
+            "bestmove": "h0h5",
+            "played": "h0h5",
+            "seconds": 0.9182355159991857,
+            "token": "233dec7b8cdb6ec93547d4cced5055ae347778b6711205e4b9254e87818ef0e0"
+          },
+          {
+            "ply": 22,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650939,
+            "bestmove": "c9e7",
+            "played": "c9e7",
+            "seconds": 0.9307469669993225,
+            "token": "81a29e0c37df4505b20b6d0cfb938baab54088ecc7a61aa8bf90b5456e10ecf6"
+          },
+          {
+            "ply": 23,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651319,
+            "bestmove": "h6e6",
+            "played": "e2e6",
+            "seconds": 0.9141615219996311,
+            "token": "8dc361e35aa135d1d1a5a0cade37eefb9024af615c070ac387734c9f049693e0"
+          },
+          {
+            "ply": 24,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650656,
+            "bestmove": "c7e6",
+            "played": "c7e6",
+            "seconds": 0.8894839009999487,
+            "token": "88bb903ed9064e75c56d8fd67ccec4e7d86a8b41f84b5b7facb2e2068ee503dd"
+          },
+          {
+            "ply": 25,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650679,
+            "bestmove": "h6e6",
+            "played": "h6e6",
+            "seconds": 0.8771863020001547,
+            "token": "3789ace353d84f18190551b30de1e6cdc8374560587475490417c29654607622"
+          },
+          {
+            "ply": 26,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651613,
+            "bestmove": "f9e8",
+            "played": "f9e8",
+            "seconds": 0.8514658089998193,
+            "token": "a6e07368f7d847a2188ee375f080d1e9dd44caaa857a92b582e54d07b0a3c995"
+          },
+          {
+            "ply": 27,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650628,
+            "bestmove": "e6i6",
+            "played": "e6i6",
+            "seconds": 0.902407194999796,
+            "token": "597d137366d32b9d103b788baad676fa6a09a5cbef87513bdced3432d60bccfe"
+          },
+          {
+            "ply": 28,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651690,
+            "bestmove": "b7b0",
+            "played": "b7b1",
+            "seconds": 0.9057957079994594,
+            "token": "fddc066af0588b026fefbfad829e7c0bec76f8f14a3a6558a5c0148f217d9b74"
+          },
+          {
+            "ply": 29,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650877,
+            "bestmove": "h5h3",
+            "played": "h5h3",
+            "seconds": 0.9434132540000064,
+            "token": "b39eb2a14f21256b18bdf475b1ba91aca4cf2053f2d817a36c6faeb722c5dfd8"
+          },
+          {
+            "ply": 30,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651805,
+            "bestmove": "b1g1",
+            "played": "f7f4",
+            "seconds": 0.8479827220007792,
+            "token": "2627bf9cf2acc29fe141a3cf6c5198a0d483075c7599e405e27861f51e5c2b79"
+          },
+          {
+            "ply": 31,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650469,
+            "bestmove": "g0e2",
+            "played": "f0e1",
+            "seconds": 0.8853690589994585,
+            "token": "e450bbfc55c4de027a3105a669c63229237815fdd77a9c4e9c0b4e5568760e8f"
+          },
+          {
+            "ply": 32,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 652056,
+            "bestmove": "f4g4",
+            "played": "f4g4",
+            "seconds": 0.868485609000345,
+            "token": "efc59568627631d44cd4e95c362cb6a4fd83fde080ac69cb8961e280007ca952"
+          },
+          {
+            "ply": 33,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651567,
+            "bestmove": "g0e2",
+            "played": "g0e2",
+            "seconds": 0.9563992210005381,
+            "token": "bd1e9c9b54759de1dec6791d306ae1adbae3f17bcd94a9b287262f3dd009436c"
+          },
+          {
+            "ply": 34,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651685,
+            "bestmove": "g4b4",
+            "played": "g4b4",
+            "seconds": 0.8410083779999695,
+            "token": "19eda7624cdb763c9c0fe07661e34b9819f52eb786dab203d7d2c4b66facaad5"
+          },
+          {
+            "ply": 35,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651740,
+            "bestmove": "h3g3",
+            "played": "h3g3",
+            "seconds": 0.8493145620004725,
+            "token": "1417c54fa5b9ec6d892ed48064c2c0ae99f02b79fe8a4ed9fc4928bdb949a583"
+          },
+          {
+            "ply": 36,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650435,
+            "bestmove": "g2g1",
+            "played": "g2g1",
+            "seconds": 0.8255711589999919,
+            "token": "a9c9dad2e6ecf0d7c80231a37ff939c4ec3741ba645791135f2f3db31b5d9f91"
+          },
+          {
+            "ply": 37,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650993,
+            "bestmove": "g3g6",
+            "played": "g3g6",
+            "seconds": 0.8038867940003911,
+            "token": "1db07d2a670363dd272913be357cfc2fb4e0705b2129ca9c110a921bf4c11b11"
+          },
+          {
+            "ply": 38,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650396,
+            "bestmove": "e8f9",
+            "played": "e8f9",
+            "seconds": 0.8082640709999396,
+            "token": "d64286279f323e5542d1ab6e2fe48c49619b4ec75dc3f08c30e9d2b8857f3d0e"
+          },
+          {
+            "ply": 39,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651321,
+            "bestmove": "i6i5",
+            "played": "i6i4",
+            "seconds": 0.839466624999659,
+            "token": "c82748483169267187647a6a220b59b86facef858ca175b04a7ea5a281021325"
+          },
+          {
+            "ply": 40,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651325,
+            "bestmove": "b4h4",
+            "played": "b4h4",
+            "seconds": 0.7872223659996962,
+            "token": "c49499becd3f6268c09786e0fc080310d7eee6112a2da693876b3a5d4c7c288c"
+          },
+          {
+            "ply": 41,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651318,
+            "bestmove": "a1b3",
+            "played": "a1b3",
+            "seconds": 0.8144281300001239,
+            "token": "928c436d01404ac6a7f4702a7337c677ce380b4ae59babfbd18b3ebcad36add8"
+          },
+          {
+            "ply": 42,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650123,
+            "bestmove": "g1i1",
+            "played": "g1i1",
+            "seconds": 0.775333468000099,
+            "token": "07887eb03c222f1ead93a17609099eaa61baab72721b8a718a5305df3b839981"
+          },
+          {
+            "ply": 43,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651384,
+            "bestmove": "c3c4",
+            "played": "c3c4",
+            "seconds": 0.7773819300000469,
+            "token": "260b27f9763c2a8b80750af88f10b62a9c854a182295eefc3577377dfc2d1f65"
+          },
+          {
+            "ply": 44,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651812,
+            "bestmove": "i1i4",
+            "played": "i1i4",
+            "seconds": 0.775691107000057,
+            "token": "ac72614454c4c1e43102d9813e1db60d49881aebbf775e08bbd1a9e1e0bf7605"
+          },
+          {
+            "ply": 45,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650318,
+            "bestmove": "i3i4",
+            "played": "i3i4",
+            "seconds": 0.7911649970001235,
+            "token": "c8de9044341f004be3b2d78b700b1cd9f330224b99ff25b9c84f54d0001a5694"
+          },
+          {
+            "ply": 46,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 652459,
+            "bestmove": "c5c4",
+            "played": "c5c4",
+            "seconds": 0.7995406929994715,
+            "token": "730b4518bef8a04cc2dc9bc9ce27ad30ecdacd4148594906007a61b42ab54f59"
+          },
+          {
+            "ply": 47,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650421,
+            "bestmove": "b3d2",
+            "played": "b3d2",
+            "seconds": 0.764288858999862,
+            "token": "5e375b75d86811b2b16c7a9aa128517946e221d1b47a3136a51e6d38e4ce1d84"
+          },
+          {
+            "ply": 48,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651473,
+            "bestmove": "b1b8",
+            "played": "b1b8",
+            "seconds": 0.766658510000525,
+            "token": "8780bc91a10ea26be48d0272696745b558ad6883b42095beada3b97be936e8bb"
+          },
+          {
+            "ply": 49,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651408,
+            "bestmove": "d2c4",
+            "played": "d2c4",
+            "seconds": 0.8033312259995,
+            "token": "1bac9751ff95e221a8994c53c151b35e24dafe7c4444f80c746a3c0cb29c96b2"
+          },
+          {
+            "ply": 50,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650171,
+            "bestmove": "h4i4",
+            "played": "h4i4",
+            "seconds": 0.7760856389995752,
+            "token": "67f8a99f9488451c9dba0d3b79b6ce439c11778e3e5adb48495492ba2aeb4f1e"
+          },
+          {
+            "ply": 51,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651782,
+            "bestmove": "c4b6",
+            "played": "c4d6",
+            "seconds": 0.7826500390001456,
+            "token": "cc1abeff70d74e54f3cbf1c15092f3c8427fba15f6934760210ef265b83875fa"
+          },
+          {
+            "ply": 52,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650610,
+            "bestmove": "i4i8",
+            "played": "i4i0",
+            "seconds": 0.7687075089997961,
+            "token": "b65b7eaa51a8d7e4ad3b81b6153114ca25a658aab9d598ca2c679136980fd3f2"
+          },
+          {
+            "ply": 53,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650987,
+            "bestmove": "e1f0",
+            "played": "e1f0",
+            "seconds": 0.8589214710000306,
+            "token": "d2273caed80cb40fdef8e4d2d9e041b2883d1bc74783b82d4d86cf69a3918a73"
+          },
+          {
+            "ply": 54,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651603,
+            "bestmove": "i0i8",
+            "played": "i0i8",
+            "seconds": 0.8045606679997945,
+            "token": "ffe7bfda4ca820198ef4c166923552c35a9326f8344d5d194894fb0195eac7f8"
+          },
+          {
+            "ply": 55,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 658075,
+            "bestmove": "e3e4",
+            "played": "e3e4",
+            "seconds": 0.8892489560003014,
+            "token": "b9a79c2c35fe9a29612fd2de4a35af375a31aacb9343acc83c28769408ad295b"
+          },
+          {
+            "ply": 56,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650281,
+            "bestmove": "a6a5",
+            "played": "a6a5",
+            "seconds": 0.7984256219997405,
+            "token": "d173059a8eaba9b73a30f9a0a91107f020e5985f9f19a0c4750faff4cd6cdce9"
+          },
+          {
+            "ply": 57,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650143,
+            "bestmove": "e4e5",
+            "played": "e4e5",
+            "seconds": 0.7602405210000143,
+            "token": "0ec51f760cccc1f52f82a8bbf91dfb2f321aca9b1cc338b2738ecf73cc3eff8c"
+          },
+          {
+            "ply": 58,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650803,
+            "bestmove": "b8a8",
+            "played": "i8h8",
+            "seconds": 0.830507588000728,
+            "token": "eb8a861103a30821c372d1b00374e0bd3d8cbc8261bf0f2d2167fcfdc4e9ec3c"
+          },
+          {
+            "ply": 59,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650987,
+            "bestmove": "d0e1",
+            "played": "d0e1",
+            "seconds": 0.7866894299995693,
+            "token": "698eb92bbb38ec05beb85e8c82a2caa5c9e12a6763ae292323f000bcffbb8b9a"
+          },
+          {
+            "ply": 60,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 652459,
+            "bestmove": "h8d8",
+            "played": "b8b0",
+            "seconds": 0.8050520090000646,
+            "token": "4373693bb057dd4f673ddf9e4675e30bf54a531cb66b3ff13c65af4f571eb607"
+          },
+          {
+            "ply": 61,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 652794,
+            "bestmove": "c0a2",
+            "played": "c0a2",
+            "seconds": 0.7910154699993655,
+            "token": "dd50e452c02a85ecc8c51dd164ca2fa97cc052241684afeea0287f7842712dce"
+          },
+          {
+            "ply": 62,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651126,
+            "bestmove": "b0b8",
+            "played": "b0b8",
+            "seconds": 0.8019759960006922,
+            "token": "5463cb3c70840c76dffe17f8c92bfc4a931dea2e212c4d9c29e90e3ed647931a"
+          },
+          {
+            "ply": 63,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650689,
+            "bestmove": "a2c0",
+            "played": "a2c0",
+            "seconds": 1.1057164800004102,
+            "token": "b5e202fe64fd8420697ac4a5e4de87ca12f611d54a1f56264365bfadd62e562c"
+          },
+          {
+            "ply": 64,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650583,
+            "bestmove": "b8b0",
+            "played": "b8b0",
+            "seconds": 1.4196824760001618,
+            "token": "31c07502e7547c12b4332e3609533ffce988e7201a6e759126d4f5a84ba302f0"
+          },
+          {
+            "ply": 65,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650997,
+            "bestmove": "e1d0",
+            "played": "c0a2",
+            "seconds": 1.1756759700001567,
+            "token": "24178e503f21b3181ff6aef039dfc6bd1d0cdec062da61c2ffe36723e10ea4bd"
+          },
+          {
+            "ply": 66,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651604,
+            "bestmove": "b0b8",
+            "played": "b0b8",
+            "seconds": 1.1923568110005363,
+            "token": "12d64a661f41f1b6f4bd155d54b9e25f9e42d1436151f4c05ba2434a73bc03b0"
+          },
+          {
+            "ply": 67,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651212,
+            "bestmove": "d6f7",
+            "played": "e1d2",
+            "seconds": 1.2403003290000925,
+            "token": "942762d5d7a3fb0083b6ce757922e59978f9d9fd9f8ab867e62b802e7d62c047"
+          },
+          {
+            "ply": 68,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651680,
+            "bestmove": "b8a8",
+            "played": "b8a8",
+            "seconds": 1.2922529910001685,
+            "token": "91743a02dead4a09bbbc5ba43be3b9395a6d469929be760226dd1d6383de2a8c"
+          },
+          {
+            "ply": 69,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650998,
+            "bestmove": "d6f7",
+            "played": "d6f7",
+            "seconds": 0.9710709739993035,
+            "token": "ca0d66e11544d06cdbf1065ada1c882986caf062979ba5a5e189ff887ff3949f"
+          },
+          {
+            "ply": 70,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650436,
+            "bestmove": "h8f8",
+            "played": "h8f8",
+            "seconds": 0.7655803079996986,
+            "token": "d247f190e3554a89e3835df4011920d0066b1e1391a680c46e248dea86716202"
+          },
+          {
+            "ply": 71,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650260,
+            "bestmove": "f7h6",
+            "played": "f7h6",
+            "seconds": 0.7973571329994229,
+            "token": "256a5cb2734278b10dd6d59b70e1e3b4d20058e4429e763cd9e7f2f089aa13b2"
+          },
+          {
+            "ply": 72,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650968,
+            "bestmove": "a8e8",
+            "played": "a8e8",
+            "seconds": 0.8043039740005042,
+            "token": "14873edd6e6489dc7f47f48c403116da69cdcf9e5d365311f16b04384329f90e"
+          },
+          {
+            "ply": 73,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651292,
+            "bestmove": "e5d5",
+            "played": "e5e6",
+            "seconds": 0.7916746869996132,
+            "token": "4ff07a7495bc2b1d9ca56149a70e03b0fb2c7dc9cc7814b6af1094aa52335889"
+          },
+          {
+            "ply": 74,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 652232,
+            "bestmove": "f8f7",
+            "played": "f8f7",
+            "seconds": 0.7866901150000558,
+            "token": "14d12e671de16d8aed16ff2065e44da28ace29529626f0b956d8becb1ece7a00"
+          },
+          {
+            "ply": 75,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650458,
+            "bestmove": "h6g8",
+            "played": "h6g8",
+            "seconds": 0.8652280050000627,
+            "token": "d3a0eefdd93bf409d726d788f65e10c9d1d7f6e9688d9871bb80087fa4dbdc52"
+          },
+          {
+            "ply": 76,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 652757,
+            "bestmove": "f7f8",
+            "played": "f7f8",
+            "seconds": 0.7951837200007503,
+            "token": "1e0054daaf3422e06c4adbe59a4f3671d8ad9c45d8474b34d615e77c122f5b83"
+          },
+          {
+            "ply": 77,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651322,
+            "bestmove": "g8h6",
+            "played": "g8h6",
+            "seconds": 0.8009493839999777,
+            "token": "d5a5361b6832108818709f3bf66facabd88d4402accdada0d0885552fe0419a6"
+          },
+          {
+            "ply": 78,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650691,
+            "bestmove": "f8f7",
+            "played": "f8f7",
+            "seconds": 0.8144666509997478,
+            "token": "cc7b212077c8e792443ac1a621d719f9be3c26d5f0f5198f559343ea59d7357a"
+          },
+          {
+            "ply": 79,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651576,
+            "bestmove": "f0e1",
+            "played": "f0e1",
+            "seconds": 0.7849606709996806,
+            "token": "27b9a7600d86adfdf8ed7712ba80d2e1eea988dd0868d3dc4b92e76f33ebc33c"
+          },
+          {
+            "ply": 80,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650131,
+            "bestmove": "e8a8",
+            "played": "e8a8",
+            "seconds": 0.769371233000129,
+            "token": "c13b8e2d0449459d5ebf8e5018863dec840ba981b5a76ee9eedd614368f94737"
+          },
+          {
+            "ply": 81,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650163,
+            "bestmove": "h6g4",
+            "played": "e6e7",
+            "seconds": 0.7881388699997842,
+            "token": "3d4faa6f168f90042a1541bed89be48667c61cb93ec61b6e29055df35570e304"
+          },
+          {
+            "ply": 82,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651440,
+            "bestmove": "f7e7",
+            "played": "f7e7",
+            "seconds": 0.7694152869999016,
+            "token": "0156f207135c3327b4b342822bcd13766588acb780e994dabfa8ac59ed228518"
+          },
+          {
+            "ply": 83,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 652247,
+            "bestmove": "h6g8",
+            "played": "h6g8",
+            "seconds": 0.7491999339999893,
+            "token": "c5f21787f2988abf4d38558f7fb2e168d1cc6fff1e4150b37b2dcecb90669a73"
+          },
+          {
+            "ply": 84,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651239,
+            "bestmove": "a8f8",
+            "played": "a8f8",
+            "seconds": 0.7802460670000073,
+            "token": "5dbfea26a82de64f758f13460f5e29fc3fbc40f0dae48e850e8f495f58d82c7f"
+          },
+          {
+            "ply": 85,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650277,
+            "bestmove": "a2c0",
+            "played": "a2c0",
+            "seconds": 0.8178958660000717,
+            "token": "0bdc6fdafe25997a912223315852851f374d8a40d6d55a20a4943fa6afde79f4"
+          },
+          {
+            "ply": 86,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651550,
+            "bestmove": "e7f7",
+            "played": "e7f7",
+            "seconds": 0.7758456390001811,
+            "token": "3eb4d3b703724f3ebf6bcd8c28edc6645a51d38674d13fae9580136010102c21"
+          },
+          {
+            "ply": 87,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650001,
+            "bestmove": "g6g5",
+            "played": "g8h6",
+            "seconds": 0.7558239269992555,
+            "token": "8d011f9364b59ef94b92649eee5105da39ff4b0946a45546f0115d8bf50b9e6c"
+          },
+          {
+            "ply": 88,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650863,
+            "bestmove": "f7h7",
+            "played": "f7h7",
+            "seconds": 0.7719982469998286,
+            "token": "67d82073439a9f6044eaadc4e8cbb77f044584051945035ccfe9b7bc71e6c610"
+          },
+          {
+            "ply": 89,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651563,
+            "bestmove": "e1f0",
+            "played": "e2g0",
+            "seconds": 0.7613325279999117,
+            "token": "0ca84be5a4ff8fe9c0fdac036f6e7e84300068b5ec3e2876209d731b047ed182"
+          },
+          {
+            "ply": 90,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650072,
+            "bestmove": "f8a8",
+            "played": "f8h8",
+            "seconds": 0.780244775999563,
+            "token": "b852dceed156d13d9834b4572cf441488a775dcef74dab72f947d7bcda732371"
+          },
+          {
+            "ply": 91,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 652661,
+            "bestmove": "h6g4",
+            "played": "g6e6",
+            "seconds": 0.7824726620001456,
+            "token": "12f04e1c7f82502457f2bdce7ea094d3316f47db1e0d23366123397cb84f43bf"
+          },
+          {
+            "ply": 92,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650923,
+            "bestmove": "f9e8",
+            "played": "d9e8",
+            "seconds": 0.7817016199996942,
+            "token": "625348aabde480974b3eb6ecf6776ac3b440104b53b4a46d9353744d3bbb86f2"
+          },
+          {
+            "ply": 93,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650471,
+            "bestmove": "h6f5",
+            "played": "h6f5",
+            "seconds": 0.8506336830005239,
+            "token": "6d5a05c0bb084d8d80ef1c611939196d83e7ab3186bab4b79329ae42132491e4"
+          },
+          {
+            "ply": 94,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650774,
+            "bestmove": "h7f7",
+            "played": "h7f7",
+            "seconds": 0.8080295780000597,
+            "token": "80cb5b8c6d7c9fd69cb495cc02b048c64825dc1c620a74d6f59b99540dcd77a1"
+          },
+          {
+            "ply": 95,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651911,
+            "bestmove": "e6e5",
+            "played": "e6e5",
+            "seconds": 0.7658225630002562,
+            "token": "2cfdf26a93a8427a4d5971c830cbb0708ec2fd9c93ad88c46d79a07c46402b4c"
+          },
+          {
+            "ply": 96,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650542,
+            "bestmove": "h8f8",
+            "played": "f7a7",
+            "seconds": 0.8794112730001871,
+            "token": "20685f04183b7946e6caf21a2c7954f1abc93caab2c722f697f84fb49c286846"
+          },
+          {
+            "ply": 97,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650337,
+            "bestmove": "f5h6",
+            "played": "f5h6",
+            "seconds": 0.7733201060000283,
+            "token": "26a8745a182a6b4537b2b85d207a20346e5586cc97423c9a1a21c0b2019cea0b"
+          },
+          {
+            "ply": 98,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651019,
+            "bestmove": "h8f8",
+            "played": "h8h7",
+            "seconds": 0.858443418999741,
+            "token": "54706b95b1db34588fb2e35811bbd94eb04e982e4236072a1852c38d406df824"
+          },
+          {
+            "ply": 99,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 652632,
+            "bestmove": "g0e2",
+            "played": "g0e2",
+            "seconds": 0.7610259319999386,
+            "token": "0a75291b9d9f736b1cf3f6cf1cdd1349e03e007db32e842f101c8f445768c8bd"
+          },
+          {
+            "ply": 100,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650649,
+            "bestmove": "h7d7",
+            "played": "h7d7",
+            "seconds": 0.7710507269994196,
+            "token": "559a5782c5aa03e01f0b7306ed9e63e545502cb814852bfada66555747f20b26"
+          },
+          {
+            "ply": 101,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651344,
+            "bestmove": "e5b5",
+            "played": "h6f7",
+            "seconds": 0.7417046310001751,
+            "token": "547f745aa869bcf380c22b41f8b7aa9357e761604f6b1d6c95079f424d36fff8"
+          },
+          {
+            "ply": 102,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 652584,
+            "bestmove": "e9d9",
+            "played": "e9d9",
+            "seconds": 0.7662763339994854,
+            "token": "1f96702911f479d3b5c002fe96c8986c29e7bef1e010694686affc66259171d4"
+          },
+          {
+            "ply": 103,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651336,
+            "bestmove": "f7g9",
+            "played": "f7g9",
+            "seconds": 0.8061627739998585,
+            "token": "836cfdb24edb258cff6ecdea9bc548977d888ff1367f72b7ef1befcb4f37993c"
+          },
+          {
+            "ply": 104,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650864,
+            "bestmove": "d7d8",
+            "played": "d7d6",
+            "seconds": 0.7221154999997452,
+            "token": "59a2bf07bdef62059c4fe6dab82640845225be1cbdf304140524e53bc7a7138c"
+          },
+          {
+            "ply": 105,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651589,
+            "bestmove": "e5d5",
+            "played": "e5h5",
+            "seconds": 0.7074036350004462,
+            "token": "f60989da75d2067c7e0915116ec3e5e457f586533465f49395dc640e4df6f12d"
+          },
+          {
+            "ply": 106,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650742,
+            "bestmove": "d6e6",
+            "played": "d6e6",
+            "seconds": 0.778033067999786,
+            "token": "326b3a9f582b611657e8048e81b53c55363ccebd2476002626f6466be3352325"
+          },
+          {
+            "ply": 107,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651528,
+            "bestmove": "h5e5",
+            "played": "h5e5",
+            "seconds": 0.7210839030003626,
+            "token": "3500a2e39cff48120f136b452972641c0072c3b930919bc712f8a9dedca03f84"
+          },
+          {
+            "ply": 108,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651665,
+            "bestmove": "e6i6",
+            "played": "a7g7",
+            "seconds": 0.6995622419999563,
+            "token": "7c50f64314cafbe3c98e6de1f6384e4529b327b0d2af81396a4bc55e4f37aaca"
+          },
+          {
+            "ply": 109,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651755,
+            "bestmove": "e5e6",
+            "played": "e5e6",
+            "seconds": 0.6163732759996492,
+            "token": "a3571b5efbde74df313efcc8f82353416db06569387ed13cac8a5c9eb3d7bdfa"
+          },
+          {
+            "ply": 110,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650616,
+            "bestmove": "g7g9",
+            "played": "g7g9",
+            "seconds": 0.6322798420005711,
+            "token": "8bd03ad374c3c445b143e7f47d9365405fd378f612c637bd9e1650b97947f89c"
+          },
+          {
+            "ply": 111,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650208,
+            "bestmove": "e6a6",
+            "played": "e6e5",
+            "seconds": 0.6220151550005539,
+            "token": "54c1a7546f898df6982b85a02746c8554b0bdea235070a14ef3688e25229a2cc"
+          },
+          {
+            "ply": 112,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650131,
+            "bestmove": "d9e9",
+            "played": "d9e9",
+            "seconds": 0.598078772000008,
+            "token": "58051ac5f1d6202e566d43e0b0e4c92759bf80caf9a4b844793cecc07a53a1d6"
+          },
+          {
+            "ply": 113,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651970,
+            "bestmove": "e5a5",
+            "played": "e5a5",
+            "seconds": 0.6103867250003532,
+            "token": "1619e99b7cf7e8696c9082dcc3c7949bd4f2a5d2c1d4535607da7a5ce1e0e73a"
+          },
+          {
+            "ply": 114,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651738,
+            "bestmove": "g9h9",
+            "played": "g9h9",
+            "seconds": 0.6052423410001211,
+            "token": "3b6c9f492f536f0f374f844c4125e70d0c3678efcb6b20bfc796a7f64fcd02c1"
+          },
+          {
+            "ply": 115,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650361,
+            "bestmove": "e2g4",
+            "played": "e2g4",
+            "seconds": 0.5996741100007057,
+            "token": "4f6134f4c368e016327c35daa70c6851844533a7f2955cdc8a8ec3aa5961594c"
+          },
+          {
+            "ply": 116,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650102,
+            "bestmove": "h9h3",
+            "played": "e8d9",
+            "seconds": 0.5848346739994668,
+            "token": "4ef0a550399bb8bf9e325bb3630cf528b5aed8a1be52f748ad2fd3028cf96208"
+          },
+          {
+            "ply": 117,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650566,
+            "bestmove": "a5e5",
+            "played": "a5e5",
+            "seconds": 0.6185891989998709,
+            "token": "522bb268dfafaedfd52bfdefb73165059db59cd2255e41bcd376b5dad143b268"
+          },
+          {
+            "ply": 118,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651509,
+            "bestmove": "d9e8",
+            "played": "d9e8",
+            "seconds": 0.6244906749998336,
+            "token": "a200cf9ba515cf400d8961dc6808338c719f8d070384cd16689ef89d626582d2"
+          },
+          {
+            "ply": 119,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651323,
+            "bestmove": "a3a4",
+            "played": "e1f0",
+            "seconds": 0.5896163670004171,
+            "token": "b88138edab1ee0f33990d857fc32850f423dd315ba20f9f81fa1cb99c89da975"
+          },
+          {
+            "ply": 120,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651645,
+            "bestmove": "h9h2",
+            "played": "h9h6",
+            "seconds": 0.7318021890005184,
+            "token": "86dbf1a9a4b25cbf351374fd0d7dc5f20e78a8d22b58424ac6fdc62cc5b9d91f"
+          },
+          {
+            "ply": 121,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651693,
+            "bestmove": "a3a4",
+            "played": "a3a4",
+            "seconds": 0.5945548579993556,
+            "token": "4b01cd9b428dd9de355bf3e9686f9cb612d895754ac7a5c9a2b6b9f79c29179f"
+          },
+          {
+            "ply": 122,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650459,
+            "bestmove": "h6g6",
+            "played": "h6a6",
+            "seconds": 0.6128780439994443,
+            "token": "c766091dabd7e65ff46d15f57a37ee69225437cb32f7f180e70cc686d43b69d0"
+          },
+          {
+            "ply": 123,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651658,
+            "bestmove": "a4a5",
+            "played": "a4a5",
+            "seconds": 0.6222053080000478,
+            "token": "0fa2b355b777fbca4e48a542b804d50d3c8dd203c34d2769e98d004545d5efb1"
+          },
+          {
+            "ply": 124,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651765,
+            "bestmove": "a6h6",
+            "played": "a6c6",
+            "seconds": 0.6261010199996235,
+            "token": "93756063d0acebaea82316a90b0e02c55c512619671d9b13fc05a42845961d16"
+          },
+          {
+            "ply": 125,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650942,
+            "bestmove": "g4e2",
+            "played": "c0e2",
+            "seconds": 0.6339876660003938,
+            "token": "9faab18415074a6512fe2a23df91aeb4610ca489c2db5ba499200edfedaa1aa3"
+          },
+          {
+            "ply": 126,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650998,
+            "bestmove": "c6c2",
+            "played": "c6g6",
+            "seconds": 0.7477153749996432,
+            "token": "5dcbf23994354f1094bd3bed03054fd5aefe25384a7c6d8d798cca2f1b618fa1"
+          },
+          {
+            "ply": 127,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650194,
+            "bestmove": "a5b5",
+            "played": "d2e1",
+            "seconds": 0.6096095330003664,
+            "token": "0500275b954cd524c3f24aa9ce9ada92ddd69212c3e09b2a02c20660fa3e512e"
+          },
+          {
+            "ply": 128,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650731,
+            "bestmove": "g6c6",
+            "played": "g6c6",
+            "seconds": 0.6148827800006984,
+            "token": "c38fcc6b697b14e0d03407f86d18738487b4e2cbaf85b6c55e6cfa98c010099e"
+          },
+          {
+            "ply": 129,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650430,
+            "bestmove": "a5b5",
+            "played": "a5b5",
+            "seconds": 0.640833339000892,
+            "token": "5078dbc6cb2c65c6501063a17b73dbaf714b513f817e69c1acd11cd537f09a62"
+          },
+          {
+            "ply": 130,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651203,
+            "bestmove": "e9d9",
+            "played": "e9d9",
+            "seconds": 0.6964220199997726,
+            "token": "ed7f6b12da833fb00040e1d1f7ef1b477a372283206b594f117f1fed119dab5e"
+          },
+          {
+            "ply": 131,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 653326,
+            "bestmove": "b5c5",
+            "played": "e1d0",
+            "seconds": 0.7347178899999562,
+            "token": "893477724ce06343f2d4e25b344a420b06ae40bd78eb9be600ad4acba30e3f09"
+          },
+          {
+            "ply": 132,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650414,
+            "bestmove": "c6d6",
+            "played": "e8f7",
+            "seconds": 0.664460503000555,
+            "token": "91438647f5a8322af98e69d322c400dfd808d6886ad63666e40ee9e6134901f8"
+          },
+          {
+            "ply": 133,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650802,
+            "bestmove": "e2c0",
+            "played": "e2g0",
+            "seconds": 0.6976736650003659,
+            "token": "6e2c2e092f7c0e698cc30b03f12d65528fd3829eae9f84bfa4711126c0f6fe38"
+          },
+          {
+            "ply": 134,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650555,
+            "bestmove": "f7e8",
+            "played": "f9e8",
+            "seconds": 0.7021912939999311,
+            "token": "02e710be8dfbeb184c9960ce63193e78a58a30c6dd6f1c5dfcf619613f0f891d"
+          },
+          {
+            "ply": 135,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650047,
+            "bestmove": "b5c5",
+            "played": "b5c5",
+            "seconds": 0.9518733700006123,
+            "token": "631248af90b915351b704b4eece8eaeca1c3f53cab96ed7cee975d0b2b8e5396"
+          },
+          {
+            "ply": 136,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650961,
+            "bestmove": "c6d6",
+            "played": "c6c7",
+            "seconds": 0.8929461750003611,
+            "token": "f4aa70f4f733c85af6d7edd7205885907529f060672b48093d316f05455d46bd"
+          },
+          {
+            "ply": 137,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651296,
+            "bestmove": "e5g5",
+            "played": "e5g5",
+            "seconds": 0.6614935960005823,
+            "token": "3f1670ec0623fb83fe457610e9ed6a1fed8f3e37624e1fbeef60ec042570841e"
+          },
+          {
+            "ply": 138,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650711,
+            "bestmove": "c7e7",
+            "played": "c7e7",
+            "seconds": 0.6549189829993338,
+            "token": "c0a71a9addb45c9a7ce3234befae53267bfac092a006546404221be6a205831f"
+          },
+          {
+            "ply": 139,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650918,
+            "bestmove": "f0e1",
+            "played": "f0e1",
+            "seconds": 0.6827203760003613,
+            "token": "d1e6b509c15dabd862b0a777cdc67c91b8f8d532526d6558781e548ed2e499fa"
+          },
+          {
+            "ply": 140,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650258,
+            "bestmove": "d9e9",
+            "played": "d9e9",
+            "seconds": 0.6062714089994188,
+            "token": "23df0ac2d9a4a4601ae41f1f0282125193c2722098dd9bab4bd69791d8a7d00b"
+          },
+          {
+            "ply": 141,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651178,
+            "bestmove": "c5c6",
+            "played": "c5c6",
+            "seconds": 0.6183181699998386,
+            "token": "cdffa62eac3f2c4f0e26910857d2008dba2c4a945e8a4af2f01a20230a938a5a"
+          },
+          {
+            "ply": 142,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650296,
+            "bestmove": "e7e6",
+            "played": "e7e3",
+            "seconds": 0.6089819179996994,
+            "token": "2f888f13414550afb22c33b8937ab48644391d0683d2cc9b4b044371054e9482"
+          },
+          {
+            "ply": 143,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651737,
+            "bestmove": "g5c5",
+            "played": "g5i5",
+            "seconds": 0.5889461879996816,
+            "token": "d8d35fe680e9834e75658c34ccb0f28fc88eecb1fcc893b7c4e042c24917096a"
+          },
+          {
+            "ply": 144,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651849,
+            "bestmove": "e3c3",
+            "played": "e8f9",
+            "seconds": 0.6203625660000398,
+            "token": "1edbb91248c0bc7a0dcd0faeb8268e34aec798e2e98e02c5bf05aa9a432045d4"
+          },
+          {
+            "ply": 145,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651519,
+            "bestmove": "i5c5",
+            "played": "i5c5",
+            "seconds": 0.5742148720000841,
+            "token": "f5f0a2751f81426dda5ac69432224b3ad7c704794cee419046c97cf72c882dd4"
+          },
+          {
+            "ply": 146,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 652385,
+            "bestmove": "f7e8",
+            "played": "f7e8",
+            "seconds": 0.5761735770001906,
+            "token": "3a9ce2f43fd40570a66ad07e1af8f4191d9c0c4b61800117cb35a18d93384673"
+          },
+          {
+            "ply": 147,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651044,
+            "bestmove": "c6c7",
+            "played": "c6c7",
+            "seconds": 0.5705027789999804,
+            "token": "9d4dbef3fb7a68822cfacfa18675b290375a36b1930130819805ba22c27e5a25"
+          },
+          {
+            "ply": 148,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650862,
+            "bestmove": "e8d9",
+            "played": "e8d9",
+            "seconds": 0.5717679509998561,
+            "token": "74dbb11067ee292fc1a1e6d5153c4ca0b759d53101e11e4dbaff1534beca81fe"
+          },
+          {
+            "ply": 149,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650875,
+            "bestmove": "c7c8",
+            "played": "g4e2",
+            "seconds": 0.6030460729998595,
+            "token": "2aaa011de0eb9911db944bc3e0a1583908179cb18c867dd0339997bea54b804d"
+          },
+          {
+            "ply": 150,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650297,
+            "bestmove": "e3e7",
+            "played": "e3d3",
+            "seconds": 0.564816479000001,
+            "token": "443ecd76a0ec751a3ba01758921a78c06e94eeeae031767da0ebf80b9d5ba266"
+          },
+          {
+            "ply": 151,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651592,
+            "bestmove": "c5c6",
+            "played": "e2c0",
+            "seconds": 0.6137892770002509,
+            "token": "6735205a97cd5fb84866d7b5f4587a77792be3aa571e0dfdd26ebf256721f2f0"
+          },
+          {
+            "ply": 152,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650512,
+            "bestmove": "d3g3",
+            "played": "d3g3",
+            "seconds": 0.5773857999993197,
+            "token": "34650e86d128b404a47d834b31ad852ea6f8ea4e87656051e3c34f708e854f8c"
+          },
+          {
+            "ply": 153,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650266,
+            "bestmove": "c0e2",
+            "played": "g0e2",
+            "seconds": 0.776774237000609,
+            "token": "6fc4e59e312d6fd0ef772bebd1eb4a8b899b21a59db45858a9ef4584fdb00a83"
+          },
+          {
+            "ply": 154,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651431,
+            "bestmove": "g3g7",
+            "played": "g3d3",
+            "seconds": 0.565496610000082,
+            "token": "7e9f1167b8bf897220460ac2717cb50a8088e4ab1d56eebc6088ddb9d8840a78"
+          },
+          {
+            "ply": 155,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650036,
+            "bestmove": "c7c8",
+            "played": "e1f0",
+            "seconds": 0.5926335639996978,
+            "token": "aa32ec81a27d8f6a6fe8a99c90a41b8c05127c2633ff442a63a5631acfd34c63"
+          },
+          {
+            "ply": 156,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650403,
+            "bestmove": "f9e8",
+            "played": "d9e8",
+            "seconds": 0.5814860690006753,
+            "token": "3e9ed7d87b270f61e3740192386fbdcb6c56932bb2f68576ddbea1c82af1f3b0"
+          },
+          {
+            "ply": 157,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650171,
+            "bestmove": "c7c8",
+            "played": "c7c8",
+            "seconds": 0.5745711519994074,
+            "token": "fbf824c9f875467439deaa64dc8d2781ca63621363e9c9c9d348f54b7544d34e"
+          },
+          {
+            "ply": 158,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651427,
+            "bestmove": "e8d9",
+            "played": "d3d6",
+            "seconds": 0.5803532179998001,
+            "token": "8a5e37218e2e0e3415eab764c693bb925fe5df8d6424b08261dce6b555a3b8e6"
+          },
+          {
+            "ply": 159,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651489,
+            "bestmove": "c5b5",
+            "played": "c5a5",
+            "seconds": 0.578368866999881,
+            "token": "99ff3ac99d74ddbbb5c035ddacd8347c801ac0853111cf43ae895808d3ac1dab"
+          },
+          {
+            "ply": 160,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 652246,
+            "bestmove": "e8d9",
+            "played": "e8d9",
+            "seconds": 0.6210358099997393,
+            "token": "cbc6ec8fb9260ac6b6f0292257dbdfe0bc0d6a232b59f1fca1105245ff5cf9e1"
+          },
+          {
+            "ply": 161,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651512,
+            "bestmove": "a5e5",
+            "played": "a5e5",
+            "seconds": 0.5801628800008984,
+            "token": "4223bc723e12c58a2c8d0380280df7fdb79eb0b61fa2eaa21af3cba3e5eb0cfe"
+          },
+          {
+            "ply": 162,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650662,
+            "bestmove": "d9e8",
+            "played": "f9e8",
+            "seconds": 0.6024983699999211,
+            "token": "fae540bf1a557fa7710cde5330dda6e0d82e0a2ebfd9786afab63db50769134c"
+          },
+          {
+            "ply": 163,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650712,
+            "bestmove": "e2g4",
+            "played": "e2c4",
+            "seconds": 0.6056419389997245,
+            "token": "2b8f986c904da817305c2644e1c5acd9e35662e00f93dae111c421827048d7cc"
+          },
+          {
+            "ply": 164,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651701,
+            "bestmove": "d6c6",
+            "played": "d6d7",
+            "seconds": 0.6012921319997986,
+            "token": "658219323d3d461fcc20093d038cbafe95ec5e58670d80887f6eb22aa672e16f"
+          },
+          {
+            "ply": 165,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650771,
+            "bestmove": "c4e2",
+            "played": "c4e2",
+            "seconds": 0.5910635330001242,
+            "token": "9b74409c08b2d09ae065616050d0c440c34f2df5121b128bd4b3399d644d6b64"
+          },
+          {
+            "ply": 166,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650464,
+            "bestmove": "d7c7",
+            "played": "d7f7",
+            "seconds": 0.5931068139998388,
+            "token": "3ee34e1720a39c5a481157e4fe4e4cbd910045c8d8ec4537f6ed059b03249c30"
+          },
+          {
+            "ply": 167,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650862,
+            "bestmove": "e2g4",
+            "played": "c8d8",
+            "seconds": 0.5945605670003715,
+            "token": "9e7f536cd81b7c60e04d12b8b46476a218789138bc9c27213f4bef7820884b64"
+          },
+          {
+            "ply": 168,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650976,
+            "bestmove": "f7d7",
+            "played": "e9f9",
+            "seconds": 0.6310615579996011,
+            "token": "7d77c30e42840383636878c6e83977c302abf13ba9d9e8bd4ae9d4bc1e0cfbf6"
+          },
+          {
+            "ply": 169,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650856,
+            "bestmove": "d0e1",
+            "played": "d0e1",
+            "seconds": 0.6285910449996663,
+            "token": "aa47d2e7f048835a3138666cce235ed4ed40ee1307b7a649522034e530bc8724"
+          },
+          {
+            "ply": 170,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651573,
+            "bestmove": "f7d7",
+            "played": "f7d7",
+            "seconds": 0.7804692180006896,
+            "token": "232dc627ed4a04e4c6242e906c9435af61560a5f3657f3052160f8447ba6186f"
+          },
+          {
+            "ply": 171,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650987,
+            "bestmove": "e2c4",
+            "played": "e2g0",
+            "seconds": 0.9254659010002797,
+            "token": "0e4b66d26d90efc0b05d8332885af758b63b2311a16af7383481484135e69c8f"
+          },
+          {
+            "ply": 172,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651523,
+            "bestmove": "d7d8",
+            "played": "d7d8",
+            "seconds": 0.9234800039994298,
+            "token": "c574ac69d9c92ad783828a684bdfe4753cbed6d9e4366f45d3e852743ef1fa96"
+          },
+          {
+            "ply": 173,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651601,
+            "bestmove": "e5h5",
+            "played": "e5i5",
+            "seconds": 0.952412564000042,
+            "token": "70950989fcf4c87baef326db83403d3c7d50437e4f5a7bafb251c7765870b56e"
+          },
+          {
+            "ply": 174,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650977,
+            "bestmove": "d8c8",
+            "played": "d8d3",
+            "seconds": 0.9043969790000119,
+            "token": "40f8568e26509568c41e50c288c650fa95c959d1eb9ce851e1b9c1a6740f00e2"
+          },
+          {
+            "ply": 175,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651071,
+            "bestmove": "i5i9",
+            "played": "i5i9",
+            "seconds": 0.9566614519999348,
+            "token": "0eb9bc10730ca58d8241883a91bdc57b914bbf68d5499c830035e7046fed1751"
+          },
+          {
+            "ply": 176,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651013,
+            "bestmove": "f9f8",
+            "played": "f9f8",
+            "seconds": 1.0683666650002124,
+            "token": "2b6652b084da83a73d49cc113427a619670a28d8d0eaea3a92913c86052c684c"
+          },
+          {
+            "ply": 177,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651376,
+            "bestmove": "i9i8",
+            "played": "i9i0",
+            "seconds": 0.9288461179994556,
+            "token": "d9527680c6b6f4f3fb707baaf618de2d1cb4545c9531954096619a296957bb64"
+          },
+          {
+            "ply": 178,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651007,
+            "bestmove": "f8f9",
+            "played": "f8f9",
+            "seconds": 0.942457733000083,
+            "token": "5f72b85411581da10dcbd0709789cf0e06859ea4093e10ff5ba9c32349c44096"
+          },
+          {
+            "ply": 179,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650681,
+            "bestmove": "i0i9",
+            "played": "i0i9",
+            "seconds": 0.9234560610002518,
+            "token": "9cc88191e18c7dc3e35384a36c8982ae757c84711da34e011c437bf53b95efdd"
+          },
+          {
+            "ply": 180,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651123,
+            "bestmove": "f9f8",
+            "played": "f9f8",
+            "seconds": 0.9819631929995012,
+            "token": "613be3bf1f15b30063f1a71128583636c0c36508d3b0c6ddf571b6d02f9d2153"
+          },
+          {
+            "ply": 181,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650958,
+            "bestmove": "i9i0",
+            "played": "i9i0",
+            "seconds": 0.9880787499996586,
+            "token": "50a389a0ec417269bd6b6f844b0156ada2b8921a966909a19662dc06e32426ea"
+          },
+          {
+            "ply": 182,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 651208,
+            "bestmove": "f8f9",
+            "played": "f8f9",
+            "seconds": 0.9454189460002453,
+            "token": "6c3ef3832baf2d6e96fec4620fbc4a8b6f27ad2d352578ba07a43a56ba2575a6"
+          },
+          {
+            "ply": 183,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650009,
+            "bestmove": "i0i9",
+            "played": "i0i9",
+            "seconds": 0.9297963740000341,
+            "token": "d12a530a34d5fd8ea0dd38d514562c1642028b19eae9fe53cba987e34ce876c5"
+          },
+          {
+            "ply": 184,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 245,
+            "bestmove": "f9f8",
+            "played": "f9f8",
+            "seconds": 0.0014348710001286236,
+            "token": "4dab865440f0719daef31ea90702b4efcd21cb78a4945223b119605f0f0528b8"
+          },
+          {
+            "ply": 185,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650290,
+            "bestmove": "i9i0",
+            "played": "i9i0",
+            "seconds": 0.9308579369999279,
+            "token": "8e1ae7739b47129b345005f337eef088665f5fc37fbe9512a5f1d2ff877277d5"
+          },
+          {
+            "ply": 186,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650983,
+            "bestmove": "f8f9",
+            "played": "f8f9",
+            "seconds": 0.9427452350000749,
+            "token": "444da78539aae1c21a381704942791f4e0c272e41dc34555adae729971f97469"
+          },
+          {
+            "ply": 187,
+            "exclude": false,
+            "budget": 650000,
+            "nodes": 650350,
+            "bestmove": "i0i9",
+            "played": "i0i9",
+            "seconds": 1.025325298000098,
+            "token": "65dea43f7758158c3106ad2c720e57675940bd6e66e64f0c6e79d7295f5e5102"
+          }
+        ]
+      },
+      "focus": {
+        "searches": 36,
+        "seconds": 269.58345150699824,
+        "details": [
+          {
+            "ply": 1,
+            "exclude": false,
+            "budget": 2500000,
+            "nodes": 2501450,
+            "bestmove": "b2e2",
+            "played": "b2e2",
+            "seconds": 7.124243248999846,
+            "token": "b5f4530509627c17a70c1b21e7aee345ccbd2f330be8f3a6228fc6dc409ecd1c"
+          },
+          {
+            "ply": 1,
+            "exclude": true,
+            "budget": 2500000,
+            "nodes": 2501355,
+            "bestmove": "c3c4",
+            "played": "b2e2",
+            "seconds": 10.064434042000357,
+            "token": "d7fe27396253a7670daee78deab4fc0fd35f003675313bb357c89e2fe6584356"
+          },
+          {
+            "ply": 7,
+            "exclude": false,
+            "budget": 2500000,
+            "nodes": 2500586,
+            "bestmove": "h2f2",
+            "played": "h0g2",
+            "seconds": 8.153225576000295,
+            "token": "1417408437108ebb2ea909d34bbb8f93afaeb7f2d20abc654918d040b0fb1b60"
+          },
+          {
+            "ply": 7,
+            "exclude": true,
+            "budget": 2500000,
+            "nodes": 2500375,
+            "bestmove": "b0b6",
+            "played": "h0g2",
+            "seconds": 6.565251046999947,
+            "token": "9685c999e3acb1a2130fba98109bd6b392e954ec027d15e51ac74d480c9206f2"
+          },
+          {
+            "ply": 13,
+            "exclude": false,
+            "budget": 2500000,
+            "nodes": 2500076,
+            "bestmove": "a1c2",
+            "played": "h2h9",
+            "seconds": 8.807836996999868,
+            "token": "884bf3f2228ce2f3b6ac836ee16acae0333bb26729ce91cca10dee46e8b17e56"
+          },
+          {
+            "ply": 13,
+            "exclude": true,
+            "budget": 2500000,
+            "nodes": 2500400,
+            "bestmove": "a1c2",
+            "played": "h2h9",
+            "seconds": 8.767189374999361,
+            "token": "a03da966832869800679e659dfe6bffcbeb484d4695f22a513d5e50e5d57c8a9"
+          },
+          {
+            "ply": 15,
+            "exclude": false,
+            "budget": 2500000,
+            "nodes": 2500909,
+            "bestmove": "b0b7",
+            "played": "b0b7",
+            "seconds": 8.625469141999929,
+            "token": "557b5d1f500cca85e2810affbe233ab726d76d4dad0e0d4e330d674e7c54e530"
+          },
+          {
+            "ply": 15,
+            "exclude": true,
+            "budget": 2500000,
+            "nodes": 2501077,
+            "bestmove": "h9f9",
+            "played": "b0b7",
+            "seconds": 9.657517039000595,
+            "token": "525ef59f73662e3b43342eeb881d0112793138958b3043f9ede56447230a0a6a"
+          },
+          {
+            "ply": 23,
+            "exclude": false,
+            "budget": 2500000,
+            "nodes": 2500111,
+            "bestmove": "e2e6",
+            "played": "e2e6",
+            "seconds": 5.255996545000016,
+            "token": "f6c36112162e9c72dd5662331b26adb195fef58f8373a90e0a4c8fa83953016b"
+          },
+          {
+            "ply": 23,
+            "exclude": true,
+            "budget": 2500000,
+            "nodes": 2500848,
+            "bestmove": "h6e6",
+            "played": "e2e6",
+            "seconds": 8.233648698000252,
+            "token": "f974244cc27fb0927ed20e5503cd265a5417018b4fd65e0fae559bbd65c55c0e"
+          },
+          {
+            "ply": 24,
+            "exclude": false,
+            "budget": 2500000,
+            "nodes": 2501102,
+            "bestmove": "c7e6",
+            "played": "c7e6",
+            "seconds": 6.6880926539997745,
+            "token": "4fd5abe74311414ddf324b779ac6da5d4fb7636c7b0eef229214b008659aef4f"
+          },
+          {
+            "ply": 24,
+            "exclude": true,
+            "budget": 2500000,
+            "nodes": 2501274,
+            "bestmove": "f9e8",
+            "played": "c7e6",
+            "seconds": 8.473162785000568,
+            "token": "ed3395f3be53fadab52e0f4f42d810bb3ddb6c568b2fbebe3d6c90364fcc9750"
+          },
+          {
+            "ply": 25,
+            "exclude": false,
+            "budget": 2500000,
+            "nodes": 2500015,
+            "bestmove": "h6e6",
+            "played": "h6e6",
+            "seconds": 7.855790349999552,
+            "token": "36053a8a901385f38d1d68155f62196fb2624f6591bf0cf41f175514bc9fbf81"
+          },
+          {
+            "ply": 25,
+            "exclude": true,
+            "budget": 2500000,
+            "nodes": 2500931,
+            "bestmove": "e3e4",
+            "played": "h6e6",
+            "seconds": 9.10907572799988,
+            "token": "edd15875d9345163eb55533f8f53675fc2b1bb0678df6be73a4eb0e11d7575d0"
+          },
+          {
+            "ply": 26,
+            "exclude": false,
+            "budget": 2500000,
+            "nodes": 2500248,
+            "bestmove": "f9e8",
+            "played": "f9e8",
+            "seconds": 11.469661660999918,
+            "token": "02dff1fcee64d13291fb161432c3f892c78caabdcfb45c9b908282243bd79858"
+          },
+          {
+            "ply": 26,
+            "exclude": true,
+            "budget": 2500000,
+            "nodes": 2500398,
+            "bestmove": "e7g5",
+            "played": "f9e8",
+            "seconds": 11.112618289000238,
+            "token": "644993512ab87dc28be42ff7cd0415c9ee6c2d1be8684f366865fb59961fab6f"
+          },
+          {
+            "ply": 37,
+            "exclude": false,
+            "budget": 2500000,
+            "nodes": 2500732,
+            "bestmove": "g3g6",
+            "played": "g3g6",
+            "seconds": 7.128173931000674,
+            "token": "e20daecc2233bfba79800825a8890965268df9c0f01947e93eb677bd2f993dfa"
+          },
+          {
+            "ply": 37,
+            "exclude": true,
+            "budget": 2500000,
+            "nodes": 2500771,
+            "bestmove": "g3g4",
+            "played": "g3g6",
+            "seconds": 7.86916339399977,
+            "token": "a866ed93e5e4395f0b0df20db25c7cd13f150453893412392baf8db87626d789"
+          },
+          {
+            "ply": 44,
+            "exclude": false,
+            "budget": 2500000,
+            "nodes": 2500663,
+            "bestmove": "i1i4",
+            "played": "i1i4",
+            "seconds": 9.359648675000244,
+            "token": "65f3ba8bf97206ef1a83591d33d346ea63e49cb13a2b978d4eb11587c266ea2c"
+          },
+          {
+            "ply": 44,
+            "exclude": true,
+            "budget": 2500000,
+            "nodes": 2500739,
+            "bestmove": "h4h0",
+            "played": "i1i4",
+            "seconds": 6.9303159060000326,
+            "token": "e3f00ff3bf91526823a9992101d4967652dffa56cf4371a3ccc8b79ab548b4b6"
+          },
+          {
+            "ply": 45,
+            "exclude": false,
+            "budget": 2500000,
+            "nodes": 2500616,
+            "bestmove": "i3i4",
+            "played": "i3i4",
+            "seconds": 5.527960377999989,
+            "token": "1312662d91f19a840e5ea37e7bbdd7e02a2532a16f2cfda9524d97a7b7379c36"
+          },
+          {
+            "ply": 45,
+            "exclude": true,
+            "budget": 2500000,
+            "nodes": 2500587,
+            "bestmove": "b3d2",
+            "played": "i3i4",
+            "seconds": 5.33362247399964,
+            "token": "8e513ac027b74b43f5b56d87d5e1de8c1185c77edbf4741048b3e3bb7a98a529"
+          },
+          {
+            "ply": 52,
+            "exclude": false,
+            "budget": 2500000,
+            "nodes": 2501088,
+            "bestmove": "i4i0",
+            "played": "i4i0",
+            "seconds": 7.606332475999807,
+            "token": "a4b5efb30a0c3b6dd5642cf99f363a61737f4675cd47fc722fa4048548444a8e"
+          },
+          {
+            "ply": 52,
+            "exclude": true,
+            "budget": 2500000,
+            "nodes": 2501131,
+            "bestmove": "i4i8",
+            "played": "i4i0",
+            "seconds": 5.9929177459998755,
+            "token": "ed9c5a84dfa7890d86428e47cdd5b3a0d502abe6eb70e0b006d723d5d8075653"
+          },
+          {
+            "ply": 69,
+            "exclude": false,
+            "budget": 2500000,
+            "nodes": 2501453,
+            "bestmove": "d6f7",
+            "played": "d6f7",
+            "seconds": 8.29305938700054,
+            "token": "d57f17c273a4d751d6970e7fd5a236394acf58ddb01f6eb6c56c1edf23f4bdd6"
+          },
+          {
+            "ply": 69,
+            "exclude": true,
+            "budget": 2500000,
+            "nodes": 2500707,
+            "bestmove": "d6c4",
+            "played": "d6f7",
+            "seconds": 8.493908724999528,
+            "token": "f2b6d0247aa63cb18c9e1833a9d005a13246d9f0f3b6452af2938a6440958c62"
+          },
+          {
+            "ply": 81,
+            "exclude": false,
+            "budget": 2500000,
+            "nodes": 2500666,
+            "bestmove": "g6g4",
+            "played": "e6e7",
+            "seconds": 8.766542939999454,
+            "token": "d1e1e5cc034e8a4ca32bd6e13ce8a0278b2de92ff2f7eeac15f39841a127165a"
+          },
+          {
+            "ply": 81,
+            "exclude": true,
+            "budget": 2500000,
+            "nodes": 2501023,
+            "bestmove": "g6g3",
+            "played": "e6e7",
+            "seconds": 8.777869714999724,
+            "token": "6978e55083d6be49e3bd0d99b93acdad5287cb07bce6550249e49ade6509bafd"
+          },
+          {
+            "ply": 103,
+            "exclude": false,
+            "budget": 2500000,
+            "nodes": 2500362,
+            "bestmove": "f7g9",
+            "played": "f7g9",
+            "seconds": 5.895727830999931,
+            "token": "d10edc5412faad6a7e094780e01088490799936d147f3221e771632c0260488f"
+          },
+          {
+            "ply": 103,
+            "exclude": true,
+            "budget": 2500000,
+            "nodes": 2500831,
+            "bestmove": "f7d6",
+            "played": "f7g9",
+            "seconds": 6.8214017199998125,
+            "token": "cd38eea88b06d9c8d5787cf74c2f54de5d585b65e35c300bfad663ef251184ba"
+          },
+          {
+            "ply": 109,
+            "exclude": false,
+            "budget": 2500000,
+            "nodes": 2501151,
+            "bestmove": "e5e6",
+            "played": "e5e6",
+            "seconds": 4.404128232999938,
+            "token": "87fd119f220708c6966d2797b095bb10a2e3044db14b1e80fcc11036a69ab30c"
+          },
+          {
+            "ply": 109,
+            "exclude": true,
+            "budget": 2500000,
+            "nodes": 2500720,
+            "bestmove": "g9i8",
+            "played": "e5e6",
+            "seconds": 6.798271730000124,
+            "token": "81abf34b8232acc0b93ca1be7f97ae8252d7648e9a08cafdea22ae7f3415e593"
+          },
+          {
+            "ply": 110,
+            "exclude": false,
+            "budget": 2500000,
+            "nodes": 2500541,
+            "bestmove": "g7g9",
+            "played": "g7g9",
+            "seconds": 4.746442340999238,
+            "token": "2312242d4ff397fb23a9be8dd09de3ee9857d4e4b3fae1e8c0a616704abd1500"
+          },
+          {
+            "ply": 110,
+            "exclude": true,
+            "budget": 2500000,
+            "nodes": 2500119,
+            "bestmove": "d9e9",
+            "played": "g7g9",
+            "seconds": 4.84820610099996,
+            "token": "2494ac559ecf931833ee1946a448a35d9e97ea9c8259d5c7306c23338340375f"
+          },
+          {
+            "ply": 172,
+            "exclude": false,
+            "budget": 2500000,
+            "nodes": 2500998,
+            "bestmove": "d7d8",
+            "played": "d7d8",
+            "seconds": 5.9140483080000195,
+            "token": "82dbe05649a904fd748cd0c43a1a5ba18e541e419efe36ce47b1f94766a82036"
+          },
+          {
+            "ply": 172,
+            "exclude": true,
+            "budget": 2500000,
+            "nodes": 2500140,
+            "bestmove": "f9e9",
+            "played": "d7d8",
+            "seconds": 4.112496318999547,
+            "token": "52f05d21e987ec8acddfdd6a1485997e7c6e9267141cfb208510e3cbf2c223b0"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "game": "pika-duel",
+    "seal": "49d64a7fee25137584b06be1b0b1104db40cfbf529dfca361f12586d9dc3a97b",
+    "players": [
+      "Xích Long",
+      "Huyền Cơ"
+    ],
+    "result": "1/2-1/2",
+    "reason": "WXF 3.2D / 8 đếm tự nhiên",
+    "mode": "nodes",
+    "budget": 1000000,
+    "plies": 232,
+    "checks": 3,
+    "captures": 18,
+    "nodes": 232558389,
+    "median_depth": 27.0,
+    "seconds": 124.9857089739998,
+    "pid": [
+      1154,
+      1165
+    ],
+    "mate": false,
+    "reviews": {}
+  }
+]
