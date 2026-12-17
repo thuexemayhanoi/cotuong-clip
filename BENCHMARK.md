@@ -7,3 +7,63 @@ Linux x86-64, 9 CPU logic khả dụng, RAM môi trường khoảng 9,7 GiB. Kh�
 |Shorts|10,32|1560|52|22|
 
 Cả ba H.264 AAC, 30 fps, giải mã đầy đủ bằng FFmpeg, sai khác độ dài audio/video dưới 0,1 giây. SRT không chồng thời gian. Kiểm khung mẫu và nghe thử, chưa duyệt từng âm tiết. Phân tích lại ván 2 mất 18,13 giây. Danh trận Pikafish 600.000 nút mất 23,05 giây và Fairy 250.000 nút mất 26,79 giây. Kết quả không phải benchmark tốc độ cùng cấu hình.
+
+## Kỳ Đài Phong Vân • CP07b • 17/12/2026
+
+32 lần tìm từ hash trống trong 67,14 giây, Linux x86-64, hạn mức 4 CPU và 16 GiB. Xem từng PV, bound, nodes thực, độ sâu, NPS, đỉnh RSS của tiến trình và thời gian monotonic ở klib/evidence/cpu.json. Chạy python -m klib.bench out/v5/cpu trong thư mục đích mới. Ba thế trước lượt 1, 23, 109 của control.pgn với đủ lịch sử. Cấu hình chính 4 luồng và 512 MiB mỗi tiến trình. Sau đây là trung vị ba thế, mỗi ô một lượt đo cho mỗi thế.
+
+| Giới hạn nodes | Pikafish ms | Độ sâu | Fairy ms | Độ sâu |
+|---:|---:|---:|---:|---:|
+|500.000|188|18|309|15|
+|1.000.000|414|19|608|15|
+|5.000.000|1.916|25|3.099|20|
+|10.000.000|4.849|31|6.334|22|
+
+Ở lượt 23 và 1 triệu nodes với Hash 128 MiB, thời gian 1/2/4 luồng lần lượt là 1263/659/493 ms cho Pikafish và 1876/1032/625 ms cho Fairy. Tăng 512 lên 1024 MiB trên 4 luồng mất 414 → 505 và 621 → 660 ms trong lần đo này. Giữ 512 MiB và 4 luồng khi đấu tuần tự, ponder tắt, không ép độ sâu. Tăng luồng có thể hạ độ sâu ở cùng số nút. Ở lượt 23 hai máy đảo lựa chọn giữa e2e6 và h6e6 khi đổi 5 sang 10 triệu. Chưa đủ mẫu để ước lượng Elo, tuyên bố mức tối ưu hay so sánh trực tiếp hai thang cp. Chế độ mạnh theo đồng hồ không áp trần nodes. Chạy nghiên cứu Pikafish tách khỏi nguồn xuất thương mại.
+
+Tự đấu nghiên cứu Pikafish 2026-09-06 có hai PID 1154 và 1165. Mỗi bên 4 luồng, 512 MiB, 1 triệu nodes mỗi lượt. Đối chiếu đủ 232 lượt, 124,99 giây tính từ go tới bestmove cộng dồn. Hòa theo đếm tự nhiên. Một ván với mạng bị chặn thương mại, không dùng làm nguồn hình, bình luận hay khai cuộc.
+
+## CP09b • Đối chứng kho tư vấn
+
+Đã chạy 30 lần tìm Fairy NNUE, một luồng, Hash 512 MiB, xóa hash trước mỗi thế, giữ đủ lịch sử. Mỗi nhóm 6 thế, trước lượt 1, 13, 42 của ván đi, 2, 36 của lượt về và 286 của masters. Mỗi lần tìm một triệu nodes, đối chiếu 5 triệu với cùng phiên bản và mạng. Đo trong 145,52 giây gồm khởi động, xóa hash và kiểm log. Lần chạy này cùng máy với các tác vụ QA khác. Xem klib/evidence/compare.json.
+
+| Nhóm | Thế có gợi ý | Hợp lệ | Trùng nước đối chứng | Depth trung vị | Tổng giây tìm | RSS đỉnh engine, KiB |
+|---|---:|---:|---:|---:|---:|---:|
+| Engine | 0 | 6/6 | 6/6 | 20 | 10,25 | 904.552 |
+| Khai cuộc | 3 | 6/6 | 6/6 | 20 | 10,91 | 905.612 |
+| KLIB | 6 | 6/6 | 6/6 | 20 | 11,13 | 905.084 |
+| KLIB và hồ sơ | 6 | 6/6 | 6/6 | 20 | 11,12 | 905.624 |
+| Đối chứng | 0 | 6/6 | — | 26 | 52,42 | 905.688 |
+
+Sai khác tuyệt đối trung bình 10,6 cp trên 5 thế có điểm cp không kèm cận ở cả hai mức. Bỏ qua một thế không so được bằng cp. Các thế lấy từ chính kho để xác minh truy xuất. Mỗi nhóm cùng một bestmove do chưa bật ưu tiên phong cách. Không suy rộng tỷ lệ trùng sang thế mới hoặc tỷ lệ thắng. Hai ván đảo màu có 0 thắng, 2 hòa, 0 thua cho mỗi bên và hai đường mở đầu khác nhau. Chưa có loạt đối đầu đổi màu đủ lớn giữa bốn nhóm, dữ liệu phụ thuộc lẫn nhau và không ước lượng Elo hay khoảng tin cậy sức mạnh.
+
+Sau đối chứng, lập chỉ mục khai cuộc trong RAM theo phiên bản và chuỗi. Lần đầu mất 231–239 ms. Sau đó trung vị lần lượt 2,43 / 2,68 / 2,59 ms cho khai cuộc / KLIB / hồ sơ, trước đó 228,12 / 235,01 / 222,76 ms. Kiểm 30 lần sau khi nạp cho mỗi nhóm. Mọi gợi ý trùng hồ sơ cũ. Kiểm riêng đổi phiên bản và rollback trong test_strategy. Chạy python -m klib.compare out/v5/compared trên thư mục mới. python -m klib.lookup_bench đo lại với kết quả đã lưu. Để đo chi phí lập chỉ mục từ đầu, gọi opening_index.cache_clear() trước mỗi lần tra.
+
+## CP13 • Thời gian sản xuất đo được
+
+CPU-only. Thời gian là giây thực hoặc tổng bộ đếm monotonic của từng lượt theo ghi chú. Hai ván Rapid đã có ở checkpoint cùng nhật ký. Hình và tiếng của phim thử được thực hiện theo các công đoạn, có chỉnh lời và kiểm tra giữa chừng.
+
+| Công đoạn | Giây | Cách đo |
+|---|---:|---|
+| 10+5 đi, về | 2.492,07 và 2.382,01 | Tổng từ go tới bestmove mỗi ván, hai ván chạy đồng thời, 1 luồng và 128 MiB mỗi máy |
+| masters | 1.340,22 | Tổng từ go tới bestmove, 4 luồng và 512 MiB mỗi máy |
+| Hậu kiểm đi, về, masters | 140,05 / 59,92 / 73,82 | Tổng thời gian tìm riêng 15 / 7 / 11 thế |
+| Chấm lại 5 ván | 44,19 | Gồm kiểm log, vị trí và trùng lặp |
+| Dựng kịch bản mẫu | 51,97 | Lần đầu gồm phim và các đoạn S01–03 |
+| TTS CPU theo phần | 502,90 / 602,11 / 238,54 | Các phần chạy chồng thời gian, gồm cả lời ngắn. Một câu sửa mất 13,80 giây |
+| TTS S04 | 36,51 | Chín câu của sát cục |
+| PV01 hòa âm | 33,63 | 900,40 giây giọng trong tập 1.101,80 giây |
+| PV01 kiểm cờ trước dựng | 22,36 | Kiểm lại biên bản, thứ tự và nhánh |
+| PV01 hoạt hình và H.264 | 834,09 | 33.054 khung |
+| PV01 ghép AAC | 33,54 | MP4 faststart |
+| PV01 tổng dựng | 923,61 | Đồng hồ trong hàm render, gồm bốn hàng trên |
+| PV01 QA sau dựng | 198,13 | Giải mã toàn bộ và kiểm âm, hình, bàn, phụ đề |
+| S02 dựng / QA | 102,42 / 37,50 | Thời gian lệnh đã tính mở tiến trình |
+| S03 dựng / QA | 91,05 / 28,38 | Bản đã sửa nhận diện khi đảo màu |
+| S04 dựng / QA | 37,53 / 13,87 | Bản có nhãn chiếu bí |
+| Kiểm lời và mốc bốn phim | 45,42 | Chạy lại klib.editorial |
+| Tạo bản xem nhẹ | 143,96 | Hạ độ phân giải bản gốc, giữ tiếng |
+
+Từ đầu lượt TTS thứ nhất lúc 02:02:39 đến khi ghi kết quả QA phim lúc 02:34:55 UTC là khoảng **32 phút 16 giây** trên máy này. Khoảng đo có các tác vụ song song, chờ và sửa mã. Không bao gồm tạo hai ván có sẵn, viết lời ban đầu, chia sẻ, duyệt tay hay chạy lại QA lời. Không cộng thời gian song song. Chưa đo một lượt khởi động mới từ thi đấu đến hết tập dài trong cùng lệnh.
+
+Chạy riêng Autopilot từ một dòng READY trên bản sao Matrix, nguồn masters. Đo 64,67 giây trong hàm sau khi đọc dòng, 67,13 giây toàn lệnh gồm tạo bản sao. Tuyển chọn 5,34, kiểm lại 5,23, chọn đoạn và sinh lời 0,78, VieNeu 18,67, dựng 24,69, QA 9,89, bìa và metadata 0,08 giây. Dùng lại các câu đã có trong bộ nhớ đệm. Bản dọc thử tích hợp 44,57 giây. Xem klib/evidence/S05.stages.json. Chưa ngoại suy cho 160 dòng.

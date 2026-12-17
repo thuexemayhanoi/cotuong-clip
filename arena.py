@@ -25,7 +25,7 @@ def game(k):
   move=a[a.index('pv')+1];m=move if u.pika else down(move)
   if i==0:m=cfg['openings'][k//2]
   ix=a.index('score')
-  rows.append(dict(move=m,book=i==0,seconds=dt,depth=int(a[2]),score=a[ix+1:ix+3],capture=board(f).get(m[2:]),check=ff.gives_check(V,f,[up(m)])))
+  rows.append(dict(before=f,after=step(f,m),nodes=int(a[a.index('nodes')+1]),pv=a[a.index('pv')+1:] if u.pika else [down(x) for x in a[a.index('pv')+1:]],move=m,book=i==0,seconds=dt,depth=int(a[2]),score=a[ix+1:ix+3],capture=board(f).get(m[2:]),check=ff.gives_check(V,f,[up(m)])))
   f=step(f,m);ms.append(m)
  for u in bots:u.close()
  base=D/str(k+1)

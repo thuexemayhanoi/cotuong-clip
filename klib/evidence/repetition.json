@@ -1,0 +1,64 @@
+{
+  "review": true,
+  "visits": [
+    175,
+    179,
+    183,
+    187
+  ],
+  "advice": {
+    "w": "WXF 20.2 • kiểm tra chiếu xen kẽ",
+    "b": "Xét lời giải đuổi, sát và đổi quân"
+  },
+  "events": [
+    {
+      "ply": 180,
+      "side": "b",
+      "check": false,
+      "threats": []
+    },
+    {
+      "ply": 181,
+      "side": "w",
+      "check": false,
+      "threats": []
+    },
+    {
+      "ply": 182,
+      "side": "b",
+      "check": false,
+      "threats": []
+    },
+    {
+      "ply": 183,
+      "side": "w",
+      "check": true,
+      "threats": []
+    },
+    {
+      "ply": 184,
+      "side": "b",
+      "check": false,
+      "threats": []
+    },
+    {
+      "ply": 185,
+      "side": "w",
+      "check": false,
+      "threats": []
+    },
+    {
+      "ply": 186,
+      "side": "b",
+      "check": false,
+      "threats": []
+    },
+    {
+      "ply": 187,
+      "side": "w",
+      "check": true,
+      "threats": []
+    }
+  ],
+  "chase_targets": {}
+}

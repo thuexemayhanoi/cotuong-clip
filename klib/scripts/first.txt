@@ -1,0 +1,103 @@
+0|Nếu đối thủ bốn lần chiếu cùng một đường, liệu lần thứ tư có còn giống ba lần trước?
+0|Kỳ Đài Phong Vân khai cuộc! Xích Long giữ quân đỏ, Huyền Cơ lĩnh quân đen.
+0|Hai cao thủ máy có mười phút mỗi bên. Mỗi lần hạ quân, đồng hồ lại thêm năm giây.
+1|Xích Long khởi mã cánh phải, nhường đường cho xe ở góc bàn.
+2|Huyền Cơ đáp bằng một bước tốt, ngay trên đường tiến của cánh mã ấy.
+3|Pháo trái của Đỏ kéo thẳng vào giữa. Tốt đầu hai bên giờ đã thành tâm điểm.
+4|Mã đen lên giữ tốt giữa. Hãy thử nối một chữ nhật nhỏ từ mã đến con tốt đó.
+5|Đỏ cũng ra nốt mã còn lại. Hai con mã cùng trông vào trung lộ.
+6|Huyền Cơ đưa xe sát bên pháo. Trên đường dọc này, ai sẽ là người mở cửa?
+7|Xích Long nhận lời thách đấu, cho xe đối mặt với xe.
+8|Pháo đen tiến sâu, đứng ngay sát tốt đỏ. Hai xe vẫn còn bị ngăn cách.
+9|Đỏ đẩy tốt bên cạnh pháo lên một bước, mở lối cho mã trái.
+10|Mã đen thứ hai xuất trận. Hai mã đứng cân xứng, thành thế bình phong.
+11|Pháo đỏ luồn sang đất địch. Bên kia sông, nó đã đứng ngang hàng với cả dãy tốt.
+12|Pháo đen mượn tốt giữa của Đỏ làm ngòi, bắn ngang lấy tốt. Đường xe lập tức mở toang!
+13|Xe đỏ xuyên thẳng xuống đáy, đoạt xe đen. Bây giờ, ai sẽ thu hồi chiếc xe này?
+14|Mã đen quay về điểm xuất phát để ăn lại. Mỗi bên mất một xe, Đen tạm hơn một tốt.
+15|Xích Long dựng sĩ. Phía trước tướng đỏ giờ có một lớp chắn mới.
+16|Đen đưa tượng về giữa. Cùng nhìn khẩu pháo đỏ đang ở bên kia sông.
+17|Pháo mượn đúng con tốt giữa của Đen, bắn ngang lấy tốt bên kia. Hai bên lại bằng quân.
+18|Chiếc xe cuối cùng của Huyền Cơ nhập cuộc.
+19|Xích Long cũng đưa xe sang đối mặt. Kịch bản đổi xe ban nãy liệu có tái diễn?
+20|Khoan đã! Pháo đen dừng hẳn trước đầu xe đỏ, đứng cạnh khẩu pháo đồng đội.
+21|Mã đỏ nhảy lên sát sông. Từ đây, nó chỉ cách tốt đầu bên Đen một bước mã.
+22|Tốt đen vượt sông. Hai bên cùng tung quân vào đất đối phương.
+23|Xích Long vung mã chém tốt giữa! Hãy nhìn khẩu pháo đỏ đang nhắm dọc theo trục giữa bàn cờ.
+24|Đen chưa bắt mã. Con mã vừa ăn xe lúc trước giờ nhảy ra phía biên.
+25|Pháo đỏ nhích sang một đường. Không ăn quân, nhưng đã đổi hướng hoạt động.
+26|Sĩ đen lên giữa cung. Sĩ và tượng xếp thành hai lớp trước mặt tướng.
+27|Tốt giữa của Xích Long nhích lên một bước. Nó vẫn nằm trên đường ngắm của pháo nhà.
+28|Mã đen từ biên vòng trở vào. Một con mã khác vẫn nhìn thẳng vào mã đỏ ở giữa.
+29|Pháo đỏ tiến tận hàng đáy, sát bên tượng đen.
+30|Bây giờ Huyền Cơ mới cho mã ăn mã. Chư vị còn nhớ con tốt vừa tiến lên không?
+31|Chính nó làm ngòi! Pháo đỏ nhảy qua tốt, thu lại mã ngay giữa trận tiền.
+32|Huyền Cơ còn một mã. Nó vừa đặt chân lên tuyến tốt của mình.
+33|Xích Long nâng tượng giữ giữa. Phía trước tượng là tốt đỏ, xa hơn nữa là pháo đỏ.
+34|Mã đen vượt sông lấy tốt. Lưỡi kiếm ấy đã vào đến sân nhà Xích Long.
+35|Tượng đỏ bay chéo ăn tốt đen. Tưởng như xong việc, nhưng xin nhớ vị trí của con tượng này.
+36|Xe đen tiến xuống, đứng ngay bên cạnh khẩu pháo đỏ.
+37|Pháo lùi một bước, vẫn giữ trục giữa. Bên dưới nó là quân mã đen vừa qua sông.
+38|Pháo đen mượn pháo đồng đội, ăn tốt biên. Bên cánh phải của Đỏ, hai khẩu pháo đen vẫn kề nhau.
+39|Khẩu pháo đỏ ở đáy rút về, ngang hàng với tốt nhà, mã đen và tượng đỏ.
+40|Đen lùi pháo ra biên. Bây giờ, xin chư vị đếm các quân trên hàng ngang sát sông.
+40|Từ trái sang phải là pháo đỏ, tốt đỏ, mã đen, tượng đỏ, rồi đến pháo đen.
+41|Pháo đỏ vượt qua tốt nhà, ăn mã! Đến đây, tượng đỏ vô tình làm được việc gì cho đối thủ?
+42|Làm ngòi cho pháo đen! Huyền Cơ bắn ngang lấy lại pháo, lại còn chiếu tướng.
+42|Lúc bắn ngang thì mượn tượng, lúc chiếu dọc lại mượn sĩ. Hai đường pháo vuông góc, hai ngòi khác nhau!
+43|Xích Long thu tượng về giữa. Thêm một quân chắn là pháo đen mất ngay thế chiếu.
+44|Xe đen bình vào, đứng trên đầu pháo đỏ. Cả trục giữa chật kín những quân cờ.
+45|Mượn xe đen làm ngòi, pháo đỏ ăn tượng, chiếu thẳng vào cung! Tới lượt Huyền Cơ giải vây.
+46|Pháo đen cũng nhảy qua chính chiếc xe ấy để ăn lại. Một chiếc xe, hai lần làm ngòi cho hai phe!
+47|Xích Long lập tức vung xe ăn khẩu pháo còn lại. Chỉ mấy nước mà cả ba khẩu pháo đã rời bàn.
+47|Kiểm quân một lượt. Đỏ còn xe mã, Đen còn xe pháo. Đen nhiều tốt hơn, Đỏ giữ đủ đôi tượng.
+48|Tốt biên của Huyền Cơ bắt đầu hành quân.
+49|Bên kia, tốt đỏ cũng vượt sông. Từ giờ, nó có thể đi ngang.
+50|Xe đen nhường lại trung lộ cho pháo.
+51|Mã đỏ rời vị trí cũ về giữa. Chân mã có thoáng thì đường tiến mới xa.
+52|Tốt đen sang sông. Bây giờ cả hai bên đều có một quân tốt có thể đổi hướng.
+53|Xích Long cho tốt đi ngang trước, áp vào gần trục giữa.
+54|Sĩ đen lùi về. Trên bàn vẫn còn hai xe, tướng chưa thể ung dung.
+55|Xe đỏ trở về hàng đáy. Từ đây nó có đường ngang để bảo vệ cung.
+57|Mã đỏ vòng sang cánh trái. Đây mới chỉ là chặng đầu của một vòng cung rất dài.
+58|Pháo đen tiến sâu vào trung lộ. Hãy nhìn xem bên dưới pháo có mấy quân che tướng.
+59|Mã đỏ lùi về bên cạnh tượng.
+60|Huyền Cơ nhích pháo thêm một bước. Tượng và sĩ vẫn cùng chắn trước mặt tướng đỏ.
+61|Mã đỏ vụt lên giữa, đứng ngay phía trên pháo đen.
+62|Xe đen vượt sông. Mã của Xích Long sẽ đi đâu?
+63|Nhảy thẳng sang đất địch! Mã đã tới ngang hàng với tuyến tốt ban đầu của Đen.
+64|Xe đen lùi sát mép sông, còn đường dọc xuống đáy thì hoàn toàn thông thoáng.
+65|Xe đỏ bình sang sát tướng, như một cánh cửa có thể đóng mở.
+66|Tốt đen tiến thêm một bước ngoài biên.
+67|Cửa vừa mở! Xe đỏ nhấc lên khỏi hàng đáy, đứng đối diện pháo đen.
+68|Huyền Cơ lập tức đưa xe xuống chiếu. Đỏ chỉ có đúng một nước hợp lệ.
+69|Xe phải lùi về che tướng. Nhớ lấy đường này, hai bên sẽ còn gặp lại nhau ở đây.
+70|Xe đen rút về tận tuyến tốt bên nhà.
+71|Trong lúc hai chiếc xe so gươm, tốt đỏ lặng lẽ tiến sâu thêm một bước.
+73|Xe đỏ lại rời đáy. Cánh cửa vừa hé ra thì chuyện gì sẽ đến?
+74|Lần thứ hai, xe đen giáng xuống chiếu!
+75|Vẫn chỉ có một cách. Xe đỏ phải quay về.
+77|Xích Long lại nhấc xe lên. Một thế cờ quen mắt, nhưng phải xét cả bàn khi đếm lặp.
+78|Đến lần chiếu thứ ba, chiếc xe đen vẫn đi một đường như cũ.
+79|Xe đỏ lại chắn. Lần này, chư vị hãy rời mắt khỏi hàng đáy một chút.
+81|Tốt đỏ chuyển sang trái. Chỉ một bước ngang đã làm thay đổi bố trí toàn bàn.
+82|Huyền Cơ cũng đổi chỗ tướng. Cung đen không còn giống mấy hiệp trước.
+83|Tốt đỏ nhích sang thêm một đường, tiến gần cánh biên.
+84|Con tốt đen ngoài biên trái bắt đầu tiến xuống.
+85|Tốt đỏ quay lại. Bên cánh đối diện, một quân tốt khác sắp nhập trận.
+86|Tốt đen rẽ vào trong. Đồng hồ vẫn chạy, và xe đỏ chuẩn bị rời vị trí chắn.
+87|Xe nhấc lên lần nữa. Nếu Đen lại chiếu thì sao?
+88|Đúng như dự tính, xe đen lao xuống. Đây là lần thứ tư nó chiếu từ ô này.
+89|Xe đỏ bắt buộc lùi về. Ba lần trước, xe đen đều rút đi. Còn lần này?
+90|Huyền Cơ chém thẳng vào xe đỏ, chiếu tiếp! Hai lưỡi kiếm cuối cùng chạm nhau ngay trước cửa cung.
+91|Tướng đỏ tự tay ăn xe. Đó cũng là nước hợp lệ duy nhất. Cả hai xe đều đã biến mất.
+91|Cuộc đấu đổi hẳn tính chất. Mã và tốt của Xích Long sẽ phải đối đầu với pháo và tốt của Huyền Cơ.
+92|Pháo đen trở về giữa trận địa bên nhà.
+93|Tốt đỏ men theo hàng ngang. Quân tốt ấy đã đi từ cánh trái, qua sông rồi lại vòng ra biên.
+94|Pháo đen kéo ra góc trái, đứng cùng cột với tốt đen.
+95|Tốt đỏ chen vào giữa hai quân ấy.
+96|Pháo lập tức chuyển sang tận cánh đối diện.
+97|Mã đỏ lùi một nhịp. Từ đây, nó có đường nhảy tới sát cung đen.
+98|Pháo đen xuống sâu, đứng ngang với tốt đồng đội đã sang sông.
+99|Mã đỏ bật lên chiếu tướng! Huyền Cơ có hai nước hợp lệ để giải vây.
+100|Tướng đen quay về chính giữa. Vậy là ta đã đi trọn năm mươi hiệp.
