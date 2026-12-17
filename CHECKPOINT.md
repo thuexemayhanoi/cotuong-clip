@@ -35,3 +35,5 @@ Nhánh codex/xiangqi-knowledge-library-v5. Tái kiểm biên bản đã chạy v
 - KLIB-CP12 • Dựng phim 18 phút 22 giây và ba đoạn AI đấu AI — xem KLIB-V5.md.
 
 - KLIB-CP06 • Giữ danh trận chờ duyệt và phục hồi kỳ phổ AI có chứng cứ — xem KLIB-V5.md.
+
+- KLIB-CP10c • Cảnh báo đuổi cùng quân khi lặp thế lần thứ ba — xem KLIB-V5.md.

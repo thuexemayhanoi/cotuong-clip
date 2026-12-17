@@ -35,6 +35,14 @@ def repetition(rows):
         return ("1/2-1/2", "WXF 20.1 hai bên chiếu dai")
     if checkers:
         return ("*", "WXF 19.8 / 20.1 cần đổi nước " + checkers[0])
+    if len(found) == 2:
+        # Ba lần cùng bố trí và bên đi. Chỉ cảnh báo khi theo cùng một quân
+        # suốt chuỗi. Không suy ra thua trước khi trọng tài xác nhận nghĩa vụ.
+        from .rules import explain
+
+        suspects = explain(rows)["chase_targets"]
+        if suspects:
+            return ("*", "WXF 20.3–7 cần xét đuổi " + ",".join(sorted(suspects)))
     if len(found) >= 3:
         return ("*", "WXF 3.2B / 19–20 cần xét chuỗi đuổi")
     return None

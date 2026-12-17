@@ -50,6 +50,27 @@ class Rules(unittest.TestCase):
         self.assertEqual(result, "*")
         self.assertIn("đổi nước w", msg)
 
+    def test_chase_same_cannon(self):
+        from .rules import explain
+
+        f = "4k4/9/9/9/1c7/9/9/9/9/R4K3 w - - 0 1"
+        rows = []
+        for m in ["a0b0", "b5a5", "b0a0", "a5b5"] * 2:
+            r = dict(
+                ply=len(rows) + 1,
+                before=f,
+                side=f.split()[1],
+                check=ff.gives_check(V, f, [up(m)]),
+                move=m,
+                after=step(f, m),
+                capture=None,
+            )
+            rows.append(r)
+            f = r["after"]
+        self.assertIsNone(repetition(rows[:-1]))
+        self.assertEqual(explain(rows)["chase_targets"], {"w": ["cb5"]})
+        self.assertEqual(finish(f, rows), ("*", "WXF 20.3–7 cần xét đuổi w"))
+
     def test_no_moves_3_1(self):
         f = "4k4/3R5/9/9/9/9/9/9/9/5K3 b - - 0 1"
         self.assertFalse(ff.gives_check(V, f, []))

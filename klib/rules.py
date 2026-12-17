@@ -65,6 +65,7 @@ def explain(rows):
                 )
         events.append(dict(ply=r["ply"], side=r["side"], check=r["check"], threats=attacked))
     advice = {}
+    chase_targets = {}
     for side in "wb":
         own = [e for e in events if e["side"] == side]
         targets = [{x["target"] for x in e["threats"] if x["rule"] == "change"} for e in own]
@@ -72,13 +73,18 @@ def explain(rows):
         if own and all(e["check"] for e in own):
             advice[side] = "WXF 20.1 • đổi nước chiếu"
         elif same:
+            chase_targets[side] = sorted(same)
             advice[side] = "WXF 20.3–7 • xem xét nghĩa vụ đổi nước đuổi " + ",".join(sorted(same))
         elif any(e["check"] for e in own):
             advice[side] = "WXF 20.2 • kiểm tra chiếu xen kẽ"
         else:
             advice[side] = "Xét lời giải đuổi, sát và đổi quân"
     return dict(
-        review=True, visits=[i for i in indices] + [len(rows)], advice=advice, events=events
+        review=True,
+        visits=[i for i in indices] + [len(rows)],
+        advice=advice,
+        events=events,
+        chase_targets=chase_targets,
     )
 
 

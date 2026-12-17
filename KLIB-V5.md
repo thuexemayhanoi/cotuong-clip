@@ -65,3 +65,7 @@ Bảng KR-k tự tính có 8.748 thế, 8.640 chứng minh Đỏ thắng (kể c
 ## KLIB-CP06 • Giữ danh trận chờ duyệt và phục hồi kỳ phổ AI có chứng cứ
 
 Mẫu 33 lượt gốc qua phát lại. Nguồn xqipu cần xác minh người truy cập, Paper Generals khác trình tự hiệp 12–13. Giữ REVIEW và hoãn nhập danh trận, chưa nhận đủ quyền. Thử nhập lại ba kỳ phổ AI nội bộ từ PGN và nhật ký gốc vào thư mục tạm, so với SHA lưu riêng trên nhánh, đạt 820 lượt. Phục hồi bản sao SQLite được ba ván, integrity_check trả ok và không có lỗi khóa ngoại.
+
+## KLIB-CP10c • Cảnh báo đuổi cùng quân khi lặp thế lần thứ ba
+
+Đã nối kiểm tra nguy cơ đuổi cùng một quân vào lúc thế xuất hiện lần thứ ba. Thử nghiệm xe đuổi pháo yêu cầu xem xét, không xử thua tự động. Trong ván 10+5 lượt đi, các thế sau lượt 72, 76 và 80 trùng nhau, Đỏ đổi nước ở 81. Ván 187 lượt tiếp tục để dấu * chờ trọng tài. Hậu kiểm lại 1.239 lượt của cả năm ván và mọi biên bản tìm riêng khớp báo cáo CP05. Vẫn phải duyệt các ngoại lệ WXF.
