@@ -27,6 +27,7 @@ from .excerpt import cue
 from .story import screen, segment
 from .mix import TONES, SHARE, tag, words
 from .vo import MC
+from .public_guard import require_public
 
 EP = Path(__file__).parent / "scripts" / "ep"
 NAMES = {"K": "Tướng", "A": "Sĩ", "B": "Tượng", "N": "Mã", "R": "Xe", "C": "Pháo", "P": "Tốt"}
@@ -518,6 +519,7 @@ def load_script(code):
         require(len(parts) == 3, ("Dòng sai định dạng", k))
         n, tone, text = parts
         require(n.isdigit() and tone in TONES and text.strip() == text and text, ("Dòng", k))
+        require_public(text, f"{code}.txt dòng {k}")
         rows.append((int(n), tone, text))
     return rows
 
@@ -559,6 +561,7 @@ def estimate(n_plies, lines, branches):
 
 def check(code):
     data = spec(code)
+    require_public(data, f"{code}.json")
     g = game(data)
     rows = g["rows"]
     n = len(rows)
