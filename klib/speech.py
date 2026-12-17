@@ -1,13 +1,32 @@
 """Tổng hợp cục bộ từ preset theo model card. Không dùng mẫu giọng ngoài."""
 
 from pathlib import Path
-import json, sys, hashlib
+import json, re, sys, hashlib
 from . import CACHE, digest
 from .vo import direction, raw, script, STYLES
 
 
 def voice_file(text):
     return CACHE / "speech" / (hashlib.sha256(text.encode()).hexdigest() + ".wav")
+
+
+# Tên trang nguồn đọc theo kiểu Việt; phụ đề vẫn giữ nguyên tên miền.
+SITES = {
+    "xiangqiqipu.com": "xiêng chi chi pu chấm com",
+    "xqipu.com": "ích qui pu chấm com",
+    "xqdao.com": "ích qui đao chấm com",
+    "bilibili.com": "bi li bi li chấm com",
+    "dpxq.com": "đê pê ích qui chấm com",
+    "wxf.ca": "vê kép ích ép chấm xê a",
+}
+DOMAIN = re.compile(r"\b([a-z0-9-]+)\.(com|ca|org|net|cn)\b", re.I)
+
+
+def voiced(text):
+    """Câu đưa vào giọng đọc: tên miền được đánh vần, phần còn lại giữ nguyên."""
+    for k, v in SITES.items():
+        text = re.sub(rf"(?<![\w.]){re.escape(k)}\b", v, text)
+    return DOMAIN.sub(lambda m: f"{m.group(1)} chấm {m.group(2)}", text)
 
 
 def generate(src, shard=(0, 1)):
@@ -51,8 +70,8 @@ def generate(src, shard=(0, 1)):
             continue
         for j in range(3):
             np.random.seed(1307 + 3 * i + j)
-            x = np.asarray(model.infer(s, voice=preset, temperature=temp, denoise=False)).flatten()
-            rate = len(s.split()) / (len(x) / 48000)
+            x = np.asarray(model.infer(voiced(s), voice=preset, temperature=temp, denoise=False)).flatten()
+            rate = len(voiced(s).split()) / (len(x) / 48000)
             if 2.25 < rate < 6.4 and np.isfinite(x).all() and np.max(abs(x)) > 0.03:
                 break
         else:
