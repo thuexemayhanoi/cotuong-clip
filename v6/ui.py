@@ -187,6 +187,18 @@ def draw_panel(d, ctx):
         label(d, cx, y - 2, text, 32, "#fff6e6", 1)
 
 
+def art_tag():
+    """Nhãn cố định trên khung 3D: tách minh họa nghệ thuật khỏi dữ kiện (ván cờ, sử liệu ở bảng phải)."""
+    text = "Minh họa nghệ thuật · không phải sử liệu"
+    f = font(17)
+    w = int(f.getlength(text)) + 26
+    im = Image.new("RGBA", (w, 30), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((0, 0, w - 1, 29), 8, fill=(6, 19, 15, 170), outline=(181, 138, 76, 200), width=1)
+    d.text((w // 2, 15), text, font=f, fill=(255, 246, 219, 235), anchor="mm")
+    return im, (HOLE[0] + 10, HOLE[3] - 40)
+
+
 def battle_caption(d, ctx):
     # small plate over the battle panel naming the subject of the shot (bottom edge of the 3D frame)
     if ctx.get("variation"):

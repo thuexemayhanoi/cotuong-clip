@@ -26,3 +26,31 @@ Ngân sách API V6: 30 USD riêng, sổ `v6/evidence/api_cost_ledger.jsonl`, n�
 
 **Rủi ro ghi nhận**
 - Sổ đăng ký bản quyền `out/copyright/registry.sqlite3` nằm trong container tạm. Cần chủ sở hữu sao lưu ra nơi bền.
+
+## CP02–CP05 · Kiến trúc, bố cục, chiến trường, 14 nguyên mẫu, 32 quân (2026-12-17)
+
+**Đã thực hiện**
+- Bố cục 1920×1080: 3D trái 560×912 (29,2 %), bàn 2D V5 giữ nguyên 840×928 (43,8 %), bảng phải 480 (25 %), phụ đề dưới. Sai lệch so với 30/45/25 dưới ±5 %.
+- Chiến trường Hán Sở (`battlefield.js`): bầu trời, môi trường PMREM, nền ô 9×10, sông 楚河漢界 có bia, trại hai phe, cờ vải động, hàng rào, quân nền instanced, cây, núi, lò lửa có khói, bụi, 48 dấu chỉ ô dùng chung (from/to/path/check/threat/ghost/mate).
+- Quân (`units.js`, viết tay sau khi sinh mã bằng API bị cắt cụt): 7 loại × 2 phe = 14 nguyên mẫu, 32 ID riêng. Hình học gộp theo loại/phe/LOD, mỗi quân có bộ xương và vật liệu riêng.
+- Phe Đỏ đổi áo sang đỏ son (0xc4402a) để tách phe rõ ở 480p; phe Đen giữ thép đen + chàm.
+- Nhãn "Minh họa nghệ thuật · không phải sử liệu" cố định trên khung 3D.
+
+**Đã xác minh (đo trên ảnh render thật)**
+- Tam giác LOD0: Tướng 14,2k, Sĩ 13,3–14k, Tượng 15,3k, Mã 18,1k, Xe 30k, Pháo 17,5–17,8k, Tốt 10,7–11,2k. Đều dưới trần (người 22k, ngựa 30k, khối lớn 40k).
+- Mặt đế: người 0,42–0,49; Mã 0,53×0,99; Tượng 0,64×1,23; Xe 0,77×1,29; Pháo 0,85×0,91. Tượng và Xe dài hơn mục tiêu 1,12 theo trục cột, không chạm quân bên cạnh theo hàng.
+- Chân dung 14 nguyên mẫu và ảnh dàn quân: nhận diện được cả 7 loại, hai phe tách màu.
+
+## CP06–CP09 · Động tác, máy quay, đồng bộ, bảng phải, âm thanh (2026-12-17)
+
+**Đã thực hiện**
+- `clips6.js`: 12 clip chung cho mọi loại + 3–4 đòn đánh riêng mỗi loại, nội suy Catmull-Rom. Kiểm 7 loại × 21 mẫu/clip: 0 NaN.
+- Máy quay: tính lại ma trận trước khi chiếu (lookAt không tự cập nhật matrixWorldInverse). Quân tiền cảnh lọt khung và nằm trước chủ thể ≥0,5 bị ẩn riêng khung đó, kiểm theo 8 góc hộp, không cắt đôi bởi ống kính. Điểm nhìn của máy quay cũng tính là chủ thể.
+- `capture.mjs --js`: chạy biểu thức trên trang để dò lỗi.
+
+**Đã xác minh**
+- Đồng bộ trên trang `battle` thật, TH01 khung 5989–8095: 13/13 sự kiện (gồm 2 nhánh biến) lệch **0 khung** giữa va chạm 3D và hit_frame của Master Timeline.
+- Mẫu 15 s (`out/v6/TH01_s15.mp4`, bản nháp không thủy vân): 1920×1080, 30 fps, H.264 yuv420p, gắn BT.709; −14,3 LUFS, true peak −1,3 dBTP; giọng chiếm 91 % thời lượng có tiếng. Dựng 450 khung trong 152 s (3,84 khung/s trên 4 vCPU).
+- Bảng phải: người chơi, giải, năm, khai cuộc, hiệp, lượt, nước hiện tại, 5 nước gần nhất, thanh điểm, đồ thị, độ sâu, nước máy chọn, cảnh báo CHIẾU TƯỚNG đúng thế cờ (Pháo b9 có đúng một ngòi Sĩ d9 trước Tướng e9).
+
+**Còn lại**: mẫu 60–90 s có thủy vân + niêm phong, Vision QA, benchmark, tài liệu tổng (CP10–CP13).

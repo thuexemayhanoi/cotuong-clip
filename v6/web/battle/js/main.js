@@ -17,6 +17,7 @@ function makeOpacity(ch) {
   const mats = [];
   ch.object.traverse(o => { if (o.material) (Array.isArray(o.material) ? o.material : [o.material]).forEach(m => { if (!mats.includes(m)) mats.push(m); }); });
   let last = -1;
+  ch.getOpacity = () => (last < 0 ? 1 : last);
   ch.setOpacity = (op) => {
     if (Math.abs(op - last) < 1e-4) return;
     last = op;
@@ -72,9 +73,15 @@ function shotAt(t) {
 
 const _v = new THREE.Vector3(), _a = new THREE.Vector3(), _b = new THREE.Vector3();
 // units between the lens and the subjects of the shot (or filling a frame corner) are left out of this frame only
-function hideOccluders(params) {
+function hideOccluders(params, target) {
   const cam = S.camera.position;
+  const dbg = window.occDebug ? (window.occLog = []) : null;
+  S.camera.updateMatrixWorld(true);   // lookAt() alone leaves matrixWorldInverse stale until render
   const subj = [params.id, params.victim, params.look].map(id => id && S.units[id]).filter(c => c && c.object.visible);
+  // the camera's own look-at point also counts as a subject, so a shot with no named unit
+  // (orbit on a square, establishing push-in) still clears whatever stands in front of it
+  const pts = subj.map(sc => sc.object.position.clone().setY(0.5 * (sc.height ?? 1)));
+  if (target) pts.push(target.clone());
   const out = [];
   const near = (ch) => ch.object.position.distanceTo(cam);
   for (const [id, ch] of Object.entries(S.units)) {
@@ -83,9 +90,9 @@ function hideOccluders(params) {
     _v.copy(ch.object.position).setY(0.5 * h);
     const dOcc = _v.distanceTo(cam);
     let hide = dOcc < 0.95;
-    for (const sc of subj) {
+    for (const pt of pts) {
       if (hide) break;
-      _a.copy(sc.object.position).setY(0.5 * (sc.height ?? 1));
+      _a.copy(pt);
       const dS = _a.distanceTo(cam);
       if (dOcc >= dS - 0.2) continue;
       _b.copy(_a).sub(cam).normalize();
@@ -93,7 +100,23 @@ function hideOccluders(params) {
       const perp = _v.clone().sub(cam).addScaledVector(_b, -along).length();
       if (perp < 0.45 + 0.05 * (dS - dOcc)) hide = true;
     }
-    if (hide) { ch.object.visible = false; out.push(ch.object); }
+    if (dbg) { _a.copy(_v).project(S.camera); dbg.push([id, +dOcc.toFixed(2), +_a.x.toFixed(2), +_a.y.toFixed(2), +_a.z.toFixed(3), ch.object.position.toArray().map(v => +v.toFixed(2))]); }
+    if (hide) { ch.object.visible = false; out.push(ch.object); continue; }
+    // foreground units inside (or reaching into) the frame well in front of the subject are
+    // taken out of the shot rather than cut by the lens; the 2D board still shows them
+    if (dOcc < 2.4) {
+      const dT = Math.min(...pts.map(pt => pt.distanceTo(cam)), 99);
+      if (dOcc < dT - 0.5) {
+        // any corner of the unit's box (half-width 0.5, full height) landing in the frame
+        const p0 = ch.object.position;
+        let inFrame = false;
+        for (let k = 0; k < 8 && !inFrame; k++) {
+          _a.set(p0.x + (k & 1 ? 0.5 : -0.5), (k & 2 ? 1.15 * h : 0.02), p0.z + (k & 4 ? 0.5 : -0.5)).project(S.camera);
+          if (_a.z < 1 && Math.abs(_a.x) < 1 && Math.abs(_a.y) < 1) inFrame = true;
+        }
+        if (inFrame) { ch.object.visible = false; out.push(ch.object); }
+      }
+    }
   }
   return out;
 }
@@ -116,10 +139,10 @@ window.renderAt = function (t, quality = 0.92) {
     yaw: (id) => units[id] ? units[id].object.rotation.y : 0,
     height: (id) => units[id]?.height,
   };
-  director.apply(s, t, ctx);
-  const hidden = S.ep.noOccluders ? [] : hideOccluders(s.params || {});
+  const pose = director.apply(s, t, ctx);
+  const hidden = S.ep.noOccluders ? [] : hideOccluders(s.params || {}, pose && pose.target);
   renderer.render(scene, camera);
-  for (const o of hidden) o.visible = true;
+  for (const o of hidden) { if (o.restore) o.restore(); else o.visible = true; }
   window.lastStats = { t, shot: s.shot, triangles: renderer.info.render.triangles, calls: renderer.info.render.calls,
     cam: camera.position.toArray().map(v => +v.toFixed(2)), hidden: hidden.length };
   return renderer.domElement.toDataURL('image/jpeg', quality);

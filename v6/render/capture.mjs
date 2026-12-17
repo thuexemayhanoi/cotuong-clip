@@ -62,7 +62,10 @@ async function main() {
     const { srv, browser, page } = await openPage(ep.width, ep.height);
     const info = await page.evaluate((e) => window.setup(e), ep);
     const tSetup = (Date.now() - t0) / 1000;
-    if (cmd === 'probe') {
+    if (opt.js) {
+      const r = await page.evaluate((code) => eval(code), opt.js);
+      console.log(JSON.stringify(r));
+    } else if (cmd === 'probe') {
       const res = await page.evaluate(() => window.syncProbe());
       fs.writeFileSync(opt.out, JSON.stringify(res, null, 1));
       console.log(JSON.stringify({ probe: opt.out, events: res.length, setup_s: tSetup }));

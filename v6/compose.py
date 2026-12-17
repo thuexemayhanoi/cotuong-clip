@@ -22,7 +22,7 @@ from klib.copyright_guard import Watermark, load_owner, register, seal, write_ev
 from klib.master import master
 from klib.namegate import pre as namegate_pre
 from . import sfx
-from .ui import UI, HOLE
+from .ui import UI, HOLE, art_tag
 
 FPS = 30
 
@@ -55,6 +55,7 @@ def compose(ep_path, *, watermark=True, preview720=True):
     video = tmp_dir / "video.mp4"
     count = 0
     x0, y0 = HOLE[0], HOLE[1]
+    tag, tag_xy = art_tag()
     with av.open(str(video), "w") as out:
         st = out.add_stream("libx264", rate=FPS)
         st.codec_context.width, st.codec_context.height = 1920, 1080
@@ -67,6 +68,7 @@ def compose(ep_path, *, watermark=True, preview720=True):
                 b = next(bf)
                 fr = im.copy()
                 fr.paste(b, (x0, y0))
+                fr.paste(tag, tag_xy, tag)
                 if wm is not None:
                     fr = wm.apply(fr)
                 v = av.VideoFrame.from_ndarray(np.asarray(fr), format="rgb24").reformat(format="yuv420p", dst_colorspace="ITU709")
