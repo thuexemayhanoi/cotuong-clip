@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Một xe, hai ngòi · Kỳ Đài Phong Vân</title>
+<style>
+*{box-sizing:border-box}body{background:#081416;color:#f9edd4;font:16px/1.45 system-ui,sans-serif;margin:0}main{max-width:1120px;width:94%;margin:2.8vh auto}header,nav,footer{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:space-between}header{margin-bottom:12px}h1{font:600 clamp(25px,4vw,40px) Georgia,serif;margin:0}small{color:#dabb80;letter-spacing:.12em;font-size:.73rem}button{cursor:pointer;color:inherit;background:#0f2427;border:1px solid #405552;border-radius:7px;padding:9px 14px;font:inherit}button[aria-pressed=true]{border-color:var(--ink);color:var(--ink);background:#213334}button:hover{border-color:#ead7af}button:focus-visible{outline:3px solid #fbcd7c}nav button{flex:1;text-align:left;min-width:210px}span{display:block;font-size:.88rem;opacity:.86}video{width:100%;display:block;max-height:64vh;aspect-ratio:16/9;background:black;margin:12px 0;border-radius:8px}footer{font-size:.88rem}footer button{flex:auto}p{color:#b7cbc8;font-size:.92rem}a{color:#edcc8b}#error{color:#ffd29e} @media(max-width:730px){main{margin:12px auto}nav{gap:6px}nav button{min-width:0;font-size:14px;padding:8px}span{font-size:12px}footer{gap:4px}footer button{font-size:12px;padding:7px}small{letter-spacing:.05em}}
+</style>
+<main>
+<header><div><small>KỲ ĐÀI PHONG VÂN &nbsp; / &nbsp; AI ĐẤU AI</small><h1>Một xe, hai ngòi</h1></div><div>Xích Long &nbsp;·&nbsp; Huyền Cơ<span>80 giây &nbsp; / &nbsp; Lượt 40 – 47</span></div></header>
+<nav aria-label="Chọn phong cách">
+<button data-key="A" aria-pressed="true" style="--ink:#a3efd5">A · Kiếm hiệp truyền thống<span>Thiện Minh · 76 BPM</span></button>
+<button data-key="B" aria-pressed="false" style="--ink:#ffb48a">B · Phim chưởng hùng hồn<span>Hải Đăng · 116 BPM</span></button>
+<button data-key="C" aria-pressed="false" style="--ink:#d9beff">C · Phong Thần sử thi<span>Thanh Bình · 84 BPM</span></button>
+</nav>
+<video playsinline controls preload="auto" src="out/v5/duyet/A.mp4" aria-label="Bản thử A"></video>
+<div id="error" role="alert" hidden>Hãy giải nén toàn bộ gói và mở index.html cùng thư mục out.</div>
+<footer aria-label="Đến mốc">
+<button data-time="0">00:00 · Mở trận</button>
+<button data-time="15.46667">00:15 · Biến pháo</button>
+<button data-time="28.23334">00:28 · Mượn tượng</button>
+<button data-time="47.90">00:48 · Biến xe</button>
+<button data-time="59.63334">01:00 · Song lôi</button>
+</footer>
+<p>Bấm A, B, C để đổi giọng và nhạc tại cùng lượt cờ. Dùng phím cách để dừng hoặc phát. Các mốc dưới bàn đưa đến từng biến và đòn chính.</p>
+<p><a href="out/v5/duyet/chieu.csv">108 chiêu có dẫn chứng</a> &nbsp; · &nbsp; <a href="klib/evidence/CP14/MASTER_MATRIX.xlsx">Master Matrix</a> &nbsp; · &nbsp; <a href="out/v5/duyet/compare.json">QA ba bản</a></p>
+</main>
+<script>
+const player=document.querySelector("video"), tabs=[...document.querySelectorAll("[data-key]")], err=document.querySelector("#error");
+let pending=null;
+function play(){player.play().catch(()=>{});}
+function select(button){
+  if(button.getAttribute("aria-pressed")==="true")return;
+  pending=pending||{time:player.currentTime,playing:!player.paused};
+  player.pause();
+  tabs.forEach(b=>b.setAttribute("aria-pressed",String(b===button)));
+  const key=button.dataset.key;
+  err.hidden=true;
+  player.setAttribute("aria-label","Bản thử "+key);
+  player.src="out/v5/duyet/"+key+".mp4";
+}
+player.onloadedmetadata=()=>{
+  if(!pending)return;
+  const {time,playing}=pending;
+  pending=null;
+  player.currentTime=time;
+  if(playing)play();
+};
+player.onerror=()=>{err.hidden=false;};
+tabs.forEach(b=>b.onclick=()=>select(b));
+document.querySelectorAll("[data-time]").forEach(b=>b.onclick=()=>{
+  let t=Number(b.dataset.time);
+  if(player.readyState<1)pending={time:t,playing:true};
+  else{player.currentTime=t;play();}
+});
+document.addEventListener("keydown",e=>{
+  if(e.altKey||e.metaKey||e.ctrlKey||e.repeat)return;
+  const b=tabs.find(b=>b.dataset.key===e.key.toUpperCase());
+  if(b)select(b);
+  if(e.key===" "&&e.target!==player&&e.target.tagName!=="BUTTON"){e.preventDefault();player.paused?play():player.pause();}
+});
+</script>
+</html>

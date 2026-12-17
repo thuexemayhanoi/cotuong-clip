@@ -1,0 +1,64 @@
+"""Màu, biển chiêu và nhịp sáng trên hai cánh. Không che quân hoặc phụ đề."""
+
+import math
+from PIL import ImageDraw
+from film import label, font, cream, gold
+from .vo import STYLES
+
+INK = {"A": ("#123b38", "#b9ffdf"), "B": ("#662018", "#ffca8a"), "C": ("#362750", "#e3c6ff")}
+
+
+def header(plan, draw):
+    k = plan["style"]
+    dark, light = INK[k]
+    title = STYLES[k][0]
+    draw.rounded_rectangle((22, 20, 94, 73), 8, fill=dark, outline=light, width=2)
+    label(draw, 58, 45, k, 33, light, 1)
+    label(draw, 307, 45, title, 32, cream, 1)
+    label(draw, 1652, 28, "KỲ ĐÀI PHONG VÂN", 30, gold, 1)
+    label(draw, 1652, 68, "AI  ĐẤU  AI    •    " + STYLES[k][1].upper(), 23, light)
+
+
+def flourish(im, plan, c, h):
+    k = plan["style"]
+    dark, light = INK[k]
+    d = ImageDraw.Draw(im)
+    side = int(c["before"].split()[1] == "b")
+    x = (268, 1652)[side]
+    if c.get("art"):
+        w = min(244, 76 + 18 * h)
+        d.polygon(
+            [
+                (x - w, 577),
+                (x - w + 22, 525),
+                (x + w - 22, 525),
+                (x + w, 577),
+                (x + w - 22, 640),
+                (x - w + 22, 640),
+            ],
+            fill=dark,
+            outline=light,
+            width=3,
+        )
+        if h >= 10:
+            title = c["art"]
+            size = min(40, int(420 * 40 / font(40, 1).getlength(title)))
+            label(d, x, 555, "T U Y Ệ T    K Ỹ", 21, gold)
+            label(d, x, 600, title, size, cream, 1)
+    if not c["move"] or c["kind"] != "main" or not (c["check"] or c["capture"]):
+        return
+    if 11 <= h <= 32:
+        # Tia kiếm chạy dọc viền hai chân dung, dừng ngoài lưới 90 ô.
+        u = (h - 11) / 21
+        for i in range(24):
+            v = 2 * math.pi * i / 24 + 0.5 * u
+            y = 335 + int((180 + 88 * u) * math.sin(v))
+            xx = x + int((183 + 51 * u) * math.cos(v))
+            d.line(
+                (xx, y, xx + int(10 * math.cos(v)), y + int(13 * math.sin(v))),
+                fill=gold if i % 3 else light,
+                width=3 if h < 22 else 1,
+            )
+        j = round(120 + 465 * u)
+        d.line((x - 235, j - 30, x - 235, j + 56), fill=light, width=4)
+        d.line((x + 235, 655 - j + 110, x + 235, 655 - j + 45), fill=light, width=4)

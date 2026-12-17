@@ -1,3 +1,12 @@
+# KLIB-CP14 • 17/12/2026 • Chờ duyệt A/B/C
+
+Tiếp nối main 9bcb213 sau PR #1 trên nhánh codex/phong-van-commentary-cp14. Giữ V5 CP13 và Shorts đố thế. Không can thiệp lựa chọn nước, cấu hình thi đấu hoặc luật.
+
+- Ba MP4 80 giây, 20 cảnh cùng ván AI đấu AI Xích Long gặp Huyền Cơ, hai biến xác minh từ log độc lập. [QA và mốc xem](QA-CP14.md) · [Đo thời gian](BENCHMARK.md) · [Hash và số liệu](klib/evidence/CP14/compare.json).
+- 108 tên chiêu gắn điều kiện và ví dụ truy vết được, 3 giọng nam VieNeu, 3 bản nhạc tổng hợp. Matrix giữ 21 sheet, thêm cột chọn và duyệt MC. Autopilot tiếp nhận từng dòng. [Hướng dẫn](README.md).
+- 34 kiểm thử qua với gói chứng cứ. Hồi quy V3 và bộ kiểm thử luật hiện có đều đạt. Giữ nguyên giới hạn WXF trước đây. Không nhập sách, huấn luyện hoặc thay đổi mạng.
+- Chờ người xem chọn phong cách và đánh giá giọng, nội dung cùng độ rõ trên điện thoại. Chưa dựng tập 15–20 phút theo CP14, chưa chạy hàng loạt hoặc phát hành.
+
 # V5 • CP13 • Bàn giao kỹ thuật ngày 17/12/2026
 
 [QA-V5](QA-V5.md) ghi các mốc xem phim, ba biên bản và số liệu đối chiếu. [BENCHMARK](BENCHMARK.md) ghi cấu hình CPU, thời gian và phạm vi từng phép đo. Phim đã qua QA tự động, vẫn để REVIEW. Không xuất bản hoặc sản xuất hàng loạt. Bước còn mở là duyệt hình, nghe MC, thẩm định bình cờ, xác nhận quyền nhân vật và xử các ngoại lệ WXF. Ván control giữ dấu * và Pikafish chỉ dùng nghiên cứu. Chưa nhập sách hay huấn luyện NNUE.

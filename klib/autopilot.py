@@ -4,7 +4,8 @@ import argparse, json, re, os, subprocess, time
 from openpyxl import load_workbook
 from engine import legal, board
 from . import save, OUT, CACHE
-from .matrix import TARGET, JOBS, CLOCKS
+from .matrix import TARGET, JOBS, CLOCKS, MC_COLUMNS
+from .vo import STYLES
 from .selector import rank
 from .match import trial
 from .analysis import inspect
@@ -25,11 +26,12 @@ RESULT = {
 TIME = {"10+5": "rapid", "40+15": "standard", "60+30": "classical"}
 
 
-def resolve(k, workbook=TARGET):
+def resolve(k, workbook=TARGET, *, with_style=False):
     require(re.fullmatch("PV[0-9]{2,3}|S[0-9]{2}", k), "Mã tập")
     wb = load_workbook(workbook, read_only=True)
     try:
         rows = wb["DRAFT " + ("Shorts" if k.startswith("S") else "Phim dài")].values
+        fields = next(rows)
         matches = [r for r in rows if r[0] == k]
     finally:
         wb.close()
@@ -57,7 +59,15 @@ def resolve(k, workbook=TARGET):
             and (OUT / source).resolve().is_relative_to(OUT.resolve()),
             "Ngoài vùng V5",
         )
-    return title, source, TIME.get(clock, clock)
+    style = None
+    if len(fields) > 8:
+        require(fields[8:10] == MC_COLUMNS, "Cột phong cách không khớp")
+        style, review = matches[0][8:10]
+        if style or review:
+            require(style in STYLES and review == "DUYỆT " + style, "Chờ duyệt đúng phong cách MC")
+            require(k not in JOBS, "Dùng mã mới, giữ kịch bản CP13")
+    job = title, source, TIME.get(clock, clock)
+    return (*job, style) if with_style else job
 
 
 def text_for(r, players):
@@ -96,7 +106,7 @@ def text_for(r, players):
     return f"{whom} đi {move.lower()}."
 
 
-def auto_story(g, source, title, vertical, folder):
+def auto_story(g, source, title, vertical, folder, style=None):
     # Mọi câu về nước thật đến từ hàng đã kiểm. Biến có log riêng và nút quay về.
     rows = g["rows"]
     importance = lambda r: (
@@ -169,7 +179,7 @@ def auto_story(g, source, title, vertical, folder):
                 )
         t = (
             text_for(r, g["players"])
-            if vertical or i in focus or j % max(1, round(len(subset) / 180)) == 0
+            if not style and (vertical or i in focus or j % max(1, round(len(subset) / 180)) == 0)
             else ""
         )
         scenes.append(segment(r, "Giao phong", t, True))
@@ -182,7 +192,7 @@ def auto_story(g, source, title, vertical, folder):
                 False,
             )
         )
-    return dict(
+    plan = dict(
         source=source,
         title=title,
         players=g["players"],
@@ -191,10 +201,15 @@ def auto_story(g, source, title, vertical, folder):
         brand="Kỳ Đài Phong Vân",
         format="short" if vertical else "long",
     )
+    if style:
+        from .narrator import direct
+
+        direct(plan, g, style, str(folder.relative_to(OUT)))
+    return plan
 
 
 def run(k, workbook=TARGET, destination=OUT):
-    title, source, mode = resolve(k, workbook)
+    title, source, mode, style = resolve(k, workbook, with_style=True)
     base = destination / k
     require(not base.with_suffix(".mp4").exists(), "Bản dựng đã có, dùng mã tập mới")
     require(k != "S01", "Ván thử đang chờ trọng tài")
@@ -245,7 +260,14 @@ def run(k, workbook=TARGET, destination=OUT):
         actual = str(g["nodes"]) + " nodes" if g["mode"] == "nodes" else g["mode"]
         require(mode == actual, "Thể thức khác biên bản")
         plan = stage(
-            "analysis_script", auto_story, g, source, title, k.startswith("S"), OUT / (k + "-deep")
+            "analysis_script",
+            auto_story,
+            g,
+            source,
+            title,
+            k.startswith("S"),
+            OUT / (k + "-deep"),
+            style,
         )
         if plan["format"] == "long":
             from .editorial import line_checks
@@ -268,7 +290,29 @@ def run(k, workbook=TARGET, destination=OUT):
     return path
 
 
+def sample(style):
+    from .duel import TARGET as folder, make
+
+    require(style in STYLES, "Mã bản thử")
+    folder.mkdir(parents=True, exist_ok=True)
+    src = folder / (style + ".json")
+    path = src.with_suffix(".mp4")
+    require(not path.exists(), "Bản thử đã có, dùng thư mục V5 sạch để dựng lại")
+    save(src, make(style))
+    subprocess.run(
+        [str(CACHE / "tts/bin/python"), "-m", "klib.speech", str(src)],
+        check=True,
+        env=dict(os.environ, OPENBLAS_NUM_THREADS="1"),
+    )
+    render(src)
+    verify(path)
+    return path
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("id")
-    print(run(parser.parse_args().id))
+    group = parser.add_mutually_exclusive_group(required=True)
+    group.add_argument("id", nargs="?")
+    group.add_argument("--sample", choices=STYLES)
+    args = parser.parse_args()
+    print(sample(args.sample) if args.sample else run(args.id))

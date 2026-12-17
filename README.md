@@ -1,5 +1,25 @@
 # Kỳ Đài Phong Vân • V5
 
+## CP14 • Một xe, hai ngòi
+
+Ba bản [duyệt MC](QA-CP14.md) cùng 80 giây. Xem [số liệu](klib/evidence/CP14/compare.json), [108 chiêu có minh chứng](klib/evidence/CP14/chieu.csv), [Matrix CP14](klib/evidence/CP14/MASTER_MATRIX.xlsx) và [kịch bản](klib/scripts/vo). Giải nén gói duyệt riêng rồi mở index.html để nghe A/B/C cùng mốc. Không lưu MP4, giọng hay model trong Git.
+
+**Tái lập một bản thử** trên môi trường V5 và VieNeu bên dưới. Dùng thư mục làm việc riêng. Từ gói duyệt, sao chép out/v5/rapid/first và out/v5/first-deep vào đúng đường dẫn đó trong bản làm việc sạch. Không chép đè dữ liệu của một giải khác. Cần đúng log gốc. Chỉ dùng lệnh dựng khi đích chưa có MP4.
+
+```bash
+source cache/v5/env/bin/activate
+export OPENBLAS_NUM_THREADS=1
+python -m klib.autopilot --sample A
+```
+
+Chọn A, B hoặc C cho một lần gọi. Chương trình so khớp kỳ phổ và log, tạo lời, phối tiếng, dựng, giải mã và lưu QA trong out/v5/duyet. WAV đối chứng ở cache/v5. Nếu có đủ ba bản cùng kết quả QA, lệnh `python -m klib.review14` kiểm lại trục thời gian, đóng gói MP4, SRT, Matrix, trình so sánh và bằng chứng. Giữ gói cũ riêng trước khi tạo lại. Mô hình tổng hợp lại có thể cho sóng âm khác.
+
+**Autopilot cho tập mới** dùng cột I và J ở hai sheet DRAFT Phim dài và DRAFT Shorts. Để cả hai trống giữ luồng CP13. Khi chọn A/B/C, chỉ sau khi chủ kênh duyệt mới ghi DUYỆT A, DUYỆT B hoặc DUYỆT C tương ứng ở J. Chọn sai cặp hoặc còn CHỜ thì chương trình dừng trước khi khởi chạy engine. Vẫn phải đáp ứng mọi điều kiện READY, nguồn, đồng hồ và tuyển chọn. Các mã kịch bản cũ được giữ riêng. Không có lệnh chạy hàng loạt.
+
+Dùng `python -m klib.matrix` để cập nhật bản làm việc. Muốn giữ nguyên cả các số liệu QA cũ và chỉ thêm hai cột cho workbook đang biên tập, gọi `klib.matrix.upgrade(src, dest)` với hai đối tượng Path và đích mới. File mẫu CP14 đã qua bước này. Nhánh thử giữ trạng thái REVIEW.
+
+## Mốc CP13 đã bàn giao
+
 AI đấu AI trên CPU. Bắt đầu với [hướng dẫn Autopilot](#autopilot-v5), [bốn bản kiểm video](QA-V5.md), [kết quả đo](BENCHMARK.md) và [Master Matrix 100 phim, 60 Shorts](klib/evidence/MASTER_MATRIX.xlsx). Mẫu PV01 dài 18 phút 22 giây. Ba đoạn nghiệm thu mang mã S02, S03, S04. Các tệp nghe nhìn nằm ngoài Git. Nhánh V5 còn chờ duyệt nội dung, quyền hình và trọng tài.
 
 # Kỳ đài Vân Các • Studio V1

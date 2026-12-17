@@ -1,0 +1,108 @@
+Mượn Tượng Xuyên Cung|c viab enemy retake xc center check|Pháo nhờ tượng địch làm ngòi, ăn trả pháo ở giữa và tạo thế chiếu.
+Nhất Xa Dẫn Song Lôi|c viar enemy xb check shared|Pháo mượn xe địch ăn tượng tạo chiếu, pháo bên kia dùng lại chính xe đó ăn trả.
+Long Giá Dẫn Pháo|c viak enemy xr|Pháo mượn chính tướng đối phương để bắt xe.
+Hộ Phù Xuyên Trướng|c viaa own xa palace|Pháo vượt sĩ nhà, bắt sĩ đối phương ngay trong cung.
+Đổi Ngòi Trên Đỉnh Ải|c viar own evade retake xc|Pháo gỡ chiếu bằng cách nhảy qua xe nhà, bắt lại pháo.
+Pháo Lùi Gối Kiếm|c viar enemy back xc|Pháo lùi qua sông, nhờ xe địch làm ngòi để bắt pháo.
+Hỏa Tiễn Tận Thành|c viar enemy base xn|Pháo nhờ xe địch bắn tận hàng cuối, lấy mã.
+Nhị Pháo Quét Biên|c viac own edge xp|Pháo vượt pháo nhà, quét tốt ở biên.
+Đảo Hỏa Thu Binh|c viac enemy down xp|Pháo lùi, lấy pháo đối thủ làm ngòi ăn tốt.
+Tiểu Kỳ Phục Mã|c viap own retake xn|Pháo mượn tốt nhà để bắt lại mã.
+Trường Hồng Đoạn Kỵ|c viap own base xn|Pháo dùng tốt mình làm ngòi, bắt mã tận hàng đáy địch.
+Pháo Ngang Gài Yên|c viap own across xn|Pháo bình qua tốt nhà, lấy mã đối phương.
+Khai Hỏa Đôi Bờ|c viap own edge cross xp|Pháo vượt sông bằng ngòi tốt nhà, bắt tốt ở biên.
+Lửa Lướt Ven Trời|c viap own across long edge xp|Pháo đi ngang ít nhất năm lộ qua tốt nhà, ăn tốt biên.
+Dẫn Binh Phá Binh|c viap enemy across xp|Pháo dùng tốt đối phương làm ngòi để bắt một tốt khác cùng hàng.
+Hỏa Ấn Trung Tâm|c center across quiet check|Pháo bình vào giữa, không ăn quân mà tạo chiếu.
+Gõ Thành Từ Góc Bể|c edge base quiet check|Pháo đến góc cuối bên địch, tạo thế chiếu.
+Khai Lôi Khóa Cửu Cung|c across edge check reply0|Pháo bình ra biên tạo chiếu bí, hết nước đỡ hợp lệ.
+Thám Hải Bằng Hỏa Tiễn|c long fromhome palace take|Từ hàng đáy nhà, pháo bắn xa vào cung đối phương và ăn quân.
+Đoạn Pháo Giữa Dòng|c center xc retake safe|Pháo ăn trả pháo ở trung lộ, không có nước bắt lại ngay tại đó.
+Cờ Hồng Vượt Ải|c viap own cross safe take|Pháo vượt sông qua tốt nhà, ăn quân mà không thể bị bắt lại ngay trên ô đích.
+Thiết Kỵ Xuyên Hà|n cross center xp|Mã vượt sông, bắt tốt ở lộ giữa.
+Truy Phong Đổi Kỵ|n center xn retake|Mã nhảy vào giữa, bắt lại mã.
+Đạp Sóng Cản Mã|n cross xn safe|Mã qua sông bắt mã, không thể bị ăn trả ngay tại chỗ.
+Hồi Kỵ Trảm Xa|n retake xr down home|Mã lùi về hàng cuối nhà để ăn trả xe.
+Mã Về Bẻ Kiếm|n evade xr retake|Mã bắt lại xe để thoát chiếu.
+Kỵ Binh Lạc Tuyến|n palace xc taken|Mã vào cung ăn pháo, ngay lượt sau bị bắt lại.
+Thoái Mã Nhổ Cờ|n down edge xp|Mã lùi ra biên bắt tốt.
+Nhất Kỵ Ép Quan|n check cross reply1|Nước mã vượt sông tạo chiếu, bên kia chỉ có một cách đỡ.
+Liên Kỵ Thúc Thành|n check follow|Cùng một mã đi liền hai lượt của mình, cả hai lượt đều chiếu.
+Kỵ Binh Hai Ngả|n check reply2 far|Mã ở bên kia sông tạo thế chiếu, đối thủ còn hai cách giải.
+Hồi Kỵ Che Thành|n home evade quiet|Mã về hàng đáy nhà giải chiếu mà không ăn quân.
+Hoán Mã Dưới Cờ|n xn center taken|Mã ăn mã ở chính giữa và bị lấy lại ngay.
+Kỵ Binh Bắt Chốt Trống|n xp safe cross|Mã qua sông đoạt tốt, không có nước ăn trả ngay vào ô đó.
+Tượng Lùi Khép Trướng|b evade down center|Tượng thu về giữa để giải chiếu.
+Tượng Giữ Chân Thành|b evade down home|Tượng lùi về hàng đáy cứu tướng.
+Tượng Bay Nghênh Kiếm|b up evade quiet|Tượng tiến giải chiếu mà không bắt quân.
+Bạch Ngà Hồi Lôi|b down check follow|Cùng một tượng vừa tạo chiếu, nay lùi lại tạo chiếu lần nữa.
+Khai Tượng Nối Uy|b up check repeat|Ngay sau lượt chiếu trước của bên mình, tượng tiến tạo thế chiếu mới.
+Ngà Vàng Phá Hỏa|b retake down xc|Tượng lùi, ăn trả pháo.
+Lưỡng Giác Cản Kỵ|b fromhome center retake xn|Tượng từ hàng đáy lên giữa, bắt lại mã.
+Lấp Cổng Thu Tốt|b center retake xp|Tượng bắt trả tốt ở trung lộ.
+Tượng Tiến Bạt Cờ|b up xp safe|Tượng tiến ăn tốt, không có nước ăn trả ngay trên ô ấy.
+Sĩ Khép Góc Cung|a home quiet evade|Sĩ về hàng cuối giải chiếu mà không ăn quân.
+Hộ Giá Đoạt Kỳ|a center xp retake evade|Sĩ bắt lại tốt giữa để giải chiếu.
+Long Bộ Hoàn Đao|k evade retake xr forced|Tướng buộc phải bắt lại xe, không còn nước giải nào khác.
+Ngự Giá Thu Pháo|k retake xc home|Tướng ăn trả pháo trên hàng cuối của mình.
+Vua Rời Trướng Cũ|k evade fromhome up quiet|Tướng rời hàng đáy tiến lên một bước tránh chiếu.
+Lùi Một Bước Độc Đạo|k down evade forced|Cách giải duy nhất là lùi tướng.
+Chuyển Giá Vào Trung|k across center evade forced|Chỉ có thể bình tướng vào lộ giữa để giải chiếu.
+Thu Vương Về Đáy|k down center home evade|Tướng lùi về chính giữa hàng cuối để tránh chiếu.
+Long Hành Mé Điện|k evade across home xr|Tướng bình trên hàng đáy, ăn xe để giải chiếu.
+Tốt Lấn Giữa Cung|p across palace center xa check|Tốt bình vào trung tâm cung, ăn sĩ và tạo chiếu.
+Tiểu Binh Phá Tượng|p up palace xb|Tốt tiến vào cung, ăn tượng.
+Đổi Cờ Mé Nước|p edge cross xp|Tốt biên vượt sông bằng một nước bắt tốt.
+Bạt Chốt Giữa Dòng|p up center xp safe|Tốt giữa tiến ăn tốt, đối thủ chưa thể bắt lại ngay trên ô ấy.
+Một Bước Đổi Hai Cờ|p xp taken edge|Tốt biên ăn tốt, đối phương bắt lại ngay.
+Tốt Ép Hai Cửa|p check reply2 take|Tốt vừa ăn quân vừa tạo chiếu, chỉ còn hai nước giải.
+Đơn Binh Vào Lưới|p palace take taken|Tốt ăn quân trong cung rồi bị bắt lại ngay.
+Cửu Bậc Đổi Xa|r fromhome base xr|Xe xuyên từ đáy nhà đến đáy địch lấy xe.
+Xe Giáng Bến Sông|r edge cross retake xp|Xe vượt sông ăn trả tốt ở biên.
+Hồi Kiếm Đoạt Xe|r edge down retake xr|Xe lùi dọc biên bắt trả xe.
+Hoành Đao Chặn Tốt|r across long edge retake xp|Xe bình ít nhất năm lộ đến biên để bắt lại tốt.
+Xuất Thành Diệt Hỏa|r fromhome up xc|Xe từ hàng cuối tiến lên ăn pháo.
+Vượt Hà Hái Lửa|r cross retake xc|Xe qua sông bắt lại pháo.
+Khóa Kỵ Ngoài Biên|r across edge xn|Xe bình ra biên, bắt mã.
+Xa Phá Tượng Môn|r center palace xb|Xe vào cung lấy tượng trung lộ.
+Truy Ngà Tới Đáy|r up base xb|Xe tiến tới hàng cuối bên kia ăn tượng.
+Quét Ngà Qua Sông|r across far xb|Xe đã ở đất địch, bình ngang ăn tượng.
+Xé Bức Rèm Son|r center palace xa safe|Xe lấy sĩ giữa cung, không có nước bắt lại ngay trên ô ấy.
+Xuyên Sông Bạt Vệ|r cross xa check|Xe qua sông ăn sĩ và tạo chiếu.
+Dứt Sĩ Ép Vua|r xa check reply1|Xe bắt sĩ tạo chiếu, chỉ còn một nước giải.
+Đổi Kiếm Trong Cung|r palace xr check taken|Xe bắt xe trong cung, tạo chiếu rồi bị bắt lại.
+Giáng Kiếm Bắt Xe|r up base xr check|Xe tiến đến đáy địch, bắt xe tạo chiếu.
+Bẻ Pháo Ngang Thành|r across palace xc check|Xe bình trong hàng của cung địch, ăn pháo tạo chiếu.
+Kéo Lưới Thu Binh|r across far xp safe|Xe bình trên phần sân địch lấy tốt, không thể bị bắt lại ngay tại đó.
+Trường Xa Gõ Cổng|r long base quiet check|Xe đi ít nhất năm bước đến đáy địch, tạo chiếu mà không ăn quân.
+Đao Biên Vọng Thành|r edge base check|Xe tới góc đáy bên kia, tạo thế chiếu.
+Thiết Xa Chặn Lối|r home down evade forced|Chỉ xe lùi về đáy nhà mới giải được chiếu.
+Hoành Xa Cứu Giá|r across evade forced|Chỉ có nước bình xe mới đỡ được chiếu.
+Cô Kiếm Qua Sông|r cross check reply1 quiet|Xe vượt sông chiếu không ăn quân, chỉ có một nước giải.
+Bức Vương Giữa Điện|r center palace check reply1|Xe áp trung lộ trong cung, chiếu buộc đúng một lời đáp.
+Sóng Kiếm Cuối Thành|r base follow check quiet|Cùng chiếc xe tiếp tục tạo chiếu ở đáy đối phương mà không bắt quân.
+Hồi Đao Tái Kích|r down follow check|Cùng xe vừa tạo chiếu, lùi lại vẫn tạo thế chiếu mới.
+Ngang Kiếm Dồn Cung|r across follow check|Xe vừa tạo chiếu lại bình ngang nối tiếp thế chiếu.
+Lưỡng Lộ Thoát Kiếm|r palace reply2 check|Xe trong cung địch tạo chiếu, đối thủ còn hai cách giải.
+Ba Cửa Dưới Gươm|r base check reply3|Xe xuống đáy tạo thế chiếu có đúng ba cách giải.
+Bốn Đường Sau Đổi Xe|r base check reply4 xr|Xe lấy xe ở đáy địch tạo chiếu, đối thủ còn bốn nước giải.
+Ngũ Môn Nghênh Kiếm|r edge check reply5|Xe ra biên tạo thế chiếu có năm cách giải.
+Xa Dạt Bờ Dậy Sóng|r edge across check quiet|Bình xe ra biên không ăn quân vẫn tạo chiếu.
+Đáy Thành Nhất Tuyến|r base check reply1|Xe ở hàng cuối bên kia tạo chiếu chỉ có một nước giải.
+Hồi Xa Ép Độc Lộ|r down reply1 check|Xe lùi tạo chiếu, đối phương chỉ có một đáp án.
+Xuyên Thành Lưỡng Lộ|r cross palace check reply2|Xe qua sông vào cung tạo chiếu, bên đỡ còn hai lựa chọn.
+Hoành Xa Ép Chính Môn|r across center check|Xe bình vào giữa, tạo thế chiếu.
+Độc Kiếm Nối Đòn|r follow check palace reply1|Cùng xe nối chiếu trong cung, đối thủ chỉ có một cách giải.
+Đổi Xe Dưới Sấm|r repeat xr check|Ở lượt chiếu tiếp theo, xe ăn xe và tạo chiếu.
+Tàn Đăng Bạt Sĩ|r late xa take|Khi bàn còn tối đa mười quân, xe bắt sĩ.
+Tàn Kiếm Xuyên Trục|r late long center check|Bàn còn tối đa mười quân, xe đi xa ít nhất năm bước tới giữa tạo chiếu.
+Tàn Trận Ép Đáy|r late palace base check|Khi còn tối đa mười quân, xe đến hàng đáy trong cung địch tạo chiếu.
+Lửa Dọc Đường Vua|c enemy palace safe down take|Pháo qua ngòi địch ăn quân trong cung, không bị bắt lại ngay tại chỗ.
+Phản Lôi Ghìm Giữa|c enemy center retake|Pháo vượt ngòi đối phương bắt trả quân ở trung lộ.
+Tiếp Lửa Sau Sông|c own back retake|Pháo lùi qua sông, nhờ ngòi nhà để bắt lại.
+Vén Hỏa Lộ Kiếm|c check openRook reply0|Pháo rời đường xe, xe chiếu bí.
+Tượng Tách Màn Mây|b check openCannon|Tượng rời trục, pháo còn đúng một ngòi để chiếu.
+Tượng Dựng Lôi Đài|b check newScreen|Tượng vào giữa tướng đối phương và pháo nhà, tạo ngòi chiếu.
+Song Bình Tắt Lửa|b evade second|Tượng làm lớp chắn thứ hai, vô hiệu đường chiếu của pháo.
+Lưỡi Kiếm Gặp Lôi Phù|r evade forced lostToCannon|Xe bắt buộc phải đỡ chiếu, pháo đối phương bắt xe ngay sau đó.
+Hai Kiếm Đổi Ngôi Vua|r check taken kingThenRook|Xe tạo chiếu, tướng ăn xe, chiếc xe khác liền đi tạo chiếu tiếp.

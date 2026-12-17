@@ -69,6 +69,15 @@ def sequence(plan, g):
     require(root is None and frame == plan["frames"], "Nhánh hở hoặc sai thời lượng")
     if plan.get("format") == "long":
         require(stats["main"] == len(rows) and last == len(rows), "Thiếu nước trong bản dài")
+    if plan.get("format") == "sample":
+        from .duel import validate
+
+        validate(plan, g)
+        require(stats == dict(main=8, variation=4, returns=2) and frame == 2400, "Đoạn đối chiếu")
+    elif plan.get("style"):
+        from .narrator import validate
+
+        validate(plan, g)
     return stats
 
 

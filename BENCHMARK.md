@@ -67,3 +67,15 @@ CPU-only. Thời gian là giây thực hoặc tổng bộ đếm monotonic của
 Từ đầu lượt TTS thứ nhất lúc 02:02:39 đến khi ghi kết quả QA phim lúc 02:34:55 UTC là khoảng **32 phút 16 giây** trên máy này. Khoảng đo có các tác vụ song song, chờ và sửa mã. Không bao gồm tạo hai ván có sẵn, viết lời ban đầu, chia sẻ, duyệt tay hay chạy lại QA lời. Không cộng thời gian song song. Chưa đo một lượt khởi động mới từ thi đấu đến hết tập dài trong cùng lệnh.
 
 Chạy riêng Autopilot từ một dòng READY trên bản sao Matrix, nguồn masters. Đo 64,67 giây trong hàm sau khi đọc dòng, 67,13 giây toàn lệnh gồm tạo bản sao. Tuyển chọn 5,34, kiểm lại 5,23, chọn đoạn và sinh lời 0,78, VieNeu 18,67, dựng 24,69, QA 9,89, bìa và metadata 0,08 giây. Dùng lại các câu đã có trong bộ nhớ đệm. Bản dọc thử tích hợp 44,57 giây. Xem klib/evidence/S05.stages.json. Chưa ngoại suy cho 160 dòng.
+
+## CP14 • Ba bản 80 giây ngày 17/12/2026
+
+Môi trường Linux, CPU-only, cgroup 4 CPU và 16 GiB. Chạy các bản song song, VieNeu V3 Turbo 3.8.7 ONNX dùng một luồng mỗi tiến trình. Số liệu giây theo đồng hồ thực, gồm tổng hợp câu sửa. Tổng là cộng thời gian từng công đoạn trên mỗi bản. Các bản có thời gian chạy chồng nhau. Không tính cài đặt, biên tập, lượt thử trước, đo lại, đóng gói hoặc thời gian sản xuất ván CP13.
+
+| Bản | TTS | Lập cảnh và kiểm log | Studio | QA | Tổng giây | LUFS-I | Đỉnh dBTP |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| A | 73,034 | 8,016 | 64,889 | 17,044 | 162,983 | −19,5 | −2,6 |
+| B | 76,876 | 7,764 | 64,437 | 19,937 | 169,014 | −19,0 | −2,2 |
+| C | 62,175 | 6,532 | 62,699 | 20,943 | 152,349 | −18,6 | −2,6 |
+
+[Đo từng lệnh](klib/evidence/CP14/benchmark.json) tính cả khởi động Python. [Thời gian nội bộ](klib/evidence/CP14/compare.json) tách phối âm, kiểm log, hoạt hình và mã hóa, ghép tiếng. Độ lớn đo bằng FFmpeg ebur128 trên AAC đã xuất. Chênh lệch giữa các bản tối đa 0,9 LU. Không chạy lại engine thi đấu hoặc nội suy tốc độ dựng tập dài.

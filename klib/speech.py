@@ -3,6 +3,7 @@
 from pathlib import Path
 import json, sys, hashlib
 from . import CACHE, digest
+from .vo import direction, raw, script, STYLES
 
 
 def voice_file(text):
@@ -27,27 +28,36 @@ def generate(src):
         backbone_repo=str(CACHE / "model"), onnx_dir=str(CACHE / "model/onnx_int8"), threads=1
     )
     (CACHE / "speech").mkdir(exist_ok=True)
-    scenes = (
-        [dict(text=l.split("|", 1)[1]) for l in Path(src).read_text().splitlines() if l]
-        if Path(src).suffix == ".txt"
-        else json.loads(Path(src).read_text())["scenes"]
-    )
+    if str(src) in STYLES:
+        style = str(src)
+        scenes = script(style)
+    elif Path(src).suffix == ".txt":
+        style = None
+        scenes = [dict(text=l.split("|", 1)[1]) for l in Path(src).read_text().splitlines() if l]
+    else:
+        plan = json.loads(Path(src).read_text())
+        style = plan.get("style")
+        scenes = plan["scenes"]
     for i, c in enumerate(scenes):
         s = c["text"]
-        if not s or voice_file(s).exists():
+        if not s:
+            continue
+        preset, temp, path = "Hải Đăng", 0.65, voice_file(s)
+        if style:
+            preset, _, temp = direction(style, c["role"])
+            path = raw(style, c["role"], s)
+        if path.exists():
             continue
         for j in range(3):
             np.random.seed(1307 + 3 * i + j)
-            x = np.asarray(
-                model.infer(s, voice="Hải Đăng", temperature=0.65, denoise=False)
-            ).flatten()
+            x = np.asarray(model.infer(s, voice=preset, temperature=temp, denoise=False)).flatten()
             rate = len(s.split()) / (len(x) / 48000)
             if 2.25 < rate < 6.4 and np.isfinite(x).all() and np.max(abs(x)) > 0.03:
                 break
         else:
             raise ValueError((i, s, rate))
         print(i, round(len(x) / 48000, 2), round(rate, 2), s, flush=True)
-        sf.write(voice_file(s), x, 48000)
+        sf.write(path, x, 48000)
 
 
 if __name__ == "__main__":

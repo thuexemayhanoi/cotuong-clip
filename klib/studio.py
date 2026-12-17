@@ -98,6 +98,10 @@ def music(mix, frame, talk):
 
 
 def sound(plan, path):
+    if plan.get("style"):
+        from .score import mix
+
+        return mix(plan, path)
     rng = np.random.default_rng(5)
     track = []
     frame = 0
@@ -273,9 +277,16 @@ def banner(plan, c):
         for y in (94, 665, 802, 918):
             d.line((x - 243, y, x + 243, y), fill="#87693f", width=2)
             d.polygon(((x - 9, y), (x, y + 5), (x + 9, y), (x, y - 5)), fill=gold)
-        label(d, x, 46, (plan.get("brand", "Vân Các").upper(), "AI  ĐẤU  AI")[side], 32, gold, 1)
+        if not plan.get("style"):
+            label(
+                d, x, 46, (plan.get("brand", "Vân Các").upper(), "AI  ĐẤU  AI")[side], 32, gold, 1
+            )
         label(d, x, 710, plan["players"][side], 51, COL[side], 1)
         label(d, x, 768, ("QUÂN ĐỎ", "QUÂN ĐEN")[side], 24)
+    if plan.get("style"):
+        from .stage import header
+
+        header(plan, d)
     text = {"main": "THỰC CHIẾN", "return": "VỀ THẾ GỐC", "variation": "BIẾN MINH HỌA"}[c["kind"]]
     label(d, 268, 836, text, 26, col)
     n = c["ply"]
@@ -293,7 +304,8 @@ def banner(plan, c):
     tag = ("CHIẾU BÍ" if not legal(c["after"]) else "CHIẾU TƯỚNG") if c["check"] else c["label"]
     label(d, 1652, 837, tag, min(34, int(448 * 34 / max(1, font(34).getlength(tag)))), col)
     m = c["move"]
-    label(d, 1652, 882, note(c["before"], m) if m else plan["title"], 34)
+    desc = note(c["before"], m) if m else plan["title"]
+    label(d, 1652, 882, desc, min(34, int(464 * 34 / max(1, font(34).getlength(desc)))))
     d.rectangle((0, 936, 1919, 1079), fill="#05101a")
     d.line((0, 936, 1919, 936), col, 3)
     lines, z = caption(c["text"])
@@ -477,6 +489,10 @@ def frames(plan, c):
                 base.paste(character(plan, j, tick, act, True), (42 + 740 * j, 79))
             else:
                 base.paste(character(plan, j, tick, act), (13 + j * 1384, 98))
+        if plan.get("style") and not vertical:
+            from .stage import flourish
+
+            flourish(base, plan, c, h)
         if comparison is not None:
             base.paste(comparison, (1412, 456))
         elif c.get("comparison"):
@@ -491,8 +507,14 @@ def frames(plan, c):
                 gold,
             )
             for k, (move, cp) in enumerate(c["comparison"]):
-                label(d, 1575, 527 + 46 * k, note(c["root"], move), 32)
+                if plan.get("style"):
+                    label(d, 1478, 527 + 46 * k, ["Gốc", "Biến"][k], 23, gold)
+                    label(d, 1641, 527 + 46 * k, note(c["root"], move), 28)
+                else:
+                    label(d, 1575, 527 + 46 * k, note(c["root"], move), 32)
                 label(d, 1802, 527 + 46 * k, f"{cp:+d}", 32, BRANCH if cp > 0 else COL[0])
+            if plan.get("format") == "sample":
+                label(d, 1653, 621, "Fairy NNUE    •    Độ sâu 21", 23, gold)
             comparison = base.crop((1412, 456, 1895, 653))
         canvas(plan, base, at(h) if h < 28 else end)
         yield base, n
