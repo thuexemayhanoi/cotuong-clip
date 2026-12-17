@@ -1,0 +1,792 @@
+{
+  "seconds": 145.5204702599999,
+  "samples": [
+    {
+      "group": "reference",
+      "game": "first",
+      "ply": 1,
+      "profile": null,
+      "hints": [],
+      "lookup_ms": 0.002,
+      "seconds": 11.463141026000358,
+      "nodes": 5000522,
+      "depth": 22,
+      "peak_kib": 904280,
+      "bestmove": "b2e2",
+      "kind": "cp",
+      "value": 44,
+      "bound": null
+    },
+    {
+      "group": "reference",
+      "game": "return",
+      "ply": 2,
+      "profile": null,
+      "hints": [],
+      "lookup_ms": 0.002,
+      "seconds": 10.500970876999872,
+      "nodes": 5000002,
+      "depth": 24,
+      "peak_kib": 904320,
+      "bestmove": "g6g5",
+      "kind": "cp",
+      "value": -25,
+      "bound": null
+    },
+    {
+      "group": "reference",
+      "game": "first",
+      "ply": 13,
+      "profile": null,
+      "hints": [],
+      "lookup_ms": 0.001,
+      "seconds": 10.728147008000178,
+      "nodes": 5000634,
+      "depth": 25,
+      "peak_kib": 904416,
+      "bestmove": "b0b9",
+      "kind": "cp",
+      "value": 6,
+      "bound": null
+    },
+    {
+      "group": "reference",
+      "game": "first",
+      "ply": 42,
+      "profile": null,
+      "hints": [],
+      "lookup_ms": 0.002,
+      "seconds": 9.831723521000185,
+      "nodes": 5000015,
+      "depth": 27,
+      "peak_kib": 904600,
+      "bestmove": "i4e4",
+      "kind": "cp",
+      "value": -23,
+      "bound": null
+    },
+    {
+      "group": "reference",
+      "game": "return",
+      "ply": 36,
+      "profile": null,
+      "hints": [],
+      "lookup_ms": 0.017,
+      "seconds": 9.886447349999798,
+      "nodes": 5000359,
+      "depth": 27,
+      "peak_kib": 904700,
+      "bestmove": "h4h0",
+      "kind": "cp",
+      "value": -16,
+      "bound": null
+    },
+    {
+      "group": "reference",
+      "game": "masters",
+      "ply": 286,
+      "profile": null,
+      "hints": [],
+      "lookup_ms": 0.001,
+      "seconds": 0.012640222999834805,
+      "nodes": 11452,
+      "depth": 245,
+      "peak_kib": 905688,
+      "bestmove": "f0f2",
+      "kind": "mate",
+      "value": 2,
+      "bound": null
+    },
+    {
+      "group": "engine",
+      "game": "first",
+      "ply": 1,
+      "profile": null,
+      "hints": [],
+      "lookup_ms": 0.001,
+      "seconds": 2.3673979099999087,
+      "nodes": 1000305,
+      "depth": 19,
+      "peak_kib": 904212,
+      "bestmove": "b2e2",
+      "kind": "cp",
+      "value": 34,
+      "bound": null,
+      "match": true,
+      "abs_cp": 10
+    },
+    {
+      "group": "engine",
+      "game": "return",
+      "ply": 2,
+      "profile": null,
+      "hints": [],
+      "lookup_ms": 0.001,
+      "seconds": 2.137941167000008,
+      "nodes": 1000040,
+      "depth": 19,
+      "peak_kib": 904232,
+      "bestmove": "g6g5",
+      "kind": "cp",
+      "value": -5,
+      "bound": null,
+      "match": true,
+      "abs_cp": 20
+    },
+    {
+      "group": "engine",
+      "game": "first",
+      "ply": 13,
+      "profile": null,
+      "hints": [],
+      "lookup_ms": 0.001,
+      "seconds": 2.0165132669999366,
+      "nodes": 1000598,
+      "depth": 20,
+      "peak_kib": 904308,
+      "bestmove": "b0b9",
+      "kind": "cp",
+      "value": 12,
+      "bound": null,
+      "match": true,
+      "abs_cp": 6
+    },
+    {
+      "group": "engine",
+      "game": "first",
+      "ply": 42,
+      "profile": null,
+      "hints": [],
+      "lookup_ms": 0.001,
+      "seconds": 1.806312534999961,
+      "nodes": 1000205,
+      "depth": 22,
+      "peak_kib": 904492,
+      "bestmove": "i4e4",
+      "kind": "cp",
+      "value": -8,
+      "bound": null,
+      "match": true,
+      "abs_cp": 15
+    },
+    {
+      "group": "engine",
+      "game": "return",
+      "ply": 36,
+      "profile": null,
+      "hints": [],
+      "lookup_ms": 0.001,
+      "seconds": 1.9075281370000994,
+      "nodes": 1000343,
+      "depth": 20,
+      "peak_kib": 904552,
+      "bestmove": "h4h0",
+      "kind": "cp",
+      "value": -14,
+      "bound": null,
+      "match": true,
+      "abs_cp": 2
+    },
+    {
+      "group": "engine",
+      "game": "masters",
+      "ply": 286,
+      "profile": null,
+      "hints": [],
+      "lookup_ms": 0.001,
+      "seconds": 0.01142209699992236,
+      "nodes": 11452,
+      "depth": 245,
+      "peak_kib": 904552,
+      "bestmove": "f0f2",
+      "kind": "mate",
+      "value": 2,
+      "bound": null,
+      "match": true
+    },
+    {
+      "group": "opening",
+      "game": "first",
+      "ply": 1,
+      "profile": null,
+      "hints": [
+        {
+          "source": "opening",
+          "version": 3,
+          "move": "h0g2",
+          "same_history": true
+        },
+        {
+          "source": "opening",
+          "version": 6,
+          "move": "h0g2",
+          "same_history": true
+        },
+        {
+          "source": "opening",
+          "version": 9,
+          "move": "h2e2",
+          "same_history": true
+        }
+      ],
+      "lookup_ms": 234.147,
+      "seconds": 2.5400401510000847,
+      "nodes": 1000305,
+      "depth": 19,
+      "peak_kib": 904216,
+      "bestmove": "b2e2",
+      "kind": "cp",
+      "value": 34,
+      "bound": null,
+      "match": true,
+      "abs_cp": 10
+    },
+    {
+      "group": "opening",
+      "game": "return",
+      "ply": 2,
+      "profile": null,
+      "hints": [
+        {
+          "source": "opening",
+          "version": 3,
+          "move": "g6g5",
+          "same_history": true
+        },
+        {
+          "source": "opening",
+          "version": 6,
+          "move": "g6g5",
+          "same_history": true
+        }
+      ],
+      "lookup_ms": 226.915,
+      "seconds": 2.321084780000092,
+      "nodes": 1000040,
+      "depth": 19,
+      "peak_kib": 904236,
+      "bestmove": "g6g5",
+      "kind": "cp",
+      "value": -5,
+      "bound": null,
+      "match": true,
+      "abs_cp": 20
+    },
+    {
+      "group": "opening",
+      "game": "first",
+      "ply": 13,
+      "profile": null,
+      "hints": [
+        {
+          "source": "opening",
+          "version": 3,
+          "move": "b0b9",
+          "same_history": true
+        },
+        {
+          "source": "opening",
+          "version": 6,
+          "move": "b0b9",
+          "same_history": true
+        }
+      ],
+      "lookup_ms": 333.359,
+      "seconds": 2.098483000000215,
+      "nodes": 1000598,
+      "depth": 20,
+      "peak_kib": 904312,
+      "bestmove": "b0b9",
+      "kind": "cp",
+      "value": 12,
+      "bound": null,
+      "match": true,
+      "abs_cp": 6
+    },
+    {
+      "group": "opening",
+      "game": "first",
+      "ply": 42,
+      "profile": null,
+      "hints": [],
+      "lookup_ms": 217.967,
+      "seconds": 1.9543816760001391,
+      "nodes": 1000205,
+      "depth": 22,
+      "peak_kib": 904496,
+      "bestmove": "i4e4",
+      "kind": "cp",
+      "value": -8,
+      "bound": null,
+      "match": true,
+      "abs_cp": 15
+    },
+    {
+      "group": "opening",
+      "game": "return",
+      "ply": 36,
+      "profile": null,
+      "hints": [],
+      "lookup_ms": 220.579,
+      "seconds": 1.9796116920001623,
+      "nodes": 1000343,
+      "depth": 20,
+      "peak_kib": 904600,
+      "bestmove": "h4h0",
+      "kind": "cp",
+      "value": -14,
+      "bound": null,
+      "match": true,
+      "abs_cp": 2
+    },
+    {
+      "group": "opening",
+      "game": "masters",
+      "ply": 286,
+      "profile": null,
+      "hints": [],
+      "lookup_ms": 229.328,
+      "seconds": 0.02040067200005069,
+      "nodes": 11452,
+      "depth": 245,
+      "peak_kib": 905612,
+      "bestmove": "f0f2",
+      "kind": "mate",
+      "value": 2,
+      "bound": null,
+      "match": true
+    },
+    {
+      "group": "klib",
+      "game": "first",
+      "ply": 1,
+      "profile": null,
+      "hints": [
+        {
+          "source": "opening",
+          "version": 3,
+          "move": "h0g2",
+          "same_history": true
+        },
+        {
+          "source": "opening",
+          "version": 6,
+          "move": "h0g2",
+          "same_history": true
+        },
+        {
+          "source": "opening",
+          "version": 9,
+          "move": "h2e2",
+          "same_history": true
+        },
+        {
+          "source": "history",
+          "move": "h0g2",
+          "count": 2
+        },
+        {
+          "source": "history",
+          "move": "h2e2",
+          "count": 1
+        }
+      ],
+      "lookup_ms": 236.344,
+      "seconds": 2.224832369000069,
+      "nodes": 1000305,
+      "depth": 19,
+      "peak_kib": 904168,
+      "bestmove": "b2e2",
+      "kind": "cp",
+      "value": 34,
+      "bound": null,
+      "match": true,
+      "abs_cp": 10
+    },
+    {
+      "group": "klib",
+      "game": "return",
+      "ply": 2,
+      "profile": null,
+      "hints": [
+        {
+          "source": "opening",
+          "version": 3,
+          "move": "g6g5",
+          "same_history": true
+        },
+        {
+          "source": "opening",
+          "version": 6,
+          "move": "g6g5",
+          "same_history": true
+        },
+        {
+          "source": "history",
+          "move": "g6g5",
+          "count": 2
+        }
+      ],
+      "lookup_ms": 233.67,
+      "seconds": 2.145957363999969,
+      "nodes": 1000040,
+      "depth": 19,
+      "peak_kib": 904188,
+      "bestmove": "g6g5",
+      "kind": "cp",
+      "value": -5,
+      "bound": null,
+      "match": true,
+      "abs_cp": 20
+    },
+    {
+      "group": "klib",
+      "game": "first",
+      "ply": 13,
+      "profile": null,
+      "hints": [
+        {
+          "source": "opening",
+          "version": 3,
+          "move": "b0b9",
+          "same_history": true
+        },
+        {
+          "source": "opening",
+          "version": 6,
+          "move": "b0b9",
+          "same_history": true
+        },
+        {
+          "source": "history",
+          "move": "b0b9",
+          "count": 2
+        },
+        {
+          "source": "tactic",
+          "move": "b0b9",
+          "label": "b0b9 • ăn quân"
+        }
+      ],
+      "lookup_ms": 218.949,
+      "seconds": 2.1311781089998476,
+      "nodes": 1000598,
+      "depth": 20,
+      "peak_kib": 904264,
+      "bestmove": "b0b9",
+      "kind": "cp",
+      "value": 12,
+      "bound": null,
+      "match": true,
+      "abs_cp": 6
+    },
+    {
+      "group": "klib",
+      "game": "first",
+      "ply": 42,
+      "profile": null,
+      "hints": [
+        {
+          "source": "history",
+          "move": "i4e4",
+          "count": 1
+        },
+        {
+          "source": "tactic",
+          "move": "i4e4",
+          "label": "i4e4 • chiếu"
+        }
+      ],
+      "lookup_ms": 233.429,
+      "seconds": 2.3722712990002037,
+      "nodes": 1000205,
+      "depth": 22,
+      "peak_kib": 904448,
+      "bestmove": "i4e4",
+      "kind": "cp",
+      "value": -8,
+      "bound": null,
+      "match": true,
+      "abs_cp": 15
+    },
+    {
+      "group": "klib",
+      "game": "return",
+      "ply": 36,
+      "profile": null,
+      "hints": [
+        {
+          "source": "history",
+          "move": "h4h0",
+          "count": 1
+        }
+      ],
+      "lookup_ms": 318.841,
+      "seconds": 2.243456699000035,
+      "nodes": 1000343,
+      "depth": 20,
+      "peak_kib": 904552,
+      "bestmove": "h4h0",
+      "kind": "cp",
+      "value": -14,
+      "bound": null,
+      "match": true,
+      "abs_cp": 2
+    },
+    {
+      "group": "klib",
+      "game": "masters",
+      "ply": 286,
+      "profile": null,
+      "hints": [
+        {
+          "source": "history",
+          "move": "f0f2",
+          "count": 1
+        }
+      ],
+      "lookup_ms": 246.156,
+      "seconds": 0.012461113999961526,
+      "nodes": 11452,
+      "depth": 245,
+      "peak_kib": 905084,
+      "bestmove": "f0f2",
+      "kind": "mate",
+      "value": 2,
+      "bound": null,
+      "match": true
+    },
+    {
+      "group": "profile",
+      "game": "first",
+      "ply": 1,
+      "profile": "Xích Long",
+      "hints": [
+        {
+          "source": "opening",
+          "version": 3,
+          "move": "h0g2",
+          "same_history": true,
+          "profile": "AI01",
+          "style_enabled": false
+        },
+        {
+          "source": "opening",
+          "version": 6,
+          "move": "h0g2",
+          "same_history": true,
+          "profile": "AI01",
+          "style_enabled": false
+        },
+        {
+          "source": "opening",
+          "version": 9,
+          "move": "h2e2",
+          "same_history": true,
+          "profile": "AI01",
+          "style_enabled": false
+        },
+        {
+          "source": "history",
+          "move": "h0g2",
+          "count": 2,
+          "profile": "AI01",
+          "style_enabled": false
+        },
+        {
+          "source": "history",
+          "move": "h2e2",
+          "count": 1,
+          "profile": "AI01",
+          "style_enabled": false
+        }
+      ],
+      "lookup_ms": 260.167,
+      "seconds": 2.521596342000066,
+      "nodes": 1000305,
+      "depth": 19,
+      "peak_kib": 904200,
+      "bestmove": "b2e2",
+      "kind": "cp",
+      "value": 34,
+      "bound": null,
+      "match": true,
+      "abs_cp": 10
+    },
+    {
+      "group": "profile",
+      "game": "return",
+      "ply": 2,
+      "profile": "Xích Long",
+      "hints": [
+        {
+          "source": "opening",
+          "version": 3,
+          "move": "g6g5",
+          "same_history": true,
+          "profile": "AI01",
+          "style_enabled": false
+        },
+        {
+          "source": "opening",
+          "version": 6,
+          "move": "g6g5",
+          "same_history": true,
+          "profile": "AI01",
+          "style_enabled": false
+        },
+        {
+          "source": "history",
+          "move": "g6g5",
+          "count": 2,
+          "profile": "AI01",
+          "style_enabled": false
+        }
+      ],
+      "lookup_ms": 223.564,
+      "seconds": 2.296500511999966,
+      "nodes": 1000040,
+      "depth": 19,
+      "peak_kib": 904220,
+      "bestmove": "g6g5",
+      "kind": "cp",
+      "value": -5,
+      "bound": null,
+      "match": true,
+      "abs_cp": 20
+    },
+    {
+      "group": "profile",
+      "game": "first",
+      "ply": 13,
+      "profile": "Xích Long",
+      "hints": [
+        {
+          "source": "opening",
+          "version": 3,
+          "move": "b0b9",
+          "same_history": true,
+          "profile": "AI01",
+          "style_enabled": false
+        },
+        {
+          "source": "opening",
+          "version": 6,
+          "move": "b0b9",
+          "same_history": true,
+          "profile": "AI01",
+          "style_enabled": false
+        },
+        {
+          "source": "history",
+          "move": "b0b9",
+          "count": 2,
+          "profile": "AI01",
+          "style_enabled": false
+        },
+        {
+          "source": "tactic",
+          "move": "b0b9",
+          "label": "b0b9 • ăn quân",
+          "profile": "AI01",
+          "style_enabled": false
+        }
+      ],
+      "lookup_ms": 218.292,
+      "seconds": 2.251722833999793,
+      "nodes": 1000598,
+      "depth": 20,
+      "peak_kib": 904296,
+      "bestmove": "b0b9",
+      "kind": "cp",
+      "value": 12,
+      "bound": null,
+      "match": true,
+      "abs_cp": 6
+    },
+    {
+      "group": "profile",
+      "game": "first",
+      "ply": 42,
+      "profile": "Huyền Cơ",
+      "hints": [
+        {
+          "source": "history",
+          "move": "i4e4",
+          "count": 1,
+          "profile": "AI02",
+          "style_enabled": false
+        },
+        {
+          "source": "tactic",
+          "move": "i4e4",
+          "label": "i4e4 • chiếu",
+          "profile": "AI02",
+          "style_enabled": false
+        }
+      ],
+      "lookup_ms": 226.147,
+      "seconds": 2.027742182000111,
+      "nodes": 1000205,
+      "depth": 22,
+      "peak_kib": 904480,
+      "bestmove": "i4e4",
+      "kind": "cp",
+      "value": -8,
+      "bound": null,
+      "match": true,
+      "abs_cp": 15
+    },
+    {
+      "group": "profile",
+      "game": "return",
+      "ply": 36,
+      "profile": "Xích Long",
+      "hints": [
+        {
+          "source": "history",
+          "move": "h4h0",
+          "count": 1,
+          "profile": "AI01",
+          "style_enabled": false
+        }
+      ],
+      "lookup_ms": 215.785,
+      "seconds": 2.0045254729998305,
+      "nodes": 1000343,
+      "depth": 20,
+      "peak_kib": 904584,
+      "bestmove": "h4h0",
+      "kind": "cp",
+      "value": -14,
+      "bound": null,
+      "match": true,
+      "abs_cp": 2
+    },
+    {
+      "group": "profile",
+      "game": "masters",
+      "ply": 286,
+      "profile": "Huyền Cơ",
+      "hints": [
+        {
+          "source": "history",
+          "move": "f0f2",
+          "count": 1,
+          "profile": "AI02",
+          "style_enabled": false
+        }
+      ],
+      "lookup_ms": 221.949,
+      "seconds": 0.014687702999708563,
+      "nodes": 11452,
+      "depth": 245,
+      "peak_kib": 905624,
+      "bestmove": "f0f2",
+      "kind": "mate",
+      "value": 2,
+      "bound": null,
+      "match": true
+    }
+  ]
+}

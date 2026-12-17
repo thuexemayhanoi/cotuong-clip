@@ -1,6 +1,7 @@
 """Chỉ ghi từ nguồn tự tạo có biên bản đã duyệt kỹ thuật. Mọi gợi ý đều tư vấn."""
 
 import json
+from functools import lru_cache
 from engine import START, step, legal, ff, V, up
 from . import OUT, digest, save
 from .uci import key, NET_HASH
@@ -52,22 +53,32 @@ def rollback(db, op):
     return row[0]
 
 
-def hints(db, fen, history, player, table=None):
+@lru_cache(maxsize=16)
+def opening_index(versions):
+    # Khóa cả phiên bản và chuỗi để rollback hoặc đổi kho không trả gợi ý cũ.
+    index = {}
+    for version, line in versions:
+        f = START
+        moves = line.split()
+        for i, m in enumerate(moves):
+            index.setdefault(poskey(f), []).append((version, m, tuple(moves[:i])))
+            f = step(f, m)
+    return index
+
+
+def hints(db, fen, history, player, table=None, *, book_only=False):
     out = []
     opts = set(legal(fen))
-    for version, line in db.execute("SELECT id,moves FROM book_versions WHERE active=1"):
-        f = START
-        for i, m in enumerate(line.split()):
-            if poskey(f) == poskey(fen) and m in opts:
-                out.append(
-                    dict(
-                        source="opening",
-                        version=version,
-                        move=m,
-                        same_history=line.split()[:i] == history,
-                    )
+    versions = tuple(db.execute("SELECT id,moves FROM book_versions WHERE active=1 ORDER BY id"))
+    for version, m, prefix in opening_index(versions).get(poskey(fen), ()):
+        if m in opts:
+            out.append(
+                dict(
+                    source="opening", version=version, move=m, same_history=prefix == tuple(history)
                 )
-            f = step(f, m)
+            )
+    if book_only:
+        return out
     for m, n in db.execute(
         "SELECT q.move,COUNT(*) FROM plies p JOIN plies q ON p.game=q.game AND q.id=p.id+1 WHERE p.position=? GROUP BY q.move",
         (key(fen.split()[:2]),),

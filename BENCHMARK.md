@@ -22,3 +22,19 @@ Cả ba H.264 AAC, 30 fps, giải mã đầy đủ bằng FFmpeg, sai khác đ�
 Ở lượt 23 và 1 triệu nodes với Hash 128 MiB, thời gian 1/2/4 luồng lần lượt là 1263/659/493 ms cho Pikafish và 1876/1032/625 ms cho Fairy. Tăng 512 lên 1024 MiB trên 4 luồng mất 414 → 505 và 621 → 660 ms trong lần đo này. Giữ 512 MiB và 4 luồng khi đấu tuần tự, ponder tắt, không ép độ sâu. Tăng luồng có thể hạ độ sâu ở cùng số nút. Ở lượt 23 hai máy đảo lựa chọn giữa e2e6 và h6e6 khi đổi 5 sang 10 triệu. Chưa đủ mẫu để ước lượng Elo, tuyên bố mức tối ưu hay so sánh trực tiếp hai thang cp. Chế độ mạnh theo đồng hồ không áp trần nodes. Chạy nghiên cứu Pikafish tách khỏi nguồn xuất thương mại.
 
 Tự đấu nghiên cứu Pikafish 2026-09-06 có hai PID 1154 và 1165. Mỗi bên 4 luồng, 512 MiB, 1 triệu nodes mỗi lượt. Đối chiếu đủ 232 lượt, 124,99 giây tính từ go tới bestmove cộng dồn. Hòa theo đếm tự nhiên. Một ván với mạng bị chặn thương mại, không dùng làm nguồn hình, bình luận hay khai cuộc.
+
+## CP09b • Đối chứng kho tư vấn
+
+Đã chạy 30 lần tìm Fairy NNUE, một luồng, Hash 512 MiB, xóa hash trước mỗi thế, giữ đủ lịch sử. Mỗi nhóm 6 thế, trước lượt 1, 13, 42 của ván đi, 2, 36 của lượt về và 286 của masters. Mỗi lần tìm một triệu nodes, đối chiếu 5 triệu với cùng phiên bản và mạng. Đo trong 145,52 giây gồm khởi động, xóa hash và kiểm log. Lần chạy này cùng máy với các tác vụ QA khác. Xem klib/evidence/compare.json.
+
+| Nhóm | Thế có gợi ý | Hợp lệ | Trùng nước đối chứng | Depth trung vị | Tổng giây tìm | RSS đỉnh engine, KiB |
+|---|---:|---:|---:|---:|---:|---:|
+| Engine | 0 | 6/6 | 6/6 | 20 | 10,25 | 904.552 |
+| Khai cuộc | 3 | 6/6 | 6/6 | 20 | 10,91 | 905.612 |
+| KLIB | 6 | 6/6 | 6/6 | 20 | 11,13 | 905.084 |
+| KLIB và hồ sơ | 6 | 6/6 | 6/6 | 20 | 11,12 | 905.624 |
+| Đối chứng | 0 | 6/6 | — | 26 | 52,42 | 905.688 |
+
+Sai khác tuyệt đối trung bình 10,6 cp trên 5 thế có điểm cp không kèm cận ở cả hai mức. Bỏ qua một thế không so được bằng cp. Các thế lấy từ chính kho để xác minh truy xuất. Mỗi nhóm cùng một bestmove do chưa bật ưu tiên phong cách. Không suy rộng tỷ lệ trùng sang thế mới hoặc tỷ lệ thắng. Hai ván đảo màu có 0 thắng, 2 hòa, 0 thua cho mỗi bên và hai đường mở đầu khác nhau. Chưa có loạt đối đầu đổi màu đủ lớn giữa bốn nhóm, dữ liệu phụ thuộc lẫn nhau và không ước lượng Elo hay khoảng tin cậy sức mạnh.
+
+Sau đối chứng, lập chỉ mục khai cuộc trong RAM theo phiên bản và chuỗi. Lần đầu mất 231–239 ms. Sau đó trung vị lần lượt 2,43 / 2,68 / 2,59 ms cho khai cuộc / KLIB / hồ sơ, trước đó 228,12 / 235,01 / 222,76 ms. Kiểm 30 lần sau khi nạp cho mỗi nhóm. Mọi gợi ý trùng hồ sơ cũ. Kiểm riêng đổi phiên bản và rollback trong test_strategy. Chạy python -m klib.compare out/v5/compared trên thư mục mới. python -m klib.lookup_bench đo lại với kết quả đã lưu. Để đo chi phí lập chỉ mục từ đầu, gọi opening_index.cache_clear() trước mỗi lần tra.

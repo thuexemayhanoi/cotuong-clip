@@ -69,3 +69,7 @@ Mẫu 33 lượt gốc qua phát lại. Nguồn xqipu cần xác minh người t
 ## KLIB-CP10c • Cảnh báo đuổi cùng quân khi lặp thế lần thứ ba
 
 Đã nối kiểm tra nguy cơ đuổi cùng một quân vào lúc thế xuất hiện lần thứ ba. Thử nghiệm xe đuổi pháo yêu cầu xem xét, không xử thua tự động. Trong ván 10+5 lượt đi, các thế sau lượt 72, 76 và 80 trùng nhau, Đỏ đổi nước ở 81. Ván 187 lượt tiếp tục để dấu * chờ trọng tài. Hậu kiểm lại 1.239 lượt của cả năm ván và mọi biên bản tìm riêng khớp báo cáo CP05. Vẫn phải duyệt các ngoại lệ WXF.
+
+## KLIB-CP09b • Đối chứng bốn cấu hình và tối ưu tra khai cuộc
+
+Bốn cấu hình Fairy trên sáu thế cùng lịch sử đều khớp nước của đối chứng 5 triệu nodes. Kho chỉ tư vấn, dữ liệu mẫu lấy từ kho. Chưa thể đánh giá tăng sức mạnh. Chỉ mục khai cuộc theo phiên bản và chuỗi giảm trung vị tra cứu khi đã nạp từ 223–235 ms xuống 2,43–2,68 ms. Đã đối chiếu gợi ý và rollback. Xem BENCHMARK.md.

@@ -20,6 +20,7 @@ class Strategy(unittest.TestCase):
             fake = dict(move="h2e2", bestmove="h2e2", before=START, token="test")
             first = change(db, 1, [fake])
             change(db, 1, [dict(fake, move="b2e2", bestmove="b2e2")])
+            self.assertEqual(hints(db, START, [], "Xích Long")[0]["move"], "b2e2")
             self.assertEqual(rollback(db, 1), first)
             self.assertEqual(hints(db, START, [], "Xích Long")[0]["move"], "h2e2")
             with self.assertRaises(ValueError):
