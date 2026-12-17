@@ -1,3 +1,11 @@
+# KLIB-CP21 • 17/12/2026 • Gói SEO 25 video lưu lên Google Drive • REVIEW, chưa đăng
+
+Tiếp nối CP20. Chủ kênh yêu cầu lưu gói SEO lên Google Drive, không tải 25 video.
+
+- Thư mục Drive mới "Kỳ Đài Phong Vân – Gói SEO 25 video (2026-12-17)" (id `1G5ZzlKpJQy6OcnviBOIEshkhGLZhVSf5`): 25 thư mục con `NN_MÃ`, mỗi thư mục 3 file `.srt`, `.jpg`, `.json` (75 file), cộng ảnh xem trước 25 bìa. Không có file MP4 nào.
+- Excel tổng hợp chuyển thành Google Sheet "TongHop_SEO_25_video" (id `1PJ9aNLRiIoy4g_tJtyAEN5FxABMDDNbDK3u--WmDE50`): 9 tab như bản Excel, công thức tính lại đúng (25 video, 8:53:18, 9.765 câu, 25/25 PASS), không ô lỗi. Tab "Tổng hợp" thêm cột AA "Thư mục Drive" (HYPERLINK tới thư mục từng video); cột này chỉ có trên bản Drive.
+- Kiểm: dung lượng Drive báo lại khớp từng byte với file trong out/v5/goi, 75/75 và ảnh xem trước. Không tìm thấy sheet SEO cũ nào của kênh cờ tướng trên Drive nên không ghi vào file có sẵn. Sửa gói về sau: ghi vào đúng Sheet và thư mục trên, không tạo bản mới.
+
 # KLIB-CP20 • 17/12/2026 • Gói SEO 25 video (SRT, bìa, JSON, Excel) • REVIEW, chưa đăng
 
 Tiếp nối CP19. Chủ kênh yêu cầu gói SEO cho cả 25 video: SRT đồng bộ lời, thumbnail JPG, JSON tiêu đề/mô tả/từ khóa/hashtag/metadata, kèm Excel tổng hợp. Không đăng.
