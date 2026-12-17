@@ -1,0 +1,2516 @@
+{
+ "file": "OLDTH01.mp4",
+ "sha256": "af1fd008116219df26e332c205e68f0323bc4ab63bdc0800f52b7978927594d6",
+ "names": 1,
+ "layers": {
+  "srt_lines": 0,
+  "ocr_frames": 169,
+  "asr_segments": 298,
+  "asr_seconds": 1383.4
+ },
+ "hits": [
+  {
+   "layer": "ocr",
+   "frame": 0,
+   "file": "00001.png",
+   "text": "HỔ THẬ ẢI ĐĂNG",
+   "match": "ải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 30,
+   "file": "00002.png",
+   "text": "HỔ THẬ ẢI ĐĂNG",
+   "match": "ải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 60,
+   "file": "00003.png",
+   "text": "HỔ THẬ ẢI ĐĂNG",
+   "match": "ải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 90,
+   "file": "00004.png",
+   "text": "HỔ THẬ ẢI ĐĂNG",
+   "match": "ải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 120,
+   "file": "00005.png",
+   "text": "HỔ THẬ ẢI ĐĂNG",
+   "match": "ải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 150,
+   "file": "00006.png",
+   "text": "HỔ THẬ ẢI ĐĂNG",
+   "match": "ải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 180,
+   "file": "00007.png",
+   "text": "HỔ THẬ ẢI ĐĂNG",
+   "match": "ải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 210,
+   "file": "00008.png",
+   "text": "HỔ THẬ ẢI ĐĂNG",
+   "match": "ải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 240,
+   "file": "00009.png",
+   "text": "HỔ THẬ ẢI ĐĂNG",
+   "match": "ải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 270,
+   "file": "00010.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 300,
+   "file": "00011.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 330,
+   "file": "00012.png",
+   "text": "KỲ PHỐ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 330,
+   "file": "00012.png",
+   "text": "Xin chào quý vị, Hải Đăng trở lại cùng loạt",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 600,
+   "file": "00013.png",
+   "text": "KỲ PHỐ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 900,
+   "file": "00014.png",
+   "text": "KỲ PHỐ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 1200,
+   "file": "00015.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 1500,
+   "file": "00016.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 1800,
+   "file": "00017.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 2100,
+   "file": "00018.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 2400,
+   "file": "00019.png",
+   "text": "KỲ PHÔ THẬT 1960 + HAI ĐĂNG",
+   "match": "hai đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 2700,
+   "file": "00020.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 3000,
+   "file": "00021.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 3300,
+   "file": "00022.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 3600,
+   "file": "00023.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 3900,
+   "file": "00024.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 4200,
+   "file": "00025.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 4500,
+   "file": "00026.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 4800,
+   "file": "00027.png",
+   "text": "KỲ PHỔ THẬT 1960 + HAI ĐĂNG",
+   "match": "hai đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 5100,
+   "file": "00028.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 5400,
+   "file": "00029.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 5700,
+   "file": "00030.png",
+   "text": "- _HẢI ĐĂNG",
+   "match": "_hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 6000,
+   "file": "00031.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 6300,
+   "file": "00032.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 6600,
+   "file": "00033.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 6900,
+   "file": "00034.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 7200,
+   "file": "00035.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 7500,
+   "file": "00036.png",
+   "text": "KỲ PHỔ THẬT 1960 = HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 7800,
+   "file": "00037.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 8100,
+   "file": "00038.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 8400,
+   "file": "00039.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 8700,
+   "file": "00040.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 9000,
+   "file": "00041.png",
+   "text": "KỲ PHỐ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 9300,
+   "file": "00042.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 9600,
+   "file": "00043.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 9900,
+   "file": "00044.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 10200,
+   "file": "00045.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 10500,
+   "file": "00046.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 10800,
+   "file": "00047.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 11100,
+   "file": "00048.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 11400,
+   "file": "00049.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 11700,
+   "file": "00050.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 12000,
+   "file": "00051.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 12300,
+   "file": "00052.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 12600,
+   "file": "00053.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 12900,
+   "file": "00054.png",
+   "text": "HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 13200,
+   "file": "00055.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 13500,
+   "file": "00056.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 13800,
+   "file": "00057.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 14100,
+   "file": "00058.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 14400,
+   "file": "00059.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 14700,
+   "file": "00060.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 15000,
+   "file": "00061.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 15300,
+   "file": "00062.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 15600,
+   "file": "00063.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 15900,
+   "file": "00064.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 16200,
+   "file": "00065.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 16500,
+   "file": "00066.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 16800,
+   "file": "00067.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 17100,
+   "file": "00068.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 17400,
+   "file": "00069.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 17700,
+   "file": "00070.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 18000,
+   "file": "00071.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 18300,
+   "file": "00072.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 18600,
+   "file": "00073.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 18900,
+   "file": "00074.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 19200,
+   "file": "00075.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 19500,
+   "file": "00076.png",
+   "text": "KỲ PHỔ THẬT {980 ,° H/ HẢI ĐĂNG",
+   "match": "h hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 19500,
+   "file": "00076.png",
+   "text": "KỲ PHỔ THẬT {980 ,° H/ HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 19800,
+   "file": "00077.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 20100,
+   "file": "00078.png",
+   "text": "KỲ PHỔ THẬT 1960, = HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 20400,
+   "file": "00079.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 20700,
+   "file": "00080.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 21000,
+   "file": "00081.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 21300,
+   "file": "00082.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 21600,
+   "file": "00083.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 21900,
+   "file": "00084.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 22200,
+   "file": "00085.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 22500,
+   "file": "00086.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 22800,
+   "file": "00087.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 23100,
+   "file": "00088.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 23400,
+   "file": "00089.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 23700,
+   "file": "00090.png",
+   "text": "KỲ PHỐ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 24000,
+   "file": "00091.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 24300,
+   "file": "00092.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 24600,
+   "file": "00093.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 24900,
+   "file": "00094.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 25200,
+   "file": "00095.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 25500,
+   "file": "00096.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 25800,
+   "file": "00097.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 26100,
+   "file": "00098.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 26400,
+   "file": "00099.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 26700,
+   "file": "00100.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 27000,
+   "file": "00101.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 27300,
+   "file": "00102.png",
+   "text": "KỲ PHỔ THẬT 1960, HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 27600,
+   "file": "00103.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 27900,
+   "file": "00104.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 28200,
+   "file": "00105.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 28500,
+   "file": "00106.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 28800,
+   "file": "00107.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 29100,
+   "file": "00108.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 29400,
+   "file": "00109.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 29700,
+   "file": "00110.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 30000,
+   "file": "00111.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 30300,
+   "file": "00112.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 30600,
+   "file": "00113.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 30900,
+   "file": "00114.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 31200,
+   "file": "00115.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 31500,
+   "file": "00116.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 31800,
+   "file": "00117.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 32100,
+   "file": "00118.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 32400,
+   "file": "00119.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 32700,
+   "file": "00120.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 33000,
+   "file": "00121.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 33300,
+   "file": "00122.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 33600,
+   "file": "00123.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 33900,
+   "file": "00124.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 34200,
+   "file": "00125.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 34500,
+   "file": "00126.png",
+   "text": "HẢI ĐĂNG.",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 34800,
+   "file": "00127.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 35100,
+   "file": "00128.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 35400,
+   "file": "00129.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 35700,
+   "file": "00130.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 36000,
+   "file": "00131.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 36300,
+   "file": "00132.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 36600,
+   "file": "00133.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 36900,
+   "file": "00134.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 37200,
+   "file": "00135.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 37500,
+   "file": "00136.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 37800,
+   "file": "00137.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 38100,
+   "file": "00138.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 38400,
+   "file": "00139.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 38700,
+   "file": "00140.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 39000,
+   "file": "00141.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 39300,
+   "file": "00142.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 39600,
+   "file": "00143.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢIĐĂNG",
+   "match": "hảiđăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 39900,
+   "file": "00144.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 40200,
+   "file": "00145.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 40500,
+   "file": "00146.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 40800,
+   "file": "00147.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 40907,
+   "file": "00148.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 40937,
+   "file": "00149.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 40967,
+   "file": "00150.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 40997,
+   "file": "00151.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41027,
+   "file": "00152.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41057,
+   "file": "00153.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41087,
+   "file": "00154.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41100,
+   "file": "00155.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41117,
+   "file": "00156.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41147,
+   "file": "00157.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41177,
+   "file": "00158.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41207,
+   "file": "00159.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41207,
+   "file": "00159.png",
+   "text": "có thật này, hãy để lại bình luận cho Hải Đăng.",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41237,
+   "file": "00160.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41237,
+   "file": "00160.png",
+   "text": "có thật này, hãy để lại bình luận cho Hải Đăng.",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41267,
+   "file": "00161.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41267,
+   "file": "00161.png",
+   "text": "có thật này, hãy để lại bình luận cho Hải Đăng.",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41297,
+   "file": "00162.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41297,
+   "file": "00162.png",
+   "text": "có thật này, hãy để lại bình luận cho Hải Đăng.",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41327,
+   "file": "00163.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41327,
+   "file": "00163.png",
+   "text": "có thật này, hãy để lại bình luận cho Hải Đăng.",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41357,
+   "file": "00164.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41387,
+   "file": "00165.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41400,
+   "file": "00166.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41417,
+   "file": "00167.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41447,
+   "file": "00168.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41477,
+   "file": "00169.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 0,
+   "file": "00001_top.png",
+   "text": "KỲ PHỐ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 30,
+   "file": "00002_top.png",
+   "text": "KỲ PHỐ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 60,
+   "file": "00003_top.png",
+   "text": "KỲ PHỐ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 90,
+   "file": "00004_top.png",
+   "text": "KỲ PHỐ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 120,
+   "file": "00005_top.png",
+   "text": "KỲ PHỐ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 150,
+   "file": "00006_top.png",
+   "text": "KỲ PHỐ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 180,
+   "file": "00007_top.png",
+   "text": "KỲ PHỐ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 210,
+   "file": "00008_top.png",
+   "text": "KỲ PHỐ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 240,
+   "file": "00009_top.png",
+   "text": "KỲ PHỐ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 270,
+   "file": "00010_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 300,
+   "file": "00011_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 330,
+   "file": "00012_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 600,
+   "file": "00013_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 900,
+   "file": "00014_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 1200,
+   "file": "00015_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 1500,
+   "file": "00016_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 1800,
+   "file": "00017_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 2100,
+   "file": "00018_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 2400,
+   "file": "00019_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 2700,
+   "file": "00020_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 3000,
+   "file": "00021_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 3300,
+   "file": "00022_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 3600,
+   "file": "00023_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 3900,
+   "file": "00024_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 4200,
+   "file": "00025_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 4500,
+   "file": "00026_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 4800,
+   "file": "00027_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 5100,
+   "file": "00028_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 5400,
+   "file": "00029_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 5700,
+   "file": "00030_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 6000,
+   "file": "00031_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 6300,
+   "file": "00032_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 6600,
+   "file": "00033_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 6900,
+   "file": "00034_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 7200,
+   "file": "00035_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 7500,
+   "file": "00036_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 7800,
+   "file": "00037_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 8100,
+   "file": "00038_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 8400,
+   "file": "00039_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 8700,
+   "file": "00040_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 9000,
+   "file": "00041_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 9300,
+   "file": "00042_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 9600,
+   "file": "00043_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 9900,
+   "file": "00044_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 10200,
+   "file": "00045_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 10500,
+   "file": "00046_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 10800,
+   "file": "00047_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 11100,
+   "file": "00048_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 11400,
+   "file": "00049_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 11700,
+   "file": "00050_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 12000,
+   "file": "00051_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 12300,
+   "file": "00052_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 12600,
+   "file": "00053_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 12900,
+   "file": "00054_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 13200,
+   "file": "00055_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 13500,
+   "file": "00056_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 13800,
+   "file": "00057_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 14100,
+   "file": "00058_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 14400,
+   "file": "00059_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 14700,
+   "file": "00060_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 15000,
+   "file": "00061_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 15300,
+   "file": "00062_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 15600,
+   "file": "00063_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 15900,
+   "file": "00064_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 16200,
+   "file": "00065_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 16500,
+   "file": "00066_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 16800,
+   "file": "00067_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 17100,
+   "file": "00068_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 17400,
+   "file": "00069_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 17700,
+   "file": "00070_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 18000,
+   "file": "00071_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 18300,
+   "file": "00072_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 18600,
+   "file": "00073_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 18900,
+   "file": "00074_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 19200,
+   "file": "00075_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 19500,
+   "file": "00076_top.png",
+   "text": "KỲ PHỔ THẬT 1960 JÐ HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 19800,
+   "file": "00077_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 20100,
+   "file": "00078_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ,s HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 20100,
+   "file": "00078_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ,s HẢI ĐĂNG",
+   "match": "s hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 20400,
+   "file": "00079_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 20700,
+   "file": "00080_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 21000,
+   "file": "00081_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 21300,
+   "file": "00082_top.png",
+   "text": "KỲ PHỔ THẬT 1960 = HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 21600,
+   "file": "00083_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 21900,
+   "file": "00084_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 22200,
+   "file": "00085_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 22500,
+   "file": "00086_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 22800,
+   "file": "00087_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 23100,
+   "file": "00088_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 23400,
+   "file": "00089_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 23700,
+   "file": "00090_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 24000,
+   "file": "00091_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 24300,
+   "file": "00092_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 24600,
+   "file": "00093_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 24900,
+   "file": "00094_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 25200,
+   "file": "00095_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 25500,
+   "file": "00096_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 25800,
+   "file": "00097_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 26100,
+   "file": "00098_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 26400,
+   "file": "00099_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 26700,
+   "file": "00100_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 27000,
+   "file": "00101_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 27300,
+   "file": "00102_top.png",
+   "text": "KỲ PHỔ THẬT 1960 s HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 27300,
+   "file": "00102_top.png",
+   "text": "KỲ PHỔ THẬT 1960 s HẢI ĐĂNG",
+   "match": "s hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 27600,
+   "file": "00103_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 27900,
+   "file": "00104_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 28200,
+   "file": "00105_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 28500,
+   "file": "00106_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 28800,
+   "file": "00107_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 29100,
+   "file": "00108_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 29400,
+   "file": "00109_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 29700,
+   "file": "00110_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 30000,
+   "file": "00111_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 30300,
+   "file": "00112_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 30600,
+   "file": "00113_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 30900,
+   "file": "00114_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 31200,
+   "file": "00115_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 31500,
+   "file": "00116_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 31800,
+   "file": "00117_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 32100,
+   "file": "00118_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 32400,
+   "file": "00119_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 32700,
+   "file": "00120_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 33000,
+   "file": "00121_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 33300,
+   "file": "00122_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 33600,
+   "file": "00123_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 33900,
+   "file": "00124_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 34200,
+   "file": "00125_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 34500,
+   "file": "00126_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 34800,
+   "file": "00127_top.png",
+   "text": "KỲ PHỔ THẬT 1960 = HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 35100,
+   "file": "00128_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 35400,
+   "file": "00129_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 35700,
+   "file": "00130_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 36000,
+   "file": "00131_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 36300,
+   "file": "00132_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 36600,
+   "file": "00133_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 36900,
+   "file": "00134_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 37200,
+   "file": "00135_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 37500,
+   "file": "00136_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 37800,
+   "file": "00137_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 38100,
+   "file": "00138_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 38400,
+   "file": "00139_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 38700,
+   "file": "00140_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 39000,
+   "file": "00141_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 39300,
+   "file": "00142_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 39600,
+   "file": "00143_top.png",
+   "text": "KỲ PHỔ THẬT 1960 ° HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 39900,
+   "file": "00144_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 40200,
+   "file": "00145_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 40500,
+   "file": "00146_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 40800,
+   "file": "00147_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 40907,
+   "file": "00148_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 40937,
+   "file": "00149_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 40967,
+   "file": "00150_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 40997,
+   "file": "00151_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41027,
+   "file": "00152_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41057,
+   "file": "00153_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41087,
+   "file": "00154_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41100,
+   "file": "00155_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41117,
+   "file": "00156_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41147,
+   "file": "00157_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41177,
+   "file": "00158_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41207,
+   "file": "00159_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41237,
+   "file": "00160_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41267,
+   "file": "00161_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41297,
+   "file": "00162_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41327,
+   "file": "00163_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41357,
+   "file": "00164_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41387,
+   "file": "00165_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41400,
+   "file": "00166_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41417,
+   "file": "00167_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41447,
+   "file": "00168_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "ocr",
+   "frame": 41477,
+   "file": "00169_top.png",
+   "text": "KỲ PHỔ THẬT 1960 + HẢI ĐĂNG",
+   "match": "hải đăng"
+  },
+  {
+   "layer": "asr",
+   "start": 10.5,
+   "end": 14.86,
+   "text": "Xin chào ký vị, Hải Đăng sẽ lại cùng lo tâm hùng kỳ đại trên kênh kỳ đại phòng vân.",
+   "match": [
+    "hải đăng"
+   ],
+   "confirm": "của Ván Cứa Hí Da Sau Xin chào quý vị Hải Đăng trở lại cùng lo tâm hùng kỳ đài trên kênh Kỳ Đài Phòng Vân  Loạt tập này tái hiện những vật tâm hùng kỳ đài.",
+   "confirmed": true
+  },
+  {
+   "layer": "asr",
+   "start": 41.44,
+   "end": 46.72,
+   "text": "Các văn cơ kết thúc chưa có đủ 2 nguần sắc nhận nên hải đăng chỉ kể đến đúng điểm dưng của kí phổ.",
+   "match": [
+    "hải đăng"
+   ],
+   "confirm": "Khách quả được ghi nhận là đen thắng. Kệnh văn cờ kết thúc chưa có đủ hai nguồn xác nhận nên Hải Đăng chỉ kể đến đúng điểm dưng của kỳ phổ.  Kỳ phổ được đối chiếu từ...",
+   "confirmed": true
+  },
+  {
+   "layer": "asr",
+   "start": 71.6,
+   "end": 77.08,
+   "text": "Hải đang sẽ đọc điểm máy băng lời, như những vầy đỏ hay nghiêm vầy đen để quý vị dễ theo dõi.",
+   "match": [
+    "hải đang"
+   ],
+   "confirm": "sẽ đọc điểm máy bằng lời như nhích về đỏ hay nhương về đen để quý vị dễ theo dõi.",
+   "confirmed": false
+  },
+  {
+   "layer": "asr",
+   "start": 121.44,
+   "end": 125.48,
+   "text": "Bàn cửa đã bày sông mời quý vị cùng Hải Đăng bước và nước đi đầu tiền.",
+   "match": [
+    "hải đăng"
+   ],
+   "confirm": "145. Ban cờ đã bày xong, mời quý vị cùng Hải Đăng bước vào nước đi đầu tiên.  Hiep 1 Dương Quân Lân Mở Màn",
+   "confirmed": true
+  },
+  {
+   "layer": "asr",
+   "start": 1351.9,
+   "end": 1356.12,
+   "text": "Cái thúc chưa đủ 2 ngủng xác nhận nên hải đăng chỉ kể đến đúng điểm dừng này.",
+   "match": [
+    "hải đăng"
+   ],
+   "confirm": "Các quả được ghi nhận là đen thắng. Cái kết thúc chưa đủ hai nguồn xác nhận nên Hải Đăng chỉ kể đến đúng điểm dừng này.  Theo bối cảnh đã kiểm.",
+   "confirmed": true
+  },
+  {
+   "layer": "asr",
+   "start": 1373.36,
+   "end": 1378.36,
+   "text": "Quý vị thấy nước nào đáng nếu nhất trong vản cơ của thật này, hãy để lại bình luận cho Hải Đăng.",
+   "match": [
+    "hải đăng"
+   ],
+   "confirm": "không phải phán xét kỳ thủ. Quý vị thấy nước nào đáng nhớ nhất trong văn cơ của thật này?  Hãy để lại bình luận cho Hải Đăng.",
+   "confirmed": true
+  }
+ ],
+ "asr_text_sha256": "ef3068788096034b98c0ac22d27c77472d07999e765a28cc11c4c2be27af07a0",
+ "status": "FAIL",
+ "complete": true,
+ "seconds": 424.2,
+ "tools": {
+  "ocr": "tesseract vie",
+  "asr": "faster-whisper base/small int8"
+ }
+}

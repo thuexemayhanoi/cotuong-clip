@@ -58,6 +58,11 @@ def generate(src, shard=(0, 1)):
         plan = json.loads(Path(src).read_text())
         style = plan.get("style")
         scenes = plan["scenes"]
+    from .namegate import require_clean
+
+    # QA Gate trước TTS: tên MC không được đọc. Preset giọng chỉ là cấu hình nội bộ.
+    require_clean([(f"scene{i}", t) for i, c in enumerate(scenes) if c.get("text")
+                   for t in (c["text"], voiced(c["text"]))], "tts")
     for i, c in enumerate(scenes):
         s = c["text"]
         if not s or i % shard[1] != shard[0]:

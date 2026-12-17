@@ -1,2 +1,5 @@
 # Quy tắc dự án
 Dùng tiếng Việt. Không tự đăng, mua dịch vụ, chạy định kỳ hoặc sản xuất hàng loạt. Luôn ghi AI đấu AI cho giải máy. Bảo vệ kỳ phổ gốc, kiểm từng nước và tách biến khỏi thực chiến. Không đưa nhạc, giọng, trọng số hoặc video ngoài vào Git. Duyệt nguồn, quyền và chất lượng sáng tạo riêng trước phát hành.
+
+## Luật tên MC (vĩnh viễn, áp dụng cả Autopilot)
+Cấm tuyệt đối hiển thị hoặc đọc tên MC trong mọi video dài và Shorts: lời đọc, phụ đề, chữ trên hình, mở đầu, kết thúc, nhánh phân tích, bìa, SEO. Preset giọng mang tên MC chỉ dùng nội bộ (khóa `preset`, `voice`). QA Gate `klib/namegate.py` là bắt buộc: `pre` trước TTS và render (speech, studio, autopilot tự gọi), `post` sau render trên bản giao (OCR mọi cảnh, ASR lời thật, phụ đề, timeline, SEO, bìa) ghi `<tên>.namegate.json`. Gặp tên MC là QA FAIL (nghi ngờ chưa xác nhận là REVIEW, cũng chặn giao): sửa kịch bản, dựng lại, chạy lại cổng. Đóng gói và giao chỉ nhận video có `namegate.json` PASS, đủ lớp, khớp sha256. Không nới cổng để qua QA.

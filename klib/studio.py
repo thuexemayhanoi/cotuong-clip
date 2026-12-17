@@ -570,6 +570,9 @@ def encode(plan, tmp):
 
 def render(src, preview=False):
     start = time.monotonic()
+    from .namegate import pre
+
+    pre(src)  # QA Gate trước render: tên MC không được có trong bất kỳ chữ/lời nào của plan
     plan = json.loads(src.read_text())
     tmp = CACHE / (src.stem + ".mp4")
     wav = tmp.with_suffix(".wav")

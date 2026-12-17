@@ -8,3 +8,4 @@ description: Dựng Shorts đố thế cờ tướng một ảnh từ cổ phổ
 - Tạo JSON theo [mẫu cổ phổ](references/shiqingyaqu-009.json). Chạy tại gốc repo: `python .agents/skills/xiangqi-puzzle-shorts/scripts/render.py .agents/skills/xiangqi-puzzle-shorts/references/shiqingyaqu-009.json --out out/puzzles/09`. Dùng môi trường Python của repo có pyffish, Pillow, NumPy và FFmpeg. Không cần API hay GPU.
 - Giao MP4 dọc 1080×1920, 30 fps, bàn cố định, chữ tiếng Việt dễ đọc, nhạc nguyên bản; khung hình không có lời giải. Kèm nguồn và kết quả kiểm tra riêng; không tự đăng hay đổi lịch kênh.
 - Giữ nguyên `SKILL.md` cấp repo (Vân Các), engine, pipeline phim và lịch CI. Nếu thiếu phụ thuộc hoặc kiểm tra thất bại, báo trạng thái thay vì gọi clip là đã đạt.
+- QA Gate tên MC bắt buộc (luật vĩnh viễn trong AGENTS.md): sau khi dựng chạy `python -m klib.namegate post out/puzzles/09/short.mp4`. Chỉ giao khi `short.namegate.json` báo PASS; FAIL hoặc REVIEW thì sửa chữ/lời rồi dựng lại.

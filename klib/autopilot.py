@@ -276,6 +276,9 @@ def run(k, workbook=TARGET, destination=OUT):
             save(base.with_suffix(".lines.json"), checked)
     src = base.with_suffix(".json")
     save(src, plan)
+    from . import namegate
+
+    stage("name_gate_pre", namegate.pre, src)  # QA Gate bắt buộc: không hiển thị/đọc tên MC
     stage(
         "tts",
         subprocess.run,
@@ -287,6 +290,7 @@ def run(k, workbook=TARGET, destination=OUT):
     path = src.with_suffix(".mp4")
     stage("qa", verify, path)
     stage("metadata", package, path)
+    stage("name_gate_post", namegate.post, path)  # OCR khung hình, ASR lời thật, phụ đề, SEO, bìa
     return path
 
 
