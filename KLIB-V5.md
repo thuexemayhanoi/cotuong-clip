@@ -17,3 +17,7 @@ Cả 12 nhóm sách, 18 bảng chính và 17 sheet mới là DRAFT. Hoãn nhập
 ## KLIB-CP07 • Kiểm chứng Fairy, lịch sử và bestmove chính thức
 
 Ưu tiên thử AI đấu AI, đưa bộ điều khiển vào trước các hạng mục dữ liệu. 6 kiểm thử UCI và 3 kiểm thử SQLite đạt. Hai chế độ xác nhận chuỗi NNUE hoặc classical trong từng tìm kiếm. Mạng vắng hay SHA không khớp thì mặc định tắt. Dùng cache cho phân tích có xác minh log, không dùng khi đấu đồng hồ. Thử 500.000 nodes là đối chứng ngắn, không phải FULL STRENGTH. Cài trên máy cùng kiến trúc bằng bash klib/setup.sh. Bản này dùng tiến trình Fairy độc lập.
+
+## KLIB-CP10a • Lưu biên bản AI đấu AI và kiểm 719 lượt trên nền CP07
+
+Kế thừa mã cục bộ trên CP07 bbea3a2. Chạy lại python -m klib.audit cho control, rapid/first và rapid/return. Đối chiếu 719/719 nửa nước với từng FEN, bestmove, PV, NNUE và ngân sách gốc. Đảo màu 10+5 được 276 và 256 lượt, cả hai hòa theo WXF 3.2D và 8. Ván thử 187 lượt ngân sách 500.000 nodes còn chờ xử lặp, không đưa vào bảng xếp hạng. 6 thử nghiệm WXF đạt. Xử tự động mọi trường tróc vẫn để mở.

@@ -8,3 +8,8 @@
 - Khôi phục từ V2 trên GitHub. Không còn MP4 cũ trong vùng làm việc mới.
 - Tách vùng phát tham khảo, thiết kế nhân vật mới. Tái đấu trùng 153 trạng thái, kiểm 8 nhánh.
 - Render thử 76,2 giây. Điều chỉnh chuyển động, chữ, đỉnh âm thanh. Render phân đoạn và kiểm lại bằng qa3.py. Xem V3.md.
+
+## V5 từ CP07 • Kỳ Đài Phong Vân
+Nhánh codex/xiangqi-knowledge-library-v5. Tái kiểm biên bản đã chạy và SHA của hai nhật ký UCI theo từng ván. Kết quả chỉ áp dụng cho cấu hình đã ghi.
+
+- KLIB-CP10a • Lưu biên bản AI đấu AI và kiểm 719 lượt trên nền CP07 — xem KLIB-V5.md.
