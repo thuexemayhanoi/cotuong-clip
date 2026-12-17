@@ -1,3 +1,16 @@
+# KLIB-CP17 • 17/12/2026 • Tam Hùng Kỳ Đài • pilot TH01 • REVIEW, chưa phát hành
+
+Tiếp nối CP16 trên nhánh claude/charming-thompson-ggiotd. Chủ kênh giao làm loạt 20 tập dài 15–30 phút về các ván có thật giữa Dương Quan Lân, Hồ Vinh Hoa và Vương Gia Lương, lời bình theo khuôn 60/30/10. Lô này làm nền móng và tập pilot TH01. Theo AGENTS.md, các tập còn lại chờ duyệt, không sản xuất hàng loạt.
+
+- **Chế độ kỳ phổ thật** [klib/history.py](klib/history.py): kỳ phổ gốc nằm trong `klib/records/THxx.json`. `verify` đòi mỗi nước, điểm dừng và kết quả có ít nhất 2 nguồn độc lập (tính theo site; nguồn đảo thứ tự nước không được tính ở các lượt bị đảo). Máy Fairy-Stockfish NNUE chấm sau ván, 1M nút mỗi thế, MultiPV 2, 1 luồng; kết quả niêm phong và audit lại từ nhật ký UCI. longform gắn nhãn máy (sai lầm nặng, sai lầm, nước kém chính xác, nước hay) và chặn câu gán suy nghĩ, cảm xúc, lời nói hay dấu ngoặc kép cho người thật. Lượt 0 phải nói "có thật", không được viết "AI đấu AI". Video dùng biển tên kỳ thủ thay nhân vật hoạt hình, nhãn "KỲ PHỔ THẬT 1960".
+- **Nghiên cứu** [SERIES_TAMHUNG.md](SERIES_TAMHUNG.md): 84 ván giữa ba người trong kho wxf.ca (qua wukong-xiangqi), bỏ trùng còn 78; đã chọn 20 tập kèm dự phòng. Tôn trọng chặn máy: dpxq và trang ván xqipu không tải tự động. Riêng TH01 đã đủ nguồn từng nước; 19 tập kia chờ nguồn chuỗi nước thứ hai. Sổ quyền thêm 4 nguồn REVIEW.
+- **TH01** Dương Quan Lân – Hồ Vinh Hoa, giải cá nhân toàn quốc 1960, Bắc Kinh, vòng 3, Đen thắng. 152 lượt, đối chiếu xqipu, wxf.ca và bilibili: mỗi nước có ≥2 nguồn, điểm dừng 2 nguồn, kết quả 3 nguồn. Xqipu dư 4 nước và wxf đảo lượt 4 và 6, đều đã ghi chú. Hồi ký ghi 78 hiệp và ngày khác, nên lời không nêu ngày. Biên bản [TH01.pgn](klib/evidence/CP17/TH01.pgn), seal, QA và nhật ký UCI cùng 36 điểm đo sâu (3M nút) đã nén.
+- Lời 302 câu do API viết (2 phần), 11 nhánh biến máy, 8 tên chiêu đúng lượt. Tỷ lệ từ A 60,8% / B 29,4% / C 9,8%, ước 1406 giây. Đã sửa tay 5 câu: số đọc quá dài, số lặp, cách diễn đạt điểm kết thúc (chỉ 1 nguồn nêu Đỏ chịu thua, nên lời nói "chưa đủ 2 nguồn"). 8 câu C chuyển sang B vì thời lượng C vượt trần 13%.
+- Render 23:04 (1383,6 giây, 1920×1080, H.264 BT.709). Videoqa: 152/152 nước, 22 cảnh biến, 11 lần quay về, sai số ô tối đa 7,46, tương quan tiếng ≥0,998. Master −14,4 LUFS / −1,5 dBFS, kèm bản xem 720p (out/v5, không vào Git).
+- Sửa lỗi: bộ lọc người thật khớp nhầm chữ "khoảng"; so nhánh có chiếu bí bị đảo chiều; thông báo lỗi kiểm. Kiểm thử 55 đạt, 1 bỏ qua (thêm [test_history.py](klib/test_history.py)).
+- Chi phí Claude API của TH01: 1,39 USD. Tổng phiên: 13,62 trên 50 USD.
+- Còn mở: nghe từng câu, xem trên điện thoại, chủ kênh duyệt nguồn và quyền (REVIEW), tìm nguồn nước thứ hai cho TH02–TH20 trước khi dựng tiếp.
+
 # KLIB-CP16 • 17/12/2026 • Lô 1 (P1) • REVIEW, chưa phát hành
 
 Tiếp nối CP15 trên nhánh claude/charming-thompson-ggiotd. Chủ kênh duyệt dùng Claude API (Opus 5.5, effort high, ngân sách 50 USD) làm lô 1 gồm 5 tập P1 của Matrix: A01, B01, C01, C02, B02. Nguyên tắc giữ nguyên: AI đấu AI, không sửa nước máy đi, không phát hành, không chạy hàng loạt.
