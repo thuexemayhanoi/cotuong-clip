@@ -1,0 +1,193 @@
+{
+  "_note": "Biên tập SEO trước khi đăng. Mỗi câu phải khớp kỳ phổ, hồ sơ và bối cảnh đã kiểm (klib/records, SERIES_TAMHUNG.md, CHECKPOINT CP16). Không gán suy nghĩ hay lời nói cho người thật. Từ khóa chọn từ gợi ý YouTube Autocomplete ngày 17/12/2026.",
+  "PV01M": {
+    "title": "Cờ tướng AI vs AI: Bốn lần chiếu, hòa sau 138 hiệp",
+    "hook": "4 LẦN CHIẾU",
+    "keyword": "cờ tướng ai vs ai",
+    "angle": "Đối thủ chiếu bốn lần cùng một đường: lần thứ tư có còn giống ba lần trước? Video bày lại từng nước và các nhánh máy tính.",
+    "ask": "Nếu được bày lại một khoảnh khắc, bạn chọn đường xe dưới đáy hay hai đòn pháo giữa cung?",
+    "extra_tags": ["cờ tướng máy tính", "ai đánh cờ tướng", "cờ tướng ai"],
+    "hashtags": ["#CờTướng", "#AIĐấuAI", "#KỳĐàiPhongVân"],
+    "blockers": ["Bản xem trước dựng từ first.pgn đã niêm phong; cần dựng lại trên máy có gói duyệt (nhật ký UCI gốc) trước khi phát hành (CP16)."]
+  },
+  "C01": {
+    "title": "Pháo đầu đối Bình Phong Mã: ai nên đổi Xe trước? | Cờ tướng AI vs AI",
+    "hook": "AI ĐỔI XE TRƯỚC?",
+    "keyword": "pháo đầu đối bình phong mã",
+    "angle": "Khai cuộc Pháo đầu gặp Bình Phong Mã, lộ Xe vừa mở: bên nào nên chủ động đổi Xe? Nhánh máy ở lượt 12 cho thấy Đen né đổi thì thiệt nặng.",
+    "ask": "Ở lượt 12, bạn sẽ đổi Xe hay né đổi? Để lại nước đi của bạn.",
+    "extra_tags": ["pháo đầu bình phong mã", "pháo đầu phá bình phong mã", "bình phong mã phá pháo đầu", "khai cuộc cờ tướng", "cờ tướng ai vs ai"],
+    "hashtags": ["#CờTướng", "#PháoĐầu", "#BìnhPhongMã", "#AIĐấuAI"],
+    "blockers": []
+  },
+  "C02": {
+    "title": "Pháo đầu Mã đội: Mã Đỏ sát cung, Đen đỡ thế nào? | Cờ tướng AI vs AI",
+    "hook": "ĐEN ĐỠ THẾ NÀO?",
+    "keyword": "pháo đầu mã đội",
+    "angle": "Mã Đỏ đã đứng sát cung Đen, chỉ còn một bước nhảy: Đen nên đổi Pháo, đẩy Tốt hay lên Tượng? Máy chấm từng phương án.",
+    "ask": "Bạn chọn cách đỡ nào cho Đen: đổi Pháo, đẩy Tốt hay lên Tượng?",
+    "extra_tags": ["pháo đầu mã đội hay nhất", "khai cuộc cờ tướng pháo đầu", "khai cuộc cờ tướng", "cờ tướng ai vs ai"],
+    "hashtags": ["#CờTướng", "#PháoĐầuMãĐội", "#AIĐấuAI"],
+    "blockers": ["Tên khai cuộc và thứ tự 13 lượt dựng sẵn cần chủ kênh xác nhận trước khi phát hành (CP16)."]
+  },
+  "B01": {
+    "title": "Cờ thế: Xe đỏ bỏ ngỏ, Đen có dám ăn? | Cờ tướng AI vs AI",
+    "hook": "CÓ DÁM ĂN XE?",
+    "keyword": "cờ thế cờ tướng",
+    "angle": "Xe Đỏ đứng ngay trong tầm Mã Đen, ăn được ngay. Thử tìm đáp án trước khi máy giải: ăn Xe hay né?",
+    "ask": "Bạn chọn ăn Xe hay né? Để lại đáp án trước khi xem lời giải.",
+    "extra_tags": ["các thế chiếu bí trong cờ tướng", "chiếu bí cờ tướng", "cờ thế hay", "cờ tướng ai vs ai"],
+    "hashtags": ["#CờTướng", "#CờThế", "#AIĐấuAI"],
+    "blockers": []
+  },
+  "B02": {
+    "title": "Cờ thế: đang bị chiếu, đỡ hay chiếu lại? | Cờ tướng AI vs AI",
+    "hook": "ĐỠ HAY CHIẾU LẠI?",
+    "keyword": "các thế cờ hay trong cờ tướng",
+    "angle": "Đỏ đang bị chiếu: có nước nào vừa đỡ vừa chiếu ngược lại Tướng Đen? Thử tìm trước, rồi xem máy chấm từng phương án.",
+    "ask": "Khi bị chiếu, bạn chọn đỡ, chiếu lại hay ăn quân?",
+    "extra_tags": ["cờ thế cờ tướng", "cách chiếu bí cờ tướng", "tàn cuộc cờ tướng", "cờ tướng ai vs ai"],
+    "hashtags": ["#CờTướng", "#CờThế", "#AIĐấuAI"],
+    "blockers": []
+  },
+  "TH01": {
+    "title": "Dương Quan Lân vs Hồ Vinh Hoa 1960: cậu bé 15 tuổi hạ nhà vô địch",
+    "hook": "15 TUỔI HẠ VÔ ĐỊCH",
+    "keyword": "dương quan lân vs hồ vinh hoa 1960",
+    "angle": "Giải cá nhân toàn quốc 1960 ở Bắc Kinh: Hồ Vinh Hoa 15 tuổi cầm Đen gặp Dương Quan Lân, người đã vô địch các năm 1956, 1957 và 1959.",
+    "ask": "Theo bạn, nước nào của Đen là bước ngoặt của ván?"
+  },
+  "TH02": {
+    "title": "Vương Gia Lương vs Hồ Vinh Hoa 1962: kỵ binh Đen đi đường nào?",
+    "hook": "KỴ BINH ĐEN",
+    "keyword": "vương gia lương vs hồ vinh hoa 1962",
+    "angle": "Một ván giao hữu năm 1962: Vương Gia Lương cầm Đỏ, Hồ Vinh Hoa cầm Đen, kỳ phổ ghi Đen thắng sau 56 lượt. Ván không thuộc giải cá nhân toàn quốc.",
+    "ask": "Bạn có đoán được đường nhảy của Mã Đen trước khi xem không?"
+  },
+  "TH03": {
+    "title": "Vương Gia Lương vs Dương Quan Lân 1956: Đỏ hạ nhà vô địch ra sao?",
+    "hook": "ĐỎ HẠ VÔ ĐỊCH",
+    "keyword": "vương gia lương vs dương quan lân 1956",
+    "angle": "Giải cá nhân toàn quốc đầu tiên, Bắc Kinh 1956: Dương Quan Lân vô địch, Vương Gia Lương về nhì, và trong ván này Vương cầm Đỏ thắng sau 147 lượt.",
+    "ask": "Theo bạn, Đỏ bắt đầu vượt lên từ chương nào của ván?"
+  },
+  "TH04": {
+    "title": "Dương Quan Lân vs Hồ Vinh Hoa 1962: ván hòa, máy nhìn lại thấy gì?",
+    "hook": "MÁY NHÌN LẠI",
+    "keyword": "dương quan lân vs hồ vinh hoa 1962",
+    "angle": "Năm 1962, năm hai người đồng vô địch toàn quốc, Dương Quan Lân cầm Đỏ hòa Hồ Vinh Hoa sau 118 lượt. Kho kỳ phổ không ghi tên giải nên video không gán ván vào giải nào.",
+    "ask": "Theo bạn, bên nào đã để lỡ cơ hội trong ván hòa này?"
+  },
+  "TH05": {
+    "title": "Dương Quan Lân vs Hồ Vinh Hoa 1964: hạ tân vô địch bằng cách nào?",
+    "hook": "HẠ TÂN VÔ ĐỊCH",
+    "keyword": "dương quan lân vs hồ vinh hoa 1964",
+    "angle": "Cuối năm 1964 ở Quảng Châu, vài tháng sau khi Hồ Vinh Hoa vô địch toàn quốc, Dương Quan Lân cầm Đỏ thắng sau 103 lượt. Tên giải và nơi đấu theo một nguồn sách.",
+    "ask": "Nếu cầm Đen, bạn sẽ đi khác ở nước nào để giữ thế?"
+  },
+  "TH06": {
+    "title": "Hồ Vinh Hoa vs Vương Gia Lương 1960: ván thua duy nhất của nhà vô địch",
+    "hook": "VÁN THUA DUY NHẤT",
+    "keyword": "hồ vinh hoa vs vương gia lương 1960",
+    "angle": "Ở vòng chung kết 1960, Hồ Vinh Hoa thắng 5, hòa 4, thua 1, và ván thua duy nhất là trước Vương Gia Lương cầm Đen, sau 66 lượt.",
+    "ask": "Bạn thấy Đỏ đi sai từ nước nào?"
+  },
+  "TH07": {
+    "title": "Hồ Vinh Hoa vs Dương Quan Lân 1962: hai nhà đồng vô địch đối đầu",
+    "hook": "ĐỒNG VÔ ĐỊCH",
+    "keyword": "hồ vinh hoa vs dương quan lân 1962",
+    "angle": "Giải toàn quốc 1962 ở Hợp Phì có 26 kỳ thủ đấu vòng tròn và hai nhà đồng vô địch là Hồ Vinh Hoa và Dương Quan Lân. Ván giữa họ hòa sau 67 lượt.",
+    "ask": "Ván hòa giữa hai nhà đồng vô địch: bạn nghiêng về bên nào?"
+  },
+  "TH08": {
+    "title": "Hồ Vinh Hoa vs Dương Quan Lân 1964: ván được chọn hay nhất giải",
+    "hook": "VÁN HAY NHẤT GIẢI",
+    "keyword": "hồ vinh hoa vs dương quan lân 1964",
+    "angle": "Giải toàn quốc 1964 ở Hàng Châu: Hồ Vinh Hoa cầm Đỏ thắng Dương Quan Lân sau 97 lượt. Theo tài liệu lịch sử cờ vùng Trường Giang, ván được bình chọn hay nhất giải.",
+    "ask": "Theo bạn, đây có xứng là ván hay nhất giải 1964 không?"
+  },
+  "TH09": {
+    "title": "Vương Gia Lương vs Hồ Vinh Hoa 1964: chặn bước nhà vô địch ở Hàng Châu",
+    "hook": "CHẶN BƯỚC VÔ ĐỊCH",
+    "keyword": "vương gia lương vs hồ vinh hoa 1964",
+    "angle": "Giữa giải toàn quốc 1964 ở Hàng Châu, Hồ Vinh Hoa thua Vương Gia Lương rồi vẫn vô địch. Ván này Vương cầm Đỏ thắng sau 127 lượt.",
+    "ask": "Theo bạn, nước nào khiến Đen mất thế trong ván này?"
+  },
+  "TH10": {
+    "title": "Dương Quan Lân vs Hồ Vinh Hoa 1973: nước xe nào đổi chiều thế cờ?",
+    "hook": "NƯỚC XE ĐỔI CHIỀU",
+    "keyword": "dương quan lân vs hồ vinh hoa 1973",
+    "angle": "Đầu năm 1973 ở Quảng Châu, khi giải toàn quốc còn gián đoạn, Hồ Vinh Hoa cầm Đen thắng sau 90 lượt. Ngày và nơi đấu theo sách tuyển ván của Hồ Vinh Hoa.",
+    "ask": "Bạn có tìm ra nước xe đổi chiều trước khi máy chỉ ra không?"
+  },
+  "TH11": {
+    "title": "Vương Gia Lương vs Dương Quan Lân 1965: thắng bằng đường xe nào?",
+    "hook": "ĐƯỜNG XE NÀO?",
+    "keyword": "vương gia lương vs dương quan lân 1965",
+    "angle": "Giải toàn quốc 1965 ở Ngân Xuyên: Hồ Vinh Hoa nhất, Dương Quan Lân nhì, Vương Gia Lương ba. Trong ván này Vương cầm Đỏ thắng sau 91 lượt.",
+    "ask": "Đường xe nào của Đỏ khiến bạn ấn tượng nhất?"
+  },
+  "TH12": {
+    "title": "Dương Quan Lân vs Hồ Vinh Hoa 1974: 135 lượt cờ, vì sao vẫn hòa?",
+    "hook": "135 LƯỢT VẪN HÒA",
+    "keyword": "dương quan lân vs hồ vinh hoa 1974",
+    "angle": "Giải toàn quốc 1974 ở Thành Đô, giải đầu tiên sau tám năm gián đoạn: Hồ Vinh Hoa vô địch, Dương Quan Lân về nhì, và ván giữa họ hòa sau 135 lượt.",
+    "ask": "135 lượt mà vẫn hòa: bạn có thấy cơ hội thắng cho bên nào không?"
+  },
+  "TH13": {
+    "title": "Hồ Vinh Hoa vs Dương Quan Lân 1975: 15 lần ăn quân, vì sao vẫn hòa?",
+    "hook": "15 LẦN ĂN QUÂN",
+    "keyword": "hồ vinh hoa vs dương quan lân 1975 hòa",
+    "angle": "Tháng 3 năm 1975 ở Thượng Hải, Hồ Vinh Hoa cầm Đỏ hòa Dương Quan Lân sau 90 lượt với 15 lần ăn quân. Ngày và nơi đấu theo sách tuyển ván của Hồ Vinh Hoa.",
+    "ask": "15 lần ăn quân vẫn hòa: bạn sẽ đi khác ở đâu?"
+  },
+  "TH14": {
+    "title": "Vương Gia Lương vs Hồ Vinh Hoa 1974: 59 lượt hạ nhà vô địch",
+    "hook": "59 LƯỢT HẠ VÔ ĐỊCH",
+    "keyword": "vương gia lương vs hồ vinh hoa 1974",
+    "angle": "Giải toàn quốc trở lại năm 1974 ở Thành Đô và Hồ Vinh Hoa vô địch với 13 thắng, 1 hòa, 2 thua. Trong ván này Vương Gia Lương cầm Đỏ thắng sau 59 lượt.",
+    "ask": "Chỉ 59 lượt: bạn thấy Đen gặp khó từ đâu?"
+  },
+  "TH15": {
+    "title": "Hồ Vinh Hoa vs Dương Quan Lân 1975: Đỏ vượt loạt chiếu ra sao?",
+    "hook": "VƯỢT LOẠT CHIẾU",
+    "keyword": "hồ vinh hoa vs dương quan lân 1975",
+    "angle": "Đại hội Thể thao toàn quốc lần thứ 3 năm 1975 ở Bắc Kinh, năm Hồ Vinh Hoa vô địch cá nhân: Hồ cầm Đỏ thắng Dương Quan Lân sau 137 lượt.",
+    "ask": "Gặp loạt chiếu như vậy, bạn sẽ đi Tướng thế nào?"
+  },
+  "TH16": {
+    "title": "Hồ Vinh Hoa vs Vương Gia Lương 1977: nhà vô địch lật ngược thế cờ",
+    "hook": "LẬT NGƯỢC THẾ CỜ",
+    "keyword": "hồ vinh hoa vs vương gia lương 1977",
+    "angle": "Giải toàn quốc 1977 ở Thái Nguyên: Hồ Vinh Hoa giữ ngôi, Vương Gia Lương hạng sáu. Theo đánh giá của máy, Đỏ từng ở thế khó trước khi thắng sau 107 lượt.",
+    "ask": "Theo bạn, Đen để lỡ thế từ nước nào?"
+  },
+  "TH17": {
+    "title": "Hồ Vinh Hoa vs Dương Quan Lân, Manila 1977: Đen thắng ra sao?",
+    "hook": "ĐẤU Ở MANILA",
+    "keyword": "hồ vinh hoa vs dương quan lân 1977",
+    "angle": "Ngày 28 tháng 1 năm 1977 ở Manila, hai người cùng được ghi là đội Trung Quốc vẫn gặp nhau, và Dương Quan Lân cầm Đen thắng sau 98 lượt. Ngày và nơi đấu theo sách tuyển ván của Hồ Vinh Hoa.",
+    "ask": "Bạn thích nước nào nhất của Đen trong ván này?"
+  },
+  "TH18": {
+    "title": "Dương Quan Lân vs Hồ Vinh Hoa 1979: 172 lượt, năm vô địch thứ 10",
+    "hook": "172 LƯỢT XOAY CHIỀU",
+    "keyword": "dương quan lân vs hồ vinh hoa 1979",
+    "angle": "Giải toàn quốc 1979 ở Bắc Kinh, chức vô địch cá nhân thứ 10 liên tiếp của Hồ Vinh Hoa tính từ 1960. Ván với Dương Quan Lân kéo dài 172 lượt và Đen thắng.",
+    "ask": "172 lượt: bạn chọn khoảnh khắc nào là bước ngoặt?"
+  },
+  "TH19": {
+    "title": "Hồ Vinh Hoa vs Dương Quan Lân 1981: Cúp Ngũ Dương sau cú vấp Lạc Sơn",
+    "hook": "GẶP LẠI SAU LẠC SƠN",
+    "keyword": "hồ vinh hoa vs dương quan lân 1981",
+    "angle": "Năm 1980 ở Lạc Sơn, chuỗi 10 lần vô địch liên tiếp của Hồ Vinh Hoa dừng lại. Ở Cúp Ngũ Dương lần thứ nhất năm 1981 tại Quảng Châu, Hồ cầm Đỏ thắng Dương Quan Lân sau 77 lượt.",
+    "ask": "Nước nào của Đỏ trong ván này bạn muốn xem lại nhất?"
+  },
+  "TH20": {
+    "title": "Hồ Vinh Hoa vs Dương Quan Lân 1984: ván hòa ở Cúp Ngũ Dương",
+    "hook": "HÒA Ở NGŨ DƯƠNG",
+    "keyword": "hồ vinh hoa vs dương quan lân 1984",
+    "angle": "Cúp Ngũ Dương lần thứ tư tháng 1 năm 1984 ở Quảng Châu: Hồ Vinh Hoa và Dương Quan Lân hòa sau 67 lượt. Từ lần thứ năm, danh sách dự giải không còn Dương Quan Lân.",
+    "ask": "Ván hòa này, bạn có tìm ra nước thắng cho bên nào không?"
+  }
+}

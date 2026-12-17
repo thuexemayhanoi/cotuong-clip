@@ -1,3 +1,15 @@
+# KLIB-CP20 • 17/12/2026 • Gói SEO 25 video (SRT, bìa, JSON, Excel) • REVIEW, chưa đăng
+
+Tiếp nối CP19. Chủ kênh yêu cầu gói SEO cho cả 25 video: SRT đồng bộ lời, thumbnail JPG, JSON tiêu đề/mô tả/từ khóa/hashtag/metadata, kèm Excel tổng hợp. Không đăng.
+
+- Công cụ [klib/seopack.py](klib/seopack.py) dựng `out/v5/goi/NN_MÃ/{NN_MÃ.srt,.jpg,.json}`; biên tập tiêu đề, câu mở, chữ bìa và câu hỏi ghim nằm trong [klib/scripts/seo.json](klib/scripts/seo.json), viết theo kỳ phổ, hồ sơ và bối cảnh đã kiểm. Kiểm thử [test_seopack.py](klib/test_seopack.py); toàn bộ 84 đạt, 1 bỏ qua.
+- **SRT**: mỗi câu lấy đúng vị trí mẫu tiếng trong bản dựng; câu dài chia ≤ 2 dòng × 42 ký tự, ranh giới chốt vào chỗ ngắt hơi của giọng đọc, không tách tên riêng; UTF-8, 0 chồng lấn, 9.765 câu. Đo bằng faster-whisper small trên 3 video: lệch trung vị 25–95 ms, 90% câu lệch ≤ 0,2 giây ([số liệu](klib/evidence/CP20/srt_sync_check.json)); sau đó dời sớm 0,08 giây.
+- **Bìa** 1280×720: lô 1 ghi "AI ĐẤU AI", Tam Hùng ghi "KỲ PHỔ THẬT năm" với huy hiệu tên kỳ thủ, không dùng ảnh người thật; bàn cờ là thế thật trong ván. OCR đọc lại từng bìa để kiểm tên MC.
+- **JSON** theo trường YouTube Data API (title, description, tags, categoryId, ngôn ngữ vi, privacyStatus private) và phần SEO: từ khóa chính không trùng giữa 25 video, từ khóa phụ, ý định tìm kiếm, hashtag, chapters từ mốc thật, playlist, bình luận ghim, sự kiện, nguồn, hàng chờ sau khi đăng. Từ khóa chọn từ [gợi ý YouTube Autocomplete](klib/evidence/CP20/youtube_autocomplete_2026-12-17.json), không có số lượt tìm kiếm; không dùng tên kênh khác làm tag. Tiêu đề 50–70 ký tự, tags ≤ 500 ký tự theo cách YouTube đếm.
+- Cổng tên MC chạy trên cả gói (chữ JSON, từng dòng SRT, OCR bìa): 25/25 PASS. Mỗi gói gắn sha256 của file master đã qua cổng ở CP19.
+- [Excel tổng hợp](klib/evidence/CP20/TongHop_SEO_25_video.xlsx): 9 sheet, tổng 25 video, 8:53:18. JSON của 25 gói trong [klib/evidence/CP20/seo](klib/evidence/CP20/seo); SRT và JPG nằm trong out/v5/goi (tạo lại được bằng lệnh `python -m klib.seopack out/v5/goi`).
+- CHỜ DUYỆT: danh mục (đề xuất Gaming 20), không dành cho trẻ em, không bật nhãn nội dung tổng hợp, thứ tự phát hành; PV01M còn chặn vì phải dựng lại từ gói duyệt, C02 chờ xác nhận tên khai cuộc. Không gọi API Claude, không tiêu credit dịch vụ ngoài.
+
 # KLIB-CP19 • 17/12/2026 • QA Gate tên MC (vĩnh viễn) • Tam Hùng 20/20 tập • REVIEW, chưa phát hành
 
 Tiếp nối CP18. Chủ kênh cấm tuyệt đối hiển thị hoặc đọc tên MC trong mọi video dài và Shorts (phụ đề, mở đầu, kết thúc, nhánh phân tích). Preset giọng giữ nguyên, chỉ dùng nội bộ. Luật ghi trong [AGENTS.md](AGENTS.md), áp dụng cả Autopilot.

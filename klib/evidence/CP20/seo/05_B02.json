@@ -1,0 +1,209 @@
+{
+  "stt": 5,
+  "code": "B02",
+  "series": "Kỳ Đài Phong Vân",
+  "youtube": {
+    "snippet": {
+      "title": "Cờ thế: đang bị chiếu, đỡ hay chiếu lại? | Cờ tướng AI vs AI",
+      "description": "Cờ tướng AI đấu AI: Xích Long (Đỏ) gặp Huyền Cơ (Đen), Đỏ thắng sau 107 lượt.\nĐỏ đang bị chiếu: có nước nào vừa đỡ vừa chiếu ngược lại Tướng Đen? Thử tìm trước, rồi xem máy chấm từng phương án.\n\nVán cờ tướng AI đấu AI tại Kỳ Đài Phong Vân. Xích Long cầm quân Đỏ, Huyền Cơ cầm quân Đen; cả hai là tên vai của máy cờ, không phải người thật. Kết quả: Đỏ thắng sau 107 lượt (54 hiệp).\n\nMục lục:\n0:00 Câu đố cờ thế\n1:52 Đáp án lộ diện\n3:00 Đổi xe chớp nhoáng\n5:11 Pháo mượn ngòi săn tốt\n5:43 Giằng co hàng tốt\n7:35 Pháo mở màn chiếu\n8:46 Gõ cửa góc bể\n10:02 Ép tướng về giữa\n10:47 Mã Đen phản chiếu\n11:23 Đổi pháo giữa trận\n12:38 Phá sĩ Đen\n13:22 Mã săn tốt biên\n14:27 Phá sĩ cuối cùng\n15:05 Máy thấy chiếu bí\n15:42 Song mã thúc thành\n16:44 Thu mã Đen\n17:18 Dọn sạch bàn cờ\n17:44 Hết nước đi\n\nNguồn và cách làm:\n- Mọi nước sau thế xuất phát do máy tự chọn, kênh không sửa nước đi; biên bản ván được niêm phong để kiểm lại.\n- Nhánh viền xanh là biến minh họa tính riêng bằng Fairy-Stockfish NNUE.\n- Lời bình do kênh tự viết, giọng đọc tổng hợp (TTS).\n\nKhi bị chiếu, bạn chọn đỡ, chiếu lại hay ăn quân?\nĐăng ký kênh Kỳ Đài Phong Vân để xem thêm ván AI đấu AI, khai cuộc và cờ thế.\n\n#CờTướng #CờThế #AIĐấuAI",
+      "tags": [
+        "các thế cờ hay trong cờ tướng",
+        "cờ thế cờ tướng",
+        "cách chiếu bí cờ tướng",
+        "tàn cuộc cờ tướng",
+        "cờ tướng ai vs ai",
+        "cờ tướng máy tính",
+        "phân tích ván cờ tướng",
+        "bình luận cờ tướng",
+        "kỳ đài phong vân",
+        "fairy-stockfish",
+        "xiangqi ai",
+        "co tuong"
+      ],
+      "categoryId": "20",
+      "defaultLanguage": "vi",
+      "defaultAudioLanguage": "vi"
+    },
+    "status": {
+      "privacyStatus": "private",
+      "madeForKids": false,
+      "selfDeclaredMadeForKids": false,
+      "license": "youtube",
+      "embeddable": true,
+      "containsSyntheticMedia": false
+    }
+  },
+  "seo": {
+    "primary_keyword": "các thế cờ hay trong cờ tướng",
+    "secondary_keywords": [
+      "cờ thế cờ tướng",
+      "cách chiếu bí cờ tướng",
+      "tàn cuộc cờ tướng",
+      "cờ tướng ai vs ai",
+      "cờ tướng máy tính",
+      "phân tích ván cờ tướng",
+      "bình luận cờ tướng"
+    ],
+    "search_intent": "Học cờ: khai cuộc, cờ thế và cách máy chấm từng phương án.",
+    "hashtags": [
+      "#CờTướng",
+      "#CờThế",
+      "#AIĐấuAI"
+    ],
+    "chapters": [
+      {
+        "seconds": 0,
+        "time": "0:00",
+        "title": "Câu đố cờ thế"
+      },
+      {
+        "seconds": 112,
+        "time": "1:52",
+        "title": "Đáp án lộ diện"
+      },
+      {
+        "seconds": 180,
+        "time": "3:00",
+        "title": "Đổi xe chớp nhoáng"
+      },
+      {
+        "seconds": 311,
+        "time": "5:11",
+        "title": "Pháo mượn ngòi săn tốt"
+      },
+      {
+        "seconds": 343,
+        "time": "5:43",
+        "title": "Giằng co hàng tốt"
+      },
+      {
+        "seconds": 455,
+        "time": "7:35",
+        "title": "Pháo mở màn chiếu"
+      },
+      {
+        "seconds": 526,
+        "time": "8:46",
+        "title": "Gõ cửa góc bể"
+      },
+      {
+        "seconds": 602,
+        "time": "10:02",
+        "title": "Ép tướng về giữa"
+      },
+      {
+        "seconds": 647,
+        "time": "10:47",
+        "title": "Mã Đen phản chiếu"
+      },
+      {
+        "seconds": 683,
+        "time": "11:23",
+        "title": "Đổi pháo giữa trận"
+      },
+      {
+        "seconds": 758,
+        "time": "12:38",
+        "title": "Phá sĩ Đen"
+      },
+      {
+        "seconds": 802,
+        "time": "13:22",
+        "title": "Mã săn tốt biên"
+      },
+      {
+        "seconds": 867,
+        "time": "14:27",
+        "title": "Phá sĩ cuối cùng"
+      },
+      {
+        "seconds": 905,
+        "time": "15:05",
+        "title": "Máy thấy chiếu bí"
+      },
+      {
+        "seconds": 942,
+        "time": "15:42",
+        "title": "Song mã thúc thành"
+      },
+      {
+        "seconds": 1004,
+        "time": "16:44",
+        "title": "Thu mã Đen"
+      },
+      {
+        "seconds": 1038,
+        "time": "17:18",
+        "title": "Dọn sạch bàn cờ"
+      },
+      {
+        "seconds": 1064,
+        "time": "17:44",
+        "title": "Hết nước đi"
+      }
+    ],
+    "playlist": "Kỳ Đài Phong Vân · Cờ tướng AI đấu AI",
+    "thumbnail_text": "ĐỠ HAY CHIẾU LẠI?",
+    "pinned_comment": "Khi bị chiếu, bạn chọn đỡ, chiếu lại hay ăn quân?",
+    "cta": "Đăng ký kênh Kỳ Đài Phong Vân để xem thêm ván AI đấu AI, khai cuộc và cờ thế.",
+    "keyword_research": {
+      "source": "YouTube Autocomplete (vi, VN)",
+      "date": "2026-12-17",
+      "note": "Gợi ý tìm kiếm thật, không có lượng tìm kiếm."
+    }
+  },
+  "facts": {
+    "red": "Xích Long",
+    "black": "Huyền Cơ",
+    "players_are": "tên vai của máy cờ (AI đấu AI)",
+    "result": "1-0",
+    "plies": 107
+  },
+  "file": {
+    "video": "B02_master.mp4",
+    "sha256": "3b5a988cd045676f7e5013a86eb935070797bec1aee86c3d5b99623684b0f15d",
+    "seconds": 1110.5,
+    "duration": "18:30",
+    "resolution": "1920x1080",
+    "subtitles": "05_B02.srt",
+    "subtitles_sha256": "4560c43955589292404bfc98a81dca70b05b9c6b0099a6c9f6328f461ab01ef5",
+    "thumbnail": "05_B02.jpg",
+    "thumbnail_sha256": "9f07940e445784fdecc93dc96c8c1eb5bbe762119391ea1fe0c434b1b394fe84",
+    "cover_ply": 85
+  },
+  "qa": {
+    "name_gate": "PASS",
+    "plies_checked": 107,
+    "min_audio_correlation": 0.9978,
+    "srt": {
+      "cues": 328,
+      "max_line": 42,
+      "max_lines": 2,
+      "min_seconds": 0.96,
+      "max_cps": 25.1,
+      "overlaps": 0,
+      "last_end": 1110.46,
+      "within_video": true
+    },
+    "package_name_gate": "PASS",
+    "title_chars": 60,
+    "description_chars": 1199,
+    "tags_chars": 239,
+    "thumbnail_ocr": "- #4. F—.< xả\" NGA ^ Xích Long @ Huyền Cơ ®@ ĐỠ HAY CHIẾU LẠI? KỲ ĐÀI PHONG VÂN - AIĐẤU AI"
+  },
+  "notes": {
+    "category": "Đề xuất 20 (Gaming); có thể chọn 27 (Education). CHỜ DUYỆT.",
+    "made_for_kids": "Đề xuất: không dành cho trẻ em. CHỜ DUYỆT.",
+    "synthetic_media": "Giọng đọc tổng hợp nhưng không mô phỏng người thật; đề xuất không bật nhãn nội dung chỉnh sửa/tổng hợp. CHỜ DUYỆT.",
+    "privacy": "Tải lên ở chế độ riêng tư; không tự đăng."
+  },
+  "blockers": [],
+  "post_publish": [
+    "Ghim bình luận: Khi bị chiếu, bạn chọn đỡ, chiếu lại hay ăn quân?",
+    "Thêm vào playlist: Kỳ Đài Phong Vân · Cờ tướng AI đấu AI",
+    "End screen và cards trỏ tới tập kế tiếp đã công khai",
+    "Kiểm tra hiển thị, phụ đề và số liệu sau 24–72 giờ"
+  ],
+  "release": "REVIEW, chưa đăng",
+  "release_order": null
+}
