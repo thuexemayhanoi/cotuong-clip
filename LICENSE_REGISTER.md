@@ -98,6 +98,30 @@ local:data/pilot.pgn
 
 Hồi quy. Bản cũ có dùng Pikafish. Không nhập sản xuất.
 
+## wukong • wukong-xiangqi xqdb (dữ liệu wxf.ca) • REVIEW
+
+https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
+
+Mã MIT; kho ván lấy từ wxf.ca, MIT không bảo đảm quyền dữ liệu ván. Chỉ đối chiếu chuỗi nước Tam Hùng; không phân phối kho.
+
+## xqipu-th • xqipu.com • kỳ phổ Tam Hùng • REVIEW
+
+https://www.xqipu.com/qipu/1da318a5-f42d-432f-959a-44c2977c6e87
+
+Trang ván chặn truy cập tự động (/robotverify); chỉ đọc đoạn trích qua chỉ mục tìm kiếm. Không chép chú thích.
+
+## bili-th • bilibili opus 715731818739925063 • REVIEW
+
+https://www.bilibili.com/opus/715731818739925063
+
+Bài người dùng (2022): 21 hiệp đầu bằng chữ, số hiệp và kết quả TH01. Chỉ đối chiếu, không trích lời bình.
+
+## ctx-th • Bảng thành tích giải cá nhân 1956–1989 • REVIEW
+
+http://www.dpxq.com/hldcg/news_1426.html
+
+Bối cảnh năm, giải, xếp hạng; khớp gdchess.com, zh.wikipedia, sport.gov.cn. Chỉ dùng dữ kiện, không chép văn bản.
+
 ## Sách và tuyển tập
 
 Có 84 thư mục được phát hiện, 8287 tệp XQF theo chỉ mục. Không phải số ván độc lập. Chưa nhập tệp nào. Mọi tác giả là gợi ý thư mục, SHA phiên bản số không xác nhận ấn bản giấy. DRAFT. Chưa có đặc tả 12 nhóm gốc.

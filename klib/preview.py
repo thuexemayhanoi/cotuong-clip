@@ -70,6 +70,10 @@ def source(plan):
     """Ván để kiểm plan: gói duyệt nếu có, biên bản trong Git nếu là bản xem trước."""
     if plan.get("preview"):
         return game(plan["source"])
+    if plan.get("history"):
+        from .history import audit as history_audit
+
+        return history_audit(plan["history"]["id"])
     from .audit import audit
 
     return audit(OUT / plan["source"])

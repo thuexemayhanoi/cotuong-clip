@@ -37,6 +37,16 @@ DEEP_NODES = 3_000_000
 LIMITS = dict(chapters=18, windows=6, width=5, branches=12, arts=8)
 WPS = 4.37  # tốc độ đọc Hải Đăng đo trên PV01M
 SECONDS = (930, 1170)  # ước lượng phải nằm trong khoảng này trước khi tổng hợp giọng
+HISTORY_SECONDS = (900, 1800)  # Tam Hùng Kỳ Đài: tập 15–30 phút, hồ sơ tập chọn khoảng hẹp hơn
+# Ngưỡng điểm mất (phía bên đi) để máy gắn nhãn nước đi trong ván lịch sử.
+LOSS = ((300, "sai lầm nặng"), (150, "sai lầm"), (70, "nước kém chính xác"))
+ONLY = 150  # nước trùng máy chọn và hơn hẳn nước thứ hai
+# Ván người thật: không gán suy nghĩ, cảm xúc, lời nói hay tiểu sử chưa kiểm cho kỳ thủ.
+INNER = re.compile(
+    r"\b(?:thầm nghĩ|nghĩ rằng|nghĩ bụng|trong lòng|trong đầu|lo sợ|hoảng|run tay|run rẩy|tức giận|"
+    r"nói rằng|tuyên bố|mỉm cười|cười thầm|đắc ý|toan tính|bực|sợ hãi|chủ quan|kiêu)\b|[\"“”]",
+    re.I,
+)
 DIGITS = "không một hai ba bốn năm sáu bảy tám chín".split()
 
 
@@ -115,6 +125,13 @@ def evaluation(record, side):
     return best["kind"], value
 
 
+def rank(kind, value):
+    """Quy điểm về một trục để so: chiếu bí luôn hơn mọi điểm số, bí càng nhanh càng mạnh."""
+    if kind == "mate":
+        return (100000 - abs(value)) * (1 if value > 0 else -1)
+    return value
+
+
 def say_eval(kind, value):
     if kind == "mate":
         return f"máy thấy chiếu bí, có lợi cho {'Đỏ' if value > 0 else 'Đen'}"
@@ -128,6 +145,11 @@ def spec(code):
 
 
 def game(data):
+    if data.get("history"):
+        from .history import audit as history_audit
+
+        require(not data.get("prefix") and data["source"] == "history/" + data["history"], "Ván lịch sử đi từ thế gốc")
+        return history_audit(data["history"])
     g = audit(OUT / data["source"])
     require(g["engines"] and g.get("nodes"), "Cần ván giới hạn nút có nhật ký máy")
     fen = START
@@ -156,9 +178,128 @@ def found_arts(g):
     return out
 
 
+def history_mode(g):
+    return g.get("mode") == "history"
+
+
+def seconds_range(data):
+    low, high = data.get("seconds") or (HISTORY_SECONDS if data.get("history") else SECONDS)
+    bound = HISTORY_SECONDS if data.get("history") else (min(SECONDS[0], low), max(SECONDS[1], high))
+    require(bound[0] <= low < high <= bound[1], ("Khoảng thời lượng", low, high))
+    return low, high
+
+
+def after_search(g, k):
+    """Lần chấm thế sau lượt k (thế trước lượt k+1, hoặc thế cuối)."""
+    rows = g["rows"]
+    return (rows[k]["search"], rows[k]["side"]) if k < len(rows) else (g["final"], rows[-1]["after"].split()[1])
+
+
+def judge(g):
+    """Nhận xét của máy cho từng nước trong ván lịch sử. Điểm quy về bên đi (dương là tốt cho bên đi)."""
+    out = {}
+    for r in g["rows"]:
+        k, s = r["ply"], r["search"]
+        sign = 1 if r["side"] == "w" else -1
+        best_kind, best = evaluation(s, r["side"])
+        kind, value = evaluation(*after_search(g, k))
+        item = dict(best=s["bestmove"], played_best=r["move"] == s["bestmove"], after=(kind, value), best_eval=(best_kind, best))
+        if item["played_best"]:
+            pv = s["pv"]
+            if len(pv) > 1 and pv[0]["kind"] == pv[1]["kind"] == "cp" and len(legal(r["before"])) > 1:
+                item["gap"] = pv[0]["value"] - pv[1]["value"]
+        elif kind == best_kind == "cp":
+            item["loss"] = max(0, (best - value) * sign)
+        elif best_kind == "mate" and best * sign > 0 and not (kind == "mate" and value * sign > 0):
+            item["missed_mate"] = True
+        elif kind == "mate" and value * sign < 0 and not (best_kind == "mate" and best * sign < 0):
+            item["allows_mate"] = True
+        label = None
+        if "loss" in item:
+            label = next((name for edge, name in LOSS if item["loss"] >= edge), None)
+        elif item.get("missed_mate"):
+            label = "bỏ lỡ đường chiếu bí máy thấy"
+        elif item.get("allows_mate"):
+            label = "sai lầm nặng, để bên kia có đường chiếu bí"
+        elif item.get("gap", 0) >= ONLY:
+            label = "nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai"
+        item["label"] = label
+        out[k] = item
+    return out
+
+
+def history_facts(data, g):
+    h = g["history"]
+    rows = g["rows"]
+    n = len(rows)
+    red, black = h["red"], h["black"]
+    result = {"1-0": "Đỏ thắng", "0-1": "Đen thắng", "1/2-1/2": "hòa"}[g["result"]]
+    end = rows[-1]["after"]
+    agree = sorted({s["site"] for s in h["sources"] if s.get("agree")})
+    sup = h["support"]
+    where = ", ".join(x for x in (h.get("place"), f"vòng {h['round']}" if h.get("round") else "") if x)
+    out = {
+        0: (
+            f"Ván đấu có thật, kỳ phổ lịch sử, không phải AI đấu AI. Đỏ: {red['name']} ({red['team']}); "
+            f"Đen: {black['name']} ({black['team']}). Giải: {h['event']}"
+            + (f" ({where})" if where else "")
+            + f". Kết quả theo kỳ phổ: {result}. Kỳ phổ có {n} lượt, dừng ở hiệp {(n + 1) // 2}"
+            + ("; bên phải đi không còn nước hợp lệ." if not legal(end) else "; cách kết thúc chưa đủ 2 nguồn xác nhận.")
+            + f" Kỳ phổ đối chiếu {len(agree)} nguồn độc lập ({', '.join(agree)}): mỗi nước có ít nhất {sup['min_per_ply']} nguồn trùng khớp, "
+            + f"điểm dừng có {len(sup['ends'])} nguồn, kết quả có {len(sup['results'])} nguồn."
+            + f" Máy Fairy-Stockfish NNUE chấm sau ván, {g['nodes']} nút mỗi thế; máy chỉ chấm, không chọn nước."
+        )
+    }
+    for c in h.get("context") or []:
+        out[0] += " Bối cảnh đã kiểm: " + c["text"]
+    caps = [r["ply"] for r in rows if r["capture"]]
+    if caps:
+        out[0] += f" Có {len(caps)} lần ăn quân, lần cuối ở lượt {caps[-1]}."
+    arts = found_arts(g)
+    verdict = judge(g)
+    previous = None
+    for r in rows:
+        k = r["ply"]
+        who = (red if r["side"] == "w" else black)["name"]
+        parts = [f"hiệp {(k + 1) // 2}", f"{SIDE[r['side']]} ({who})", notation(r["before"], r["move"])]
+        if r["capture"]:
+            parts.append(f"ăn {NAMES[r['capture'].upper()].lower()} {SIDE['b' if r['side'] == 'w' else 'w']}")
+            via = screen(r["before"], r["move"])
+            if via:
+                parts.append(f"pháo bắn qua ngòi {NAMES[board(r['before'])[via].upper()].lower()}")
+        if r["check"]:
+            replies = len(legal(r["after"]))
+            parts.append("chiếu" + (f", bên kia chỉ còn {replies} nước đáp" if replies <= 3 else ""))
+        v = verdict[k]
+        kind, value = v["after"]
+        parts.append("sau nước này " + say_eval(kind, value))
+        if previous and kind == previous[0] == "cp" and abs(value - previous[1]) >= 80:
+            parts.append("điểm máy đổi chiều mạnh so với lượt trước")
+        previous = (kind, value)
+        if v["played_best"]:
+            parts.append("trùng nước máy chọn")
+        else:
+            parts.append(f"máy thích {notation(r['before'], v['best'])} hơn ({say_eval(*v['best_eval'])})")
+        if v["label"]:
+            parts.append("máy đánh giá: " + v["label"])
+        if r["capture"]:
+            parts.append(material(r["after"]))
+        if k in arts:
+            parts.append(f"chiêu có thể gọi tên: {arts[k][0]} ({arts[k][1]})")
+        if k == n:
+            parts.append(f"hết kỳ phổ: {result}")
+        out[k] = "; ".join(parts)
+    if deep_folder(data).exists():
+        for k, text in survey_facts(data, g).items():
+            out[k] += "; khảo sát: " + text
+    return out
+
+
 def facts(data, g=None):
     """Bảng sự kiện theo lượt {lượt: câu}. Lượt 0 là thông tin chung của ván."""
     g = g or game(data)
+    if history_mode(g):
+        return history_facts(data, g)
     rows = g["rows"]
     n = len(rows)
     out = {}
@@ -220,6 +361,11 @@ def deep_folder(data):
 
 def candidates(g, limit=36):
     rows = g["rows"]
+    if history_mode(g):
+        marks = [k for k, v in judge(g).items() if v["label"] and len(legal(rows[k - 1]["before"])) > 1]
+        if len(marks) > limit:
+            marks = sorted(marks, key=lambda k: -judge(g)[k].get("loss", judge(g)[k].get("gap", 0)))[:limit]
+        return sorted(marks)
     marks, previous = [], None
     for r in rows:
         kind, value = evaluation(r["search"], r["side"])
@@ -340,7 +486,7 @@ def branch_facts(data, g):
             f"có thể đi {notation(r['before'], line[0])}, {SIDE['b' if r['side'] == 'w' else 'w']} đáp "
             f"{notation(after, line[1])} ({say_eval(*scores[line[0]])}); "
             + f"[nước: {line[0]} {line[1]}]; "
-            + ("biến tốt hơn cho bên đi" if (scores[line[0]][1] - scores[r["move"]][1]) * (1 if r["side"] == "w" else -1) > 0 else "nước đã đi tốt hơn hoặc ngang")
+            + ("biến tốt hơn cho bên đi" if (rank(*scores[line[0]]) - rank(*scores[r["move"]])) * (1 if r["side"] == "w" else -1) > 0 else "nước đã đi tốt hơn hoặc ngang")
         )
     return out
 
@@ -420,7 +566,14 @@ def check(code):
     lines = load_script(code)
     plies = [k for k, _, _ in lines]
     require(plies == sorted(plies) and plies[0] == 0 and plies[-1] == n, "Lượt phải tăng dần từ 0 tới hết ván")
-    require(any("máy" in t or "AI" in t for k, _, t in lines if k == 0), "Mở đầu thiếu AI đấu AI")
+    if history_mode(g):
+        opening = " ".join(t for k, _, t in lines if k == 0)
+        require("có thật" in opening and "AI đấu AI" not in opening, "Mở đầu phải nói rõ ván có thật")
+        for k, _, t in lines:
+            hit = INNER.search(t)
+            require(not hit, ("Gán suy nghĩ hoặc lời cho người thật", k, hit and hit.group()))
+    else:
+        require(any("máy" in t or "AI" in t for k, _, t in lines if k == 0), "Mở đầu thiếu AI đấu AI")
     windows = [tuple(w) for w in data["windows"]]
     require(len(windows) <= LIMITS["windows"], "Quá nhiều cửa sổ cao trào")
     for a, b in windows:
@@ -456,6 +609,7 @@ def check(code):
         require(len(b["text"]) == 2, ("Nhánh cần hai câu", k))
         for t in texts:
             require(4 <= words(spoken(t)) <= 30 and "|" not in t, ("Câu nhánh", k))
+            require(not (history_mode(g) and INNER.search(t)), ("Gán suy nghĩ cho người thật", k))
             extra = numbers(t) - numbers(known[k]) - numbers(base[k])
             require(not extra, ("Số liệu mới trong nhánh", k, dict(extra)))
             claims(t, k, base, rows, 0, known[k])
@@ -467,7 +621,8 @@ def check(code):
     for x, (low, high) in SHARE.items():
         require(low <= share[x] <= high, ("Tỷ lệ", x, round(share[x], 3)))
     seconds = estimate(n, lines, [[spoken(t) for t in b["text"] + [b["back"]]] for b in branches.values()])
-    require(SECONDS[0] <= seconds <= SECONDS[1], ("Ước thời lượng", round(seconds)))
+    low, high = seconds_range(data)
+    require(low <= seconds <= high, ("Ước thời lượng", round(seconds), low, high))
     return dict(
         lines=len(lines),
         words=total,
@@ -527,7 +682,7 @@ def build(code):
             c = segment(r, title, t, n and not j, "")
             tag(c, n, tone or "A", windows, art, bounds=edges)
             scenes.append(c)
-    return dict(
+    plan = dict(
         source=data["source"],
         players=g["players"],
         title=data["title"],
@@ -538,6 +693,9 @@ def build(code):
         style="M",
         episode=code,
     )
+    if history_mode(g):
+        plan.update(brand=data.get("brand", "Tam Hùng Kỳ Đài"), history=g["history"], seconds=list(seconds_range(data)))
+    return plan
 
 
 def validate(plan, g=None):

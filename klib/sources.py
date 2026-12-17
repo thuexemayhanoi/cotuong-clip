@@ -26,6 +26,10 @@ SRC=[
  ('xqipu','李智屏 先胜 吕钦','https://www.xqipu.com/qipu/e8214d1a-24dc-4424-9ada-9aac07531d40','REVIEW','Trang yêu cầu xác minh người dùng. Giữ nguyên nguồn cũ data/game.pgn.'),
  ('pg','李智屏 先胜 吕钦','https://papergenerals.com/zh/games/xiangqi/li-zhiping-vs-lu-qin','REVIEW','Khớp người, giải, năm và Đỏ thắng. Thứ tự hiệp 12–13 khác. Không nhập thương mại.'),
  ('pilot','AI đấu AI • ván 02','local:data/pilot.pgn','REVIEW','Hồi quy. Bản cũ có dùng Pikafish. Không nhập sản xuất.'),
+ ('wukong','wukong-xiangqi xqdb (dữ liệu wxf.ca)',BASE+'maksimKorzh/wukong-xiangqi/tree/main/xqdb','REVIEW','Mã MIT; kho ván lấy từ wxf.ca, MIT không bảo đảm quyền dữ liệu ván. Chỉ đối chiếu chuỗi nước Tam Hùng; không phân phối kho.'),
+ ('xqipu-th','xqipu.com • kỳ phổ Tam Hùng','https://www.xqipu.com/qipu/1da318a5-f42d-432f-959a-44c2977c6e87','REVIEW','Trang ván chặn truy cập tự động (/robotverify); chỉ đọc đoạn trích qua chỉ mục tìm kiếm. Không chép chú thích.'),
+ ('bili-th','bilibili opus 715731818739925063','https://www.bilibili.com/opus/715731818739925063','REVIEW','Bài người dùng (2022): 21 hiệp đầu bằng chữ, số hiệp và kết quả TH01. Chỉ đối chiếu, không trích lời bình.'),
+ ('ctx-th','Bảng thành tích giải cá nhân 1956–1989','http://www.dpxq.com/hldcg/news_1426.html','REVIEW','Bối cảnh năm, giải, xếp hạng; khớp gdchess.com, zh.wikipedia, sport.gov.cn. Chỉ dùng dữ kiện, không chép văn bản.'),
 ]
 def catalog():
     d=json.loads(Path(__file__).with_name('catalog.json').read_text())

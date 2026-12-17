@@ -162,7 +162,7 @@ def sound(plan, path):
         track.append(np.int16(np.tanh(mix) * 31700))
     wavfile.write(path, RATE, np.concatenate(track))
     plan["frames"] = frame
-    limits = {"long": (900, 1200), "short": (40, 60)}
+    limits = {"long": (900, 1800 if plan.get("history") else 1200), "short": (40, 60)}
     if plan.get("format") in limits:
         a, b = limits[plan["format"]]
         require(a <= frame / FPS <= b, ("Thời lượng", frame / FPS))
@@ -397,7 +397,8 @@ def table(c):
 def upright(plan, c):
     im = Image.new("RGB", (1080, 1920), DARK)
     d = ImageDraw.Draw(im)
-    label(d, 540, 55, "KỲ ĐÀI PHONG VÂN    /    AI ĐẤU AI", 37, gold)
+    h = plan.get("history")
+    label(d, 540, 55, f"{plan['brand'].upper()}    /    KỲ PHỔ THẬT {h['year']}" if h else "KỲ ĐÀI PHONG VÂN    /    AI ĐẤU AI", 37, gold)
     label(
         d,
         540,
@@ -447,7 +448,24 @@ def bust(j, tick, act):
     return actor(j, tick, act).crop((0, 0, 510, 408)).resize((256, 204), Image.Resampling.BILINEAR)
 
 
+@lru_cache(8)
+def plaque(side, name, team, act):
+    """Ván người thật: huy hiệu tên viết tắt và đơn vị, không vẽ chân dung hay nhân vật."""
+    im = dais(side).copy()
+    d = ImageDraw.Draw(im)
+    r = 150 + 6 * bool(act)
+    d.ellipse((255 - r, 274 - r, 255 + r, 274 + r), fill="#0b1620", outline=COL[side], width=6)
+    d.ellipse((273 - r, 292 - r, 237 + r, 256 + r), outline=COL[side], width=2)
+    label(d, 255, 274, "".join(w[0] for w in name.split()).upper(), 92, COL[side], 1)
+    label(d, 255, 494, team.upper(), 30, cream, 1)
+    return im
+
+
 def character(plan, side, tick, act, small=False):
+    if plan.get("history"):
+        p = plan["history"][("red", "black")[side]]
+        pic = plaque(side, p["name"], p["team"], bool(act))
+        return pic.crop((0, 0, 510, 408)).resize((256, 204), Image.Resampling.BILINEAR) if small else pic
     ident = {"Xích Long": 0, "Huyền Cơ": 1}.get(plan["players"][side], side)
     pic = (bust if small else actor)(ident, tick, act)
     if ident != side:

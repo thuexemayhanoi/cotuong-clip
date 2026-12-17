@@ -345,6 +345,6 @@ def mix(plan, path):
         plan["mix"] = shares(plan)
         for k, (a, b) in SHARE.items():
             require(a <= plan["mix"][k] <= b, ("Tỷ lệ phối", k, plan["mix"][k]))
-    low, high = {"sample": (60, 90), "long": (900, 1200), "short": (40, 60)}[plan["format"]]
+    low, high = {"sample": (60, 90), "long": (900, 1800 if plan.get("history") else 1200), "short": (40, 60)}[plan["format"]]
     require(low * FPS <= frame <= high * FPS, ("Thời lượng", frame / FPS))
     wavfile.write(path, RATE, np.concatenate(chunks))

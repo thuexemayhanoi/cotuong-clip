@@ -92,7 +92,8 @@ def verify(src):
     g = source(plan)
     if plan.get("format") == "long":
         require(
-            900 * 30 <= plan["frames"] <= 1200 * 30 and plan["scenes"][-1]["ply"] == len(g["rows"]),
+            900 * 30 <= plan["frames"] <= (1800 if plan.get("history") else 1200) * 30
+            and plan["scenes"][-1]["ply"] == len(g["rows"]),
             "Thời lượng / lượt cuối",
         )
     if plan.get("format") == "short":

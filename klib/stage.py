@@ -17,8 +17,10 @@ def header(plan, draw, c=None):
     draw.rounded_rectangle((22, 20, 94, 73), 8, fill=dark, outline=light, width=2)
     label(draw, 58, 45, tone, 33, light, 1)
     label(draw, 307, 45, title, 32, cream, 1)
-    label(draw, 1652, 28, "KỲ ĐÀI PHONG VÂN", 30, gold, 1)
-    label(draw, 1652, 68, "AI  ĐẤU  AI    •    " + voice.upper(), 23, light)
+    h = plan.get("history")
+    label(draw, 1652, 28, plan["brand"].upper() if h else "KỲ ĐÀI PHONG VÂN", 30, gold, 1)
+    kind = f"KỲ PHỔ THẬT {h['year']}" if h else "AI  ĐẤU  AI"
+    label(draw, 1652, 68, kind + "    •    " + voice.upper(), 23, light)
 
 
 def flourish(im, plan, c, h):
