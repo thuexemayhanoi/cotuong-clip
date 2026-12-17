@@ -45,3 +45,7 @@ Selector kiểm seal, nhật ký UCI, diễn biến và kết quả trước khi
 ## KLIB-CP08 • Định nghĩa 16 hồ sơ chưa kiểm chứng
 
 16 cấu hình riêng, ứng viên khai cuộc hợp lệ, tên preset, biểu tượng, màu và trọng số dự kiến. Chỉ hai nhân vật đầu có hình thực tế. Phong cách chưa kiểm chứng, không thay bestmove. Bảng chỉ số tích lũy theo hồ sơ được tách khỏi NNUE.
+
+## KLIB-CP10b • Ghi nhận ván 288 lượt kết thúc bằng chiếu bí
+
+Đã hoàn thành thêm ván Fairy NNUE không ép khai cuộc, 4 luồng và 512 MiB mỗi bên, ngân sách 5 triệu nodes mỗi nửa nước. 288/288 lượt khớp bestmove. Đen thắng khi chiếu bí bằng pháo ở lượt 288, 38 lần chiếu và 28 lần ăn. Tổng 1.421.161.380 nodes, trung vị depth 23. Cùng cặp 10+5 đã xác minh được 820/820 nửa nước trong ba ván có kết quả, không suy ra cấp bậc cao thủ.
