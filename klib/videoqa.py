@@ -7,7 +7,7 @@ import numpy as np
 from scipy.signal import correlate, correlation_lags
 from scipy.io import wavfile
 from .audit import require, audit
-from .studio import BLOCK, RATE, HIT, table, subtitles, caption
+from .studio import image_size, BLOCK, RATE, HIT, table, subtitles, caption
 from . import save, digest, CACHE, OUT
 from engine import step, board, V, ff, up
 
@@ -73,6 +73,13 @@ def sequence(plan, g):
 def verify(src):
     plan = json.loads(src.with_suffix(".timeline.json").read_text())
     g = audit(OUT / plan["source"])
+    if plan.get("format") == "long":
+        require(
+            900 * 30 <= plan["frames"] <= 1200 * 30 and plan["scenes"][-1]["ply"] == len(g["rows"]),
+            "Thời lượng / lượt cuối",
+        )
+    if plan.get("format") == "short":
+        require(40 * 30 <= plan["frames"] <= 60 * 30, "Shorts")
     report = sequence(plan, g)
     scenes = plan["scenes"]
     require(src.with_suffix(".srt").read_text() == subtitles(scenes), "Sai SRT")
@@ -84,8 +91,7 @@ def verify(src):
     v, a = streams
     require(
         v["codec_name"] == "h264"
-        and v["width"] == 1920
-        and v["height"] == 1080
+        and (v["width"], v["height"]) == image_size(plan)
         and v["avg_frame_rate"] == "30/1"
         and v["pix_fmt"] == "yuv420p",
         "Định dạng hình",
@@ -96,25 +102,36 @@ def verify(src):
     require(a["codec_name"] == "aac" and int(a["sample_rate"]) == RATE, "Định dạng tiếng")
     diff = 1000 * max(abs(float(v[k]) - float(a[k])) for k in ["start_time", "duration"])
     require(diff < 80, "Lệch hình tiếng")
-    probes = {c["to_frame"] - 2: c for c in scenes}
+    probes = {c["to_frame"] - 2: (c, 50) for c in scenes}
+    for c in scenes:
+        if c["move"]:
+            for h in (8, HIT):
+                probes[c["from_frame"] + h] = (c, h)
+    vertical = plan.get("format") == "short"
     mae = []
     count = 0
     with av.open(str(src)) as reader:
-        reader.streams.video[0].thread_count = 2
+        reader.streams.video[0].codec_context.thread_count = 2
         for img in reader.decode(video=0):
             require(abs(float(img.pts * img.time_base) - count / 30) < 0.0001, "PTS")
             if count in probes:
-                c = probes[count]
-                expected = np.array(table(c)(50), dtype=float)
-                decoded = img.reformat(format="rgb24", src_colorspace="ITU709").to_ndarray()[
-                    2:932, 540:1380
-                ]
+                c, h = probes[count]
+                expected = np.asarray(table(c)(h), dtype=float)
+                pixels = img.reformat(format="rgb24", src_colorspace="ITU709").to_ndarray()
+                if vertical:
+                    from PIL import Image
+
+                    decoded = np.array(
+                        Image.fromarray(pixels[342:1458, 36:1044]).resize((840, 930))
+                    )
+                else:
+                    decoded = pixels[2:932, 540:1380]
                 err = np.abs(decoded - expected)
                 tiles = err[15:915, 15:825].reshape(10, 90, 9, 90, 3).mean(axis=(1, 3, 4))
-                require(tiles.max() < 14, ("Bàn cờ", count, tiles.max()))
+                require(tiles.max() < (19 if vertical else 14), ("Bàn cờ", count, tiles.max()))
                 mae.append(float(tiles.max()))
             count += 1
-    require(count == plan["frames"] and len(mae) == len(scenes), "Giải mã thiếu")
+    require(count == plan["frames"] and len(mae) == len(probes), "Giải mã thiếu")
     hz, ref = wavfile.read(CACHE / (src.stem + ".wav"), mmap=True)
     require(hz == RATE and len(ref) == count * BLOCK, "Độ dài WAV")
     data = subprocess.check_output(
@@ -145,12 +162,13 @@ def verify(src):
         game=plan["source"],
         plies_checked=len(g["rows"]),
         frames=count,
-        size="1920x1080",
+        size="x".join(map(str, image_size(plan))),
         fps=30,
         video="H.264 BT.709",
         audio="AAC 48000 Hz",
         seconds=count / 30,
-        scenes=len(mae),
+        scenes=len(scenes),
+        board_samples=len(mae),
         subtitles=sum(bool(c["text"]) for c in scenes),
         max_cell_error=round(max(mae), 3),
         duration_or_start_delta_ms=round(diff, 3),

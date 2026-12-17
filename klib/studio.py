@@ -1,6 +1,6 @@
 """Phim trường V5 dùng quân và bàn V3. Mọi mốc thời gian là số khung hình."""
 
-import json, math, sys, subprocess
+import json, math, sys, subprocess, time
 from functools import lru_cache
 from pathlib import Path
 from PIL import Image, ImageDraw
@@ -32,9 +32,69 @@ def stamp(n):
 def subtitles(scenes):
     return "".join(
         f"{i}\n{stamp(c['from_frame'])} --> {stamp(c['to_frame'])}\n{c['text']}\n\n"
-        for i, c in enumerate(scenes, 1)
-        if c["text"]
+        for i, c in enumerate([c for c in scenes if c["text"]], 1)
     )
+
+
+def music(mix, frame, talk):
+    # Đàn gảy ngũ cung và trống, liên tục qua điểm cắt, hạ âm khi có lời.
+    span = RATE * 6 // 5
+    offset = frame * BLOCK
+    melody = [
+        0,
+        2,
+        3,
+        4,
+        2,
+        1,
+        0,
+        1,
+        3,
+        4,
+        6,
+        5,
+        3,
+        2,
+        1,
+        0,
+        1,
+        3,
+        4,
+        3,
+        6,
+        4,
+        3,
+        2,
+        0,
+        2,
+        3,
+        4,
+        5,
+        4,
+        2,
+        1,
+    ]
+    for beat in range(max(0, offset // span - 3), (offset + len(mix) - 1) // span + 1):
+        begin = beat * span - offset
+        start = max(0, begin)
+        end = min(len(mix), begin + 3 * span)
+        if start >= end:
+            continue
+        z = (np.arange(start, end) - begin) / RATE
+        hz = (146.83, 196, 220, 293.66, 329.63, 392, 440)[melody[beat % 32]]
+        pluck = sum(
+            amp * np.sin(2 * math.pi * hz * ratio * z + 0.04 * np.sin(20 * z))
+            for ratio, amp in [(1, 1), (2.005, 0.42), (3.01, 0.21)]
+        )
+        sound = pluck * np.exp(-1.5 * z) * (1 - np.exp(-65 * z))
+        if beat % 4 == 0:
+            sound += 2 * np.sin(2 * math.pi * (73 * z - 16 * z * z)) * np.exp(-5 * z)
+        mix[start:end] += 0.015 * sound
+    if talk:
+        n = int(0.18 * RATE)
+        mix[:n] *= np.linspace(1, 0.54, n)
+        mix[n:-n] *= 0.54
+        mix[-n:] *= np.linspace(0.54, 1, n)
 
 
 def sound(plan, path):
@@ -51,9 +111,21 @@ def sound(plan, path):
             voice = a * min(0.135 / (np.mean(a * a) ** 0.5 + 1e-7), 0.87 / (np.max(abs(a)) + 1e-7))
         lead = 10 if c["move"] else 6
         duration = max(c.get("min_frames", 45), lead + math.ceil(len(voice) / BLOCK) + 14)
+        if plan.get("format") == "long":
+            lead = 7 if c["move"] else 4
+            duration = max(
+                38, lead + math.ceil(len(voice) / BLOCK) + (10 if text.endswith("?") else 6)
+            )
+        if plan.get("format") == "short":
+            duration = max(duration, 141)
         if j == len(plan["scenes"]) - 1:
             duration += 26
         mix = np.zeros(duration * BLOCK)
+        if plan.get("format"):
+            music(mix, frame, bool(text))
+            if j == len(plan["scenes"]) - 1:
+                fade = min(len(mix), RATE)
+                mix[-fade:] *= np.linspace(1, 0, fade)
         mix[lead * BLOCK : lead * BLOCK + len(voice)] = voice
 
         def tone(at, hz, gain, decay, noise=0):
@@ -86,6 +158,10 @@ def sound(plan, path):
         track.append(np.int16(np.tanh(mix) * 31700))
     wavfile.write(path, RATE, np.concatenate(track))
     plan["frames"] = frame
+    limits = {"long": (900, 1200), "short": (40, 60)}
+    if plan.get("format") in limits:
+        a, b = limits[plan["format"]]
+        require(a <= frame / FPS <= b, ("Thời lượng", frame / FPS))
 
 
 def character_parts():
@@ -197,7 +273,7 @@ def banner(plan, c):
         for y in (94, 665, 802, 918):
             d.line((x - 243, y, x + 243, y), fill="#87693f", width=2)
             d.polygon(((x - 9, y), (x, y + 5), (x + 9, y), (x, y - 5)), fill=gold)
-        label(d, x, 46, ("V Â N   C Á C", "AI  ĐẤU  AI")[side], 36, gold, 1)
+        label(d, x, 46, (plan.get("brand", "Vân Các").upper(), "AI  ĐẤU  AI")[side], 32, gold, 1)
         label(d, x, 710, plan["players"][side], 51, COL[side], 1)
         label(d, x, 768, ("QUÂN ĐỎ", "QUÂN ĐEN")[side], 24)
     text = {"main": "THỰC CHIẾN", "return": "VỀ THẾ GỐC", "variation": "BIẾN MINH HỌA"}[c["kind"]]
@@ -207,7 +283,11 @@ def banner(plan, c):
         d,
         268,
         880,
-        "Sau lượt " + str(n) if var else "Hiệp " + str((n + 1) // 2) + "   •   Lượt " + str(n),
+        "KHAI CUỘC"
+        if not n
+        else "Sau lượt " + str(n)
+        if var
+        else "Hiệp " + str((n + 1) // 2) + "   •   Lượt " + str(n),
         34,
     )
     tag = "CHIẾU TƯỚNG" if c["check"] else c["label"]
@@ -219,6 +299,13 @@ def banner(plan, c):
     lines, z = caption(c["text"])
     for i, s in enumerate(lines):
         label(d, 960, 1003 + int((i - (len(lines) - 1) / 2) * z * 1.23), s, z, cream)
+    if c.get("root") and var:
+        panel = jade.copy()
+        for k, piece in board(c["root"]).items():
+            drop(panel, pos(k), piece)
+        im.paste(panel.resize((420, 465), Image.Resampling.LANCZOS), (58, 172))
+        d.rectangle((35, 114, 500, 165), fill=DARK)
+        label(d, 268, 139, "THẾ GỐC", 30, gold)
     return im
 
 
@@ -295,20 +382,90 @@ def table(c):
     return at
 
 
+def upright(plan, c):
+    im = Image.new("RGB", (1080, 1920), DARK)
+    d = ImageDraw.Draw(im)
+    label(d, 540, 55, "KỲ ĐÀI PHONG VÂN    /    AI ĐẤU AI", 37, gold)
+    label(
+        d,
+        540,
+        158,
+        plan["title"],
+        min(52, int(450 * 52 / font(52, 1).getlength(plan["title"]))),
+        cream,
+        1,
+    )
+    label(d, 540, 251, "LƯỢT  " + str(c["ply"]), 31, BRANCH)
+    for j, x in enumerate([170, 910]):
+        label(d, x, 306, plan["players"][j], 37, COL[j], 1)
+    d.line((45, 1480, 1035, 1480), gold, 3)
+    tag = "CHIẾU  •  " if c["check"] else "ĂN QUÂN  •  " if c["capture"] else ""
+    label(
+        d,
+        540,
+        1523,
+        tag + note(c["before"], c["move"]) if c["move"] else "KỲ ĐÀI PHONG VÂN",
+        41,
+        gold,
+    )
+    for size in range(52, 37, -2):
+        lines = [""]
+        for word in c["text"].split():
+            line = (lines[-1] + " " + word).strip()
+            if font(size).getlength(line) > 912:
+                lines.append(word)
+            else:
+                lines[-1] = line
+        if len(lines) <= 3:
+            break
+    require(len(lines) <= 3, "Phụ đề dọc")
+    for i, t in enumerate(lines):
+        label(d, 540, 1660 + round((i - (len(lines) - 1) / 2) * size * 1.32), t, size, cream)
+    return im
+
+
+@lru_cache(192)
+def bust(j, tick, act):
+    return actor(j, tick, act).crop((0, 0, 510, 408)).resize((256, 204), Image.Resampling.BILINEAR)
+
+
+def image_size(plan):
+    return (1080, 1920) if plan.get("format") == "short" else (1920, 1080)
+
+
+def canvas(plan, base, p):
+    if plan.get("format") == "short":
+        base.paste(p.resize((1008, 1116), Image.Resampling.BILINEAR), (36, 342))
+    else:
+        base.paste(p, (540, 2))
+
+
 def frames(plan, c):
-    base = banner(plan, c)
+    vertical = plan.get("format") == "short"
+    base = upright(plan, c) if vertical else banner(plan, c)
     at = table(c)
     stop = c["to_frame"] - c["from_frame"]
     end = at(28)
     h = 0
+    comparison = None
     while h < stop:
         f = c["from_frame"] + h
-        n = 1 if c["move"] and h < 28 else min(4, stop - h)
+        n = 1 if c["move"] and h < 22 else min(5 if vertical else 6, stop - h)
+        if c["move"] and h == 22:
+            n = min(6, stop - h)
         for j in (0, 1):
             lead = int(c["before"].split()[1] == "b")
             act = (2 if 6 <= h < 23 else 1 if h < 36 else 0) if c["move"] and lead == j else 0
-            base.paste(actor(j, (f // 4 + 17 * j) % 48, act), (13 + j * 1384, 98))
-        if c.get("comparison"):
+            if j == 0 and c.get("root") and c["kind"] == "variation":
+                continue
+            tick = (f // (5 + j) + 17 * j) % 48
+            if vertical:
+                base.paste(bust(j, tick, act), (42 + 740 * j, 79))
+            else:
+                base.paste(actor(j, tick, act), (13 + j * 1384, 98))
+        if comparison is not None:
+            base.paste(comparison, (1412, 456))
+        elif c.get("comparison"):
             d = ImageDraw.Draw(base)
             d.rounded_rectangle((1412, 456, 1894, 652), 15, fill=DARK, outline=gold, width=2)
             label(
@@ -322,7 +479,8 @@ def frames(plan, c):
             for k, (move, cp) in enumerate(c["comparison"]):
                 label(d, 1575, 527 + 46 * k, note(c["root"], move), 32)
                 label(d, 1802, 527 + 46 * k, f"{cp:+d}", 32, BRANCH if cp > 0 else COL[0])
-        base.paste(at(h) if n == 1 and h < 28 else end, (540, 2))
+            comparison = base.crop((1412, 456, 1895, 653))
+        canvas(plan, base, at(h) if h < 28 else end)
         yield base, n
         h += n
 
@@ -330,11 +488,11 @@ def frames(plan, c):
 def encode(plan, tmp):
     with av.open(str(tmp), "w") as out:
         st = out.add_stream("libx264", rate=FPS)
-        st.width, st.height = 1920, 1080
-        st.pix_fmt = "yuv420p"
-        st.options = {
-            "preset": "veryfast",
-            "crf": "18",
+        st.codec_context.width, st.codec_context.height = image_size(plan)
+        st.codec_context.pix_fmt = "yuv420p"
+        st.codec_context.options = {
+            "preset": "superfast",
+            "crf": "19",
             "threads": "3",
             "g": "150",
             "x264-params": "colorprim=bt709:transfer=bt709:colormatrix=bt709",
@@ -342,7 +500,9 @@ def encode(plan, tmp):
         count = 0
         for i, c in enumerate(plan["scenes"]):
             for im, n in frames(plan, c):
-                v = av.VideoFrame.from_image(im).reformat(format="yuv420p", dst_colorspace="ITU709")
+                v = av.VideoFrame.from_ndarray(np.asarray(im), format="rgb24").reformat(
+                    format="yuv420p", dst_colorspace="ITU709"
+                )
                 for _ in range(n):
                     v.pts = count
                     count += 1
@@ -355,21 +515,31 @@ def encode(plan, tmp):
 
 
 def render(src, preview=False):
+    start = time.monotonic()
     plan = json.loads(src.read_text())
     tmp = CACHE / (src.stem + ".mp4")
     wav = tmp.with_suffix(".wav")
     sound(plan, wav)
+    audio_done = time.monotonic()
     save(src.with_suffix(".timeline.json"), plan)
     src.with_suffix(".srt").write_text(subtitles(plan["scenes"]))
     if preview:
-        for i in [0, 14, 17, 20]:
+        for i in [0, min(len(plan["scenes"]) - 1, 5), len(plan["scenes"]) - 1]:
             c = plan["scenes"][i]
             for frame, n in frames(plan, c):
                 if n > 1:
                     break
             frame.save(CACHE / f"preview{i}.jpg", quality=93)
         return
+    if plan.get("format"):
+        from .videoqa import sequence
+        from .audit import audit
+        from . import OUT
+
+        sequence(plan, audit(OUT / plan["source"]))
+    checked = time.monotonic()
     encode(plan, tmp)
+    encoded = time.monotonic()
     subprocess.run(
         [
             "ffmpeg",
@@ -393,6 +563,18 @@ def render(src, preview=False):
             str(src.with_suffix(".mp4")),
         ],
         check=True,
+    )
+
+    stop = time.monotonic()
+    save(
+        src.with_suffix(".timing.json"),
+        dict(
+            mix=audio_done - start,
+            proof=checked - audio_done,
+            animation_encode=encoded - checked,
+            mux=stop - encoded,
+            total=stop - start,
+        ),
     )
 
 

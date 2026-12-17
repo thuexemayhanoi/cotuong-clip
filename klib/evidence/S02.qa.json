@@ -1,0 +1,28 @@
+{
+  "main": 7,
+  "variation": 0,
+  "returns": 0,
+  "file": "S02.mp4",
+  "sha256": "484aa3659e670806d4a53bdf64c8be56a57241a06c2305c6052031e0b8e48ef8",
+  "game": "rapid/first",
+  "plies_checked": 276,
+  "frames": 1298,
+  "size": "1080x1920",
+  "fps": 30,
+  "video": "H.264 BT.709",
+  "audio": "AAC 48000 Hz",
+  "seconds": 43.266666666666666,
+  "scenes": 9,
+  "board_samples": 23,
+  "subtitles": 9,
+  "max_cell_error": 10.436,
+  "duration_or_start_delta_ms": 0.667,
+  "max_pcm_lag_ms": 0.0,
+  "min_audio_correlation": 0.999,
+  "manual": [
+    "Nghe từng câu và kiểm phát âm",
+    "Xem trên điện thoại",
+    "Duyệt quyền hình và nội dung",
+    "Trọng tài WXF nếu có lặp"
+  ]
+}

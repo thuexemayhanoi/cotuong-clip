@@ -32,3 +32,11 @@ Hai ván đổi màu lần lượt, mỗi bên dùng một tiến trình. Tùy c
 ### XQF
 
 Đối chiếu trường dữ liệu với read_xqf.py trong https://pypi.org/project/cchess/1.25.5/ (mục License của gói ghi LGPL, tệp kèm và đầu mã ghi GPL, không đóng gói hay phụ thuộc thư viện). klib.xqf tự đọc v10 không mã hóa. Đường chính và nhánh được phát lại riêng với pyffish. Bỏ chú thích. Tệp rỗng, thiếu trường, phiên bản chưa hỗ trợ, cây quá lớn và nước sai đều bị từ chối. Dùng approved_import với tệp tự tạo, source local, SHA-256 đã kiểm độc lập. Không gán local cho bản số hóa của bên thứ ba. Vẫn hoãn nhập sách. Chạy lại thống kê chỉ cần cây metadata lưu ở cache/v5/corpus.json lấy từ https://api.github.com/repos/weiyinfu/xqp/git/trees/7a9a02f0b52f51511513267de7b9ff31dc05e0c2?recursive=1 và python -m klib.xqf.
+
+### Dựng thử phim Phong Vân
+
+Dùng bash klib/setup-voice.sh trong cùng môi trường hệ thống như V3 cho VieNeu. Yêu cầu Noto Sans/Serif, Noto CJK, libseccomp, FFmpeg và ffprobe. Tổng hợp ngoại tuyến, âm nhạc và hiệu ứng tạo cục bộ. Không tải giọng mẫu của người khác. Python chính dùng cache/v5/env/bin/python.
+
+- python -m klib.story dựng kịch bản chỉ khi đúng 3 PGN ở klib/evidence, log gốc và 15 hồ sơ phân tích ở out/v5/first-deep. Mã từ chối gắn nhầm lời khi đấu lại khác ván. Bản dựng mới cần chạy quy trình tuyển chọn riêng.
+- Phân tích bằng python -m klib.analysis out/v5/rapid/first out/v5/first-deep --plies 13 23 30 31 41 42 45 46 47 68 89 91 99 176 231 --threads 2 --minimum 5000000 --multi 3. Kết quả đa luồng có thể đổi PV. Giữ bằng chứng đi kèm mỗi lần dựng.
+- OPENBLAS_NUM_THREADS=1 cache/v5/tts/bin/python -m klib.speech out/v5/PV01.json rồi python -m klib.studio out/v5/PV01.json và OPENBLAS_NUM_THREADS=1 python -m klib.videoqa out/v5/PV01.mp4. Dùng S01, S02, S03 thay cho PV01 để dựng dọc. Không chỉnh tốc độ câu thoại để ép thời lượng.

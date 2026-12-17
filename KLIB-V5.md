@@ -33,3 +33,7 @@ Giữ bộ dựng cục bộ đã dùng cho Mượn ngòi. Ván control 187 lư�
 ## KLIB-CP03b • Xác minh chỉ mục và thử đọc XQF v10 với nhánh riêng
 
 Xác nhận 84 cây số, 8.287 blob XQF riêng biệt, tổng 16.104.536 byte theo metadata. 12 nhóm DRAFT. Không tải nội dung sách, không suy từ blob sang số ván. 0 tệp được cấp quyền, nhập, QA hay tích hợp. Ba kiểm thử mẫu tự tạo đạt, gồm nhánh rẽ, từ chối tệp lỗi và chặn nguồn. Phạm vi hiện có là XQF v10 không mã hóa.
+
+## KLIB-CP11b • Kỳ Đài Phong Vân và ba Shorts kiểm hình tiếng
+
+Lời gắn với PGN theo SHA, 12 nhánh khác nước đấu được đối chiếu với MultiPV. Kiểm ngòi pháo, số đường thoát, điểm kết thúc đếm. Ba bản dọc 1.322, 1.298, 1.298 khung qua giải mã, đối chiếu tổng 63 mẫu bàn và âm thanh. Mốc 8, 16 và cuối cảnh đều kiểm theo bàn tham chiếu. Ván thử S01 chưa có phán quyết WXF, chỉ dùng đoạn chiến thuật. Bản dài đang mã hóa, chưa nghiệm thu. Xem README.md.
