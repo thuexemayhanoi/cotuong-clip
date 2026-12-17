@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw
 import av
 import numpy as np
 from scipy.io import wavfile
-from engine import board, step, ff, V, up
+from engine import board, ff, V, up, legal
 from film import font, label, gold, cream, pos
 from jade import jade, drop
 from .speech import voice_file
@@ -290,7 +290,7 @@ def banner(plan, c):
         else "Hiệp " + str((n + 1) // 2) + "   •   Lượt " + str(n),
         34,
     )
-    tag = "CHIẾU TƯỚNG" if c["check"] else c["label"]
+    tag = ("CHIẾU BÍ" if not legal(c["after"]) else "CHIẾU TƯỚNG") if c["check"] else c["label"]
     label(d, 1652, 837, tag, min(34, int(448 * 34 / max(1, font(34).getlength(tag)))), col)
     m = c["move"]
     label(d, 1652, 882, note(c["before"], m) if m else plan["title"], 34)
@@ -399,7 +399,13 @@ def upright(plan, c):
     for j, x in enumerate([170, 910]):
         label(d, x, 306, plan["players"][j], 37, COL[j], 1)
     d.line((45, 1480, 1035, 1480), gold, 3)
-    tag = "CHIẾU  •  " if c["check"] else "ĂN QUÂN  •  " if c["capture"] else ""
+    tag = (
+        ("CHIẾU BÍ  •  " if not legal(c["after"]) else "CHIẾU  •  ")
+        if c["check"]
+        else "ĂN QUÂN  •  "
+        if c["capture"]
+        else ""
+    )
     label(
         d,
         540,
@@ -427,6 +433,14 @@ def upright(plan, c):
 @lru_cache(192)
 def bust(j, tick, act):
     return actor(j, tick, act).crop((0, 0, 510, 408)).resize((256, 204), Image.Resampling.BILINEAR)
+
+
+def character(plan, side, tick, act, small=False):
+    ident = {"Xích Long": 0, "Huyền Cơ": 1}.get(plan["players"][side], side)
+    pic = (bust if small else actor)(ident, tick, act)
+    if ident != side:
+        pic = pic.transpose(Image.Transpose.FLIP_LEFT_RIGHT)
+    return pic
 
 
 def image_size(plan):
@@ -460,9 +474,9 @@ def frames(plan, c):
                 continue
             tick = (f // (5 + j) + 17 * j) % 48
             if vertical:
-                base.paste(bust(j, tick, act), (42 + 740 * j, 79))
+                base.paste(character(plan, j, tick, act, True), (42 + 740 * j, 79))
             else:
-                base.paste(actor(j, tick, act), (13 + j * 1384, 98))
+                base.paste(character(plan, j, tick, act), (13 + j * 1384, 98))
         if comparison is not None:
             base.paste(comparison, (1412, 456))
         elif c.get("comparison"):

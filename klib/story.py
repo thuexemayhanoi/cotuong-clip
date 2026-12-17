@@ -3,7 +3,7 @@
 from pathlib import Path
 from collections import defaultdict
 import json
-from engine import board, legal, step
+from engine import board, legal
 from . import OUT, save, digest
 from .uci import PIKA_NET
 from .audit import audit, require, search_proof
@@ -188,15 +188,26 @@ def short(i):
         ("control", "Một tốt, hai ngòi", [22, 22, 23, 24, 25, 26, 27, 27, 27]),
         ("rapid/first", "Lần chiếu thứ tư", [84, 85, 86, 87, 88, 89, 90, 91, 91]),
         ("rapid/return", "Đổi cả xe lẫn pháo", [31, 32, 33, 34, 35, 36, 37, 37, 37]),
+        ("masters", "Tướng làm ngòi", [282, 283, 284, 285, 286, 287, 288, 288, 288]),
     ][i - 1]
     if i == 1:
         chapter = "Một ngòi, hai đòn"
     g = game_for(name)
+    if i == 4:
+        r = g["rows"]
+        require(len(r) == 288 and r[-1]["check"] and not legal(r[-1]["after"]), "Chiếu bí")
+        require(
+            screen(r[285]["before"], "f0f2") == "f1"
+            and legal(r[283]["after"]) == ["b2f2"]
+            and legal(r[285]["after"]) == ["f1f0"],
+            "Tướng làm ngòi",
+        )
     texts = [x.split("|")[1] for x in script("shorts") if x.startswith(str(i) + "|")]
     marks = [
         ["e2 h6", "g6", "e3 e7", "g6", "e7 g6", "e8 e7", "g6", "g6", "g6"],
         ["g5 g0", "", "", "g5", "", "", "f0", "", "f0"],
         ["h6 h4", "h5", "h5", "", "g2", "g2", "", "h0", "h0"],
+        ["f1 f0 b9", "f0", "f1", "f0 f1 f2", "f1", "f2 f4", "f4", "e0 e8 f4", "f4"],
     ][i - 1]
     scenes = [
         segment(g["rows"][n - 1], chapter, t, j and n != indices[j - 1], k)
@@ -215,5 +226,5 @@ def short(i):
 
 if __name__ == "__main__":
     save(OUT / "PV01.json", episode())
-    for i in (1, 2, 3):
+    for i in (1, 2, 3, 4):
         save(OUT / f"S0{i}.json", short(i))

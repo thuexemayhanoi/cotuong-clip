@@ -57,3 +57,7 @@ Selector kiểm seal, nhật ký UCI, diễn biến và kết quả trước khi
 ## KLIB-CP05 • Chứng cứ tàn cuộc và hậu kiểm chiến thuật
 
 Bảng KR-k tự tính có 8.748 thế, 8.640 chứng minh Đỏ thắng (kể cả thế đã hết nước), 108 để mở. Không dùng làm phán quyết khi có lịch sử hoặc đồng hồ đếm. Đối chiếu 33 lượt hậu kiểm sâu cho ba ván chính, ngân sách tăng so với ván gốc. Máy có thể dừng trước ngân sách ở thế sát hoặc buộc đi. Các lần tìm ở lượt 283–288 thuộc ván masters xác nhận đòn pháo mượn tướng rồi mở đường xe. Bản ghi gốc và kết quả xem klib/evidence/games.qa.json. Sổ tuyển cuối thêm ván masters sau khi đã chốt phim lượt đi.
+
+## KLIB-CP12 • Dựng phim 18 phút 22 giây và ba đoạn AI đấu AI
+
+Đã dựng Bốn lần chiếu từ 276 lượt của ván 10+5 lượt đi. Phim 1.101,8 giây, 33.054 khung 1080p30, 256 câu VieNeu, 12 nhánh MultiPV và 12 lần hoàn nguyên. Giải mã trọn vẹn, 924 mẫu kiểm bàn cờ. Ba Shorts S02–S04 từ ba ván có kết quả đạt 43,27 / 43,27 / 45,23 giây. Đã sửa vị trí nhân vật khi đổi màu. Bìa và metadata để REVIEW. S01 chỉ là thử nghiệm trên ván chờ trọng tài. Chưa duyệt thủ công hay phát hành. Xem klib/evidence/*.qa.json và levels.json.
