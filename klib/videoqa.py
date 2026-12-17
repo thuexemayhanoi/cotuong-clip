@@ -67,6 +67,8 @@ def sequence(plan, g):
                 last = n
         position = curr
     require(root is None and frame == plan["frames"], "Nhánh hở hoặc sai thời lượng")
+    if plan.get("format") == "long":
+        require(stats["main"] == len(rows) and last == len(rows), "Thiếu nước trong bản dài")
     return stats
 
 

@@ -1,3 +1,7 @@
+# V5 • CP13 • Bàn giao kỹ thuật ngày 17/12/2026
+
+[QA-V5](QA-V5.md) ghi các mốc xem phim, ba biên bản và số liệu đối chiếu. [BENCHMARK](BENCHMARK.md) ghi cấu hình CPU, thời gian và phạm vi từng phép đo. Phim đã qua QA tự động, vẫn để REVIEW. Không xuất bản hoặc sản xuất hàng loạt. Bước còn mở là duyệt hình, nghe MC, thẩm định bình cờ, xác nhận quyền nhân vật và xử các ngoại lệ WXF. Ván control giữ dấu * và Pikafish chỉ dùng nghiên cứu. Chưa nhập sách hay huấn luyện NNUE.
+
 # Nhật ký 16/12/2026
 1. Chọn bản XQipu 33 nửa nước. Nguồn Paper Generals đảo hai lượt Đen ở hiệp 12 và 13. Không gán ngày hay đội khi chưa thống nhất. Đã tải thử Pikafish, Fairy và hai giọng Piper trên CPU.
 2. Cả hai engine đã chạy trên CPU. Đã xác minh 33 lượt, ba đáp án sau 17 và 2 lượt bắt buộc trước đó.
@@ -39,3 +43,5 @@ Nhánh codex/xiangqi-knowledge-library-v5. Tái kiểm biên bản đã chạy v
 - KLIB-CP10c • Cảnh báo đuổi cùng quân khi lặp thế lần thứ ba — xem KLIB-V5.md.
 
 - KLIB-CP09b • Đối chứng bốn cấu hình và tối ưu tra khai cuộc — xem KLIB-V5.md.
+
+- KLIB-CP13 • Bàn giao Autopilot từng dòng, Matrix, báo cáo và chứng cứ QA — xem KLIB-V5.md.

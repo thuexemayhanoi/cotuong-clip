@@ -19,4 +19,15 @@ for game in ['AI','pikafish']:
  r=json.load(open('out/'+game+'.json'))['positions']
  tab(game,['Lượt','ICCS','Điểm Đỏ¹','Cờ báo sơ bộ','Biến gợi ý sau lượt','FEN'],[[x['ply'],x['move'],x['red'],', '.join(x['flags']),' '.join(x['pv'][0]['line']) if x['pv'] else '',x['fen']] for x in r],[10,12,14,36,52,77])
 tab('Nghiệm thu',['Tài sản','Thời lượng','Trạng thái','Ghi chú'],[['Arena','15:55','Giải mã đạt','AI gặp AI, ván 2'],['DanhTran','15:38','Giải mã đạt','Tách 3 nhánh sau nhận thua'],['Shorts','00:52','Giải mã đạt','Phim dọc'],['MC A / B / C','71 / 76 / 66 giây','Chờ duyệt','Hai giọng nền, ba cách dẫn'],['Quyền khai thác','—','Chưa duyệt','Kiểm tra trọng số và nguồn giọng'],['* Chỉ báo','—','Ước tính','Quân vừa đi không ăn bị bắt ngay / chiếu sau nước ăn'],['¹ Điểm','—','Theo Đỏ','cp hoặc ±(30000 trừ khoảng cách sát)']],[24,22,22,56])
-w.save('MASTER_MATRIX.xlsx');assert len(load_workbook('MASTER_MATRIX.xlsx').worksheets)==4
+# Giữ bản gốc và mọi chỉnh sửa tay khi chạy lại V1.
+from pathlib import Path
+target = Path('MASTER_MATRIX.xlsx')
+if target.exists():
+ target = Path('out/MASTER_MATRIX-V1.xlsx')
+ i = 1
+ while target.exists():
+  i += 1
+  target = Path(f'out/MASTER_MATRIX-V1-{i}.xlsx')
+w.save(target)
+assert len(load_workbook(target).worksheets)==4
+print(target)

@@ -73,3 +73,7 @@ Mẫu 33 lượt gốc qua phát lại. Nguồn xqipu cần xác minh người t
 ## KLIB-CP09b • Đối chứng bốn cấu hình và tối ưu tra khai cuộc
 
 Bốn cấu hình Fairy trên sáu thế cùng lịch sử đều khớp nước của đối chứng 5 triệu nodes. Kho chỉ tư vấn, dữ liệu mẫu lấy từ kho. Chưa thể đánh giá tăng sức mạnh. Chỉ mục khai cuộc theo phiên bản và chuỗi giảm trung vị tra cứu khi đã nạp từ 223–235 ms xuống 2,43–2,68 ms. Đã đối chiếu gợi ý và rollback. Xem BENCHMARK.md.
+
+## KLIB-CP13 • Bàn giao Autopilot từng dòng, Matrix, báo cáo và chứng cứ QA
+
+Đã kiểm lại 28 thử nghiệm, 4 sheet V3 cùng các kỳ phổ gốc, 17 sheet DRAFT và 160 dòng kế hoạch. Ba biên bản chính của kỳ đài có 820 lượt. Phim PV01 và S02–S04 qua giải mã, đối chiếu timeline với chứng cứ lời bình. Thử một dòng tự động từ ván có sẵn mất 64,67 giây sau khi đọc Matrix. Tập dài được biên tập và chạy theo công đoạn. Còn chờ duyệt con người, xác minh quyền hình, WXF phức tạp, nguồn sách và kiểm định sức cờ. Xem QA-V5.md, BENCHMARK.md và README.md. Không phát hành tự động.

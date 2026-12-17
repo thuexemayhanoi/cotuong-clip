@@ -1,0 +1,28 @@
+{
+  "main": 8,
+  "variation": 0,
+  "returns": 0,
+  "file": "S05.mp4",
+  "sha256": "f708853fe78241d9f9fce9cd8eb568dc795f3550fbcaa93c993eaa2d1ecf7d6e",
+  "game": "masters",
+  "plies_checked": 288,
+  "frames": 1337,
+  "size": "1080x1920",
+  "fps": 30,
+  "video": "H.264 BT.709",
+  "audio": "AAC 48000 Hz",
+  "seconds": 44.56666666666667,
+  "scenes": 9,
+  "board_samples": 25,
+  "subtitles": 9,
+  "max_cell_error": 9.884,
+  "duration_or_start_delta_ms": 0.667,
+  "max_pcm_lag_ms": 0.0,
+  "min_audio_correlation": 0.9994,
+  "manual": [
+    "Nghe từng câu và kiểm phát âm",
+    "Xem trên điện thoại",
+    "Duyệt quyền hình và nội dung",
+    "Trọng tài WXF nếu có lặp"
+  ]
+}

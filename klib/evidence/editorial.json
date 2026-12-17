@@ -1,0 +1,214 @@
+[
+  {
+    "code": "PV01",
+    "main": 276,
+    "variation": 24,
+    "returns": 12,
+    "source": "rapid/first",
+    "script_sha256": "c003f04b7d972ecf18f47e2d026576a7783431171bdce1a920fd680b8c6f65a2",
+    "timeline_sha256": "7d9754eb081ee150ac30b64c667ee81ea5b55879799eaa20be212ca6ca2168c9",
+    "srt_sha256": "a86f5423781fcc395e93f5f99c5a0121229531ca33a98898dfddf09300677464",
+    "lines": [
+      {
+        "ply": 13,
+        "played": "b0b9",
+        "alternative": [
+          "h6c6",
+          "b9b0"
+        ],
+        "cp_for_side": {
+          "b0b9": 36,
+          "h6c6": -46
+        },
+        "proof": "7ea9b97a4ad86faae3564958420ad9a96d22913708855e8048886d60675bec31"
+      },
+      {
+        "ply": 23,
+        "played": "d4e6",
+        "alternative": [
+          "e3e4",
+          "b9a7"
+        ],
+        "cp_for_side": {
+          "e3e4": 15,
+          "d4e6": 10,
+          "g2i1": 0
+        },
+        "proof": "d6c023c9896017a9c87daae944b0d04d471c3ec788585053295426300a438945"
+      },
+      {
+        "ply": 31,
+        "played": "e2e6",
+        "alternative": [
+          "e4e5",
+          "e6g7"
+        ],
+        "cp_for_side": {
+          "e2e6": 14,
+          "e4e5": -561,
+          "g2i1": -578
+        },
+        "proof": "245b1f8a865ce93eae57eb0fb67ad8a51d078f15d40f9a4f257bbc6eea1646f4"
+      },
+      {
+        "ply": 41,
+        "played": "b4e4",
+        "alternative": [
+          "g4e2",
+          "e4g5"
+        ],
+        "cp_for_side": {
+          "b4e4": 16,
+          "g4e2": 5,
+          "b4b5": 2
+        },
+        "proof": "8e3e8124146a5070f4091249bf063e00c3629060a2577bb3db9448165e65ba1a"
+      },
+      {
+        "ply": 42,
+        "played": "i4e4",
+        "alternative": [
+          "h3e3",
+          "e5e3"
+        ],
+        "cp_for_side": {
+          "i4e4": -5,
+          "h3e3": -662,
+          "h6h5": -724
+        },
+        "proof": "da82513bd77b6e27126b53db7035ed1064eb462c508996733949da87a5afb571"
+      },
+      {
+        "ply": 45,
+        "played": "e5e7",
+        "alternative": [
+          "h0h3",
+          "e6e5"
+        ],
+        "cp_for_side": {
+          "e5e7": 12,
+          "h0h3": 7,
+          "e5f5": 7
+        },
+        "proof": "e002bd5384d17e7dcfc13f3fa2fe27e1713bfae5fbc945479b44bc3c34d3601a"
+      },
+      {
+        "ply": 46,
+        "played": "e4e7",
+        "alternative": [
+          "c9e7",
+          "h0h3"
+        ],
+        "cp_for_side": {
+          "e4e7": -14,
+          "c9e7": -29,
+          "e6e7": -33
+        },
+        "proof": "86188547e94eb0ef86f1a740f9ef8a1a12a4944ac2df50d540ec3d283d851bc1"
+      },
+      {
+        "ply": 47,
+        "played": "h0h3",
+        "alternative": [
+          "c4c5",
+          "h3b3"
+        ],
+        "cp_for_side": {
+          "h0h3": 17,
+          "g2f4": -416,
+          "c4c5": -525
+        },
+        "proof": "8c2f63984223ea3868df85a98711cc829cf0349af30a16205ccd0cc055cc0267"
+      },
+      {
+        "ply": 68,
+        "played": "g5g0",
+        "alternative": [
+          "e3e7",
+          "d5e5"
+        ],
+        "cp_for_side": {
+          "g5g0": -5,
+          "e3e7": -12,
+          "g5g6": -27
+        },
+        "proof": "472c8b5dc8b2ca98a279c7806f8d28f91801feb9b7c3613f0062d59cd0d528ef"
+      },
+      {
+        "ply": 99,
+        "played": "d5c7",
+        "alternative": [
+          "d5f4",
+          "i3a3"
+        ],
+        "cp_for_side": {
+          "d5c7": -1,
+          "d5f4": -11,
+          "a6b6": -8
+        },
+        "proof": "d1e3b159fe988435e834a47dacd4e8842c40079794f2ddf44025962416f79ac2"
+      },
+      {
+        "ply": 176,
+        "played": "h3a3",
+        "alternative": [
+          "h3h4",
+          "b5c7"
+        ],
+        "cp_for_side": {
+          "h3h4": 5,
+          "h3d3": 5,
+          "h3h1": 4
+        },
+        "proof": "2a6e09b14e9b83a8c68785b6d7b0de2c5f1f3e2e1b8237303b5166f6b77348f4"
+      },
+      {
+        "ply": 231,
+        "played": "f4g6",
+        "alternative": [
+          "f0f1",
+          "c1d1"
+        ],
+        "cp_for_side": {
+          "f4g6": -9,
+          "f0f1": -9,
+          "f4g2": -9
+        },
+        "proof": "3f770d7162f45e8928e0741f7dcea0db4a4cd6604006a51866e56211d493040b"
+      }
+    ]
+  },
+  {
+    "code": "S02",
+    "main": 7,
+    "variation": 0,
+    "returns": 0,
+    "source": "rapid/first",
+    "script_sha256": "22b1637a5df638307e981dc6d6914c11b25841dbbfb614ef165de2c918777e7b",
+    "timeline_sha256": "3dda42ae77ab495624aaf49459d317f8d58cbc576e355649547e24d155bc6183",
+    "srt_sha256": "c7a5a2b1d3b61f04f9edfe82c5c3eff7807ae6124542bb1ec2c030cd89bf03bb",
+    "lines": []
+  },
+  {
+    "code": "S03",
+    "main": 6,
+    "variation": 0,
+    "returns": 0,
+    "source": "rapid/return",
+    "script_sha256": "3a70bfdbef1c85a31e6dde13cad26bfd08a58ba07687218af9ce03f3c920d07f",
+    "timeline_sha256": "4fa409151296f73a3630905ac78bcdef551381f552ff69a6875d123d581a14e5",
+    "srt_sha256": "fea9c1acfc3770c202cf9a9ab03174e5b57d798443c0c5b1269bf0adc588119c",
+    "lines": []
+  },
+  {
+    "code": "S04",
+    "main": 6,
+    "variation": 0,
+    "returns": 0,
+    "source": "masters",
+    "script_sha256": "7923393b19a77d8c8ba4232dbab8b4ab4022f84130f3624027300485bab39e23",
+    "timeline_sha256": "4c8f0d6124161e5dd854d9c80f2429079d8cc4010979455aabc42612896eedfc",
+    "srt_sha256": "5b803511fe196f0236f2359f2baec2c1086018872491637be26dc91db6a926ab",
+    "lines": []
+  }
+]
