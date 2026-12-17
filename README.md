@@ -1,5 +1,22 @@
 # Kỳ Đài Phong Vân • V5
 
+## CP16 • Lô 1 tập dài cho ván mới
+
+Một tập gồm ván AI đấu AI có nhật ký (out/v5/<nguồn>) và hồ sơ trong [klib/scripts/ep](klib/scripts/ep): `<MÃ>.json` (khai cuộc dựng sẵn, chương, cửa sổ cao trào, nhánh) và `<MÃ>.txt` (lời `lượt|mã|lời`). Lời chỉ dùng số liệu có trong bảng sự kiện.
+
+```bash
+python -m klib.longform deep C01        # đo sâu lượt ứng viên nhánh (C01 dùng ván c01b)
+python -m klib.longform facts C01       # bảng sự kiện cho người viết lời
+python -m klib.longform check C01       # số liệu, ký hiệu nước, tỷ lệ, ước thời lượng
+python -m klib.longform build C01       # out/v5/C01.json
+cache/v5/tts/bin/python -m klib.speech out/v5/C01.json --shard=0/4   # chạy 4 mảnh song song
+python -m klib.studio out/v5/C01.json
+python -m klib.videoqa out/v5/C01.mp4
+python -m klib.master out/v5/C01.mp4    # C01_master.mp4 ở −14 LUFS
+```
+
+Giải nén gói nhật ký trong klib/evidence/CP16 vào out/v5 trước khi audit hoặc dựng lại.
+
 ## CP15 • Phong Vân hợp kích (60/30/10)
 
 Tập dài 15–20 phút cùng ván PV01, một MC Hải Đăng đọc ba chất giọng: A phân tích kỳ nghệ, B đấu trí phản công, C sát cục sử thi. Nhạc nền đi theo diễn biến: khai cuộc thăm dò nội lực, trung cuộc quần hùng tranh bá, sát cục thiên địa nổi phong ba. Xem [checkpoint](CHECKPOINT.md) và [kịch bản M](klib/scripts/vo/M.txt).

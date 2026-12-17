@@ -87,7 +87,9 @@ def sequence(plan, g):
 
 def verify(src):
     plan = json.loads(src.with_suffix(".timeline.json").read_text())
-    g = audit(OUT / plan["source"])
+    from .preview import source
+
+    g = source(plan)
     if plan.get("format") == "long":
         require(
             900 * 30 <= plan["frames"] <= 1200 * 30 and plan["scenes"][-1]["ply"] == len(g["rows"]),

@@ -1,3 +1,14 @@
+# KLIB-CP16 • 17/12/2026 • Lô 1 (P1) • REVIEW, chưa phát hành
+
+Tiếp nối CP15 trên nhánh claude/charming-thompson-ggiotd. Chủ kênh duyệt dùng Claude API (Opus 5.5, effort high, ngân sách 50 USD) làm lô 1 gồm 5 tập P1 của Matrix: A01, B01, C01, C02, B02. Nguyên tắc giữ nguyên: AI đấu AI, không sửa nước máy đi, không phát hành, không chạy hàng loạt.
+
+- **A01 (PV01M)** đã render: dài 17:32 (1052 giây), qua videoqa (276/276 nước). Master −14,2 LUFS, true peak −1,0 dBFS. Đây là bản xem trước dựng từ [first.pgn](klib/evidence/first.pgn) đã niêm phong và điểm nhánh gốc trong editorial.json ([klib/preview.py](klib/preview.py)), vì container không có nhật ký UCI gốc. Cần dựng lại trên máy có gói duyệt trước khi phát hành.
+- **Bộ dựng tập dài cho ván mới** [klib/longform.py](klib/longform.py), dùng cùng khuôn phối 60/30/10 của CP15. Bảng sự kiện máy tính ra từ ván: ký hiệu Việt, ăn quân, chiếu, quân còn lại, điểm máy (không đọc số) và tên chiêu đúng lượt. Mỗi nhánh đo sâu so nước đã đi với nước biến trong cùng một lần tìm 3 triệu nút; câu đố có thêm khảo sát MultiPV. Bộ kiểm từ chối khi số liệu, ký hiệu nước, số quân hoặc số hiệp không khớp thế cờ, khi câu C nằm ngoài cửa sổ, sai tỷ lệ từ, hoặc khi thời lượng ước ngoài 930–1170 giây. Số trong lời viết bằng chữ số, giọng đọc nhận bản đổi sang chữ. Bộ ước thời lượng hiệu chỉnh trên A01 lệch 1%. Master âm thanh ở [klib/master.py](klib/master.py).
+- **C01**: ván mới c01b (Pháo đầu gặp Bình Phong Mã dựng sẵn 3 hiệp, mỗi nước 1,2 triệu nút), 156 lượt, hòa theo luật đếm. Có 16 lần ăn quân, đổi Xe ở lượt 12–13; nhánh lượt 12 cho thấy Đen né đổi thì thiệt nặng. Lời 252 câu do API viết rồi cắt bớt tay, có 7 nhánh. Render 18:47, qua videoqa và audit, master −14,4 LUFS / −1,1 dBFS.
+- **B02**: thế tự dựng (giữ 15 lượt đầu một ván tập, lượt 16 Đen chiếu Pháo 2 bình 5). Khảo sát cho thấy nước vừa đỡ vừa chiếu lại (Pháo 5 tiến 4) bị máy chấm nghiêng về Đen, nước tốt nhất là Mã 3 tiến 5 ăn quân chiếu. Ván b02 dài 107 lượt, Đỏ thắng vì Đen hết nước. Lời 253 câu, 9 nhánh.
+- **B01, C02**: xem phần kết quả trong báo cáo lô. Không tạo thế giả khi chưa tìm được thế đạt.
+- Biên bản [c01b](klib/evidence/CP16/c01b.pgn) và [b02](klib/evidence/CP16/b02.pgn) đã niêm phong, kèm gói nhật ký UCI đã nén để audit lại. Chi phí API cả lô ghi trong báo cáo.
+
 # KLIB-CP15 • 17/12/2026 • Tập phối 60/30/10 • REVIEW, chưa render
 
 Tiếp nối CP14 (43b6989) trên nhánh claude/charming-thompson-ggiotd. Chủ kênh duyệt phối ba chất: 60% A kiếm hiệp phân tích, 30% B phim chưởng đấu trí, 10% C Phong Thần sát cục. Hải Đăng làm MC xuyên suốt. Cùng ván rapid/first AI đấu AI (Xích Long gặp Huyền Cơ), 276 lượt, cùng mốc và nhánh biến PV01. Không đổi nước, cấu hình thi đấu, luật hay biên bản.

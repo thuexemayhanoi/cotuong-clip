@@ -508,7 +508,7 @@ def frames(plan, c):
             )
             for k, (move, cp) in enumerate(c["comparison"]):
                 if plan.get("style"):
-                    label(d, 1478, 527 + 46 * k, ["Gốc", "Biến"][k], 23, gold)
+                    label(d, 1478, 527 + 46 * k, (c.get("labels") or ["Gốc", "Biến"])[k], 23, gold)
                     label(d, 1641, 527 + 46 * k, note(c["root"], move), 28)
                 else:
                     label(d, 1575, 527 + 46 * k, note(c["root"], move), 32)
@@ -569,10 +569,9 @@ def render(src, preview=False):
         return
     if plan.get("format"):
         from .videoqa import sequence
-        from .audit import audit
-        from . import OUT
+        from .preview import source
 
-        sequence(plan, audit(OUT / plan["source"]))
+        sequence(plan, source(plan))
     checked = time.monotonic()
     encode(plan, tmp)
     encoded = time.monotonic()

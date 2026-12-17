@@ -10,7 +10,8 @@ def voice_file(text):
     return CACHE / "speech" / (hashlib.sha256(text.encode()).hexdigest() + ".wav")
 
 
-def generate(src):
+def generate(src, shard=(0, 1)):
+    """shard=(k, n): chỉ tổng hợp câu có i % n == k, seed giữ theo chỉ số câu như khi chạy một tiến trình."""
     from offline import isolate
 
     isolate()
@@ -40,7 +41,7 @@ def generate(src):
         scenes = plan["scenes"]
     for i, c in enumerate(scenes):
         s = c["text"]
-        if not s:
+        if not s or i % shard[1] != shard[0]:
             continue
         preset, temp, path = "Hải Đăng", 0.65, voice_file(s)
         if style:
@@ -61,4 +62,5 @@ def generate(src):
 
 
 if __name__ == "__main__":
-    generate(sys.argv[1])
+    part = next((a.split("=")[1] for a in sys.argv if a.startswith("--shard=")), "0/1")
+    generate(sys.argv[1], tuple(map(int, part.split("/"))))

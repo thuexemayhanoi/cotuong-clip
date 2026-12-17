@@ -67,10 +67,14 @@ def deep(g, ply, line):
     return record
 
 
-def episode(style=None):
-    """Tập dài PV01. style="M" dùng lời phối 60/30/10 đã duyệt, cùng ván và cùng mốc."""
+def episode(style=None, game=None, proof=None):
+    """Tập dài PV01. style="M" dùng lời phối 60/30/10 đã duyệt, cùng ván và cùng mốc.
+
+    game và proof chỉ dùng cho bản xem trước (klib.preview) khi chưa có gói duyệt.
+    """
     require(style in (None, "M"), "Phong cách tập dài")
-    g = game_for("rapid/first")
+    g = game or game_for("rapid/first")
+    prove = proof or deep
     rows = g["rows"]
     require([r["ply"] for r in rows if r["move"] == "g5g0"] == [68, 74, 78, 88], "Bốn lần chiếu")
     for n, count in [
@@ -161,7 +165,7 @@ def episode(style=None):
         if n in branches:
             path, l1, l2, back = branches[n]
             line = path.split()
-            proof = deep(g, n, line)
+            proof = prove(g, n, line)
             f = r["before"]
             for m, t in zip(line, [l1, l2], strict=True):
                 c = cue(f, m, n - 1, "Nếu đổi nước", screen(f, m), t, "variation")
@@ -171,14 +175,18 @@ def episode(style=None):
                 scenes.append(c)
                 f = c["after"]
             c = cue(r["before"], "", n - 1, "Trở về ván chính", r["move"][:2], back, "return")
-            c.update(
-                root=c["before"],
-                comparison=[
-                    (p["line"][0], p["value"] * (1 if r["side"] == "w" else -1))
-                    for p in proof["pv"]
-                    if not p["bound"] and p["kind"] == "cp"
-                ],
-            )
+            scores = [
+                (p["line"][0], p["value"] * (1 if r["side"] == "w" else -1))
+                for p in proof["pv"]
+                if not p["bound"] and p["kind"] == "cp"
+            ]
+            if style:
+                # Như bản CP14: chỉ so nước đã đi (Gốc) với nước biến (Biến), bỏ dòng máy không chấm.
+                got = dict(scores)
+                pairs = [(k, m) for k, m in (("Gốc", r["move"]), ("Biến", line[0])) if m in got]
+                c.update(root=c["before"], comparison=[(m, got[m]) for _, m in pairs], labels=[k for k, _ in pairs])
+            else:
+                c.update(root=c["before"], comparison=scores)
             if style:
                 tag(c, n, "A", windows)
             scenes.append(c)

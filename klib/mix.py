@@ -9,6 +9,7 @@ B, tàn cuộc A, các cửa sổ cao trào có câu C dùng nhạc C. Lời ch�
 from pathlib import Path
 from collections import Counter, defaultdict
 import csv
+import json
 import re
 from .audit import require
 from .vo import SCRIPTS, MC
@@ -72,11 +73,11 @@ def climax_windows(rows):
     return {w for w in WINDOWS for n, tone, _ in rows if tone == "C" and w[0] <= n <= w[1]}
 
 
-def theme(n, windows):
-    """Nhạc nền của một cảnh ở lượt n."""
+def theme(n, windows, bounds=(OPENING, ENDGAME)):
+    """Nhạc nền của một cảnh ở lượt n. bounds: (hết khai cuộc, vào tàn cuộc) của ván."""
     if any(a <= n <= b for a, b in windows):
         return "C"
-    return "A" if n < OPENING or n >= ENDGAME else "B"
+    return "A" if n < bounds[0] or n >= bounds[1] else "B"
 
 
 def numbers(text):
@@ -132,8 +133,8 @@ def narration(rows=None):
     return out, climax_windows(rows)
 
 
-def tag(c, n, tone, windows, art=None):
-    c.update(tone=tone, role=TONES[tone], theme=theme(n, windows))
+def tag(c, n, tone, windows, art=None, bounds=(OPENING, ENDGAME)):
+    c.update(tone=tone, role=TONES[tone], theme=theme(n, windows, bounds))
     if art:
         c["art"] = art
     return c
@@ -154,12 +155,24 @@ def validate(plan, g=None):
     from .story import episode
 
     require(plan.get("style") == "M" and plan.get("format") == "long", "Không phải tập phối")
-    expected = episode("M")
-    keys = ("ply", "move", "kind", "text", "tone", "role", "theme", "art", "root")
-    for a, b in zip(plan["scenes"], expected["scenes"], strict=True):
-        require(all(a.get(k) == b.get(k) for k in keys), ("Sai lời, mã hoặc nhạc", a.get("ply")))
-        if a["text"]:
-            require(a.get("preset") == MC, "Sai giọng MC")
+    if plan.get("episode"):
+        from .longform import validate as episode_validate
+
+        episode_validate(plan, g)
+        expected = None
+    elif plan.get("preview"):
+        from .preview import proof
+
+        expected = episode("M", game=g, proof=proof(plan["code"]))
+    else:
+        expected = episode("M")
+    if expected is not None:
+        expected = json.loads(json.dumps(expected))
+        keys = ("ply", "move", "kind", "text", "tone", "role", "theme", "art", "root", "comparison", "labels")
+        for a, b in zip(plan["scenes"], expected["scenes"], strict=True):
+            require(all(a.get(k) == b.get(k) for k in keys), ("Sai lời, mã hoặc nhạc", a.get("ply")))
+            if a["text"]:
+                require(a.get("preset") == MC, "Sai giọng MC")
     got = shares(plan)
     for k, (low, high) in SHARE.items():
         require(low <= got[k] <= high, ("Tỷ lệ thời lượng", k, got[k]))
