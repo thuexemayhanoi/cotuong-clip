@@ -18,3 +18,10 @@ file=xiangqi-c07e94a5c7cb.nnue
 curl -fsSL "https://raw.githubusercontent.com/fairy-stockfish/Fairy-Stockfish-NNUE/5fbbb9e15fd882cec18a2a5c3d4bfa25dc07169b/$file" -o "cache/v5/$file.part"
 echo "c07e94a5c7cbeae443ed79a8fa412875d833a7f8e04333815e39729c59d52e11  cache/v5/$file.part" | sha256sum -c -
 mv "cache/v5/$file.part" "cache/v5/$file"
+if test "${PIKA_RESEARCH:-0}" = 1; then
+    cache/v5/env/bin/python -m pip install py7zr
+    curl -fsSL https://github.com/official-pikafish/Pikafish/releases/download/Pikafish-2026-09-06/Pikafish.2026-09-06.7z -o cache/v5/pika.7z
+    grep 'cache/pika.7z' checksums | sed 's|cache/pika|cache/v5/pika|' | sha256sum -c -
+    cache/v5/env/bin/python -c "import py7zr;py7zr.SevenZipFile('cache/v5/pika.7z').extract(path='cache/v5',targets=['Pikafish-Linux-x86-64-universal','pikafish.nnue'])"
+    chmod +x cache/v5/Pikafish-Linux-x86-64-universal
+fi

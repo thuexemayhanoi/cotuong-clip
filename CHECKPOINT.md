@@ -13,3 +13,5 @@
 Nhánh codex/xiangqi-knowledge-library-v5. Tái kiểm biên bản đã chạy và SHA của hai nhật ký UCI theo từng ván. Kết quả chỉ áp dụng cho cấu hình đã ghi.
 
 - KLIB-CP10a • Lưu biên bản AI đấu AI và kiểm 719 lượt trên nền CP07 — xem KLIB-V5.md.
+
+- KLIB-CP07b • Đối chứng NNUE và tách hai tiến trình Pikafish — xem KLIB-V5.md.

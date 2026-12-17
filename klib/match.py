@@ -16,7 +16,19 @@ def elapsed(ms, seconds, inc):
     return ms - used + inc
 
 
-def trial(folder, players, mode="rapid", *, start=START, lookup=None, limit=500, nodes=None):
+def trial(
+    folder,
+    players,
+    mode="rapid",
+    *,
+    start=START,
+    lookup=None,
+    limit=500,
+    nodes=None,
+    engines=("fairy", "fairy"),
+    threads=1,
+    hash_mb=128,
+):
     folder.mkdir(parents=True, exist_ok=False)
     base, plus = CLOCKS[mode]
     clocks = [base * 1000] * 2
@@ -34,8 +46,14 @@ def trial(folder, players, mode="rapid", *, start=START, lookup=None, limit=500,
     )
     moves = []
     fen = start
-    with UCI(folder / "red.uci") as red, UCI(folder / "black.uci") as black:
+    options = dict(threads=threads, hash_mb=hash_mb)
+    with (
+        UCI(folder / "red.uci", kind=engines[0], **options) as red,
+        UCI(folder / "black.uci", kind=engines[1], **options) as black,
+    ):
         bots = [red, black]
+        game["pids"] = [e.p.pid for e in bots]
+        game["scope"] = "research" if "pika" in engines else "internal"
         game["engines"] = [e.info for e in bots]
         for i in range(limit + 1):
             end = finish(fen, rows)
@@ -111,14 +129,23 @@ if __name__ == "__main__":
     a.add_argument("dest", type=Path)
     a.add_argument("--mode", choices=CLOCKS, default="rapid")
     a.add_argument("--pilot", action="store_true", help="Một ván thử 500.000 nodes mỗi lượt")
+    a.add_argument("--engines", nargs=2, choices=["fairy", "pika"], default=["fairy", "fairy"])
+    a.add_argument("--threads", type=int, default=4)
+    a.add_argument("--hash-mb", type=int, default=512)
+    a.add_argument("--nodes", type=int)
+    a.add_argument("--single", action="store_true")
     args = a.parse_args()
     names = ["Xích Long", "Huyền Cơ"]
     if args.pilot:
         trial(args.dest, names, nodes=500000)
-        raise SystemExit
-    with ThreadPoolExecutor(2) as pool:
-        tasks = [
-            pool.submit(trial, args.dest / key, names[::s], args.mode)
-            for key, s in [("first", 1), ("return", -1)]
-        ]
-        print([t.result() for t in tasks])
+    else:
+        for key, direction in [("", 1)] if args.single else [("first", 1), ("return", -1)]:
+            trial(
+                args.dest / key,
+                names[::direction],
+                args.mode,
+                nodes=args.nodes,
+                engines=args.engines[::direction],
+                threads=args.threads,
+                hash_mb=args.hash_mb,
+            )

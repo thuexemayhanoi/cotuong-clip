@@ -21,3 +21,7 @@ Cả 12 nhóm sách, 18 bảng chính và 17 sheet mới là DRAFT. Hoãn nhập
 ## KLIB-CP10a • Lưu biên bản AI đấu AI và kiểm 719 lượt trên nền CP07
 
 Kế thừa mã cục bộ trên CP07 bbea3a2. Chạy lại python -m klib.audit cho control, rapid/first và rapid/return. Đối chiếu 719/719 nửa nước với từng FEN, bestmove, PV, NNUE và ngân sách gốc. Đảo màu 10+5 được 276 và 256 lượt, cả hai hòa theo WXF 3.2D và 8. Ván thử 187 lượt ngân sách 500.000 nodes còn chờ xử lặp, không đưa vào bảng xếp hạng. 6 thử nghiệm WXF đạt. Xử tự động mọi trường tróc vẫn để mở.
+
+## KLIB-CP07b • Đối chứng NNUE và tách hai tiến trình Pikafish
+
+Đã chạy 32 phép đo 500 nghìn đến 10 triệu nodes, 1/2/4 luồng, 128/512/1024 MiB. 16 kiểm thử đạt. Kiểm từng nước của ván Pikafish đấu Pikafish bằng hai PID độc lập. Ghi cờ research, không dùng mạng này cho kho thương mại. Xem BENCHMARK.md. Các cấu hình theo đồng hồ và theo nút tách riêng.

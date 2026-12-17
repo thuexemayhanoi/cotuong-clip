@@ -16,10 +16,32 @@ def wire(s):
     return down(s)
 
 
-def parse(lines):
+PIKA = "Pikafish-Linux-x86-64-universal"
+PIKA_SHA = "727828293830de8082a80b224bf47b32700c2d1a441908ea11b3c9197178c20c"
+PIKA_NET = "7d13d73569a9b571ba0eb20cf1596247bc2a42738967e61afef6482b231e900e"
+
+
+def iccs(m):
+    if not re.fullmatch("[a-i][0-9][a-i][0-9]", m):
+        raise ValueError(m)
+    return m
+
+
+def confirmation(info):
+    if info["network"] == PIKA_NET:
+        return "NNUE evaluation using pikafish.nnue ("
+    if info["network"] == NET_HASH:
+        return "NNUE evaluation using " + NET + " enabled"
+    if info["network"] is None:
+        return "classical evaluation enabled"
+    raise ValueError("Mạng ngoài danh mục")
+
+
+def parse(lines, pika=False):
+    decode = iccs if pika else wire
     if not lines or not lines[-1].startswith("bestmove "):
         raise ValueError("Thiếu bestmove")
-    best = wire(lines[-1].split()[1])
+    best = decode(lines[-1].split()[1])
     variants = {}
     for l in lines:
         if " pv " not in l or " score " not in l:
@@ -35,7 +57,7 @@ def parse(lines):
             kind=a[j + 1],
             value=int(a[j + 2]),
             bound=next((k for k in ["upperbound", "lowerbound"] if k in a), None),
-            line=[wire(x) for x in a[a.index("pv") + 1 :]],
+            line=[decode(x) for x in a[a.index("pv") + 1 :]],
         )
     if not variants:
         raise RuntimeError("UCI thiếu PV")
@@ -47,7 +69,20 @@ def key(data):
 
 
 class UCI:
-    def __init__(self, log, threads=1, nnue=None, binary=None):
+    def __init__(self, log, threads=1, nnue=None, binary=None, *, kind="fairy", hash_mb=128):
+        if kind not in ("fairy", "pika") or not 1 <= threads <= 4 or not 16 <= hash_mb <= 2048:
+            raise ValueError("Tham số CPU")
+        self.pika = kind == "pika"
+        if self.pika:
+            if (
+                binary
+                or nnue is False
+                or digest(CACHE / PIKA) != PIKA_SHA
+                or digest(CACHE / "pikafish.nnue") != PIKA_NET
+            ):
+                raise ValueError("Sai gói Pikafish")
+            nnue = True
+            binary = CACHE / PIKA
         if nnue is None:
             nnue = (CACHE / NET).is_file() and digest(CACHE / NET) == NET_HASH
         self.file = Path(log)
@@ -65,18 +100,26 @@ class UCI:
             settings = {
                 "UCI_Variant": "xiangqi",
                 "Threads": threads,
-                "Hash": 128,
+                "Hash": hash_mb,
                 "Ponder": "false",
                 "Skill Level": 20,
                 "UCI_LimitStrength": "false",
                 "Move Overhead": 120,
                 "Use NNUE": "true" if nnue else "false",
             }
-            if nnue:
+            if self.pika:
+                if name != "Pikafish 2026-09-06":
+                    raise ValueError(name)
+                for k in ("Skill Level", "UCI_LimitStrength", "Use NNUE", "UCI_Variant"):
+                    del settings[k]
+                settings["EvalFile"] = "pikafish.nnue"
+            elif nnue:
                 if digest(CACHE / NET) != NET_HASH:
                     raise ValueError("Sai SHA-256 NNUE")
                 settings["EvalFile"] = NET
-            if "xiangqi" not in opts.get("UCI_Variant", "") or "MultiPV" not in opts:
+            if (
+                not self.pika and "xiangqi" not in opts.get("UCI_Variant", "").split()
+            ) or "MultiPV" not in opts:
                 raise RuntimeError("Thiếu tùy chọn biến thể hoặc MultiPV")
             for k, v in settings.items():
                 if k not in opts:
@@ -87,7 +130,7 @@ class UCI:
             self.info = dict(
                 version=name,
                 binary=digest(path),
-                network=NET_HASH if nnue else None,
+                network=PIKA_NET if self.pika else NET_HASH if nnue else None,
                 options=settings,
             )
             self.new()
@@ -145,7 +188,10 @@ class UCI:
         restrict=(),
         cache=False,
     ):
-        hist = [up(m) for m in history]
+        hist = [up(iccs(m)) for m in history]
+        if hist:
+            ff.get_san_moves(V, start, hist)
+        encode = iccs if self.pika else up
         fen = ff.get_fen(V, start, hist) if hist else start
         choices = legal(fen)
         if not choices or not set(restrict) <= set(choices) or not 1 <= multi <= 5:
@@ -185,24 +231,22 @@ class UCI:
             self.new()
         offset = self.out.tell()
         self.set("MultiPV", multi)
-        self.send("position fen " + start + (" moves " + " ".join(hist) if hist else ""))
+        self.send(
+            "position fen " + start + (" moves " + " ".join(map(encode, history)) if hist else "")
+        )
         self.send("isready")
         self.read("readyok", 10)
         t = time.monotonic()
         self.send(
-            "go " + budget + (" searchmoves " + " ".join(map(up, restrict)) if restrict else "")
+            "go " + budget + (" searchmoves " + " ".join(map(encode, restrict)) if restrict else "")
         )
         lines = self.read("bestmove ", timeout)
         seconds = time.monotonic() - t
         if clock is not None and seconds >= timeout:
             raise TimeoutError("Hết giờ")
-        if not self.info["network"] and not any("classical evaluation enabled" in l for l in lines):
-            raise RuntimeError("Chưa xác nhận tắt NNUE")
-        if self.info["network"] and not any(
-            "NNUE evaluation using " + NET + " enabled" in l for l in lines
-        ):
-            raise RuntimeError("Chưa xác nhận dùng NNUE")
-        best, pv = parse(lines)
+        if not any(confirmation(self.info) in l for l in lines):
+            raise RuntimeError("Không xác minh được mạng trong lượt tìm")
+        best, pv = parse(lines, self.pika)
         if best not in (restrict or choices):
             raise ValueError(best)
         for v in pv:

@@ -71,3 +71,10 @@ class Protocol(unittest.TestCase):
                 self.assertIn(
                     "classical evaluation", (Path(temp) / "classical").read_text().lower()
                 )
+
+    def test_pikafish_protocol(self):
+        info = "info depth 13 seldepth 20 multipv 1 score cp -11 nodes 909909 nps 600000 time 1516 pv b0c2 e9e8"
+        m, p = parse([info, "bestmove a0a1"], True)
+        self.assertEqual((m, p[0]["line"]), ("a0a1", ["b0c2", "e9e8"]))
+        with self.assertRaises(ValueError):
+            parse([info, "bestmove h10g8"], True)

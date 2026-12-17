@@ -2,7 +2,7 @@ from pathlib import Path
 import json
 import math
 from engine import load, board, step, ff, V, up, legal
-from .uci import key, parse, CLOCKS
+from .uci import key, parse, CLOCKS, PIKA_NET, iccs, confirmation
 from .referee import finish
 from . import digest
 
@@ -25,16 +25,18 @@ def search_proof(record, start, moves, fen, folder):
         f.seek(record["offset"])
         log = f.read(record["end"] - record["offset"]).decode().splitlines()
     restrict = spec["restrict"]
+    pika = spec["engine"]["network"] == PIKA_NET
+    encode = iccs if pika else up
     expected = [
         "> setoption name MultiPV value " + str(spec["multi"]),
-        "> position fen " + start + (" moves " + " ".join(map(up, moves)) if moves else ""),
+        "> position fen " + start + (" moves " + " ".join(map(encode, moves)) if moves else ""),
         "> isready",
         "> go "
         + spec["budget"]
-        + (" searchmoves " + " ".join(map(up, restrict)) if restrict else ""),
+        + (" searchmoves " + " ".join(map(encode, restrict)) if restrict else ""),
     ]
     require([l for l in log if l.startswith("> ")] == expected, "Lệnh UCI")
-    best, pv = parse(log)
+    best, pv = parse(log, pika)
     require(
         best == record["bestmove"] and best in (restrict or legal(fen)) and pv == record["pv"],
         "bestmove/PV",
@@ -42,10 +44,7 @@ def search_proof(record, start, moves, fen, folder):
     require(record["nodes"] == max(x["nodes"] for x in pv), "Số nút")
     for v in pv:
         ff.get_san_moves(V, fen, [up(m) for m in v["line"]])
-    if spec["engine"]["network"]:
-        require(
-            any("NNUE evaluation using xiangqi-c07e94a5c7cb.nnue enabled" in l for l in log), "NNUE"
-        )
+    require(any(confirmation(spec["engine"]) in l for l in log), "Chế độ đánh giá")
 
 
 def audit(folder):
@@ -81,6 +80,8 @@ def audit(folder):
         )
         require(not finish(fens[i], rows[:i]), "Sau kết thúc")
         s = r["search"]
+        if "pids" in game:
+            require(len(set(game["pids"])) == 2 and s["pid"] == game["pids"][j], "PID sai")
         search_proof(s, game["start"], moves[:i], fens[i], folder)
         require(
             s["bestmove"] == m

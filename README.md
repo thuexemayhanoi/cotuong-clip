@@ -13,3 +13,18 @@ python engine.py data/game.pgn --pika --out out/custom.json nhận PGN tọa đ�
 python vision.py image.png w đề xuất FEN từ ảnh ngang studio 16:9 tĩnh. Kiểm thủ công rồi thêm --confirm cùng chuỗi bố trí. Chọn b khi Đen đi. Hai adapter --backend tsoj và --backend raku cần cài riêng mô hình hoặc máy chủ local, chưa thử đầu cuối. Không nhận dạng tự động ảnh điện thoại bất kỳ bằng mẫu nội bộ.
 
 Đọc ARCHITECTURE, BENCHMARK, CHECKPOINT và SKILL trước khi vận hành. MASTER_MATRIX.xlsx là ảnh chụp đợt đầu. Tạo lại sau một giải bằng python matrix.py.
+
+## Kỳ Đài Phong Vân • V5
+
+Tiếp tục trên codex/xiangqi-knowledge-library-v5 từ CP07. Xem KLIB-V5.md và LICENSE_REGISTER.md. Mọi lệnh dưới đây chạy ở gốc repo trên Linux CPU x86-64, Python 3.12. Giữ nguyên dữ liệu và workflow V1–V3. Chọn thư mục mới cho từng giải.
+
+```bash
+bash klib/setup.sh
+source cache/v5/env/bin/activate
+python -m klib.regression
+python -m klib.match out/v5/rapid --mode rapid --threads 4 --hash-mb 512
+python -m klib.audit out/v5/rapid/first
+python -m klib.audit out/v5/rapid/return
+```
+
+Hai ván đổi màu lần lượt, mỗi bên dùng một tiến trình. Tùy chọn --single chạy một ván trong chính thư mục đích. Bỏ --nodes để đấu theo đồng hồ. Dùng PIKA_RESEARCH=1 bash klib/setup.sh riêng cho nghiên cứu nội bộ và chạy python -m klib.bench out/v5/cpu hoặc python -m klib.match out/v5/pika-duel --single --engines pika pika --nodes 1000000. Không dùng mạng pikafish.nnue cho bản thương mại khi chưa có quyền. Phiên bản và SHA bị khóa. Chạy unittest với python -m unittest discover -s klib -t .
