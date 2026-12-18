@@ -104,3 +104,17 @@ Thu tài nguyên ngoài tiến trình bằng `python -m v6.profile_cpu PID --int
 ### Kết quả bản ghép có tiếng
 
 Ghép V6 và niêm phong 277,841 → 140,905 giây (1,97×), trong đó phần hình 248,4 → 109,3 giây (2,27×). Tổng hai thời gian đo 3D và ghép 2.861,441 → 748,701 giây (3,82×) trước hậu kiểm. Cả hai MP4 đạt H.264 BT.709 1920×1080 30 fps và AAC 48 kHz. Mức âm −14,4 LUFS, đỉnh thực −1,6 dBFS, độ lệch 8 ms, SHA luồng AAC trùng, SSIM 0,993753. Cả hai giải mã đủ 2.250 khung, kiểm 53 mẫu bàn, khớp 17/17 mốc của episode kể cả trạng thái đầu đoạn, lệch tối đa 0 khung. Cổng MC đạt với 16 dòng SRT, 57 mốc OCR và 12 đoạn ASR mỗi bản. Đây là thử nghiệm V6 75 giây. Tập dài và Short của bộ đo dùng V5.
+
+## P06 · Đo lại ảnh tĩnh và cổng MC
+
+[Đo P06](v6/evidence/performance/P06.json). Lượt V5 với mã dựng P05. Hai cột tổng từ kiểm đầu vào tới niêm phong, đơn vị giây. Đo cổng MC sau dựng độc lập so với P04 cho mẫu ngắn và P03 cho tập dài, cùng SHA-256 video cho từng cặp. Thời gian P03 có một phần tải kiểm thử ưu tiên thấp. Mỗi cấu hình một lượt.
+
+| Mẫu | CP13 | P06 | Hệ số tổng | MC trước → sau | MC nhanh hơn |
+|---|---:|---:|---:|---:|---:|
+| 15 giây | 31,969 | 15,774 | 2,03× | 17,2 → 10,9 | 1,58× |
+| 75 giây | 82,162 | 41,896 | 1,96× | 42,9 → 28,3 | 1,52× |
+| Short 43,27 giây | 55,868 | 24,745 | 2,26× | 26,9 → 20,4 | 1,32× |
+| Tập 18 phút 21,8 giây | 1.039,845 | 418,471 | 2,48× | 440,3 → 261,4 | 1,68× |
+
+- Xử lý vùng nhân vật sau lúc bàn đứng cho kết quả trùng SHA cả bốn MP4 với các lượt tính toàn ảnh trước đó. Văn bản nhận dạng trùng SHA và đủ lớp ở mọi cặp. Cổng sau dựng vẫn bắt buộc. P06 giảm chi phí thông qua chạy đồng thời, không dùng báo cáo cũ thay cho phép đo. Các lần ghép lại hình đều trùng SHA. Tập dài tái dùng 78/78 đoạn trong 7,631 giây.
+- Mẫu 75 giây đạt 2,29× riêng phần hình nhưng tổng chỉ đạt 1,96×. Ghép và mã hóa AAC còn mất 3,097 giây trên đoạn này và 34,151 giây trên tập dài. Mốc tiếp theo tách AAC ra đo. Chạy `python -m v6.perf_report P06` với thư mục final để tổng hợp.

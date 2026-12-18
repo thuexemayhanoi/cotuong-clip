@@ -193,3 +193,7 @@ Nhánh codex/performance-v6-resume từ 8511c8c. Đã khảo sát hai trình d�
 ## PERF-P05 • Đối chứng 3D và ghép V6
 
 17/17 mốc đúng khung, giải mã đủ 2.250 khung, lệch hình tiếng 8 ms. Cả hai bản thử qua XQW1, SHA, cổng MC và kiểm bàn. Lớp 3D 75 giây đạt 4,25× với CPU llvmpipe, tổng thời gian 3D và ghép đạt 3,82×. Đã sửa lỗi tải biểu tượng và chạy lại probe. Bổ sung kiểm media vào quy trình V6. [Phạm vi](PERFORMANCE_REPORT.md) · [Bằng chứng](v6/evidence/performance/P05.json). Đang đo lại bản V5 sau thay đổi xử lý vùng ảnh tĩnh.
+
+## PERF-P06 • Kiểm lại bốn độ dài
+
+Tối ưu vùng ảnh tĩnh và cổng MC đã qua đối chiếu từng SHA. Tập dài P06 418,471 giây đến niêm phong và 261,4 giây kiểm tên. Mẫu 75 giây 1,96× còn thiếu mục tiêu. Đã xác định bước xử lý AAC có thể chạy song song. [Bảng thời gian](PERFORMANCE_REPORT.md) · [Bằng chứng](v6/evidence/performance/P06.json).

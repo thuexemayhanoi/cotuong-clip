@@ -99,3 +99,7 @@ Năm khung chung 576×928, AI đấu AI. Thời gian renderAt gồm lần khởi
 ## PERF-P05 • V6 trên bốn lõi CPU
 
 [Đo P05](v6/evidence/performance/P05.json). Lớp 3D 75 giây 2.583,6 → 607,796 giây (4,25×), dùng lại cả 12 đoạn mất 2,187 giây. Ghép V6 277,841 → 140,905 giây (1,97×). Tổng hai bước 3,82×. MP4 có AAC cùng SHA, 2.250 khung khớp mốc và SSIM 0,993753. [Điều kiện, mẫu 15 giây và giới hạn](PERFORMANCE_REPORT.md).
+
+## PERF-P06 • Cổng MC và vùng tĩnh
+
+[Đo P06](v6/evidence/performance/P06.json). Tổng kiểm đầu vào tới niêm phong V5 cho 15 giây, 75 giây, Short và tập dài đạt 2,03×, 1,96×, 2,26× và 2,48×. Cổng tên MC trên cùng MP4 dài giảm từ 440,3 xuống 261,4 giây. Cả bốn cặp trùng SHA của luồng nhận dạng và đủ số mốc kiểm.

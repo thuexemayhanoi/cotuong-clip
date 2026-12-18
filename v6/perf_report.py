@@ -76,10 +76,24 @@ if __name__ == "__main__":
     import argparse
 
     parser = argparse.ArgumentParser()
-    parser.add_argument("stage", choices=("P03", "P04"), nargs="?", default="P03")
+    parser.add_argument("stage", choices=("P03", "P04", "P06"), nargs="?", default="P03")
     args = parser.parse_args()
     if args.stage == "P03":
         result = report()
+    elif args.stage == "P06":
+        result = report("final")
+        for case, sample_pair in result["cases"].items():
+            previous = "after" if case == "full" else "next"
+            old, new = [sample(tag, case) for tag in (previous, "final")]
+            same_picture = old["sha256"] == new["sha256"]
+            guards = [read(ROOT / tag / case / f"{CASES[case][0]}.namegate.json") for tag in (previous, "final")]
+            sample_pair["gate_check"] = dict(same_file=same_picture, previous_s=guards[0]["seconds"],
+                same_asr_text=guards[0]["asr_text_sha256"] == guards[1]["asr_text_sha256"],
+                same_layers=guards[0]["layers"] == guards[1]["layers"])
+            result["measurements"].append(dict(case=case, frames=new["frames"], stage="Cổng MC sau dựng",
+                before_s=guards[0]["seconds"], after_s=guards[1]["seconds"], comparable=same_picture,
+                ratio=round(guards[0]["seconds"]/guards[1]["seconds"], 4) if same_picture else None,
+                sha256=new["sha256"], qa="OCR và ASR trên cùng MP4" if same_picture else "Khác MP4, chỉ tham khảo"))
     else:
         short = ("15", "75", "short")
         result = report("next", short)
