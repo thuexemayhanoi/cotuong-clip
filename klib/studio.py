@@ -519,7 +519,7 @@ class Engine:
     CLIP = 800
 
     def __init__(self, plan):
-        self.evals, self.last = None, 0
+        self.evals, self.last, self.over = None, 0, False
         if plan.get("engine_panel") and plan.get("history"):
             from .longform import game, spec, after_search, evaluation
             g = game(spec(plan["episode"]))
@@ -533,7 +533,9 @@ class Engine:
     def text(self, k):
         kind, v = self.evals[k]
         if kind == "mate":
-            return ("BÍ · ĐỎ" if v > 0 else "BÍ · ĐEN"), COL[0] if v > 0 else COL[1]
+            # "BÍ · ĐỎ" dễ đọc thành Đỏ bị bí: ghi rõ bên nào chiếu bí.
+            who = "ĐỎ" if v > 0 else "ĐEN"
+            return (f"{who} ĐÃ CHIẾU BÍ" if self.over else f"{who} CÓ ĐƯỜNG BÍ"), COL[0] if v > 0 else COL[1]
         x = round(v / 100, 1)
         s = "0,0" if x == 0 else f"{x:+.1f}".replace(".", ",")
         return s, cream if abs(v) < 30 else COL[0] if v > 0 else COL[1]
@@ -543,15 +545,18 @@ class Engine:
             return
         if c["kind"] in ("main", "pause"):
             self.last = min(c["ply"], len(self.evals) - 1)
+            self.over = c["kind"] == "main" and not legal(c["after"])
         k = self.last  # nhánh biến/quay lại: giữ điểm ván thật trước nhánh
         l, t, r, b = self.BOX
         d = ImageDraw.Draw(base)
         d.rounded_rectangle(self.BOX, 14, fill=DARK, outline=gold, width=2)
         label(d, (l + r) // 2, t + 26, "MÁY CHẤM · SAU NƯỚC VỪA ĐI", 22, gold)
         s, col = self.text(k)
-        label(d, (l + r) // 2, t + 80, s, 56, col, 1)
+        label(d, (l + r) // 2, t + 80, s, 56 if len(s) <= 6 else 42, col, 1)
         side = self.evals[k][1]
         verdict = "cân bằng" if self.evals[k][0] == "cp" and abs(side) < 30 else ("nghiêng Đỏ" if side > 0 else "nghiêng Đen")
+        if self.evals[k][0] == "mate":
+            verdict = "máy thấy thế thắng " + ("Đỏ" if side > 0 else "Đen")
         label(d, (l + r) // 2, t + 128, f"Lượt {k}  •  {verdict}" if k else "Thế xuất phát  •  " + verdict, 24, cream)
         x0, x1, y0, y1 = l + 22, r - 22, t + 150, t + 174
         mid = (x0 + x1) / 2 + self.value(k) / self.CLIP * (x1 - x0) / 2

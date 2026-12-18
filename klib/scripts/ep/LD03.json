@@ -3,19 +3,118 @@
  "source": "history/LD03",
  "history": "LD03",
  "brand": "Lâm Dịch Tiên – Vô Địch Trung Pháo",
- "title": "Liên Học Chính – Lâm Dịch Tiên",
+ "title": "Lâm Dịch Tiên cầm Đen: Pháo đầu đối Pháo đầu và ván cờ lật ngược nhiều lần",
  "opening": "",
  "seconds": [
   900,
-  1500
+  1790
  ],
  "want": 2066,
  "chapters": {
-  "0": "Ván cờ có thật"
+  "0": "Ván cờ có thật",
+  "1": "Pháo đầu đối Pháo đầu",
+  "9": "Xe Đỏ lấy tốt",
+  "13": "Tranh tiên cánh biên",
+  "23": "Đen giành quyền chủ động",
+  "29": "Mã Đen vào trung lộ",
+  "37": "Mã Đỏ lao lên",
+  "40": "Thế cờ lật ngược",
+  "46": "Sai lầm nối sai lầm",
+  "51": "Đổi pháo giữa bàn",
+  "55": "Đen siết cánh trái",
+  "62": "Pháo Đen vượt ải",
+  "71": "Ăn xe đổi chiều",
+  "77": "Chiếu tướng cuối ván"
  },
- "windows": [],
- "branches": {},
- "pauses": {},
+ "windows": [
+  [
+   9,
+   12
+  ],
+  [
+   19,
+   23
+  ],
+  [
+   24,
+   28
+  ],
+  [
+   50,
+   54
+  ],
+  [
+   69,
+   74
+  ],
+  [
+   77,
+   82
+  ]
+ ],
+ "branches": {
+  "37": {
+   "line": [
+    "g4g5",
+    "f3g3"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Tốt 3 tiến 1, máy thử đẩy tốt qua sông.",
+    "Đen đáp Xe 6 bình 7, máy chấm thế cờ chỉ nhích nhẹ về Đen."
+   ],
+   "back": "Trở về ván thật, Đỏ đã đi Mã 3 tiến 2."
+  },
+  "47": {
+   "line": [
+    "g6f6",
+    "d9e8"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Tốt 3 bình 4, máy thử cho tốt đi ngang áp sát.",
+    "Đen đáp Sĩ 4 tiến 5, máy chấm thế cờ nghiêng hẳn về Đỏ."
+   ],
+   "back": "Trở về ván thật, Đỏ đã đi Pháo 4 bình 3."
+  },
+  "55": {
+   "line": [
+    "a3c2",
+    "a5g5"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Mã 9 thoái 7, máy thử rút mã về giữ nhà.",
+    "Đen đáp Xe 1 bình 7, máy chấm thế cờ gần cân bằng."
+   ],
+   "back": "Trở về ván thật, Đỏ đã đi Xe 9 bình 8."
+  },
+  "71": {
+   "line": [
+    "f4f6",
+    "e3e6"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Xe 4 tiến 2, máy thử đẩy xe lên phía trước.",
+    "Đen đáp Pháo trước thoái 3, máy chấm Đen vẫn hơn rõ nhưng nhẹ hơn nước đã đi."
+   ],
+   "back": "Trở về ván thật, Đỏ đã đi Xe 8 tiến 5."
+  },
+  "75": {
+   "line": [
+    "f3e5",
+    "c4c3"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Mã 4 tiến 5, máy thử đưa mã vào trung lộ.",
+    "Đen đáp Xe 3 tiến 1, máy chấm thế cờ vẫn nghiêng hẳn về Đen."
+   ],
+   "back": "Trở về ván thật, Đỏ đã lùi Pháo 5 thoái 1."
+  }
+ },
+ "pauses": {
+  "14": 5,
+  "30": 5,
+  "38": 5,
+  "56": 5
+ },
  "pace": {
   "classes": {
    "1": "opening",

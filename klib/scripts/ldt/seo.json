@@ -3,8 +3,14 @@
   "title": "Pháo đầu Mã đội hoành Xe: Lâm Dịch Tiên thắng Thần Mã Vương Hạo Nhiên",
   "hook": "XE GÕ CỔNG CUNG",
   "keyword": "pháo đầu mã đội hoành xe",
-  "extra_tags": ["pháo đầu mã đội", "pháo đầu mã đội phá bình phong mã", "trung pháo đối bình phong mã",
-                 "pháo đầu hoành xe", "trung pháo bàn đầu mã", "cờ tướng pháo đầu mã đội hay nhất"],
+  "extra_tags": [
+   "pháo đầu mã đội",
+   "pháo đầu mã đội phá bình phong mã",
+   "trung pháo đối bình phong mã",
+   "pháo đầu hoành xe",
+   "trung pháo bàn đầu mã",
+   "cờ tướng pháo đầu mã đội hay nhất"
+  ],
   "angle": "Tập mở màn loạt Lâm Dịch Tiên – Vô Địch Trung Pháo: Pháo đầu, Mã bàn đầu (Mã đội), Xe ngang và tốt giữa dồn vào trục giữa trước thế bình phong mã của Đen, rồi song pháo và cặp Xe kết thúc ván ở lượt 39.",
   "ask": "Nước nào trong ván này đáng nhớ nhất: Mã bắt Pháo, Xe ngang nhập trận hay Xe gõ cổng cung?",
   "short": {
@@ -12,6 +18,48 @@
    "title": "Pháo đầu chồng pháo phá cung: Đỏ đi nước nào? #shorts",
    "hook": "ĐỎ ĐI NƯỚC NÀO?",
    "after": "SONG PHÁO PHÁ CUNG"
+  }
+ },
+ "LD02": {
+  "title": "Tiên nhân chỉ lộ đối binh: Lâm Dịch Tiên cầm Đen, Xe ăn Sĩ chiếu tướng",
+  "hook": "XE ĂN SĨ CHIẾU TƯỚNG",
+  "keyword": "tiên nhân chỉ lộ đối binh",
+  "extra_tags": [
+   "tiên nhân chỉ lộ",
+   "tiên nhân chỉ lộ đối binh cuộc",
+   "tiên nhân chỉ lộ đi hậu",
+   "cờ tướng xe ngang",
+   "danh thủ cờ tướng thực chiến",
+   "kỳ phổ cờ tướng cận đại"
+  ],
+  "angle": "Tập 2 loạt Lâm Dịch Tiên – Vô Địch Trung Pháo: Lâm Dịch Tiên cầm quân Đen trước Tiên nhân chỉ lộ của Thẩm Văn Huỳnh, đưa Xe ngang vào cuộc tranh trung lộ, rồi Xe ăn Sĩ chiếu tướng và đổi Xe ở hiệp 19–20. Kỳ phổ dừng ở lượt 50, kết quả ghi nhận Đen thắng.",
+  "ask": "Quý vị chọn nước nào đẹp nhất: Xe ngang ăn Pháo, Xe ăn Sĩ chiếu tướng hay pha đổi Xe?",
+  "short": {
+   "ply": 22,
+   "title": "Xe ngang ăn Pháo: Đen đi nước nào? #shorts",
+   "hook": "ĐEN ĐI NƯỚC NÀO?",
+   "after": "XE NGANG ĂN PHÁO"
+  }
+ },
+ "LD03": {
+  "title": "Thuận pháo hoành xe đi hậu: Lâm Dịch Tiên thắng Liên Học Chính năm 1950",
+  "hook": "ĐI HẬU VẪN THẮNG",
+  "keyword": "thuận pháo hoành xe",
+  "extra_tags": [
+   "thuận pháo",
+   "thuận pháo đi hậu thắng",
+   "thuận pháo hoành xe đối trực xe",
+   "cờ tướng thuận pháo",
+   "pháo đầu đối pháo đầu",
+   "danh thủ cờ tướng thực chiến"
+  ],
+  "angle": "Tập 3: ván năm 1950 ở Thượng Hải (kỳ phổ ghi là trận cờ từ thiện). Lâm Dịch Tiên cầm Đen đáp Pháo đầu bằng Pháo đầu cùng cánh (thuận pháo) và Xe ngang trước Xe thẳng của Liên Học Chính; thế cờ đổi chiều nhiều lần trước khi Đen kết thúc ở lượt 82.",
+  "ask": "Theo quý vị, nước nào làm thế cờ lật ngược: Mã vào trung lộ, Pháo vượt ải hay Xe ăn Xe?",
+  "short": {
+   "ply": 30,
+   "title": "Thuận pháo hoành xe: Mã Đen nhảy vào đâu? #shorts",
+   "hook": "ĐEN ĐI NƯỚC NÀO?",
+   "after": "MÃ VÀO TRUNG LỘ"
   }
  }
 }

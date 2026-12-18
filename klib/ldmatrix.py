@@ -43,6 +43,13 @@ HOLD = [
 ]
 
 
+# Tập cần chủ kênh quyết trước khi dựng tiếp (không tự hạ chuẩn để chạy).
+OWNER = {
+    "LD04": "124 lượt: tối thiểu theo nhịp đề bài (khai cuộc 5 s, trung cuộc 10 s, then chốt 20 s) + mở/kết ≈ 31 phút, "
+            "vượt trần 30 phút. Lời API đủ 124 lượt ước 37:28, 20 câu chờ sửa (API bị chặn). Đề xuất chia 2 tập (lượt 1–62, 63–124) hoặc cho phép tập dài hơn.",
+}
+
+
 def load(path, default=None):
     p = ROOT / path
     return json.loads(p.read_text()) if p.is_file() else default
@@ -88,14 +95,16 @@ def build(dest):
         ["Cập nhật", date.today().isoformat()],
         ["Quy tắc nguồn", "Mỗi nước, điểm dừng và kết quả phải có ≥2 trang kỳ phổ khác nhau; thiếu hoặc mâu thuẫn → HOLD"],
         ["Quy tắc lời bình", "Không bịa lịch sử, không gán suy nghĩ/lời nói cho người thật; nhánh máy tách khỏi nước thật"],
-        ["Ván đã đủ chuẩn", "=COUNTIF(Ky_pho!B:B,\"QA_PASS\")+COUNTIF(Ky_pho!B:B,\"READY\")+COUNTIF(Ky_pho!B:B,\"IN_PROGRESS\")"],
+        ["Ván đã đủ chuẩn", "=COUNTIF(Ky_pho!B:B,\"QA_PASS\")+COUNTIF(Ky_pho!B:B,\"QA_FAIL\")+COUNTIF(Ky_pho!B:B,\"READY\")+COUNTIF(Ky_pho!B:B,\"IN_PROGRESS\")+COUNTIF(Ky_pho!B:B,\"BLOCKED_OWNER_DECISION\")"],
         ["Ván HOLD (ứng viên)", "=COUNTA(HOLD!A:A)-1"],
         ["Ngân sách API loạt (USD, trần đã duyệt cộng V6)", base.get("v6_extra_budget_usd", NA)],
         ["Đã chi cho loạt LDT (USD)", "=Chi_phi!F" + str(len(ld_cost) + 2)],
         ["OWNER GATE 1", "BLOCKED_OWNER_DECISION: '10 ván cờ đã cung cấp' không có trong tin nhắn, repo hay tệp tải lên. "
                          "Đã tự chọn 4 ván đủ 2 nguồn. Cần Tổng Thống gửi 10 ván, hoặc duyệt chuẩn 1 nguồn sách 弈乘 cho LD05–LD10."],
         ["OWNER GATE 2", "Duyệt LICENSE_REGISTER mục xqdao.com và wxf.ca (wukong-xiangqi, MIT) trước phát hành"],
-    ]
+        ["OWNER GATE 3", "API Anthropic báo 'đã chạm giới hạn chi tiêu đã đặt' (mở lại 01/01/2027) dù sổ chi loạt chưa tới trần: "
+                         "nâng giới hạn trong Console là quyết định của chủ tài khoản. Trong lúc chờ, lời bổ sung và chấm Vision làm trong phiên, ghi rõ."],
+    ] + [[f"OWNER GATE {code}", "BLOCKED_OWNER_DECISION: " + why] for code, why in OWNER.items()]
     sheet(wb, "Tong_quan", ["Mục", "Giá trị"], over, [34, 120], first=True)
 
     # 2. Kỳ phổ
@@ -109,8 +118,13 @@ def build(dest):
         spec = load(f"klib/scripts/ep/{code}.json", {})
         qa = load(f"out/v5/{code}.qa.json")
         gate = load(f"out/v5/{code}.namegate.json")
-        status = "QA_PASS" if (qa and gate and gate.get("status") == "PASS" and (OUT / "goi_ldt").exists()) else \
-            ("IN_PROGRESS" if (EP / f"{code}.txt").exists() else "READY")
+        score = load(f"out/v5/{code}.score.json")
+        if code in OWNER:
+            status = "BLOCKED_OWNER_DECISION"
+        elif score and qa and gate and gate.get("status") == "PASS":
+            status = "QA_PASS" if score.get("passed") else "QA_FAIL"
+        else:
+            status = "IN_PROGRESS" if (EP / f"{code}.txt").exists() else "READY"
         s = rec["sources"]
         seal = load(f"out/v5/history/{code}/seal.json", {})
         rows.append([code, status, rec["red"]["name"], rec["black"]["name"], f"{rec['red']['zh']} – {rec['black']['zh']}",
@@ -173,6 +187,10 @@ def build(dest):
         sc = load(f"out/v5/{code}.score.json")
         for c in (sc or {}).get("criteria", []):
             qa_rows.append([code, c["name"], c["max"], c["score"], c["evidence"]])
+        if sc:
+            a, b = len(qa_rows) - len(sc["criteria"]) + 2, len(qa_rows) + 1
+            qa_rows.append([f"{code} tổng", "PASS" if sc["passed"] else "FAIL", f"=SUM(C{a}:C{b})", f"=SUM(D{a}:D{b})",
+                            f"Ngưỡng đạt ≥ 85/100; chấm hình: {sc.get('vision_mode', 'api')}; video sha256 {sc['sha256'][:16]}"])
 
     sheet(wb, "Ky_pho", ["Mã", "Trạng thái", "Đỏ", "Đen", "Hán tự", "Kết quả", "Số lượt", "Năm/Thời kỳ", "Nơi", "Mục kỳ phổ",
                          "Nguồn nước 1", "Nguồn nước 2", "Kiểm kỳ phổ", "Niêm phong máy (sha)", "Ghi chú"], rows,
@@ -206,11 +224,15 @@ def build(dest):
           [20, 22, 18, 10, 10, 10])
     m = len(qa_rows)
     sheet(wb, "QA", ["Mã", "Tiêu chí", "Tối đa", "Điểm", "Bằng chứng"],
-          qa_rows + ([["Tổng", "", f"=SUM(C2:C{m + 1})", f"=SUM(D2:D{m + 1})", "Ngưỡng đạt ≥ 85/100"]] if m else []),
+          qa_rows,
           [7, 34, 8, 8, 90])
     sheet(wb, "Checkpoint", ["Mốc", "Nội dung", "Commit"], [
         ["LDT CP01", "Records LD01–LD04 (wxf.ca + xqdao.com), verify, analyse, audit; trần API +10 USD", "a7f0f7d"],
         ["LDT CP02", "Kịch bản LD01 (API), cân bằng giọng, khâu dựng 3D, gói SEO và Shorts", "xem git log"],
+        ["LDT CP03", "ldqa (chấm 100 điểm), ldmatrix, kiểm phụ đề trước dựng, LICENSE_REGISTER", "xem git log"],
+        ["LDT CP04", "Bảng máy chấm + đồ thị lợi thế, màn dừng lớn, 3D sáng hơn, sửa ký hiệu hai quân cùng cột", "xem git log"],
+        ["LDT CP05", "LD01 QA_PASS 93,2/100 (85,7 khi chưa tính chấm hình); nhãn chiếu bí rõ bên; bước tune cân nhịp/thời lượng; "
+                     "API chạm hạn mức tài khoản → chấm hình và câu bổ sung làm trong phiên; LD02–LD03 đang dựng; LD04 chờ chủ kênh", "xem git log"],
     ], [12, 90, 14])
     wb.save(dest)
     print(dest, "sheets", wb.sheetnames)

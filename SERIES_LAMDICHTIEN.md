@@ -6,10 +6,10 @@ Loạt tập dài 15–30 phút, 1920×1080, 30 fps trên kênh Kỳ Đài Phong
 
 | Mã | Ván | Nguồn nước (2 trang) | Trạng thái |
 |---|---|---|---|
-| LD01 | Lâm Dịch Tiên – Vương Hạo Nhiên, Đỏ thắng, 39 lượt | wxf.ca 26459, xqdao 54471 | Đang dựng / QA |
-| LD02 | Thẩm Văn Huỳnh – Lâm Dịch Tiên, Đen thắng, 50 lượt | wxf.ca 26472, xqdao 54508 | Đã chuẩn bị (facts, brief) |
-| LD03 | Liên Học Chính – Lâm Dịch Tiên, Đen thắng, 82 lượt, Thượng Hải 1950 | wxf.ca 28934, xqdao 31507 | Đã chuẩn bị |
-| LD04 | Lâm Dịch Tiên – Lý Khánh Toàn, Đen thắng, 124 lượt | wxf.ca 26460, xqdao 54463 | Đã chuẩn bị |
+| LD01 | Lâm Dịch Tiên – Vương Hạo Nhiên, Đỏ thắng, 39 lượt | wxf.ca 26459, xqdao 54471 | **QA_PASS 93,2/100** (15:03, Shorts 58,5 s) |
+| LD02 | Thẩm Văn Huỳnh – Lâm Dịch Tiên, Đen thắng, 50 lượt | wxf.ca 26472, xqdao 54508 | Đang dựng (lời xong, nhịp 0,92, 17:58) |
+| LD03 | Liên Học Chính – Lâm Dịch Tiên, Đen thắng, 82 lượt, Thượng Hải 1950 | wxf.ca 28934, xqdao 31507 | Lời xong (ước 29:49, bỏ 5 nhánh cho vừa 30 phút), chờ dựng |
+| LD04 | Lâm Dịch Tiên – Lý Khánh Toàn, Đen thắng, 124 lượt | wxf.ca 26460, xqdao 54463 | **BLOCKED_OWNER_DECISION**: nhịp tối thiểu ≈ 31 phút > trần 30 phút; lời đủ 124 lượt (API) ước 37:28, 20 câu chờ sửa |
 | LD05–LD10 | — | — | **HOLD**: chờ chủ kênh |
 
 **Chưa nhận được “10 ván cờ đã cung cấp”** (không có trong tin nhắn, repo hay tệp tải lên). Bốn ván trên do nghiên cứu tìm ra và đủ chuẩn 2 trang. 11 ván khác chỉ có một trang hoặc mâu thuẫn, xem trang `HOLD` trong `LAM_DICH_TIEN_MASTER_MATRIX.xlsx`. Để mở LD05–LD10, chủ kênh chọn một trong hai cách: gửi 10 ván, hoặc duyệt chuẩn một nguồn sách 弈乘 (bản chép trên xqdao.com).
@@ -37,6 +37,8 @@ python -m klib.ldt prep LD0x      # deep + facts + nhịp
 python -m klib.ldt brief LD0x     # chia 2 phần, ứng viên dừng
 python -m klib.ldt write LD0x     # API, 2 phần (trần chung v6/claude_api.py)
 python -m klib.ldt fix LD0x       # sửa câu bị bộ kiểm từ chối (API), cân bằng giọng, check
+python -m klib.ldt tune LD0x      # ≤ 29:50: bỏ nhánh ở lượt vượt khung; lượt quá ngắn: thêm 1 câu bám facts, kiểm lại
+python -m klib.ldt run LD0x       # trọn chuỗi tune → giọng → timeline → 3D → dựng → SEO → Shorts → QA
 python -m klib.ldt voice LD0x     # build + TTS 4 luồng
 python -m klib.ldt timeline LD0x  # phối tiếng, kiểm phụ đề 2 dòng, báo cáo nhịp
 python -m klib.ldt battle LD0x    # 3D V6 cho ≤3 đoạn, cổng đồng bộ
@@ -55,4 +57,6 @@ python -m klib.ldmatrix           # LAM_DICH_TIEN_MASTER_MATRIX.xlsx
 
 ## Chi phí API
 
-Trần chung V6 + loạt này 40 USD (`v6/evidence/api_baseline.json`). Không tự tăng trần. Chi tiết từng lần gọi ở trang `Chi_phi` của Matrix và `v6/evidence/api_cost_ledger.jsonl`.
+Trần chung V6 + loạt này 40 USD (`v6/evidence/api_baseline.json`). Không tự tăng trần.
+
+**18/12/2026:** API Anthropic trả 400 “đã chạm giới hạn chi tiêu đã đặt, mở lại 01/01/2027” khi sổ chi mới 18,45/40 USD (loạt LDT 7,47 USD): đó là hạn mức cấp tài khoản do chủ tài khoản đặt trong Console, không tự nâng. Trong lúc chờ: câu bổ sung nhịp (LD02, 15 câu) và chấm khả năng đọc (thay Vision API) làm trong phiên, qua cùng bộ kiểm; `score.json` ghi `vision_mode` và bản chấm chỉ được nhận khi khớp sha256 của master và đúng các ảnh `ldqa` trích. LD04 phần 1 từng bị cắt ở 48k token (mất 1,10 USD); trần token mỗi phần nâng lên 96k. Chi tiết từng lần gọi ở trang `Chi_phi` của Matrix và `v6/evidence/api_cost_ledger.jsonl`.

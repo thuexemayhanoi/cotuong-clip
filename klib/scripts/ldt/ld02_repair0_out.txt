@@ -1,0 +1,12 @@
+```text
+34|9|B|Theo máy, nước Xe 6 tiến 3 mới là lựa chọn hay hơn, tiếp tục dùng Xe ngang vừa ra và giữ thế cờ gần cân bằng.
+48|13|A|Đỏ đi Tượng 3 tiến 1, một nước phòng thủ, trong khi máy thích Mã 4 tiến 5 hơn.
+52|14|A|Đen ăn tốt, Đỏ còn 4 tốt so với 5 tốt của Đen, các quân lớn của mỗi bên vẫn đủ.
+70|20|A|Đen đáp Xe 9 bình 7, Xe chạy ngang, trùng nước máy chọn.
+96|25|B|Quân số gần tương đương, Đỏ còn 4 tốt so với 3 tốt của Đen, vậy mà máy vẫn chấm nghiêng rõ về Đen.
+102|28|A|Đen đi Xe 7 tiến 3, trùng nước máy chọn, thanh kiếm nhích lên phía trước.
+113|32|A|Đen đi Xe 6 tiến 5, trùng nước máy chọn, thanh kiếm áp sát phía trước.
+127|36|A|Đen đi Tướng 5 bình 6, Tướng Đen rời trung lộ, trong khi máy thích Pháo 8 tiến 4 hơn.
+163|43|A|Đỏ chuyển Pháo 5 bình 8, khẩu Pháo rời trung lộ.
+176|47|B|Theo máy, nên đi Xe 3 bình 2, giữ mức chênh như trước nước này.
+```

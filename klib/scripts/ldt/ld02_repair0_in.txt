@@ -1,0 +1,34 @@
+windows: [[14, 15], [21, 25], [38, 42], [47, 49]]
+dòng facts lượt 0: Ván đấu có thật, kỳ phổ lịch sử, không phải AI đấu AI. Đỏ: Thẩm Văn Huỳnh (Giang Tô); Đen: Lâm Dịch Tiên (Vĩnh Gia, Chiết Giang). Giải: Đối cục danh gia cận đại (kho kỳ phổ không ghi tên giải, năm hay nơi đấu). Kết quả theo kỳ phổ: Đen thắng. Kỳ phổ có 50 lượt, dừng ở hiệp 25; cách kết thúc chưa đủ 2 nguồn xác nhận. Kỳ phổ đối chiếu 2 nguồn độc lập (wxf.ca, xqdao.com): mỗi nước có ít nhất 2 nguồn trùng khớp, điểm dừng có 2 nguồn, kết quả có 2 nguồn. Máy Fairy-Stockfish NNUE chấm sau ván, 1000000 nút mỗi thế; máy chỉ chấm, không chọn nước. Bối cảnh đã kiểm: Theo tiểu sử danh thủ cờ tướng các thời kỳ, Lâm Dịch Tiên sinh năm 1879, mất năm 1969, người Vĩnh Gia, Chiết Giang; tên gốc là Cấn Quý. Bối cảnh đã kiểm: Cũng theo tiểu sử đó, ông giỏi dùng Pháo đầu, thường ra tay trước và tấn công dữ dội, nên được gọi là Vô Địch Trung Pháo. Bối cảnh đã kiểm: Một bài tiểu sử khác mô tả thế trận quen dùng của ông là Pháo đầu với Xe ngang, Xe thẳng và Mã bàn đầu, liên tục tấn công. Có 11 lần ăn quân, lần cuối ở lượt 49.
+
+[34] 9|B|Theo máy, Xe 6 tiến 3 tốt hơn, tiếp tục dùng Xe ngang vừa ra và giữ thế cờ gần cân bằng.
+  lỗi: sai sự kiện ('Số quân sai', 9, '3', 'tốt')
+  facts lượt 9: hiệp 5; Đỏ (Thẩm Văn Huỳnh); Mã 3 tiến 4; sau nước này máy chấm [-144] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Xe 6 tiến 3 hơn (máy chấm [-2] cho Đỏ); máy đánh giá: nước kém chính xác
+[48] 13|A|Đỏ đi Tượng 3 tiến 1, một nước phòng thủ dời Tượng sang lộ 1.
+  lỗi: số không có trong facts {'1': 1}
+  facts lượt 13: hiệp 7; Đỏ (Thẩm Văn Huỳnh); Tượng 3 tiến 1; sau nước này máy chấm [-95] cho Đỏ; máy thích Mã 4 tiến 5 hơn (máy chấm [-75] cho Đỏ)
+[52] 14|A|Đen tạm hơn 1 tốt: Đỏ còn 4 tốt, Đen còn 5 tốt, các quân lớn của mỗi bên vẫn đủ.
+  lỗi: sai sự kiện ('Số quân sai', 14, '1', 'tốt')
+  facts lượt 14: hiệp 7; Đen (Lâm Dịch Tiên); Tốt 7 tiến 1; ăn tốt Đỏ; sau nước này máy chấm [-47] cho Đỏ; máy thích Xe 1 bình 8 hơn (máy chấm [-95] cho Đỏ); Đỏ còn 2 xe, 2 mã, 2 pháo, 4 tốt, 2 sĩ, 2 tượng; Đen còn 2 xe, 2 mã, 2 pháo, 5 tốt, 2 sĩ, 2 tượng
+[70] 20|A|Đen đáp Xe 9 bình 7, Xe chạy ngang sang lộ 7, trùng nước máy chọn.
+  lỗi: số không có trong facts {'7': 1}
+  facts lượt 20: hiệp 10; Đen (Lâm Dịch Tiên); Xe 9 bình 7; sau nước này máy chấm [-172] cho Đỏ; trùng nước máy chọn
+[96] 25|B|Quân số gần tương đương, Đỏ còn nhiều hơn 1 tốt, vậy mà máy vẫn chấm nghiêng rõ về Đen.
+  lỗi: sai sự kiện ('Số quân sai', 25, '1', 'tốt')
+  facts lượt 25: hiệp 13; Đỏ (Thẩm Văn Huỳnh); Pháo 5 tiến 4; ăn mã Đen; pháo bắn qua ngòi tốt; chiếu; sau nước này máy chấm [-278] cho Đỏ; trùng nước máy chọn; máy đánh giá: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai; Đỏ còn 2 xe, 1 mã, 1 pháo, 4 tốt, 2 sĩ, 2 tượng; Đen còn 2 xe, 2 pháo, 3 tốt, 2 sĩ, 2 tượng; chiêu có thể gọi tên: Cờ Hồng Vượt Ải (Pháo vượt sông qua tốt nhà, ăn quân mà không thể bị bắt lại ngay trên ô đích.)
+  biến lượt 25: thay vì Pháo 5 tiến 4 (máy chấm [-316] cho Đỏ), có thể đi Xe 9 tiến 2, Đen đáp Mã 5 tiến 4 (máy chấm [-1042] cho Đỏ); [nước: a0a2 e6d4]; nước đã đi tốt hơn hoặc ngang
+[102] 28|A|Đen tiến Xe 7 tiến 3, trùng nước máy chọn, thanh kiếm trên lộ 7 nhích lên phía trước.
+  lỗi: số không có trong facts {'7': 1}
+  facts lượt 28: hiệp 14; Đen (Lâm Dịch Tiên); Xe 7 tiến 3; sau nước này máy chấm [-291] cho Đỏ; trùng nước máy chọn
+[113] 32|A|Đen tiến Xe 6 tiến 5, trùng nước máy chọn, thanh kiếm lộ 6 áp sát phía trước.
+  lỗi: số không có trong facts {'6': 1}
+  facts lượt 32: hiệp 16; Đen (Lâm Dịch Tiên); Xe 6 tiến 5; sau nước này máy chấm [-315] cho Đỏ; trùng nước máy chọn
+[127] 36|A|Đen đi Tướng 5 bình 6, Tướng Đen rời trung lộ, dời sang lộ 6.
+  lỗi: số không có trong facts {'6': 1}
+  facts lượt 36: hiệp 18; Đen (Lâm Dịch Tiên); Tướng 5 bình 6; sau nước này máy chấm [-260] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Pháo 8 tiến 4 hơn (máy chấm [-356] cho Đỏ); máy đánh giá: nước kém chính xác
+[163] 43|A|Đỏ chuyển Pháo 5 bình 8, khẩu Pháo rời trung lộ dời sang lộ 8.
+  lỗi: số không có trong facts {'8': 1}
+  facts lượt 43: hiệp 22; Đỏ (Thẩm Văn Huỳnh); Pháo 5 bình 8; sau nước này máy chấm [-272] cho Đỏ; máy thích Xe 3 tiến 2 hơn (máy chấm [-251] cho Đỏ)
+[176] 47|B|Theo máy, Xe 3 bình 2 tốt hơn nhiều, giữ mức chênh như trước nước này.
+  lỗi: sai sự kiện ('Số quân sai', 47, '2', 'tốt')
+  facts lượt 47: hiệp 24; Đỏ (Thẩm Văn Huỳnh); Tốt 5 tiến 1; sau nước này máy chấm [-595] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Xe 3 bình 2 hơn (máy chấm [-294] cho Đỏ); máy đánh giá: sai lầm nặng

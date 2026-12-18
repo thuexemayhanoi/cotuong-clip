@@ -1,0 +1,5 @@
+```text
+15|0|A|Một bài tiểu sử kể mùa đông năm 1951, trà lâu Nhất Gia Xuân mời Lâm Dịch Tiên và Liên Học Chính đấu biểu diễn.
+17|0|A|Quý vị lưu ý: kỳ phổ ghi năm 1950, còn bài tiểu sử kể mùa đông năm 1951.
+328|82|A|Đen đáp Xe 6 bình 4, trùng nước máy chọn; đến đây hết kỳ phổ, Đen thắng.
+```

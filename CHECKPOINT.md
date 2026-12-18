@@ -1,3 +1,10 @@
+# LDT-CP05 • 18/12/2026 • Lâm Dịch Tiên – Vô Địch Trung Pháo • LD01 QA_PASS • REVIEW, chưa đăng
+- **LD01** (Lâm Dịch Tiên – Vương Hạo Nhiên, 39 lượt): 15:03, 1080p30, bảng máy chấm + đồ thị lợi thế, 4 màn dừng 5 s, 3 đoạn 3D lệch 0 khung, −14,4 LUFS / −1,0 dBTP, cổng tên MC PASS (OCR 311 khung, ASR 903 s). QA **93,2/100** (85,7 chưa tính chấm hình). Shorts LD01S 58,5 s PASS. Gói `out/v5/goi_ldt/01_LD01` (SRT 303 dòng, bìa, JSON).
+- Nhãn máy khi có đường bí ghi rõ bên: “ĐỎ CÓ ĐƯỜNG BÍ” / “ĐỎ ĐÃ CHIẾU BÍ” (bản trước “BÍ · ĐỎ” dễ hiểu ngược; đã dựng lại).
+- Bước mới `klib.ldt tune`: tập ≤ 29:50, lượt quá ngắn thêm một câu bám facts. LD02 nhịp ước 0,92, đang dựng; LD03 ước 29:49 (bỏ 5 nhánh), chờ dựng.
+- **Chặn:** API chạm hạn mức tài khoản (mở lại 01/01/2027) dù sổ chi 18,45/40 USD → chờ chủ tài khoản; chấm hình và câu bổ sung làm trong phiên, ghi `vision_mode`. **LD04** 124 lượt: nhịp tối thiểu ≈ 31 phút > 30 phút; lời đủ 124 lượt ước 37:28 → BLOCKED_OWNER_DECISION (đề xuất chia 2 tập). LD05–LD10 HOLD (chưa nhận 10 ván).
+- Matrix: `LAM_DICH_TIEN_MASTER_MATRIX.xlsx` (11 trang, recalc 0 lỗi). Không đăng, không tự tăng ngân sách.
+
 # KLIB-CP21 • 17/12/2026 • Gói SEO 25 video lưu lên Google Drive • REVIEW, chưa đăng
 
 Tiếp nối CP20. Chủ kênh yêu cầu lưu gói SEO lên Google Drive, không tải 25 video.

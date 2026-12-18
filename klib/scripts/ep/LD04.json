@@ -3,7 +3,7 @@
  "source": "history/LD04",
  "history": "LD04",
  "brand": "Lâm Dịch Tiên – Vô Địch Trung Pháo",
- "title": "Lâm Dịch Tiên – Lý Khánh Toàn",
+ "title": "Lâm Dịch Tiên nắm thế lớn theo máy, vì sao ván cờ có thật lại lật ngược?",
  "opening": "",
  "seconds": [
   900,
@@ -11,11 +11,165 @@
  ],
  "want": 2786,
  "chapters": {
-  "0": "Ván cờ có thật"
+  "0": "Ván cờ có thật",
+  "1": "Pháo đầu khai trận",
+  "13": "Đột phá trung lộ",
+  "19": "Mã vượt sông",
+  "25": "Pháo Xe dồn ép",
+  "29": "Chuỗi nước hụt nhịp",
+  "36": "Xe Đen diệt pháo",
+  "39": "Ưu thế tan biến",
+  "43": "Đen lật thế cờ",
+  "53": "Pháo săn tốt biên",
+  "61": "Quét ngà chiếu tướng",
+  "84": "Cung Đỏ lung lay",
+  "100": "Đổi xe trung lộ",
+  "111": "Lưới chiếu siết dần"
  },
- "windows": [],
- "branches": {},
- "pauses": {},
+ "windows": [
+  [
+   14,
+   16
+  ],
+  [
+   42,
+   46
+  ],
+  [
+   61,
+   64
+  ],
+  [
+   100,
+   102
+  ],
+  [
+   114,
+   118
+  ],
+  [
+   119,
+   124
+  ]
+ ],
+ "branches": {
+  "14": {
+   "line": [
+    "c9e7",
+    "i1f1"
+   ],
+   "text": [
+    "Nếu thay bằng Tượng 3 tiến 5, máy cho thấy trận địa Đen vững hơn hẳn.",
+    "Đỏ đáp Xe 1 bình 4, máy chấm gần cân bằng, chỉ nhích nhẹ về Đỏ."
+   ],
+   "back": "Còn trong ván thật, Đen chọn Pháo 2 bình 5 ăn mã và chiếu tướng."
+  },
+  "18": {
+   "line": [
+    "a9b9",
+    "a0a2"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 1 bình 2, máy cho thấy Đen ra Xe kịp thời hơn.",
+    "Đỏ đáp Xe 9 tiến 2, thế cờ chỉ nhích nhẹ về Đỏ theo máy."
+   ],
+   "back": "Quay về ván thật, Đen đã chọn Tượng 3 tiến 5."
+  },
+  "24": {
+   "line": [
+    "g7f5",
+    "b2b5"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 7 tiến 6, máy cho thấy Đen đưa Mã ra tranh trung lộ.",
+    "Đỏ đáp Pháo 8 tiến 3, thế cờ trở lại gần cân bằng theo máy."
+   ],
+   "back": "Trong ván thật, Đen lại đi Pháo 8 bình 9."
+  },
+  "29": {
+   "line": [
+    "e2e5",
+    "c7e6"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo 5 tiến 3, máy cho thấy Pháo đầu đánh thẳng vào trục giữa.",
+    "Đen đáp Mã 3 tiến 5, thế cờ vẫn nghiêng hẳn về Đỏ theo máy."
+   ],
+   "back": "Còn ván thật, Đỏ chọn Xe 6 tiến 2."
+  },
+  "30": {
+   "line": [
+    "h9h6",
+    "e2d2"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 8 tiến 3, máy cho thấy Đen ra Xe hỗ trợ Mã.",
+    "Đỏ đáp Pháo 5 bình 6, Đỏ vẫn hơn nhưng ưu thế thu hẹp đáng kể."
+   ],
+   "back": "Quay lại ván thật, Đen đi Mã 5 tiến 7."
+  },
+  "33": {
+   "line": [
+    "e2e7",
+    "g9e7"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo 5 tiến 5, máy cho thấy Pháo đầu tung đòn ở trung lộ.",
+    "Đen đáp Tượng 7 tiến 5, thế cờ nghiêng hẳn về Đỏ theo máy."
+   ],
+   "back": "Còn trong ván thật, Đỏ rút Pháo 8 thoái 1."
+  },
+  "42": {
+   "line": [
+    "h6d6",
+    "f7e5"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 8 bình 4, máy cho thấy Đen chủ động che chắn trung tâm.",
+    "Đỏ đáp Mã 4 thoái 5, thế cờ cân bằng hoàn toàn theo máy."
+   ],
+   "back": "Trong ván thật, Đen chọn Pháo 9 tiến 5 ăn tốt biên."
+  },
+  "43": {
+   "line": [
+    "f7h6",
+    "i3f3"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 4 thoái 2, máy cho thấy Đỏ giữ được thế chủ động.",
+    "Đen đáp Pháo 9 bình 6, thế cờ vẫn nghiêng về Đỏ theo máy."
+   ],
+   "back": "Quay về ván thật, Đỏ đi Xe sau thoái 2."
+  },
+  "60": {
+   "line": [
+    "g7f7",
+    "e0d0"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 7 bình 6, máy cho thấy Xe Đen giữ chặt cung tướng.",
+    "Đỏ đáp Tướng 5 bình 6, thế cờ nghiêng hẳn về Đen theo máy."
+   ],
+   "back": "Trong ván thật, Đen kéo Xe 7 bình 9 ra biên."
+  },
+  "63": {
+   "line": [
+    "i6e6",
+    "i7e7"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo 1 bình 5, máy cho thấy Pháo Đỏ trở về trung lộ.",
+    "Đen đáp Xe 9 bình 5, Đen vẫn hơn nhưng Đỏ bớt thiệt nhiều."
+   ],
+   "back": "Còn ván thật, Đỏ chọn Xe 3 thoái 3."
+  }
+ },
+ "pauses": {
+  "15": 5,
+  "25": 5,
+  "37": 5,
+  "61": 5
+ },
  "pace": {
   "classes": {
    "1": "opening",

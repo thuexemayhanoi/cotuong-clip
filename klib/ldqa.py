@@ -65,8 +65,23 @@ def vision(code, timeline, pip):
     for i, p in enumerate(shots):
         content += [{"type": "text", "text": f"Ảnh {i + 1}: {names[i]}"}, image_block(p)]
     content.append({"type": "text", "text": "Chấm các tiêu chí:\n" + "\n".join(f"- {k}: {d}" for k, d in VISION)})
-    data, r = ask_json("vision_qa", SYSTEM, content, schema(), max_tokens=8000, effort="medium", label=f"{code.lower()}_vision_qa")
-    return data, round(r.cost_usd, 4), [str(p.relative_to(ROOT)) for p in shots]
+    names_used = [str(p.relative_to(ROOT)) for p in shots]
+    from v6.claude_api import ApiUnavailable
+    try:
+        data, r = ask_json("vision_qa", SYSTEM, content, schema(), max_tokens=8000, effort="medium", label=f"{code.lower()}_vision_qa")
+        return data, round(r.cost_usd, 4), names_used, "api"
+    except ApiUnavailable as e:
+        # API hết hạn mức: chỉ nhận bản chấm tay theo đúng thang và đúng các ảnh này của đúng bản master (khớp sha256).
+        review = OUT / f"{code}.vision_review.json"
+        if review.exists():
+            rv = json.loads(review.read_text())
+            if rv.get("sha256") == digest(master) and rv.get("frames") == names_used and all(k in rv["scores"] for k, _ in VISION):
+                return rv["scores"], 0.0, names_used, "in_session:" + rv.get("reviewer", "?")
+        (OUT / f"{code}.vision_request.json").write_text(json.dumps(dict(
+            reason=str(e)[:200], sha256=digest(master), frames=names_used, system=SYSTEM,
+            criteria=[dict(key=k, text=d) for k, d in VISION], frame_names=names[:len(shots)]), ensure_ascii=False, indent=1))
+        miss = {k: {"diem": 0, "loi": "Vision API không khả dụng, chưa có bản chấm thay thế", "sua": ""} for k, _ in VISION}
+        return miss, 0.0, names_used, "missing"
 
 
 def score(code):
@@ -135,14 +150,15 @@ def score(code):
         + ", ".join(f"{k} {v['within']}/{v['count']}" for k, v in pace["by_kind"].items())
         + f"; tổng {pace['seconds']} s; điểm dừng {pace['pauses']}")
     # 9. Vision
-    data, cost, shots = vision(code, timeline, pip)
+    data, cost, shots, mode = vision(code, timeline, pip)
     vs = [data[k]["diem"] for k, _ in VISION]
     missing = [] if json.loads((OUT / f"{code}.json").read_text()).get("engine_panel") else ["không có bảng điểm máy và đồ thị lợi thế"]
-    add("Đọc rõ trên điện thoại (Vision API)", 10, 0 if missing else sum(vs) / len(vs),
+    add("Đọc rõ trên điện thoại (Vision API)" if mode == "api" else f"Đọc rõ trên điện thoại (chấm thay API: {mode})", 10,
+        0 if missing else sum(vs) / len(vs),
         "; ".join(f"{k} {data[k]['diem']}: {data[k]['loi']}" for k, _ in VISION) + f" (chi {cost} USD)")
     total = round(sum(c["score"] for c in crit), 1)
     report = dict(code=code, total=total, threshold=85, passed=total >= 85 and all(c["score"] > 0 for c in crit[:3]),
-                  criteria=crit, vision=data, vision_frames=shots, video=master.name, sha256=digest(master))
+                  criteria=crit, vision=data, vision_mode=mode, vision_frames=shots, video=master.name, sha256=digest(master))
     (OUT / f"{code}.score.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
     print(code, "QA", total, "/100", "PASS" if report["passed"] else "FAIL")
     for c in crit:

@@ -34,6 +34,8 @@ CUT = {"1-0": "Đỏ thắng", "0-1": "Đen thắng", "1/2-1/2": "hòa"}
 OPEN_PLIES = 12
 WPS = 4.37  # tốc độ đọc đo trên các tập trước (từ/giây)
 TARGET_WORDS = {"opening": 22, "middle": 55, "key": 115}
+SPAN = (900, 1790)  # đề bài: 15–30 phút; chừa 10 giây cho sai số giọng
+MIN_BRANCHES = 4
 INTRO_WORDS, OUTRO_WORDS = 480, 150
 
 
@@ -88,7 +90,7 @@ def prep(code):
         spec.write_text(json.dumps({
             "code": code, "source": f"history/{code}", "history": code, "brand": BRAND,
             "title": f"{' – '.join(H.players(data))}", "opening": "",
-            "seconds": [900, 1500], "want": want, "chapters": {"0": "Ván cờ có thật"},
+            "seconds": list(SPAN), "want": want, "chapters": {"0": "Ván cờ có thật"},
             "windows": [], "branches": {}, "pauses": {}, "engine_panel": True,
             "pace": {"classes": {str(k): v for k, v in pace.items()}, "seconds": {k: list(v) for k, v in L.PACE.items()}},
         }, ensure_ascii=False, indent=1) + "\n")
@@ -173,13 +175,19 @@ def api(task, system_path, out, *inputs, effort="high", max_tokens=48000):
     print(task, "USD", round(res.cost_usd, 4), "cache" if res.cached else "", "đã chi", round(C.spent_usd(), 4), "/", C.budget_usd())
 
 
+# Ván dài (60+ lượt mỗi phần) cần chỗ cho suy nghĩ và lời: 48k từng bị cắt ở LD04 phần 1.
+TOKENS = 96000
+
+
 def write(code):
     c = code.lower()
     sysf = WORK / "system.txt"
     if not (WORK / f"{c}_out1.txt").exists():
-        api(f"{c}_part1", sysf, WORK / f"{c}_out1.txt", WORK / f"{c}_brief1.txt", WORK / f"{c}_facts.txt", WORK / "style_sample.txt")
+        api(f"{c}_part1", sysf, WORK / f"{c}_out1.txt", WORK / f"{c}_brief1.txt", WORK / f"{c}_facts.txt", WORK / "style_sample.txt",
+            max_tokens=TOKENS)
     if not (WORK / f"{c}_out2.txt").exists():
-        api(f"{c}_part2", sysf, WORK / f"{c}_out2.txt", WORK / f"{c}_brief2.txt", WORK / f"{c}_facts.txt", WORK / f"{c}_out1.txt")
+        api(f"{c}_part2", sysf, WORK / f"{c}_out2.txt", WORK / f"{c}_brief2.txt", WORK / f"{c}_facts.txt", WORK / f"{c}_out1.txt",
+            max_tokens=TOKENS)
     merge(code)
 
 
@@ -336,6 +344,90 @@ def fix(code, rounds=2):
     balance(code)
     res = L.check(code)
     print(code, "check OK", json.dumps(res, ensure_ascii=False))
+
+
+def ply_seconds(code):
+    """Ước giây cho từng lượt (lời + nhánh + cảnh dừng) theo cách longform.estimate xếp cảnh."""
+    data = L.spec(code)
+    n = len(L.game(data)["rows"])
+    lines = L.load_script(code)
+    per = defaultdict(float)
+    for k in range(n + 1):
+        per[k] += L.estimate(0, [(0, t, x) for kk, t, x in lines if kk == k], [])
+    for k, b in data["branches"].items():
+        per[int(k)] += L.estimate(0, [], [[L.spoken(t) for t in b["text"] + [b["back"]]]])
+    for k, v in data.get("pauses", {}).items():
+        per[int(k)] += v
+    total = L.estimate(n, lines, [[L.spoken(t) for t in b["text"] + [b["back"]]] for b in data["branches"].values()])
+    return per, total
+
+
+PAD = """Bạn bổ sung lời bình cờ tướng (tiếng Việt) cho những lượt nói quá ngắn so với nhịp video. Mỗi mục cho: lượt, số từ cần thêm, các câu hiện có của lượt đó, dòng facts của lượt đó và lượt 0.
+Viết đúng MỘT câu mới cho mỗi lượt, dài khoảng số từ yêu cầu (đọc thành tiếng). Câu mới giải thích thêm trên bàn cờ: mục đích thế cờ của nước vừa đi, quân nào bị đe dọa hoặc được giải phóng, hoặc phương án máy thích nếu facts có (nói rõ là của máy). Không lặp ý câu sẵn có.
+Chỉ dùng sự kiện, ký hiệu nước, số có trong facts của lượt đó hoặc lượt 0; số viết bằng chữ số; không gán suy nghĩ, cảm xúc, lời nói cho kỳ thủ thật; không dấu ngoặc kép; không nêu tên người dẫn; không câu hỏi. Mã giọng A (kể chuyên môn) hoặc B (bình luận sôi nổi), không dùng C.
+ĐẦU RA: chỉ một khối ```text, mỗi dòng: lượt|mã|lời. Không viết gì khác."""
+
+
+def tune(code):
+    """Cân nhịp trước khi tổng hợp giọng: tập quá dài thì bỏ nhánh ở lượt vượt khung nhiều nhất;
+    lượt quá ngắn thì nhờ API viết thêm một câu bám facts (rồi kiểm lại bằng fix)."""
+    spec = json.loads((EP / f"{code}.json").read_text())
+    if spec.get("seconds") != list(SPAN):
+        spec["seconds"] = list(SPAN)
+        (EP / f"{code}.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1) + "\n")
+    cls = {int(k): v for k, v in spec["pace"]["classes"].items()}
+    per, total = ply_seconds(code)
+    dropped = []
+    while total > SPAN[1]:
+        spec = json.loads((EP / f"{code}.json").read_text())
+        require(len(spec["branches"]) > MIN_BRANCHES, ("Tập vẫn quá dài dù đã bỏ nhánh", code, round(total)))
+        over = sorted(spec["branches"], key=lambda k: -(per[int(k)] - L.PACE[cls.get(int(k), "key")][1]))
+        k = over[0]
+        dropped.append(int(k))
+        del spec["branches"][k]
+        (EP / f"{code}.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1) + "\n")
+        per, total = ply_seconds(code)
+    if dropped:
+        print(code, "bỏ nhánh cho vừa 30 phút", dropped, "còn", round(total), "giây")
+    thin = [(k, L.PACE[v][0] - per[k]) for k, v in sorted(cls.items()) if per[k] < L.PACE[v][0] - 0.5]
+    if thin:
+        data = L.spec(code)
+        g = L.game(data)
+        base = L.facts(data, g)
+        lines = (EP / f"{code}.txt").read_text().splitlines()
+        req = ["dòng facts lượt 0: " + base[0], ""]
+        for k, need in thin:
+            have = [x for x in lines if x.split("|")[0] == str(k)]
+            req.append(f"lượt {k}: thêm khoảng {max(8, min(26, round((need + 1) * L.WPS)))} từ\n  câu sẵn có: " +
+                       " / ".join(x.split("|", 2)[2] for x in have) + f"\n  facts lượt {k}: {base[k]}")
+        c = code.lower()
+        (WORK / "system_pad.txt").write_text(PAD)
+        (WORK / f"{c}_pad_in.txt").write_text("\n".join(req))
+        api(f"{c}_pad", WORK / "system_pad.txt", WORK / f"{c}_pad_out.txt", WORK / f"{c}_pad_in.txt",
+            effort="medium", max_tokens=24000)
+        out = (WORK / f"{c}_pad_out.txt").read_text()
+        block = re.search(r"```text\s*(.*?)```", out, re.S)
+        add = {}
+        for x in (block.group(1) if block else out).splitlines():
+            m = re.match(r"(\d+)\|([AB])\|(.+)$", x.strip())
+            if m and int(m.group(1)) in dict(thin) and "?" not in m.group(3):
+                add[int(m.group(1))] = f"{m.group(1)}|{m.group(2)}|{m.group(3).strip()}"
+        pauses = {int(k) for k in data.get("pauses", {})}
+        result = []
+        for i, x in enumerate(lines):
+            k = int(x.split("|")[0])
+            last = i + 1 == len(lines) or lines[i + 1].split("|")[0] != str(k)
+            if k in add and last and (k + 1) in pauses:
+                result.append(add.pop(k))  # câu hỏi trước lượt dừng phải là câu cuối của lượt
+            result.append(x)
+            if k in add and last:
+                result.append(add.pop(k))
+        (EP / f"{code}.txt").write_text("\n".join(result) + "\n")
+        print(code, "thêm câu cho", len(thin) - len(add), "/", len(thin), "lượt ngắn")
+    fix(code)
+    per, total = ply_seconds(code)
+    inside = sum(L.PACE[v][0] - 0.5 <= per[k] <= L.PACE[v][1] + 0.5 for k, v in cls.items())
+    print(code, "nhịp ước", round(inside / len(cls), 3), "thời lượng ước", round(total))
 
 
 def shares(code):
@@ -507,6 +599,8 @@ def run(code):
     if not (EP / f"{code}.txt").exists():
         write(code)
         fix(code)
+    if not (ROOT / "out/v5" / f"{code}.json").exists():
+        tune(code)
     if not (ROOT / "out/v5" / f"{code}.json").exists() or not (OUT / f"{code}.timeline.json").exists():
         voice(code)
         timeline(code)
@@ -527,4 +621,4 @@ def run(code):
 if __name__ == "__main__":
     stage, code = sys.argv[1], sys.argv[2]
     {"prep": prep, "brief": brief, "write": write, "merge": merge, "fix": fix, "balance": balance,
-     "pace": pace_report, "voice": voice, "timeline": timeline, "battle": battle, "final": final, "run": run}[stage](code)
+     "pace": pace_report, "tune": tune, "voice": voice, "timeline": timeline, "battle": battle, "final": final, "run": run}[stage](code)
