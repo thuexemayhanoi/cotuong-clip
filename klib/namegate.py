@@ -161,12 +161,23 @@ def ocr(image, header_band=False):
     return r.stdout
 
 
+def select_frames(frames):
+    # Biểu thức cộng thẳng quá sâu khiến AVExpr từ chối tập dài. Ghép đôi
+    # thành cây cân bằng để giữ nguyên từng mốc và độ sâu logarit.
+    terms = [f"eq(n\\,{f})" for f in frames]
+    if not terms:
+        raise ValueError("Không có khung cho OCR")
+    while len(terms) > 1:
+        terms = ["(" + "+".join(terms[i:i + 2]) + ")" for i in range(0, len(terms), 2)]
+    return terms[0]
+
+
 def ocr_video(video, timeline, threads, work):
     frames = frames_to_check(video, timeline)
     width, height, _, _ = probe(video)
     out = Path(work) / "f"
     out.mkdir()
-    expr = "+".join(f"eq(n\\,{f})" for f in frames)
+    expr = select_frames(frames)
     # Chuyển sang RGB trước khi chia nhánh để giữ màu như chuỗi PNG → crop cũ.
     # Một lần giải mã và một đồ thị FFmpeg cho toàn bộ dải tiêu đề.
     band = max(120, height // 9)
@@ -236,6 +247,12 @@ def asr_video(video, threads):
     return found, segs
 
 
+def companions(base):
+    """Khóa cả các tệp công khai đi kèm, kể cả trường hợp thêm bìa sau lần kiểm."""
+    return {p.name: digest(p) for ext in (".timeline.json", ".json", ".seo.json", ".srt", ".jpg")
+            if (p := base.with_suffix(ext)).is_file()}
+
+
 def post(video, threads=4, skip_asr=False, skip_ocr=False):
     video = Path(video)
     base = stem(video)
@@ -243,7 +260,7 @@ def post(video, threads=4, skip_asr=False, skip_ocr=False):
     # Không để lại PASS cũ nếu một lần kiểm mới dừng giữa OCR/ASR.
     out = base.with_suffix(".namegate.json")
     out.write_text(json.dumps(dict(status="RUNNING", complete=False)))
-    report = dict(file=video.name, sha256=digest(video), names=len(NAMES), layers={}, hits=[])
+    report = dict(file=video.name, sha256=digest(video), companions=companions(base), names=len(NAMES), layers={}, hits=[])
     timeline = None
     tl = base.with_suffix(".timeline.json")
     if tl.is_file():
@@ -280,6 +297,8 @@ def post(video, threads=4, skip_asr=False, skip_ocr=False):
             raise ValueError("ASR không nhận được lời, cần kiểm tra âm thanh")
     confirmed = [h for h in report["hits"] if h["layer"] != "asr" or h["confirmed"]]
     report["status"] = "FAIL" if confirmed else "REVIEW" if report["hits"] else "PASS"
+    if report["companions"] != companions(base) or report["sha256"] != digest(video):
+        raise ValueError("Video hoặc tệp đi kèm thay đổi trong lúc QA")
     report["complete"] = not (skip_asr or skip_ocr)
     report["seconds"] = round(time.monotonic() - t0, 1)
     report["tools"] = dict(ocr="tesseract vie", asr=f"faster-whisper {ASR_MODEL}/{CONFIRM_MODEL} int8")
@@ -303,6 +322,8 @@ def passed(video):
     if not p.is_file():
         return False
     r = json.loads(p.read_text())
+    if "companions" in r and r["companions"] != companions(stem(video)):
+        return False
     return r.get("status") == "PASS" and r.get("complete") and r.get("sha256") == digest(video)
 
 

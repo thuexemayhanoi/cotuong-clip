@@ -37,3 +37,32 @@ def test_ocr_timeline_at_cut():
     scenes = [dict(kind="main", text=str(i), ply=i, from_frame=i, to_frame=i+10) for i in (0, 10, 20, 30)]
     clip = clip_timeline(dict(scenes=scenes), dict(f0=15, f1=26))
     assert [(r["text"], r["from_frame"], r["to_frame"]) for r in clip["scenes"]] == [("10", 0, 5), ("20", 5, 11)]
+
+
+def test_cannot_change_subtitles_after_post(tmp_path):
+    video = tmp_path / "clip.mp4"
+    video.write_bytes(b"x")
+    srt = video.with_suffix(".srt")
+    srt.write_text("Cờ tướng")
+    with patch.object(namegate, "ocr_video", return_value=([], 9)), \
+         patch.object(namegate, "asr_video", return_value=([], [(0, 1, "Thế cờ")])):
+        namegate.post(video)
+    assert namegate.passed(video)
+    srt.write_text("Nội dung khác")
+    assert not namegate.passed(video)
+    srt.write_text("Cờ tướng")
+    video.with_suffix(".jpg").write_bytes(b"new thumbnail")
+    assert not namegate.passed(video)
+
+
+def test_ffmpeg_long_selection(tmp_path):
+    # Tái hiện giới hạn độ sâu AVExpr của tập dài 33 054 khung.
+    indices = list(range(0, 1500, 3))
+    script = tmp_path / "filter.txt"
+    script.write_text(f"select='{namegate.select_frames(indices)}'")
+    hashes = subprocess.check_output(
+        ["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "color=s=16x16:r=30:d=50",
+         "-filter_script:v", str(script), "-fps_mode", "passthrough", "-f", "framemd5", "-"],
+        text=True,
+    )
+    assert [int(l.split(",")[2]) for l in hashes.splitlines() if not l.startswith("#")] == indices

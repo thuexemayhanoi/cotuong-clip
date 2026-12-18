@@ -87,3 +87,7 @@ Năm khung chung 576×928, AI đấu AI. Thời gian renderAt gồm lần khởi
 ## PERF-P02 • Khôi phục cache
 
 [Phép đo](v6/evidence/performance/P02.json) · [Cấu hình và cách chạy](PERFORMANCE_REPORT.md). Tái sử dụng 9 WAV S02 mất 0,419 giây so với 2,416 giây. Thử hỏng một đoạn 3D, dựng lại 1/2 đoạn và giữ SHA. Tổng thời gian bản đối chứng V5 tính từ kiểm kịch bản tới niêm phong thử nghiệm là 31,969 giây cho 15 giây, 82,162 giây cho 75 giây, 55,868 giây cho Short 43,27 giây. Chưa tính thời gian videoqa hoặc cổng tên MC sau dựng.
+
+## PERF-P03 • Đối chứng V5 từ kiểm đầu vào đến niêm phong
+
+[Đo từng bước](v6/evidence/performance/P03.json) · [Phạm vi, CPU và QA](PERFORMANCE_REPORT.md). 15 giây 31,969 → 19,830 giây, 75 giây 82,162 → 44,607 giây, Short 43,27 giây 55,868 → 31,792 giây. Tập 18 phút 21,8 giây 1.039,845 → 424,906 giây (2,45×), dựng hình riêng 2,58×. Tất cả đều ghép lại được từ cache với cùng SHA bản hình. Cổng MC chạy riêng sau dựng, 440,3 giây cho bản dài mới. Chưa đạt 2× cho cả ba mẫu ngắn.

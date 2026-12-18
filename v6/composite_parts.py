@@ -45,7 +45,7 @@ def marked_panel(mark, base, image):
     """Vùng thay đổi nằm trong 568×922. Ô XQW1 40 px, nội suy có biên đệm."""
     if base is None:
         return mark.apply(image)
-    # Ô cuối bị tác động có biên phải/dưới 600/960, cộng một ô đệm
+    # Ô cuối bị tác động có biên phải/dưới 600/960, cộng hai ô đệm
     # cho hai lần nội suy. Chỉ chép lại tới 610/970 để tránh mép crop.
     patch = mark._apply(image.crop((0, 0, 680, 1040)), mark.target[:26, :17])
     current = base.copy()

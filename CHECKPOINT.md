@@ -181,3 +181,7 @@ Nhánh codex/performance-v6-resume từ 8511c8c. Đã khảo sát hai trình d�
 ## PERF-P02 • Dựng song song và phục hồi
 
 Đã chia đoạn V5/V6, dùng lại scene 3D và bản phối, kiểm khung và SHA khi phục hồi, giữ nguyên XQW1 và QA cờ. Sửa lỗi DTS đoạn cuối, vùng đệm nội suy và nhận diện dải màu của lớp trung gian. Đạt hồi quy V3, 96 kiểm thử và 2 kiểm thử bổ sung. [Báo cáo](PERFORMANCE_REPORT.md) · [Đo thử](v6/evidence/performance/P02.json). Đối chứng toàn tập còn đang chạy. Không tự xuất bản.
+
+## PERF-P03 • Đối chứng bốn độ dài
+
+Đã dựng và kiểm 8 MP4 thử nghiệm V5. Đạt cổng tên MC, XQW1, SHA, kiểm logic cờ và toàn bộ PTS. Tập dài 33.054 khung đạt 2,45× tính đến niêm phong. Đã sửa lỗi OCR tập dài, khóa SHA tệp đi kèm và kiểm thay đổi timeline khi chạy V6. 100 kiểm thử và 2 ca con qua, giữ nguyên hồi quy V3. [Số liệu](v6/evidence/performance/P03.json) · [Giới hạn phép đo](PERFORMANCE_REPORT.md). Đang tối ưu ba mẫu ngắn và đo riêng V6.

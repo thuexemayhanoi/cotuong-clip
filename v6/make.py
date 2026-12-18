@@ -22,6 +22,7 @@ from klib.copyright_guard import load_owner
 from klib.studio import subtitles
 from .render.render import render, NODE
 from .compose import compose
+from klib.render_cache import locked, key, write_json
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "out/v6"
@@ -43,13 +44,20 @@ def make(code, f0=None, f1=None, jobs=None, watermark=True, tag=None):
         raise ValueError("Đoạn ngoài timeline V5")
     if Path(name).name != name or "." in name or not name:
         raise ValueError("Tên bản dựng không hợp lệ")
+    with locked(ROOT / "cache/v6/make" / key(name)):
+        return _make(code, name, f0, f1, jobs, watermark, tl)
+
+
+def _make(code, name, f0, f1, jobs, watermark, tl):
     ep_path = OUT / f"{name}.ep.json"
     if any((OUT / f"{name}{ext}").exists() for ext in (".mp4", ".copyright.json")):
         raise FileExistsError(name)
     t0 = time.time()
     ep = episode.build(code, f0, f1, width=560, height=912)
-    ep_path.write_text(json.dumps(ep, ensure_ascii=False, indent=1))
+    write_json(ep_path, ep)
     battle, bench = render(ep_path, jobs=jobs)
+    if tl != json.loads((ROOT / "out/v5" / f"{code}.timeline.json").read_text()):
+        raise ValueError("Timeline V5 thay đổi trong khi dựng 3D")
     res = compose(ep_path, watermark=watermark, jobs=jobs)
     res["bench"] = bench
     res["gates"] = gates(name, ep, tl)
@@ -57,6 +65,8 @@ def make(code, f0=None, f1=None, jobs=None, watermark=True, tag=None):
         res["gates"]["deliverable"] = False
     res["total_s"] = round(time.time() - t0, 1)
     (OUT / f"{name}.make.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
+    if not res["gates"]["sync"]["pass"] or watermark and not res["gates"]["deliverable"]:
+        raise ValueError(f"Cổng nghiệm thu không đạt {name}")
     return res
 
 

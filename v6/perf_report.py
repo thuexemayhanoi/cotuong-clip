@@ -1,0 +1,76 @@
+"""Xuất số liệu thô đã lọc, không đưa sổ, số điện thoại hay đường dẫn riêng vào Git."""
+import json
+from pathlib import Path
+
+from klib import digest
+from klib.audit import require
+from klib.namegate import passed
+from .benchmark_cpu import CASES
+from .compare_cpu import aac_digest
+
+ROOT = Path("cache/perf")
+EVIDENCE = Path("v6/evidence/performance")
+
+
+def read(path):
+    return json.loads(path.read_text())
+
+
+def sample(label, case):
+    folder = ROOT / label / case
+    video = folder / f"{CASES[case][0]}.mp4"
+    timing = read(folder / "timing.json")
+    qa = read(video.with_suffix(".qa.json"))
+    gate = read(video.with_suffix(".namegate.json"))
+    seal = read(video.with_suffix(".copyright.json"))
+    require(passed(video), f"Chưa qua cổng {video}")
+    require(digest(video) == timing["sha256"] == qa["sha256"] == seal["sha256"], "SHA")
+    require(timing["fixture"] and timing["frames"] == qa["frames"], "Số khung")
+    require(seal["watermark"] == "XQW1" and len(seal["frame_dhash"]) == 12, "XQW1")
+    timing["qa"] = {k: qa[k] for k in ("board_samples", "max_cell_error", "subtitles",
+                                      "duration_or_start_delta_ms", "max_pcm_lag_ms",
+                                      "min_audio_correlation", "plies_checked")}
+    timing["namegate"] = dict(status=gate["status"], layers=gate["layers"], seconds=gate["seconds"])
+    return timing
+
+
+def report():
+    out = dict(base="8511c8c", cpu_quota=4, memory_gib=16, measurements=[], cases={})
+    for case in CASES:
+        a, b = [sample(label, case) for label in ("before", "after")]
+        root = ROOT / "after" / case
+        resume = read(root / "resume.json")
+        require(resume["rendered"] == 0 and digest(root / "picture.mp4") == resume["sha256"], "Resume")
+        require(all(a[k] == b[k] for k in ("timeline", "wav", "frames", "size", "logic", "lines")), "Khác nguồn")
+        require(b["segments"]["reused"] == 0, "Yêu cầu dựng mới")
+        scores = read(ROOT / f"quality-{case}.json")
+        require(scores["frames"] == a["frames"], "SSIM thiếu khung")
+        for label in ("before", "after"):
+            video = ROOT / label / case / f"{CASES[case][0]}.mp4"
+            require(scores["aac_sha256"] == aac_digest(video), "Âm thanh AAC khác")
+        out["cases"][case] = dict(before=a, after=b, resume=resume, quality=scores)
+        for stage, column in [("Dựng hình và mã hóa", "encode_s"), ("Kiểm đầu vào tới niêm phong", "total_s")]:
+            row = dict(case=case, frames=a["frames"], stage=stage, before_s=a[column], after_s=b[column],
+                       comparable=True, ratio=round(a[column] / b[column], 4),
+                       qa=f'XQW1 thử nghiệm, cờ, PTS, MC, AAC trùng, SSIM {scores["ssim"]}')
+            if column == "encode_s":
+                row.update(resume_s=resume["wall_s"], sha256=resume["sha256"])
+            else:
+                row["sha256"] = b["sha256"]
+            out["measurements"].append(row)
+    cold = [json.loads((ROOT / "tts-probe" / f"{label}.log").read_text().splitlines()[-1])
+            for label in ("before", "after")]
+    require(cold[0]["sha256"] == cold[1]["sha256"], "WAV khác")
+    out["cold_speech"] = dict(zip(("before", "after"), cold))
+    out["measurements"].append(dict(case="1 câu", stage="VieNeu mới", before_s=cold[0]["wall_s"],
+                                    after_s=cold[1]["wall_s"], comparable=True, sha256=cold[1]["sha256"],
+                                    ratio=round(cold[0]["wall_s"] / cold[1]["wall_s"], 4),
+                                    qa="WAV trùng SHA, một lần đo"))
+    return out
+
+
+if __name__ == "__main__":
+    result = report()
+    (EVIDENCE / "P03.json").write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n")
+    for row in result["measurements"]:
+        print(row["case"], row["stage"], row["before_s"], row["after_s"], row["ratio"])

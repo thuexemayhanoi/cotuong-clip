@@ -36,3 +36,22 @@ python -m v6.perf_matrix
 Mặc định dùng SwiftShader. Có thể đặt `CHROMIUM=/usr/bin/chromium`. Để thử Mesa, đặt `XQ_CPU_RENDERER=llvmpipe LP_NUM_THREADS=1` và chạy lệnh V6 bằng `xvfb-run -a` trong Xvfb riêng. Chương trình từ chối renderer sai hoặc mất MSAA. Khi gián đoạn, giữ cache và chạy lại cùng lệnh. Tránh dùng chung tên đầu ra với tập đã niêm phong. Không thay đổi cờ duyệt lịch sử.
 
 Đo riêng bằng `PYTHONPATH=. python v6/benchmark_cpu.py short after --parallel` và `python -m v6.benchmark_resume short after`. Thay short bằng 15, 75 hoặc full. Với bản gốc, giải nén `git archive 8511c8c` vào cache/perf/reference, chạy từ thư mục hiện tại `PYTHONPATH=cache/perf/reference python v6/benchmark_cpu.py short before`. Dùng các timeline, plan, WAV PV01 và S02 của CP13 cùng rapid/first và first-deep. Mỗi thư mục benchmark tạo sổ thử nghiệm riêng với danh tính giả. Không dùng MP4 trong cache làm bản giao. Kiểm bằng `python -m v6.verify_cpu short after` và `python -m klib.namegate post cache/perf/after/short/S02.mp4`.
+
+## P03 · Đối chứng V5 đủ bốn độ dài
+
+[Mốc đo và SHA-256](v6/evidence/performance/P03.json). So CP13 với P02 trên cùng máy và phiên bản thư viện. Đầu vào gồm kỳ phổ AI đấu AI rapid/first 10+5, timeline CP13 và WAV cố định. Mẫu ngang là PV01, hai đoạn ngắn lấy từ đầu tập. Mẫu dọc là S02. Hai lượt dùng cùng giá trị gói XQW1 thử nghiệm trong sổ tách biệt. H.264 BT.709, 30 fps, AAC 48 kHz. Mỗi ô thời gian tính bằng giây.
+
+| Mẫu | Khung | Hình trước → sau | Tổng trước → sau | Hệ số tổng | Ghép lại hình | SSIM |
+|---|---:|---:|---:|---:|---:|---:|
+| 15 giây | 450 | 11,468 → 8,420 | 31,969 → 19,830 | 1,61× | 0,260 | 0,996513 |
+| 75 giây | 2.250 | 61,482 → 30,045 | 82,162 → 44,607 | 1,84× | 0,459 | 0,997204 |
+| Dọc 43,27 giây | 1.298 | 40,285 → 22,527 | 55,868 → 31,792 | 1,76× | 0,196 | 0,998407 |
+| Tập 18 phút 21,8 giây | 33.054 | 990,223 → 383,595 | 1.039,845 → 424,906 | 2,45× | 6,497 | 0,996442 |
+
+- Tổng gồm kiểm kịch bản, nguồn và biến, dựng từ cache hình trống, nối, ghép AAC, giải mã XQW1, lập SHA và 12 dHash. Ghép lại hình chỉ đo đọc, băm và nối các đoạn đã xác minh, SHA trùng với bản hình dựng mới. Mỗi cấu hình đo một lượt. Có một số kiểm thử nhẹ cùng lúc với bản nền dài. Chưa có khoảng tin cậy. Hệ số không áp dụng cho khâu thi đấu, tạo WAV, lớp 3D, videoqa hay nhận dạng giọng và OCR sau dựng.
+- CPU tập dài theo getrusage tăng từ 1.369,35 lên 1.562,21 giây CPU cộng cha và con. Lượt sau dùng trung bình 3,68 trên 4 lõi. Đỉnh RSS tiến trình con 920.680 KiB, không phải tổng RAM của nhóm. Số khối ghi hệ thống cộng cha và con từ 1.787.016 lên 2.752.872 do lưu thêm đoạn. Đọc vật lý ít vì dữ liệu nóng trong page cache. FFmpeg ghép AAC chiếm 29,815 giây. Tỷ lệ sử dụng CPU cao và thời gian ghi thêm giải thích giới hạn khi tăng số tiến trình.
+- Đã kiểm lại 276 nửa nước, 12 điểm phân tích, 24 lượt trong biến và 12 lần trở về. Theo nhật ký ván đã có, máy tìm 1.155.949.725 nodes trong 2.492,065 giây. Giữ nguyên kết quả tìm kiếm. Đo riêng một câu VieNeu tạo mới 7,102 → 5,498 giây, WAV trùng SHA. Kết quả một câu chưa đại diện cho cả tập.
+- Đối chiếu SSIM trên toàn bộ khung. Các điểm chia GOP thay đổi ảnh nén. Từng cặp AAC trùng SHA khi tách ra ADTS. Tập dài sau tối ưu có 924 mẫu bàn, 256 dòng SRT, sai lệch PCM lớn nhất 0 ms, tương quan thấp nhất 0,9856. Cần con người nghe phát âm và xem chữ, chuyển động trên điện thoại trước khi duyệt. Không công bố các tệp thử.
+- Sửa AVExpr từ chuỗi cộng thành cây cân bằng vì FFmpeg từ chối biểu thức chọn 465 mốc OCR. Ca hồi quy chọn đúng 500/500 khung mục tiêu. Cổng sau dựng kiểm lại SHA video và các tệp chữ, timeline, SEO, ảnh bìa hiện có. Thay phụ đề hoặc thêm ảnh sau kiểm làm mất hiệu lực báo cáo mới. Khóa V6 từ lúc tạo tập, chặn timeline bị sửa khi dựng và lỗi phân tích âm thanh.
+- Chạy lại bằng `python -m v6.compare_cpu full after` và `python -m v6.perf_report` sau khi đủ báo cáo và mẫu đo. Cần giữ các bản ghi TTS thử nghiệm trong cache/perf/tts-probe để tổng hợp phép đo một câu.
+- Cả 8 lần hậu kiểm đạt. Hai bản dài đều kiểm 465 khung OCR, 230 đoạn lời với SHA văn bản nhận dạng trùng nhau. Mất 371,3 và 440,3 giây cho cổng tên MC bằng cùng mã hậu kiểm đã sửa. Có chạy kiểm thử hồi quy ưu tiên thấp trong lần sau. Thời lượng hai lần hậu kiểm này không đo khác biệt giữa mã cũ và mới. 100 kiểm thử và 2 ca con qua, hồi quy V3 đúng 152/153, 33/34 và 8 nhánh.
