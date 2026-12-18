@@ -133,3 +133,42 @@ def test_tts_truncated_line_is_not_a_hit(tmp_path):
     assert usable(wav, "Xe qua sông")
     wav.write_bytes(wav.read_bytes()[:-10])
     assert not usable(wav, "Xe qua sông")
+
+
+def test_v5_short_sampling_preserves_xqw1_and_dhash_frames(tmp_path):
+    from . import copyright_guard as cg
+
+    path = tmp_path / "short.mp4"
+    make(path, 37)
+    for images, n in zip(cg._short_samples(path), (15, 12), strict=True):
+        assert len(images) == n
+        for optimized, original in zip(images, cg._samples(path, n), strict=True):
+            assert optimized.tobytes() == original.tobytes()
+    make(path, 8)
+    assert cg._short_samples(path) is None
+
+
+@pytest.mark.parametrize("count, groups", [(1, 1), (4, 4), (9, 4), (20, 3)])
+def test_balance_no_lost_scene(count, groups):
+    from .parallel import balanced_parts
+
+    scenes = []
+    start = 0
+    for i in range(count):
+        end = start + 3 + i * i
+        scenes.append(dict(from_frame=start, to_frame=end, move=i % 2))
+        start = end
+    pieces = list(balanced_parts(dict(scenes=scenes), {}, groups))
+    assert len(pieces) == groups
+    assert sum(chunk["frames"] for chunk in pieces) == start
+    assert [s for p in pieces for s in p["scenes"]] == scenes
+
+
+def test_transition_cache_separates_side_and_counters():
+    from engine import START, step, legal, ff, up, V
+
+    move = legal(START)[0]
+    for fen in (START, START.rsplit(" ", 1)[0] + " 42"):
+        assert step(fen, move) == ff.get_fen(V, fen, [up(move)])
+    with pytest.raises(ValueError):
+        step(START.replace(" w ", " b "), move)

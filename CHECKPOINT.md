@@ -185,3 +185,7 @@ Nhánh codex/performance-v6-resume từ 8511c8c. Đã khảo sát hai trình d�
 ## PERF-P03 • Đối chứng bốn độ dài
 
 Đã dựng và kiểm 8 MP4 thử nghiệm V5. Đạt cổng tên MC, XQW1, SHA, kiểm logic cờ và toàn bộ PTS. Tập dài 33.054 khung đạt 2,45× tính đến niêm phong. Đã sửa lỗi OCR tập dài, khóa SHA tệp đi kèm và kiểm thay đổi timeline khi chạy V6. 100 kiểm thử và 2 ca con qua, giữ nguyên hồi quy V3. [Số liệu](v6/evidence/performance/P03.json) · [Giới hạn phép đo](PERFORMANCE_REPORT.md). Đang tối ưu ba mẫu ngắn và đo riêng V6.
+
+## PERF-P04 • Cân bằng tải và giảm kiểm lặp
+
+Đã kiểm sáu bản thử sau hai vòng tối ưu. Mẫu 15 giây đạt 2,38×, Short đạt 2,11×. Mẫu 75 giây 1,77× còn dưới mục tiêu. Kiểm đủ các mốc watermark và dHash, ngưỡng tên MC, bộ đếm trong FEN và chia nhóm không rơi cảnh. 20 kiểm thử tập trung qua. [Báo cáo](PERFORMANCE_REPORT.md) · [Đo P04](v6/evidence/performance/P04.json).

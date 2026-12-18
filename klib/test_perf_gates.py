@@ -66,3 +66,12 @@ def test_ffmpeg_long_selection(tmp_path):
         text=True,
     )
     assert [int(l.split(",")[2]) for l in hashes.splitlines() if not l.startswith("#")] == indices
+
+
+def test_single_edit_matches_full_levenshtein():
+    from itertools import product
+
+    words = ["".join(w) for n in range(5) for w in product("aướ", repeat=n)]
+    for a in words:
+        for b in words:
+            assert namegate.within_one(a, b) == (namegate.distance(a, b) <= 1)

@@ -34,19 +34,20 @@ def sample(label, case):
     return timing
 
 
-def report():
+def report(label="after", cases=CASES):
     out = dict(base="8511c8c", cpu_quota=4, memory_gib=16, measurements=[], cases={})
-    for case in CASES:
-        a, b = [sample(label, case) for label in ("before", "after")]
-        root = ROOT / "after" / case
+    suffix = "" if label == "after" else label + "-"
+    for case in cases:
+        a, b = [sample(run, case) for run in ("before", label)]
+        root = ROOT / label / case
         resume = read(root / "resume.json")
         require(resume["rendered"] == 0 and digest(root / "picture.mp4") == resume["sha256"], "Resume")
         require(all(a[k] == b[k] for k in ("timeline", "wav", "frames", "size", "logic", "lines")), "Khác nguồn")
         require(b["segments"]["reused"] == 0, "Yêu cầu dựng mới")
-        scores = read(ROOT / f"quality-{case}.json")
+        scores = read(ROOT / f"quality-{suffix}{case}.json")
         require(scores["frames"] == a["frames"], "SSIM thiếu khung")
-        for label in ("before", "after"):
-            video = ROOT / label / case / f"{CASES[case][0]}.mp4"
+        for run in ("before", label):
+            video = ROOT / run / case / f"{CASES[case][0]}.mp4"
             require(scores["aac_sha256"] == aac_digest(video), "Âm thanh AAC khác")
         out["cases"][case] = dict(before=a, after=b, resume=resume, quality=scores)
         for stage, column in [("Dựng hình và mã hóa", "encode_s"), ("Kiểm đầu vào tới niêm phong", "total_s")]:
@@ -58,6 +59,8 @@ def report():
             else:
                 row["sha256"] = b["sha256"]
             out["measurements"].append(row)
+    if label != "after":
+        return out
     cold = [json.loads((ROOT / "tts-probe" / f"{label}.log").read_text().splitlines()[-1])
             for label in ("before", "after")]
     require(cold[0]["sha256"] == cold[1]["sha256"], "WAV khác")
@@ -70,7 +73,17 @@ def report():
 
 
 if __name__ == "__main__":
-    result = report()
-    (EVIDENCE / "P03.json").write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n")
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("stage", choices=("P03", "P04"), nargs="?", default="P03")
+    args = parser.parse_args()
+    if args.stage == "P03":
+        result = report()
+    else:
+        short = ("15", "75", "short")
+        result = report("next", short)
+        result["intermediate"] = report("fast", short)["cases"]
+    (EVIDENCE / f"{args.stage}.json").write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n")
     for row in result["measurements"]:
         print(row["case"], row["stage"], row["before_s"], row["after_s"], row["ratio"])

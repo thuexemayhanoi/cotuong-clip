@@ -91,3 +91,7 @@ Năm khung chung 576×928, AI đấu AI. Thời gian renderAt gồm lần khởi
 ## PERF-P03 • Đối chứng V5 từ kiểm đầu vào đến niêm phong
 
 [Đo từng bước](v6/evidence/performance/P03.json) · [Phạm vi, CPU và QA](PERFORMANCE_REPORT.md). 15 giây 31,969 → 19,830 giây, 75 giây 82,162 → 44,607 giây, Short 43,27 giây 55,868 → 31,792 giây. Tập 18 phút 21,8 giây 1.039,845 → 424,906 giây (2,45×), dựng hình riêng 2,58×. Tất cả đều ghép lại được từ cache với cùng SHA bản hình. Cổng MC chạy riêng sau dựng, 440,3 giây cho bản dài mới. Chưa đạt 2× cho cả ba mẫu ngắn.
+
+## PERF-P04 • Đo hai vòng tối ưu mẫu ngắn
+
+[Chi tiết](v6/evidence/performance/P04.json). 15 giây 31,969 → 13,457 giây, Short 55,868 → 26,461 giây, 75 giây 82,162 → 46,468 giây. Đo cả kiểm nguồn và niêm phong thử, hậu kiểm tách riêng. Mẫu 75 giây giảm hiệu quả so với P03.

@@ -10,7 +10,7 @@ import subprocess
 import tempfile
 import time
 from concurrent.futures import ProcessPoolExecutor
-from contextlib import closing
+from contextlib import closing, contextmanager
 from pathlib import Path
 
 import av
@@ -84,10 +84,53 @@ def cached_sound(plan, path, work):
     return False
 
 
+def _prepare_worker():
+    from . import studio
+    return studio.FPS
+
+
+@contextmanager
+def early_pool(work, frames, scene_count, jobs=None):
+    """Trên đoạn ngắn, nạp thư viện trong khi thẩm tra ván. Chưa gửi cảnh cho thợ."""
+    n = min(workers(jobs), scene_count)
+    if frames > 2400 or n < 2 or any(work.glob("*.done")):
+        yield None
+        return
+    with ProcessPoolExecutor(n, mp_context=multiprocessing.get_context("spawn")) as pool:
+        ready = [pool.submit(_prepare_worker) for _ in range(n)]
+        yield pool
+        for f in ready:
+            f.result()
+
+
+def balanced_parts(plan, head, groups):
+    """Trọng số ước từ số lần tạo ảnh riêng, gồm 22 khung hoạt họa khi có nước."""
+    scenes = plan["scenes"]
+    costs = []
+    for s in scenes:
+        n = s["to_frame"] - s["from_frame"]
+        motion = min(n, 22) if s.get("move") else 0
+        costs.append(motion + (n - motion) / (5 if plan.get("format") == "short" else 6) + n / 9)
+    start, total = 0, sum(costs)
+    for k in range(groups, 0, -1):
+        end = start + 1
+        current = costs[start]
+        while end < len(scenes) - k + 1 and (k == 1 or current + costs[end] / 2 <= total / k):
+            current += costs[end]
+            end += 1
+        chunk = scenes[start:end]
+        yield dict(head, scenes=chunk, frames=chunk[-1]["to_frame"] - chunk[0]["from_frame"])
+        total -= current
+        start = end
+
+
 def scene_parts(plan, size):
     if size <= 0:
         raise ValueError("Độ dài đoạn")
     head = {k: v for k, v in plan.items() if k not in ("scenes", "frames")}
+    if size == 360 and plan["frames"] <= 2400 and plan["scenes"]:
+        yield from balanced_parts(plan, head, min(workers(), len(plan["scenes"])))
+        return
     frames, scenes = 0, []
     for scene in plan["scenes"]:
         scenes.append(scene)
@@ -121,12 +164,10 @@ def run_pool(fn, tasks, jobs):
         return list(pool.map(fn, tasks))
 
 
-def encode_v5(plan, output, raw, work, jobs=None, size=360):
+def encode_v5(plan, output, raw, work, jobs=None, size=360, pool=None):
     if not raw:
         raise ValueError("Thiếu XQW1")
     count = workers(jobs)
-    if size > 0:
-        size = min(size, max(1, plan["frames"] // 4))
     with locked(work):
         version = visual_key(raw)
         parts, pending = [], []
@@ -137,7 +178,7 @@ def encode_v5(plan, output, raw, work, jobs=None, size=360):
             if not hit(path, identity, part["frames"]):
                 pending.append((part, raw, path, identity))
             parts.append((path, part["frames"]))
-        stats = run_pool(encode_part, pending, count)
+        stats = list(pool.map(encode_part, pending)) if pool else run_pool(encode_part, pending, count)
         if join(parts, output) != plan["frames"]:
             raise ValueError("Thiếu khung sau ghép")
         return dict(jobs=min(count, len(pending)), parts=len(parts), rendered=len(stats),

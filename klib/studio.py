@@ -491,6 +491,7 @@ def frames(plan, c):
     at = table(c)
     stop = c["to_frame"] - c["from_frame"]
     end = at(28)
+    scaled = end.resize((1008, 1116), Image.Resampling.BILINEAR) if vertical else None
     h = 0
     comparison = None
     while h < stop:
@@ -535,7 +536,11 @@ def frames(plan, c):
             if plan.get("format") == "sample":
                 label(d, 1653, 621, "Fairy NNUE    •    Độ sâu 21", 23, gold)
             comparison = base.crop((1412, 456, 1895, 653))
-        canvas(plan, base, at(h) if h < 28 else end)
+        moving = c["move"] and h < 28
+        if vertical and not moving:
+            base.paste(scaled, (36, 342))
+        else:
+            canvas(plan, base, at(h) if moving else end)
         yield base, n
         h += n
 
@@ -557,7 +562,7 @@ def encode(plan, tmp, watermark=None):
             for im, n in frames(plan, c):
                 if watermark is not None:
                     im = watermark.apply(im)
-                v = av.VideoFrame.from_ndarray(np.asarray(im), format="rgb24").reformat(
+                v = av.VideoFrame.from_numpy_buffer(np.asarray(im), format="rgb24").reformat(
                     format="yuv420p", dst_colorspace="ITU709"
                 )
                 for _ in range(n):
@@ -580,7 +585,7 @@ def render(src, preview=False, *, jobs=None):
 
 
 def _render(src, preview, jobs, work):
-    from .parallel import cached_sound, encode_v5, reserve
+    from .parallel import cached_sound, early_pool, encode_v5, reserve
 
     start = time.monotonic()
     from .namegate import pre
@@ -604,14 +609,15 @@ def _render(src, preview, jobs, work):
                     break
             frame.save(CACHE / f"preview{i}.jpg", quality=93)
         return
-    if plan.get("format"):
-        from .videoqa import sequence
-        from .preview import source
+    with early_pool(work / "parts", plan["frames"], len(plan["scenes"]), jobs) as pool:
+        if plan.get("format"):
+            from .videoqa import sequence
+            from .preview import source
 
-        sequence(plan, source(plan))
-    checked = time.monotonic()
-    raw = reserve(work, src.stem)
-    segments = encode_v5(plan, tmp, raw, work / "parts", jobs=jobs)
+            sequence(plan, source(plan))
+        checked = time.monotonic()
+        raw = reserve(work, src.stem)
+        segments = encode_v5(plan, tmp, raw, work / "parts", jobs=jobs, pool=pool)
     encoded = time.monotonic()
     final = src.with_suffix(".mp4")
     with tempfile.TemporaryDirectory(dir=src.parent) as folder:

@@ -3,6 +3,7 @@
 Chạy từ gốc repo, PYTHONPATH trỏ vào bản mã cần đo. Mỗi lệnh chỉ nhận một mẫu.
 """
 import argparse
+from contextlib import nullcontext
 import json
 import os
 import resource
@@ -14,14 +15,15 @@ from scipy.io import wavfile
 
 from klib import CACHE, OUT, digest, save
 from klib import copyright_guard as cg, namegate, studio
-from klib.editorial import line_checks
-from klib.preview import source
-from klib.videoqa import sequence
 
 CASES = {"15": ("PV01", 450), "75": ("PV01", 2250), "short": ("S02", None), "full": ("PV01", None)}
 
 
 def run(case, label, parallel=False):
+    from klib.editorial import line_checks
+    from klib.preview import source
+    from klib.videoqa import sequence
+
     if not label.isalnum():
         raise ValueError("Tên lượt đo")
     code, limit = CASES[case]
@@ -50,31 +52,36 @@ def run(case, label, parallel=False):
     namegate.pre(src)
     namegate.pre(OUT / f"{code}.json")
     tl = json.loads(src.read_text())
-    game = source(tl)
-    report["logic"] = sequence(tl, game)
-    report["lines"] = len(line_checks(tl, game, OUT / "first-deep"))
-    rate, data = wavfile.read(wav, mmap=True)
-    if rate != studio.RATE or len(data) != tl["frames"] * studio.BLOCK:
-        raise ValueError("WAV sai timeline")
-    if limit:
-        tl["scenes"] = [s for s in tl["scenes"] if s["from_frame"] < limit]
-        tl["scenes"][-1]["to_frame"] = limit
-        tl["frames"] = limit
-        wav = root / f"{code}.wav"
-        wavfile.write(wav, rate, data[:limit * studio.BLOCK])
-    save(root / src.name, tl)
-    (root / f"{code}.srt").write_text(studio.subtitles(tl["scenes"]))
-    report["frames"] = tl["frames"]
-    report["size"] = studio.image_size(tl)
-    tick("proof_s")
-    raw = cg.register(f"TEST-{code}")
-    picture = root / "picture.mp4"
+    startup = nullcontext()
     if parallel:
-        from klib.parallel import encode_v5
+        from klib.parallel import early_pool
+        startup = early_pool(root / "parts", limit or tl["frames"], len(tl["scenes"]))
+    with startup as pool:
+        game = source(tl)
+        report["logic"] = sequence(tl, game)
+        report["lines"] = len(line_checks(tl, game, OUT / "first-deep"))
+        rate, data = wavfile.read(wav, mmap=True)
+        if rate != studio.RATE or len(data) != tl["frames"] * studio.BLOCK:
+            raise ValueError("WAV sai timeline")
+        if limit:
+            tl["scenes"] = [s for s in tl["scenes"] if s["from_frame"] < limit]
+            tl["scenes"][-1]["to_frame"] = limit
+            tl["frames"] = limit
+            wav = root / f"{code}.wav"
+            wavfile.write(wav, rate, data[:limit * studio.BLOCK])
+        save(root / src.name, tl)
+        (root / f"{code}.srt").write_text(studio.subtitles(tl["scenes"]))
+        report["frames"] = tl["frames"]
+        report["size"] = studio.image_size(tl)
+        tick("proof_s")
+        raw = cg.register(f"TEST-{code}")
+        picture = root / "picture.mp4"
+        if parallel:
+            from klib.parallel import encode_v5
 
-        report["segments"] = encode_v5(tl, picture, raw, root / "parts")
-    else:
-        studio.encode(tl, picture, cg.Watermark(raw, *studio.image_size(tl)))
+            report["segments"] = encode_v5(tl, picture, raw, root / "parts", pool=pool)
+        else:
+            studio.encode(tl, picture, cg.Watermark(raw, *studio.image_size(tl)))
     tick("encode_s")
     video = root / f"{code}.mp4"
     subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-n", "-i", str(picture), "-i", str(wav),

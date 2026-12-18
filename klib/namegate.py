@@ -56,13 +56,25 @@ def distance(a, b):
 TARGETS = [(fold(n).replace(" ", ""), ascii_fold(n).replace(" ", "")) for n in NAMES]
 
 
+def within_one(a, b):
+    """Ngưỡng Levenshtein ≤ 1. Tới ký tự khác đầu tiên chỉ còn một phép sửa."""
+    if abs(len(a) - len(b)) > 1:
+        return False
+    if len(a) < len(b):
+        a, b = b, a
+    for i, (x, y) in enumerate(zip(a, b)):
+        if x != y:
+            return a[i + 1:] == (b[i + 1:] if len(a) == len(b) else b[i:])
+    return True
+
+
 def hits(text):
     """Các cụm giống tên MC trong một chuỗi. Chịu lỗi OCR/ASR: lệch tối đa 1 ký tự, mất dấu cách,
     chữ bị tách rời, hoặc viết không dấu. Bỏ qua "Thượng Hải …" (tên đội)."""
     words = re.findall(r"\w+", fold(text))
     found = []
     for i in range(len(words)):
-        if i and min(distance(words[i - 1], g) for g in GUARD) <= 1:
+        if i and any(within_one(words[i - 1], g) for g in GUARD):
             continue
         joined = ""
         for j in range(i, min(i + 8, len(words))):
@@ -70,7 +82,7 @@ def hits(text):
             for name, plain in TARGETS:
                 if len(joined) > len(name) + 1:
                     break
-                near = abs(len(joined) - len(name)) <= 1 and distance(joined, name) <= 1
+                near = within_one(joined, name)
                 bare = "đ" not in joined and ascii_fold(joined) == plain
                 if near or bare:
                     found.append(" ".join(words[i : j + 1]))

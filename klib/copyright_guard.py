@@ -6,6 +6,7 @@ Only mark footage you own or have permission to mark.
 import argparse
 import hashlib
 import json
+import math
 import os
 import sqlite3
 import struct
@@ -176,7 +177,11 @@ def _samples(path, count):
 
 
 def decode_video(path, samples=15):
-    results = [scores(im) for im in _samples(path, samples)]
+    return _decode_images(_samples(path, samples))
+
+
+def _decode_images(images):
+    results = [scores(im) for im in images]
     # Global average is usually strongest; median and groups allow shortened/edited clips.
     pool = [np.mean(results, axis=0), np.median(results, axis=0)]
     pool.extend(np.mean(results[i:i+5], axis=0) for i in range(0, len(results), 5))
@@ -211,21 +216,54 @@ def register(episode):
 
 
 def fingerprint(path, count=12):
+    return _fingerprint(_samples(path, count))
+
+
+def _fingerprint(images):
     output = []
-    for frame in _samples(path, count):
+    for frame in images:
         im = frame.resize((9, 8), Image.Resampling.LANCZOS)
         a = np.asarray(im)
         output.append(np.packbits((a[:, 1:] > a[:, :-1]).flatten()).tobytes().hex())
     return output
 
 
+def _short_samples(path):
+    """Một lượt giải mã cho đúng 15 mốc XQW1 và 12 mốc dHash của master ngắn CFR."""
+    obj = json.loads(command(["ffprobe", "-v", "error", "-select_streams", "v:0",
+                              "-show_streams", "-of", "json", str(path)]))
+    v = obj["streams"][0]
+    n = int(v.get("nb_frames") or 0)
+    duration = float(v.get("duration") or 0)
+    if not (30 <= n <= 2250 and v.get("avg_frame_rate") == v.get("r_frame_rate") == "30/1"
+            and v.get("start_pts") == 0 and abs(duration - n/30) < 1e-6):
+        return None
+    nx, ny = layout(v["width"], v["height"])
+    width, height = nx * 20, ny * 20
+    # ffmpeg -ss lấy khung đầu tiên tại hoặc sau thời điểm yêu cầu.
+    groups = [[math.ceil(t * 30 - 1e-6) for t in np.linspace(0, duration - 0.15, k)]
+              for k in (15, 12)]
+    indices = sorted(set(groups[0] + groups[1]))
+    expr = "+".join(f"eq(n\\,{i})" for i in indices)
+    data = command(["ffmpeg", "-v", "error", "-xerror", "-i", str(path),
+                    "-vf", f"select='{expr}',scale={width}:{height}", "-fps_mode", "passthrough",
+                    "-f", "rawvideo", "-pix_fmt", "gray", "-threads", "1", "-"])
+    pixels = width * height
+    if len(data) != pixels * len(indices):
+        raise ValueError("Thiếu khung kiểm tra XQW1")
+    frames = {f: Image.frombytes("L", (width, height), data[k*pixels:(k+1)*pixels])
+              for k, f in enumerate(indices)}
+    return [[frames[f] for f in group] for group in groups]
+
+
 def seal(path, raw, episode):
     expected = parse(raw)
-    observed = decode_video(path)
+    shared = _short_samples(path)
+    observed = _decode_images(shared[0]) if shared else decode_video(path)
     if observed != expected:
         raise ValueError("Watermark không khớp; không cho qua QA")
     evidence = dict(expected, episode=str(episode), sha256=digest(path),
-                    verified_utc=utc(), watermark="XQW1", frame_dhash=fingerprint(path))
+                    verified_utc=utc(), watermark="XQW1", frame_dhash=_fingerprint(shared[1]) if shared else fingerprint(path))
     with closing(database()) as db, db:
         num = int(expected["video_id"].split("-")[1])
         cur = db.execute("UPDATE videos SET sha256=?, evidence=? WHERE number=? AND sha256 IS NULL",

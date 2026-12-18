@@ -24,9 +24,13 @@ def board(fen):
    if c.isdigit():x+=int(c)
    else:b[chr(x+97)+str(9-y)]=c;x+=1
  return b
+@lru_cache(maxsize=2048)
+def _transition(variant,fen,move):
+ return ff.get_fen(variant,fen,[move])
+
 def step(fen,m):
  if m not in legal(fen): raise ValueError(f'Illegal {m} in {fen}')
- return ff.get_fen(V,fen,[up(m)])
+ return _transition(V,fen,up(m))
 def load(path):
  s=Path(path).read_text().strip()
  tags=dict(re.findall(r'\[(\w+)\s+"([^"]*)"\]',s))

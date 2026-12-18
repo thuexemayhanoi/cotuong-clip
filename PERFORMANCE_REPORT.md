@@ -55,3 +55,17 @@ Mặc định dùng SwiftShader. Có thể đặt `CHROMIUM=/usr/bin/chromium`. 
 - Sửa AVExpr từ chuỗi cộng thành cây cân bằng vì FFmpeg từ chối biểu thức chọn 465 mốc OCR. Ca hồi quy chọn đúng 500/500 khung mục tiêu. Cổng sau dựng kiểm lại SHA video và các tệp chữ, timeline, SEO, ảnh bìa hiện có. Thay phụ đề hoặc thêm ảnh sau kiểm làm mất hiệu lực báo cáo mới. Khóa V6 từ lúc tạo tập, chặn timeline bị sửa khi dựng và lỗi phân tích âm thanh.
 - Chạy lại bằng `python -m v6.compare_cpu full after` và `python -m v6.perf_report` sau khi đủ báo cáo và mẫu đo. Cần giữ các bản ghi TTS thử nghiệm trong cache/perf/tts-probe để tổng hợp phép đo một câu.
 - Cả 8 lần hậu kiểm đạt. Hai bản dài đều kiểm 465 khung OCR, 230 đoạn lời với SHA văn bản nhận dạng trùng nhau. Mất 371,3 và 440,3 giây cho cổng tên MC bằng cùng mã hậu kiểm đã sửa. Có chạy kiểm thử hồi quy ưu tiên thấp trong lần sau. Thời lượng hai lần hậu kiểm này không đo khác biệt giữa mã cũ và mới. 100 kiểm thử và 2 ca con qua, hồi quy V3 đúng 152/153, 33/34 và 8 nhánh.
+
+## P04 · Mẫu ngắn và xác minh dấu
+
+[Đo P04](v6/evidence/performance/P04.json). So lại nền CP13 với hai vòng chỉnh trên cùng máy. Lượt giữa dùng cân bằng nhóm cảnh, khởi động tiến trình trước lúc kiểm biên bản nhưng chỉ gửi việc sau khi kiểm thành công. FFmpeg lấy chung 15 mốc giải mã và 12 mốc dHash, giữ các mốc trùng trong từng nhóm. Chỉ áp dụng cho master CFR 30 fps tối đa 2.250 khung, bắt đầu từ PTS 0. Kiểm riêng 37 khung tổng hợp và ba bản thật thấy ảnh trùng phương pháp cũ. Lượt tiếp theo thêm bộ nhớ đệm chuyển thế theo biến thể, FEN đủ bộ đếm và nước đã kiểm. Ngưỡng khoảng cách chỉnh sửa 1 của cổng tên được tính tuyến tính, đã đối chứng toàn bộ 14.641 cặp chuỗi ngắn. Bàn dọc chỉ phóng lại khi còn chuyển động, đưa mảng RGB trực tiếp vào PyAV.
+
+| Độ dài | CP13 | P03 | Lượt giữa | P04 | Hệ số P04 |
+|---|---:|---:|---:|---:|---:|
+| 15 giây | 31,969 | 19,830 | 16,778 | 13,457 | 2,38× |
+| Short 43,27 giây | 55,868 | 31,792 | 28,783 | 26,461 | 2,11× |
+| 75 giây | 82,162 | 44,607 | 44,806 | 46,468 | 1,77× |
+
+Đơn vị giây, từ kiểm đầu vào đến niêm phong thử nghiệm. Các phép đo xuất phát từ cache hình trống. Với 75 giây, bốn nhóm hết 27,69–28,70 giây mỗi nhóm trước bước ghép. Thời gian hình tăng lên 32,181 giây so với 30,045 ở P03, kiểm dấu cũng mất 5,893 giây. Chưa đạt 2× cho mẫu này. Chạy tổng hợp bằng `python -m v6.perf_report P04` với các thư mục fast và next. 20 ca kiểm thử tập trung đã đạt.
+
+Sáu bản ngắn của hai vòng đều qua hậu kiểm MC, XQW1 thử nghiệm, mốc thời gian và đối chiếu bàn. AAC từng cặp trùng SHA. SSIM lượt cuối theo thứ tự trong bảng là 0,996513, 0,997983 và 0,997411. Thay đổi ở lần này chưa đo lại trên bản dài.
