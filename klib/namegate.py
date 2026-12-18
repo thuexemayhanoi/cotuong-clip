@@ -56,13 +56,25 @@ def distance(a, b):
 TARGETS = [(fold(n).replace(" ", ""), ascii_fold(n).replace(" ", "")) for n in NAMES]
 
 
+def within_one(a, b):
+    """Ngưỡng Levenshtein ≤ 1. Tới ký tự khác đầu tiên chỉ còn một phép sửa."""
+    if abs(len(a) - len(b)) > 1:
+        return False
+    if len(a) < len(b):
+        a, b = b, a
+    for i, (x, y) in enumerate(zip(a, b)):
+        if x != y:
+            return a[i + 1:] == (b[i + 1:] if len(a) == len(b) else b[i:])
+    return True
+
+
 def hits(text):
     """Các cụm giống tên MC trong một chuỗi. Chịu lỗi OCR/ASR: lệch tối đa 1 ký tự, mất dấu cách,
     chữ bị tách rời, hoặc viết không dấu. Bỏ qua "Thượng Hải …" (tên đội)."""
     words = re.findall(r"\w+", fold(text))
     found = []
     for i in range(len(words)):
-        if i and min(distance(words[i - 1], g) for g in GUARD) <= 1:
+        if i and any(within_one(words[i - 1], g) for g in GUARD):
             continue
         joined = ""
         for j in range(i, min(i + 8, len(words))):
@@ -70,7 +82,7 @@ def hits(text):
             for name, plain in TARGETS:
                 if len(joined) > len(name) + 1:
                     break
-                near = abs(len(joined) - len(name)) <= 1 and distance(joined, name) <= 1
+                near = within_one(joined, name)
                 bare = "đ" not in joined and ascii_fold(joined) == plain
                 if near or bare:
                     found.append(" ".join(words[i : j + 1]))
@@ -157,8 +169,19 @@ def frames_to_check(video, timeline):
 
 def ocr(image, header_band=False):
     env = dict(os.environ, OMP_THREAD_LIMIT="1")
-    r = subprocess.run(["tesseract", str(image), "stdout", "-l", "vie"], capture_output=True, text=True, env=env)
+    r = subprocess.run(["tesseract", str(image), "stdout", "-l", "vie"], capture_output=True, text=True, env=env, check=True)
     return r.stdout
+
+
+def select_frames(frames):
+    # Biểu thức cộng thẳng quá sâu khiến AVExpr từ chối tập dài. Ghép đôi
+    # thành cây cân bằng để giữ nguyên từng mốc và độ sâu logarit.
+    terms = [f"eq(n\\,{f})" for f in frames]
+    if not terms:
+        raise ValueError("Không có khung cho OCR")
+    while len(terms) > 1:
+        terms = ["(" + "+".join(terms[i:i + 2]) + ")" for i in range(0, len(terms), 2)]
+    return terms[0]
 
 
 def ocr_video(video, timeline, threads, work):
@@ -166,22 +189,23 @@ def ocr_video(video, timeline, threads, work):
     width, height, _, _ = probe(video)
     out = Path(work) / "f"
     out.mkdir()
-    expr = "+".join(f"eq(n\\,{f})" for f in frames)
-    script = Path(work) / "select.txt"
-    script.write_text(f"select='{expr}'")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(video), "-filter_script:v", str(script),
-                    "-vsync", "0", str(out / "%05d.png")], check=True)
-    files = sorted(out.glob("*.png"))
-    if len(files) != len(frames):
-        raise ValueError(("OCR thiếu khung", len(files), len(frames)))
-    # Băng trên (tiêu đề, nhãn) phóng to 2 lần để đọc chữ nhỏ.
+    expr = select_frames(frames)
+    # Chuyển sang RGB trước khi chia nhánh để giữ màu như chuỗi PNG → crop cũ.
+    # Một lần giải mã và một đồ thị FFmpeg cho toàn bộ dải tiêu đề.
     band = max(120, height // 9)
-    bands = []
-    for f in files:
-        b = f.with_name(f.stem + "_top.png")
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(f), "-vf",
-                        f"crop={width}:{band}:0:0,scale={width * 2}:{band * 2}", str(b)], check=True)
-        bands.append(b)
+    graph = Path(work) / "select.txt"
+    graph.write_text(
+        f"[0:v]select='{expr}',format=rgb24,split[full][top];"
+        f"[top]crop={width}:{band}:0:0,scale={width * 2}:{band * 2}[band]"
+    )
+    subprocess.run(["ffmpeg", "-v", "error", "-xerror", "-y", "-i", str(video),
+                    "-filter_complex_script", str(graph),
+                    "-map", "[full]", "-vsync", "0", "-compression_level", "1", str(out / "%05d.png"),
+                    "-map", "[band]", "-vsync", "0", "-compression_level", "1", str(out / "%05d_top.png")], check=True)
+    files = sorted(out.glob("*[0-9].png"))
+    bands = sorted(out.glob("*_top.png"))
+    if not frames or len(files) != len(frames) or len(bands) != len(frames):
+        raise ValueError(("OCR thiếu khung", len(files), len(bands), len(frames)))
     jobs = files + bands
     with ThreadPoolExecutor(threads) as pool:
         texts = list(pool.map(ocr, jobs))
@@ -215,7 +239,12 @@ def asr_video(video, threads):
     lớn hơn. Xác nhận → FAIL; không xác nhận → REVIEW (vẫn chặn giao, cần người nghe)."""
     from faster_whisper import WhisperModel
 
-    fast = WhisperModel(ASR_MODEL, device="cpu", compute_type="int8", cpu_threads=threads)
+    def load(name):
+        root = os.environ.get("XQ_WHISPER_DIR")
+        return WhisperModel(str(Path(root) / name) if root else name, device="cpu",
+                            compute_type="int8", cpu_threads=threads, local_files_only=bool(root))
+
+    fast = load(ASR_MODEL)
     segs = transcribe(fast, audio(video))
     found = []
     strong = None
@@ -223,18 +252,27 @@ def asr_video(video, threads):
         h = hits(text)
         if not h:
             continue
-        strong = strong or WhisperModel(CONFIRM_MODEL, device="cpu", compute_type="int8", cpu_threads=threads)
+        strong = strong or load(CONFIRM_MODEL)
         again = " ".join(t for _, _, t in transcribe(strong, audio(video, a - 1.5, b - a + 3.0)))
         found.append(dict(layer="asr", start=round(a, 2), end=round(b, 2), text=text.strip()[:200], match=h,
                           confirm=again.strip()[:200], confirmed=bool(hits(again))))
     return found, segs
 
 
+def companions(base):
+    """Khóa cả các tệp công khai đi kèm, kể cả trường hợp thêm bìa sau lần kiểm."""
+    return {p.name: digest(p) for ext in (".timeline.json", ".json", ".seo.json", ".srt", ".jpg")
+            if (p := base.with_suffix(ext)).is_file()}
+
+
 def post(video, threads=4, skip_asr=False, skip_ocr=False):
     video = Path(video)
     base = stem(video)
     t0 = time.monotonic()
-    report = dict(file=video.name, sha256=digest(video), names=len(NAMES), layers={}, hits=[])
+    # Không để lại PASS cũ nếu một lần kiểm mới dừng giữa OCR/ASR.
+    out = base.with_suffix(".namegate.json")
+    out.write_text(json.dumps(dict(status="RUNNING", complete=False)))
+    report = dict(file=video.name, sha256=digest(video), companions=companions(base), names=len(NAMES), layers={}, hits=[])
     timeline = None
     tl = base.with_suffix(".timeline.json")
     if tl.is_file():
@@ -251,24 +289,35 @@ def post(video, threads=4, skip_asr=False, skip_ocr=False):
     lines = srt_lines(base.with_suffix(".srt"))
     report["hits"] += scan(lines, "srt")
     report["layers"]["srt_lines"] = len(lines)
-    with tempfile.TemporaryDirectory() as work:
+    from .render_cache import workers
+
+    threads = workers(threads, memory_mb=640)
+    dual = not (skip_ocr or skip_asr) and threads > 1
+    with tempfile.TemporaryDirectory() as work, ThreadPoolExecutor(1) as parallel:
+        # Dành riêng một lõi cho Whisper trong lúc FFmpeg và OCR đọc ảnh.
+        # Vẫn nhận dạng toàn bộ tiếng của chính MP4 này và kiểm lại bằng model lớn.
+        speech = parallel.submit(asr_video, video, 1) if dual else None
         thumb = base.with_suffix(".jpg")
         if thumb.is_file():
             report["hits"] += [dict(layer="thumbnail", text=l.strip(), match=hits(l))
                                for l in ocr(thumb).splitlines() if hits(l)]
             report["layers"]["thumbnail"] = 1
         if not skip_ocr:
-            found, n = ocr_video(video, timeline, threads, work)
+            found, n = ocr_video(video, timeline, threads - int(dual), work)
             report["hits"] += found
             report["layers"]["ocr_frames"] = n
     if not skip_asr:
-        found, segs = asr_video(video, threads)
+        found, segs = speech.result() if speech else asr_video(video, threads)
         report["hits"] += found
         report["layers"]["asr_segments"] = len(segs)
         report["layers"]["asr_seconds"] = round(segs[-1][1], 1) if segs else 0
         report["asr_text_sha256"] = digest_text(" ".join(t for _, _, t in segs))
+        if not segs:
+            raise ValueError("ASR không nhận được lời, cần kiểm tra âm thanh")
     confirmed = [h for h in report["hits"] if h["layer"] != "asr" or h["confirmed"]]
     report["status"] = "FAIL" if confirmed else "REVIEW" if report["hits"] else "PASS"
+    if report["companions"] != companions(base) or report["sha256"] != digest(video):
+        raise ValueError("Video hoặc tệp đi kèm thay đổi trong lúc QA")
     report["complete"] = not (skip_asr or skip_ocr)
     report["seconds"] = round(time.monotonic() - t0, 1)
     report["tools"] = dict(ocr="tesseract vie", asr=f"faster-whisper {ASR_MODEL}/{CONFIRM_MODEL} int8")
@@ -292,6 +341,12 @@ def passed(video):
     if not p.is_file():
         return False
     r = json.loads(p.read_text())
+    if "companions" in r:
+        layers = r.get("layers", {})
+        if (r["companions"] != companions(stem(video)) or r.get("hits") != []
+                or not layers.get("ocr_frames") or not layers.get("asr_segments")
+                or r.get("names") != len(NAMES) or not r.get("asr_text_sha256")):
+            return False
     return r.get("status") == "PASS" and r.get("complete") and r.get("sha256") == digest(video)
 
 

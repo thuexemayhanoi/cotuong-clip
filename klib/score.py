@@ -4,7 +4,7 @@ import math
 import subprocess
 import numpy as np
 from scipy.io import wavfile
-from scipy.signal import butter, sosfilt
+from scipy.signal import butter, resample_poly, sosfilt
 from .vo import direction, raw, STYLES
 from .audit import require
 from .studio import RATE, BLOCK, HIT, FPS
@@ -250,7 +250,100 @@ def fx(track, c, style, rng):
             s += 0.04 * np.sin(2 * np.pi * f * u) * np.exp(-5 * u)
 
 
-def narration(c, style, lead):
+def battle_orchestra(track, c, tone, frame, voice_start, voice_stop):
+    """Trống da hai bè, tù và và tiếng vọng ngắn. Gõ theo mốc bàn, tránh lấn lời."""
+    if not c.get("text"):
+        return
+    accent = c["role"] == "climax"
+    story = c["role"] == "story" or opening_call(c)
+    if not (story or accent or c["check"] or c["capture"]):
+        return
+    rng = np.random.default_rng(frame + 702)
+    n = len(track)
+    t = np.arange(n) / RATE
+    root = THEMES[tone][0] * 0.5
+    lead = HIT * BLOCK if c["move"] else voice_start
+    # Trống điểm ở lúc hạ quân, sau đó dồn nhịp. Tù và chỉ cất ở điểm nhấn.
+    beats = [0, 0.48, 0.74, 1.44, 1.68, 1.92, 2.88, 3.36] if accent else [0, 0.32, 1.92]
+    bus = np.zeros(n)
+    for i, beat in enumerate(beats):
+        a = lead + round(beat * RATE)
+        if a >= n:
+            break
+        u = t[:min(n - a, RATE)]
+        angle = 2 * np.pi * ((71 if i % 2 else 89) * u + 1.5 * (-np.expm1(-30 * u)))
+        head = np.sin(angle) + 0.5*np.sin(1.57*angle) + 0.32*np.sin(2.14*angle) + 0.22*np.sin(3.25*angle)
+        skin = rng.standard_normal(len(u)) * np.exp(-70 * u)
+        hit = (head * np.exp(-6.7 * u) + 0.26 * skin) * (-np.expm1(-900 * u))
+        bus[a:a + len(u)] += hit * (0.14 if i == 0 else 0.085)
+    if story or accent:
+        phase = 2 * np.pi * (root * t - 0.23 * (-np.expm1(-11 * t)) + 0.016 * np.sin(29 * t))
+        horn = sum(np.sin(k * phase) / k for k in range(1, 7)) + 0.45 * np.sin(1.5 * phase)
+        # Đáp lại lời hô bằng quãng năm, lui dần dưới câu giảng.
+        reply = np.maximum(0, t - 0.84)
+        horn *= (-np.expm1(-9 * t)) * np.exp(-0.84 * t)
+        if accent:
+            chord = sum(np.sin(k * 3 * np.pi * root * reply) / k for k in range(1, 6))
+            horn += 0.80 * chord * (-np.expm1(-6 * reply)) * np.exp(-1.7 * reply)
+        bus += horn * 0.078
+    duck = np.interp(np.arange(n), [0, voice_start, voice_stop, n], [1, 0.48, 0.48, 1])
+    bus *= duck * (1.85 if accent else 1.0 if story else 0.55)
+    bus *= np.minimum(1, (n - np.arange(n)) / (0.18 * RATE))
+    track += bus
+
+
+def opening_call(c):
+    first, mark, _ = c["text"].partition("!")
+    return bool(mark and not any(p in first for p in ".,?…") and 1 <= len(first.split()) <= 5)
+
+
+def project_call(voice, c):
+    """Chỉ nâng cả cụm hô ngắn khi có khoảng nghỉ rõ. Giữ câu sau đúng mẫu gốc."""
+    if not opening_call(c):
+        return
+    step = RATE // 100
+    n = min(165, len(voice) // step)
+    if n < 50:
+        return
+    energy = np.mean(voice[:n * step].reshape(n, step)**2, axis=1)
+    quiet = energy < 0.009**2
+    # Tìm nhịp ngắt ít nhất 140 ms sau câu hô, tránh cắt giữa chữ.
+    gap = np.flatnonzero(np.convolve(quiet.astype(int), np.ones(14), "valid") == 14)
+    gap = gap[gap >= 35]
+    if not len(gap):
+        return
+    end = (gap[0] + 6) * step
+    remaining = np.flatnonzero(~quiet[gap[0]:])
+    resume = (gap[0] + remaining[0] if len(remaining) else n) * step
+    accent = c["role"] == "climax"
+    call = resample_poly(voice[:end], 90 if accent else 94, 100)
+    # Giãn riêng khẩu lệnh trong khoảng nghỉ. Không kéo câu giảng theo.
+    pcm = subprocess.check_output(
+        ["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(RATE), "-i", "-",
+         "-af", "atempo=0.78" if accent else "atempo=0.86", "-f", "f32le", "-"],
+        input=call.astype("<f4").tobytes())
+    call = np.frombuffer(pcm, dtype="<f4").astype(float)
+    fade = step * 2
+    if len(call) < fade or len(call) + fade > resume:
+        return
+    call[-fade:] *= np.linspace(1, 0, fade)
+    voice[:resume - fade] = 0
+    voice[:len(call)] = call * np.linspace(1.06, 1.26 if accent else 1.18, len(call))
+    voice[resume-fade:resume] *= np.linspace(0, 1, fade)
+
+
+def battle_voice(c, speed):
+    """Nhịp chiến quốc theo tình huống. Giữ cao độ của preset và lời đã duyệt."""
+    if c["role"] == "climax":
+        return 0.96
+    if c["kind"] == "return" or c["text"].rstrip().endswith("?"):
+        return 0.95
+    if c["check"] or c["capture"]:
+        return 1.075 if c["role"] == "story" else 1.025
+    return 1.035 if c["role"] == "story" else speed
+
+
+def narration(c, style, lead, battle=False):
     text = c["text"]
     if not text:
         return np.zeros(0)
@@ -260,9 +353,16 @@ def narration(c, style, lead):
     require(hz == RATE and a.ndim == 1 and a.dtype == np.int16, "WAV MC")
     preset, speed, temp = direction(style, role)
     speed *= 1.018 if c["capture"] else (0.977 if text.endswith("?") else 1)
+    if battle:
+        speed = battle_voice(c, speed)
     speed = max(speed, len(a) / ((c.get("slot", 9999) - lead - 4) * BLOCK))
     require(0.90 <= speed <= 1.13, "Biên tập lại câu quá dài")
     # atempo giữ cao độ và thanh điệu. Không cắt đuôi từ.
+    color = ""
+    if battle:
+        # Nhấn độ rõ của phụ âm, nén nhẹ đỉnh câu, giữ thanh điệu tiếng Việt.
+        color = (",equalizer=f=2600:t=q:w=1.1:g=1.8,"
+                 "acompressor=threshold=0.16:ratio=1.8:attack=12:release=110")
     pcm = subprocess.check_output(
         [
             "ffmpeg",
@@ -271,7 +371,7 @@ def narration(c, style, lead):
             "-i",
             str(path),
             "-af",
-            f"highpass=f=75,atempo={speed:.5f}",
+            f"highpass=f=75,atempo={speed:.5f}{color}",
             "-f",
             "f32le",
             "-",
@@ -287,6 +387,9 @@ def narration(c, style, lead):
 def mix(plan, path):
     style = plan["style"]
     sample = plan["format"] == "sample"
+    battle = plan.get("delivery") == "chien_quoc"
+    if battle:
+        require(style == "M" and not sample, "Nhịp chiến quốc cần bản phối M không khóa thời gian mẫu")
     rng = np.random.default_rng(118)
     frame = 0
     chunks = []
@@ -299,8 +402,18 @@ def mix(plan, path):
         lead = (9 if tone == "C" else 6) if accent else (6 if c["move"] else 4)
         if sample:
             c["slot"] = DURATIONS[i]
-        voice = narration(c, style, lead)
+        if battle and c["text"] and "slot" not in c:
+            if accent:
+                lead = HIT + 2 if c["move"] else 12
+            elif c["kind"] == "return":
+                lead = 10
+        voice = narration(c, style, lead, battle)
         tail = 12 if c["text"].endswith("?") or accent else 6
+        if battle and c["text"] and "slot" not in c:
+            if accent or c["text"].endswith("?"):
+                tail = 16
+            elif c["capture"]:
+                tail = 5
         duration = c.get(
             "slot",
             max(
@@ -329,6 +442,16 @@ def mix(plan, path):
             gain = np.interp(np.arange(total), [0, start, stop, total], [1, 0.285, 0.285, 1])
             music *= gain
         fx(music, c, tone, rng)
+        if battle:
+            battle_orchestra(music, c, tone, frame, start, stop)
+            project_call(voice, c)
+            if accent and len(voice):
+                # Tiếng vọng tắt nhanh để dành chỗ cho câu sau.
+                voice *= np.interp(np.arange(len(voice)) / RATE, [0, 0.8, 1.35], [1.22, 1.18, 1])
+                for delay, level in ((0.073, 0.095), (0.119, 0.055)):
+                    a = start + round(delay * RATE)
+                    if a < total:
+                        music[a:min(a + len(voice), total)] += level * voice[:total - a]
         music[start:stop] += voice
         if i == 0:
             music[: BLOCK * 3] *= np.linspace(0, 1, BLOCK * 3)

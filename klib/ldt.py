@@ -595,16 +595,12 @@ def left_segments(code):
 
 def sync_of(ep_path, ep):
     """Đo lệch giữa va chạm 3D và hit_frame của bàn 2D (cùng cách v6.make.gates)."""
-    import os
-    env = dict(os.environ, PATH="/opt/node22/bin:" + os.environ.get("PATH", ""))
+    from v6.make import check_sync
+    from v6.render.render import NODE
     probe = ep_path.with_suffix("").with_suffix(".probe.json")
-    subprocess.run(["node", str(ROOT / "v6/render/capture.mjs"), "probe", "--episode", str(ep_path), "--out", str(probe)],
-                   check=True, env=env, cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    pr = json.loads(probe.read_text())
-    offs = [ep["f0"] + round((x["tImpact"] if x.get("tImpact") is not None else x["tArrive"]) * ep["fps"]) - x["hit_frame"] for x in pr]
-    out = {"events": len(offs), "max_offset_frames": max(map(abs, offs)) if offs else 0}
-    out["pass"] = out["max_offset_frames"] <= 1
-    return out
+    subprocess.run([NODE, str(ROOT / "v6/render/capture.mjs"), "probe", "--episode", str(ep_path),
+                    "--out", str(probe)], check=True, cwd=ROOT, stdout=subprocess.DEVNULL)
+    return check_sync(ep, json.loads(probe.read_text()))
 
 
 def battle3d(code, workers=4):
@@ -613,6 +609,7 @@ def battle3d(code, workers=4):
     from concurrent.futures import ThreadPoolExecutor
     from v6 import episode
     from v6.render.render import render
+    from .render_cache import workers as capacity, write_json
     (ROOT / "out/v6").mkdir(parents=True, exist_ok=True)
 
     def one(sg):
@@ -620,17 +617,17 @@ def battle3d(code, workers=4):
         ep_path = ROOT / "out/v6" / f"{code}_L{a:06d}_{b:06d}.ep.json"
         battle = ep_path.with_suffix("").with_suffix(".battle.mp4")
         ep = episode.build(code, a, b, **LEFT3D)
-        if not battle.exists():
-            ep_path.write_text(json.dumps(ep, ensure_ascii=False))
-            render(ep_path, jobs=1, seg=b - a)
+        write_json(ep_path, ep)
+        # render xác minh băm mỗi đoạn, kể cả khi MP4 đã tồn tại.
+        render(ep_path, jobs=1, seg=b - a)
         return {"file": str(battle.relative_to(ROOT)), "from": a, "to": b, "ply": ply, "kind": kind, "sync": sync_of(ep_path, ep)}
 
     segs = left_segments(code)
-    with ThreadPoolExecutor(workers) as pool:
+    with ThreadPoolExecutor(capacity(workers)) as pool:
         res = list(pool.map(one, segs))
     bad = [(x["ply"], x["sync"]) for x in res if not x["sync"]["pass"]]
     require(not bad, ("3D lệch nhịp", bad))
-    (OUT / f"{code}.left3d.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
+    write_json(OUT / f"{code}.left3d.json", res)
     old = OUT / f"{code}.pip.json"
     if old.exists():
         old.rename(CACHE / f"{code}.pip.v1.json")  # bố cục cũ: 3D nhỏ ở cột phải, thay bằng cột trái

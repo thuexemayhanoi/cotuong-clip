@@ -187,3 +187,39 @@ Nhánh codex/xiangqi-knowledge-library-v5. Tái kiểm biên bản đã chạy v
 
 ## COPYRIGHT-GUARD • 18/12/2026
 Bổ sung watermark thử nghiệm XQW1 chạy CPU: nhúng tên, điện thoại, mã số tự tăng; kiểm giải mã MP4 trước QA V5; lập hồ sơ SHA-256/dHash/UTC. Không thay đổi phim đã đăng. Xem COPYRIGHT-GUARD.md về cấu hình riêng, giới hạn và kiểm thử; chưa thử qua YouTube thực tế.
+
+## PERF-P01 • V6 CP13 • 18/12/2026
+
+Nhánh codex/performance-v6-resume từ 8511c8c. Đã khảo sát hai trình dựng CPU, sửa lỗi cổng tên MC, mốc OCR, đối chiếu hit_frame và ghi sheet Hiệu năng CPU trong V6_MASTER_MATRIX.xlsx. 25 ca kiểm thử qua. [Báo cáo P01](PERFORMANCE_REPORT.md). Đang đo dựng mới, chưa kết luận tốc độ. Không dùng API trả phí, không xuất bản.
+
+## PERF-P02 • Dựng song song và phục hồi
+
+Đã chia đoạn V5/V6, dùng lại scene 3D và bản phối, kiểm khung và SHA khi phục hồi, giữ nguyên XQW1 và QA cờ. Sửa lỗi DTS đoạn cuối, vùng đệm nội suy và nhận diện dải màu của lớp trung gian. Đạt hồi quy V3, 96 kiểm thử và 2 kiểm thử bổ sung. [Báo cáo](PERFORMANCE_REPORT.md) · [Đo thử](v6/evidence/performance/P02.json). Đối chứng toàn tập còn đang chạy. Không tự xuất bản.
+
+## PERF-P03 • Đối chứng bốn độ dài
+
+Đã dựng và kiểm 8 MP4 thử nghiệm V5. Đạt cổng tên MC, XQW1, SHA, kiểm logic cờ và toàn bộ PTS. Tập dài 33.054 khung đạt 2,45× tính đến niêm phong. Đã sửa lỗi OCR tập dài, khóa SHA tệp đi kèm và kiểm thay đổi timeline khi chạy V6. 100 kiểm thử và 2 ca con qua, giữ nguyên hồi quy V3. [Số liệu](v6/evidence/performance/P03.json) · [Giới hạn phép đo](PERFORMANCE_REPORT.md). Đang tối ưu ba mẫu ngắn và đo riêng V6.
+
+## PERF-P04 • Cân bằng tải và giảm kiểm lặp
+
+Đã kiểm sáu bản thử sau hai vòng tối ưu. Mẫu 15 giây đạt 2,38×, Short đạt 2,11×. Mẫu 75 giây 1,77× còn dưới mục tiêu. Kiểm đủ các mốc watermark và dHash, ngưỡng tên MC, bộ đếm trong FEN và chia nhóm không rơi cảnh. 20 kiểm thử tập trung qua. [Báo cáo](PERFORMANCE_REPORT.md) · [Đo P04](v6/evidence/performance/P04.json).
+
+## PERF-P05 • Đối chứng 3D và ghép V6
+
+17/17 mốc đúng khung, giải mã đủ 2.250 khung, lệch hình tiếng 8 ms. Cả hai bản thử qua XQW1, SHA, cổng MC và kiểm bàn. Lớp 3D 75 giây đạt 4,25× với CPU llvmpipe, tổng thời gian 3D và ghép đạt 3,82×. Đã sửa lỗi tải biểu tượng và chạy lại probe. Bổ sung kiểm media vào quy trình V6. [Phạm vi](PERFORMANCE_REPORT.md) · [Bằng chứng](v6/evidence/performance/P05.json). Đang đo lại bản V5 sau thay đổi xử lý vùng ảnh tĩnh.
+
+## PERF-P06 • Kiểm lại bốn độ dài
+
+Tối ưu vùng ảnh tĩnh và cổng MC đã qua đối chiếu từng SHA. Tập dài P06 418,471 giây đến niêm phong và 261,4 giây kiểm tên. Mẫu 75 giây 1,96× còn thiếu mục tiêu. Đã xác định bước xử lý AAC có thể chạy song song. [Bảng thời gian](PERFORMANCE_REPORT.md) · [Bằng chứng](v6/evidence/performance/P06.json).
+
+## PERF-P07 • Kết quả bốn độ dài
+
+Đã tách AAC và sửa thang thời gian, trường bitrate, kiểm phục hồi khi âm thanh hỏng. Bốn mẫu V5 đạt 2,59×, 2,23×, 2,34× và 2,82× từ kiểm nguồn đến niêm phong. Cả bốn MP4 trùng SHA P06 và qua cổng MC. 122 kiểm thử và 2 ca con đạt. [Kết quả](v6/evidence/performance/P07.json) · [Phạm vi](PERFORMANCE_REPORT.md). Chưa merge hoặc phát hành.
+
+## PERF-P08 • Tích hợp V6 tới 2b69455 và thử giọng Chiến Quốc
+
+Đã xử lý xung đột trên nhánh riêng. Giữ ô minh họa 3D, điểm máy, dòng ghi nước vừa đi và dữ liệu Lâm Dịch Tiên. Hồi quy 125 ca cùng 2 ca con đạt. Mẫu 15 giây kiểm khung, bàn, XQW1 thử và tên MC đạt. Bản nghe PV01 dài 46,7 giây chờ duyệt giọng. [QA và lệnh chạy](PERFORMANCE_REPORT.md) · [Số liệu](v6/evidence/performance/P08.json). Chưa giao bản sản xuất.
+
+## PERF-P09 • Đồng bộ V6 đến 11e188f và thử khẩu lệnh Chiến Quốc
+
+Giữ thế cờ 3D lúc ngắt đoạn và kiểm lại mốc va chạm. Đã thêm trống trận, tù và và nhịp hô riêng cho bản nghe AI đấu AI PV01. Chín câu giữ mốc phụ đề, có 6 lượt thật, một biến 2 lượt và một lần về thế gốc. Đạt 128 kiểm thử, 2 ca con và hồi quy V3. [Kết quả](v6/evidence/performance/P09.json) · [Hướng dẫn nghe và kiểm](PERFORMANCE_REPORT.md). Chờ duyệt giọng và hiệu ứng. Chưa dựng tập dài bằng bản phối mới, chưa phát hành.

@@ -1,0 +1,50 @@
+{
+  "measurements": [
+    {
+      "stage": "TTS VieNeu có WAV",
+      "case": "S02 · 9 câu",
+      "before_s": 2.416122009999981,
+      "after_s": 0.4191825569996581,
+      "peak_kib": [
+        462056,
+        46524
+      ],
+      "comparable": true,
+      "qa": "Kiểm SHA model, WAV không đổi. Không đo tổng hợp giọng mới."
+    },
+    {
+      "stage": "Phục hồi 3D",
+      "case": "PV01 · 31000–31005",
+      "frames": 6,
+      "before_s": 12.278,
+      "after_s": 9.759,
+      "sha256": "9b39eefd83469e9c8bee62d4c25cd8efe5b70fc2e1e0c9f13dee5d3694fb075e",
+      "comparable": false,
+      "qa": "Mesa 1 CPU, dựng lại 1/2 đoạn, SHA trùng, MSAA 4, 560×912."
+    },
+    {
+      "stage": "V5 đối chứng",
+      "case": "PV01 · 15",
+      "frames": 450,
+      "before_s": 31.9691,
+      "sha256": "6999dc15810d5fbf91f439cded19428de8ff51bc10d9f442bd76df1a4ee86eb2",
+      "qa": "XQW1, 6 mẫu bàn, tương quan tiếng ≥ 0.9995. Chờ cặp sau."
+    },
+    {
+      "stage": "V5 đối chứng",
+      "case": "PV01 · 75",
+      "frames": 2250,
+      "before_s": 82.1622,
+      "sha256": "833c6d24f0a27f6c598de29c2596951adb4289640e1dfa4e32c2216555e9b62d",
+      "qa": "XQW1, 49 mẫu bàn, tương quan tiếng ≥ 0.9984. Chờ cặp sau."
+    },
+    {
+      "stage": "V5 đối chứng",
+      "case": "S02 · short",
+      "frames": 1298,
+      "before_s": 55.8677,
+      "sha256": "84839eac2bf70dd2f9ee9fba191cf2971053346896578465fe045fb23f208082",
+      "qa": "XQW1, 23 mẫu bàn, tương quan tiếng ≥ 0.999. Chờ cặp sau."
+    }
+  ]
+}

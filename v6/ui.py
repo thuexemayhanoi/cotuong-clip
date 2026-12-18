@@ -7,17 +7,12 @@ chỉ hiện sau khi nước đi chạm bàn (hit_frame), không bao giờ cho t
 """
 from __future__ import annotations
 
-import json
-from functools import lru_cache
-from pathlib import Path
-
 from PIL import Image, ImageDraw
 
 from engine import legal
 from film import font, label, gold, cream
 from klib.studio import table, caption, note, HIT, COL, BRANCH
 
-ROOT = Path(__file__).resolve().parent.parent
 W, H = 1920, 1080
 HOLE = (8, 10, 568, 922)            # 3D battle panel: 560 x 912 at (8, 10)
 BOARD_XY = (588, 2)                 # V5 jade board 840 x 928, unchanged
@@ -47,12 +42,11 @@ def opening_name(first_move):
             "b0c2": "Khởi Mã (起马局)", "h0g2": "Khởi Mã (起马局)", "c0e2": "Phi Tượng (飞相局)", "g0e2": "Phi Tượng (飞相局)"}.get(first_move, "")
 
 
-@lru_cache(None)
-def engine_rows(code):
+def engine_rows(code, game=None):
     from klib.history import audit
     from klib.longform import judge, evaluation, after_search
 
-    g = audit(code)
+    g = game if game is not None else audit(code)
     j = judge(g)
     rows = {}
     for r in g["rows"]:
@@ -121,7 +115,7 @@ def draw_panel(d, ctx):
         mixed(d, cx, y + 32, ["ĐỎ · HÁN " if side == "r" else "ĐEN · SỞ ", "漢" if side == "r" else "楚", "   •   " + who["team"]], 19)
     y = 305
     label(d, cx, y, hist["event"], min(22, int(440 * 22 / max(1, font(22).getlength(hist["event"])))), cream)
-    sub = f"Vòng {hist['round']}   •   {hist['place']}   •   {hist['year']}"
+    sub = hist.get("control") or f"Vòng {hist['round']}   •   {hist['place']}   •   {hist['year']}"
     label(d, cx, y + 28, sub, 20, gold)
     if ctx["opening"]:
         name, zh = ctx["opening"].split(" (") if " (" in ctx["opening"] else (ctx["opening"], "")
@@ -160,6 +154,7 @@ def draw_panel(d, ctx):
         d.rectangle((split, y - 15, bx1, y + 15), fill="#27364a")
         d.line((int((bx0 + bx1) / 2), y - 18, int((bx0 + bx1) / 2), y + 18), fill=gold, width=2)
         txt = "Đỏ " + eval_text(kind, value) if kind == "cp" else eval_text(kind, value)
+        txt = {"upperbound": "≤ ", "lowerbound": "≥ "}.get(ctx.get("bound"), "") + txt
         tw = font(21).getlength(txt)
         d.rounded_rectangle((cx - tw / 2 - 12, y - 14, cx + tw / 2 + 12, y + 14), 7, fill="#0b1712", outline=gold, width=1)
         label(d, cx, y, txt, 21, cream)
@@ -229,13 +224,12 @@ def battle_caption(d, ctx):
 
 
 class UI:
-    def __init__(self, ep):
+    def __init__(self, ep, prepared=None):
+        from .panel_data import prepare
+
         self.ep = ep
-        tl = json.loads((ROOT / "out/v5" / f"{ep['code']}.timeline.json").read_text())
-        self.tl = tl
-        self.scenes = tl["scenes"]
-        self.hist = tl["history"]
-        self.rows, first = engine_rows(ep["code"])
+        self.tl, self.hist, (self.rows, first) = prepared or prepare(ep["code"])
+        self.scenes = self.tl["scenes"]
         self.opening = opening_name(first)
         self.base = frame_base()
         self.span = len(self.rows)
@@ -284,11 +278,13 @@ class UI:
         best_line = ""
         if row:
             best_line = ("Trùng nước máy chọn" if row["played_best"] else "Máy chọn: " + note(row["before"], row["best"]))
+        if "control" in self.hist and row:
+            best_line = f"Điểm trước lượt {ply} · nước máy chọn"
         comparison = None
         if s["kind"] == "return" and s.get("comparison"):
-            labs = s.get("labels") or ["Gốc", "Biến"]
+            labs = s.get("labels") or [f"PV {i + 1}" for i in range(len(s["comparison"]))]
             comparison = [(note(s["root"], mv), cp, labs[k]) for k, (mv, cp) in enumerate(s["comparison"])]
-        return {"history": self.hist, "opening": self.opening, "ply": ply if not var else s["ply"], "variation": var,
+        return {"history": self.hist, "opening": self.opening, "bound": row.get("bound") if row else None, "ply": ply if not var else s["ply"], "variation": var,
                 "move_text": move_text, "recent": recent, "eval": ev, "graph": graph, "graph_span": max(2, ply + 6),
                 "engine_line": engine_line, "best_line": best_line, "alert": alert, "comparison": comparison}
 
@@ -313,10 +309,11 @@ class UI:
             self._panel_cache = {key: im}      # one scene at a time is enough
         return self._panel_cache[key]
 
-    def frames(self):
+    def frames(self, start=0, end=None):
         """(ảnh 1920x1080 có lỗ trái, số khung lặp) cho mọi khung f0..f1-1."""
         f0, f1 = self.ep["f0"], self.ep["f1"]
-        f = f0
+        f = f0 + start
+        f1 = f1 if end is None else min(f0 + end, f1)
         boards = {}
         while f < f1:
             idx, s = self.scene_at(f)
