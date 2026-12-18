@@ -227,3 +227,7 @@ Giữ thế cờ 3D lúc ngắt đoạn và kiểm lại mốc va chạm. Đã t
 ## V7 CP01–02 · Nhánh 2D
 
 PR #4 hợp nhất tại 384bb21, gồm LDT CP06 và PERF P09. Đọc sổ gốc 4 sheet, KLIB 21, kế hoạch 100 tập 9, V6 6 và Lâm Dịch Tiên 11. Giữ đường chạy v6.make và ngăn đầu ra V7 riêng. Chưa có cấu hình chủ sở hữu cùng registry thật. Chỉ thử với sổ QA biệt lập.
+
+## V7 CP03 · Atlas
+
+Xuất thành công 14 atlas PNG trong 47,85 giây CPU-only (thời gian thực). Mỗi mẫu có 94 tư thế, gồm ba đòn, hai chu kỳ di chuyển và các phản ứng. Ảnh giữ cục bộ, tái tạo bằng node v7/bake.mjs.
