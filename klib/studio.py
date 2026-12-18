@@ -321,6 +321,8 @@ def banner(plan, c):
         34,
     )
     tag = ("CHIẾU BÍ" if not legal(c["after"]) else "CHIẾU TƯỚNG") if c["check"] else c["label"]
+    if c["kind"] == "pause":
+        tag = "CÂU ĐỐ CHO KHÁN GIẢ"  # nhãn cảnh dừng là tên nước sắp đi: in ra là lộ đáp án
     label(d, 1652, 837, tag, min(34, int(448 * 34 / max(1, font(34).getlength(tag)))), col)
     m = c["move"]
     if m:
@@ -577,6 +579,8 @@ class Engine:
             d.line(pts, fill=gold, width=5, joint="curve")
         x, y = pts[-1]
         d.ellipse((x - 9, y - 9, x + 9, y + 9), fill=gold, outline=DARK, width=2)
+        if c.get("art") or c.get("comparison"):
+            return  # thẻ Tuyệt kỹ / so sánh biến phủ đáy bảng: bỏ hai dòng chú thích để không bị cắt chữ
         label(d, (l + r) // 2, b - 44, "ĐỒ THỊ LỢI THẾ (điểm theo phía Đỏ)", 24, cream, 1)
         label(d, (l + r) // 2, b - 16, f"Fairy-Stockfish NNUE • {round((self.nodes or 0) / 1e6, 1)} triệu nút/thế", 22, gold, 1)
 

@@ -30,16 +30,17 @@ def flourish(im, plan, c, h):
     d = ImageDraw.Draw(im)
     side = int(c["before"].split()[1] == "b")
     x = (268, 1652)[side]
+    ax = 1652 if plan.get("engine_panel") else x  # cột trái là 3D: thẻ Tuyệt kỹ luôn ở cột phải
     if c.get("art"):
         w = min(244, 76 + 18 * h)
         d.polygon(
             [
-                (x - w, 577),
-                (x - w + 22, 525),
-                (x + w - 22, 525),
-                (x + w, 577),
-                (x + w - 22, 640),
-                (x - w + 22, 640),
+                (ax - w, 577),
+                (ax - w + 22, 525),
+                (ax + w - 22, 525),
+                (ax + w, 577),
+                (ax + w - 22, 640),
+                (ax - w + 22, 640),
             ],
             fill=dark,
             outline=light,
@@ -48,8 +49,8 @@ def flourish(im, plan, c, h):
         if h >= 10:
             title = c["art"]
             size = min(40, int(420 * 40 / font(40, 1).getlength(title)))
-            label(d, x, 555, "T U Y Ệ T    K Ỹ", 21, gold)
-            label(d, x, 600, title, size, cream, 1)
+            label(d, ax, 555, "T U Y Ệ T    K Ỹ", 21, gold)
+            label(d, ax, 600, title, size, cream, 1)
     if c["kind"] == "pause":
         # Đếm ngược cho khán giả tự tìm nước, đặt dưới chân dung bên sắp đi.
         left = max(1, math.ceil((c["to_frame"] - c["from_frame"] - h) / 30))
@@ -67,6 +68,8 @@ def flourish(im, plan, c, h):
             label(d, 690, 1008, str(left), 82, dark, 1)
             label(d, 1290, 1008, f"Quý vị sẽ đi nước nào cho {'Đỏ' if side == 0 else 'Đen'}?", 48, cream, 1)
         return
+    if plan.get("engine_panel"):
+        return  # tia kiếm chạy quanh chân dung; bố cục V6 không còn chân dung (trái 3D, phải bảng máy)
     if not c["move"] or c["kind"] != "main" or not (c["check"] or c["capture"]):
         return
     if 11 <= h <= 32:

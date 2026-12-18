@@ -1,0 +1,104 @@
+{
+ "code": "LD01",
+ "total": 93.2,
+ "threshold": 85,
+ "passed": true,
+ "criteria": [
+  {
+   "name": "Kỳ phổ chính xác 100%",
+   "max": 20,
+   "score": 20,
+   "evidence": "history verify OK; 39 nước trên timeline trùng từng ký tự với kỳ phổ 39 nước; videoqa kiểm 39 lượt, 300 mẫu bàn cờ, sai số ô tối đa 7.724"
+  },
+  {
+   "name": "Đồng bộ bàn cờ, lời, 3D (≤1 khung)",
+   "max": 15,
+   "score": 15,
+   "evidence": "3D 3 đoạn, lệch tối đa 0 khung; tiếng tương quan ≥ 0.9981, trễ PCM 0.0 ms"
+  },
+  {
+   "name": "Không bịa lịch sử, không tên MC",
+   "max": 10,
+   "score": 9,
+   "evidence": "longform check OK (162 dòng, kiểm số liệu và gán suy nghĩ cho người thật); cổng tên MC PASS đủ lớp=True khớp sha=True; 5 câu bối cảnh đều có URL; trừ 1: lời đọc gọi 2 trang là 'nguồn độc lập' dù chưa loại trừ cùng gốc xa (mô tả đã ghi rõ)"
+  },
+  {
+   "name": "Luật cờ, ký hiệu nước trên hình",
+   "max": 5,
+   "score": 5,
+   "evidence": "audit kỳ phổ hợp lệ từng nước; 8 nhánh máy kiểm hợp lệ trong check; ký hiệu nước trên bảng chữ trùng lời bình: đủ"
+  },
+  {
+   "name": "Nhận định khớp máy chấm",
+   "max": 10,
+   "score": 10,
+   "evidence": "check đối chiếu mọi nhãn hay/sai lầm, điểm và đường chiếu bí với phân tích Fairy-Stockfish đã niêm phong"
+  },
+  {
+   "name": "Phụ đề SRT",
+   "max": 10,
+   "score": 8,
+   "evidence": "{\"cues\": 303, \"max_line\": 42, \"max_lines\": 2, \"min_seconds\": 0.93, \"max_cps\": 26.3, \"overlaps\": 0, \"last_end\": 903.29, \"within_video\": true}"
+  },
+  {
+   "name": "Âm thanh −14 LUFS / ≤ −1 dBTP",
+   "max": 10,
+   "score": 10,
+   "evidence": "-14.4 LUFS, true peak -1.0 dBFS"
+  },
+  {
+   "name": "Nhịp theo loại nước",
+   "max": 10,
+   "score": 8.7,
+   "evidence": "34/39 lượt trong khoảng (khai cuộc 5–8 s, trung cuộc 10–20 s, then chốt 20–40 s, ±0,5 s); opening 12/12, middle 11/11, key 11/16; tổng 903.3 s; điểm dừng {'15': 5, '27': 5, '35': 5, '39': 5}"
+  },
+  {
+   "name": "Đọc rõ trên điện thoại (chấm thay API: in_session:Claude trong phiên làm việc (Vision API bị khóa do hạn mức tài khoản))",
+   "max": 10,
+   "score": 7.5,
+   "evidence": "ban_co 8: Ảnh 1–4: quân và chữ Hán to, rõ; ô đích nước vừa đi chỉ là chấm vàng nhỏ (ảnh 1), mũi tên nét đứt mảnh (ảnh 4).; phu_de 8: Ảnh 1–4: phụ đề 2 dòng trắng trên nền tối, đọc được; dòng dài gần sát mép khung.; thong_tin 7: Tên hai kỳ thủ, hiệp/lượt, nước đi và điểm máy lớn rõ; chữ nhỏ trong bảng máy (Lượt…•…, nhãn trục Đỏ+/Đen+, dòng Fairy-Stockfish) rất nhỏ ở cỡ điện thoại; đường lợi thế mảnh.; hoat_canh_3d 6: Ảnh 4: khung 3D gọn ở cột phải, có nhãn, không che bàn cờ; nhưng cảnh 3D tối, cận nhân vật nên khó hiểu đang minh họa nước nào; nhãn nhỏ; trong lúc chiếu 3D bảng máy bị ẩn.; diem_dung 8: Ảnh 2: dải DỪNG LẠI SUY NGHĨ ở đáy to, đếm ngược trong vòng tròn và câu hỏi rõ; thẻ nhỏ bên trái lặp lại cùng nội dung.; shorts 8: Ảnh 5: tên kỳ thủ, câu hỏi ĐỎ ĐI NƯỚC NÀO?, bàn cờ và phụ đề 3 dòng đọc tốt; dòng đầu KỲ PHỔ THẬT · DANH GIA CẬN ĐẠI và chữ QUÂN ĐỎ/QUÂN ĐEN nhỏ. (chi 0.0 USD)"
+  }
+ ],
+ "vision": {
+  "ban_co": {
+   "diem": 8,
+   "loi": "Ảnh 1–4: quân và chữ Hán to, rõ; ô đích nước vừa đi chỉ là chấm vàng nhỏ (ảnh 1), mũi tên nét đứt mảnh (ảnh 4).",
+   "sua": "Tăng cỡ chấm đích và độ dày mũi tên nước vừa đi."
+  },
+  "phu_de": {
+   "diem": 8,
+   "loi": "Ảnh 1–4: phụ đề 2 dòng trắng trên nền tối, đọc được; dòng dài gần sát mép khung.",
+   "sua": "Thu hẹp bề rộng tối đa của dòng phụ đề vài phần trăm."
+  },
+  "thong_tin": {
+   "diem": 7,
+   "loi": "Tên hai kỳ thủ, hiệp/lượt, nước đi và điểm máy lớn rõ; chữ nhỏ trong bảng máy (Lượt…•…, nhãn trục Đỏ+/Đen+, dòng Fairy-Stockfish) rất nhỏ ở cỡ điện thoại; đường lợi thế mảnh.",
+   "sua": "Tăng cỡ chữ phụ trong bảng máy lên ~26 px và làm đường đồ thị dày hơn."
+  },
+  "hoat_canh_3d": {
+   "diem": 6,
+   "loi": "Ảnh 4: khung 3D gọn ở cột phải, có nhãn, không che bàn cờ; nhưng cảnh 3D tối, cận nhân vật nên khó hiểu đang minh họa nước nào; nhãn nhỏ; trong lúc chiếu 3D bảng máy bị ẩn.",
+   "sua": "Sáng thêm cảnh 3D, góc máy rộng hơn để thấy quân di chuyển; giữ dải điểm máy nhỏ dưới khung 3D."
+  },
+  "diem_dung": {
+   "diem": 8,
+   "loi": "Ảnh 2: dải DỪNG LẠI SUY NGHĨ ở đáy to, đếm ngược trong vòng tròn và câu hỏi rõ; thẻ nhỏ bên trái lặp lại cùng nội dung.",
+   "sua": "Bỏ thẻ nhỏ bên trái khi đã có dải lớn ở đáy."
+  },
+  "shorts": {
+   "diem": 8,
+   "loi": "Ảnh 5: tên kỳ thủ, câu hỏi ĐỎ ĐI NƯỚC NÀO?, bàn cờ và phụ đề 3 dòng đọc tốt; dòng đầu KỲ PHỔ THẬT · DANH GIA CẬN ĐẠI và chữ QUÂN ĐỎ/QUÂN ĐEN nhỏ.",
+   "sua": "Tăng cỡ dòng đầu và nhãn quân lên ~34 px."
+  }
+ },
+ "vision_mode": "in_session:Claude trong phiên làm việc (Vision API bị khóa do hạn mức tài khoản)",
+ "vision_frames": [
+  "cache/ldt/LD01_vision/f0.jpg",
+  "cache/ldt/LD01_vision/f1.jpg",
+  "cache/ldt/LD01_vision/f2.jpg",
+  "cache/ldt/LD01_vision/f3.jpg",
+  "cache/ldt/LD01_vision/short.jpg"
+ ],
+ "video": "LD01_master.mp4",
+ "sha256": "a6c61d79bce24a8ff8a6f363cb737aa0852ca3be6640b63e5ee796631f3a4dd4"
+}

@@ -104,8 +104,11 @@ def build(dest):
         ["OWNER GATE 2", "Duyệt LICENSE_REGISTER mục xqdao.com và wxf.ca (wukong-xiangqi, MIT) trước phát hành"],
         ["API", "07:40 UTC 18/12: API báo chạm giới hạn chi tiêu tài khoản; 08:55 dùng lại được (chấm hình LD02). Câu bổ sung LD02 "
                 "và chấm hình LD01 bản cũ làm trong phiên lúc bị chặn (ghi vision_mode). Không tự nâng giới hạn."],
-        ["Bố cục V6", "Duyệt 18/12: chiến trường 3D cột trái cho mọi nước thật, bảng máy cột phải. LD01 dựng lại theo bố cục này; "
-                      "LD02 (QA 93,0) và LD03 dựng theo bố cục cũ, chờ chủ kênh xem mẫu LD01 rồi dựng lại."],
+        ["Bố cục V6", "Duyệt 18/12: chiến trường 3D cột trái cho mọi nước thật, bảng máy cột phải. LD01 đã dựng lại theo bố cục này "
+                      "(QA 91,7, 3D phủ 39/39 nước, lệch 0 khung) — CHỜ DUYỆT MẪU. LD02 (QA 93,0) và LD03 còn bố cục cũ, dựng lại sau khi duyệt."],
+        ["Lỗi đã sửa 18/12", "Cảnh dừng suy nghĩ in tên nước sắp đi ở cột phải (lộ đáp án) → nay ghi CÂU ĐỐ CHO KHÁN GIẢ; "
+                             "thẻ Tuyệt kỹ/so sánh biến đè chú thích máy → bỏ chú thích khi có thẻ; thẻ Tuyệt kỹ bên Đỏ bị 3D che → luôn ở cột phải. "
+                             "Bản LD01 cũ (v2) đã gửi trước đó có lỗi lộ đáp án; 25 video Tam Hùng/lô 1 không có cảnh dừng nên không bị."],
     ] + [[f"OWNER GATE {code}", "BLOCKED_OWNER_DECISION: " + why] for code, why in OWNER.items()]
     sheet(wb, "Tong_quan", ["Mục", "Giá trị"], over, [34, 120], first=True)
 
@@ -235,6 +238,8 @@ def build(dest):
         ["LDT CP04", "Bảng máy chấm + đồ thị lợi thế, màn dừng lớn, 3D sáng hơn, sửa ký hiệu hai quân cùng cột", "xem git log"],
         ["LDT CP05", "LD01 QA_PASS 93,2/100 (85,7 khi chưa tính chấm hình); nhãn chiếu bí rõ bên; bước tune cân nhịp/thời lượng; "
                      "API chạm hạn mức tài khoản → chấm hình và câu bổ sung làm trong phiên; LD02–LD03 đang dựng; LD04 chờ chủ kênh", "xem git log"],
+        ["LDT CP06", "Bố cục V6 cho phim dài: 3D cột trái cho mọi nước thật (40 đoạn, lệch 0 khung), bảng máy chữ lớn; "
+                     "sửa lộ đáp án ở cảnh dừng và thẻ đè chữ; LD01 dựng lại QA_PASS 91,7/100 (Vision API 6,0/10), chờ duyệt mẫu", "xem git log"],
     ], [12, 90, 14])
     wb.save(dest)
     print(dest, "sheets", wb.sheetnames)

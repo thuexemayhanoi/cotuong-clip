@@ -1,3 +1,10 @@
+# LDT-CP06 • 18/12/2026 • Bố cục V6 cho phim dài • LD01 dựng lại QA_PASS 91,7 • CHỜ DUYỆT MẪU, chưa đăng
+- Chủ kênh duyệt: dừng LD03, làm lại LD01 theo bàn V6. **3D Hán Sở ở cột trái cho mọi nước thật** (`klib.ldt battle3d`): 40 đoạn (1 toàn cảnh + 39 nước), 5.693 khung, va chạm lệch tối đa **0 khung**; giữa hai nước giữ khung cuối, nhánh biến hiện bàn thế gốc. Nhãn “MINH HỌA 3D · LƯỢT n · NƯỚC THẬT” trên mọi khung. Bàn 2D V5 giữ nguyên.
+- Bảng máy cột phải chữ lớn hơn; dải “DỪNG LẠI SUY NGHĨ” đếm ngược cỡ lớn ở đáy.
+- **Lỗi tìm thấy khi xem lại và đã sửa:** (1) cảnh dừng in tên nước sắp đi ở cột phải → lộ đáp án; nay ghi “CÂU ĐỐ CHO KHÁN GIẢ”. Bản LD01 cũ đã gửi trước đó có lỗi này; 25 video Tam Hùng/lô 1 không có cảnh dừng. (2) Thẻ Tuyệt kỹ/so sánh biến đè dòng chú thích máy → bỏ chú thích khi có thẻ. (3) Thẻ Tuyệt kỹ nước Đỏ nằm dưới khung 3D → luôn ở cột phải. (4) Tia kiếm quanh chân dung không còn vẽ đè bảng máy.
+- LD01 mới: 15:03, −14,4 LUFS / −1,0 dBTP, cổng tên MC PASS, QA **91,7/100**: đồng bộ 3D 15/15 (phủ 39/39). Vision API chấm “đọc rõ trên điện thoại” 6,0/10, riêng 3D 4/10 vì khung nhỏ, khó thấy quân nào đánh quân nào. Shorts LD01S 58,5 s PASS. Bằng chứng `klib/evidence/LDT/LD01.*` (bản cũ đổi tên `LD01.v2_oldlayout.*`).
+- API: sổ chi chung 18,67/40 USD (LDT 7,70). LD02 (bố cục cũ, QA 93,0) và LD03 (đã dừng; timeline/srt lưu `cache/ldt/LD03.*.pre`) chờ duyệt mẫu để dựng lại. LD04 BLOCKED_OWNER_DECISION; LD05–LD10 HOLD.
+
 # LDT-CP05 • 18/12/2026 • Lâm Dịch Tiên – Vô Địch Trung Pháo • LD01 QA_PASS • REVIEW, chưa đăng
 - **LD01** (Lâm Dịch Tiên – Vương Hạo Nhiên, 39 lượt): 15:03, 1080p30, bảng máy chấm + đồ thị lợi thế, 4 màn dừng 5 s, 3 đoạn 3D lệch 0 khung, −14,4 LUFS / −1,0 dBTP, cổng tên MC PASS (OCR 311 khung, ASR 903 s). QA **93,2/100** (85,7 chưa tính chấm hình). Shorts LD01S 58,5 s PASS. Gói `out/v5/goi_ldt/01_LD01` (SRT 303 dòng, bìa, JSON).
 - Nhãn máy khi có đường bí ghi rõ bên: “ĐỎ CÓ ĐƯỜNG BÍ” / “ĐỎ ĐÃ CHIẾU BÍ” (bản trước “BÍ · ĐỎ” dễ hiểu ngược; đã dựng lại).
