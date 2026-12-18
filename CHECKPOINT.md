@@ -1,3 +1,8 @@
+# LDT-CP09 • 18/12/2026 • Nhãn 3D ghi phe + sáng hơn • LD01–LD03 QA_PASS 92,7 / 93,0 / 93,2 • REVIEW, chưa đăng
+- Theo đề xuất CP08, chủ kênh đồng ý: biển tên quân trong ô 3D ghi kèm phe (“Tốt Đỏ” / “Tốt Đen”, “Tượng Đen” / “Mã Đỏ”), chữ tự co (49→34 px) cho vừa nửa khung khi có quân bị bắt; phơi sáng cảnh cận 1,1 (sân mặc định 0,92). Đoạn mới đặt tên `_focus2` (mẫu B gốc `_focus1` giữ nguyên).
+- Dựng lại 3D (LD02 51, LD03 83, LD01 40 đoạn; lệch 0 khung), video, Shorts; cổng tên MC PASS cả 6 file. QA: LD01 **92,7**, LD02 **93,0**, LD03 **93,2**. Điểm 3D Vision 6 / 5,5 / 5: vẫn chê khung nhỏ, cảnh xa còn tối — giới hạn của cột 504 px khi giữ nguyên bàn 2D V5.
+- Bản CP08 cất ở `cache/ldt/cp08_focus1`. Sổ chi API 19,42/40 USD.
+
 # LDT-CP08 • 18/12/2026 • Mẫu B cho 3D cột trái LD01–LD03 • QA_PASS 92,5 / 92,9 / 93,4 • REVIEW, chưa đăng
 - Chủ kênh cho phép tăng tốc. API không thay được dựng hình CPU, nên tăng tốc bằng bản PR #4 đã gộp (3D 63 s/đoạn 144 khung; dựng video 18 phút ≈ 14 phút thay vì ≈ 45 phút) và chấm QA 3 tập song song bằng API.
 - Mẫu B (`focusMove`, máy quay giữ quân đi và quân bị bắt, nhãn tên quân, quân bị bắt gạch chéo) áp cho mọi tập LDT trong `klib.ldt battle3d` (trước chỉ LD01). Dựng lại 3D: LD02 51 đoạn, LD03 83, LD01 40; tất cả lệch 0 khung.

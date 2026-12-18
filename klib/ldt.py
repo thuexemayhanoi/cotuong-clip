@@ -616,12 +616,13 @@ def battle3d(code, workers=4):
         kind, ply, a, b = sg
         # Tách bộ nhớ đệm khỏi CP06 để không dùng lại MP4 cũ khi duyệt A/B.
         focus = kind == "main"  # mẫu B (đã duyệt): giữ quân đi và quân bị bắt trong khung, áp cho mọi tập LDT
-        suffix = "_focus1" if focus else ""
+        suffix = "_focus2" if focus else ""  # focus2: biển ghi phe, phơi sáng 1,1 (focus1 = mẫu B gốc)
         ep_path = ROOT / "out/v6" / f"{code}_L{a:06d}_{b:06d}{suffix}.ep.json"
         battle = ep_path.with_suffix("").with_suffix(".battle.mp4")
         ep = episode.build(code, a, b, **LEFT3D)
         if focus:
             ep["focusMove"] = True
+            ep["exposure"] = 1.1  # cảnh cận tối trên điện thoại (Vision QA); mặc định sân 0,92
         write_json(ep_path, ep)
         # render xác minh băm mỗi đoạn, kể cả khi MP4 đã tồn tại.
         render(ep_path, jobs=1, seg=b - a)

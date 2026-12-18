@@ -1,6 +1,6 @@
 {
  "code": "LD02",
- "total": 92.9,
+ "total": 93.0,
  "threshold": 85,
  "passed": true,
  "criteria": [
@@ -8,7 +8,7 @@
    "name": "Kỳ phổ chính xác 100%",
    "max": 20,
    "score": 20,
-   "evidence": "history verify OK; 50 nước trên timeline trùng từng ký tự với kỳ phổ 50 nước; videoqa kiểm 50 lượt, 384 mẫu bàn cờ, sai số ô tối đa 7.613"
+   "evidence": "history verify OK; 50 nước trên timeline trùng từng ký tự với kỳ phổ 50 nước; videoqa kiểm 50 lượt, 384 mẫu bàn cờ, sai số ô tối đa 7.507"
   },
   {
    "name": "Đồng bộ bàn cờ, lời, 3D từng nước (≤1 khung)",
@@ -55,40 +55,40 @@
   {
    "name": "Đọc rõ trên điện thoại (Vision API)",
    "max": 10,
-   "score": 6.7,
-   "evidence": "ban_co 7: Quân và chữ Hán (車, 馬, 炮, 兵, 卒) rõ ở cỡ điện thoại, màu đỏ/đen phân biệt tốt. Mũi tên nước vừa đi lại yếu. Ảnh 1: nét đứt vàng mảnh, chấm xuất phát nhỏ, dễ lẫn với vạch bàn cờ. Ảnh 3: mũi tên trắng nét đứt trên nền xanh nhạt, tương phản thấp. Ảnh 4: mũi tên từ ô xuất phát đến 兵 rất ngắn, gần như không thấy. Ảnh 2: không đánh dấu nước Đỏ vừa đi trước câu đố.; phu_de 8: Phụ đề trắng trên dải đen đậm, cỡ chữ lớn, 2 dòng gọn ở ảnh 1 và 3, không che bàn cờ. Ảnh 4 dồn cả câu dài vào 1 dòng kéo gần sát mép trái và phải, có nguy cơ tràn trên máy có tai thỏ hoặc bo góc.; thong_tin 6: Tên kỳ thủ, điểm máy (-1,4 / -4,8 / -6,2), Hiệp/Lượt và nước đi ('Mã 3 tiến 4', 'Tốt 7 tiến 1') đọc tốt. Nhiều chữ phụ quá nhỏ ở mọi ảnh: tiêu đề 'LÂM DỊCH TIÊN – VÔ ĐỊCH TRUNG PHÁO', 'MÁY CHẤM - SAU NƯỚC VỪA ĐI', chú thích đồ thị 'ĐỒ THỊ LỢI THẾ (điểm theo phía Đỏ)', 'Fairy-Stockfish NNUE…', nhãn 'Đỏ +'/'Đen +'. Đường đồ thị trắng mảnh, không có trục số. Nhãn 'QUÂN ĐỎ/QUÂN ĐEN' nhỏ.; hoat_canh_3d 6: Có nhãn 'MINH HỌA 3D' ở ảnh 1, 2, 4 và không che bàn cờ. Tuy vậy: ảnh 1 chỉ có một con ngựa với nhãn 'Mã', không thấy đi đâu hay nhắm quân nào. Ảnh 2 nhãn 'Pháo' trên đám quân tối, nhân vật khó nhận ra. Ảnh 4 có hai nhãn 'Tốt' giống hệt nhau (đỏ và xanh), không rõ quân nào ăn quân nào. Cảnh nền tối, nhân vật nhỏ. Ảnh 3 thay bằng bàn cờ mini 'THẾ GỐC' có chữ quân quá nhỏ, không đọc được.; diem_dung 7: Ảnh 2: dải dưới có 'DỪNG LẠI SUY NGHĨ', số đếm '3' trong vòng tròn và câu hỏi 'Quý vị sẽ đi nước nào cho Đen?' khá rõ. Panel phải có 'CÂU ĐỐ CHO KHÁN GIẢ – Lượt 22: Đen sắp đi'. Điểm trừ: số '3' và vòng tròn chỉ cỡ chữ thường, không nổi bật. Dải dưới cùng tông tối với phụ đề thường nên khó nhận ra là màn khác. Panel phải vẫn hiện điểm máy -4,8 nghiêng Đen, vô tình gợi ý đáp án.; shorts 6: Ảnh 5: tiêu đề 'ĐEN ĐI NƯỚC NÀO?' lớn và rõ. Bàn cờ chiếm gần hết chiều ngang, quân rõ. Tên hai kỳ thủ đọc được nhưng 'QUÂN ĐỎ/QUÂN ĐEN', dòng trên cùng và dòng 'Xem trọn ván trong video dài' quá nhỏ. Không có đánh dấu nước vừa đi. Phụ đề 3 dòng đọc được nhưng nội dung mâu thuẫn với bàn cờ: bàn hiện Đen có hai 馬, Đỏ chỉ thấy một 馬 và một 炮, trái với câu 'Đen chỉ còn một mã, Đỏ vẫn đủ hai mã, hai pháo'. (chi 0.084 USD)"
+   "score": 6.8,
+   "evidence": "ban_co 7: Quân và chữ Hán đọc được, đỏ/đen phân biệt tốt. Tuy vậy mũi tên nước vừa đi quá mảnh. Ảnh 1: đường chấm vàng nhỏ, lẫn vào nền xanh. Ảnh 4: mũi tên tốt 7 tiến 1 chỉ dài nửa ô, gần như chỉ thấy chấm vàng. Ảnh 3: mũi tên trắng nét đứt mờ. Ảnh 2 và 5 không đánh dấu nước vừa đi. Chữ sông 楚河 漢界 bị quân che một phần (ảnh 1, 2).; phu_de 8: Phụ đề trắng trên dải tối, cỡ lớn, đọc tốt và không bị che (ảnh 1, 3, 4). Ảnh 4: câu dài một dòng sát hai mép trái/phải, gần tràn. Dải phụ đề chưa có lề an toàn, sát cạnh đáy khung.; thong_tin 6: Tên kỳ thủ, hiệp/lượt và số đánh giá (-1,4; -4,8; -6,2) rõ. Nhiều chữ phụ quá nhỏ, không đọc được trên điện thoại: 'MÁY CHẤM - SAU NƯỚC VỪA ĐI', 'Fairy-Stockfish NNUE • 1.0 triệu nút/thế', nhãn 'Đỏ +'/'Đen +', tiêu đề giải ở góc phải (mọi ảnh). Đồ thị lợi thế mảnh, nhỏ, đường trắng khó theo dõi. Ảnh 3: bảng máy vẫn ghi lượt 9, -1,4 của ván thật trong khi đang chiếu nhánh biến, dễ gây hiểu nhầm.; hoat_canh_3d 5.5: Có nhãn quân (Mã Đỏ, Pháo Đỏ, Tốt Đỏ/Tốt Đen) và có dòng 'MINH HỌA 3D', nhưng dòng này rất nhỏ, khó đọc. Ảnh 2: cảnh tối, nhân vật chìm vào nền, gần như không nhận ra. Ảnh 4: hai nhân vật nhỏ, cảnh ăn quân không rõ ai tấn công ai. Ảnh 1: chỉ có một quân, không thấy hướng di chuyển. Khung không che bàn cờ.; diem_dung 7: Ảnh 2: dải dưới có chữ 'DỪNG LẠI SUY NGHĨ' vàng, số đếm ngược 3 và câu hỏi rõ ràng. Panel phải còn ghi 'Lượt 22: Đen sắp đi'. Tuy nhiên số đếm ngược nằm trong vòng tròn nhỏ, không nổi hơn chữ xung quanh. Màn không làm nổi bàn cờ (không đánh dấu nước 21 vừa đi). Khung 3D tối gây phân tâm.; shorts 7.5: Ảnh 5: tiêu đề 'ĐEN ĐI NƯỚC NÀO?' rất nổi, tên kỳ thủ to, bàn cờ chiếm toàn bộ chiều ngang nên quân rõ, phụ đề ba dòng đọc tốt. Các chữ 'QUÂN ĐỎ/QUÂN ĐEN', dòng đầu 'KỲ PHỔ THẬT · DANH GIA CẬN ĐẠI' và chân trang 'Xem trọn ván...' quá nhỏ. Không có dấu nước vừa đi. Phụ đề và chân trang nằm sát vùng nút của giao diện Shorts. (chi 0.0855 USD)"
   }
  ],
  "vision": {
   "ban_co": {
    "diem": 7,
-   "loi": "Quân và chữ Hán (車, 馬, 炮, 兵, 卒) rõ ở cỡ điện thoại, màu đỏ/đen phân biệt tốt. Mũi tên nước vừa đi lại yếu. Ảnh 1: nét đứt vàng mảnh, chấm xuất phát nhỏ, dễ lẫn với vạch bàn cờ. Ảnh 3: mũi tên trắng nét đứt trên nền xanh nhạt, tương phản thấp. Ảnh 4: mũi tên từ ô xuất phát đến 兵 rất ngắn, gần như không thấy. Ảnh 2: không đánh dấu nước Đỏ vừa đi trước câu đố.",
-   "sua": "Làm mũi tên liền nét dày 4–5px, màu vàng cam có viền tối. Thêm khung sáng ở ô xuất phát và ô đến. Với nước ngắn (ảnh 4) dùng vòng sáng ở cả hai ô. Màn dừng (ảnh 2) giữ highlight nước cuối của Đỏ."
+   "loi": "Quân và chữ Hán đọc được, đỏ/đen phân biệt tốt. Tuy vậy mũi tên nước vừa đi quá mảnh. Ảnh 1: đường chấm vàng nhỏ, lẫn vào nền xanh. Ảnh 4: mũi tên tốt 7 tiến 1 chỉ dài nửa ô, gần như chỉ thấy chấm vàng. Ảnh 3: mũi tên trắng nét đứt mờ. Ảnh 2 và 5 không đánh dấu nước vừa đi. Chữ sông 楚河 漢界 bị quân che một phần (ảnh 1, 2).",
+   "sua": "Đổi mũi tên sang nét liền dày 5–6px, màu vàng/cam đậm có viền tối, đầu mũi tên to. Thêm vòng sáng ở ô xuất phát và ô đến. Luôn đánh dấu nước cuối ở màn dừng và Shorts. Phóng quân to thêm khoảng 10%."
   },
   "phu_de": {
    "diem": 8,
-   "loi": "Phụ đề trắng trên dải đen đậm, cỡ chữ lớn, 2 dòng gọn ở ảnh 1 và 3, không che bàn cờ. Ảnh 4 dồn cả câu dài vào 1 dòng kéo gần sát mép trái và phải, có nguy cơ tràn trên máy có tai thỏ hoặc bo góc.",
-   "sua": "Giới hạn khoảng 38–40 ký tự mỗi dòng, ngắt câu ảnh 4 thành 2 dòng: 'Tốt bảy tiến một, tốt Đỏ ăn tốt Đen,' / 'lần ăn quân cuối cùng của ván!'. Chừa lề an toàn ≥5% mỗi bên."
+   "loi": "Phụ đề trắng trên dải tối, cỡ lớn, đọc tốt và không bị che (ảnh 1, 3, 4). Ảnh 4: câu dài một dòng sát hai mép trái/phải, gần tràn. Dải phụ đề chưa có lề an toàn, sát cạnh đáy khung.",
+   "sua": "Giới hạn khoảng 38–40 ký tự mỗi dòng và tách ảnh 4 thành hai dòng. Chừa lề an toàn khoảng 5% hai bên và đáy. Thêm viền/bóng chữ nhẹ."
   },
   "thong_tin": {
    "diem": 6,
-   "loi": "Tên kỳ thủ, điểm máy (-1,4 / -4,8 / -6,2), Hiệp/Lượt và nước đi ('Mã 3 tiến 4', 'Tốt 7 tiến 1') đọc tốt. Nhiều chữ phụ quá nhỏ ở mọi ảnh: tiêu đề 'LÂM DỊCH TIÊN – VÔ ĐỊCH TRUNG PHÁO', 'MÁY CHẤM - SAU NƯỚC VỪA ĐI', chú thích đồ thị 'ĐỒ THỊ LỢI THẾ (điểm theo phía Đỏ)', 'Fairy-Stockfish NNUE…', nhãn 'Đỏ +'/'Đen +'. Đường đồ thị trắng mảnh, không có trục số. Nhãn 'QUÂN ĐỎ/QUÂN ĐEN' nhỏ.",
-   "sua": "Bỏ dòng engine/tham số hoặc tăng lên ≥14px tương đương. Tăng cỡ nhãn đồ thị. Làm đường đồ thị dày 3px, tô vùng đỏ/đen dưới đường và đánh dấu chấm lớn ở lượt hiện tại. Rút gọn tiêu đề trên cùng còn 1 dòng lớn hơn."
+   "loi": "Tên kỳ thủ, hiệp/lượt và số đánh giá (-1,4; -4,8; -6,2) rõ. Nhiều chữ phụ quá nhỏ, không đọc được trên điện thoại: 'MÁY CHẤM - SAU NƯỚC VỪA ĐI', 'Fairy-Stockfish NNUE • 1.0 triệu nút/thế', nhãn 'Đỏ +'/'Đen +', tiêu đề giải ở góc phải (mọi ảnh). Đồ thị lợi thế mảnh, nhỏ, đường trắng khó theo dõi. Ảnh 3: bảng máy vẫn ghi lượt 9, -1,4 của ván thật trong khi đang chiếu nhánh biến, dễ gây hiểu nhầm.",
+   "sua": "Tăng chữ phụ lên tối thiểu khoảng 14px ở 1080p hoặc bỏ dòng engine. Phóng đồ thị cao gấp đôi, đường dày hơn, tô vùng đỏ/đen dưới đường. Ở nhánh biến, đổi bảng thành 'ĐÁNH GIÁ NHÁNH BIẾN' kèm điểm của nhánh."
   },
   "hoat_canh_3d": {
-   "diem": 6,
-   "loi": "Có nhãn 'MINH HỌA 3D' ở ảnh 1, 2, 4 và không che bàn cờ. Tuy vậy: ảnh 1 chỉ có một con ngựa với nhãn 'Mã', không thấy đi đâu hay nhắm quân nào. Ảnh 2 nhãn 'Pháo' trên đám quân tối, nhân vật khó nhận ra. Ảnh 4 có hai nhãn 'Tốt' giống hệt nhau (đỏ và xanh), không rõ quân nào ăn quân nào. Cảnh nền tối, nhân vật nhỏ. Ảnh 3 thay bằng bàn cờ mini 'THẾ GỐC' có chữ quân quá nhỏ, không đọc được.",
-   "sua": "Ghi nhãn hành động rõ, ví dụ 'Tốt Đỏ ➜ ăn Tốt Đen' kèm mũi tên giữa hai nhân vật. Phóng cận cảnh vào cặp quân đang giao chiến, tăng sáng cảnh. Ảnh 3 bỏ bàn cờ mini, thay bằng chữ lớn 'Thế gốc: Mã 3 tiến 4' hoặc phóng to bàn mini."
+   "diem": 5.5,
+   "loi": "Có nhãn quân (Mã Đỏ, Pháo Đỏ, Tốt Đỏ/Tốt Đen) và có dòng 'MINH HỌA 3D', nhưng dòng này rất nhỏ, khó đọc. Ảnh 2: cảnh tối, nhân vật chìm vào nền, gần như không nhận ra. Ảnh 4: hai nhân vật nhỏ, cảnh ăn quân không rõ ai tấn công ai. Ảnh 1: chỉ có một quân, không thấy hướng di chuyển. Khung không che bàn cờ.",
+   "sua": "Tăng sáng/tương phản cảnh 3D và đặt nhân vật gần camera hơn, chiếm khoảng 50% khung. Thêm mũi tên hoặc hiệu ứng đòn đánh từ quân tấn công sang quân bị ăn. Phóng nhãn 'MINH HỌA 3D' lên gấp đôi, đặt trên nền tối đặc."
   },
   "diem_dung": {
    "diem": 7,
-   "loi": "Ảnh 2: dải dưới có 'DỪNG LẠI SUY NGHĨ', số đếm '3' trong vòng tròn và câu hỏi 'Quý vị sẽ đi nước nào cho Đen?' khá rõ. Panel phải có 'CÂU ĐỐ CHO KHÁN GIẢ – Lượt 22: Đen sắp đi'. Điểm trừ: số '3' và vòng tròn chỉ cỡ chữ thường, không nổi bật. Dải dưới cùng tông tối với phụ đề thường nên khó nhận ra là màn khác. Panel phải vẫn hiện điểm máy -4,8 nghiêng Đen, vô tình gợi ý đáp án.",
-   "sua": "Phóng to số đếm gấp 2–3 lần, đặt giữa trên bàn cờ hoặc dùng vòng tiến trình màu vàng. Đổi nền dải đố sang màu nổi (vàng/cam). Ẩn điểm máy và đồ thị trong màn dừng."
+   "loi": "Ảnh 2: dải dưới có chữ 'DỪNG LẠI SUY NGHĨ' vàng, số đếm ngược 3 và câu hỏi rõ ràng. Panel phải còn ghi 'Lượt 22: Đen sắp đi'. Tuy nhiên số đếm ngược nằm trong vòng tròn nhỏ, không nổi hơn chữ xung quanh. Màn không làm nổi bàn cờ (không đánh dấu nước 21 vừa đi). Khung 3D tối gây phân tâm.",
+   "sua": "Phóng số đếm ngược to gấp 2–3 lần, có vòng tiến trình chạy, đặt gần bàn cờ. Làm mờ cột trái và cột phải trong lúc dừng. Đánh dấu nước vừa đi và tô sáng quân đen để gợi ý phạm vi."
   },
   "shorts": {
-   "diem": 6,
-   "loi": "Ảnh 5: tiêu đề 'ĐEN ĐI NƯỚC NÀO?' lớn và rõ. Bàn cờ chiếm gần hết chiều ngang, quân rõ. Tên hai kỳ thủ đọc được nhưng 'QUÂN ĐỎ/QUÂN ĐEN', dòng trên cùng và dòng 'Xem trọn ván trong video dài' quá nhỏ. Không có đánh dấu nước vừa đi. Phụ đề 3 dòng đọc được nhưng nội dung mâu thuẫn với bàn cờ: bàn hiện Đen có hai 馬, Đỏ chỉ thấy một 馬 và một 炮, trái với câu 'Đen chỉ còn một mã, Đỏ vẫn đủ hai mã, hai pháo'.",
-   "sua": "Sửa phụ đề cho khớp thế cờ hoặc kiểm lại bàn cờ render. Tăng cỡ dòng nhỏ lên ≥1,5 lần. Thêm highlight nước cuối. Đẩy phụ đề lên trên vùng nút UI của Shorts và rút còn 2 dòng."
+   "diem": 7.5,
+   "loi": "Ảnh 5: tiêu đề 'ĐEN ĐI NƯỚC NÀO?' rất nổi, tên kỳ thủ to, bàn cờ chiếm toàn bộ chiều ngang nên quân rõ, phụ đề ba dòng đọc tốt. Các chữ 'QUÂN ĐỎ/QUÂN ĐEN', dòng đầu 'KỲ PHỔ THẬT · DANH GIA CẬN ĐẠI' và chân trang 'Xem trọn ván...' quá nhỏ. Không có dấu nước vừa đi. Phụ đề và chân trang nằm sát vùng nút của giao diện Shorts.",
+   "sua": "Tăng 'QUÂN ĐỎ/ĐEN' và dòng đầu lên khoảng 1,5 lần. Đẩy phụ đề lên trên, tránh khoảng 15% dưới cùng và cột phải là vùng nút của Shorts. Thêm mũi tên nước cuối trên bàn cờ."
   }
  },
  "vision_mode": "api",
@@ -100,5 +100,5 @@
   "cache/ldt/LD02_vision/short.jpg"
  ],
  "video": "LD02_master.mp4",
- "sha256": "dfc545e55b72e09cc35e96f48a34b474026ac55f0a69577c4f40169e2fd55ec2"
+ "sha256": "e3a602eb2768f93963fbf14853c4c4d4ef15d0c7543ac0e005927e093492ecc0"
 }

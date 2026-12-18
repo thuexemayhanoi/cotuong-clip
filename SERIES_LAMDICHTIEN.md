@@ -6,9 +6,9 @@ Loạt tập dài 15–30 phút, 1920×1080, 30 fps trên kênh Kỳ Đài Phong
 
 | Mã | Ván | Nguồn nước (2 trang) | Trạng thái |
 |---|---|---|---|
-| LD01 | Lâm Dịch Tiên – Vương Hạo Nhiên, Đỏ thắng, 39 lượt | wxf.ca 26459, xqdao 54471 | **QA_PASS 92,5/100, V6 mẫu B** (15:03, 3D 39/39 nước, Shorts 58,5 s) — mẫu đã duyệt |
-| LD02 | Thẩm Văn Huỳnh – Lâm Dịch Tiên, Đen thắng, 50 lượt | wxf.ca 26472, xqdao 54508 | **QA_PASS 92,9/100, V6 mẫu B** (17:58, 3D 51 đoạn, Shorts 57,4 s) |
-| LD03 | Liên Học Chính – Lâm Dịch Tiên, Đen thắng, 82 lượt, Thượng Hải 1950 | wxf.ca 28934, xqdao 31507 | **QA_PASS 93,4/100, V6 mẫu B** (29:29, 3D 83 đoạn, bỏ 5 nhánh cho vừa 30 phút, Shorts 57,3 s) |
+| LD01 | Lâm Dịch Tiên – Vương Hạo Nhiên, Đỏ thắng, 39 lượt | wxf.ca 26459, xqdao 54471 | **QA_PASS 92,7/100, V6 mẫu B** (15:03, 3D 39/39 nước, Shorts 58,5 s) — mẫu đã duyệt |
+| LD02 | Thẩm Văn Huỳnh – Lâm Dịch Tiên, Đen thắng, 50 lượt | wxf.ca 26472, xqdao 54508 | **QA_PASS 93,0/100, V6 mẫu B** (17:58, 3D 51 đoạn, Shorts 57,4 s) |
+| LD03 | Liên Học Chính – Lâm Dịch Tiên, Đen thắng, 82 lượt, Thượng Hải 1950 | wxf.ca 28934, xqdao 31507 | **QA_PASS 93,2/100, V6 mẫu B** (29:29, 3D 83 đoạn, bỏ 5 nhánh cho vừa 30 phút, Shorts 57,3 s) |
 | LD04 | Lâm Dịch Tiên – Lý Khánh Toàn, Đen thắng, 124 lượt | wxf.ca 26460, xqdao 54463 | **BLOCKED_OWNER_DECISION**: nhịp tối thiểu ≈ 31 phút > trần 30 phút; lời đủ 124 lượt (API) ước 37:28, 20 câu chờ sửa |
 | LD05–LD10 | — | — | **HOLD**: chờ chủ kênh |
 
@@ -28,7 +28,7 @@ Loạt tập dài 15–30 phút, 1920×1080, 30 fps trên kênh Kỳ Đài Phong
 - Khai cuộc 5–8 giây mỗi nước, trung cuộc phức tạp 10–20 giây, nước then chốt 20–40 giây (`klib.longform.PACE`; đo thật sau phối tiếng, `out/v5/<mã>.pace.json`).
 - Trước nước hay: cảnh **DỪNG LẠI SUY NGHĨ** 5 giây có đếm ngược và câu hỏi “Quý vị sẽ đi nước nào cho Đỏ/Đen?”.
 - Câu bình giải thích vì sao đi nước này, vì sao không đi nước khác (nhánh máy), đối phương đáp thế nào. Tỷ lệ giọng A/B/C trong khoảng 55–65 / 25–35 / 7–13%.
-- **Bố cục V6 (duyệt 18/12/2026):** chiến trường 3D Hán Sở ở **cột trái** (thay huy hiệu kỳ thủ) cho **mọi nước của ván thật**: mỗi nước 5 giây tính từ đầu cảnh, va chạm trùng `hit_frame` của bàn 2D (≤ 1 khung, `klib.ldt battle3d`); giữa hai nước giữ khung cuối của nước gần nhất; mở đầu 10 giây toàn cảnh. Khung luôn có nhãn `MINH HỌA 3D · LƯỢT n · NƯỚC THẬT` / `THẾ SAU LƯỢT n`. Lúc chiếu nhánh máy, cột trái là bàn thế gốc V5 (không dựng 3D cho biến). Bàn 2D V5 giữ nguyên; cột phải luôn là bảng máy chấm + đồ thị lợi thế. Bản cũ (3 đoạn 3D nhỏ ở cột phải) đã thay; QA chỉ cho đủ điểm đồng bộ khi 3D phủ 100 % nước thật. **Mẫu B** (duyệt 18/12): máy quay 3D cận cảnh quân đi và quân bị bắt, có nhãn tên quân, quân bị bắt gạch chéo, giảm lóa khi chạm; áp cho mọi tập LDT (`focusMove`). Cảnh dừng suy nghĩ không in tên nước sắp đi (cột phải ghi “CÂU ĐỐ CHO KHÁN GIẢ”); thẻ Tuyệt kỹ luôn ở cột phải, lúc có thẻ thì bỏ hai dòng chú thích máy để không đè chữ.
+- **Bố cục V6 (duyệt 18/12/2026):** chiến trường 3D Hán Sở ở **cột trái** (thay huy hiệu kỳ thủ) cho **mọi nước của ván thật**: mỗi nước 5 giây tính từ đầu cảnh, va chạm trùng `hit_frame` của bàn 2D (≤ 1 khung, `klib.ldt battle3d`); giữa hai nước giữ khung cuối của nước gần nhất; mở đầu 10 giây toàn cảnh. Khung luôn có nhãn `MINH HỌA 3D · LƯỢT n · NƯỚC THẬT` / `THẾ SAU LƯỢT n`. Lúc chiếu nhánh máy, cột trái là bàn thế gốc V5 (không dựng 3D cho biến). Bàn 2D V5 giữ nguyên; cột phải luôn là bảng máy chấm + đồ thị lợi thế. Bản cũ (3 đoạn 3D nhỏ ở cột phải) đã thay; QA chỉ cho đủ điểm đồng bộ khi 3D phủ 100 % nước thật. **Mẫu B** (duyệt 18/12): máy quay 3D cận cảnh quân đi và quân bị bắt, có nhãn tên quân kèm phe ("Tốt Đỏ"/"Tốt Đen", chữ tự co cho vừa), quân bị bắt gạch chéo, phơi sáng 1,1, giảm lóa khi chạm; áp cho mọi tập LDT (`focusMove`). Cảnh dừng suy nghĩ không in tên nước sắp đi (cột phải ghi “CÂU ĐỐ CHO KHÁN GIẢ”); thẻ Tuyệt kỹ luôn ở cột phải, lúc có thẻ thì bỏ hai dòng chú thích máy để không đè chữ.
 
 ## Quy trình (`klib/ldt.py`)
 

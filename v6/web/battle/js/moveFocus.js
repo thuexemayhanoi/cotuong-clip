@@ -110,13 +110,20 @@ export class MoveFocus {
       const y = clamp((1 - p.y) * h / 2 - 57, 44, 151);
       g.save();
       g.globalAlpha = unit.getOpacity() * (lost ? 1 - smooth(seg(t - this.event.tHit, 1.05, 1.37)) : 1);
-      const text = UNIT_NAMES[unit.type].vi;
-      g.font = 'bold 49px "Noto Sans", sans-serif';
-      const half = g.measureText(text).width / 2 + 15;
+      // Ghi cả phe ("Tốt Đỏ" / "Tốt Đen"): hai quân cùng loại không còn hai biển giống hệt nhau.
+      const text = `${UNIT_NAMES[unit.type].vi} ${unit.side === 'r' ? 'Đỏ' : 'Đen'}`;
       // Hai biển không được chồng nhau ngay cả khi hai đế chạm nhau.
       const paired = this.victim ? 1 - smooth(seg(t - this.event.tHit, 1.35, 1.68)) : 0;
       const left = lost ? w / 2 + 8 : 9;
       const right = lost ? w - 9 : THREE.MathUtils.lerp(w - 9, w / 2 - 8, paired);
+      // Cỡ chữ co lại cho vừa nửa khung khi có quân bị bắt (tối thiểu 34 px).
+      let size = 49;
+      g.font = `bold ${size}px "Noto Sans", sans-serif`;
+      while (size > 34 && g.measureText(text).width + 30 > (lost ? w - 9 - (w / 2 + 8) : (this.victim ? w / 2 - 17 : w - 18))) {
+        size -= 1;
+        g.font = `bold ${size}px "Noto Sans", sans-serif`;
+      }
+      const half = g.measureText(text).width / 2 + 15;
       const cx = clamp(x, left + half, right - half);
       const edge = lost ? '#a7edff' : '#ffce46';
       g.translate(cx, y);
@@ -131,7 +138,7 @@ export class MoveFocus {
       g.moveTo(-14, 34); g.lineTo(14, 34); g.lineTo(x - cx, 51); g.fill();
       g.fillStyle = '#fff6dc';
       g.textAlign = 'center';
-      g.fillText(text, 0, 18);
+      g.fillText(text, 0, Math.round(size * 0.37));
       if (lost && t >= this.event.tHit) {
         g.lineWidth = 7;
         g.beginPath();
