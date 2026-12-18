@@ -134,6 +134,24 @@ https://www.xqdao.com
 
 Bản chép cùng sách với xiangqiqipu; tính chung là MỘT nguồn. Chỉ đối chiếu chuỗi nước TH07.
 
+## xqdao-ldt • xqdao.com • mục 近代名家对局, 1950年上海寒衣劝募义赛 và sách 弈乘 • REVIEW
+
+https://m.xqdao.com/qipu/show/54471/ (LD01), 54508 (LD02), 31507 (LD03), 54463 (LD04); 弈乘 68151, 68107 (bản sách lược phần sau, chỉ đối chiếu)
+
+Trang ghi chuỗi nước theo định dạng DhtmlXQ của dpxq.com. robots.txt (đọc 18/12/2026) chỉ có phần chú thích về content signal, không đặt chỉ thị cấm hay content-signal. Chỉ đọc tiêu đề, kết quả, chuỗi nước; không chép chú thích, không phân phối dữ liệu trang. Loạt Lâm Dịch Tiên tính xqdao.com là nguồn thứ hai bên cạnh wxf.ca; hai trang trùng từng nước nên chưa loại trừ cùng gốc xa (ghi trong mô tả video). Các ván chỉ có trên xqdao.com: HOLD.
+
+## wukong-ldt • wukong-xiangqi xqdb (dữ liệu wxf.ca) cho loạt Lâm Dịch Tiên • REVIEW
+
+https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb — tệp games_html 26459 (LD01), 26472 (LD02), 28934 (LD03), 26460 (LD04); 28531 chỉ một nguồn, HOLD.
+
+Như mục wukong: mã MIT, không bảo đảm quyền dữ liệu ván; chỉ đối chiếu chuỗi nước, không phân phối kho.
+
+## ctx-ldt • Bối cảnh tiểu sử Lâm Dịch Tiên, Vương Hạo Nhiên • REVIEW
+
+http://m.gdchess.com/Show.asp?id=1962 (tiểu sử danh thủ các thời kỳ) · http://xqmuseum.cn/articledetail/95.html (bảo tàng cờ tướng Kỳ Quốc, Thâm Quyến) · https://www.newton.com.tw/wiki/林弈仙
+
+Chỉ dùng dữ kiện (năm sinh mất, quê, biệt danh, cuộc đấu 50 ván giữa thập niên 1910). Hai nguồn không thống nhất kết quả cuộc đấu 50 ván: lời bình nêu cả hai, không chọn bên, không gán ván nào vào cuộc đấu đó. Không chép văn bản, không dùng ảnh hay lời trích của kỳ thủ.
+
 ## jb-th • 季本涵, bài lịch sử cờ tướng (PDF, wxf-xiangqi.org) • REVIEW
 
 Bối cảnh: Lạc Sơn 1980, Cúp Ngũ Dương 1981–1985, chức vô địch 1983 Côn Minh. Chỉ dùng dữ kiện, không chép văn bản.

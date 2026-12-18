@@ -1,0 +1,101 @@
+MÃ TẬP: LD03 (loạt Lâm Dịch Tiên – Vô Địch Trung Pháo, kênh Kỳ Đài Phong Vân)
+Ván có thật: Đỏ Liên Học Chính (quê Bồ Điền, Phúc Kiến), Đen Lâm Dịch Tiên (quê Vĩnh Gia, Chiết Giang). Lâm Dịch Tiên cầm quân Đen.
+Ván năm 1950 ở Thượng Hải (kỳ phổ xqdao ghi là trận cờ từ thiện quyên áo ấm). Kết quả ghi nhận: Đen thắng. Kỳ phổ 82 lượt.
+TIÊU ĐỀ: đề xuất trong khóa "title" của khối json một tiêu đề tiếng Việt 50–85 ký tự, gây tò mò nhưng đúng sự thật, có tên Lâm Dịch Tiên; không gán năm, giải, nơi đấu nếu dòng lượt 0 không ghi.
+TRỌNG TÂM CHUYÊN MÔN: sở trường được tiểu sử ghi nhận của Lâm Dịch Tiên là Pháo đầu, Xe ngang, Mã bàn đầu và tấn công trung lộ. Khi bàn cờ cho thấy đúng các thế đó (xem facts), hãy chỉ rõ trên bàn: quân nào, ô nào, mục đích gì về thế cờ; không gán ý nghĩ cho người.
+NHỊP (bắt buộc, giọng đọc khoảng 4.37 từ mỗi giây): khai cuộc 5–8 giây mỗi lượt (1 câu 18–26 từ), trung cuộc 10–20 giây (2–3 câu), nước then chốt 20–40 giây (4–6 câu: vì sao nước này, vì sao không nước khác theo máy, bên kia có thể đáp thế nào). Không đọc liền như biên bản kỳ phổ; mỗi lượt phải có ít nhất 1 câu.
+DỪNG SUY NGHĨ: chọn 3 hoặc 4 lượt trong danh sách [14, 21, 22, 29, 30, 31, 33, 36, 38, 41, 43, 48, 50, 52, 56, 58, 65, 72, 73, 74, 77, 78, 81] để video dừng 5 giây cho khán giả tự tìm nước, ghi vào khóa "pauses" của json dạng {"lượt": 5}. Câu CUỐI của lượt liền trước mỗi lượt dừng phải là câu hỏi mời khán giả tự tìm nước, kết thúc bằng dấu hỏi, không lộ đáp án.
+MÁY: Fairy-Stockfish NNUE chấm SAU ván, không chọn nước; nhãn sai lầm, nước hay là cái nhìn của máy ngày nay. Phương án máy đề xuất phải nói rõ là của máy, tách khỏi nước lịch sử.
+Người dẫn KHÔNG nêu tên mình, không xưng tên; xưng "tôi" hoặc "chúng ta", gọi khán giả "quý vị".
+
+BẢNG NHỊP TỪNG LƯỢT (máy tính rút từ facts; mọi chi tiết vẫn phải khớp facts):
+- Lượt 1 (Đỏ) Pháo 2 bình 5: opening → 5–8 giây, khoảng 22 từ
+- Lượt 2 (Đen) Pháo 8 bình 5: opening → 5–8 giây, khoảng 22 từ
+- Lượt 3 (Đỏ) Mã 2 tiến 3: opening → 5–8 giây, khoảng 22 từ
+- Lượt 4 (Đen) Xe 9 tiến 1: opening → 5–8 giây, khoảng 22 từ
+- Lượt 5 (Đỏ) Xe 1 bình 2: opening → 5–8 giây, khoảng 22 từ
+- Lượt 6 (Đen) Mã 8 tiến 7: opening → 5–8 giây, khoảng 22 từ
+- Lượt 7 (Đỏ) Xe 2 tiến 6: opening → 5–8 giây, khoảng 22 từ
+- Lượt 8 (Đen) Xe 9 bình 4: opening → 5–8 giây, khoảng 22 từ
+- Lượt 9 (Đỏ) Xe 2 bình 3: middle → 10–20 giây, khoảng 55 từ [ăn quân]
+- Lượt 10 (Đen) Tốt 1 tiến 1: key → 20–40 giây, khoảng 115 từ [máy: nước kém chính xác]
+- Lượt 11 (Đỏ) Mã 8 tiến 7: opening → 5–8 giây, khoảng 22 từ
+- Lượt 12 (Đen) Mã 2 tiến 1: opening → 5–8 giây, khoảng 22 từ
+- Lượt 13 (Đỏ) Tốt 9 tiến 1: key → 20–40 giây, khoảng 115 từ [máy: nước kém chính xác]
+- Lượt 14 (Đen) Pháo 2 bình 3: key → 20–40 giây, khoảng 115 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 15 (Đỏ) Pháo 8 tiến 2: middle → 10–20 giây, khoảng 55 từ
+- Lượt 16 (Đen) Xe 4 tiến 4: middle → 10–20 giây, khoảng 55 từ
+- Lượt 17 (Đỏ) Pháo 8 bình 7: middle → 10–20 giây, khoảng 55 từ
+- Lượt 18 (Đen) Pháo 3 bình 4: middle → 10–20 giây, khoảng 55 từ
+- Lượt 19 (Đỏ) Tốt 9 tiến 1: middle → 10–20 giây, khoảng 55 từ [ăn quân]
+- Lượt 20 (Đen) Tốt 3 tiến 1: middle → 10–20 giây, khoảng 55 từ
+- Lượt 21 (Đỏ) Pháo 7 bình 9: key → 20–40 giây, khoảng 115 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 22 (Đen) Xe 1 bình 2: key → 20–40 giây, khoảng 115 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 23 (Đỏ) Pháo 5 bình 4: key → 20–40 giây, khoảng 115 từ [máy: sai lầm]
+- Lượt 24 (Đen) Mã 1 tiến 3: middle → 10–20 giây, khoảng 55 từ
+- Lượt 25 (Đỏ) Tốt 7 tiến 1: key → 20–40 giây, khoảng 115 từ [máy: nước kém chính xác]
+- Lượt 26 (Đen) Xe 4 bình 3: middle → 10–20 giây, khoảng 55 từ [ăn quân]
+- Lượt 27 (Đỏ) Tượng 7 tiến 5: middle → 10–20 giây, khoảng 55 từ
+- Lượt 28 (Đen) Xe 3 bình 6: middle → 10–20 giây, khoảng 55 từ
+- Lượt 29 (Đỏ) Sĩ 4 tiến 5: key → 20–40 giây, khoảng 115 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 30 (Đen) Mã 3 tiến 5: key → 20–40 giây, khoảng 115 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 31 (Đỏ) Xe 3 bình 2: key → 20–40 giây, khoảng 115 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 32 (Đen) Mã 5 tiến 4: middle → 10–20 giây, khoảng 55 từ
+- Lượt 33 (Đỏ) Xe 9 tiến 1: key → 20–40 giây, khoảng 115 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 34 (Đen) Xe 2 tiến 1: key → 20–40 giây, khoảng 115 từ [máy: nước kém chính xác]
+- Lượt 35 (Đỏ) Tốt 3 tiến 1: middle → 10–20 giây, khoảng 55 từ
+- Lượt 36 (Đen) Xe 6 tiến 1: key → 20–40 giây, khoảng 115 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 37 (Đỏ) Mã 3 tiến 2: key → 20–40 giây, khoảng 115 từ [máy: sai lầm]
+- Lượt 38 (Đen) Pháo 4 tiến 1: key → 20–40 giây, khoảng 115 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 39 (Đỏ) Tốt 3 tiến 1: middle → 10–20 giây, khoảng 55 từ
+- Lượt 40 (Đen) Xe 6 bình 7: key → 20–40 giây, khoảng 115 từ [máy: sai lầm nặng]
+- Lượt 41 (Đỏ) Tốt 3 tiến 1: key → 20–40 giây, khoảng 115 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 42 (Đen) Xe 7 thoái 2: middle → 10–20 giây, khoảng 55 từ
+- Lượt 43 (Đỏ) Pháo 9 bình 3: key → 20–40 giây, khoảng 115 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 44 (Đen) Mã 7 thoái 9: middle → 10–20 giây, khoảng 55 từ
+- Lượt 45 (Đỏ) Xe 2 tiến 3: middle → 10–20 giây, khoảng 55 từ
+- Lượt 46 (Đen) Tượng 7 tiến 9: key → 20–40 giây, khoảng 115 từ [máy: sai lầm nặng]
+- Lượt 47 (Đỏ) Pháo 4 bình 3: key → 20–40 giây, khoảng 115 từ [máy: sai lầm nặng]
+- Lượt 48 (Đen) Xe 7 bình 4: key → 20–40 giây, khoảng 115 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 49 (Đỏ) Pháo trước thoái 1: middle → 10–20 giây, khoảng 55 từ
+- Lượt 50 (Đen) Tốt 3 tiến 1: key → 20–40 giây, khoảng 115 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 51 (Đỏ) Pháo trước bình 6: middle → 10–20 giây, khoảng 55 từ [ăn quân]
+- Lượt 52 (Đen) Pháo 4 tiến 3: key → 20–40 giây, khoảng 115 từ [ăn quân, máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 53 (Đỏ) Mã 7 tiến 9: key → 20–40 giây, khoảng 115 từ [máy: nước kém chính xác]
+- Lượt 54 (Đen) Xe 4 bình 1: middle → 10–20 giây, khoảng 55 từ [ăn quân]
+- Lượt 55 (Đỏ) Xe 9 bình 8: key → 20–40 giây, khoảng 115 từ [máy: sai lầm]
+- Lượt 56 (Đen) Pháo 4 bình 2: key → 20–40 giây, khoảng 115 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 57 (Đỏ) Pháo 3 tiến 1: middle → 10–20 giây, khoảng 55 từ
+- Lượt 58 (Đen) Tốt 3 bình 2: key → 20–40 giây, khoảng 115 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 59 (Đỏ) Tốt 5 tiến 1: key → 20–40 giây, khoảng 115 từ [máy: nước kém chính xác]
+- Lượt 60 (Đen) Tốt 2 bình 1: middle → 10–20 giây, khoảng 55 từ
+- Lượt 61 (Đỏ) Pháo 3 bình 5: key → 20–40 giây, khoảng 115 từ [máy: nước kém chính xác]
+- Lượt 62 (Đen) Pháo 5 tiến 3: key → 20–40 giây, khoảng 115 từ [ăn quân, máy: sai lầm]
+- Lượt 63 (Đỏ) Mã 2 thoái 4: middle → 10–20 giây, khoảng 55 từ
+- Lượt 64 (Đen) Tốt 1 tiến 1: middle → 10–20 giây, khoảng 55 từ [ăn quân]
+- Lượt 65 (Đỏ) Xe 2 thoái 5: key → 20–40 giây, khoảng 115 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 66 (Đen) Xe 1 tiến 1: middle → 10–20 giây, khoảng 55 từ
+- Lượt 67 (Đỏ) Xe 2 bình 4: middle → 10–20 giây, khoảng 55 từ
+- Lượt 68 (Đen) Xe 2 bình 4: key → 20–40 giây, khoảng 115 từ [máy: sai lầm]
+- Lượt 69 (Đỏ) Pháo 5 tiến 3: key → 20–40 giây, khoảng 115 từ [ăn quân, máy: sai lầm]
+- Lượt 70 (Đen) Pháo 2 bình 5: middle → 10–20 giây, khoảng 55 từ
+- Lượt 71 (Đỏ) Xe 8 tiến 5: key → 20–40 giây, khoảng 115 từ [máy: sai lầm nặng]
+- Lượt 72 (Đen) Pháo sau bình 3: key → 20–40 giây, khoảng 115 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 73 (Đỏ) Xe 4 bình 7: key → 20–40 giây, khoảng 115 từ [ăn quân, máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 74 (Đen) Xe 1 bình 3: key → 20–40 giây, khoảng 115 từ [ăn quân, máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 75 (Đỏ) Pháo 5 thoái 1: key → 20–40 giây, khoảng 115 từ [máy: sai lầm nặng]
+- Lượt 76 (Đen) Xe 3 bình 6: key → 20–40 giây, khoảng 115 từ [máy: sai lầm]
+- Lượt 77 (Đỏ) Xe 8 bình 5: key → 20–40 giây, khoảng 115 từ [chiếu, máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 78 (Đen) Sĩ 4 tiến 5: key → 20–40 giây, khoảng 115 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 79 (Đỏ) Xe 5 bình 6: key → 20–40 giây, khoảng 115 từ [chiếu]
+- Lượt 80 (Đen) Tướng 5 bình 4: middle → 10–20 giây, khoảng 55 từ
+- Lượt 81 (Đỏ) Pháo 5 bình 6: key → 20–40 giây, khoảng 115 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 82 (Đen) Xe 6 bình 4: key → 20–40 giây, khoảng 115 từ
+
+NHÁNH: chọn 6 đến 10 nhánh từ các dòng "biến" của facts (đã đo sâu ở các lượt: 14, 21, 22, 23, 29, 30, 31, 33, 36, 37, 38, 41, 43, 46, 47, 48, 50, 52, 53, 55, 56, 58, 62, 68, 71, 73, 74, 75, 76, 77, 78, 81), ưu tiên lượt máy gắn nhãn; chép đúng line.
+CHƯƠNG: 8 đến 14 chương theo diễn biến ván, tên 1–5 từ, chương đầu là "0".
+WINDOWS (câu C chỉ ở đây): tối đa 6 đoạn, chọn quanh các lượt ăn quân hoặc chiếu quan trọng.
+
+PHẦN 2/2: phần 1 (khối json và lời lượt 0 đến 42) đã viết xong, nằm trong file ld03_out1.txt. KHÔNG viết lại json, KHÔNG lặp lời phần 1.
+Chỉ viết MỘT khối ```text cho lượt 43 đến 82, nối mạch kể, đúng bảng nhịp. Câu hỏi trước lượt dừng (nếu lượt dừng thuộc phần này) đặt ở cuối lượt liền trước.
+Lượt 82 có thêm khoảng 150 từ câu kết: kỳ phổ dừng ở đâu và kết quả ghi nhận như dòng lượt 0; tóm tắt bài học về Pháo đầu và trung lộ của ván; nhắc nhãn của máy là cái nhìn ngày nay; mời khán giả bình luận nước đáng nhớ nhất; chào loạt "Lâm Dịch Tiên – Vô Địch Trung Pháo" trên kênh "Kỳ Đài Phong Vân", hẹn tập sau (không nêu tên tập).

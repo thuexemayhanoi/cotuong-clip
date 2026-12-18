@@ -278,7 +278,9 @@ class UI:
                     if row["label"].startswith(key):
                         alert = val
                         break
-        engine_line = f"Fairy-Stockfish NNUE   •   độ sâu {row['depth']}   •   {round(row['nodes'] / 1e6, 1)} triệu nút" if row else "Fairy-Stockfish NNUE"
+        # Thế cuối không còn nước hợp lệ (chiếu bí/hết nước) không có lượt tìm của máy: không ghi độ sâu, số nút.
+        engine_line = (f"Fairy-Stockfish NNUE   •   độ sâu {row['depth']}   •   {round(row['nodes'] / 1e6, 1)} triệu nút"
+                       if row and row.get("depth") is not None and row.get("nodes") else "Fairy-Stockfish NNUE")
         best_line = ""
         if row:
             best_line = ("Trùng nước máy chọn" if row["played_best"] else "Máy chọn: " + note(row["before"], row["best"]))

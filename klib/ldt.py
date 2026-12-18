@@ -431,6 +431,15 @@ def timeline(code):
     """Phối tiếng và dựng timeline (không mã hóa hình) để chọn đoạn 3D và đo nhịp."""
     sh(f"python3 -c \"from pathlib import Path; from klib.studio import render; render(Path('out/v5/{code}.json'), preview=True)\"",
        CACHE / f"timeline_{code}.log")
+    # Bản xem trước không vẽ phụ đề: kiểm trước mọi câu vừa 2 dòng, để không hỏng ở bước dựng hình dài.
+    from .studio import caption
+    bad = []
+    for c in json.loads((OUT / f"{code}.timeline.json").read_text())["scenes"]:
+        try:
+            c["text"] and caption(c["text"])
+        except ValueError:
+            bad.append((c["ply"], c["text"][:80]))
+    require(not bad, ("Câu quá dài cho phụ đề 2 dòng, tách câu trong kịch bản", bad))
     return pace_report(code)
 
 
