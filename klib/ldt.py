@@ -574,6 +574,70 @@ def battle(code):
     print(code, "3D", [(x["ply"], x["from"], x["to"], x["sync"]["max_offset_frames"]) for x in pip])
 
 
+LEFT3D = dict(width=504, height=526)  # khung 3D cột trái của studio (Left3D.BOX trừ dải nhãn)
+SEG3D = 150  # mỗi nước thật: 5 giây chiến trường tính từ đầu cảnh, va chạm ở hit_frame
+INTRO3D = 300  # mở đầu: 10 giây toàn cảnh hai đạo quân
+
+
+def left_segments(code):
+    """Các đoạn 3D cột trái: một đoạn toàn cảnh mở đầu và một đoạn cho MỌI nước của ván thật (không dựng nhánh máy:
+    lúc chiếu nhánh, cột trái là bàn thế gốc V5)."""
+    tl = json.loads((OUT / f"{code}.timeline.json").read_text())
+    sc = tl["scenes"]
+    segs = []
+    if not sc[0].get("move"):
+        segs.append(("intro", 0, 0, min(sc[0]["to_frame"], INTRO3D)))
+    for c in sc:
+        if c.get("move") and c["kind"] == "main":
+            segs.append(("main", c["ply"], c["from_frame"], min(c["to_frame"], c["from_frame"] + SEG3D)))
+    return segs
+
+
+def sync_of(ep_path, ep):
+    """Đo lệch giữa va chạm 3D và hit_frame của bàn 2D (cùng cách v6.make.gates)."""
+    import os
+    env = dict(os.environ, PATH="/opt/node22/bin:" + os.environ.get("PATH", ""))
+    probe = ep_path.with_suffix("").with_suffix(".probe.json")
+    subprocess.run(["node", str(ROOT / "v6/render/capture.mjs"), "probe", "--episode", str(ep_path), "--out", str(probe)],
+                   check=True, env=env, cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    pr = json.loads(probe.read_text())
+    offs = [ep["f0"] + round((x["tImpact"] if x.get("tImpact") is not None else x["tArrive"]) * ep["fps"]) - x["hit_frame"] for x in pr]
+    out = {"events": len(offs), "max_offset_frames": max(map(abs, offs)) if offs else 0}
+    out["pass"] = out["max_offset_frames"] <= 1
+    return out
+
+
+def battle3d(code, workers=4):
+    """Chiến trường V6 ở cột trái cho mọi nước thật, dựng song song từng đoạn (tiếp tục được), kiểm đồng bộ ≤ 1 khung,
+    ghi out/v5/<mã>.left3d.json. Bàn 2D V5 giữ nguyên; bảng máy chấm ở cột phải luôn hiện."""
+    from concurrent.futures import ThreadPoolExecutor
+    from v6 import episode
+    from v6.render.render import render
+    (ROOT / "out/v6").mkdir(parents=True, exist_ok=True)
+
+    def one(sg):
+        kind, ply, a, b = sg
+        ep_path = ROOT / "out/v6" / f"{code}_L{a:06d}_{b:06d}.ep.json"
+        battle = ep_path.with_suffix("").with_suffix(".battle.mp4")
+        ep = episode.build(code, a, b, **LEFT3D)
+        if not battle.exists():
+            ep_path.write_text(json.dumps(ep, ensure_ascii=False))
+            render(ep_path, jobs=1, seg=b - a)
+        return {"file": str(battle.relative_to(ROOT)), "from": a, "to": b, "ply": ply, "kind": kind, "sync": sync_of(ep_path, ep)}
+
+    segs = left_segments(code)
+    with ThreadPoolExecutor(workers) as pool:
+        res = list(pool.map(one, segs))
+    bad = [(x["ply"], x["sync"]) for x in res if not x["sync"]["pass"]]
+    require(not bad, ("3D lệch nhịp", bad))
+    (OUT / f"{code}.left3d.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
+    old = OUT / f"{code}.pip.json"
+    if old.exists():
+        old.rename(CACHE / f"{code}.pip.v1.json")  # bố cục cũ: 3D nhỏ ở cột phải, thay bằng cột trái
+    print(code, "3D cột trái", len(res), "đoạn,", sum(x["to"] - x["from"] for x in res), "khung, lệch tối đa",
+          max(x["sync"]["max_offset_frames"] for x in res))
+
+
 def final(code):
     """Dựng hình có thủy vân + khung 3D, kiểm video, master −14 LUFS, cổng tên MC, bản xem trước 720p."""
     before = json.loads((OUT / f"{code}.timeline.json").read_text())
@@ -604,8 +668,8 @@ def run(code):
     if not (ROOT / "out/v5" / f"{code}.json").exists() or not (OUT / f"{code}.timeline.json").exists():
         voice(code)
         timeline(code)
-    if not (OUT / f"{code}.pip.json").exists():
-        battle(code)
+    if not (OUT / f"{code}.left3d.json").exists():
+        battle3d(code)
     if not (OUT / f"{code}_master.mp4").exists():
         final(code)
     require(code in ldseo.editorial(), ("Thiếu biên tập SEO trong klib/scripts/ldt/seo.json", code))
@@ -621,4 +685,4 @@ def run(code):
 if __name__ == "__main__":
     stage, code = sys.argv[1], sys.argv[2]
     {"prep": prep, "brief": brief, "write": write, "merge": merge, "fix": fix, "balance": balance,
-     "pace": pace_report, "tune": tune, "voice": voice, "timeline": timeline, "battle": battle, "final": final, "run": run}[stage](code)
+     "pace": pace_report, "tune": tune, "voice": voice, "timeline": timeline, "battle": battle, "battle3d": battle3d, "final": final, "run": run}[stage](code)

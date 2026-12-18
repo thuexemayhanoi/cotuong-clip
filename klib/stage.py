@@ -53,17 +53,18 @@ def flourish(im, plan, c, h):
     if c["kind"] == "pause":
         # Đếm ngược cho khán giả tự tìm nước, đặt dưới chân dung bên sắp đi.
         left = max(1, math.ceil((c["to_frame"] - c["from_frame"] - h) / 30))
-        d.rounded_rectangle((x - 236, 520, x + 236, 650), 14, fill=dark, outline=gold, width=3)
-        label(d, x, 545, "DỪNG LẠI SUY NGHĨ", 24, gold, 1)
-        label(d, x - 150, 600, str(left), 58, cream, 1)
-        label(d, x + 60, 590, "Quý vị sẽ đi", 26, cream)
-        label(d, x + 60, 622, f"nước nào cho {'Đỏ' if side == 0 else 'Đen'}?", 26, cream)
-        if plan.get("engine_panel"):
-            # Dải phụ đề trống trong cảnh dừng: đặt câu đố cỡ lớn để đọc được trên điện thoại.
+        if not plan.get("engine_panel"):
+            d.rounded_rectangle((x - 236, 520, x + 236, 650), 14, fill=dark, outline=gold, width=3)
+            label(d, x, 545, "DỪNG LẠI SUY NGHĨ", 24, gold, 1)
+            label(d, x - 150, 600, str(left), 58, cream, 1)
+            label(d, x + 60, 590, "Quý vị sẽ đi", 26, cream)
+            label(d, x + 60, 622, f"nước nào cho {'Đỏ' if side == 0 else 'Đen'}?", 26, cream)
+        else:
+            # Dải phụ đề trống trong cảnh dừng: câu đố và đếm ngược cỡ lớn (thẻ nhỏ cũ trùng ý và che cột bên).
             d.rectangle((0, 939, 1919, 1079), fill="#0b1d2a")
             label(d, 330, 1008, "DỪNG LẠI SUY NGHĨ", 46, gold, 1)
-            d.ellipse((640, 958, 740, 1058), outline=gold, width=4)
-            label(d, 690, 1008, str(left), 62, cream, 1)
+            d.ellipse((630, 950, 750, 1070), fill=gold, outline=cream, width=3)
+            label(d, 690, 1008, str(left), 82, dark, 1)
             label(d, 1290, 1008, f"Quý vị sẽ đi nước nào cho {'Đỏ' if side == 0 else 'Đen'}?", 48, cream, 1)
         return
     if not c["move"] or c["kind"] != "main" or not (c["check"] or c["capture"]):

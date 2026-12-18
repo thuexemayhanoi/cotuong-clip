@@ -102,8 +102,10 @@ def build(dest):
         ["OWNER GATE 1", "BLOCKED_OWNER_DECISION: '10 ván cờ đã cung cấp' không có trong tin nhắn, repo hay tệp tải lên. "
                          "Đã tự chọn 4 ván đủ 2 nguồn. Cần Tổng Thống gửi 10 ván, hoặc duyệt chuẩn 1 nguồn sách 弈乘 cho LD05–LD10."],
         ["OWNER GATE 2", "Duyệt LICENSE_REGISTER mục xqdao.com và wxf.ca (wukong-xiangqi, MIT) trước phát hành"],
-        ["OWNER GATE 3", "API Anthropic báo 'đã chạm giới hạn chi tiêu đã đặt' (mở lại 01/01/2027) dù sổ chi loạt chưa tới trần: "
-                         "nâng giới hạn trong Console là quyết định của chủ tài khoản. Trong lúc chờ, lời bổ sung và chấm Vision làm trong phiên, ghi rõ."],
+        ["API", "07:40 UTC 18/12: API báo chạm giới hạn chi tiêu tài khoản; 08:55 dùng lại được (chấm hình LD02). Câu bổ sung LD02 "
+                "và chấm hình LD01 bản cũ làm trong phiên lúc bị chặn (ghi vision_mode). Không tự nâng giới hạn."],
+        ["Bố cục V6", "Duyệt 18/12: chiến trường 3D cột trái cho mọi nước thật, bảng máy cột phải. LD01 dựng lại theo bố cục này; "
+                      "LD02 (QA 93,0) và LD03 dựng theo bố cục cũ, chờ chủ kênh xem mẫu LD01 rồi dựng lại."],
     ] + [[f"OWNER GATE {code}", "BLOCKED_OWNER_DECISION: " + why] for code, why in OWNER.items()]
     sheet(wb, "Tong_quan", ["Mục", "Giá trị"], over, [34, 120], first=True)
 

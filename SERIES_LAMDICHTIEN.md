@@ -28,7 +28,7 @@ Loạt tập dài 15–30 phút, 1920×1080, 30 fps trên kênh Kỳ Đài Phong
 - Khai cuộc 5–8 giây mỗi nước, trung cuộc phức tạp 10–20 giây, nước then chốt 20–40 giây (`klib.longform.PACE`; đo thật sau phối tiếng, `out/v5/<mã>.pace.json`).
 - Trước nước hay: cảnh **DỪNG LẠI SUY NGHĨ** 5 giây có đếm ngược và câu hỏi “Quý vị sẽ đi nước nào cho Đỏ/Đen?”.
 - Câu bình giải thích vì sao đi nước này, vì sao không đi nước khác (nhánh máy), đối phương đáp thế nào. Tỷ lệ giọng A/B/C trong khoảng 55–65 / 25–35 / 7–13%.
-- Tối đa 3 đoạn hoạt cảnh 3D (V6) cho nước then chốt có ăn quân hoặc chiếu, đặt trong khung ở cột phải, đồng bộ ≤ 1 khung với bàn cờ.
+- **Bố cục V6 (duyệt 18/12/2026):** chiến trường 3D Hán Sở ở **cột trái** (thay huy hiệu kỳ thủ) cho **mọi nước của ván thật**: mỗi nước 5 giây tính từ đầu cảnh, va chạm trùng `hit_frame` của bàn 2D (≤ 1 khung, `klib.ldt battle3d`); giữa hai nước giữ khung cuối của nước gần nhất; mở đầu 10 giây toàn cảnh. Khung luôn có nhãn `MINH HỌA 3D · LƯỢT n · NƯỚC THẬT` / `THẾ SAU LƯỢT n`. Lúc chiếu nhánh máy, cột trái là bàn thế gốc V5 (không dựng 3D cho biến). Bàn 2D V5 giữ nguyên; cột phải luôn là bảng máy chấm + đồ thị lợi thế. Bản cũ (3 đoạn 3D nhỏ ở cột phải) đã thay; QA chỉ cho đủ điểm đồng bộ khi 3D phủ 100 % nước thật.
 
 ## Quy trình (`klib/ldt.py`)
 
@@ -41,7 +41,7 @@ python -m klib.ldt tune LD0x      # ≤ 29:50: bỏ nhánh ở lượt vượt k
 python -m klib.ldt run LD0x       # trọn chuỗi tune → giọng → timeline → 3D → dựng → SEO → Shorts → QA
 python -m klib.ldt voice LD0x     # build + TTS 4 luồng
 python -m klib.ldt timeline LD0x  # phối tiếng, kiểm phụ đề 2 dòng, báo cáo nhịp
-python -m klib.ldt battle LD0x    # 3D V6 cho ≤3 đoạn, cổng đồng bộ
+python -m klib.ldt battle3d LD0x  # 3D V6 cột trái cho mọi nước thật (song song, tiếp tục được), cổng đồng bộ
 python -m klib.ldt final LD0x     # dựng 1080p + thủy vân + 3D, videoqa, master −14 LUFS, cổng tên MC, 720p
 python -m klib.ldseo pack LD0x    # SRT, bìa, JSON SEO (out/v5/goi_ldt)
 python -m klib.ldseo short LD0x   # Shorts 1080×1920 (out/v5/shorts)
@@ -59,4 +59,4 @@ python -m klib.ldmatrix           # LAM_DICH_TIEN_MASTER_MATRIX.xlsx
 
 Trần chung V6 + loạt này 40 USD (`v6/evidence/api_baseline.json`). Không tự tăng trần.
 
-**18/12/2026:** API Anthropic trả 400 “đã chạm giới hạn chi tiêu đã đặt, mở lại 01/01/2027” khi sổ chi mới 18,45/40 USD (loạt LDT 7,47 USD): đó là hạn mức cấp tài khoản do chủ tài khoản đặt trong Console, không tự nâng. Trong lúc chờ: câu bổ sung nhịp (LD02, 15 câu) và chấm khả năng đọc (thay Vision API) làm trong phiên, qua cùng bộ kiểm; `score.json` ghi `vision_mode` và bản chấm chỉ được nhận khi khớp sha256 của master và đúng các ảnh `ldqa` trích. LD04 phần 1 từng bị cắt ở 48k token (mất 1,10 USD); trần token mỗi phần nâng lên 96k. Chi tiết từng lần gọi ở trang `Chi_phi` của Matrix và `v6/evidence/api_cost_ledger.jsonl`.
+**18/12/2026 (cập nhật 08:55 UTC):** API dùng lại được (chấm hình LD02 qua Vision API 0,087 USD), nên chấm hình trở lại bằng API. Trước đó, API Anthropic trả 400 “đã chạm giới hạn chi tiêu đã đặt, mở lại 01/01/2027” khi sổ chi mới 18,45/40 USD (loạt LDT 7,47 USD): đó là hạn mức cấp tài khoản do chủ tài khoản đặt trong Console, không tự nâng. Trong lúc chờ: câu bổ sung nhịp (LD02, 15 câu) và chấm khả năng đọc (thay Vision API) làm trong phiên, qua cùng bộ kiểm; `score.json` ghi `vision_mode` và bản chấm chỉ được nhận khi khớp sha256 của master và đúng các ảnh `ldqa` trích. LD04 phần 1 từng bị cắt ở 48k token (mất 1,10 USD); trần token mỗi phần nâng lên 96k. Chi tiết từng lần gọi ở trang `Chi_phi` của Matrix và `v6/evidence/api_cost_ledger.jsonl`.
