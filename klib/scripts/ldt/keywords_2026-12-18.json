@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-18",
+ "source": "YouTube Autocomplete (suggestqueries.google.com, ds=yt, hl=vi), không có số lượt tìm; chỉ cho biết cụm được gợi ý",
+ "seeds": {
+  "pháo đầu": [
+   "pháo đầu mã đội",
+   "pháo đầu phá tượng cục",
+   "pháo đầu đối nghịch pháo",
+   "pháo đầu tốt 7 công bình phong mã bài 2",
+   "pháo đầu đi tiên",
+   "pháo đầu tam binh",
+   "pháo đầu phá bình phong mã",
+   "pháo đầu đi hậu phá đơn đề mã"
+  ],
+  "cờ tướng pháo đầu": [
+   "cờ tướng pháo đầu",
+   "cờ tướng pháo đầu phá bình phong mã",
+   "cờ tướng pháo đầu mã đội",
+   "cờ tướng pháo đầu tam binh",
+   "cờ tướng pháo đầu phá tượng cục",
+   "cờ tướng pháo đầu mã đội hay nhất",
+   "cờ tướng phá pháo đầu mã đội",
+   "cờ tướng phá pháo đầu"
+  ],
+  "trung pháo": [
+   "trung pháo đối đơn đề mã",
+   "trung pháo tam binh",
+   "trung pháo",
+   "trung pháo bàn đầu mã",
+   "trung pháo toàn tập",
+   "trung pháo đối bình phong mã",
+   "trung pháo hoa",
+   "trung pháo quá hà xa"
+  ],
+  "lâm dịch tiên": [
+   "lâm dịch tiên"
+  ],
+  "pháo đầu mã đội": [
+   "pháo đầu mã đội",
+   "pháo đầu mã đội tấn công thần tốc",
+   "pháo đầu mã đội phá bình phong mã",
+   "pháo đầu mã đội hoành xe",
+   "pháo đầu mã đội trần quyết thắng",
+   "pháo đầu mã đội bài 1",
+   "pháo đầu mã đội hay nhất",
+   "pháo đầu mã đội đi hậu"
+  ],
+  "xe ngang pháo đầu": [
+   "pháo đầu hoành xe",
+   "pháo đầu tốc thắng"
+  ],
+  "danh thủ cờ tướng": [
+   "danh thủ cờ tướng",
+   "cao thủ đánh cờ tướng",
+   "cờ tướng danh thủ thực chiến"
+  ]
+ },
+ "note": "Không bịa search volume. 'lâm dịch tiên' chỉ gợi chính nó: chủ đề ngách, nên tiêu đề ghép tên với cụm phổ biến (pháo đầu mã đội, trung pháo, hoành xe)."
+}

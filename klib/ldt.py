@@ -364,6 +364,13 @@ def balance(code, c_max=0.105):
         if s["C"] > c_max:
             idx = [i for i, t in enumerate(tones) if t == "C"]
             retone(code, "C", "B", next((i for i in idx if "máy" in lines[i].lower()), idx[-1]))
+        elif s["C"] < 0.075:
+            # Câu C chỉ được nằm trong cửa sổ cao trào: nâng câu B có dấu chấm than trong cửa sổ, tránh câu nhắc máy.
+            wins = [tuple(w) for w in L.spec(code)["windows"]]
+            idx = [i for i, t in enumerate(tones) if t == "B" and any(a <= int(lines[i].split("|")[0]) <= b for a, b in wins)
+                   and "máy" not in lines[i].lower()]
+            require(idx, ("Không còn câu B trong cửa sổ để nâng C", s))
+            retone(code, "B", "C", next((i for i in idx if "!" in lines[i]), idx[0]))
         elif s["B"] > 0.34:
             idx = [i for i, t in enumerate(tones) if t == "B"]
             retone(code, "B", "A", next((i for i in idx if "máy chấm" in lines[i].lower()), idx[len(idx) // 2]))
@@ -404,7 +411,87 @@ def pace_report(code):
     return report
 
 
+# ---------- dựng ----------
+ENV1 = "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1"
+
+
+def voice(code):
+    """Giọng đọc 4 tiến trình song song rồi một lượt kiểm đủ (preset giọng nội bộ, không đọc tên MC)."""
+    sh(f"python3 -m klib.longform build {code}", CACHE / f"build_{code}.log")
+    plan = f"out/v5/{code}.json"
+    procs = [subprocess.Popen(f"{ENV1} cache/v5/tts/bin/python -m klib.speech {plan} --shard={k}/4 > {CACHE}/tts_{code}_{k}.log 2>&1",
+                              shell=True, cwd=ROOT) for k in range(4)]
+    for x in procs:
+        x.wait()
+    sh(f"{ENV1} cache/v5/tts/bin/python -m klib.speech {plan}", CACHE / f"tts_{code}.log")
+    print(code, "giọng xong")
+
+
+def timeline(code):
+    """Phối tiếng và dựng timeline (không mã hóa hình) để chọn đoạn 3D và đo nhịp."""
+    sh(f"python3 -c \"from pathlib import Path; from klib.studio import render; render(Path('out/v5/{code}.json'), preview=True)\"",
+       CACHE / f"timeline_{code}.log")
+    return pace_report(code)
+
+
+def pick_3d(code, limit=3, cap=16 * 30):
+    """Chọn tối đa 3 đoạn cho hoạt cảnh 3D: nước then chốt có ăn quân của ván thật, ưu tiên lượt dừng và nước hay."""
+    tl = json.loads((OUT / f"{code}.timeline.json").read_text())
+    spec = L.spec(code)
+    cls = {int(k): v for k, v in spec["pace"]["classes"].items()}
+    pauses = {int(k) for k in spec.get("pauses", {})}
+    by = defaultdict(list)
+    for c in tl["scenes"]:
+        if c["kind"] == "main":
+            by[c["ply"]].append(c)
+    cands = []
+    for k, cs in by.items():
+        mv = cs[0]
+        if k and mv["move"] and cls.get(k) == "key" and (mv["capture"] or mv["check"]):
+            score = (3 if k in pauses or (k - 1) in pauses else 0) + (2 if mv["capture"] else 0) + (1 if mv["check"] else 0)
+            cands.append((score, k, mv["from_frame"], min(cs[-1]["to_frame"], mv["from_frame"] + cap)))
+    chosen = []
+    for score, k, a, b in sorted(cands, key=lambda x: (-x[0], x[1])):
+        if all(b <= x[2] or a >= x[3] for x in chosen):
+            chosen.append((score, k, a, b))
+        if len(chosen) == limit:
+            break
+    return sorted(chosen, key=lambda x: x[2])
+
+
+def battle(code):
+    """Dựng các đoạn 3D bằng V6 từ chính timeline, kiểm đồng bộ ≤ 1 khung, rồi ghi out/v5/<mã>.pip.json."""
+    pip = []
+    for _, k, a, b in pick_3d(code):
+        tag = f"{code}_3d_{k:03}"
+        if not (ROOT / "out/v6" / f"{tag}.make.json").exists():
+            sh(f"python3 -m v6.make {code} --from {a} --to {b} --tag {tag} --no-watermark --jobs 4", CACHE / f"v6_{tag}.log")
+        res = json.loads((ROOT / "out/v6" / f"{tag}.make.json").read_text())
+        require(res["gates"]["sync"]["pass"], ("3D lệch nhịp", tag, res["gates"]["sync"]))
+        pip.append({"file": f"out/v6/{tag}.battle.mp4", "from": a, "to": b, "ply": k, "sync": res["gates"]["sync"]})
+    (OUT / f"{code}.pip.json").write_text(json.dumps(pip, ensure_ascii=False, indent=1))
+    print(code, "3D", [(x["ply"], x["from"], x["to"], x["sync"]["max_offset_frames"]) for x in pip])
+
+
+def final(code):
+    """Dựng hình có thủy vân + khung 3D, kiểm video, master −14 LUFS, cổng tên MC, bản xem trước 720p."""
+    before = json.loads((OUT / f"{code}.timeline.json").read_text())
+    for x in (".timeline.json", ".srt"):
+        (OUT / f"{code}{x}").rename(CACHE / f"{code}{x}.pre")
+    sh(f"python3 -m klib.studio out/v5/{code}.json", CACHE / f"studio_{code}.log")
+    after = json.loads((OUT / f"{code}.timeline.json").read_text())
+    require([(c["from_frame"], c["to_frame"]) for c in before["scenes"]] == [(c["from_frame"], c["to_frame"]) for c in after["scenes"]],
+            "Timeline đổi giữa bản chọn 3D và bản dựng")
+    sh(f"python3 -m klib.videoqa out/v5/{code}.mp4", CACHE / f"qa_{code}.log")
+    sh(f"python3 -m klib.master out/v5/{code}.mp4", CACHE / f"master_{code}.log")
+    sh(f"python3 -m klib.namegate post out/v5/{code}_master.mp4 --threads=2", CACHE / f"namegate_{code}.log")
+    sh(f"ffmpeg -v error -y -i out/v5/{code}_master.mp4 -vf scale=1280:720:flags=lanczos -c:v libx264 -preset veryfast "
+       f"-crf 30 -tune stillimage -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 128k "
+       f"-movflags +faststart out/v5/{code}_preview720.mp4")
+    print(code, "dựng xong", (CACHE / f"qa_{code}.log").read_text().strip().splitlines()[-1][:200])
+
+
 if __name__ == "__main__":
     stage, code = sys.argv[1], sys.argv[2]
     {"prep": prep, "brief": brief, "write": write, "merge": merge, "fix": fix, "balance": balance,
-     "pace": pace_report}[stage](code)
+     "pace": pace_report, "voice": voice, "timeline": timeline, "battle": battle, "final": final}[stage](code)

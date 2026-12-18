@@ -1,0 +1,15 @@
+windows: [[14, 19], [35, 39]]
+dòng facts lượt 0: Ván đấu có thật, kỳ phổ lịch sử, không phải AI đấu AI. Đỏ: Lâm Dịch Tiên (Vĩnh Gia, Chiết Giang); Đen: Vương Hạo Nhiên (Trấn Giang, Giang Tô). Giải: Đối cục danh gia cận đại (kho kỳ phổ không ghi tên giải, năm hay nơi đấu). Kết quả theo kỳ phổ: Đỏ thắng. Kỳ phổ có 39 lượt, dừng ở hiệp 20; bên phải đi không còn nước hợp lệ. Kỳ phổ đối chiếu 2 nguồn độc lập (wxf.ca, xqdao.com): mỗi nước có ít nhất 2 nguồn trùng khớp, điểm dừng có 2 nguồn, kết quả có 2 nguồn. Máy Fairy-Stockfish NNUE chấm sau ván, 1000000 nút mỗi thế; máy chỉ chấm, không chọn nước. Bối cảnh đã kiểm: Theo tiểu sử danh thủ cờ tướng các thời kỳ, Lâm Dịch Tiên sinh năm 1879, mất năm 1969, người Vĩnh Gia, Chiết Giang; tên gốc là Cấn Quý. Bối cảnh đã kiểm: Cũng theo tiểu sử đó, ông giỏi dùng Pháo đầu, thường ra tay trước và tấn công dữ dội, nên được gọi là Vô Địch Trung Pháo. Bối cảnh đã kiểm: Theo bảo tàng cờ tướng Kỳ Quốc ở Thâm Quyến, giữa thập niên 1910 Vương Hạo Nhiên lên Thượng Hải đấu công khai 50 ván với Lâm Dịch Tiên và thắng nhiều hơn một ván. Bối cảnh đã kiểm: Một bài tiểu sử khác lại kể Lâm Dịch Tiên có lúc bị dẫn trước, rồi gỡ lại khi hai bên đổi lượt cầm tiên và giữ được thế cân bằng; hai nguồn không thống nhất kết quả chung cuộc. Bối cảnh đã kiểm: Tiểu sử danh thủ các thời kỳ ghi Vương Hạo Nhiên giỏi dùng Mã, có biệt danh Thần Mã, cùng Chu Hoán Văn và Trương Cẩm Vinh được gọi là Dương Châu tam kiệt. Có 8 lần ăn quân, lần cuối ở lượt 38.
+
+[74] 21|A|Hiệp 11, Đỏ đi Mã 5 tiến 4, Mã giữa rời trục trung lộ và nhảy sang lộ 4, đúng nước máy chọn.
+  lỗi: số không có trong facts {'4': 1}
+  facts lượt 21: hiệp 11; Đỏ (Lâm Dịch Tiên); Mã 5 tiến 4; sau nước này máy chấm [+259] cho Đỏ; trùng nước máy chọn
+[111] 29|A|Hiệp 15, Đỏ đi Xe 1 bình 4, chiếc Xe phải cũng chạy ngang vào lộ 4, cả cặp Xe đều đã nhập trận.
+  lỗi: số không có trong facts {'4': 1}
+  facts lượt 29: hiệp 15; Đỏ (Lâm Dịch Tiên); Xe 1 bình 4; sau nước này máy chấm [+789] cho Đỏ; máy thích Xe 6 tiến 5 hơn (máy chấm [+841] cho Đỏ)
+[112] 29|B|Máy thích Xe 6 tiến 5 hơn, cho Xe ở lộ 6 đâm sâu ngay, nhưng thế cờ vẫn nghiêng hẳn về Đỏ.
+  lỗi: số không có trong facts {'6': 1}
+  facts lượt 29: hiệp 15; Đỏ (Lâm Dịch Tiên); Xe 1 bình 4; sau nước này máy chấm [+789] cho Đỏ; máy thích Xe 6 tiến 5 hơn (máy chấm [+841] cho Đỏ)
+[125] 33|A|Hiệp 17, Đỏ đi Xe 6 bình 4, Xe chạy ngang sang lộ 4, chồng cùng chiếc Xe còn lại trên một lộ.
+  lỗi: số không có trong facts {'4': 1}
+  facts lượt 33: hiệp 17; Đỏ (Lâm Dịch Tiên); Xe 6 bình 4; sau nước này máy chấm [+970] cho Đỏ; trùng nước máy chọn

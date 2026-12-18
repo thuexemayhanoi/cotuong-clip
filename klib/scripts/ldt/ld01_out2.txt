@@ -1,0 +1,89 @@
+```text
+21|A|Hiệp 11, Đỏ đi Mã 5 tiến 4, Mã giữa rời trục trung lộ và nhảy sang lộ 4, đúng nước máy chọn.
+21|A|Trục giữa giờ để lại cho khẩu Pháo đầu tự do uy hiếp, thế cờ vẫn nghiêng hẳn về Đỏ.
+21|B|Mã như khinh công lướt ra cánh, vừa nhường trục cho Pháo, vừa tìm một điểm tựa mới bên sườn.
+22|A|Đen đáp Mã 7 thoái 6, con Mã lùi về phía sau, và điểm máy đổi chiều mạnh, nghiêng hẳn về Đỏ.
+22|A|Máy đánh giá đây là sai lầm nặng, một trong những bước ngoặt rõ nhất của cả ván.
+22|B|Theo máy, nước tốt hơn là Mã 7 tiến 5, đưa Mã lên giữa để tranh trục trung lộ với Pháo đỏ.
+22|A|Lùi Mã về sau, trung lộ của Đen thiếu một quân tranh chấp, để Pháo đỏ rộng đường uy hiếp.
+22|B|Mã lùi chỉ một bước, nhưng cái giá theo máy là cả thế phòng thủ trên trục giữa.
+23|A|Hiệp 12, Đỏ đi Pháo 2 bình 5, đưa khẩu Pháo còn lại về trục giữa, 2 pháo chồng lên nhau trên lộ 5.
+23|A|Đây là hình ảnh quen thuộc của lối tấn công trung lộ: Pháo trước làm mũi nhọn, Pháo sau làm hậu thuẫn.
+23|A|Tuy vậy, máy đánh giá đây là nước kém chính xác, điểm máy đổi chiều mạnh dù Đỏ vẫn nghiêng hẳn.
+23|B|Máy thích Pháo 5 thoái 4 hơn, tức là kéo khẩu Pháo đang đứng sâu lùi về trước rồi mới tính tiếp.
+23|B|Chồng pháo ngay lập tức rất đẹp về hình thức, nhưng theo máy đó chưa phải cách tận dụng ưu thế tốt nhất.
+24|A|Đen đáp Pháo 2 tiến 3, khẩu Pháo cánh phải tiến lên tìm đường phản kích.
+24|B|Máy đánh giá đây là sai lầm, điểm máy lại đổi chiều mạnh và nghiêng hẳn về Đỏ hơn trước.
+24|B|Theo máy, Pháo đen nên tiến sâu hơn nữa vào đất Đỏ thì mới tạo được sức ép thực sự.
+24|A|Dừng ở lưng chừng, khẩu Pháo đen chưa đủ uy hiếp, còn trục giữa vẫn nằm dưới họng 2 pháo đỏ.
+25|A|Hiệp 13, Đỏ đi Pháo trước thoái 1, khẩu Pháo đầu lùi lại một bước trên trục giữa.
+25|A|Máy đánh giá đây là sai lầm, điểm máy đổi chiều mạnh, dù thế cờ vẫn nghiêng hẳn về Đỏ.
+25|B|Máy thích Pháo trước thoái 2 hơn, tức là lùi thêm một nấc nữa trên cùng trục.
+25|B|Chỉ chênh nhau một ô, nhưng theo máy đó là khác biệt giữa giữ trọn ưu thế và để Đen có cơ hội vùng lên.
+25|A|Trong cờ tướng, những bước lùi tưởng giống nhau lại cho kết quả rất khác, và máy ngày nay đo được điều ấy.
+26|B|Đen đáp Xe 2 tiến 3, Xe như thanh kiếm phóng lên phía trước, đúng nước máy chọn.
+26|A|Máy đánh giá đây là nước hay, trùng nước máy chọn và hơn hẳn nước thứ hai.
+26|A|Thế cờ vẫn nghiêng hẳn về Đỏ, nhưng trong thế khó, đây là phương án tốt nhất theo máy.
+26|B|Xe đen giờ hoạt động mạnh hơn, và Đỏ cần một nước vừa giữ thế công, vừa đưa thêm quân lớn vào trận.
+26|B|Nếu cầm quân Đỏ, quý vị sẽ đưa quân nào vào trận lúc này?
+27|A|Hiệp 14, Đỏ đi Xe 9 bình 6, chiếc Xe trái đã nâng lên từ đầu ván nay chạy ngang sang lộ 6.
+27|A|Đây là một thế Xe ngang điển hình: Xe nâng lên trước, rồi đi ngang để nhập trận nhanh.
+27|A|Máy đánh giá đây là nước hay, trùng nước máy chọn và hơn hẳn nước thứ hai.
+27|B|Vì sao không đưa Xe phải sang trước? Theo máy, đổi thứ tự như vậy thì Đen kịp nhảy Mã lên và ưu thế Đỏ co lại rõ.
+27|A|Xe đứng trên lộ 6, một lộ của cung tướng, sẵn sàng phối hợp với 2 pháo trên trục giữa.
+28|A|Đen đáp Xe 8 tiến 1, chiếc Xe cánh trái nhích lên một bước.
+28|A|Máy đánh giá đây là sai lầm, điểm máy đổi chiều mạnh, thế cờ nghiêng hẳn về Đỏ hơn nữa.
+28|B|Máy thích Mã 3 tiến 2 hơn, đưa Mã tham chiến thay vì nhích Xe.
+28|B|Một nước Xe chậm rãi giữa lúc Đỏ đang dồn quân là cơ hội để thế công tăng tốc.
+28|A|Xe đen như kiếm còn trong vỏ, chưa chạm được vào điểm yếu nào của Đỏ.
+29|A|Hiệp 15, Đỏ đi Xe 1 bình 4, chiếc Xe phải cũng chạy ngang vào lộ 4, cả cặp Xe đều đã nhập trận.
+29|B|Máy thích Xe 6 tiến 5 hơn, cho Xe ở lộ 6 đâm sâu ngay, nhưng thế cờ vẫn nghiêng hẳn về Đỏ.
+30|A|Đen đẩy Tốt 3 tiến 1, đúng nước máy chọn, con tốt tiến thêm một bước.
+30|A|Trong thế bị ép, đây là nước tốt nhất theo máy, nhưng thế cờ vẫn nghiêng hẳn về Đỏ.
+31|A|Hiệp 16, Đỏ lại đi Pháo trước thoái 1, khẩu Pháo đầu lùi thêm một bước trên trục giữa.
+31|A|Lần này máy đánh giá là nước hay, trùng nước máy chọn và hơn hẳn nước thứ hai.
+31|B|Cùng một kiểu lùi Pháo từng bị máy chấm sai lầm ở đoạn trước, giờ lại là nước chính xác nhất.
+31|A|Khác biệt nằm ở thế cờ: cặp Xe đã vào vị trí ngang, Pháo lùi về giữ trục giữa làm điểm tựa phía sau.
+31|B|Pháo chọn lùi chứ không lao lên, để Pháo đầu vẫn trấn giữ trung lộ cho cặp Xe hoạt động.
+32|A|Đen đáp Mã 3 tiến 2, Mã cánh phải nhảy lên.
+32|A|Máy đánh giá đây là sai lầm, điểm máy đổi chiều mạnh, thế cờ càng nghiêng hẳn về Đỏ.
+32|B|Máy thích Tốt 3 bình 4 hơn, cho con tốt bình ngang thay vì nhảy Mã.
+32|B|Theo máy, nước Mã này không gỡ được áp lực trung lộ, mà còn khiến thế cờ thêm nặng nề.
+32|A|Mã như khinh công vụt đi, nhưng theo máy đó là một hướng nhảy kém.
+33|A|Hiệp 17, Đỏ đi Xe 6 bình 4, Xe chạy ngang sang lộ 4, chồng cùng chiếc Xe còn lại trên một lộ.
+33|A|Đúng nước máy chọn, thế cờ vẫn nghiêng hẳn về Đỏ, cặp Xe như song kiếm cùng chĩa xuống một đường.
+34|A|Đen đáp Pháo 2 tiến 1, khẩu Pháo nhích thêm một bước.
+34|A|Máy đánh giá đây là sai lầm nặng, để bên kia có đường chiếu bí, và máy đã thấy đường chiếu bí ấy.
+34|B|Máy thích Xe 2 bình 6 hơn, đưa Xe sang lộ 6 che cung, giữ cho thế cờ chưa sụp ngay.
+34|B|Pháo đỏ trên trục giữa, cặp Xe trên lộ cạnh, tất cả đã sẵn sàng, chỉ còn chờ một đòn mở màn.
+34|B|Quý vị có tìm ra nước Đỏ mở đầu đường chiếu bí không?
+35|C|Pháo sau tiến 5, ám khí bay qua ngòi Pháo trước, ăn Tượng của Đen và chiếu tướng!
+35|A|Đúng nước máy chọn, sau nước này bên Đen chỉ còn 2 nước đáp.
+35|A|Đen còn 1 tượng, Đỏ vẫn đủ 2 xe, 1 mã, 2 pháo, 4 tốt, 2 sĩ, 2 tượng.
+35|B|Đây là sức mạnh của thế Pháo chồng: Pháo trước làm ngòi, Pháo sau xuyên thẳng vào cung, mở tung hàng phòng ngự.
+35|B|Đen buộc phải giải chiếu, và với số nước đáp ít ỏi như thế, mạng lưới chiếu bí đang khép dần.
+35|C|Song pháo trung lộ đã đánh thủng cổng cung!
+36|B|Đen đáp Mã 6 tiến 5, con Mã nhảy vào giữa ăn một khẩu Pháo đỏ, đúng nước máy chọn.
+36|A|Đỏ còn 1 pháo, nhưng máy vẫn thấy chiếu bí, có lợi cho Đỏ.
+36|C|Mất một Pháo, nhưng đòn kết liễu vẫn đang chờ sẵn!
+37|C|Mã 4 tiến 5, Mã đỏ tung khinh công vào giữa, ăn ngay con Mã đen!
+37|A|Kênh gọi thế này là Truy Phong Đổi Kỵ: Mã nhảy vào giữa, bắt lại mã, đúng nước máy chọn.
+37|A|Đen còn 1 mã, và máy vẫn thấy chiếu bí, có lợi cho Đỏ.
+38|A|Đen đáp Tượng 3 tiến 5, Tượng từ hàng đáy lên giữa ăn lại Mã đỏ, kênh gọi đó là Lưỡng Giác Cản Kỵ.
+38|A|Máy thích Xe 2 bình 6 hơn, nhưng dù vậy máy vẫn thấy chiếu bí; Đỏ còn 2 xe và 1 pháo.
+38|B|Đến đây, quý vị có tìm ra nước kết thúc ván cờ cho Đỏ không?
+39|C|Xe trước tiến 7, thanh kiếm phóng thẳng xuống đáy cung Đen, chiếu tướng!
+39|A|Kênh gọi thế này là Trường Xa Gõ Cổng: Xe đi một mạch xuống đáy địch, tạo chiếu mà không ăn quân.
+39|A|Sau nước này bên Đen không còn nước đáp nào, đúng nước máy chọn, và máy thấy chiếu bí.
+39|B|Cặp Xe chồng trên một lộ phát huy tác dụng: Xe sau làm hậu thuẫn, Xe trước gõ thẳng cổng cung.
+39|A|Kỳ phổ dừng ở hiệp 20, sau 39 lượt, khi bên phải đi không còn nước hợp lệ.
+39|A|Kết quả ghi nhận theo kỳ phổ, đối chiếu 2 nguồn độc lập, là Đỏ thắng.
+39|A|Nhìn lại cả ván, Pháo đầu dựng từ nước đầu tiên chính là trục xương sống của thế công Đỏ.
+39|A|Mã bàn đầu giữ trung lộ, tốt giữa vượt sông, rồi cặp Pháo chồng và cặp Xe ngang lần lượt dồn vào cùng một mục tiêu.
+39|B|Bài học rõ nhất là sức ép trung lộ: khi trục giữa bị chiếm, mỗi nước lùi hay chậm của bên phòng thủ đều phải trả giá.
+39|A|Xin nhắc lại, các nhãn sai lầm hay nước hay đều là cái nhìn của máy tính ngày nay, chấm sau ván.
+39|B|Còn quý vị, nước nào trong ván này đáng nhớ nhất: Mã bắt Pháo, Xe ngang nhập trận, hay Xe gõ cổng cung?
+39|A|Hãy để lại bình luận để chúng ta cùng bàn thêm.
+39|A|Cảm ơn quý vị đã theo dõi loạt Lâm Dịch Tiên – Vô Địch Trung Pháo trên kênh Kỳ Đài Phong Vân.
+39|A|Hẹn gặp lại quý vị ở tập sau, với một ván cờ có thật khác.
+```
