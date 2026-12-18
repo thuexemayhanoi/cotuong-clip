@@ -189,3 +189,7 @@ Nhánh codex/performance-v6-resume từ 8511c8c. Đã khảo sát hai trình d�
 ## PERF-P04 • Cân bằng tải và giảm kiểm lặp
 
 Đã kiểm sáu bản thử sau hai vòng tối ưu. Mẫu 15 giây đạt 2,38×, Short đạt 2,11×. Mẫu 75 giây 1,77× còn dưới mục tiêu. Kiểm đủ các mốc watermark và dHash, ngưỡng tên MC, bộ đếm trong FEN và chia nhóm không rơi cảnh. 20 kiểm thử tập trung qua. [Báo cáo](PERFORMANCE_REPORT.md) · [Đo P04](v6/evidence/performance/P04.json).
+
+## PERF-P05 • Đối chứng 3D và ghép V6
+
+17/17 mốc đúng khung, giải mã đủ 2.250 khung, lệch hình tiếng 8 ms. Cả hai bản thử qua XQW1, SHA, cổng MC và kiểm bàn. Lớp 3D 75 giây đạt 4,25× với CPU llvmpipe, tổng thời gian 3D và ghép đạt 3,82×. Đã sửa lỗi tải biểu tượng và chạy lại probe. Bổ sung kiểm media vào quy trình V6. [Phạm vi](PERFORMANCE_REPORT.md) · [Bằng chứng](v6/evidence/performance/P05.json). Đang đo lại bản V5 sau thay đổi xử lý vùng ảnh tĩnh.

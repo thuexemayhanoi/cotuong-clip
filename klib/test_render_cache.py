@@ -172,3 +172,38 @@ def test_transition_cache_separates_side_and_counters():
         assert step(fen, move) == ff.get_fen(V, fen, [up(move)])
     with pytest.raises(ValueError):
         step(START.replace(" w ", " b "), move)
+
+
+@pytest.mark.parametrize("size,bounds,xs,y", [
+    ((1920, 1080), (510, 565), (13, 1397), 98),
+    ((1080, 1920), (256, 204), (42, 782), 79),
+])
+def test_watermark_static_board_matches_reference(size, bounds, xs, y):
+    import numpy as np
+    from .copyright_guard import Watermark, packet
+    from .studio import marked_actors
+
+    rng = np.random.default_rng(76)
+    mark = Watermark(packet("QA", "0"*10, 42), *size)
+
+    def random_image(w, h):
+        return Image.fromarray(rng.integers(0, 256, (h, w, 3), dtype=np.uint8))
+
+    image = random_image(*size)
+    base = mark.apply(image)
+    for _ in range(3):
+        for x in xs:
+            image.paste(random_image(*bounds), (x, y))
+        assert np.array_equal(marked_actors(mark, image, base), mark.apply(image))
+
+
+@pytest.mark.parametrize("frames", [1, 6, 59, 60, 215, 240, 450, 2250, 33054])
+def test_balanced_3d_chunks(frames):
+    from v6.render.render import segments, segment_size
+
+    size = segment_size(frames, 4)
+    parts = segments(frames, size)
+    assert 1 <= size <= 240
+    assert [f for a, b in parts for f in range(a, b + 1)] == list(range(frames))
+    if frames >= 240:
+        assert len(parts) % 4 == 0

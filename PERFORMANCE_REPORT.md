@@ -69,3 +69,38 @@ Mặc định dùng SwiftShader. Có thể đặt `CHROMIUM=/usr/bin/chromium`. 
 Đơn vị giây, từ kiểm đầu vào đến niêm phong thử nghiệm. Các phép đo xuất phát từ cache hình trống. Với 75 giây, bốn nhóm hết 27,69–28,70 giây mỗi nhóm trước bước ghép. Thời gian hình tăng lên 32,181 giây so với 30,045 ở P03, kiểm dấu cũng mất 5,893 giây. Chưa đạt 2× cho mẫu này. Chạy tổng hợp bằng `python -m v6.perf_report P04` với các thư mục fast và next. 20 ca kiểm thử tập trung đã đạt.
 
 Sáu bản ngắn của hai vòng đều qua hậu kiểm MC, XQW1 thử nghiệm, mốc thời gian và đối chiếu bàn. AAC từng cặp trùng SHA. SSIM lượt cuối theo thứ tự trong bảng là 0,996513, 0,997983 và 0,997411. Thay đổi ở lần này chưa đo lại trên bản dài.
+
+## P05 · Chiến trường 3D, ghép và kiểm lại V6
+
+[Đo P05](v6/evidence/performance/P05.json). Chromium 156 trên CPU, SwiftShader của CP13 đối chiếu Mesa llvmpipe LLVM 19 trong Xvfb. Mỗi cặp dùng đúng một episode với cùng SHA-256. Cùng chất lượng JPEG 0,94 và H.264 CRF 14 của lớp trung gian, không đổi mức chi tiết, bóng, hình học, kịch bản, thời điểm hoặc tốc độ khung. Mesa có MSAA 4 mẫu. Số đo lớp 3D CP13 dừng trước lệnh nối stream, bản mới gồm nối, kiểm SHA và giải mã. Chỉ dùng số P05 cho hai đoạn đã thử.
+
+| Đoạn 3D | Khung | Trước (s) | Sau (s) | Dùng lại (s) | SSIM toàn đoạn |
+|---|---:|---:|---:|---:|---:|
+| PV02 giữa ván, 576×928 | 450 | 774,2 | 175,279 | 2,120 | 0,979405 |
+| PV01 cuối ván, 560×912 | 2.250 | 2.583,6 | 607,796 | 2,187 | 0,983923 |
+
+- Mẫu 75 giây cho thấy mức tăng 4,25× ở bước dựng 3D với bốn CPU. Bản nền 15 giây có tải khảo sát khác nên chỉ ghi thời gian. Bản mới chia 4 và 12 đoạn, tùy hạn mức máy, ưu tiên cân bằng đợt cuối và giữ mức tối đa 240 khung. Khi chỉ đổi --jobs, biên đoạn mặc định không đổi trên cùng máy. Mỗi trình duyệt giữ scene qua ba đoạn trong mẫu 75 giây. Kiểm lại 12/12 đoạn từ cache không phải mở lại cảnh. Băm thêm thư viện Mesa và LLVM nhận diện được trên Linux.
+- Lấy mẫu /proc và cgroup v2 mỗi 4 giây trong lượt 75 giây. CPU trung bình 3,995 → 3,652 lõi, đỉnh bộ nhớ ẩn danh 2.796,1 → 2.681,7 MiB. CPU ước lượng theo tiến trình Chromium 10.094,3 → 2.055,1 giây, FFmpeg 87,4 → 72,9 giây. Các tiến trình ngắn hơn khoảng lấy mẫu có thể bị bỏ sót. Đọc khối 6,6 → 3,7 MiB, ghi 111,2 → 115,1 MiB. Cgroup gồm cả hoạt động khác của máy. Một nhóm kiểm thử chạy ưu tiên thấp trong phần đầu bản nền 75 giây. Cả hai lượt không chạy đồng thời với phép đo dựng khác.
+- Mỗi khung trong 2.700 cặp khớp thời gian, góc máy, cảnh, số quân bị ẩn, số tam giác và số lệnh vẽ. Đỉnh 807.374 và 492.218 tam giác. Ảnh nén giữa hai backend có sai khác. Đã xem cặp khung 8,7 giây trong mẫu đầu, còn cần người duyệt thẩm mỹ. Điều tra HTTP 404 khi thử Mesa xác định chỉ thiếu /favicon.ico. Khai báo biểu tượng trống trong HTML, thử lại hết lỗi và tệp probe không đổi. Thay HTML làm khóa cache đổi cho lần dựng tiếp theo.
+- Bản ghép 75 giây dùng PV01 khung 30.804 đến trước 33.054, AI đấu AI. Bản CP13 chỉ có bảng danh trận nên cả hai dùng cùng bộ cung cấp dữ liệu bảng AI đã đối chiếu log máy. So sánh bộ ghép trên hai lớp 3D tương ứng. Không tách riêng ảnh hưởng của khác biệt điểm ảnh đầu vào. Có một lần kiểm biểu tượng và kiểm thử ưu tiên thấp trong thời gian ghép nền. Dùng watermark thử nghiệm, tắt xuất thêm bản xem trước 720p trong cả hai lượt đo.
+- Mở rộng cổng V6 để so đúng SRT, kiểm khung va chạm và mẫu bàn theo 90 ô, giải mã toàn bộ hình và tiếng, đối chiếu SHA media với XQW1 trước khi cho phép giao. Chuẩn hóa mốc ở cảnh cắt dở. Khi bàn V5 đã đứng, chỉ tính lại XQW1 ở hai vùng nhân vật có chừa biên nội suy. Trường hợp có hiệu ứng phong cách toàn khung vẫn tính toàn ảnh. PNG cho OCR giữ đủ điểm ảnh, giảm công nén. Nhận dạng toàn bộ tiếng có một lõi riêng khi chạy cùng OCR. Không bỏ lớp kiểm tra nào. 34 ca tập trung qua sau khi thêm kiểm SHA và trường hợp lỗi ASR.
+
+### Tái lập phần 3D
+
+Đặt `NODE`, `CHROMIUM`, Playwright và model hậu kiểm như P02. Để đo nền, mã capture.mjs của CP13 chỉ thêm tùy chọn đường dẫn Chromium cài sẵn. Đặt episode tạo bằng `v6.episode.build` vào hai thư mục cache/perf/base và cache/perf/accel, giữ nguyên từng byte. PV02 lấy khung 6000–6449, PV01 lấy 30804–33053. Ví dụ cho bản mới sau khi chuẩn bị episode và chọn Xvfb cục bộ riêng.
+
+```bash
+export LP_NUM_THREADS=1 XQ_CPU_RENDERER=llvmpipe
+xvfb-run -a python -m v6.render.render cache/perf/accel/75.ep.json --jobs 4
+cp cache/perf/accel/75.battle.bench.json cache/perf/accel/75.cold.json
+xvfb-run -a python -m v6.render.render cache/perf/accel/75.ep.json --jobs 4
+xvfb-run -a node v6/render/capture.mjs probe --episode cache/perf/accel/75.ep.json --out cache/perf/probe75.json
+PYTHONPATH=cache/perf/reference python v6/benchmark_composite.py before
+PYTHONPATH=. python v6/benchmark_composite.py after
+```
+
+Thu tài nguyên ngoài tiến trình bằng `python -m v6.profile_cpu PID --interval 4 >cache/perf/cgroup3d.jsonl`. Ghi clip timeline, SRT và chạy các cổng cho cả hai MP4 thử. Sau kiểm, `python -m v6.perf_3d_report` đối chiếu các lượt đo với mọi tệp liên quan. Mã 3D mặc định vẫn dùng SwiftShader cho môi trường thiếu X11. Để dùng cấu hình nhanh đã đo, áp dụng hai biến trên và `xvfb-run -a python -m v6.make` với tập có hồ sơ hợp lệ. Trình dựng kiểm renderer CPU và MSAA khi khởi tạo.
+
+### Kết quả bản ghép có tiếng
+
+Ghép V6 và niêm phong 277,841 → 140,905 giây (1,97×), trong đó phần hình 248,4 → 109,3 giây (2,27×). Tổng hai thời gian đo 3D và ghép 2.861,441 → 748,701 giây (3,82×) trước hậu kiểm. Cả hai MP4 đạt H.264 BT.709 1920×1080 30 fps và AAC 48 kHz. Mức âm −14,4 LUFS, đỉnh thực −1,6 dBFS, độ lệch 8 ms, SHA luồng AAC trùng, SSIM 0,993753. Cả hai giải mã đủ 2.250 khung, kiểm 53 mẫu bàn, khớp 17/17 mốc của episode kể cả trạng thái đầu đoạn, lệch tối đa 0 khung. Cổng MC đạt với 16 dòng SRT, 57 mốc OCR và 12 đoạn ASR mỗi bản. Đây là thử nghiệm V6 75 giây. Tập dài và Short của bộ đo dùng V5.

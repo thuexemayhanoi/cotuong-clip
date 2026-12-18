@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import os
 import shutil
 import subprocess
@@ -28,6 +29,13 @@ def segments(n, size):
     return [(a, min(n, a + size) - 1) for a in range(0, n, size)]
 
 
+def segment_size(n, capacity):
+    """Cân bằng đợt cuối, lấy hạn mức máy để đổi --jobs vẫn dùng lại được đoạn."""
+    slots = min(capacity, max(1, n // 60))
+    waves = max(1, math.ceil(n / (240 * slots)))
+    return math.ceil(n / (slots * waves))
+
+
 def signature(ep, crf):
     web = V6 / "web"
     paths = [CAPTURE, web / "package-lock.json", *sorted((web / "battle").rglob("*.js")),
@@ -36,7 +44,15 @@ def signature(ep, crf):
     if backend not in ("swiftshader", "llvmpipe"):
         raise ValueError("Chỉ dùng trình dựng CPU")
     tools = subprocess.check_output([NODE, str(CAPTURE), "versions"], text=True)
-    return key(ep, crf, backend, tools, {str(p.relative_to(V6)): digest(p) for p in paths},
+    drivers = {}
+    if backend == "llvmpipe":
+        for glob in ("libgallium*.so*", "dri/swrast_dri.so", "libLLVM*.so*"):
+            for path in Path("/usr/lib").glob("*/" + glob):
+                if path.is_file():
+                    resolved = str(path.resolve())
+                    if resolved not in drivers:
+                        drivers[resolved] = digest(path)
+    return key(ep, crf, backend, tools, drivers, {str(p.relative_to(V6)): digest(p) for p in paths},
                subprocess.check_output(["ffmpeg", "-version"], text=True))
 
 
@@ -74,7 +90,7 @@ def capture(ep_path, batch, crf, size, fps):
                 raise
 
 
-def render(ep_path, jobs=None, seg=240, crf="14"):
+def render(ep_path, jobs=None, seg=None, crf="14"):
     start = time.monotonic()
     ep_path = Path(ep_path).resolve()
     ep = json.loads(ep_path.read_text())
@@ -84,6 +100,8 @@ def render(ep_path, jobs=None, seg=240, crf="14"):
     stem = ep_path.with_suffix("")
     work = stem.with_suffix(".segs")
     battle = stem.with_suffix(".battle.mp4")
+    if seg is None:
+        seg = segment_size(n, workers())
     version = signature(ep, str(crf))
     plan = [(a, b, work / f"{a:06d}.mp4", key(version, a, b)) for a, b in segments(n, seg)]
     with locked(work):
@@ -104,7 +122,7 @@ def render(ep_path, jobs=None, seg=240, crf="14"):
             join([(p, b - a + 1) for a, b, p, _ in plan], battle, fps)
             commit_part(battle, joined, n, size, fps, battle=True)
         wall = time.monotonic() - start
-        bench = dict(frames=n, segments=len(plan), jobs=count, wall_s=round(wall, 3),
+        bench = dict(frames=n, segments=len(plan), segment_size=seg, jobs=count, wall_s=round(wall, 3),
                      join_s=round(time.monotonic()-t_join, 3), rendered=len(missing),
                      reused=len(plan)-len(missing), fps_wall=round(n / wall, 2) if missing else None,
                      s_per_frame_process=round(sum(i["render_s"] for i in infos) / n, 4),
@@ -119,7 +137,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("episode")
     ap.add_argument("--jobs", type=int)
-    ap.add_argument("--seg", type=int, default=240)
+    ap.add_argument("--seg", type=int, help="Ép số khung mỗi đoạn, mặc định tự chia tối đa 240")
     ap.add_argument("--crf", default="14")
     a = ap.parse_args()
     print(render(a.episode, a.jobs, a.seg, a.crf))

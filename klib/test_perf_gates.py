@@ -75,3 +75,52 @@ def test_single_edit_matches_full_levenshtein():
     for a in words:
         for b in words:
             assert namegate.within_one(a, b) == (namegate.distance(a, b) <= 1)
+
+
+def test_parallel_gate_joins_asr_failure(tmp_path):
+    video = tmp_path / "X.mp4"
+    video.write_bytes(b"x")
+    with patch("klib.render_cache.workers", return_value=3), \
+         patch.object(namegate, "ocr_video", return_value=([], 12)) as ocr, \
+         patch.object(namegate, "asr_video", side_effect=ValueError("ASR")) as asr, \
+         pytest.raises(ValueError, match="ASR"):
+        namegate.post(video)
+    assert ocr.call_args.args[2] == 2 and asr.call_args.args[1] == 1
+    assert not namegate.passed(video)
+
+
+def test_report_cannot_lose_ocr_layer(tmp_path):
+    video = tmp_path / "X.mp4"
+    video.write_bytes(b"x")
+    with patch.object(namegate, "ocr_video", return_value=([], 3)), \
+         patch.object(namegate, "asr_video", return_value=([], [(0, 1, "Nước cờ")])):
+        gate = namegate.post(video, threads=1)
+    assert namegate.passed(video)
+    del gate["layers"]["ocr_frames"]
+    video.with_suffix(".namegate.json").write_text(json.dumps(gate))
+    assert not namegate.passed(video)
+
+
+def test_v6_requires_same_sha_for_media_and_watermark(tmp_path):
+    from v6 import make
+
+    ep = dict(f0=0, f1=10)
+    clip = dict(frames=10, scenes=[dict(kind="main", text="Đổi quân", ply=1, from_frame=0, to_frame=10)])
+    (tmp_path / "clip.ep.json").write_text(json.dumps(ep))
+    (tmp_path / "clip.mp4").write_bytes(b"v6")
+    sha = namegate.digest(tmp_path / "clip.mp4")
+    seal = tmp_path / "clip.copyright.json"
+    proof = dict(sha256=sha, watermark="XQW1", frame_dhash=["0"] * 12)
+    qa = dict(sha256=sha, sync={"pass": True})
+    with patch.object(make, "OUT", tmp_path), patch.object(make.subprocess, "run"), \
+         patch.object(namegate, "post", return_value={"status": "PASS"}), \
+         patch.object(namegate, "passed", return_value=True), \
+         patch("v6.verify_composite.verify", return_value=qa):
+        assert not make.gates("clip", ep, clip)["deliverable"]
+        seal.write_text(json.dumps(proof))
+        assert make.gates("clip", ep, clip)["deliverable"]
+        qa["sha256"] = "changed"
+        assert not make.gates("clip", ep, clip)["deliverable"]
+        qa["sha256"] = sha
+        seal.write_text(json.dumps(dict(proof, frame_dhash=[])))
+        assert not make.gates("clip", ep, clip)["deliverable"]

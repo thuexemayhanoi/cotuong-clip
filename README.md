@@ -132,3 +132,11 @@ Bản làm việc là out/v5/MASTER_MATRIX.xlsx. Bốn sheet gốc được gi�
 Chạy `python -m klib.story` để khôi phục các kịch bản. PV01 và S02–S04 gắn với biên bản gốc. S01 chỉ thử kỹ thuật, chặn trong Autopilot. Phát lại bằng các lệnh TTS, dựng và QA ở trên, sau đó `python -m klib.delivery out/v5/PV01.mp4`. Khi có đủ bốn phim, dùng `python -m klib.editorial` để so toàn bộ kịch bản dựng với mốc và các chứng cứ chiến thuật. Gói QA không kèm giọng hoặc trọng số. Muốn kiểm tương quan tiếng trên bản dựng mới, chạy videoqa ở cùng máy với WAV vừa tổng hợp. Chứng cứ dựng gốc ở klib/evidence. Giữ tệp ban đầu riêng nếu muốn so SHA. Tìm đa luồng và tổng hợp lại có thể tạo đầu ra khác.
 
 Bản bàn giao có thể kiểm bằng `sha256sum -c SHA256SUMS` từ thư mục vừa giải nén. Tải các video riêng vào out/v5 của bản giải nén rồi kiểm `sha256sum -c video.sha256` trong thư mục đó. Lệnh nội bộ `python -m klib.bundle` đóng gói lại khi đã có toàn bộ kết quả, báo cáo và bằng chứng trên máy sản xuất. Gói không chứa MP4.
+
+## Dựng theo đoạn trên CPU
+
+Xem [báo cáo hiệu năng](PERFORMANCE_REPORT.md), [số đo từng checkpoint](v6/evidence/performance/) và sheet **Hiệu năng CPU** trong V6_MASTER_MATRIX.xlsx. Vẫn cần cấu hình chủ sở hữu riêng và hồ sơ nguồn hợp lệ theo [hướng dẫn bản quyền](COPYRIGHT-GUARD.md). Các phép đo dùng sổ thử nghiệm riêng.
+
+- V5 dùng `python -m klib.studio out/v5/PV01.json` khi có plan, giọng và hồ sơ ván. V6 dùng `python -m v6.make PV01 --from 30804 --to 33054 --tag PV01_end` sau khi có timeline và WAV. Chỉ dùng tên đầu ra mới.
+- Với Linux, Mesa, Xvfb và Chromium, dùng `LP_NUM_THREADS=1 XQ_CPU_RENDERER=llvmpipe xvfb-run -a python -m v6.make PV01 --from 30804 --to 33054 --tag PV01_mesa`. Có thể chỉ định `CHROMIUM=/usr/bin/chromium`. Mặc định là SwiftShader. Chỉ tăng số thợ trong giới hạn CPU và RAM.
+- Khi tiến trình bị gián đoạn trước niêm phong, chạy lại cùng lệnh và giữ cache. Mỗi đoạn được kiểm SHA và số khung. Đoạn thiếu hoặc sai sẽ được dựng lại. Khi đã có bản niêm phong, bảo toàn bản đó. Giao hàng vẫn cần hậu kiểm tên MC, logic cờ, bản quyền và duyệt hình tiếng.

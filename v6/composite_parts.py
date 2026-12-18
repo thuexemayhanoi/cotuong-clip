@@ -81,7 +81,7 @@ def encode_range(args):
                     fr = marked_panel(wm, base, im) if wm else im
                     if base is None and wm:
                         base = fr
-                    v = av.VideoFrame.from_ndarray(np.asarray(fr), format="rgb24").reformat(
+                    v = av.VideoFrame.from_numpy_buffer(np.asarray(fr), format="rgb24").reformat(
                         format="yuv420p", dst_colorspace="ITU709")
                     v.pts = count - start
                     count += 1

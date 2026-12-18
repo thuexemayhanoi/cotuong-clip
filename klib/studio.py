@@ -545,6 +545,27 @@ def frames(plan, c):
         h += n
 
 
+def marked_actors(mark, image, base):
+    """Chỉ nhân vật đổi khi bàn đã dừng. Đọc thêm hai ô cho bộ lọc XQW1."""
+    if image.size == (1920, 1080):
+        # Nhân vật 510×565 ở (13,98) và (1397,98).
+        patches = ((0, 16, 0, 19, 0, 570, 70, 690),
+                   (32, 48, 0, 19, 1350, 1920, 70, 690))
+    elif image.size == (1080, 1920):
+        # Nhân vật 256×204 ở (42,79) và (782,79).
+        patches = ((0, 10, 0, 10, 0, 330, 0, 330),
+                   (17, 27, 0, 10, 750, 1080, 0, 330))
+    else:
+        return mark.apply(image)
+    current = base.copy()
+    for i, j, top, bottom, x0, x1, y0, y1 in patches:
+        x, y = i * 40, top * 40
+        rect = image.crop((x, y, j * 40, bottom * 40))
+        tile = mark._apply(rect, mark.target[top:bottom, i:j])
+        current.paste(tile.crop((x0 - x, y0 - y, x1 - x, y1 - y)), (x0, y0))
+    return current
+
+
 def encode(plan, tmp, watermark=None):
     with av.open(str(tmp), "w") as out:
         st = out.add_stream("libx264", rate=FPS)
@@ -559,9 +580,16 @@ def encode(plan, tmp, watermark=None):
         }
         count = 0
         for i, c in enumerate(plan["scenes"]):
+            start = count
+            base = None
             for im, n in frames(plan, c):
                 if watermark is not None:
-                    im = watermark.apply(im)
+                    if base is None:
+                        im = watermark.apply(im)
+                        if not plan.get("style") and (not c.get("move") or count - start >= 28):
+                            base = im
+                    else:
+                        im = marked_actors(watermark, im, base)
                 v = av.VideoFrame.from_numpy_buffer(np.asarray(im), format="rgb24").reformat(
                     format="yuv420p", dst_colorspace="ITU709"
                 )

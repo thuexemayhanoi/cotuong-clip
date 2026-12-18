@@ -104,12 +104,18 @@ def gates(name, ep, tl):
     probe = OUT / f"{name}.probe.json"
     subprocess.run([NODE, str(ROOT / "v6/render/capture.mjs"), "probe", "--episode",
                     str(OUT / f"{name}.ep.json"), "--out", str(probe)], check=True, cwd=ROOT)
-    sync = check_sync(ep, json.loads(probe.read_text()))
+    from .verify_composite import verify
+
+    if ep != json.loads(video.with_suffix(".ep.json").read_text()):
+        raise ValueError("Tập thay đổi trong lúc kiểm")
+    qa = verify(video, probe)
     report = namegate.post(video)
     proof = video.with_suffix(".copyright.json")
-    sealed = proof.is_file() and json.loads(proof.read_text()).get("sha256") == digest(video)
-    return {"sync": sync, "namegate": report["status"],
-            "deliverable": bool(sync["pass"] and sealed and namegate.passed(video))}
+    seal = json.loads(proof.read_text()) if proof.is_file() else {}
+    sealed = (seal.get("sha256") == qa["sha256"] == digest(video)
+              and seal.get("watermark") == "XQW1" and len(seal.get("frame_dhash", [])) == 12)
+    return {"sync": qa["sync"], "media": qa, "namegate": report["status"],
+            "deliverable": bool(qa["sync"]["pass"] and sealed and namegate.passed(video))}
 
 
 if __name__ == "__main__":

@@ -200,8 +200,8 @@ def ocr_video(video, timeline, threads, work):
     )
     subprocess.run(["ffmpeg", "-v", "error", "-xerror", "-y", "-i", str(video),
                     "-filter_complex_script", str(graph),
-                    "-map", "[full]", "-vsync", "0", str(out / "%05d.png"),
-                    "-map", "[band]", "-vsync", "0", str(out / "%05d_top.png")], check=True)
+                    "-map", "[full]", "-vsync", "0", "-compression_level", "1", str(out / "%05d.png"),
+                    "-map", "[band]", "-vsync", "0", "-compression_level", "1", str(out / "%05d_top.png")], check=True)
     files = sorted(out.glob("*[0-9].png"))
     bands = sorted(out.glob("*_top.png"))
     if not frames or len(files) != len(frames) or len(bands) != len(frames):
@@ -289,18 +289,25 @@ def post(video, threads=4, skip_asr=False, skip_ocr=False):
     lines = srt_lines(base.with_suffix(".srt"))
     report["hits"] += scan(lines, "srt")
     report["layers"]["srt_lines"] = len(lines)
-    with tempfile.TemporaryDirectory() as work:
+    from .render_cache import workers
+
+    threads = workers(threads, memory_mb=640)
+    dual = not (skip_ocr or skip_asr) and threads > 1
+    with tempfile.TemporaryDirectory() as work, ThreadPoolExecutor(1) as parallel:
+        # Dành riêng một lõi cho Whisper trong lúc FFmpeg và OCR đọc ảnh.
+        # Vẫn nhận dạng toàn bộ tiếng của chính MP4 này và kiểm lại bằng model lớn.
+        speech = parallel.submit(asr_video, video, 1) if dual else None
         thumb = base.with_suffix(".jpg")
         if thumb.is_file():
             report["hits"] += [dict(layer="thumbnail", text=l.strip(), match=hits(l))
                                for l in ocr(thumb).splitlines() if hits(l)]
             report["layers"]["thumbnail"] = 1
         if not skip_ocr:
-            found, n = ocr_video(video, timeline, threads, work)
+            found, n = ocr_video(video, timeline, threads - int(dual), work)
             report["hits"] += found
             report["layers"]["ocr_frames"] = n
     if not skip_asr:
-        found, segs = asr_video(video, threads)
+        found, segs = speech.result() if speech else asr_video(video, threads)
         report["hits"] += found
         report["layers"]["asr_segments"] = len(segs)
         report["layers"]["asr_seconds"] = round(segs[-1][1], 1) if segs else 0
@@ -334,8 +341,12 @@ def passed(video):
     if not p.is_file():
         return False
     r = json.loads(p.read_text())
-    if "companions" in r and r["companions"] != companions(stem(video)):
-        return False
+    if "companions" in r:
+        layers = r.get("layers", {})
+        if (r["companions"] != companions(stem(video)) or r.get("hits") != []
+                or not layers.get("ocr_frames") or not layers.get("asr_segments")
+                or r.get("names") != len(NAMES) or not r.get("asr_text_sha256")):
+            return False
     return r.get("status") == "PASS" and r.get("complete") and r.get("sha256") == digest(video)
 
 
