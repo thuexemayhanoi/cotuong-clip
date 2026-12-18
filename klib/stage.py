@@ -19,7 +19,7 @@ def header(plan, draw, c=None):
     label(draw, 307, 45, title, 32, cream, 1)
     h = plan.get("history")
     label(draw, 1652, 28, plan["brand"].upper() if h else "KỲ ĐÀI PHONG VÂN", 30, gold, 1)
-    kind = f"KỲ PHỔ THẬT {h['year']}" if h else "AI  ĐẤU  AI"
+    kind = f"KỲ PHỔ THẬT {h.get('year') or h.get('era', '')}".strip() if h else "AI  ĐẤU  AI"
     label(draw, 1652, 68, kind, 23, light)  # không in tên MC lên hình
 
 
@@ -49,6 +49,15 @@ def flourish(im, plan, c, h):
             size = min(40, int(420 * 40 / font(40, 1).getlength(title)))
             label(d, x, 555, "T U Y Ệ T    K Ỹ", 21, gold)
             label(d, x, 600, title, size, cream, 1)
+    if c["kind"] == "pause":
+        # Đếm ngược cho khán giả tự tìm nước, đặt dưới chân dung bên sắp đi.
+        left = max(1, math.ceil((c["to_frame"] - c["from_frame"] - h) / 30))
+        d.rounded_rectangle((x - 236, 520, x + 236, 650), 14, fill=dark, outline=gold, width=3)
+        label(d, x, 545, "DỪNG LẠI SUY NGHĨ", 24, gold, 1)
+        label(d, x - 150, 600, str(left), 58, cream, 1)
+        label(d, x + 60, 590, "Quý vị sẽ đi", 26, cream)
+        label(d, x + 60, 622, f"nước nào cho {'Đỏ' if side == 0 else 'Đen'}?", 26, cream)
+        return
     if not c["move"] or c["kind"] != "main" or not (c["check"] or c["capture"]):
         return
     if 11 <= h <= 32:

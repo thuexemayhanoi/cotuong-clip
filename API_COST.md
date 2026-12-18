@@ -1,6 +1,6 @@
 # V6 · Chi phí Claude API
 
-Trần V6 được duyệt: **30 USD** (ngoài 39,03 USD đã dùng trước V6, ghi ở `v6/evidence/api_baseline.json`).
+Trần được duyệt: **40 USD** cho V6 và series Lâm Dịch Tiên (30 USD ngày 17/12 + 10 USD chủ dự án duyệt ngày 18/12/2026), ngoài 39,03 USD đã dùng trước V6, ghi ở `v6/evidence/api_baseline.json`.
 Mọi lệnh đi qua `v6/claude_api.py`. Trước khi gọi, module ước tính chi phí tối đa và giữ chỗ dưới khóa file; sau khi gọi, ghi sổ `v6/evidence/api_cost_ledger.jsonl`.
 Khóa đọc từ biến môi trường, không in, không ghi sổ, không commit.
 Giá tính (USD / 1 triệu token, vào/ra): Opus 5.5 4/20, Sonnet 5.5 2/10, Haiku 5.5 0,1/0,5.
@@ -19,7 +19,7 @@ Giá tính (USD / 1 triệu token, vào/ra): Opus 5.5 4/20, Sonnet 5.5 2/10, Hai
 | Vision QA vòng 1 (mẫu 70 s) | Opus 5.5 | end_turn | 14.817 | 2.830 | 0,1259 |
 | Vision QA vòng 2 (mẫu 75 s) | Opus 5.5 | end_turn | 16.749 | 3.051 | 0,1380 |
 | Vision QA vòng 3 (mẫu 75 s, giao) | Opus 5.5 | end_turn | — | — | 0,1453 |
-| **Tổng V6** | | | | | **10,9759 / 30** (còn 19,02) |
+| **Tổng V6** | | | | | **10,9759 / 40** (còn 29,02) |
 
 Tổng hiện tại và số dư: xem trang `Chi_phi_API` trong `V6_MASTER_MATRIX.xlsx` (tính thẳng từ sổ).
 

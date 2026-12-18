@@ -11,7 +11,7 @@ from engine import board, ff, V, up, legal
 from film import font, label, gold, cream, pos
 from jade import jade, drop
 from .speech import voice_file
-from . import CACHE, save
+from . import CACHE, OUT, save
 from .audit import require
 from .copyright_guard import Watermark, load_owner, register, seal, write_evidence
 
@@ -399,7 +399,7 @@ def upright(plan, c):
     im = Image.new("RGB", (1080, 1920), DARK)
     d = ImageDraw.Draw(im)
     h = plan.get("history")
-    label(d, 540, 55, f"{plan['brand'].upper()}    /    KỲ PHỔ THẬT {h['year']}" if h else "KỲ ĐÀI PHONG VÂN    /    AI ĐẤU AI", 37, gold)
+    label(d, 540, 55, f"{plan['brand'].upper()}    /    KỲ PHỔ THẬT {h.get('year') or h.get('era', '')}" if h else "KỲ ĐÀI PHONG VÂN    /    AI ĐẤU AI", 37, gold)
     label(
         d,
         540,
@@ -485,7 +485,49 @@ def canvas(plan, base, p):
         base.paste(p, (540, 2))
 
 
-def frames(plan, c):
+class Pip:
+    """Khung hoạt cảnh 3D (V6) chèn vào khung chân dung bên phải, đúng từng khung hình của timeline.
+
+    out/v5/<mã>.pip.json: [{"file": "out/v6/X.battle.mp4", "from": f0, "to": f1}] — file dựng bởi
+    python -m v6.make <mã> --from f0 --to f1 từ chính timeline này, nên khung i của file là khung f0 + i.
+    """
+
+    BOX = (1410, 100, 1895, 652)
+
+    def __init__(self, plan):
+        self.clips = []
+        path = OUT / f"{plan.get('episode', '')}.pip.json"
+        if plan.get("episode") and path.exists():
+            for x in json.loads(path.read_text()):
+                self.clips.append(dict(x, reader=None, index=-1, image=None))
+
+    def covers(self, f, n):
+        return next((x for x in self.clips if x["from"] < f + n and f < x["to"]), None)
+
+    def frame(self, x, f):
+        if x["reader"] is None:
+            x["container"] = av.open(str(x["file"]))
+            x["reader"] = x["container"].decode(video=0)
+        while x["index"] < f - x["from"]:
+            x["image"] = next(x["reader"]).to_image()
+            x["index"] += 1
+        return x["image"]
+
+    def paste(self, base, f):
+        x = self.covers(f, 1)
+        if x is None:
+            return
+        l, t, r, b = self.BOX
+        im = self.frame(x, f)
+        h = b - t - 46
+        w = round(im.width * h / im.height)
+        d = ImageDraw.Draw(base)
+        d.rectangle(self.BOX, fill=DARK)
+        base.paste(im.resize((w, h), Image.Resampling.LANCZOS), ((l + r - w) // 2, t))
+        label(d, (l + r) // 2, b - 22, "HOẠT CẢNH 3D · MINH HỌA NƯỚC VỪA ĐI", 22, gold)
+
+
+def frames(plan, c, pip=None):
     vertical = plan.get("format") == "short"
     base = upright(plan, c) if vertical else banner(plan, c)
     at = table(c)
@@ -498,6 +540,8 @@ def frames(plan, c):
         n = 1 if c["move"] and h < 22 else min(5 if vertical else 6, stop - h)
         if c["move"] and h == 22:
             n = min(6, stop - h)
+        if pip is not None and pip.covers(f, n):
+            n = 1
         for j in (0, 1):
             lead = int(c["before"].split()[1] == "b")
             act = (2 if 6 <= h < 23 else 1 if h < 36 else 0) if c["move"] and lead == j else 0
@@ -536,6 +580,8 @@ def frames(plan, c):
                 label(d, 1653, 621, "Fairy NNUE    •    Độ sâu 21", 23, gold)
             comparison = base.crop((1412, 456, 1895, 653))
         canvas(plan, base, at(h) if h < 28 else end)
+        if pip is not None:
+            pip.paste(base, f)
         yield base, n
         h += n
 
@@ -553,8 +599,9 @@ def encode(plan, tmp, watermark=None):
             "x264-params": "colorprim=bt709:transfer=bt709:colormatrix=bt709",
         }
         count = 0
+        pip = Pip(plan)
         for i, c in enumerate(plan["scenes"]):
-            for im, n in frames(plan, c):
+            for im, n in frames(plan, c, pip):
                 if watermark is not None:
                     im = watermark.apply(im)
                 v = av.VideoFrame.from_ndarray(np.asarray(im), format="rgb24").reformat(

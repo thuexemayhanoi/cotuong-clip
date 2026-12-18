@@ -290,6 +290,7 @@ def mix(plan, path):
     rng = np.random.default_rng(118)
     frame = 0
     chunks = []
+    durations = []
     previous = None
     for i, c in enumerate(plan["scenes"]):
         # Tập phối M: giọng theo vai trò câu, nhạc và hiệu ứng theo diễn biến (c["theme"]).
@@ -307,6 +308,12 @@ def mix(plan, path):
                 lead + math.ceil(len(voice) / BLOCK) + tail,
             ),
         )
+        if c.get("pace_min") and "slot" not in c:
+            # Lượt quá ngắn so với nhịp tối thiểu: đệm nhạc cuối lượt, tối đa 2,5 giây (không kéo dài bằng cảnh chờ).
+            spent = sum(durations[c["pace_from"]:i]) + duration
+            if spent < c["pace_min"]:
+                duration += min(c["pace_min"] - spent, 75)
+        durations.append(duration)
         total = duration * BLOCK
         start = lead * BLOCK
         stop = start + len(voice)

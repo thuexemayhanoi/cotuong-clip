@@ -4,7 +4,7 @@ Quy tắc (xem API_COST.md):
 - Khóa đọc từ ANTHROPIC_API_KEY hoặc CLAUDE_API_KEY. Không in, không ghi log, không đưa vào artifact.
 - Mọi lần gọi được định giá và ghi vào v6/evidence/api_cost_ledger.jsonl (không có khóa, không có prompt).
 - Yêu cầu giống hệt lấy từ cache đĩa cache/v6/claude/, không trả tiền hai lần.
-- Trần V6: V6_API_BUDGET_USD (mặc định 30.00) tính riêng trên sổ V6. Trước mỗi lần gọi, ước lượng chi phí
+- Trần V6: V6_API_BUDGET_USD (mặc định đọc v6_extra_budget_usd trong api_baseline.json, hiện 40.00) tính riêng trên sổ V6. Trước mỗi lần gọi, ước lượng chi phí
   xấu nhất được "giữ chỗ" dưới khóa tệp; tổng đã chi + đang giữ chỗ + lần gọi mới không được vượt trần,
   kể cả khi nhiều tiến trình gọi song song hoặc SDK thử lại.
 - LLM không bao giờ chọn nước cờ. Chỉ viết mã, viết chữ, chấm hình.
@@ -68,10 +68,16 @@ class Result:
 
 
 def budget_usd() -> float:
+    """Trần sổ V6 (dùng chung cho series Lâm Dịch Tiên): biến môi trường, nếu không có thì đọc api_baseline.json."""
+    default = 30.00
     try:
-        return float(os.environ.get("V6_API_BUDGET_USD", "30.00"))
+        default = float(json.loads(BASELINE.read_text()).get("v6_extra_budget_usd", default))
+    except (OSError, ValueError):
+        pass
+    try:
+        return float(os.environ.get("V6_API_BUDGET_USD", default))
     except ValueError:
-        return 30.00
+        return default
 
 
 def spent_usd() -> float:

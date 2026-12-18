@@ -1,0 +1,76 @@
+{
+ "code": "LD01",
+ "source": "history/LD01",
+ "history": "LD01",
+ "brand": "Lâm Dịch Tiên – Vô Địch Trung Pháo",
+ "title": "Lâm Dịch Tiên – Vương Hạo Nhiên",
+ "opening": "",
+ "seconds": [
+  900,
+  1500
+ ],
+ "want": 1003,
+ "chapters": {
+  "0": "Ván cờ có thật"
+ },
+ "windows": [],
+ "branches": {},
+ "pauses": {},
+ "pace": {
+  "classes": {
+   "1": "opening",
+   "2": "opening",
+   "3": "opening",
+   "4": "opening",
+   "5": "opening",
+   "6": "opening",
+   "7": "opening",
+   "8": "opening",
+   "9": "opening",
+   "10": "opening",
+   "11": "opening",
+   "12": "opening",
+   "13": "middle",
+   "14": "key",
+   "15": "key",
+   "16": "middle",
+   "17": "middle",
+   "18": "key",
+   "19": "key",
+   "20": "middle",
+   "21": "middle",
+   "22": "key",
+   "23": "key",
+   "24": "key",
+   "25": "key",
+   "26": "key",
+   "27": "key",
+   "28": "key",
+   "29": "middle",
+   "30": "middle",
+   "31": "key",
+   "32": "key",
+   "33": "middle",
+   "34": "key",
+   "35": "key",
+   "36": "middle",
+   "37": "middle",
+   "38": "middle",
+   "39": "key"
+  },
+  "seconds": {
+   "opening": [
+    5,
+    8
+   ],
+   "middle": [
+    10,
+    20
+   ],
+   "key": [
+    20,
+    40
+   ]
+  }
+ }
+}
