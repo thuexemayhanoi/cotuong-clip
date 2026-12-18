@@ -118,3 +118,19 @@ Ghép V6 và niêm phong 277,841 → 140,905 giây (1,97×), trong đó phần h
 
 - Xử lý vùng nhân vật sau lúc bàn đứng cho kết quả trùng SHA cả bốn MP4 với các lượt tính toàn ảnh trước đó. Văn bản nhận dạng trùng SHA và đủ lớp ở mọi cặp. Cổng sau dựng vẫn bắt buộc. P06 giảm chi phí thông qua chạy đồng thời, không dùng báo cáo cũ thay cho phép đo. Các lần ghép lại hình đều trùng SHA. Tập dài tái dùng 78/78 đoạn trong 7,631 giây.
 - Mẫu 75 giây đạt 2,29× riêng phần hình nhưng tổng chỉ đạt 1,96×. Ghép và mã hóa AAC còn mất 3,097 giây trên đoạn này và 34,151 giây trên tập dài. Mốc tiếp theo tách AAC ra đo. Chạy `python -m v6.perf_report P06` với thư mục final để tổng hợp.
+
+## P07 · Kết quả V5 với AAC song song
+
+[Đo và SHA-256](v6/evidence/performance/P07.json). Mỗi mẫu bắt đầu từ cache hình và AAC trống. Cùng nguồn PV01 và S02, cấu hình và cách tính như P03. Tất cả số đo là giây, mỗi lượt chỉ chạy một lần trên máy 4 lõi CPU. Hệ số lấy từ kiểm đầu vào đến khi xác nhận watermark thử nghiệm. Cột cổng MC đo thêm sau dựng, ngoài hệ số. Không cộng thời gian thi đấu, thu giọng, phối WAV, phân tích SSIM hay hậu kiểm vào thời gian dựng.
+
+| Mẫu V5 | CP13 | P07 | Hệ số | Ghép lại hình | MC sau dựng | SSIM |
+|---|---:|---:|---:|---:|---:|---:|
+| 15 giây | 31,969 | 12,324 | 2,59× | 0,244 | 10,0 | 0,996513 |
+| 75 giây | 82,162 | 36,785 | 2,23× | 0,363 | 26,9 | 0,997411 |
+| Short 43,27 giây | 55,868 | 23,897 | 2,34× | 0,204 | 23,7 | 0,997983 |
+| Tập 18 phút 21,8 giây | 1.039,845 | 368,690 | 2,82× | 6,159 | 256,6 | 0,996442 |
+
+- Với từ hai lõi, mã hóa AAC song song từ WAV đã kiểm, lưu theo băm mã nguồn, cấu hình, phiên bản FFmpeg và WAV. Khi sửa WAV hoặc hỏng file âm thanh sẽ mã hóa lại. Máy một lõi vẫn ghép trực tiếp. M4A dùng thang thời gian 48.000 để tránh sai 32 mẫu ở bước trung gian của Short. Khi chép AAC, giữ cả trường bitrate tối đa của esds và btrt. Ca 37 khung với âm thanh có bitrate trung bình dưới 160 kbps đã phát hiện sai khác này.
+- Cả bốn MP4 trùng SHA với P06, tách AAC trùng SHA với nền CP13. Không đổi giọng, lời hay chất lượng tìm kiếm. Tập dài dựng mới 78/78 đoạn, ảnh và mã hóa mất 355,629 giây. Ghép sau khi AAC sẵn sàng mất 2,549 giây so với bước ghép kèm mã hóa 34,151 giây ở P06. Chi phí tạo AAC đã nằm trong thời gian chạy đồng thời. Không quy toàn bộ chênh lệch tổng cho một thay đổi vì thời gian CPU dao động.
+- Giải mã đủ 33.054 khung tập dài, 924 mẫu bàn, 256 dòng SRT, 465 khung OCR và 230 đoạn ASR. Đối chiếu đủ từng cặp MP4, SHA văn bản nhận dạng và số mốc trùng P06. Độ lệch PCM lớn nhất 0 ms cho cả bốn mẫu. 122 kiểm thử và 2 ca con đạt, V3 giữ nguyên dữ liệu và 8 nhánh. Kiểm theo `python -m v6.perf_report P07` sau khi có bộ mẫu avmux.
+- Giới hạn còn lại là CPU vẽ hình, duyệt tay và nhận dạng tiếng cùng hình. Bản 3D V6 chỉ đo đoạn 15 và 75 giây, chưa đo cả tập 18 phút bằng V6. Không suy rộng sang cấu hình khác hoặc quy trình từ thi đấu đến phát hành. Không giao MP4 thử nghiệm làm bản sản xuất.

@@ -197,3 +197,7 @@ Nhánh codex/performance-v6-resume từ 8511c8c. Đã khảo sát hai trình d�
 ## PERF-P06 • Kiểm lại bốn độ dài
 
 Tối ưu vùng ảnh tĩnh và cổng MC đã qua đối chiếu từng SHA. Tập dài P06 418,471 giây đến niêm phong và 261,4 giây kiểm tên. Mẫu 75 giây 1,96× còn thiếu mục tiêu. Đã xác định bước xử lý AAC có thể chạy song song. [Bảng thời gian](PERFORMANCE_REPORT.md) · [Bằng chứng](v6/evidence/performance/P06.json).
+
+## PERF-P07 • Kết quả bốn độ dài
+
+Đã tách AAC và sửa thang thời gian, trường bitrate, kiểm phục hồi khi âm thanh hỏng. Bốn mẫu V5 đạt 2,59×, 2,23×, 2,34× và 2,82× từ kiểm nguồn đến niêm phong. Cả bốn MP4 trùng SHA P06 và qua cổng MC. 122 kiểm thử và 2 ca con đạt. [Kết quả](v6/evidence/performance/P07.json) · [Phạm vi](PERFORMANCE_REPORT.md). Chưa merge hoặc phát hành.

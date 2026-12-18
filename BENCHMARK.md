@@ -103,3 +103,7 @@ Năm khung chung 576×928, AI đấu AI. Thời gian renderAt gồm lần khởi
 ## PERF-P06 • Cổng MC và vùng tĩnh
 
 [Đo P06](v6/evidence/performance/P06.json). Tổng kiểm đầu vào tới niêm phong V5 cho 15 giây, 75 giây, Short và tập dài đạt 2,03×, 1,96×, 2,26× và 2,48×. Cổng tên MC trên cùng MP4 dài giảm từ 440,3 xuống 261,4 giây. Cả bốn cặp trùng SHA của luồng nhận dạng và đủ số mốc kiểm.
+
+## PERF-P07 • AAC và kết quả cuối vòng đo V5
+
+[Đối chứng](v6/evidence/performance/P07.json) · [Điều kiện đo](PERFORMANCE_REPORT.md). 15 giây 12,324 giây (2,59×), 75 giây 36,785 giây (2,23×), dọc 43,27 giây 23,897 giây (2,34×), tập 18 phút 21,8 giây 368,690 giây (2,82×). Cổng MC tách riêng, 256,6 giây cho tập dài. Luồng AAC trùng nền, bốn MP4 trùng SHA với P06. Đây là V5, các phép đo 3D V6 ở P05.

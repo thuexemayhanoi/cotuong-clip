@@ -52,23 +52,26 @@ def run(case, label, parallel=False):
     namegate.pre(src)
     namegate.pre(OUT / f"{code}.json")
     tl = json.loads(src.read_text())
-    startup = nullcontext()
+    rate, data = wavfile.read(wav, mmap=True)
+    if rate != studio.RATE or len(data) != tl["frames"] * studio.BLOCK:
+        raise ValueError("WAV sai timeline")
+    if limit:
+        wav = root / f"{code}.wav"
+        wavfile.write(wav, rate, data[:limit * studio.BLOCK])
+    startup = audio = nullcontext()
     if parallel:
         from klib.parallel import early_pool
+        from klib.audio_mux import mux, soundtrack
+        audio = soundtrack(wav, root / "audio")
         startup = early_pool(root / "parts", limit or tl["frames"], len(tl["scenes"]))
-    with startup as pool:
+    with audio as sound_job, startup as pool:
         game = source(tl)
         report["logic"] = sequence(tl, game)
         report["lines"] = len(line_checks(tl, game, OUT / "first-deep"))
-        rate, data = wavfile.read(wav, mmap=True)
-        if rate != studio.RATE or len(data) != tl["frames"] * studio.BLOCK:
-            raise ValueError("WAV sai timeline")
         if limit:
             tl["scenes"] = [s for s in tl["scenes"] if s["from_frame"] < limit]
             tl["scenes"][-1]["to_frame"] = limit
             tl["frames"] = limit
-            wav = root / f"{code}.wav"
-            wavfile.write(wav, rate, data[:limit * studio.BLOCK])
         save(root / src.name, tl)
         (root / f"{code}.srt").write_text(studio.subtitles(tl["scenes"]))
         report["frames"] = tl["frames"]
@@ -84,9 +87,12 @@ def run(case, label, parallel=False):
             studio.encode(tl, picture, cg.Watermark(raw, *studio.image_size(tl)))
     tick("encode_s")
     video = root / f"{code}.mp4"
-    subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-n", "-i", str(picture), "-i", str(wav),
-                    "-c:v", "copy", "-c:a", "aac", "-ar", "48000", "-b:a", "160k",
-                    "-movflags", "+faststart", str(video)], check=True)
+    if parallel:
+        report["aac_cached"] = mux(picture, wav, video, sound_job)
+    else:
+        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-n", "-i", str(picture), "-i", str(wav),
+                        "-c:v", "copy", "-c:a", "aac", "-ar", "48000", "-b:a", "160k",
+                        "-movflags", "+faststart", str(video)], check=True)
     tick("mux_s")
     evidence = cg.seal(video, raw, f"TEST-{code}")
     cg.write_evidence(video, evidence)

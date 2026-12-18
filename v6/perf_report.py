@@ -76,10 +76,22 @@ if __name__ == "__main__":
     import argparse
 
     parser = argparse.ArgumentParser()
-    parser.add_argument("stage", choices=("P03", "P04", "P06"), nargs="?", default="P03")
+    parser.add_argument("stage", choices=("P03", "P04", "P06", "P07"), nargs="?", default="P03")
     args = parser.parse_args()
     if args.stage == "P03":
         result = report()
+    elif args.stage == "P07":
+        result = report("avmux")
+        for case, pair in result["cases"].items():
+            old, current = sample("final", case), pair["after"]
+            require(not current["aac_cached"], "Đo nhầm AAC từ cache")
+            require(current["sha256"] == old["sha256"], "Khác MP4 sau tách AAC")
+            require(current["namegate"]["layers"] == old["namegate"]["layers"], "Thiếu lớp hậu kiểm")
+            gates = [read(ROOT / label / case / f"{CASES[case][0]}.namegate.json")
+                     for label in ("final", "avmux")]
+            require(gates[0]["asr_text_sha256"] == gates[1]["asr_text_sha256"], "Chênh bản nhận dạng")
+            pair["aac_check"] = dict(same_file=True, same_asr_text=True, same_layers=True,
+                                     previous_s=old["total_s"], previous_mux_s=old["mux_s"])
     elif args.stage == "P06":
         result = report("final")
         for case, sample_pair in result["cases"].items():

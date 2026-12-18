@@ -1,6 +1,6 @@
 """Phim trường V5 dùng quân và bàn V3. Mọi mốc thời gian là số khung hình."""
 
-import json, math, os, sys, subprocess, tempfile, time
+import json, math, os, sys, tempfile, time
 from functools import lru_cache
 from pathlib import Path
 from PIL import Image, ImageDraw
@@ -614,6 +614,7 @@ def render(src, preview=False, *, jobs=None):
 
 def _render(src, preview, jobs, work):
     from .parallel import cached_sound, early_pool, encode_v5, reserve
+    from .audio_mux import mux, soundtrack
 
     start = time.monotonic()
     from .namegate import pre
@@ -637,7 +638,8 @@ def _render(src, preview, jobs, work):
                     break
             frame.save(CACHE / f"preview{i}.jpg", quality=93)
         return
-    with early_pool(work / "parts", plan["frames"], len(plan["scenes"]), jobs) as pool:
+    with (soundtrack(wav, work, jobs) as sound_job,
+          early_pool(work / "parts", plan["frames"], len(plan["scenes"]), jobs) as pool):
         if plan.get("format"):
             from .videoqa import sequence
             from .preview import source
@@ -650,14 +652,7 @@ def _render(src, preview, jobs, work):
     final = src.with_suffix(".mp4")
     with tempfile.TemporaryDirectory(dir=src.parent) as folder:
         marked = Path(folder) / "sealed.mp4"
-        subprocess.run(
-            [
-                "ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-i", str(wav),
-                "-c:v", "copy", "-c:a", "aac", "-ar", "48000", "-b:a", "160k",
-                "-movflags", "+faststart", str(marked),
-            ],
-            check=True,
-        )
+        aac_cached = mux(tmp, wav, marked, sound_job)
         muxed = time.monotonic()
         evidence = seal(marked, raw, src.stem)
         os.link(marked, final)  # atomic no-overwrite promotion on same filesystem
@@ -669,6 +664,7 @@ def _render(src, preview, jobs, work):
         dict(
             mix=audio_done - start,
             audio_cached=audio_cached,
+            aac_cached=aac_cached,
             segments=segments,
             proof=checked - audio_done,
             animation_encode=encoded - checked,
