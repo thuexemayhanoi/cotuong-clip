@@ -223,3 +223,7 @@ Tối ưu vùng ảnh tĩnh và cổng MC đã qua đối chiếu từng SHA. T�
 ## PERF-P09 • Đồng bộ V6 đến 11e188f và thử khẩu lệnh Chiến Quốc
 
 Giữ thế cờ 3D lúc ngắt đoạn và kiểm lại mốc va chạm. Đã thêm trống trận, tù và và nhịp hô riêng cho bản nghe AI đấu AI PV01. Chín câu giữ mốc phụ đề, có 6 lượt thật, một biến 2 lượt và một lần về thế gốc. Đạt 128 kiểm thử, 2 ca con và hồi quy V3. [Kết quả](v6/evidence/performance/P09.json) · [Hướng dẫn nghe và kiểm](PERFORMANCE_REPORT.md). Chờ duyệt giọng và hiệu ứng. Chưa dựng tập dài bằng bản phối mới, chưa phát hành.
+
+## V7 CP01–02 · Nhánh 2D
+
+PR #4 hợp nhất tại 384bb21, gồm LDT CP06 và PERF P09. Đọc sổ gốc 4 sheet, KLIB 21, kế hoạch 100 tập 9, V6 6 và Lâm Dịch Tiên 11. Giữ đường chạy v6.make và ngăn đầu ra V7 riêng. Chưa có cấu hình chủ sở hữu cùng registry thật. Chỉ thử với sổ QA biệt lập.
