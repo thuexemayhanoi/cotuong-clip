@@ -1,0 +1,60 @@
+{
+  "upstream": "11e188f",
+  "voice": {
+    "seconds": 46.7,
+    "mix": {
+      "A": 0.586,
+      "B": 0.3133,
+      "C": 0.1006
+    },
+    "logic": {
+      "main": 6,
+      "variation": 2,
+      "returns": 1
+    },
+    "source_sha256": "7d9754eb081ee150ac30b64c667ee81ea5b55879799eaa20be212ca6ca2168c9",
+    "script_sha256": "b2a12c93860244138fc1c748cdc01b2ac4caa05b9b556c2e40603d9e94915ef8",
+    "audio_sha256": "4bbaaf3a9fea329eaf74307841eff163353a1b821c15a5e3cac046ea6b3260c7",
+    "master_sha256": "b457dca2cc145372b15bea12589f558167501a052c5b4d8dc01832f5dc7b3dcc",
+    "srt_sha256": "38a13f4c84eb4343b659fb12dfbf263b64319b51d66e7fba3d1e3f794ee38632",
+    "lufs": -14.1,
+    "peak_dbfs": -1.8,
+    "samples": 2241600,
+    "hz": 48000,
+    "asr_segments": 9,
+    "name_hits": 0,
+    "asr_text_sha256": "02e28c6969b368ccae92798197d39afcfd3ed335cd633256ba1eeff927149bc4"
+  },
+  "tests": {
+    "passed": 128,
+    "subtests_passed": 2,
+    "seconds": 47.26,
+    "v3": {
+      "ai": [
+        152,
+        153
+      ],
+      "historical": [
+        33,
+        34
+      ],
+      "branches": 8,
+      "sheets": 4
+    }
+  },
+  "measurements": [
+    {
+      "case": "AI đấu AI PV01 lượt 12–17",
+      "stage": "Chiến Quốc · trống trận",
+      "frames": 1401,
+      "sha256": "b457dca2cc145372b15bea12589f558167501a052c5b4d8dc01832f5dc7b3dcc",
+      "qa": "WAV 46.7 s, -14.1 LUFS, đỉnh -1.8 dBFS, chờ duyệt giọng"
+    },
+    {
+      "case": "3D cột trái",
+      "stage": "Kiểm đổi clip",
+      "frames": 50,
+      "qa": "Thay clip đầu, 3/5 đoạn đổi khóa, giữ trạng thái trước nước tiếp theo"
+    }
+  ]
+}

@@ -23,7 +23,7 @@ VISION = [
     ("ban_co", "Bàn cờ 2D: quân, chữ Hán, mũi tên nước vừa đi rõ ở cỡ điện thoại"),
     ("phu_de", "Phụ đề tiếng Việt đọc được ở cỡ điện thoại, không bị che, không tràn"),
     ("thong_tin", "Tên hai kỳ thủ, hiệp/lượt, nước đi, đánh giá máy và đồ thị lợi thế đọc được"),
-    ("hoat_canh_3d", "Khung hoạt cảnh 3D gọn, không che bàn cờ hay chữ quan trọng, có nhãn minh họa"),
+    ("hoat_canh_3d", "Khung chiến trường 3D (cột trái) rõ, thấy được quân nào đánh quân nào, không che bàn cờ hay chữ quan trọng, có nhãn minh họa"),
     ("diem_dung", "Màn dừng suy nghĩ: chữ đố và đếm ngược nổi bật, dễ hiểu"),
     ("shorts", "Khung Shorts dọc: bàn cờ, tiêu đề, phụ đề và tên kỳ thủ đọc được"),
 ]
@@ -53,10 +53,15 @@ def vision(code, timeline, pip):
     pick = [next(c for c in sc if c["kind"] == "main" and c["ply"] == 9),
             next(c for c in sc if c["kind"] == "pause"),
             next(c for c in sc if c["kind"] == "variation"),
-            next(c for c in sc if pip and c["kind"] == "main" and pip[-1]["from"] <= (c["from_frame"] + c["to_frame"]) // 2 < pip[-1]["to"])]
+            next(c for c in sc if pip and c["kind"] == "main" and pip[-1]["from"] <= (c["from_frame"] + c["to_frame"]) // 2 < pip[-1]["to"])
+            if not any(x.get("kind") for x in pip) else
+            next(c for c in reversed(sc) if c["kind"] == "main" and c["move"] and c["capture"])]
     work = CACHE / f"{code}_vision"
     work.mkdir(parents=True, exist_ok=True)
-    shots = [frame(master, (c["from_frame"] + c["to_frame"]) / 60, "640:360", work / f"f{i}.jpg") for i, c in enumerate(pick)]
+    # khung 3D cột trái: chụp lúc va chạm (đầu cảnh + 40 khung), các ảnh khác giữa cảnh
+    at = [(c["from_frame"] + 40) / 30 if i == 3 and any(x.get("kind") for x in pip) else (c["from_frame"] + c["to_frame"]) / 60
+          for i, c in enumerate(pick)]
+    shots = [frame(master, t, "640:360", work / f"f{i}.jpg") for i, t in enumerate(at)]
     short = OUT / "shorts" / f"{code}S_master.mp4"
     if short.exists():
         shots.append(frame(short, 6.0, "360:640", work / "short.jpg"))
@@ -91,7 +96,9 @@ def score(code):
     gate = json.loads((OUT / f"{code}.namegate.json").read_text())
     rec = json.loads((ROOT / f"klib/records/{code}.json").read_text())
     pace = json.loads((OUT / f"{code}.pace.json").read_text())
-    pip = json.loads((OUT / f"{code}.pip.json").read_text()) if (OUT / f"{code}.pip.json").exists() else []
+    left = OUT / f"{code}.left3d.json"
+    pip = json.loads(left.read_text()) if left.exists() else \
+        (json.loads((OUT / f"{code}.pip.json").read_text()) if (OUT / f"{code}.pip.json").exists() else [])
     master = OUT / f"{code}_master.mp4"
     require(qa["file"] == f"{code}.mp4" and qa["sha256"] == digest(OUT / f"{code}.mp4"), "videoqa không khớp tệp")
     crit = []
@@ -111,10 +118,15 @@ def score(code):
         f"videoqa kiểm {qa['plies_checked']} lượt, {qa['board_samples']} mẫu bàn cờ, sai số ô tối đa {qa['max_cell_error']}")
     # 2. Đồng bộ
     off = max((x["sync"]["max_offset_frames"] for x in pip), default=0)
-    inside = all(any(c["from_frame"] <= x["from"] < c["to_frame"] and c["kind"] == "main" for c in timeline["scenes"]) for x in pip)
-    sync_ok = off <= 1 and inside and qa["min_audio_correlation"] >= 0.99 and qa["max_pcm_lag_ms"] <= 1
-    add("Đồng bộ bàn cờ, lời, 3D (≤1 khung)", 15, 15 if sync_ok else 0,
-        f"3D {len(pip)} đoạn, lệch tối đa {off} khung; tiếng tương quan ≥ {qa['min_audio_correlation']}, trễ PCM {qa['max_pcm_lag_ms']} ms")
+    inside = all(x.get("kind") == "intro" or any(c["from_frame"] <= x["from"] < c["to_frame"] and c["kind"] == "main"
+                                                  for c in timeline["scenes"]) for x in pip)
+    moves = [c["from_frame"] for c in timeline["scenes"] if c["kind"] == "main" and c["move"]]
+    starts = {x["from"] for x in pip}
+    every = left.exists() and all(f in starts for f in moves)  # đề bài: 3D đồng bộ với TỪNG nước đi
+    sync_ok = off <= 1 and inside and every and qa["min_audio_correlation"] >= 0.99 and qa["max_pcm_lag_ms"] <= 1
+    add("Đồng bộ bàn cờ, lời, 3D từng nước (≤1 khung)", 15, 15 if sync_ok else (7 if off <= 1 and inside else 0),
+        f"3D {len(pip)} đoạn, phủ {sum(f in starts for f in moves)}/{len(moves)} nước thật, lệch tối đa {off} khung; "
+        f"tiếng tương quan ≥ {qa['min_audio_correlation']}, trễ PCM {qa['max_pcm_lag_ms']} ms")
     # 3. Lịch sử, không bịa, tên MC
     res = L.check(code)
     hist = 10

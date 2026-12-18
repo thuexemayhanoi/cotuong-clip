@@ -245,3 +245,23 @@ def test_same_ply_keeps_move_in_followup_part():
     plan = dict(scenes=[first, second], frames=20)
     a, b = render_parts(plan, 10)
     assert played(plan) == played(a) == played(b) and played(b)[1]
+
+
+def test_left_3d_cache_tracks_held_frame(tmp_path, monkeypatch):
+    import json
+    from . import studio
+    from .parallel import render_parts
+
+    monkeypatch.setattr(studio, "OUT", tmp_path)
+    clips = []
+    for i, start in enumerate((10, 30)):
+        path = tmp_path / f"{i}.mp4"
+        make(path, 10)
+        clips.append({"file": str(path), "from": start, "to": start+10, "kind": "move", "ply": i+1})
+    (tmp_path / "LDtest.left3d.json").write_text(json.dumps(clips))
+    plan = dict(episode="LDtest", scenes=[dict(from_frame=i, to_frame=i+10) for i in range(0, 50, 10)])
+    parts = list(render_parts(plan, 10))
+    assert [[s["ply"] for s in studio.Left3D(p).clips] for p in parts] == [[1], [1], [1], [2], [2]]
+    make(tmp_path / "0.mp4", 11)
+    changed = list(render_parts(plan, 10))
+    assert [key(a) != key(b) for a, b in zip(changed, parts)] == [True, True, True, False, False]

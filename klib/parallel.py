@@ -144,18 +144,27 @@ def scene_parts(plan, size):
 
 def render_parts(plan, size):
     """Mang trạng thái bảng điểm qua biên đoạn và khóa theo nội dung clip 3D."""
-    from .studio import Engine, Pip, played
+    from .studio import Engine, Left3D, Pip, played
     from engine import legal
 
     engine = Engine(plan)
     names = played(plan)
-    clips = [{"file": str(x["file"]), "from": x["from"], "to": x["to"], "sha256": digest(x["file"])}
+    left = [dict(file=str(x["file"]), sha256=digest(ROOT / x["file"]), **{
+        k: x[k] for k in ("from", "to", "kind", "ply")}) for x in Left3D(plan).clips]
+    clips = [] if left else [{"file": str(x["file"]), "from": x["from"], "to": x["to"], "sha256": digest(x["file"])}
              for x in Pip(plan).clips]
     for part in scene_parts(plan, size):
         scenes = part["scenes"]
         a, b = scenes[0]["from_frame"], scenes[-1]["to_frame"]
         part["_played"] = {c["ply"]: names[c["ply"]] for c in scenes if c.get("ply") in names}
         part["_clips"] = [x for x in clips if x["from"] < b and a < x["to"]]
+        # Ngoài khoảng động vẫn phải giữ thế cuối của đoạn trước. Trước
+        # nước đầu lấy khung mở màn, tuyệt đối không lấy thế cuối của nước sau.
+        part["_left"] = [x for x in left if x["from"] < b and a < x["to"]]
+        if left and (not part["_left"] or part["_left"][0]["from"] > a):
+            prev = next((x for x in reversed(left) if x["to"] <= a), left[0])
+            if prev not in part["_left"]:
+                part["_left"].insert(0, prev)
         if engine.evals is not None:
             part["_panel"] = (engine.evals, engine.nodes, engine.last, engine.over)
             for c in reversed(scenes):

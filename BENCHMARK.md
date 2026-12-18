@@ -111,3 +111,7 @@ Năm khung chung 576×928, AI đấu AI. Thời gian renderAt gồm lần khởi
 ## PERF-P08 • Sau tích hợp V6 và nhịp chiến quốc
 
 [Mẫu hồi quy 15 giây và âm thanh](v6/evidence/performance/P08.json). Dựng 14,611 giây, ghép lại hình 0,258 giây với giao diện mới. WAV thử 46,7 giây ở 48 kHz đạt −14,1 LUFS. Kết quả đo bốn độ dài P07 và hai đoạn 3D P05 giữ riêng theo phiên bản.
+
+## PERF-P09 • Khẩu lệnh Chiến Quốc và cột trái V6
+
+[Phép đo](v6/evidence/performance/P09.json). Bản nghe AI đấu AI PV01 46,7 giây, 48 kHz, −14,1 LUFS, đỉnh −1,8 dBFS. Giữ nguyên SHA-256 phụ đề P08 và vị trí câu giảng sau khẩu lệnh. Kiểm hai clip 3D theo năm đoạn, thay clip đầu chỉ ảnh hưởng ba đoạn đầu. 128 ca và 2 ca con đạt trong 47,26 giây. Thời gian này chỉ tính pytest.

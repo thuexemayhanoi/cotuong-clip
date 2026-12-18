@@ -12,6 +12,8 @@ from film import font, label, gold, cream, pos
 from jade import jade, drop
 from .speech import voice_file
 from . import CACHE, OUT, save
+
+ROOT = OUT.parent.parent
 from .audit import require
 from .copyright_guard import load_owner, seal, write_evidence
 
@@ -555,26 +557,26 @@ class Engine:
         verdict = "cân bằng" if self.evals[k][0] == "cp" and abs(side) < 30 else ("nghiêng Đỏ" if side > 0 else "nghiêng Đen")
         if self.evals[k][0] == "mate":
             verdict = "máy thấy thế thắng " + ("Đỏ" if side > 0 else "Đen")
-        label(d, (l + r) // 2, t + 128, f"Lượt {k}  •  {verdict}" if k else "Thế xuất phát  •  " + verdict, 24, cream)
+        label(d, (l + r) // 2, t + 128, f"Lượt {k}  •  {verdict}" if k else "Thế xuất phát  •  " + verdict, 28, cream, 1)
         x0, x1, y0, y1 = l + 22, r - 22, t + 150, t + 174
         mid = (x0 + x1) / 2 + self.value(k) / self.CLIP * (x1 - x0) / 2
         d.rectangle((x0, y0, mid, y1), fill="#c2412f")
         d.rectangle((mid, y0, x1, y1), fill="#2f7f93")
         d.line(((x0 + x1) / 2, y0 - 4, (x0 + x1) / 2, y1 + 4), fill=cream, width=2)
-        gx0, gx1, gy0, gy1 = l + 26, r - 22, t + 206, b - 66
+        gx0, gx1, gy0, gy1 = l + 26, r - 22, t + 206, b - 72
         zero = (gy0 + gy1) / 2
         span = max(12, k + 6)
         d.rectangle((gx0, gy0, gx1, gy1), outline="#3b5566", width=1)
         d.line((gx0, zero, gx1, zero), fill="#5d7684", width=1)
-        label(d, gx0 + 34, gy0 + 16, "Đỏ +", 18, COL[0])
-        label(d, gx0 + 34, gy1 - 16, "Đen +", 18, COL[1])
+        label(d, gx0 + 40, gy0 + 18, "Đỏ +", 24, COL[0], 1)
+        label(d, gx0 + 44, gy1 - 18, "Đen +", 24, COL[1], 1)
         pts = [(gx0 + (gx1 - gx0) * j / span, zero - self.value(j) / self.CLIP * (gy1 - gy0) / 2 * 0.92) for j in range(k + 1)]
         if len(pts) > 1:
-            d.line(pts, fill=gold, width=3)
+            d.line(pts, fill=gold, width=5, joint="curve")
         x, y = pts[-1]
-        d.ellipse((x - 7, y - 7, x + 7, y + 7), fill=gold, outline=DARK, width=2)
-        label(d, (l + r) // 2, b - 40, "ĐỒ THỊ LỢI THẾ (điểm theo phía Đỏ)", 20, cream)
-        label(d, (l + r) // 2, b - 16, f"Fairy-Stockfish NNUE • {round((self.nodes or 0) / 1e6, 1)} triệu nút/thế", 18, gold)
+        d.ellipse((x - 9, y - 9, x + 9, y + 9), fill=gold, outline=DARK, width=2)
+        label(d, (l + r) // 2, b - 44, "ĐỒ THỊ LỢI THẾ (điểm theo phía Đỏ)", 24, cream, 1)
+        label(d, (l + r) // 2, b - 16, f"Fairy-Stockfish NNUE • {round((self.nodes or 0) / 1e6, 1)} triệu nút/thế", 22, gold, 1)
 
 
 class Pip:
@@ -607,7 +609,7 @@ class Pip:
             x["index"] += 1
         return x["image"]
 
-    def paste(self, base, f):
+    def paste(self, base, f, c=None):
         x = self.covers(f, 1)
         if x is None:
             return
@@ -623,6 +625,81 @@ class Pip:
         d.rectangle((l, b - 44, r, b), fill="#05101a")
         tag = "HOẠT CẢNH 3D · MINH HỌA NƯỚC VỪA ĐI"
         label(d, (l + r) // 2, b - 22, tag, min(26, int((r - l - 16) * 26 / font(26, 1).getlength(tag))), gold, 1)
+
+
+class Left3D:
+    """Chiến trường 3D (V6) ở cột trái, thay huy hiệu kỳ thủ, cho MỌI nước của ván thật.
+
+    out/v5/<mã>.left3d.json: [{"file", "from", "to", "ply", "kind"}] do klib.ldt battle3d dựng từ chính timeline
+    này, nên khung i của tệp là khung from + i (va chạm 3D trùng hit_frame của bàn 2D, lệch ≤ 1 khung).
+    Giữa hai nước giữ khung cuối của nước gần nhất; cảnh nhánh máy để cột trái cho bàn thế gốc V5.
+    Khung luôn có nhãn MINH HỌA 3D (phần 3D là minh họa nghệ thuật, không phải ảnh tư liệu).
+    """
+
+    BOX = (15, 92, 519, 660)
+    BAND = 42
+
+    def __init__(self, plan):
+        self.clips = []
+        path = OUT / f"{plan.get('episode', '')}.left3d.json"
+        clips = plan.get("_left")
+        if clips is None:
+            clips = json.loads(path.read_text()) if plan.get("episode") and path.exists() else []
+        for x in sorted(clips, key=lambda x: x["from"]):
+            self.clips.append(dict(x, reader=None, index=-1, image=None, edges=None))
+
+    def __bool__(self):
+        return bool(self.clips)
+
+    def covers(self, f, n):
+        return next((x for x in self.clips if x["from"] < f + n and f < x["to"]), None)
+
+    def frame(self, x, f):
+        if x["reader"] is None:
+            x["container"] = av.open(str(ROOT / x["file"]))
+            x["reader"] = x["container"].decode(video=0)
+        while x["index"] < f - x["from"]:
+            x["image"] = next(x["reader"]).to_image()
+            x["index"] += 1
+        return x["image"]
+
+    def edges(self, x):
+        if x["edges"] is None:
+            with av.open(str(ROOT / x["file"])) as box:
+                first = last = None
+                for fr in box.decode(video=0):
+                    last = fr.to_image()
+                    first = first or last
+            x["edges"] = (first, last)
+        return x["edges"]
+
+    def paste(self, base, f, c=None):
+        if not self.clips or (c is not None and c["kind"] == "variation"):
+            return
+        x = self.covers(f, 1)
+        if x is not None:
+            im = self.frame(x, f)
+            tag = "MINH HỌA 3D · TOÀN CẢNH TRẬN" if x["kind"] == "intro" else f"MINH HỌA 3D · LƯỢT {x['ply']} · NƯỚC THẬT"
+        else:
+            before = [y for y in self.clips if y["to"] <= f]
+            if before:
+                y = before[-1]
+                im = self.edges(y)[1]
+                tag = "MINH HỌA 3D · THẾ XUẤT PHÁT" if y["kind"] == "intro" else f"MINH HỌA 3D · THẾ SAU LƯỢT {y['ply']}"
+            else:
+                im, tag = self.edges(self.clips[0])[0], "MINH HỌA 3D · THẾ XUẤT PHÁT"
+        from PIL import ImageEnhance
+        l, t, r, b = self.BOX
+        d = ImageDraw.Draw(base)
+        d.rectangle(self.BOX, fill=DARK)
+        im = ImageEnhance.Contrast(ImageEnhance.Brightness(im).enhance(1.28)).enhance(1.08)  # cảnh 3D tối trên điện thoại
+        w, h = r - l, b - t - self.BAND
+        if im.size != (w, h):
+            im = im.resize((w, h), Image.Resampling.LANCZOS)
+        base.paste(im, (l, t))
+        d.rectangle((l, b - self.BAND, r, b), fill="#05101a")
+        d.rectangle(self.BOX, outline=gold, width=2)
+        label(d, (l + r) // 2, b - self.BAND // 2, tag, min(25, int((r - l - 20) * 25 / font(25, 1).getlength(tag))), gold, 1)
 
 
 def frames(plan, c, pip=None, engine=None):
@@ -686,7 +763,7 @@ def frames(plan, c, pip=None, engine=None):
         else:
             canvas(plan, base, at(h) if moving else end)
         if pip is not None:
-            pip.paste(base, f)
+            pip.paste(base, f, c)
         yield base, n
         h += n
 
@@ -725,7 +802,7 @@ def encode(plan, tmp, watermark=None):
             "x264-params": "colorprim=bt709:transfer=bt709:colormatrix=bt709",
         }
         count = 0
-        pip = Pip(plan)
+        pip = Left3D(plan) or Pip(plan)
         engine = Engine(plan)
         for i, c in enumerate(plan["scenes"]):
             start = count
@@ -770,7 +847,7 @@ def _render(src, preview, jobs, work):
 
     pre(src)  # QA Gate trước render: tên MC không được có trong bất kỳ chữ/lời nào của plan
     plan = json.loads(src.read_text())
-    require(not {"_panel", "_clips", "_played"}.intersection(plan), "Dữ liệu bảng máy và clip phải do bộ dựng cấp")
+    require(not {"_panel", "_clips", "_played", "_left"}.intersection(plan), "Dữ liệu bảng máy và clip phải do bộ dựng cấp")
     if not preview:
         load_owner()  # Fail before expensive work if private configuration is absent.
         require(not src.with_suffix(".mp4").exists() and not src.with_suffix(".copyright.json").exists(), "Bản dựng đã tồn tại")

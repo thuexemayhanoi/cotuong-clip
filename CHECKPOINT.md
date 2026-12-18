@@ -212,3 +212,7 @@ Tối ưu vùng ảnh tĩnh và cổng MC đã qua đối chiếu từng SHA. T�
 ## PERF-P08 • Tích hợp V6 tới 2b69455 và thử giọng Chiến Quốc
 
 Đã xử lý xung đột trên nhánh riêng. Giữ ô minh họa 3D, điểm máy, dòng ghi nước vừa đi và dữ liệu Lâm Dịch Tiên. Hồi quy 125 ca cùng 2 ca con đạt. Mẫu 15 giây kiểm khung, bàn, XQW1 thử và tên MC đạt. Bản nghe PV01 dài 46,7 giây chờ duyệt giọng. [QA và lệnh chạy](PERFORMANCE_REPORT.md) · [Số liệu](v6/evidence/performance/P08.json). Chưa giao bản sản xuất.
+
+## PERF-P09 • Đồng bộ V6 đến 11e188f và thử khẩu lệnh Chiến Quốc
+
+Giữ thế cờ 3D lúc ngắt đoạn và kiểm lại mốc va chạm. Đã thêm trống trận, tù và và nhịp hô riêng cho bản nghe AI đấu AI PV01. Chín câu giữ mốc phụ đề, có 6 lượt thật, một biến 2 lượt và một lần về thế gốc. Đạt 128 kiểm thử, 2 ca con và hồi quy V3. [Kết quả](v6/evidence/performance/P09.json) · [Hướng dẫn nghe và kiểm](PERFORMANCE_REPORT.md). Chờ duyệt giọng và hiệu ứng. Chưa dựng tập dài bằng bản phối mới, chưa phát hành.

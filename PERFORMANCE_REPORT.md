@@ -154,3 +154,14 @@ python -m klib.chien_quoc --master
 ```
 
 Âm thanh và SRT nằm trong cache/v5/chien_quoc. Đặt trường `delivery` bằng `chien_quoc` trên plan phối M khi muốn thử cách dẫn này. Giữ nguyên nhịp mẫu A/B/C có thời gian cố định. Không bật tự động cho các tập đã duyệt.
+
+## P09 · Trống trận, khẩu lệnh và thế cờ cột trái
+
+[Bằng chứng](v6/evidence/performance/P09.json) · [Lời bình AI đấu AI](klib/scripts/vo/chien_quoc.txt)
+
+Bản nghe Chiến Quốc giữ nguyên chín câu và băm SRT của P08. Khi có dấu chấm than sau cụm hô ngắn và đủ khoảng lặng, bộ phối nâng nhẹ cao độ, kéo dài tiếng hô trong khoảng nghỉ và giữ nguyên vị trí câu giảng theo sau. Trống da đánh theo mốc hạ quân, tù và đáp lời, phần nhạc hạ âm khi MC nói. Cách phối riêng này cần bật bằng trường delivery của bản M. Không đổi preset, giọng và nhịp mặc định của các tập cũ.
+
+- Nghe ở giây 5,23 khi MC đặt câu hỏi, giây 20,77 khi Xe đỏ lao xuống và giây 40,53 lúc Pháo đỏ lấy lại Tốt. Biến giả định có hai lượt theo MultiPV và một lần trở về thế thật. Sáu lượt chính đối chiếu với ván PV01.
+- Bản nghe dài 46,7 giây, 2.241.600 mẫu mono 48 kHz, −14,1 LUFS, đỉnh −1,8 dBFS. Phân tích 58,60%, kể chuyện 31,33%, cao trào 10,06% theo thời lượng cảnh. Kiểm tên MC trên kịch bản, SRT và chín đoạn nhận dạng đều sạch. Cần người duyệt thanh điệu, tên quân, độ hùng hồn và cân bằng hiệu ứng trước khi dùng vào phim.
+- Đồng bộ với V6 đến `11e188f`. Trình dựng lấy đoạn 3D liền trước khi cần giữ hình trong lúc giảng. Thử hai clip trên 50 khung, thay clip đầu làm mất hiệu lực đúng ba trong năm đoạn, giữ hai đoạn sau. Đối chiếu va chạm bằng cùng hàm kiểm mốc của V6.
+- 128 kiểm thử và 2 ca con đạt. Hồi quy V3 đạt 152/153, 33/34, 8 điểm rẽ và 4 sheet. P09 chỉ kiểm phần âm thanh và hồi quy mã. Số đo dựng dài V5 thuộc P07. Chưa đo lại cả tập 3D V6 hoặc xuất video mới với giọng này.
