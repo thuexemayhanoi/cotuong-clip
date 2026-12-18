@@ -614,9 +614,14 @@ def battle3d(code, workers=4):
 
     def one(sg):
         kind, ply, a, b = sg
-        ep_path = ROOT / "out/v6" / f"{code}_L{a:06d}_{b:06d}.ep.json"
+        # Tách bộ nhớ đệm khỏi CP06 để không dùng lại MP4 cũ khi duyệt A/B.
+        focus = code == "LD01" and kind == "main"
+        suffix = "_focus1" if focus else ""
+        ep_path = ROOT / "out/v6" / f"{code}_L{a:06d}_{b:06d}{suffix}.ep.json"
         battle = ep_path.with_suffix("").with_suffix(".battle.mp4")
         ep = episode.build(code, a, b, **LEFT3D)
+        if focus:
+            ep["focusMove"] = True
         write_json(ep_path, ep)
         # render xác minh băm mỗi đoạn, kể cả khi MP4 đã tồn tại.
         render(ep_path, jobs=1, seg=b - a)

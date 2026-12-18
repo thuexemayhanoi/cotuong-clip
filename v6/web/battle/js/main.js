@@ -7,6 +7,7 @@ import { buildBattlefield } from './battlefield.js';
 import { buildUnit, buildProjectile, UNIT_TYPES, UNIT_NAMES } from './units.js';
 import { Choreographer } from './choreo6.js';
 import { CameraDirector6 } from './camera6.js';
+import { MoveFocus } from './moveFocus.js';
 import { FX } from './fx.js';
 import { clipFor, samplePose, applyPose } from './clips6.js';
 import { sqToVec, FILES, clamp } from './util.js';
@@ -60,7 +61,8 @@ window.setup = async function (ep) {
   const projectiles = {};
   const choreo = new Choreographer(ep, units, fx, field, { projectiles });
   for (const pj of Object.values(projectiles)) { pj.mesh = buildProjectile(pj.side); pj.mesh.visible = false; scene.add(pj.mesh); }
-  S = { ep, W, H, renderer, scene, field, camera, director, fx, units, choreo, canvas, lastPos: {} };
+  const focus = ep.focusMove ? new MoveFocus(ep, units, scene, fx) : null;
+  S = { ep, focus, W, H, renderer, scene, field, camera, director, fx, units, choreo, canvas, lastPos: {} };
   renderer.compile(scene, camera);
   const gl = renderer.getContext();
   const debug = gl.getExtension('WEBGL_debug_renderer_info');
@@ -142,7 +144,7 @@ window.renderAt = function (tReal, quality = 0.92) {
   for (const [id, ch] of Object.entries(units)) if (ch.object.visible) S.lastPos[id] = ch.object.position.clone();
   const marks = choreo.markersAt(t).map(m => {
     const sq = m.follow && units[m.follow] ? nearestSq(units[m.follow].object.position) : m.sq;
-    return { sq, kind: m.kind === 'river' ? 'ghost' : m.kind, opacity: m.opacity };
+    return { sq, kind: m.kind === 'river' ? 'ghost' : m.kind, opacity: S.focus ? 0.26 * m.opacity : m.opacity };
   });
   field.setMarkers(marks);
   fx.update(t);
@@ -153,13 +155,14 @@ window.renderAt = function (tReal, quality = 0.92) {
     yaw: (id) => units[id] ? units[id].object.rotation.y : 0,
     height: (id) => units[id]?.height,
   };
-  const pose = director.apply(s, t, ctx);
-  const hidden = S.ep.noOccluders ? [] : hideOccluders(s.params || {}, pose && pose.target);
+  const pose = S.focus ? S.focus.frame(camera, t) : director.apply(s, t, ctx);
+  const hidden = S.ep.noOccluders ? [] : hideOccluders(S.focus?.event || s.params || {}, pose.target);
   renderer.render(scene, camera);
   for (const o of hidden) { if (o.restore) o.restore(); else o.visible = true; }
-  window.lastStats = { t: tReal, tWorld: +t.toFixed(3), shot: s.shot, triangles: renderer.info.render.triangles, calls: renderer.info.render.calls,
+  window.lastStats = { t: tReal, tWorld: +t.toFixed(3), shot: S.focus ? 'focus' : s.shot, triangles: renderer.info.render.triangles, calls: renderer.info.render.calls,
     cam: camera.position.toArray().map(v => +v.toFixed(2)), hidden: hidden.length };
-  return renderer.domElement.toDataURL('image/jpeg', quality);
+  const output = S.focus ? S.focus.label(renderer.domElement, camera, t) : renderer.domElement;
+  return output.toDataURL('image/jpeg', quality);
 };
 
 window.syncProbe = () => S.choreo.probe;

@@ -95,7 +95,7 @@ export class FX {
         this.pos[k * 3 + 2] = e.pos.z + Math.sin(a) * r + vz * tt;
         const fade = Math.max(0, 1 - f) * Math.min(1, tt * 8);
         this.col[k * 3] = e.color.r * fade; this.col[k * 3 + 1] = e.color.g * fade; this.col[k * 3 + 2] = e.color.b * fade;
-        this.size[k] = K.size * (0.6 + rnd() * 0.8);
+        this.size[k] = K.size * (this.sizeScale ?? 1) * (0.6 + rnd() * 0.8);
         k++;
       }
     }
