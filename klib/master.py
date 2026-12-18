@@ -18,6 +18,7 @@ TARGET, TOLERANCE, CEILING = -14.0, 0.5, -1.0
 def measure(path):
     out = subprocess.run(
         ["ffmpeg", "-nostats", "-hide_banner", "-i", str(path), "-vn", "-af", "ebur128=peak=true", "-f", "null", "-"],
+        check=True,
         capture_output=True,
         text=True,
     ).stderr

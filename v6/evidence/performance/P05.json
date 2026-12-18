@@ -1,0 +1,312 @@
+{
+  "base": "8511c8c",
+  "cpu_quota": 4,
+  "memory_gib": 16,
+  "fixture": true,
+  "measurements": [
+    {
+      "case": "15 giây",
+      "stage": "Chiến trường 3D",
+      "frames": 450,
+      "before_s": 774.2,
+      "after_s": 175.279,
+      "comparable": false,
+      "resume_s": 2.12,
+      "sha256": "8e34a17d6faaa98d526c311fd7f1fc94786e18138f98761d903c094780c0a1e9",
+      "qa": "SSIM 0.979405, số khung khác camera 0, có tải đồng thời trên bản nền",
+      "ratio": null
+    },
+    {
+      "case": "75 giây",
+      "stage": "Chiến trường 3D",
+      "frames": 2250,
+      "before_s": 2583.6,
+      "after_s": 607.796,
+      "comparable": true,
+      "resume_s": 2.187,
+      "sha256": "fa75cdfc7631dd283f826537bf22766bac5e1a00576c64888b5a0547fd1c818f",
+      "qa": "SSIM 0.983923, số khung khác camera 0",
+      "ratio": 4.2508
+    },
+    {
+      "case": "75 giây",
+      "stage": "Ghép V6 và niêm phong",
+      "frames": 2250,
+      "before_s": 277.8407500989997,
+      "after_s": 140.9049533590005,
+      "comparable": true,
+      "resume_s": null,
+      "sha256": "530b3c554ca861ebec6efb40d820da3f40ec52462f03d17a8af3409ae6c8894c",
+      "qa": "SSIM 0.993753, XQW1 thử, cùng AAC, MC và đồng bộ",
+      "ratio": 1.9718
+    },
+    {
+      "case": "75 giây",
+      "stage": "3D và ghép V6",
+      "frames": 2250,
+      "before_s": 2861.4407500989996,
+      "after_s": 748.7009533590006,
+      "comparable": true,
+      "resume_s": null,
+      "sha256": "530b3c554ca861ebec6efb40d820da3f40ec52462f03d17a8af3409ae6c8894c",
+      "qa": "Tổng hai bước, chưa tính hậu kiểm. Dấu XQW1 thử nghiệm",
+      "ratio": 3.8219
+    }
+  ],
+  "layers": {
+    "15": {
+      "before": {
+        "frames": 450,
+        "segments": 2,
+        "jobs": 4,
+        "wall_s": 774.2,
+        "fps_wall": 0.58,
+        "s_per_frame_process": 3.284,
+        "setup_s_mean": 8.8,
+        "episode_sha256": "3383896ca50dbd21b5fab49d074514ca3b43095d8238ab5ca92a9db0df28a8dc",
+        "size": [
+          576,
+          928
+        ],
+        "peak_triangles": 807374,
+        "median_ms": 2736.5,
+        "p95_ms": 6194.85,
+        "sha256": "75c0b3b9c9db75d0d1cdddad24d800d5283d03c6b41e2ba12ebc064353471ec9",
+        "backend": "SwiftShader",
+        "resources": null
+      },
+      "after": {
+        "frames": 450,
+        "segments": 4,
+        "segment_size": 113,
+        "jobs": 4,
+        "wall_s": 175.279,
+        "join_s": 3.024,
+        "rendered": 4,
+        "reused": 0,
+        "fps_wall": 2.57,
+        "s_per_frame_process": 1.2726,
+        "setup_s_mean": 10.876,
+        "triangles": 807374,
+        "backend": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL 4.5)",
+        "samples": 4,
+        "sha256": "8e34a17d6faaa98d526c311fd7f1fc94786e18138f98761d903c094780c0a1e9",
+        "episode_sha256": "3383896ca50dbd21b5fab49d074514ca3b43095d8238ab5ca92a9db0df28a8dc",
+        "size": [
+          576,
+          928
+        ],
+        "peak_triangles": 807374,
+        "median_ms": 1216.0,
+        "p95_ms": 1796.5,
+        "resume_s": 2.12,
+        "resources": {
+          "wall_s": 169.48,
+          "average_cores": 3.657,
+          "peak_anon_mib": 2717.0,
+          "cpu_by_process_s": {
+            "chromium": 567.8,
+            "ffmpeg": 14.82,
+            "python": 4.06,
+            "MainThread": 4.54,
+            "Xvfb": 0.15
+          },
+          "cpu_s": 619.8802560000004,
+          "throttled": 820,
+          "rbytes": 520192,
+          "wbytes": 93454336
+        }
+      },
+      "quality": {
+        "frames": 450,
+        "ssim": 0.979405,
+        "scan_s": 2.419
+      },
+      "different_frames": {
+        "cam": 0,
+        "tWorld": 0,
+        "shot": 0,
+        "hidden": 0,
+        "triangles": 0,
+        "calls": 0
+      }
+    },
+    "75": {
+      "before": {
+        "frames": 2250,
+        "segments": 10,
+        "jobs": 4,
+        "wall_s": 2583.6,
+        "fps_wall": 0.87,
+        "s_per_frame_process": 4.21,
+        "setup_s_mean": 12.4,
+        "episode_sha256": "fc89af317027ba798fabd9e78c87eac3048b4363d47d8e590d56a9aa7220536c",
+        "size": [
+          560,
+          912
+        ],
+        "peak_triangles": 492218,
+        "median_ms": 4198.0,
+        "p95_ms": 6670.0,
+        "sha256": "b6c75406d3cc56a02c5911f8110e6de975e93e1f81329fe928a9b28b84af0049",
+        "backend": "SwiftShader",
+        "resources": {
+          "wall_s": 2578.13,
+          "average_cores": 3.995,
+          "peak_anon_mib": 2796.1,
+          "cpu_by_process_s": {
+            "chromium": 10094.31,
+            "ffmpeg": 87.4,
+            "python": 0.09,
+            "MainThread": 34.08,
+            "Xvfb": 0
+          },
+          "cpu_s": 10298.511688999999,
+          "throttled": 25512,
+          "rbytes": 6889472,
+          "wbytes": 116645888
+        }
+      },
+      "after": {
+        "frames": 2250,
+        "segments": 12,
+        "segment_size": 188,
+        "jobs": 4,
+        "wall_s": 607.796,
+        "join_s": 11.275,
+        "rendered": 12,
+        "reused": 0,
+        "fps_wall": 3.7,
+        "s_per_frame_process": 0.9539,
+        "setup_s_mean": 4.113,
+        "triangles": 492218,
+        "backend": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL 4.5)",
+        "samples": 4,
+        "sha256": "fa75cdfc7631dd283f826537bf22766bac5e1a00576c64888b5a0547fd1c818f",
+        "episode_sha256": "fc89af317027ba798fabd9e78c87eac3048b4363d47d8e590d56a9aa7220536c",
+        "size": [
+          560,
+          912
+        ],
+        "peak_triangles": 492218,
+        "median_ms": 875.0,
+        "p95_ms": 1598.45,
+        "resume_s": 2.187,
+        "resources": {
+          "wall_s": 605.45,
+          "average_cores": 3.652,
+          "peak_anon_mib": 2681.7,
+          "cpu_by_process_s": {
+            "chromium": 2055.07,
+            "ffmpeg": 72.9,
+            "python": 25.07,
+            "MainThread": 17.04,
+            "Xvfb": 0.25
+          },
+          "cpu_s": 2211.006018,
+          "throttled": 2976,
+          "rbytes": 3883008,
+          "wbytes": 120692736
+        }
+      },
+      "quality": {
+        "frames": 2250,
+        "ssim": 0.983923,
+        "scan_s": 11.337
+      },
+      "different_frames": {
+        "cam": 0,
+        "tWorld": 0,
+        "shot": 0,
+        "hidden": 0,
+        "triangles": 0,
+        "calls": 0
+      }
+    }
+  },
+  "composite": {
+    "before": {
+      "wall_s": 277.8407500989997,
+      "video_s": 248.4,
+      "sha256": "63559ea01a5c711ba75607b251467af77ec1e8b23af7e847c0452c26092ad7c2",
+      "battle": "b6c75406d3cc56a02c5911f8110e6de975e93e1f81329fe928a9b28b84af0049",
+      "lufs": -14.4,
+      "peak": -1.6,
+      "frames": 2250,
+      "sealed": true,
+      "stats": null,
+      "qa": {
+        "sync": {
+          "events": 17,
+          "expected": 17,
+          "max_offset_frames": 0,
+          "pass": true
+        },
+        "frames": 2250,
+        "board_samples": 53,
+        "max_cell_error": 8.369794238683127,
+        "drift_ms": 8.0,
+        "sha256": "63559ea01a5c711ba75607b251467af77ec1e8b23af7e847c0452c26092ad7c2"
+      },
+      "aac_sha256": "6e9d99bf8f6efbbacd17f83a46d62fec6ee5d8d918849af0a5ed52d3c03619c4",
+      "namegate": {
+        "status": "PASS",
+        "layers": {
+          "timeline_strings": 42,
+          "srt_lines": 16,
+          "ocr_frames": 57,
+          "asr_segments": 12,
+          "asr_seconds": 74.0
+        },
+        "seconds": 39.2
+      }
+    },
+    "after": {
+      "wall_s": 140.9049533590005,
+      "video_s": 109.3,
+      "sha256": "530b3c554ca861ebec6efb40d820da3f40ec52462f03d17a8af3409ae6c8894c",
+      "battle": "fa75cdfc7631dd283f826537bf22766bac5e1a00576c64888b5a0547fd1c818f",
+      "lufs": -14.4,
+      "peak": -1.6,
+      "frames": 2250,
+      "sealed": true,
+      "stats": {
+        "jobs": 4,
+        "parts": 10,
+        "rendered": 10,
+        "reused": 0,
+        "worker_s": 329.748
+      },
+      "qa": {
+        "sync": {
+          "events": 17,
+          "expected": 17,
+          "max_offset_frames": 0,
+          "pass": true
+        },
+        "frames": 2250,
+        "board_samples": 53,
+        "max_cell_error": 8.427037037037037,
+        "drift_ms": 8.0,
+        "sha256": "530b3c554ca861ebec6efb40d820da3f40ec52462f03d17a8af3409ae6c8894c"
+      },
+      "aac_sha256": "6e9d99bf8f6efbbacd17f83a46d62fec6ee5d8d918849af0a5ed52d3c03619c4",
+      "namegate": {
+        "status": "PASS",
+        "layers": {
+          "timeline_strings": 42,
+          "srt_lines": 16,
+          "ocr_frames": 57,
+          "asr_segments": 12,
+          "asr_seconds": 74.0
+        },
+        "seconds": 40.9
+      }
+    },
+    "quality": {
+      "frames": 2250,
+      "ssim": 0.993753,
+      "scan_s": 15.541
+    }
+  }
+}
