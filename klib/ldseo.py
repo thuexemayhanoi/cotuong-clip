@@ -290,7 +290,8 @@ def compose(src, c, sec, cue_text, info, revealed):
         if cue_text:
             size = 52
             lines = text_lines(d, cue_text, size, 1000)
-            while len(lines) > 4 and size > 40:
+            # dòng cuối phải dừng trên dòng "Xem trọn ván" ở đáy (câu 4 dòng cỡ 52 từng đè lên nó)
+            while (len(lines) > 4 or y + 110 + (len(lines) - 1) * (size + 16) > H - 100) and size > 36:
                 size -= 4
                 lines = text_lines(d, cue_text, size, 1000)
             for j, t in enumerate(lines):

@@ -6,9 +6,9 @@ Loạt tập dài 15–30 phút, 1920×1080, 30 fps trên kênh Kỳ Đài Phong
 
 | Mã | Ván | Nguồn nước (2 trang) | Trạng thái |
 |---|---|---|---|
-| LD01 | Lâm Dịch Tiên – Vương Hạo Nhiên, Đỏ thắng, 39 lượt | wxf.ca 26459, xqdao 54471 | **QA_PASS 91,7/100, bố cục V6** (15:03, 3D 39/39 nước, Shorts 58,5 s) — chờ duyệt mẫu |
-| LD02 | Thẩm Văn Huỳnh – Lâm Dịch Tiên, Đen thắng, 50 lượt | wxf.ca 26472, xqdao 54508 | Đang dựng (lời xong, nhịp 0,92, 17:58) |
-| LD03 | Liên Học Chính – Lâm Dịch Tiên, Đen thắng, 82 lượt, Thượng Hải 1950 | wxf.ca 28934, xqdao 31507 | Lời xong (ước 29:49, bỏ 5 nhánh cho vừa 30 phút), chờ dựng |
+| LD01 | Lâm Dịch Tiên – Vương Hạo Nhiên, Đỏ thắng, 39 lượt | wxf.ca 26459, xqdao 54471 | **QA_PASS 91,7/100, bố cục V6** (15:03, 3D 39/39 nước, Shorts 58,5 s) — mẫu đã duyệt |
+| LD02 | Thẩm Văn Huỳnh – Lâm Dịch Tiên, Đen thắng, 50 lượt | wxf.ca 26472, xqdao 54508 | **QA_PASS 92,5/100, bố cục V6** (17:58, 3D 51 đoạn, Shorts 57,4 s) |
+| LD03 | Liên Học Chính – Lâm Dịch Tiên, Đen thắng, 82 lượt, Thượng Hải 1950 | wxf.ca 28934, xqdao 31507 | **QA_PASS 93,2/100, bố cục V6** (29:29, 3D 83 đoạn, bỏ 5 nhánh cho vừa 30 phút, Shorts 57,3 s) |
 | LD04 | Lâm Dịch Tiên – Lý Khánh Toàn, Đen thắng, 124 lượt | wxf.ca 26460, xqdao 54463 | **BLOCKED_OWNER_DECISION**: nhịp tối thiểu ≈ 31 phút > trần 30 phút; lời đủ 124 lượt (API) ước 37:28, 20 câu chờ sửa |
 | LD05–LD10 | — | — | **HOLD**: chờ chủ kênh |
 

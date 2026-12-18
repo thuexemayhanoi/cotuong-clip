@@ -1,3 +1,9 @@
+# LDT-CP07 • 18/12/2026 • LD02, LD03 dựng lại bố cục V6 • QA_PASS 92,5 và 93,2 • REVIEW, chưa đăng
+- Chủ kênh duyệt mẫu LD01 V6, yêu cầu làm lại LD02 và LD03. **LD02** 17:58, 3D 51 đoạn (6.724 khung), lệch 0 khung, QA **92,5/100**. **LD03** 29:29, 3D 83 đoạn (12.247 khung), lệch 0 khung, QA **93,2/100**. Cả hai −14 LUFS, cổng tên MC PASS, gói SEO `out/v5/goi_ldt/0{2,3}_LD0{2,3}`.
+- **Lỗi tìm thấy và đã sửa:** câu phụ đề 4 dòng trong Short đè lên dòng “Xem trọn ván trong video dài” (mỗi Short LD01S/LD02S/LD03S có 1 câu như vậy). `ldseo.compose` thu cỡ chữ đến khi dòng cuối dừng trên chân khung; dựng lại cả 3 Short, cổng tên MC PASS, chấm QA lại (LD01 91,7; LD02 92,5; LD03 93,2). Bản LD01S, LD02S gửi trước đó có lỗi này.
+- Nhánh chung có thêm PR #4 (tăng tốc dựng CPU, giọng Chiến Quốc) và **mẫu B cho ô 3D trái LD01** (giữ quân đi và quân bị bắt trong khung, giảm lóa) từ phiên khác; đã gộp không xung đột, 125 kiểm thử đạt. LD02–LD03 dựng trước khi có mẫu B nên chưa có góc máy mới.
+- Bản bố cục cũ cất ở `cache/ldt/LD02_v1_oldlayout`, Short lỗi ở `cache/ldt/shorts_overlap`. LD04 BLOCKED_OWNER_DECISION; LD05–LD10 HOLD.
+
 # LDT-CP06 • 18/12/2026 • Bố cục V6 cho phim dài • LD01 dựng lại QA_PASS 91,7 • CHỜ DUYỆT MẪU, chưa đăng
 - Chủ kênh duyệt: dừng LD03, làm lại LD01 theo bàn V6. **3D Hán Sở ở cột trái cho mọi nước thật** (`klib.ldt battle3d`): 40 đoạn (1 toàn cảnh + 39 nước), 5.693 khung, va chạm lệch tối đa **0 khung**; giữa hai nước giữ khung cuối, nhánh biến hiện bàn thế gốc. Nhãn “MINH HỌA 3D · LƯỢT n · NƯỚC THẬT” trên mọi khung. Bàn 2D V5 giữ nguyên.
 - Bảng máy cột phải chữ lớn hơn; dải “DỪNG LẠI SUY NGHĨ” đếm ngược cỡ lớn ở đáy.

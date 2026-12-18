@@ -1,0 +1,104 @@
+{
+ "code": "LD03",
+ "total": 93.2,
+ "threshold": 85,
+ "passed": true,
+ "criteria": [
+  {
+   "name": "Kỳ phổ chính xác 100%",
+   "max": 20,
+   "score": 20,
+   "evidence": "history verify OK; 82 nước trên timeline trùng từng ký tự với kỳ phổ 82 nước; videoqa kiểm 82 lượt, 543 mẫu bàn cờ, sai số ô tối đa 8.025"
+  },
+  {
+   "name": "Đồng bộ bàn cờ, lời, 3D từng nước (≤1 khung)",
+   "max": 15,
+   "score": 15,
+   "evidence": "3D 83 đoạn, phủ 82/82 nước thật, lệch tối đa 0 khung; tiếng tương quan ≥ 0.9979, trễ PCM 0.0 ms"
+  },
+  {
+   "name": "Không bịa lịch sử, không tên MC",
+   "max": 10,
+   "score": 9,
+   "evidence": "longform check OK (340 dòng, kiểm số liệu và gán suy nghĩ cho người thật); cổng tên MC PASS đủ lớp=True khớp sha=True; 3 câu bối cảnh đều có URL; trừ 1: lời đọc gọi 2 trang là 'nguồn độc lập' dù chưa loại trừ cùng gốc xa (mô tả đã ghi rõ)"
+  },
+  {
+   "name": "Luật cờ, ký hiệu nước trên hình",
+   "max": 5,
+   "score": 5,
+   "evidence": "audit kỳ phổ hợp lệ từng nước; 5 nhánh máy kiểm hợp lệ trong check; ký hiệu nước trên bảng chữ trùng lời bình: đủ"
+  },
+  {
+   "name": "Nhận định khớp máy chấm",
+   "max": 10,
+   "score": 10,
+   "evidence": "check đối chiếu mọi nhãn hay/sai lầm, điểm và đường chiếu bí với phân tích Fairy-Stockfish đã niêm phong"
+  },
+  {
+   "name": "Phụ đề SRT",
+   "max": 10,
+   "score": 8,
+   "evidence": "{\"cues\": 600, \"max_line\": 42, \"max_lines\": 2, \"min_seconds\": 0.77, \"max_cps\": 26.6, \"overlaps\": 0, \"last_end\": 1768.63, \"within_video\": true}"
+  },
+  {
+   "name": "Âm thanh −14 LUFS / ≤ −1 dBTP",
+   "max": 10,
+   "score": 10,
+   "evidence": "-14.4 LUFS, true peak -1.1 dBFS"
+  },
+  {
+   "name": "Nhịp theo loại nước",
+   "max": 10,
+   "score": 9.9,
+   "evidence": "81/82 lượt trong khoảng (khai cuộc 5–8 s, trung cuộc 10–20 s, then chốt 20–40 s, ±0,5 s); opening 10/10, middle 28/28, key 43/44; tổng 1768.7 s; điểm dừng {'14': 5, '30': 5, '38': 5, '56': 5}"
+  },
+  {
+   "name": "Đọc rõ trên điện thoại (Vision API)",
+   "max": 10,
+   "score": 6.3,
+   "evidence": "ban_co 7: Quân và chữ Hán to, rõ ở cả 5 ảnh. Điểm yếu nằm ở dấu nước vừa đi: mũi tên vàng nét đứt rất mảnh và ngắn. Ở ảnh 1 (Xe 2 bình 3) và ảnh 4 (Xe 1 bình 3), chấm tròn điểm xuất phát nhỏ, dễ lẫn với vạch kẻ. Ở ảnh 3, mũi tên Tốt tiến 1 gần như chỉ còn một chấm xanh nhỏ. Ảnh 2 không có dấu nước vừa đi. Chữ 楚河/漢界 khá nhạt nhưng không quan trọng.; phu_de 8: Phụ đề trắng đậm trên dải tối ở ảnh 1, 3, 4 đọc tốt và không tràn. Ảnh 1 và ảnh 4 có hai dòng dài, chữ hơi nhỏ so với bề ngang khung, cần đọc nhanh. Dải phụ đề sát mép dưới nên dễ bị thanh điều khiển của trình phát che mất.; thong_tin 5: Tên kỳ thủ, lượt và hiệp ở hai cột đọc tốt (ví dụ 'Liên Học Chính', 'Lượt 74'). Phần còn lại nhỏ và khó đọc: dòng 'MÁY CHẤM – SAU NƯỚC VỪA ĐI', 'ĐỒ THỊ LỢI THẾ…', 'Fairy-Stockfish NNUE • 1.0 triệu nút/thế' (ảnh 2, 3, 4), 'Kỳ phổ thật 1950' và nhãn 'Đỏ +/Đen −'. Đồ thị lợi thế có đường mảnh màu nhạt trên nền tối, ở ảnh 4 gần như không thấy trục giữa. Ảnh 1 có ô 'Tuyệt kỹ' tím đẹp nhưng không có đồ thị. Thanh lợi thế đỏ/xanh rất mỏng.; hoat_canh_3d 5: Có nhãn minh họa 'MINH HỌA 3D · LƯỢT…' ở ảnh 1, 2, 4 và không che bàn cờ. Tuy vậy khung quá nhỏ và rối. Ảnh 1 là đám đông binh lính cùng chiến xa, không thấy rõ Xe đỏ ăn Tốt. Ở ảnh 4, hai cỗ xe chồng lên nhau, khó phân biệt xe Đen ăn xe Đỏ. Ở ảnh 2, nhân vật bị cắt sát mép, không rõ đang minh họa gì. Ảnh 3 thay khung 3D bằng bàn cờ mini 'THẾ GỐC' với chữ quân li ti, không đọc được.; diem_dung 6: Ở ảnh 2, câu hỏi 'Quý vị sẽ đi nước nào cho Đen?' và số đếm '3' trong vòng tròn đọc được. Tuy nhiên số đếm nhỏ và cùng tông màu với dải, không nổi bật. Nhãn 'DỪNG LẠI SUY NGHĨ' cũng nhỏ. Bàn cờ không có hiệu ứng tạm dừng (tối hay viền), nên trông giống một khung thường. Gợi ý 'Lượt 14: Đen sắp đi' nằm lẫn ở cột phải với chữ nhỏ.; shorts 7: Ở ảnh 5, tiêu đề 'ĐEN ĐI NƯỚC NÀO?' lớn và rõ, bàn cờ chiếm gần trọn bề ngang, quân dễ đọc, phụ đề ba dòng đọc được. Có một mâu thuẫn: tiêu đề hỏi nước của Đen nhưng phụ đề lại nói Đỏ lên Sĩ, gây khó hiểu. Các dòng 'QUÂN ĐỎ/QUÂN ĐEN', 'Kỳ phổ thật · 1950' và 'Xem trọn ván…' quá nhỏ. Mũi tên Sĩ vẫn mảnh. Dòng cuối nằm trong vùng giao diện Shorts dễ bị che. (chi 0.0574 USD)"
+  }
+ ],
+ "vision": {
+  "ban_co": {
+   "diem": 7,
+   "loi": "Quân và chữ Hán to, rõ ở cả 5 ảnh. Điểm yếu nằm ở dấu nước vừa đi: mũi tên vàng nét đứt rất mảnh và ngắn. Ở ảnh 1 (Xe 2 bình 3) và ảnh 4 (Xe 1 bình 3), chấm tròn điểm xuất phát nhỏ, dễ lẫn với vạch kẻ. Ở ảnh 3, mũi tên Tốt tiến 1 gần như chỉ còn một chấm xanh nhỏ. Ảnh 2 không có dấu nước vừa đi. Chữ 楚河/漢界 khá nhạt nhưng không quan trọng.",
+   "sua": "Làm mũi tên nét liền dày khoảng 4–6 px, màu tương phản (vàng cam viền tối) và có đầu mũi tên rõ. Đánh dấu ô xuất phát bằng vòng tròn rỗng cỡ một quân cờ. Thêm viền sáng hoặc hào quang quanh quân vừa đi, áp dụng cho mọi màn kể cả màn dừng."
+  },
+  "phu_de": {
+   "diem": 8,
+   "loi": "Phụ đề trắng đậm trên dải tối ở ảnh 1, 3, 4 đọc tốt và không tràn. Ảnh 1 và ảnh 4 có hai dòng dài, chữ hơi nhỏ so với bề ngang khung, cần đọc nhanh. Dải phụ đề sát mép dưới nên dễ bị thanh điều khiển của trình phát che mất.",
+   "sua": "Tăng cỡ chữ khoảng 10–15% và giới hạn mỗi dòng khoảng 40 ký tự (ví dụ ảnh 4 tách 'đổi pháo lấy xe!' thành câu sau). Nâng dải phụ đề lên cách mép dưới khoảng 5% chiều cao."
+  },
+  "thong_tin": {
+   "diem": 5,
+   "loi": "Tên kỳ thủ, lượt và hiệp ở hai cột đọc tốt (ví dụ 'Liên Học Chính', 'Lượt 74'). Phần còn lại nhỏ và khó đọc: dòng 'MÁY CHẤM – SAU NƯỚC VỪA ĐI', 'ĐỒ THỊ LỢI THẾ…', 'Fairy-Stockfish NNUE • 1.0 triệu nút/thế' (ảnh 2, 3, 4), 'Kỳ phổ thật 1950' và nhãn 'Đỏ +/Đen −'. Đồ thị lợi thế có đường mảnh màu nhạt trên nền tối, ở ảnh 4 gần như không thấy trục giữa. Ảnh 1 có ô 'Tuyệt kỹ' tím đẹp nhưng không có đồ thị. Thanh lợi thế đỏ/xanh rất mỏng.",
+   "sua": "Bỏ hoặc thu gọn dòng engine và số nút. Phóng to nhãn đồ thị lên tối thiểu khoảng 14 px ở 1080p (tương đương). Tăng độ dày đường đồ thị lên 3 px kèm vùng tô màu đỏ/đen trên và dưới trục 0. Làm thanh lợi thế dày gấp đôi và kèm chữ 'Đỏ ưu/Đen ưu'."
+  },
+  "hoat_canh_3d": {
+   "diem": 5,
+   "loi": "Có nhãn minh họa 'MINH HỌA 3D · LƯỢT…' ở ảnh 1, 2, 4 và không che bàn cờ. Tuy vậy khung quá nhỏ và rối. Ảnh 1 là đám đông binh lính cùng chiến xa, không thấy rõ Xe đỏ ăn Tốt. Ở ảnh 4, hai cỗ xe chồng lên nhau, khó phân biệt xe Đen ăn xe Đỏ. Ở ảnh 2, nhân vật bị cắt sát mép, không rõ đang minh họa gì. Ảnh 3 thay khung 3D bằng bàn cờ mini 'THẾ GỐC' với chữ quân li ti, không đọc được.",
+   "sua": "Dùng góc máy cận hai quân chính, kèm tag 'XE ĐỎ' và 'XE ĐEN' hoặc biểu tượng quân cờ nổi trên đầu. Giảm vật thể nền và làm mờ hậu cảnh. Ở ảnh 3, phóng to bàn mini hoặc chỉ hiện các quân khác biệt so với biến minh họa."
+  },
+  "diem_dung": {
+   "diem": 6,
+   "loi": "Ở ảnh 2, câu hỏi 'Quý vị sẽ đi nước nào cho Đen?' và số đếm '3' trong vòng tròn đọc được. Tuy nhiên số đếm nhỏ và cùng tông màu với dải, không nổi bật. Nhãn 'DỪNG LẠI SUY NGHĨ' cũng nhỏ. Bàn cờ không có hiệu ứng tạm dừng (tối hay viền), nên trông giống một khung thường. Gợi ý 'Lượt 14: Đen sắp đi' nằm lẫn ở cột phải với chữ nhỏ.",
+   "sua": "Phóng to số đếm gấp 2–3 lần, đặt chồng giữa bàn cờ hoặc góc trên với màu vàng hay đỏ nổi và vòng tiến trình chạy. Làm tối nhẹ bàn cờ. Đưa câu đố lên thành tiêu đề lớn phía trên bàn cờ."
+  },
+  "shorts": {
+   "diem": 7,
+   "loi": "Ở ảnh 5, tiêu đề 'ĐEN ĐI NƯỚC NÀO?' lớn và rõ, bàn cờ chiếm gần trọn bề ngang, quân dễ đọc, phụ đề ba dòng đọc được. Có một mâu thuẫn: tiêu đề hỏi nước của Đen nhưng phụ đề lại nói Đỏ lên Sĩ, gây khó hiểu. Các dòng 'QUÂN ĐỎ/QUÂN ĐEN', 'Kỳ phổ thật · 1950' và 'Xem trọn ván…' quá nhỏ. Mũi tên Sĩ vẫn mảnh. Dòng cuối nằm trong vùng giao diện Shorts dễ bị che.",
+   "sua": "Đồng bộ tiêu đề với nội dung, ví dụ 'ĐỎ PHÒNG THỦ THẾ NÀO?', hoặc đổi phụ đề thành câu đố cho Đen. Tăng cỡ nhãn phụ lên khoảng 1,5 lần. Rút phụ đề còn hai dòng. Dời CTA lên trên, ngoài vùng 15% đáy màn hình."
+  }
+ },
+ "vision_mode": "api",
+ "vision_frames": [
+  "cache/ldt/LD03_vision/f0.jpg",
+  "cache/ldt/LD03_vision/f1.jpg",
+  "cache/ldt/LD03_vision/f2.jpg",
+  "cache/ldt/LD03_vision/f3.jpg",
+  "cache/ldt/LD03_vision/short.jpg"
+ ],
+ "video": "LD03_master.mp4",
+ "sha256": "746e443b24cc59db343cff743d5674933dd83d69a1eb5fb54e1b3754aa804ff9"
+}
