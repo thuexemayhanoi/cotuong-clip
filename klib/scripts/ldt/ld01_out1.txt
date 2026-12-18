@@ -1,0 +1,79 @@
+```json
+{"title": "Lâm Dịch Tiên đấu Thần Mã Vương Hạo Nhiên: Pháo đầu mở trục giữa, Xe gõ cổng cung", "chapters": {"0": "Ván cờ có thật", "1": "Pháo đầu khai cuộc", "13": "Tốt giữa vượt sông", "14": "Pháo đen chiếu tướng", "15": "Mã đỏ bắt pháo", "18": "Tranh tốt trung lộ", "22": "Bước lùi đắt giá", "23": "Pháo chồng trung lộ", "26": "Xe đen phản kích", "27": "Xe ngang nhập cuộc", "31": "Pháo lùi giữ thế", "34": "Đường chiếu bí mở", "35": "Pháo sau xuyên cung", "39": "Xe xuống đáy"}, "windows": [[14, 19], [35, 39]], "pauses": {"15": 5, "27": 5, "35": 5, "39": 5}, "branches": {"14": {"line": ["f9e8", "i0i1"], "text": ["Nếu thay bằng Sĩ 6 tiến 5, máy cho thấy Đen củng cố cung trước rồi mới tính chuyện trung lộ.", "Đỏ đáp Xe 1 tiến 1, theo máy thế cờ gần cân bằng, tốt hơn hẳn cho Đen."], "back": "Trở lại ván thật, Pháo đen đã bắn Mã đỏ và chiếu tướng."}, "15": {"line": ["f0e1", "e3e4"], "text": ["Nếu Đỏ không bắt pháo mà đi Sĩ 4 tiến 5, máy thử phương án này.", "Đen đáp Pháo 5 thoái 1, theo máy thế cờ lật hẳn, nghiêng mạnh về Đen."], "back": "Ván thật đi Mã 7 tiến 5, máy chấm nước đó tốt hơn hẳn."}, "18": {"line": ["b7b5", "a1f1"], "text": ["Nếu thay bằng Pháo 2 tiến 2, máy cho thấy Đen giữ kết cấu chặt chẽ hơn.", "Đỏ đáp Xe 9 bình 4, ưu thế của Đỏ theo máy chỉ còn nhích nhẹ."], "back": "Trở lại ván thật, Tốt 5 tiến 1 ăn tốt Đỏ."}, "22": {"line": ["b7b6", "f5g7"], "text": ["Nếu thay bằng Pháo 2 tiến 1, máy thử cho Đen giữ Mã 7 tại chỗ.", "Đỏ đáp Mã 4 tiến 3, Đỏ vẫn hơn nhưng cách biệt thu hẹp nhiều."], "back": "Ván thật, Mã 7 thoái 6 lùi về, máy chấm đây là sai lầm nặng."}, "24": {"line": ["b7b2", "e2e1"], "text": ["Nếu thay bằng Pháo 2 tiến 5, máy cho thấy Pháo đen đi sâu hơn vào đất Đỏ.", "Đỏ đáp Pháo sau thoái 1, Đỏ vẫn hơn nhưng Đen giữ được sức phản kích."], "back": "Trở lại ván thật với Pháo 2 tiến 3."}, "27": {"line": ["i2f2", "c7d5"], "text": ["Nếu Đỏ đi Xe 1 bình 4 trước, máy thử thứ tự nước ngược lại.", "Đen đáp Mã 3 tiến 4, ưu thế của Đỏ theo máy co lại rõ rệt."], "back": "Ván thật chọn Xe 9 bình 6, máy đánh giá là nước hay."}, "28": {"line": ["c7b5", "f5d6"], "text": ["Nếu thay bằng Mã 3 tiến 2, máy cho thấy Đen kịp đưa Mã về phòng thủ.", "Đỏ đáp Mã 4 tiến 6, Đỏ vẫn nắm thế nhưng Đen đỡ ngột ngạt hơn."], "back": "Trở lại ván thật, Đen đi Xe 8 tiến 1."}, "34": {"line": ["b6f6", "f5d6"], "text": ["Nếu thay bằng Xe 2 bình 6, máy cho thấy Đen chặn được đường chiếu bí.", "Đỏ đáp Mã 4 tiến 6, thế cờ vẫn nghiêng hẳn về Đỏ nhưng chưa kết thúc ngay."], "back": "Ván thật đi Pháo 2 tiến 1, mở đường chiếu bí cho Đỏ."}}}
+```
+```text
+0|A|Biệt danh Vô Địch Trung Pháo từ đâu mà có, và một ván cờ dài 39 lượt có thể kể gì về nó?
+0|A|Kỳ Đài Phong Vân xin chào quý vị, tập này tái hiện một ván cờ có thật, theo kỳ phổ lịch sử.
+0|A|Đây là ván của người thật, không phải ván máy đấu máy, và mọi nước đi trên bàn đều lấy từ kỳ phổ.
+0|A|Cầm quân Đỏ là Lâm Dịch Tiên, người Vĩnh Gia, Chiết Giang; cầm quân Đen là Vương Hạo Nhiên, người Trấn Giang, Giang Tô.
+0|A|Ván được xếp trong mục Đối cục danh gia cận đại, nhưng kho kỳ phổ không ghi tên giải, năm hay nơi đấu.
+0|A|Vì vậy tập này không gắn ván cờ vào bất kỳ giải đấu hay cuộc so tài cụ thể nào.
+0|A|Kỳ phổ ghi nhận Đỏ thắng; ván có 39 lượt và dừng ở hiệp 20, khi bên phải đi không còn nước hợp lệ.
+0|A|Kỳ phổ được đối chiếu 2 nguồn độc lập là wxf.ca và xqdao.com.
+0|A|Mỗi nước đi có ít nhất 2 nguồn trùng khớp, điểm dừng có 2 nguồn, kết quả cũng có 2 nguồn xác nhận.
+0|A|Phần chấm điểm do máy Fairy-Stockfish NNUE thực hiện sau ván, với 1000000 nút cho mỗi thế cờ.
+0|A|Máy chỉ chấm sau ván, không chọn nước; những chữ sai lầm hay nước hay là cái nhìn của máy tính ngày nay.
+0|B|Khi máy đề xuất phương án khác, tôi sẽ nói rõ đó là nhánh máy thử, không phải nước đã đi trong ván thật.
+0|A|Về bối cảnh, theo tiểu sử danh thủ cờ tướng các thời kỳ, Lâm Dịch Tiên sinh năm 1879, mất năm 1969.
+0|A|Cũng theo nguồn ấy, ông là người Vĩnh Gia, Chiết Giang, tên gốc là Cấn Quý.
+0|A|Tiểu sử đó ghi ông giỏi dùng Pháo đầu, thường ra tay trước và tấn công dữ dội, nên được gọi là Vô Địch Trung Pháo.
+0|A|Còn Vương Hạo Nhiên, theo tiểu sử danh thủ các thời kỳ, giỏi dùng Mã và có biệt danh Thần Mã.
+0|A|Nguồn ấy cũng ghi ông cùng Chu Hoán Văn và Trương Cẩm Vinh được gọi là Dương Châu tam kiệt.
+0|B|Theo bảo tàng cờ tướng Kỳ Quốc ở Thâm Quyến, giữa thập niên 1910, Vương Hạo Nhiên lên Thượng Hải đấu công khai 50 ván với Lâm Dịch Tiên.
+0|B|Cũng theo bảo tàng ấy, chung cuộc Vương Hạo Nhiên nhỉnh hơn về số ván thắng.
+0|B|Nhưng một bài tiểu sử khác lại kể Lâm Dịch Tiên có lúc bị dẫn trước, rồi gỡ lại khi đôi bên đổi lượt cầm tiên.
+0|B|Theo bài ấy, cuộc so tài giữ được thế cân bằng; như vậy các nguồn không thống nhất về kết quả chung cuộc.
+0|A|Xin nhắc lại, ván hôm nay không được ghi là thuộc cuộc đấu 50 ván ấy, nên chúng ta chỉ xem nó là một đối cục danh gia.
+0|A|Theo kỳ phổ, ván này có 8 lần ăn quân, lần cuối rơi vào lượt 38.
+0|A|Đây là tập mở màn loạt Lâm Dịch Tiên – Vô Địch Trung Pháo, nơi chúng ta soi từng nước của những ván có thật.
+0|B|Khi bàn cờ hiện ra Pháo đầu, Xe ngang hay Mã bàn đầu, tôi sẽ chỉ rõ quân nào đứng ở đâu và nhằm tác dụng gì.
+0|A|Mời quý vị cùng vào bàn cờ.
+1|A|Hiệp 1, Lâm Dịch Tiên mở màn bằng Pháo 8 bình 5, dựng ngay Pháo đầu nhắm thẳng tốt giữa, trùng nước máy chọn.
+2|A|Đen đáp Mã 2 tiến 3, Mã lên che tốt giữa trước họng Pháo đầu, là nước máy chọn, thế cờ nhích nhẹ về Đỏ.
+3|A|Sang hiệp 2, Đỏ ra Mã 8 tiến 7 phía trái; máy thích Mã 2 tiến 3 hơn nhưng chênh lệch rất nhỏ.
+4|B|Đen đáp Xe 1 bình 2, đưa Xe góc đứng sau Pháo trên lộ 2, sẵn sàng phản tiên nơi cánh phải của mình.
+5|A|Xe 9 tiến 1 nâng Xe trái lên để sẵn đường đi ngang; máy thích Xe 9 bình 8 hơn, thế cờ nhích sang Đen.
+6|B|Đen đẩy Tốt 3 tiến 1, mở lối cho Mã cánh phải, đúng nước máy chọn, thế cờ trở về cân bằng.
+7|A|Đỏ xuất nốt Mã 2 tiến 3, cả cặp Mã đã ra trận; máy thích Tốt 3 tiến 1 hơn, chênh lệch không đáng kể.
+8|A|Đen đáp Mã 8 tiến 7, cả cặp Mã đen dựng thế bình phong che trung lộ, đúng như nước máy chọn.
+9|B|Đỏ đẩy Tốt 5 tiến 1, mở màn tấn công trung lộ; máy thích Tốt 3 tiến 1 hơn, thế cờ nhích về Đen.
+10|A|Đen lên Tượng 7 tiến 5 gia cố trung lộ; máy thích Sĩ 6 tiến 5 hơn, nhưng thế cờ gần như không đổi.
+11|A|Đỏ đi Mã 3 tiến 5, Mã đứng ngay sau tốt giữa thành thế Mã bàn đầu, trùng nước máy chọn, thế cờ gần cân bằng.
+12|B|Đen đáp Pháo 8 tiến 4, Pháo luồn sâu vào hàng tốt Đỏ; máy thích Sĩ 6 tiến 5 hơn, thế nhích nhẹ về Đen.
+13|A|Hiệp 7, Đỏ tiếp tục Tốt 5 tiến 1, tốt giữa vượt sông, trùng nước máy chọn và thế cờ gần cân bằng.
+13|A|Pháo đầu, Mã bàn đầu và tốt giữa giờ xếp thành một trục dọc nhắm thẳng về phía cung Đen.
+13|B|Nhưng xin quý vị nhìn khẩu Pháo đen đang nằm trong hàng tốt Đỏ, cùng hàng với Mã giữa.
+14|C|Pháo 8 bình 5, ám khí phóng ngang! Pháo đen bắn qua ngòi tốt, ăn Mã giữa của Đỏ rồi chiếu tướng!
+14|A|Sau nước này, điểm máy đổi chiều mạnh, thế cờ chuyển sang nghiêng về Đỏ, và máy đánh giá đây là nước kém chính xác.
+14|A|Máy thích Sĩ 6 tiến 5 hơn, tức là củng cố cung trước, giữ thế cờ gần cân bằng.
+14|B|Trên giấy, Đỏ còn 1 mã còn Đen vẫn đủ 2 mã, nhưng khẩu Pháo vừa ăn lại đứng sâu trong đất Đỏ.
+14|C|Cung Đỏ bị xé toang trên trục giữa, nước giải chiếu sắp tới sẽ quyết định hướng đi của thế trận!
+14|B|Nếu cầm quân Đỏ, quý vị sẽ đáp nước nào?
+15|C|Mã 7 tiến 5, Mã trái tung khinh công vào giữa, ăn gọn khẩu Pháo đen vừa chiếu!
+15|A|Máy đánh giá đây là nước hay: trùng nước máy chọn và hơn hẳn mọi phương án còn lại.
+15|A|Quân số trở lại thăng bằng, Đỏ còn 1 mã và 2 pháo, Đen còn 2 mã và 1 pháo.
+15|A|Mã mới đứng đúng ô Mã bàn đầu vừa mất, trục giữa của Đỏ được khôi phục, thế cờ nghiêng về Đỏ.
+15|B|Vì sao không chống Sĩ cho an toàn? Theo máy, chống Sĩ thì Pháo đen kịp lùi về, giữ phần hơn quân.
+15|B|Nước bắt quân đơn giản nhất ở đây lại chính là nước chính xác nhất.
+16|A|Đen đáp Xe 9 bình 8, Xe cánh trái dạt sang lộ 8 vừa trống sau khi Pháo rời đi, đúng nước máy chọn.
+16|A|Thế cờ vẫn nghiêng về Đỏ, nhưng Xe đen giờ đã có đường dọc thoáng để tham chiến.
+16|B|Xe đen như kiếm vừa tuốt khỏi vỏ, chĩa thẳng xuống cánh phải của Đỏ.
+17|A|Hiệp 9, Đỏ đi Xe 1 tiến 2, nâng Xe phải lên để sẵn đường đi ngang, một thế Xe ngang quen thuộc.
+17|B|Máy thích Xe 1 bình 2 hơn, đặt Xe đối mặt trực diện với Xe đen trên cùng lộ.
+17|A|Chênh lệch giữa đôi phương án không lớn, thế cờ vẫn nghiêng về Đỏ.
+18|B|Đen đáp Tốt 5 tiến 1, tốt giữa tiến lên ăn tốt Đỏ đã vượt sông, giành lại thế hơn tốt.
+18|A|Đỏ còn 4 tốt, Đen vẫn đủ 5 tốt, nhưng điểm máy lại đổi chiều mạnh và nghiêng hẳn về Đỏ.
+18|A|Máy đánh giá đây là nước kém chính xác, vì con tốt vừa ăn đứng trơ trọi trên trục giữa, ngay trước họng Pháo đầu.
+18|A|Máy thích Pháo 2 tiến 2 hơn, giữ chắc cánh phải và để Đỏ chỉ còn nhỉnh nhẹ.
+18|C|Ăn được tốt giữa, nhưng trục giữa của Đen phơi ra trước khẩu ám khí đang chờ sẵn!
+18|B|Cả Đỏ lẫn Đen đều đặt cược vào trục giữa, và ở đó Pháo đầu Đỏ đang chiếm lợi thế.
+19|C|Pháo 5 tiến 3, ám khí bay qua ngòi Mã, ăn tốt giữa rồi chiếu thẳng vào cung Đen!
+19|A|Đây đúng là nước máy chọn, số tốt trở lại cân bằng, mỗi bên còn 4 tốt.
+19|A|Đỏ vẫn đủ 2 xe, 1 mã, 2 pháo; Đen còn 2 xe, 2 mã, 1 pháo, thế cờ nghiêng hẳn về Đỏ.
+19|A|Mã giữa vừa giữ trục, vừa làm ngòi cho Pháo đầu, đúng kiểu tấn công trung lộ của thế Pháo đầu, Mã bàn đầu.
+19|B|Đen phải giải chiếu ngay; chỗ chen quân vào trục giữa không nhiều, và lựa chọn nào cũng để lại dấu vết trong cung.
+19|C|Pháo đầu đứng giữa trận, cả cung Đen phải dè chừng!
+20|A|Hiệp 10, Đen đáp Sĩ 6 tiến 5, Sĩ lên giữa cung chặn đường chiếu, đúng nước máy chọn.
+20|A|Tượng và Sĩ giờ chồng lên nhau trên trục giữa, cung Đen kín nhưng cũng chật.
+20|A|Thế cờ vẫn nghiêng về Đỏ, dù Đen đã gỡ lại đôi chút.
+```

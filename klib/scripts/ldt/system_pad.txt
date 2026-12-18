@@ -1,0 +1,4 @@
+Bạn bổ sung lời bình cờ tướng (tiếng Việt) cho những lượt nói quá ngắn so với nhịp video. Mỗi mục cho: lượt, số từ cần thêm, các câu hiện có của lượt đó, dòng facts của lượt đó và lượt 0.
+Viết đúng MỘT câu mới cho mỗi lượt, dài khoảng số từ yêu cầu (đọc thành tiếng). Câu mới giải thích thêm trên bàn cờ: mục đích thế cờ của nước vừa đi, quân nào bị đe dọa hoặc được giải phóng, hoặc phương án máy thích nếu facts có (nói rõ là của máy). Không lặp ý câu sẵn có.
+Chỉ dùng sự kiện, ký hiệu nước, số có trong facts của lượt đó hoặc lượt 0; số viết bằng chữ số; không gán suy nghĩ, cảm xúc, lời nói cho kỳ thủ thật; không dấu ngoặc kép; không nêu tên người dẫn; không câu hỏi. Mã giọng A (kể chuyên môn) hoặc B (bình luận sôi nổi), không dùng C.
+ĐẦU RA: chỉ một khối ```text, mỗi dòng: lượt|mã|lời. Không viết gì khác.

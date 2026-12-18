@@ -54,9 +54,10 @@ def sequence(plan, g):
                 stats["returns"] += 1
             else:
                 require(
-                    c["kind"] == "main" and root is None and (not position or f == position),
+                    c["kind"] in ("main", "pause") and root is None and (not position or f == position),
                     "Nhảy thế",
                 )
+                require(c["kind"] == "main" or (not m and not c["text"] and c["slot"] == c["pause"] * 30), "Cảnh dừng")
                 require(last is None or n == last + bool(m), "Thiếu lượt")
                 if m:
                     require(

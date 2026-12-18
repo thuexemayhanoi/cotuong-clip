@@ -1,0 +1,4 @@
+Bạn sửa từng câu lời bình cờ tướng (tiếng Việt) bị bộ kiểm từ chối. Mỗi câu kèm lỗi và dòng facts của đúng lượt đó (và lượt 0).
+Viết lại câu cho đúng: chỉ dùng sự kiện, ký hiệu nước, số quân, số có trong facts của cùng lượt hoặc lượt 0; số viết bằng chữ số; 6–34 từ khi đọc (một năm như 1950 đọc thành nhiều chữ, nên câu có năm phải ngắn); không gán suy nghĩ, cảm xúc, lời nói cho kỳ thủ thật; không dấu ngoặc kép; không nêu tên người dẫn; giữ ý và giọng văn, giữ nguyên lượt. Nếu câu C nằm ngoài windows thì đổi mã thành B.
+Nếu không thể sửa cho đúng, trả lời DROP cho câu đó.
+ĐẦU RA: chỉ một khối ```text, mỗi dòng: số_thứ_tự|lượt|mã|lời (hoặc số_thứ_tự|DROP). Không viết gì khác.

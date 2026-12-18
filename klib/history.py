@@ -1,4 +1,4 @@
-"""Ván lịch sử có thật cho series Tam Hùng Kỳ Đài. Máy chỉ chấm điểm, không chọn nước.
+"""Ván lịch sử có thật cho các loạt kỳ phổ (Tam Hùng Kỳ Đài, Lâm Dịch Tiên – Vô Địch Trung Pháo). Máy chỉ chấm điểm, không chọn nước.
 
 Kỳ phổ gốc nằm trong Git (klib/records/<MÃ>.json): người chơi, giải, năm, kết quả, chuỗi nước
 và các nguồn đã đối chiếu. Một kỳ phổ chỉ được dùng khi ít nhất hai trang độc lập cho đúng cùng
@@ -69,7 +69,9 @@ def verify(data):
         require(p["name"] and p["zh"] and p["team"], ("Thiếu tên người chơi", side))
     require(data["red"]["zh"] != data["black"]["zh"], "Hai bên trùng người")
     require(data["result"] in RESULTS, "Kết quả")
-    require(isinstance(data["year"], int) and data["event"] and data["event_zh"], "Giải và năm")
+    # Năm phải là số; ván cổ không rõ năm thì để null và ghi "era" đúng như nguồn phân loại (ví dụ: cận đại).
+    require((isinstance(data["year"], int) or (data["year"] is None and data.get("era"))) and data["event"] and data["event_zh"],
+            "Giải và năm")
     fen = START
     for i, m in enumerate(data["moves"]):
         require(m in legal(fen), ("Nước không hợp lệ", i + 1, m))
@@ -95,6 +97,11 @@ def record(rid):
     return data
 
 
+def when(h):
+    """Nhãn thời điểm in lên hình: năm nếu có, không thì thời kỳ theo nguồn (không đoán năm)."""
+    return str(h["year"]) if h.get("year") else h.get("era", "")
+
+
 def players(data):
     return [data["red"]["name"], data["black"]["name"]]
 
@@ -110,7 +117,15 @@ def analyse(rid, nodes=NODES, threads=1):
     moves = data["moves"]
     searches = []
     with UCI(dest / "analysis.uci", threads=threads, hash_mb=256) as engine:
+        last = START
+        for m in moves:
+            last = step(last, m)
         for i in range(len(moves) + 1):
+            if i == len(moves) and not legal(last):
+                # Ván dừng ở thế hết nước (bị chiếu bí hoặc bị vây): không có gì để máy tìm.
+                searches.append(terminal(last))
+                print(i, "hết nước", flush=True)
+                break
             engine.new()
             searches.append(engine.search(moves[:i], start=START, nodes=nodes, multi=MULTI))
             print(i, searches[-1]["bestmove"], searches[-1]["pv"][0]["kind"], searches[-1]["pv"][0]["value"], flush=True)
@@ -179,9 +194,20 @@ def audit(rid):
         require(r["capture"] == board(fen).get(m[2:]) and r["check"] == ff.gives_check(V, fen, [up(m)]), "Chiếu/ăn")
         checked(r["search"], g, moves[:i], fen, dest)
         fen = r["after"]
-    checked(g["final"], g, moves, fen, dest)
+    if g["final"].get("terminal"):
+        require(not legal(fen) and g["final"] == terminal(fen), "Thế cuối hết nước")
+    else:
+        checked(g["final"], g, moves, fen, dest)
     g["history"] = public(data)
     return g
+
+
+def terminal(fen):
+    """Thế cuối không còn nước hợp lệ: bên phải đi thua (luật cờ tướng). Điểm ghi như chiếu bí ngay cho bên kia."""
+    side = fen.split()[1]
+    win = 1 if side == "b" else -1  # dương là có lợi cho Đỏ
+    return {"terminal": "no_legal_moves", "fen": fen, "bestmove": "", "pv": [{"line": [""], "kind": "mate", "value": -1}],
+            "winner": "w" if win > 0 else "b"}
 
 
 def checked(s, g, history, fen, dest):
@@ -199,7 +225,7 @@ def checked(s, g, history, fen, dest):
 
 def public(data):
     """Phần metadata đi vào plan và bảng sự kiện (không kèm chuỗi nước)."""
-    keys = ("id", "red", "black", "event", "event_zh", "year", "date", "place", "round", "result", "context", "notes")
+    keys = ("id", "red", "black", "event", "event_zh", "year", "era", "date", "place", "round", "result", "context", "notes")
     out = {k: data.get(k) for k in keys}
     plies, ends, results = support(data)
     counted = set().union(*plies.values())

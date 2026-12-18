@@ -250,7 +250,18 @@ def fx(track, c, style, rng):
             s += 0.04 * np.sin(2 * np.pi * f * u) * np.exp(-5 * u)
 
 
-def narration(c, style, lead):
+def battle_voice(c, speed):
+    """Nhịp chiến quốc theo tình huống. Giữ cao độ của preset và lời đã duyệt."""
+    if c["role"] == "climax":
+        return 0.96
+    if c["kind"] == "return" or c["text"].rstrip().endswith("?"):
+        return 0.95
+    if c["check"] or c["capture"]:
+        return 1.075 if c["role"] == "story" else 1.025
+    return 1.035 if c["role"] == "story" else speed
+
+
+def narration(c, style, lead, battle=False):
     text = c["text"]
     if not text:
         return np.zeros(0)
@@ -260,9 +271,16 @@ def narration(c, style, lead):
     require(hz == RATE and a.ndim == 1 and a.dtype == np.int16, "WAV MC")
     preset, speed, temp = direction(style, role)
     speed *= 1.018 if c["capture"] else (0.977 if text.endswith("?") else 1)
+    if battle:
+        speed = battle_voice(c, speed)
     speed = max(speed, len(a) / ((c.get("slot", 9999) - lead - 4) * BLOCK))
     require(0.90 <= speed <= 1.13, "Biên tập lại câu quá dài")
     # atempo giữ cao độ và thanh điệu. Không cắt đuôi từ.
+    color = ""
+    if battle:
+        # Nhấn độ rõ của phụ âm, nén nhẹ đỉnh câu, giữ thanh điệu tiếng Việt.
+        color = (",equalizer=f=2600:t=q:w=1.1:g=1.8,"
+                 "acompressor=threshold=0.16:ratio=1.8:attack=12:release=110")
     pcm = subprocess.check_output(
         [
             "ffmpeg",
@@ -271,7 +289,7 @@ def narration(c, style, lead):
             "-i",
             str(path),
             "-af",
-            f"highpass=f=75,atempo={speed:.5f}",
+            f"highpass=f=75,atempo={speed:.5f}{color}",
             "-f",
             "f32le",
             "-",
@@ -287,9 +305,13 @@ def narration(c, style, lead):
 def mix(plan, path):
     style = plan["style"]
     sample = plan["format"] == "sample"
+    battle = plan.get("delivery") == "chien_quoc"
+    if battle:
+        require(style == "M" and not sample, "Nhịp chiến quốc cần bản phối M không khóa thời gian mẫu")
     rng = np.random.default_rng(118)
     frame = 0
     chunks = []
+    durations = []
     previous = None
     for i, c in enumerate(plan["scenes"]):
         # Tập phối M: giọng theo vai trò câu, nhạc và hiệu ứng theo diễn biến (c["theme"]).
@@ -298,8 +320,18 @@ def mix(plan, path):
         lead = (9 if tone == "C" else 6) if accent else (6 if c["move"] else 4)
         if sample:
             c["slot"] = DURATIONS[i]
-        voice = narration(c, style, lead)
+        if battle and c["text"] and "slot" not in c:
+            if accent:
+                lead = HIT + 2 if c["move"] else 12
+            elif c["kind"] == "return":
+                lead = 10
+        voice = narration(c, style, lead, battle)
         tail = 12 if c["text"].endswith("?") or accent else 6
+        if battle and c["text"] and "slot" not in c:
+            if accent or c["text"].endswith("?"):
+                tail = 16
+            elif c["capture"]:
+                tail = 5
         duration = c.get(
             "slot",
             max(
@@ -307,6 +339,12 @@ def mix(plan, path):
                 lead + math.ceil(len(voice) / BLOCK) + tail,
             ),
         )
+        if c.get("pace_min") and "slot" not in c:
+            # Lượt quá ngắn so với nhịp tối thiểu: đệm nhạc cuối lượt, tối đa 2,5 giây (không kéo dài bằng cảnh chờ).
+            spent = sum(durations[c["pace_from"]:i]) + duration
+            if spent < c["pace_min"]:
+                duration += min(c["pace_min"] - spent, 75)
+        durations.append(duration)
         total = duration * BLOCK
         start = lead * BLOCK
         stop = start + len(voice)

@@ -207,3 +207,41 @@ def test_balanced_3d_chunks(frames):
     assert [f for a, b in parts for f in range(a, b + 1)] == list(range(frames))
     if frames >= 240:
         assert len(parts) % 4 == 0
+
+
+def test_historical_panel_and_pip_survive_split(tmp_path, monkeypatch):
+    import json
+    from engine import START
+    from . import studio
+    from .parallel import render_parts
+    from .render_cache import key
+
+    clip = tmp_path / "clip.mp4"
+    make(clip, 6)
+    monkeypatch.setattr(studio, "OUT", tmp_path)
+    (tmp_path / "LDtest.pip.json").write_text(json.dumps([
+        {"file": str(clip), "from": 12, "to": 18}]))
+    scenes = [dict(kind=k, ply=1, after=START, from_frame=i*10, to_frame=i*10+10)
+              for i, k in enumerate(("main", "variation", "return"))]
+    plan = dict(episode="LDtest", frames=30, scenes=scenes,
+                _panel=([("cp", 0), ("cp", 70)], 500000, 0, False))
+    parts = list(render_parts(plan, 10))
+    assert [studio.Engine(p).last for p in parts] == [0, 1, 1]
+    assert [len(studio.Pip(p).clips) for p in parts] == [0, 1, 0]
+    pip = studio.Pip(parts[1])
+    assert pip.frame(pip.covers(14, 1), 14).size == (96, 64)
+    make(clip, 7)
+    changed = list(render_parts(plan, 10))
+    assert [key(a) != key(b) for a, b in zip(changed, parts)] == [False, True, False]
+
+
+def test_same_ply_keeps_move_in_followup_part():
+    from engine import START, legal
+    from .studio import played
+    from .parallel import render_parts
+
+    first = dict(kind="main", ply=1, before=START, move=legal(START)[0], from_frame=0, to_frame=10)
+    second = dict(first, from_frame=10, to_frame=20, move="")
+    plan = dict(scenes=[first, second], frames=20)
+    a, b = render_parts(plan, 10)
+    assert played(plan) == played(a) == played(b) and played(b)[1]

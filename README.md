@@ -140,3 +140,5 @@ Xem [báo cáo hiệu năng](PERFORMANCE_REPORT.md), [số đo từng checkpoint
 - V5 dùng `python -m klib.studio out/v5/PV01.json` khi có plan, giọng và hồ sơ ván. V6 dùng `python -m v6.make PV01 --from 30804 --to 33054 --tag PV01_end` sau khi có timeline và WAV. Chỉ dùng tên đầu ra mới.
 - Với Linux, Mesa, Xvfb và Chromium, dùng `LP_NUM_THREADS=1 XQ_CPU_RENDERER=llvmpipe xvfb-run -a python -m v6.make PV01 --from 30804 --to 33054 --tag PV01_mesa`. Có thể chỉ định `CHROMIUM=/usr/bin/chromium`. Mặc định là SwiftShader. Chỉ tăng số thợ trong giới hạn CPU và RAM.
 - Khi tiến trình bị gián đoạn trước niêm phong, chạy lại cùng lệnh và giữ cache. Mỗi đoạn được kiểm SHA và số khung. Đoạn thiếu hoặc sai sẽ được dựng lại. Khi đã có bản niêm phong, bảo toàn bản đó. Giao hàng vẫn cần hậu kiểm tên MC, logic cờ, bản quyền và duyệt hình tiếng.
+
+Nghe thử cách bình luận kiếm hiệp và chiến quốc trên đoạn đổi xe PV01 bằng [hướng dẫn Chiến Quốc](PERFORMANCE_REPORT.md#chạy-thử-giọng-cục-bộ). Kịch bản ở [klib/scripts/vo/chien_quoc.txt](klib/scripts/vo/chien_quoc.txt). Phối M nhận tùy chọn `"delivery": "chien_quoc"` để đổi nhịp dẫn, giữ preset và không đổi nước đi.

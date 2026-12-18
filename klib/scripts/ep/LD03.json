@@ -1,0 +1,219 @@
+{
+ "code": "LD03",
+ "source": "history/LD03",
+ "history": "LD03",
+ "brand": "Lâm Dịch Tiên – Vô Địch Trung Pháo",
+ "title": "Lâm Dịch Tiên cầm Đen: Pháo đầu đối Pháo đầu và ván cờ lật ngược nhiều lần",
+ "opening": "",
+ "seconds": [
+  900,
+  1790
+ ],
+ "want": 2066,
+ "chapters": {
+  "0": "Ván cờ có thật",
+  "1": "Pháo đầu đối Pháo đầu",
+  "9": "Xe Đỏ lấy tốt",
+  "13": "Tranh tiên cánh biên",
+  "23": "Đen giành quyền chủ động",
+  "29": "Mã Đen vào trung lộ",
+  "37": "Mã Đỏ lao lên",
+  "40": "Thế cờ lật ngược",
+  "46": "Sai lầm nối sai lầm",
+  "51": "Đổi pháo giữa bàn",
+  "55": "Đen siết cánh trái",
+  "62": "Pháo Đen vượt ải",
+  "71": "Ăn xe đổi chiều",
+  "77": "Chiếu tướng cuối ván"
+ },
+ "windows": [
+  [
+   9,
+   12
+  ],
+  [
+   19,
+   23
+  ],
+  [
+   24,
+   28
+  ],
+  [
+   50,
+   54
+  ],
+  [
+   69,
+   74
+  ],
+  [
+   77,
+   82
+  ]
+ ],
+ "branches": {
+  "37": {
+   "line": [
+    "g4g5",
+    "f3g3"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Tốt 3 tiến 1, máy thử đẩy tốt qua sông.",
+    "Đen đáp Xe 6 bình 7, máy chấm thế cờ chỉ nhích nhẹ về Đen."
+   ],
+   "back": "Trở về ván thật, Đỏ đã đi Mã 3 tiến 2."
+  },
+  "47": {
+   "line": [
+    "g6f6",
+    "d9e8"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Tốt 3 bình 4, máy thử cho tốt đi ngang áp sát.",
+    "Đen đáp Sĩ 4 tiến 5, máy chấm thế cờ nghiêng hẳn về Đỏ."
+   ],
+   "back": "Trở về ván thật, Đỏ đã đi Pháo 4 bình 3."
+  },
+  "55": {
+   "line": [
+    "a3c2",
+    "a5g5"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Mã 9 thoái 7, máy thử rút mã về giữ nhà.",
+    "Đen đáp Xe 1 bình 7, máy chấm thế cờ gần cân bằng."
+   ],
+   "back": "Trở về ván thật, Đỏ đã đi Xe 9 bình 8."
+  },
+  "71": {
+   "line": [
+    "f4f6",
+    "e3e6"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Xe 4 tiến 2, máy thử đẩy xe lên phía trước.",
+    "Đen đáp Pháo trước thoái 3, máy chấm Đen vẫn hơn rõ nhưng nhẹ hơn nước đã đi."
+   ],
+   "back": "Trở về ván thật, Đỏ đã đi Xe 8 tiến 5."
+  },
+  "75": {
+   "line": [
+    "f3e5",
+    "c4c3"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Mã 4 tiến 5, máy thử đưa mã vào trung lộ.",
+    "Đen đáp Xe 3 tiến 1, máy chấm thế cờ vẫn nghiêng hẳn về Đen."
+   ],
+   "back": "Trở về ván thật, Đỏ đã lùi Pháo 5 thoái 1."
+  }
+ },
+ "pauses": {
+  "14": 5,
+  "30": 5,
+  "38": 5,
+  "56": 5
+ },
+ "pace": {
+  "classes": {
+   "1": "opening",
+   "2": "opening",
+   "3": "opening",
+   "4": "opening",
+   "5": "opening",
+   "6": "opening",
+   "7": "opening",
+   "8": "opening",
+   "9": "middle",
+   "10": "key",
+   "11": "opening",
+   "12": "opening",
+   "13": "key",
+   "14": "key",
+   "15": "middle",
+   "16": "middle",
+   "17": "middle",
+   "18": "middle",
+   "19": "middle",
+   "20": "middle",
+   "21": "key",
+   "22": "key",
+   "23": "key",
+   "24": "middle",
+   "25": "key",
+   "26": "middle",
+   "27": "middle",
+   "28": "middle",
+   "29": "key",
+   "30": "key",
+   "31": "key",
+   "32": "middle",
+   "33": "key",
+   "34": "key",
+   "35": "middle",
+   "36": "key",
+   "37": "key",
+   "38": "key",
+   "39": "middle",
+   "40": "key",
+   "41": "key",
+   "42": "middle",
+   "43": "key",
+   "44": "middle",
+   "45": "middle",
+   "46": "key",
+   "47": "key",
+   "48": "key",
+   "49": "middle",
+   "50": "key",
+   "51": "middle",
+   "52": "key",
+   "53": "key",
+   "54": "middle",
+   "55": "key",
+   "56": "key",
+   "57": "middle",
+   "58": "key",
+   "59": "key",
+   "60": "middle",
+   "61": "key",
+   "62": "key",
+   "63": "middle",
+   "64": "middle",
+   "65": "key",
+   "66": "middle",
+   "67": "middle",
+   "68": "key",
+   "69": "key",
+   "70": "middle",
+   "71": "key",
+   "72": "key",
+   "73": "key",
+   "74": "key",
+   "75": "key",
+   "76": "key",
+   "77": "key",
+   "78": "key",
+   "79": "key",
+   "80": "middle",
+   "81": "key",
+   "82": "key"
+  },
+  "seconds": {
+   "opening": [
+    5,
+    8
+   ],
+   "middle": [
+    10,
+    20
+   ],
+   "key": [
+    20,
+    40
+   ]
+  }
+ },
+ "engine_panel": true
+}

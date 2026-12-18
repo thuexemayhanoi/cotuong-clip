@@ -107,3 +107,7 @@ Năm khung chung 576×928, AI đấu AI. Thời gian renderAt gồm lần khởi
 ## PERF-P07 • AAC và kết quả cuối vòng đo V5
 
 [Đối chứng](v6/evidence/performance/P07.json) · [Điều kiện đo](PERFORMANCE_REPORT.md). 15 giây 12,324 giây (2,59×), 75 giây 36,785 giây (2,23×), dọc 43,27 giây 23,897 giây (2,34×), tập 18 phút 21,8 giây 368,690 giây (2,82×). Cổng MC tách riêng, 256,6 giây cho tập dài. Luồng AAC trùng nền, bốn MP4 trùng SHA với P06. Đây là V5, các phép đo 3D V6 ở P05.
+
+## PERF-P08 • Sau tích hợp V6 và nhịp chiến quốc
+
+[Mẫu hồi quy 15 giây và âm thanh](v6/evidence/performance/P08.json). Dựng 14,611 giây, ghép lại hình 0,258 giây với giao diện mới. WAV thử 46,7 giây ở 48 kHz đạt −14,1 LUFS. Kết quả đo bốn độ dài P07 và hai đoạn 3D P05 giữ riêng theo phiên bản.

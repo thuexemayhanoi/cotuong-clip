@@ -139,7 +139,7 @@ def build(sample: str, qa_files: list[str], dest: Path):
         n[(d.get("label"), d.get("model"))] += 1
     rows = [[k[0], k[1], n[k], round(v, 4)] for k, v in sorted(cost.items(), key=lambda x: -x[1])]
     rows.append(["TỔNG V6", "", sum(n.values()), round(sum(cost.values()), 4)])
-    rows.append(["Trần V6 được duyệt", "", "", 30.0])
+    rows.append(["Trần V6 + Lâm Dịch Tiên được duyệt", "", "", 40.0])
     sheet(wb, "Chi_phi_API", ["Việc", "Mô hình", "Số lệnh", "USD"], rows, [34, 20, 10, 12])
 
     from .perf_matrix import add_measurements

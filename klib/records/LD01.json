@@ -1,0 +1,116 @@
+{
+ "id": "LD01",
+ "red": {
+  "name": "Lâm Dịch Tiên",
+  "zh": "林弈仙",
+  "team": "Vĩnh Gia, Chiết Giang"
+ },
+ "black": {
+  "name": "Vương Hạo Nhiên",
+  "zh": "王浩然",
+  "team": "Trấn Giang, Giang Tô"
+ },
+ "event": "Đối cục danh gia cận đại (kho kỳ phổ không ghi tên giải, năm hay nơi đấu)",
+ "event_zh": "近代名家对局",
+ "year": null,
+ "date": null,
+ "place": null,
+ "round": null,
+ "result": "1-0",
+ "moves": [
+  "b2e2",
+  "b9c7",
+  "b0c2",
+  "a9b9",
+  "a0a1",
+  "c6c5",
+  "h0g2",
+  "h9g7",
+  "e3e4",
+  "g9e7",
+  "g2e3",
+  "h7h3",
+  "e4e5",
+  "h3e3",
+  "c2e3",
+  "i9h9",
+  "i0i2",
+  "e6e5",
+  "e2e5",
+  "f9e8",
+  "e3f5",
+  "g7f9",
+  "h2e2",
+  "b7b4",
+  "e5e4",
+  "b9b6",
+  "a1d1",
+  "h9h8",
+  "i2f2",
+  "c5c4",
+  "e4e3",
+  "c7b5",
+  "d1f1",
+  "b4b3",
+  "e2e7",
+  "f9e7",
+  "f5e7",
+  "c9e7",
+  "f2f9"
+ ],
+ "sources": [
+  {
+   "site": "wxf.ca",
+   "url": "https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb",
+   "note": "Kho ván cao thủ lấy từ wxf.ca, bản sao trong wukong-xiangqi (MIT), tệp games_html/26459.html: China LIN YiXian (W) China WANG HaoRan. Kho không ghi tên giải (NA).",
+   "moves": "b2e2b9c7b0c2a9b9a0a1c6c5h0g2h9g7e3e4g9e7g2e3h7h3e4e5h3e3c2e3i9h9i0i2e6e5e2e5f9e8e3f5g7f9h2e2b7b4e5e4b9b6a1d1h9h8i2f2c5c4e4e3c7b5d1f1b4b3e2e7f9e7f5e7c9e7f2f9",
+   "ends_at": 39,
+   "result": "1-0"
+  },
+  {
+   "site": "xqdao.com",
+   "url": "https://m.xqdao.com/qipu/show/54471/",
+   "note": "Trang kỳ phổ xqdao.com số 54471: 永嘉 林弈仙 胜 镇江 王浩然, mục 近代名家对局. Dữ liệu ghi định dạng DhtmlXQ của dpxq.com.",
+   "moves": "b2e2b9c7b0c2a9b9a0a1c6c5h0g2h9g7e3e4g9e7g2e3h7h3e4e5h3e3c2e3i9h9i0i2e6e5e2e5f9e8e3f5g7f9h2e2b7b4e5e4b9b6a1d1h9h8i2f2c5c4e4e3c7b5d1f1b4b3e2e7f9e7f5e7c9e7f2f9",
+   "ends_at": 39,
+   "result": "1-0"
+  },
+  {
+   "site": "xqdao.com",
+   "url": "https://m.xqdao.com/qipu/show/68151/",
+   "note": "Trang kỳ phổ xqdao.com số 68151: 第2局 永嘉林奕仙(先胜) 镇江王浩然, mục 奕乘. Dữ liệu ghi định dạng DhtmlXQ của dpxq.com. Bản trong sách 弈乘 (ván 2): trùng 24 lượt đầu, tới lượt 24 ghi 以下略 (lược phần sau), tiêu đề ghi Lâm cầm tiên thắng.",
+   "moves": "b2e2b9c7b0c2a9b9a0a1c6c5h0g2h9g7e3e4g9e7g2e3h7h3e4e5h3e3c2e3i9h9i0i2e6e5e2e5f9e8e3f5g7f9h2e2b7b4",
+   "ends_at": 24,
+   "result": "1-0"
+  }
+ ],
+ "context": [
+  {
+   "text": "Theo tiểu sử danh thủ cờ tướng các thời kỳ, Lâm Dịch Tiên sinh năm 1879, mất năm 1969, người Vĩnh Gia, Chiết Giang; tên gốc là Cấn Quý.",
+   "url": "http://m.gdchess.com/Show.asp?id=1962"
+  },
+  {
+   "text": "Cũng theo tiểu sử đó, ông giỏi dùng Pháo đầu, thường ra tay trước và tấn công dữ dội, nên được gọi là Vô Địch Trung Pháo.",
+   "url": "http://m.gdchess.com/Show.asp?id=1962"
+  },
+  {
+   "text": "Theo bảo tàng cờ tướng Kỳ Quốc ở Thâm Quyến, giữa thập niên 1910 Vương Hạo Nhiên lên Thượng Hải đấu công khai 50 ván với Lâm Dịch Tiên và thắng nhiều hơn một ván.",
+   "url": "http://xqmuseum.cn/articledetail/95.html"
+  },
+  {
+   "text": "Một bài tiểu sử khác lại kể Lâm Dịch Tiên có lúc bị dẫn trước, rồi gỡ lại khi hai bên đổi lượt cầm tiên và giữ được thế cân bằng; hai nguồn không thống nhất kết quả chung cuộc.",
+   "url": "https://www.newton.com.tw/wiki/%E6%9E%97%E5%BC%88%E4%BB%99"
+  },
+  {
+   "text": "Tiểu sử danh thủ các thời kỳ ghi Vương Hạo Nhiên giỏi dùng Mã, có biệt danh Thần Mã, cùng Chu Hoán Văn và Trương Cẩm Vinh được gọi là Dương Châu tam kiệt.",
+   "url": "http://m.gdchess.com/Show.asp?id=1962"
+  }
+ ],
+ "notes": [
+  "Bản sách 弈乘 dừng ở lượt 24 với ghi chú lược phần sau, không mâu thuẫn với bản đủ 39 lượt của wxf.ca và xqdao.com (mục 近代名家对局).",
+  "Không rõ năm, nơi đấu hay ván này có thuộc cuộc đấu 50 ván ở Thượng Hải hay không; lời bình không được gán ván vào cuộc đấu đó.",
+  "Độc lập nguồn: xqdao.com ghi dữ liệu theo định dạng của dpxq.com; kho wxf.ca không ghi nguồn gốc. Hai trang cho chuỗi nước trùng từng ký tự, nên không loại trừ được khả năng cùng gốc xa. Theo luật loạt (như TH07), hai trang khác nhau được tính là hai nguồn.",
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn. Chủ kênh duyệt mục nguồn trong LICENSE_REGISTER.md trước phát hành."
+ ],
+ "era": "cận đại"
+}

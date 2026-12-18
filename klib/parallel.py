@@ -142,6 +142,30 @@ def scene_parts(plan, size):
         yield dict(head, scenes=scenes, frames=frames)
 
 
+def render_parts(plan, size):
+    """Mang trạng thái bảng điểm qua biên đoạn và khóa theo nội dung clip 3D."""
+    from .studio import Engine, Pip, played
+    from engine import legal
+
+    engine = Engine(plan)
+    names = played(plan)
+    clips = [{"file": str(x["file"]), "from": x["from"], "to": x["to"], "sha256": digest(x["file"])}
+             for x in Pip(plan).clips]
+    for part in scene_parts(plan, size):
+        scenes = part["scenes"]
+        a, b = scenes[0]["from_frame"], scenes[-1]["to_frame"]
+        part["_played"] = {c["ply"]: names[c["ply"]] for c in scenes if c.get("ply") in names}
+        part["_clips"] = [x for x in clips if x["from"] < b and a < x["to"]]
+        if engine.evals is not None:
+            part["_panel"] = (engine.evals, engine.nodes, engine.last, engine.over)
+            for c in reversed(scenes):
+                if c["kind"] in ("main", "pause"):
+                    engine.last = min(c["ply"], len(engine.evals) - 1)
+                    engine.over = c["kind"] == "main" and not legal(c["after"])
+                    break
+        yield part
+
+
 def encode_part(task):
     from .studio import encode, image_size
 
@@ -171,7 +195,7 @@ def encode_v5(plan, output, raw, work, jobs=None, size=360, pool=None):
     with locked(work):
         version = visual_key(raw)
         parts, pending = [], []
-        for part in scene_parts(plan, size):
+        for part in render_parts(plan, size):
             start = part["scenes"][0]["from_frame"]
             path = work / f"{start:07d}.mp4"
             identity = key(version, part)

@@ -134,3 +134,23 @@ Ghép V6 và niêm phong 277,841 → 140,905 giây (1,97×), trong đó phần h
 - Cả bốn MP4 trùng SHA với P06, tách AAC trùng SHA với nền CP13. Không đổi giọng, lời hay chất lượng tìm kiếm. Tập dài dựng mới 78/78 đoạn, ảnh và mã hóa mất 355,629 giây. Ghép sau khi AAC sẵn sàng mất 2,549 giây so với bước ghép kèm mã hóa 34,151 giây ở P06. Chi phí tạo AAC đã nằm trong thời gian chạy đồng thời. Không quy toàn bộ chênh lệch tổng cho một thay đổi vì thời gian CPU dao động.
 - Giải mã đủ 33.054 khung tập dài, 924 mẫu bàn, 256 dòng SRT, 465 khung OCR và 230 đoạn ASR. Đối chiếu đủ từng cặp MP4, SHA văn bản nhận dạng và số mốc trùng P06. Độ lệch PCM lớn nhất 0 ms cho cả bốn mẫu. 122 kiểm thử và 2 ca con đạt, V3 giữ nguyên dữ liệu và 8 nhánh. Kiểm theo `python -m v6.perf_report P07` sau khi có bộ mẫu avmux.
 - Giới hạn còn lại là CPU vẽ hình, duyệt tay và nhận dạng tiếng cùng hình. Bản 3D V6 chỉ đo đoạn 15 và 75 giây, chưa đo cả tập 18 phút bằng V6. Không suy rộng sang cấu hình khác hoặc quy trình từ thi đấu đến phát hành. Không giao MP4 thử nghiệm làm bản sản xuất.
+
+## P08 · Tích hợp Lâm Dịch Tiên và bản nghe Chiến Quốc
+
+Đã đưa lịch sử đến `2b69455` của nhánh V6 vào nhánh làm việc. Giữ các tệp kịch bản, sổ API và LAM_DICH_TIEN_MASTER_MATRIX.xlsx của nhánh nguồn. Giải quyết xung đột bộ dựng bằng cách đưa dữ liệu bảng điểm, tên nước vừa đi và lớp minh họa vào đúng từng đoạn. Khi thay một clip 3D chỉ vô hiệu hóa các đoạn phủ thời gian đó. Bảng máy giữ điểm qua nhánh biến, chỉ đổi sau khi quân chạm bàn. Tắt tối ưu vùng nhân vật nếu có bảng động hoặc lớp minh họa.
+
+- [Bằng chứng](v6/evidence/performance/P08.json). Dựng lại mẫu 15 giây sau khi ghép hai dòng mã mất 14,611 giây đến niêm phong. 450 khung, 6 mẫu bàn, 4 dòng SRT, 19 mốc OCR, 5 đoạn ASR, 0 ms lệch. Kiểm lại 4/4 đoạn từ cache mất 0,258 giây. Luồng AAC trùng CP13. Giao diện mới thay đổi điểm ảnh, SSIM 0,994198. Vòng này chỉ kiểm khói 15 giây cùng hồi quy 125 ca và 2 ca con. Bảng đủ bốn độ dài ở P07 đo trước tích hợp Lâm Dịch Tiên.
+- Nghe thử nhịp chiến quốc cho ván AI đấu AI PV01, lượt 12–17, có một biến hai lượt đã đối chiếu MultiPV rồi về thế thật. Giữ preset nội bộ. Phân tích 58,60%, kể chuyện 31,33%, cao trào 10,06% theo thời lượng cảnh. WAV 48 kHz dài 46,7 giây, 2.241.600 mẫu, −14,1 LUFS, đỉnh −1,9 dBFS. Kiểm kịch bản, phụ đề và 9 đoạn ASR không thấy tên MC. Đã thay câu hô ở giây 21 sau hai lần ASR nhận nhầm. ASR còn có thể nhầm tên nhân vật và thuật ngữ, cần nghe duyệt. Đây là tệp nghe thử, chưa làm video mới từ giọng này.
+
+### Chạy thử giọng cục bộ
+
+Cần PV01.timeline.json, nhật ký rapid/first và first-deep, tài nguyên VieNeu có SHA trong storm.sha256, cùng model ASR ngoại tuyến. Dùng Python của môi trường TTS ở dòng thứ hai.
+
+```bash
+python -m klib.chien_quoc --prepare
+python -m klib.speech cache/v5/chien_quoc/script.json
+python -m klib.chien_quoc
+python -m klib.chien_quoc --master
+```
+
+Âm thanh và SRT nằm trong cache/v5/chien_quoc. Đặt trường `delivery` bằng `chien_quoc` trên plan phối M khi muốn thử cách dẫn này. Giữ nguyên nhịp mẫu A/B/C có thời gian cố định. Không bật tự động cho các tập đã duyệt.

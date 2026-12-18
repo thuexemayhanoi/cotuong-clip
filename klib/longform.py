@@ -35,6 +35,8 @@ SIDE = {"w": "Đỏ", "b": "Đen"}
 OPENING = 20
 DEEP_NODES = 3_000_000
 LIMITS = dict(chapters=18, windows=6, width=5, branches=12, arts=8)
+# Nhịp bình luận (giây mỗi lượt) cho loạt Lâm Dịch Tiên: khai cuộc 5–8, trung cuộc 10–20, nước then chốt 20–40.
+PACE = {"opening": (5, 8), "middle": (10, 20), "key": (20, 40)}
 WPS = 4.37  # tốc độ đọc Hải Đăng đo trên PV01M
 SECONDS = (930, 1170)  # ước lượng phải nằm trong khoảng này trước khi tổng hợp giọng
 HISTORY_SECONDS = (900, 1800)  # Tam Hùng Kỳ Đài: tập 15–30 phút, hồ sơ tập chọn khoảng hẹp hơn
@@ -655,10 +657,18 @@ def build(code):
         narration[k].append((spoken(text), tone, art))
     chapters = {int(k): v for k, v in data["chapters"].items()}
     branches = {int(k): v for k, v in data["branches"].items()}
+    pauses = {int(k): int(v) for k, v in data.get("pauses", {}).items()}
+    pace = {int(k): v for k, v in (data.get("pace") or {}).get("classes", {}).items()}
     scenes = []
     for r in [dict(ply=0, after=g["start"])] + rows:
         n = r["ply"]
         title = chapters[max(k for k in chapters if k <= n)]
+        if n in pauses:
+            # Dừng cho khán giả tự tìm nước trước nước then chốt: bàn đứng yên, đếm ngược, không lời.
+            c = cue(r["before"], "", n - 1, title, "", "", "pause")
+            c.update(slot=pauses[n] * 30, pause=pauses[n])
+            tag(c, n, "A", windows, bounds=edges)
+            scenes.append(c)
         if n in branches:
             b = branches[n]
             record, line, scores = proof(data, g, n, b["line"])
@@ -678,10 +688,14 @@ def build(code):
             )
             tag(c, n, "A", windows, bounds=edges)
             scenes.append(c)
+        first = len(scenes)
         for j, (t, tone, art) in enumerate(narration[n] or [("", None, None)]):
             c = segment(r, title, t, n and not j, "")
             tag(c, n, tone or "A", windows, art, bounds=edges)
             scenes.append(c)
+        if n in pace:
+            # Nhịp tối thiểu theo loại nước (khai cuộc / trung cuộc / then chốt); score.mix đệm tối đa 2,5 giây.
+            scenes[-1].update(pace_min=PACE[pace[n]][0] * 30, pace_from=first, pace_class=pace[n])
     plan = dict(
         source=data["source"],
         players=g["players"],
@@ -694,7 +708,8 @@ def build(code):
         episode=code,
     )
     if history_mode(g):
-        plan.update(brand=data.get("brand", "Tam Hùng Kỳ Đài"), history=g["history"], seconds=list(seconds_range(data)))
+        plan.update(brand=data.get("brand", "Tam Hùng Kỳ Đài"), history=g["history"], seconds=list(seconds_range(data)),
+                    engine_panel=bool(data.get("engine_panel")))
     return plan
 
 
