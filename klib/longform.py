@@ -708,7 +708,8 @@ def build(code):
         episode=code,
     )
     if history_mode(g):
-        plan.update(brand=data.get("brand", "Tam Hùng Kỳ Đài"), history=g["history"], seconds=list(seconds_range(data)))
+        plan.update(brand=data.get("brand", "Tam Hùng Kỳ Đài"), history=g["history"], seconds=list(seconds_range(data)),
+                    engine_panel=bool(data.get("engine_panel")))
     return plan
 
 

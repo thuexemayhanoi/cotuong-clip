@@ -1,0 +1,58 @@
+# Lâm Dịch Tiên – Vô Địch Trung Pháo (1879–1969) · loạt ván có thật
+
+Loạt tập dài 15–30 phút, 1920×1080, 30 fps trên kênh Kỳ Đài Phong Vân. Mỗi tập tái hiện một ván **có thật** của Lâm Dịch Tiên (林弈仙), danh thủ cận đại được gọi là Vô Địch Trung Pháo theo tiểu sử. Có một giọng dẫn xuyên suốt nhưng **không nêu tên người dẫn** trong lời, chữ hay phụ đề (cổng `klib.namegate`, `klib/test_noname.py`). Mỗi tập có thêm một Shorts 45–60 giây cắt từ khoảnh khắc đố khán giả.
+
+## Trạng thái (18/12/2026)
+
+| Mã | Ván | Nguồn nước (2 trang) | Trạng thái |
+|---|---|---|---|
+| LD01 | Lâm Dịch Tiên – Vương Hạo Nhiên, Đỏ thắng, 39 lượt | wxf.ca 26459, xqdao 54471 | Đang dựng / QA |
+| LD02 | Thẩm Văn Huỳnh – Lâm Dịch Tiên, Đen thắng, 50 lượt | wxf.ca 26472, xqdao 54508 | Đã chuẩn bị (facts, brief) |
+| LD03 | Liên Học Chính – Lâm Dịch Tiên, Đen thắng, 82 lượt, Thượng Hải 1950 | wxf.ca 28934, xqdao 31507 | Đã chuẩn bị |
+| LD04 | Lâm Dịch Tiên – Lý Khánh Toàn, Đen thắng, 124 lượt | wxf.ca 26460, xqdao 54463 | Đã chuẩn bị |
+| LD05–LD10 | — | — | **HOLD**: chờ chủ kênh |
+
+**Chưa nhận được “10 ván cờ đã cung cấp”** (không có trong tin nhắn, repo hay tệp tải lên). Bốn ván trên do nghiên cứu tìm ra và đủ chuẩn 2 trang. 11 ván khác chỉ có một trang hoặc mâu thuẫn, xem trang `HOLD` trong `LAM_DICH_TIEN_MASTER_MATRIX.xlsx`. Để mở LD05–LD10, chủ kênh chọn một trong hai cách: gửi 10 ván, hoặc duyệt chuẩn một nguồn sách 弈乘 (bản chép trên xqdao.com).
+
+## Luật của loạt
+
+- Mỗi nước, điểm dừng và kết quả cần ít nhất 2 trang kỳ phổ khác nhau trùng khớp (`klib.history verify`). Ván thiếu nguồn hoặc mâu thuẫn thì HOLD, không dựng. Hai trang wxf.ca và xqdao.com trùng từng nước nên chưa loại trừ khả năng cùng một gốc xa; mô tả video ghi rõ điều này.
+- Ván cũ không ghi năm, nơi đấu hay tên giải thì video nói rõ “kho kỳ phổ không ghi” (`era: cận đại`), không đoán. Không gán ván nào vào cuộc đấu 50 ván ở Thượng Hải.
+- Bối cảnh tiểu sử chỉ lấy từ mục `context` của record, mỗi câu có URL. Khi hai nguồn mâu thuẫn (kết quả cuộc đấu 50 ván), lời bình nêu cả hai.
+- Không gán suy nghĩ, cảm xúc hay lời nói cho người thật (bộ kiểm `INNER`). Không dùng ảnh, giọng hay lời trích của kỳ thủ.
+- Fairy-Stockfish NNUE chấm sau ván: 1M nút mỗi thế, MultiPV 2; nhánh sâu 3M nút. Nhánh máy luôn được nói rõ là biến máy thử, có viền riêng, và quay lại ván thật.
+- Ván lịch sử không ghi “AI đấu AI”; câu mở đầu nói rõ đây là ván người thật.
+
+## Nhịp và cấu trúc một tập
+
+- Khai cuộc 5–8 giây mỗi nước, trung cuộc phức tạp 10–20 giây, nước then chốt 20–40 giây (`klib.longform.PACE`; đo thật sau phối tiếng, `out/v5/<mã>.pace.json`).
+- Trước nước hay: cảnh **DỪNG LẠI SUY NGHĨ** 5 giây có đếm ngược và câu hỏi “Quý vị sẽ đi nước nào cho Đỏ/Đen?”.
+- Câu bình giải thích vì sao đi nước này, vì sao không đi nước khác (nhánh máy), đối phương đáp thế nào. Tỷ lệ giọng A/B/C trong khoảng 55–65 / 25–35 / 7–13%.
+- Tối đa 3 đoạn hoạt cảnh 3D (V6) cho nước then chốt có ăn quân hoặc chiếu, đặt trong khung ở cột phải, đồng bộ ≤ 1 khung với bàn cờ.
+
+## Quy trình (`klib/ldt.py`)
+
+```
+python -m klib.ldt prep LD0x      # deep + facts + nhịp
+python -m klib.ldt brief LD0x     # chia 2 phần, ứng viên dừng
+python -m klib.ldt write LD0x     # API, 2 phần (trần chung v6/claude_api.py)
+python -m klib.ldt fix LD0x       # sửa câu bị bộ kiểm từ chối (API), cân bằng giọng, check
+python -m klib.ldt voice LD0x     # build + TTS 4 luồng
+python -m klib.ldt timeline LD0x  # phối tiếng, kiểm phụ đề 2 dòng, báo cáo nhịp
+python -m klib.ldt battle LD0x    # 3D V6 cho ≤3 đoạn, cổng đồng bộ
+python -m klib.ldt final LD0x     # dựng 1080p + thủy vân + 3D, videoqa, master −14 LUFS, cổng tên MC, 720p
+python -m klib.ldseo pack LD0x    # SRT, bìa, JSON SEO (out/v5/goi_ldt)
+python -m klib.ldseo short LD0x   # Shorts 1080×1920 (out/v5/shorts)
+python -m klib.ldqa LD0x          # chấm 100 điểm, đạt ≥ 85
+python -m klib.ldmatrix           # LAM_DICH_TIEN_MASTER_MATRIX.xlsx
+```
+
+## SEO
+
+- Từ khóa thật từ YouTube Autocomplete (`klib/scripts/ldt/keywords_2026-12-18.json`, không có lượng tìm kiếm). “lâm dịch tiên” chỉ gợi chính nó, nên tiêu đề ghép tên với cụm phổ biến: pháo đầu mã đội, hoành xe, trung pháo đối bình phong mã.
+- Biên tập từng tập trong `klib/scripts/ldt/seo.json` (tiêu đề, chữ bìa, từ khóa chính, câu hỏi ghim, Shorts).
+- Mọi gói ở chế độ riêng tư, không tự đăng. Danh mục, “dành cho trẻ em”, nhãn nội dung tổng hợp: CHỜ DUYỆT.
+
+## Chi phí API
+
+Trần chung V6 + loạt này 40 USD (`v6/evidence/api_baseline.json`). Không tự tăng trần. Chi tiết từng lần gọi ở trang `Chi_phi` của Matrix và `v6/evidence/api_cost_ledger.jsonl`.

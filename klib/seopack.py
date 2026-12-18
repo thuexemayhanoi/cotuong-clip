@@ -176,7 +176,7 @@ def thumbnail(plan, timeline, hook, path):
         d.rounded_rectangle((x - 195, 447, x + 195, 506), 10, fill=DARK)
         label(d, x, 474, names[side], fit(names[side], 39, 370), COL[side], 1)
     label(d, 640, 582, hook, fit(hook, 96, 1200), gold, 1)
-    sub = (f"{plan.get('brand', 'Tam Hùng Kỳ Đài').upper()}   ·   KỲ PHỔ THẬT {h.get('year') or h.get('era', '')}" if h
+    sub = (f"{plan.get('brand', 'Tam Hùng Kỳ Đài').upper()}   ·   KỲ PHỔ THẬT {h.get('year') or (h.get('era') or '').upper()}" if h
            else "KỲ ĐÀI PHONG VÂN   ·   AI ĐẤU AI")
     label(d, 640, 677, sub, 32, cream)
     im.save(path, quality=92, optimize=True)

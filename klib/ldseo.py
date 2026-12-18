@@ -266,11 +266,11 @@ def short_cues(items, plan_frames):
 def compose(src, c, sec, cue_text, info, revealed):
     im = Image.new("RGB", (W, H), DARK)
     d = ImageDraw.Draw(im)
-    label(d, W // 2, 52, info["kicker"], 32, gold)
-    label(d, 270, 122, info["red"], 46, RED, 1)
-    label(d, 810, 122, info["black"], 46, BLUE, 1)
-    label(d, 270, 172, "QUÂN ĐỎ", 26, cream)
-    label(d, 810, 172, "QUÂN ĐEN", 26, cream)
+    label(d, W // 2, 50, info["kicker"], 34, gold)
+    label(d, 270, 118, info["red"], min(58, int(500 * 58 / font(58, 1).getlength(info["red"]))), RED, 1)
+    label(d, 810, 118, info["black"], min(58, int(500 * 58 / font(58, 1).getlength(info["black"]))), BLUE, 1)
+    label(d, 270, 176, "QUÂN ĐỎ", 30, cream)
+    label(d, 810, 176, "QUÂN ĐEN", 30, cream)
     label(d, W // 2, 147, "vs", 34, cream)
     hook = info["after"] if revealed else info["hook"]
     label(d, W // 2, 262, hook, min(86, int(86 * 980 / font(86, 1).getlength(hook))), gold, 1)
@@ -290,12 +290,12 @@ def compose(src, c, sec, cue_text, info, revealed):
         if cue_text:
             size = 52
             lines = text_lines(d, cue_text, size, 1000)
-            while len(lines) > 3 and size > 40:
+            while len(lines) > 4 and size > 40:
                 size -= 4
                 lines = text_lines(d, cue_text, size, 1000)
             for j, t in enumerate(lines):
                 label(d, W // 2, y + 110 + j * (size + 16), t, size, cream)
-    label(d, W // 2, H - 40, f"Xem trọn ván trong video dài · {CHANNEL}", 30, cream)
+    label(d, W // 2, H - 42, f"Xem trọn ván trong video dài · {CHANNEL}", 36, cream)
     return im
 
 
@@ -335,7 +335,7 @@ def short(code):
             if i < len(pf) and idx == pf[i][0]:
                 f, c, s = pf[i]
                 t = i / FPS
-                cue = next((x for a, b, x in items if a <= t < b), "")
+                cue = c["text"] if c["kind"] == "main" else ""  # đốt nguyên câu (SRT riêng vẫn chia nhỏ theo nhịp đọc)
                 writer.stdin.write(compose(fr.to_image(), c, s, cue, info, i >= reveal).tobytes())
                 i += 1
             if idx >= hi:

@@ -18,8 +18,9 @@ def header(plan, draw, c=None):
     label(draw, 58, 45, tone, 33, light, 1)
     label(draw, 307, 45, title, 32, cream, 1)
     h = plan.get("history")
-    label(draw, 1652, 28, plan["brand"].upper() if h else "KỲ ĐÀI PHONG VÂN", 30, gold, 1)
-    kind = f"KỲ PHỔ THẬT {h.get('year') or h.get('era', '')}".strip() if h else "AI  ĐẤU  AI"
+    brand = plan["brand"].upper() if h else "KỲ ĐÀI PHONG VÂN"
+    label(draw, 1652, 28, brand, min(30, int(470 * 30 / font(30, 1).getlength(brand))), gold, 1)  # vừa cột phải
+    kind = f"KỲ PHỔ THẬT {h.get('year') or (h.get('era') or '').upper()}".strip() if h else "AI  ĐẤU  AI"
     label(draw, 1652, 68, kind, 23, light)  # không in tên MC lên hình
 
 
@@ -57,6 +58,13 @@ def flourish(im, plan, c, h):
         label(d, x - 150, 600, str(left), 58, cream, 1)
         label(d, x + 60, 590, "Quý vị sẽ đi", 26, cream)
         label(d, x + 60, 622, f"nước nào cho {'Đỏ' if side == 0 else 'Đen'}?", 26, cream)
+        if plan.get("engine_panel"):
+            # Dải phụ đề trống trong cảnh dừng: đặt câu đố cỡ lớn để đọc được trên điện thoại.
+            d.rectangle((0, 939, 1919, 1079), fill="#0b1d2a")
+            label(d, 330, 1008, "DỪNG LẠI SUY NGHĨ", 46, gold, 1)
+            d.ellipse((640, 958, 740, 1058), outline=gold, width=4)
+            label(d, 690, 1008, str(left), 62, cream, 1)
+            label(d, 1290, 1008, f"Quý vị sẽ đi nước nào cho {'Đỏ' if side == 0 else 'Đen'}?", 48, cream, 1)
         return
     if not c["move"] or c["kind"] != "main" or not (c["check"] or c["capture"]):
         return

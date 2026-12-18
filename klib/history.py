@@ -225,7 +225,7 @@ def checked(s, g, history, fen, dest):
 
 def public(data):
     """Phần metadata đi vào plan và bảng sự kiện (không kèm chuỗi nước)."""
-    keys = ("id", "red", "black", "event", "event_zh", "year", "date", "place", "round", "result", "context", "notes")
+    keys = ("id", "red", "black", "event", "event_zh", "year", "era", "date", "place", "round", "result", "context", "notes")
     out = {k: data.get(k) for k in keys}
     plies, ends, results = support(data)
     counted = set().union(*plies.values())

@@ -262,11 +262,27 @@ def caption(s):
 
 def note(f, m):
     san = ff.get_san(V, f, up(m), False, ff.NOTATION_XIANGQI_WXF)
+    if not san[1].isdigit():
+        # Hai quân cùng cột (WXF "C-+5", "R++7"): ghi trước/sau như lời bình, không đọc dấu thành tiến/thoái.
+        from .longform import notation
+        return notation(f, m)
     return (
         CHESS[san[0]]
         + " "
         + san[1:].replace("=", " bình ").replace("+", " tiến ").replace("-", " thoái ")
     )
+
+
+def played(plan):
+    """Tên nước thật của từng lượt (để các câu bình nối tiếp vẫn ghi nước vừa đi)."""
+    key = id(plan["scenes"])
+    if _PLAYED.get("key") != key:
+        _PLAYED.update(key=key, map={s["ply"]: note(s["before"], s["move"]) for s in plan["scenes"]
+                                     if s["move"] and s["kind"] == "main"})
+    return _PLAYED["map"]
+
+
+_PLAYED = {}
 
 
 def banner(plan, c):
@@ -283,12 +299,12 @@ def banner(plan, c):
                 d, x, 46, (plan.get("brand", "Vân Các").upper(), "AI  ĐẤU  AI")[side], 32, gold, 1
             )
         label(d, x, 710, plan["players"][side], 51, COL[side], 1)
-        label(d, x, 768, ("QUÂN ĐỎ", "QUÂN ĐEN")[side], 24)
+        label(d, x, 768, ("QUÂN ĐỎ", "QUÂN ĐEN")[side], 28 if plan.get("engine_panel") else 24)
     if plan.get("style"):
         from .stage import header
 
         header(plan, d, c)
-    text = {"main": "THỰC CHIẾN", "return": "VỀ THẾ GỐC", "variation": "BIẾN MINH HỌA"}[c["kind"]]
+    text = {"main": "THỰC CHIẾN", "return": "VỀ THẾ GỐC", "variation": "BIẾN MINH HỌA", "pause": "DỪNG SUY NGHĨ"}[c["kind"]]
     label(d, 268, 836, text, 26, col)
     n = c["ply"]
     label(
@@ -305,7 +321,16 @@ def banner(plan, c):
     tag = ("CHIẾU BÍ" if not legal(c["after"]) else "CHIẾU TƯỚNG") if c["check"] else c["label"]
     label(d, 1652, 837, tag, min(34, int(448 * 34 / max(1, font(34).getlength(tag)))), col)
     m = c["move"]
-    desc = note(c["before"], m) if m else plan["title"]
+    if m:
+        desc = note(c["before"], m)
+    elif c["kind"] == "pause":
+        desc = f"Lượt {n + 1}: {'Đỏ' if (n + 1) % 2 else 'Đen'} sắp đi"
+    elif n and c["kind"] == "main":
+        desc = played(plan).get(n, plan["title"])  # câu bình tiếp theo của cùng lượt: giữ tên nước vừa đi
+    elif c["kind"] == "return":
+        desc = f"Tiếp lượt {n + 1} của ván thật"
+    else:
+        desc = plan["title"]
     label(d, 1652, 882, desc, min(34, int(464 * 34 / max(1, font(34).getlength(desc)))))
     d.rectangle((0, 936, 1919, 1079), fill="#05101a")
     d.line((0, 936, 1919, 936), col, 3)
@@ -485,6 +510,70 @@ def canvas(plan, base, p):
         base.paste(p, (540, 2))
 
 
+class Engine:
+    """Bảng máy chấm ở cột phải (thay vòng chân dung bên Đen) cho tập ván lịch sử có cờ engine_panel:
+    điểm sau nước vừa đi theo phía Đỏ, thanh lợi thế và đồ thị lợi thế tới lượt hiện tại (không lộ nước sau).
+    Số liệu lấy từ phân tích Fairy-Stockfish đã niêm phong của ván (longform.game)."""
+
+    BOX = (1404, 94, 1900, 662)
+    CLIP = 800
+
+    def __init__(self, plan):
+        self.evals, self.last = None, 0
+        if plan.get("engine_panel") and plan.get("history"):
+            from .longform import game, spec, after_search, evaluation
+            g = game(spec(plan["episode"]))
+            self.evals = [evaluation(*after_search(g, k)) for k in range(len(g["rows"]) + 1)]
+            self.nodes = g.get("nodes")
+
+    def value(self, k):
+        kind, v = self.evals[k]
+        return (self.CLIP if v > 0 else -self.CLIP) if kind == "mate" else max(-self.CLIP, min(self.CLIP, v))
+
+    def text(self, k):
+        kind, v = self.evals[k]
+        if kind == "mate":
+            return ("BÍ · ĐỎ" if v > 0 else "BÍ · ĐEN"), COL[0] if v > 0 else COL[1]
+        x = round(v / 100, 1)
+        s = "0,0" if x == 0 else f"{x:+.1f}".replace(".", ",")
+        return s, cream if abs(v) < 30 else COL[0] if v > 0 else COL[1]
+
+    def draw(self, base, c):
+        if self.evals is None:
+            return
+        if c["kind"] in ("main", "pause"):
+            self.last = min(c["ply"], len(self.evals) - 1)
+        k = self.last  # nhánh biến/quay lại: giữ điểm ván thật trước nhánh
+        l, t, r, b = self.BOX
+        d = ImageDraw.Draw(base)
+        d.rounded_rectangle(self.BOX, 14, fill=DARK, outline=gold, width=2)
+        label(d, (l + r) // 2, t + 26, "MÁY CHẤM · SAU NƯỚC VỪA ĐI", 22, gold)
+        s, col = self.text(k)
+        label(d, (l + r) // 2, t + 80, s, 56, col, 1)
+        side = self.evals[k][1]
+        verdict = "cân bằng" if self.evals[k][0] == "cp" and abs(side) < 30 else ("nghiêng Đỏ" if side > 0 else "nghiêng Đen")
+        label(d, (l + r) // 2, t + 128, f"Lượt {k}  •  {verdict}" if k else "Thế xuất phát  •  " + verdict, 24, cream)
+        x0, x1, y0, y1 = l + 22, r - 22, t + 150, t + 174
+        mid = (x0 + x1) / 2 + self.value(k) / self.CLIP * (x1 - x0) / 2
+        d.rectangle((x0, y0, mid, y1), fill="#c2412f")
+        d.rectangle((mid, y0, x1, y1), fill="#2f7f93")
+        d.line(((x0 + x1) / 2, y0 - 4, (x0 + x1) / 2, y1 + 4), fill=cream, width=2)
+        gx0, gx1, gy0, gy1 = l + 26, r - 22, t + 206, b - 66
+        zero = (gy0 + gy1) / 2
+        span = max(12, k + 6)
+        d.rectangle((gx0, gy0, gx1, gy1), outline="#3b5566", width=1)
+        d.line((gx0, zero, gx1, zero), fill="#5d7684", width=1)
+        label(d, gx0 + 34, gy0 + 16, "Đỏ +", 18, COL[0])
+        label(d, gx0 + 34, gy1 - 16, "Đen +", 18, COL[1])
+        pts = [(gx0 + (gx1 - gx0) * j / span, zero - self.value(j) / self.CLIP * (gy1 - gy0) / 2 * 0.92) for j in range(k + 1)]
+        if len(pts) > 1:
+            d.line(pts, fill=gold, width=3)
+        x, y = pts[-1]
+        d.ellipse((x - 7, y - 7, x + 7, y + 7), fill=gold, outline=DARK, width=2)
+        label(d, (l + r) // 2, b - 40, "ĐỒ THỊ LỢI THẾ (điểm theo phía Đỏ)", 20, cream)
+        label(d, (l + r) // 2, b - 16, f"Fairy-Stockfish NNUE • {round((self.nodes or 0) / 1e6, 1)} triệu nút/thế", 18, gold)
+
+
 class Pip:
     """Khung hoạt cảnh 3D (V6) chèn vào khung chân dung bên phải, đúng từng khung hình của timeline.
 
@@ -523,11 +612,15 @@ class Pip:
         w = round(im.width * h / im.height)
         d = ImageDraw.Draw(base)
         d.rectangle(self.BOX, fill=DARK)
+        from PIL import ImageEnhance
+        im = ImageEnhance.Contrast(ImageEnhance.Brightness(im).enhance(1.3)).enhance(1.08)  # cảnh 3D tối trên điện thoại
         base.paste(im.resize((w, h), Image.Resampling.LANCZOS), ((l + r - w) // 2, t))
-        label(d, (l + r) // 2, b - 22, "HOẠT CẢNH 3D · MINH HỌA NƯỚC VỪA ĐI", 22, gold)
+        d.rectangle((l, b - 44, r, b), fill="#05101a")
+        tag = "HOẠT CẢNH 3D · MINH HỌA NƯỚC VỪA ĐI"
+        label(d, (l + r) // 2, b - 22, tag, min(26, int((r - l - 16) * 26 / font(26, 1).getlength(tag))), gold, 1)
 
 
-def frames(plan, c, pip=None):
+def frames(plan, c, pip=None, engine=None):
     vertical = plan.get("format") == "short"
     base = upright(plan, c) if vertical else banner(plan, c)
     at = table(c)
@@ -552,6 +645,8 @@ def frames(plan, c, pip=None):
                 base.paste(character(plan, j, tick, act, True), (42 + 740 * j, 79))
             else:
                 base.paste(character(plan, j, tick, act), (13 + j * 1384, 98))
+        if engine is not None and not vertical:
+            engine.draw(base, c)
         if plan.get("style") and not vertical:
             from .stage import flourish
 
@@ -600,8 +695,9 @@ def encode(plan, tmp, watermark=None):
         }
         count = 0
         pip = Pip(plan)
+        engine = Engine(plan)
         for i, c in enumerate(plan["scenes"]):
-            for im, n in frames(plan, c, pip):
+            for im, n in frames(plan, c, pip, engine):
                 if watermark is not None:
                     im = watermark.apply(im)
                 v = av.VideoFrame.from_ndarray(np.asarray(im), format="rgb24").reformat(

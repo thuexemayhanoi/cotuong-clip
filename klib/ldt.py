@@ -89,7 +89,7 @@ def prep(code):
             "code": code, "source": f"history/{code}", "history": code, "brand": BRAND,
             "title": f"{' – '.join(H.players(data))}", "opening": "",
             "seconds": [900, 1500], "want": want, "chapters": {"0": "Ván cờ có thật"},
-            "windows": [], "branches": {}, "pauses": {},
+            "windows": [], "branches": {}, "pauses": {}, "engine_panel": True,
             "pace": {"classes": {str(k): v for k, v in pace.items()}, "seconds": {k: list(v) for k, v in L.PACE.items()}},
         }, ensure_ascii=False, indent=1) + "\n")
     CACHE.mkdir(parents=True, exist_ok=True)
@@ -500,7 +500,31 @@ def final(code):
     print(code, "dựng xong", (CACHE / f"qa_{code}.log").read_text().strip().splitlines()[-1][:200])
 
 
+def run(code):
+    """Trọn chuỗi một tập sau khi đã prep/brief: lời (API) → sửa → giọng → timeline → 3D → dựng → gói SEO → Shorts → QA.
+    Bước nào đã có đầu ra hợp lệ thì bỏ qua; dừng ngay ở bước lỗi (không hạ chuẩn để chạy tiếp)."""
+    from . import ldseo, ldqa
+    if not (EP / f"{code}.txt").exists():
+        write(code)
+        fix(code)
+    if not (ROOT / "out/v5" / f"{code}.json").exists() or not (OUT / f"{code}.timeline.json").exists():
+        voice(code)
+        timeline(code)
+    if not (OUT / f"{code}.pip.json").exists():
+        battle(code)
+    if not (OUT / f"{code}_master.mp4").exists():
+        final(code)
+    require(code in ldseo.editorial(), ("Thiếu biên tập SEO trong klib/scripts/ldt/seo.json", code))
+    if not list((OUT / "goi_ldt").glob(f"*_{code}/*_{code}.json")):
+        ldseo.pack(code)
+    if not (OUT / "shorts" / f"{code}S_master.mp4").exists():
+        ldseo.short(code)
+    rep = ldqa.score(code)
+    require(rep["passed"], ("QA chưa đạt", code, rep["total"]))
+    return rep
+
+
 if __name__ == "__main__":
     stage, code = sys.argv[1], sys.argv[2]
     {"prep": prep, "brief": brief, "write": write, "merge": merge, "fix": fix, "balance": balance,
-     "pace": pace_report, "voice": voice, "timeline": timeline, "battle": battle, "final": final}[stage](code)
+     "pace": pace_report, "voice": voice, "timeline": timeline, "battle": battle, "final": final, "run": run}[stage](code)

@@ -113,7 +113,11 @@ def score(code):
     require(gate["status"] == "PASS" and gate["complete"] and gate["sha256"] == digest(master), "Cổng tên MC chưa PASS cho bản master")
     add("Không bịa lịch sử, không tên MC", 10, hist, "; ".join(ev))
     # 4. Luật
-    add("Luật cờ (nước thật và nhánh máy hợp lệ)", 5, 5, f"audit kỳ phổ hợp lệ từng nước; {len(L.spec(code)['branches'])} nhánh máy kiểm hợp lệ trong check")
+    from .studio import note
+    wrong = [c["ply"] for c in timeline["scenes"] if c["move"] and note(c["before"], c["move"]) != L.notation(c["before"], c["move"])]
+    add("Luật cờ, ký hiệu nước trên hình", 5, 5 if not wrong else 0,
+        f"audit kỳ phổ hợp lệ từng nước; {len(L.spec(code)['branches'])} nhánh máy kiểm hợp lệ trong check; "
+        f"ký hiệu nước trên bảng chữ trùng lời bình: {'đủ' if not wrong else 'sai ở lượt ' + str(wrong)}")
     # 5. Nhất quán máy
     add("Nhận định khớp máy chấm", 10, 10, "check đối chiếu mọi nhãn hay/sai lầm, điểm và đường chiếu bí với phân tích Fairy-Stockfish đã niêm phong")
     # 6. SRT
@@ -133,7 +137,8 @@ def score(code):
     # 9. Vision
     data, cost, shots = vision(code, timeline, pip)
     vs = [data[k]["diem"] for k, _ in VISION]
-    add("Đọc rõ trên điện thoại (Vision API)", 10, sum(vs) / len(vs),
+    missing = [] if json.loads((OUT / f"{code}.json").read_text()).get("engine_panel") else ["không có bảng điểm máy và đồ thị lợi thế"]
+    add("Đọc rõ trên điện thoại (Vision API)", 10, 0 if missing else sum(vs) / len(vs),
         "; ".join(f"{k} {data[k]['diem']}: {data[k]['loi']}" for k, _ in VISION) + f" (chi {cost} USD)")
     total = round(sum(c["score"] for c in crit), 1)
     report = dict(code=code, total=total, threshold=85, passed=total >= 85 and all(c["score"] > 0 for c in crit[:3]),
