@@ -142,6 +142,9 @@ def build(sample: str, qa_files: list[str], dest: Path):
     rows.append(["Trần V6 được duyệt", "", "", 30.0])
     sheet(wb, "Chi_phi_API", ["Việc", "Mô hình", "Số lệnh", "USD"], rows, [34, 20, 10, 12])
 
+    from .perf_matrix import add_measurements
+
+    add_measurements(wb)
     dest.parent.mkdir(parents=True, exist_ok=True)
     wb.save(dest)
     return dest

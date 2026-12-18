@@ -157,7 +157,7 @@ def frames_to_check(video, timeline):
 
 def ocr(image, header_band=False):
     env = dict(os.environ, OMP_THREAD_LIMIT="1")
-    r = subprocess.run(["tesseract", str(image), "stdout", "-l", "vie"], capture_output=True, text=True, env=env)
+    r = subprocess.run(["tesseract", str(image), "stdout", "-l", "vie"], capture_output=True, text=True, env=env, check=True)
     return r.stdout
 
 
@@ -167,21 +167,22 @@ def ocr_video(video, timeline, threads, work):
     out = Path(work) / "f"
     out.mkdir()
     expr = "+".join(f"eq(n\\,{f})" for f in frames)
-    script = Path(work) / "select.txt"
-    script.write_text(f"select='{expr}'")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(video), "-filter_script:v", str(script),
-                    "-vsync", "0", str(out / "%05d.png")], check=True)
-    files = sorted(out.glob("*.png"))
-    if len(files) != len(frames):
-        raise ValueError(("OCR thiếu khung", len(files), len(frames)))
-    # Băng trên (tiêu đề, nhãn) phóng to 2 lần để đọc chữ nhỏ.
+    # Chuyển sang RGB trước khi chia nhánh để giữ màu như chuỗi PNG → crop cũ.
+    # Một lần giải mã và một đồ thị FFmpeg cho toàn bộ dải tiêu đề.
     band = max(120, height // 9)
-    bands = []
-    for f in files:
-        b = f.with_name(f.stem + "_top.png")
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(f), "-vf",
-                        f"crop={width}:{band}:0:0,scale={width * 2}:{band * 2}", str(b)], check=True)
-        bands.append(b)
+    graph = Path(work) / "select.txt"
+    graph.write_text(
+        f"[0:v]select='{expr}',format=rgb24,split[full][top];"
+        f"[top]crop={width}:{band}:0:0,scale={width * 2}:{band * 2}[band]"
+    )
+    subprocess.run(["ffmpeg", "-v", "error", "-xerror", "-y", "-i", str(video),
+                    "-filter_complex_script", str(graph),
+                    "-map", "[full]", "-vsync", "0", str(out / "%05d.png"),
+                    "-map", "[band]", "-vsync", "0", str(out / "%05d_top.png")], check=True)
+    files = sorted(out.glob("*[0-9].png"))
+    bands = sorted(out.glob("*_top.png"))
+    if not frames or len(files) != len(frames) or len(bands) != len(frames):
+        raise ValueError(("OCR thiếu khung", len(files), len(bands), len(frames)))
     jobs = files + bands
     with ThreadPoolExecutor(threads) as pool:
         texts = list(pool.map(ocr, jobs))
@@ -215,7 +216,12 @@ def asr_video(video, threads):
     lớn hơn. Xác nhận → FAIL; không xác nhận → REVIEW (vẫn chặn giao, cần người nghe)."""
     from faster_whisper import WhisperModel
 
-    fast = WhisperModel(ASR_MODEL, device="cpu", compute_type="int8", cpu_threads=threads)
+    def load(name):
+        root = os.environ.get("XQ_WHISPER_DIR")
+        return WhisperModel(str(Path(root) / name) if root else name, device="cpu",
+                            compute_type="int8", cpu_threads=threads, local_files_only=bool(root))
+
+    fast = load(ASR_MODEL)
     segs = transcribe(fast, audio(video))
     found = []
     strong = None
@@ -223,7 +229,7 @@ def asr_video(video, threads):
         h = hits(text)
         if not h:
             continue
-        strong = strong or WhisperModel(CONFIRM_MODEL, device="cpu", compute_type="int8", cpu_threads=threads)
+        strong = strong or load(CONFIRM_MODEL)
         again = " ".join(t for _, _, t in transcribe(strong, audio(video, a - 1.5, b - a + 3.0)))
         found.append(dict(layer="asr", start=round(a, 2), end=round(b, 2), text=text.strip()[:200], match=h,
                           confirm=again.strip()[:200], confirmed=bool(hits(again))))
@@ -234,6 +240,9 @@ def post(video, threads=4, skip_asr=False, skip_ocr=False):
     video = Path(video)
     base = stem(video)
     t0 = time.monotonic()
+    # Không để lại PASS cũ nếu một lần kiểm mới dừng giữa OCR/ASR.
+    out = base.with_suffix(".namegate.json")
+    out.write_text(json.dumps(dict(status="RUNNING", complete=False)))
     report = dict(file=video.name, sha256=digest(video), names=len(NAMES), layers={}, hits=[])
     timeline = None
     tl = base.with_suffix(".timeline.json")
@@ -267,6 +276,8 @@ def post(video, threads=4, skip_asr=False, skip_ocr=False):
         report["layers"]["asr_segments"] = len(segs)
         report["layers"]["asr_seconds"] = round(segs[-1][1], 1) if segs else 0
         report["asr_text_sha256"] = digest_text(" ".join(t for _, _, t in segs))
+        if not segs:
+            raise ValueError("ASR không nhận được lời, cần kiểm tra âm thanh")
     confirmed = [h for h in report["hits"] if h["layer"] != "asr" or h["confirmed"]]
     report["status"] = "FAIL" if confirmed else "REVIEW" if report["hits"] else "PASS"
     report["complete"] = not (skip_asr or skip_ocr)

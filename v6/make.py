@@ -11,13 +11,16 @@ from __future__ import annotations
 
 import argparse
 import json
-import os
+from collections import Counter
 import subprocess
 import time
 from pathlib import Path
 
 from . import episode
-from .render.render import render
+from klib import digest, namegate, save
+from klib.copyright_guard import load_owner
+from klib.studio import subtitles
+from .render.render import render, NODE
 from .compose import compose
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -25,39 +28,78 @@ OUT = ROOT / "out/v6"
 
 
 def make(code, f0=None, f1=None, jobs=4, watermark=True, tag=None):
-    tl = json.loads((ROOT / "out/v5" / f"{code}.timeline.json").read_text())
+    plan = ROOT / "out/v5" / f"{code}.json"
+    timeline = plan.with_suffix(".timeline.json")
+    namegate.pre(plan)
+    namegate.pre(timeline)
+    if watermark:
+        load_owner()
+    tl = json.loads(timeline.read_text())
     f0 = 0 if f0 is None else f0
     f1 = tl["frames"] if f1 is None else f1
     OUT.mkdir(parents=True, exist_ok=True)
     name = tag or (f"{code}_full" if (f0 == 0 and f1 == tl["frames"]) else f"{code}_{f0}_{f1}")
+    if not 0 <= f0 < f1 <= tl["frames"]:
+        raise ValueError("Đoạn ngoài timeline V5")
+    if Path(name).name != name or "." in name or not name:
+        raise ValueError("Tên bản dựng không hợp lệ")
     ep_path = OUT / f"{name}.ep.json"
+    if any((OUT / f"{name}{ext}").exists() for ext in (".mp4", ".copyright.json")):
+        raise FileExistsError(name)
     t0 = time.time()
     ep = episode.build(code, f0, f1, width=560, height=912)
     ep_path.write_text(json.dumps(ep, ensure_ascii=False, indent=1))
     battle, bench = render(ep_path, jobs=jobs)
     res = compose(ep_path, watermark=watermark)
     res["bench"] = bench
-    res["gates"] = gates(name, ep)
+    res["gates"] = gates(name, ep, tl)
+    if not watermark:
+        res["gates"]["deliverable"] = False
     res["total_s"] = round(time.time() - t0, 1)
     (OUT / f"{name}.make.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
     return res
 
 
-def gates(name, ep):
-    """Kiểm tra bắt buộc sau dựng: đồng bộ 3D–2D (≤1 khung) và cổng tên MC trên bản giao."""
-    env = dict(os.environ, PATH="/opt/node22/bin:" + os.environ.get("PATH", ""))
+def check_sync(ep, probes):
+    """Đối chiếu chính xác danh sách va chạm, gồm cả quân bị bắt."""
+    expected = Counter()
+    for event in ep["events"]:
+        if event["kind"] == "move":
+            for uid in (event["id"], event.get("victim")):
+                if uid:
+                    expected[uid, event["ply"], event["hit_frame"]] += 1
+    actual = Counter((p["id"], p["ply"], p["hit_frame"]) for p in probes)
+    offsets = [ep["f0"] + round((p["tImpact"] if p.get("tImpact") is not None else p["tArrive"])
+                                 * ep["fps"]) - p["hit_frame"] for p in probes]
+    error = max(map(abs, offsets), default=0)
+    return {"events": len(probes), "expected": sum(expected.values()), "max_offset_frames": error,
+            "pass": actual == expected and error <= 1}
+
+
+def clip_timeline(tl, ep):
+    """Mốc OCR và SRT tính theo đầu clip, kể cả hai cảnh bị cắt."""
+    a, b = ep["f0"], ep["f1"]
+    scenes = [dict(text=c["text"], kind=c["kind"], ply=c["ply"],
+                   from_frame=max(a, c["from_frame"]) - a, to_frame=min(b, c["to_frame"]) - a)
+              for c in tl["scenes"] if c["from_frame"] < b and c["to_frame"] > a]
+    return dict(frames=b - a, scenes=scenes)
+
+
+def gates(name, ep, tl):
+    """Chỉ chấp nhận biên bản mới, kiểm đủ lớp và khớp đúng video niêm phong."""
+    video = OUT / f"{name}.mp4"
+    clip = clip_timeline(tl, ep)
+    save(video.with_suffix(".timeline.json"), clip)
+    video.with_suffix(".srt").write_text(subtitles(clip["scenes"]))
     probe = OUT / f"{name}.probe.json"
-    subprocess.run(["node", str(ROOT / "v6/render/capture.mjs"), "probe", "--episode", str(OUT / f"{name}.ep.json"), "--out", str(probe)],
-                   check=True, env=env, cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    pr = json.loads(probe.read_text())
-    offs = [ep["f0"] + round((p["tImpact"] if p.get("tImpact") is not None else p["tArrive"]) * ep["fps"]) - p["hit_frame"] for p in pr]
-    sync = {"events": len(offs), "max_offset_frames": max(map(abs, offs)) if offs else 0}
-    sync["pass"] = sync["max_offset_frames"] <= 1
-    subprocess.run(["python3", "-m", "klib.namegate", "post", str(OUT / f"{name}.mp4")], check=False, cwd=ROOT,
-                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    ng = OUT / f"{name}.namegate.json"
-    status = json.loads(ng.read_text()).get("status") if ng.exists() else "MISSING"
-    return {"sync": sync, "namegate": status, "deliverable": sync["pass"] and status == "PASS"}
+    subprocess.run([NODE, str(ROOT / "v6/render/capture.mjs"), "probe", "--episode",
+                    str(OUT / f"{name}.ep.json"), "--out", str(probe)], check=True, cwd=ROOT)
+    sync = check_sync(ep, json.loads(probe.read_text()))
+    report = namegate.post(video)
+    proof = video.with_suffix(".copyright.json")
+    sealed = proof.is_file() and json.loads(proof.read_text()).get("sha256") == digest(video)
+    return {"sync": sync, "namegate": report["status"],
+            "deliverable": bool(sync["pass"] and sealed and namegate.passed(video))}
 
 
 if __name__ == "__main__":

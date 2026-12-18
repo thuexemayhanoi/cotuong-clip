@@ -79,3 +79,7 @@ Môi trường Linux, CPU-only, cgroup 4 CPU và 16 GiB. Chạy các bản song 
 | C | 62,175 | 6,532 | 62,699 | 20,943 | 152,349 | −18,6 | −2,6 |
 
 [Đo từng lệnh](klib/evidence/CP14/benchmark.json) tính cả khởi động Python. [Thời gian nội bộ](klib/evidence/CP14/compare.json) tách phối âm, kiểm log, hoạt hình và mã hóa, ghép tiếng. Độ lớn đo bằng FFmpeg ebur128 trên AAC đã xuất. Chênh lệch giữa các bản tối đa 0,9 LU. Không chạy lại engine thi đấu hoặc nội suy tốc độ dựng tập dài.
+
+## P01 • Khảo sát V6 CP13
+
+Năm khung chung 576×928, AI đấu AI. Thời gian renderAt gồm lần khởi động đầu, SwiftShader 49,493 giây và llvmpipe 32,867 giây. Có tải đồng thời nên không tính hệ số. [Bằng chứng](v6/evidence/performance/P01.json) · [Điều kiện đo](PERFORMANCE_REPORT.md).

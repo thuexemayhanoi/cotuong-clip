@@ -7,13 +7,14 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import shutil
 import subprocess
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 V6 = Path(__file__).resolve().parent.parent
-NODE = os.environ.get("NODE", "/opt/node22/bin/node")
+NODE = os.environ.get("NODE") or shutil.which("node") or "/opt/node22/bin/node"
 
 
 def segments(n, size):

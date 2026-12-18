@@ -41,6 +41,7 @@ function serve() {
 async function openPage(width, height) {
   const srv = await serve();
   const browser = await chromium.launch({
+    executablePath: process.env.CHROMIUM || undefined,
     args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--disable-gpu-vsync', '--enable-webgl',
       '--js-flags=--max-old-space-size=4096'],
   });
@@ -91,10 +92,12 @@ async function main() {
       let tRender = 0;
       for (let f = start; f <= end; f++) {
         const tf = Date.now();
-        const url = await page.evaluate((t) => window.renderAt(t, 0.94), f / fps);
+        const { url, stats } = await page.evaluate((t) => ({
+          url: window.renderAt(t, 0.94), stats: window.lastStats,
+        }), f / fps);
         const ms = Date.now() - tf; tRender += ms;
         if (!ff.stdin.write(jpeg(url))) await new Promise((r) => ff.stdin.once('drain', r));
-        if (statsOut) statsOut.write(JSON.stringify({ f, ms, ...(await page.evaluate(() => window.lastStats)) }) + '\n');
+        if (statsOut) statsOut.write(JSON.stringify({ f, ms, ...stats }) + '\n');
         if ((f - start) % 60 === 0) process.stderr.write(`[capture] frame ${f}/${end} ${ms}ms\n`);
       }
       ff.stdin.end();

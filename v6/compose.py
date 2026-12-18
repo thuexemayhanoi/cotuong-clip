@@ -45,8 +45,8 @@ def compose(ep_path, *, watermark=True, preview720=True):
             raise SystemExit(f"{final} đã tồn tại: không ghi đè bản đã niêm phong")
     # cổng tên MC trên kịch bản gốc (lời và chữ của các cảnh trong đoạn)
     tl_path = Path("out/v5") / f"{ep['code']}.json"
-    if tl_path.exists():
-        namegate_pre(tl_path)
+    namegate_pre(tl_path)
+    namegate_pre(tl_path.with_suffix(".timeline.json"))
     t0 = time.time()
     ui = UI(ep)
     raw = register(f"V6-{ep['code']}-{ep['f0']}-{ep['f1']}") if watermark else None

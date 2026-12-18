@@ -173,3 +173,7 @@ Nhánh codex/xiangqi-knowledge-library-v5. Tái kiểm biên bản đã chạy v
 
 ## COPYRIGHT-GUARD • 18/12/2026
 Bổ sung watermark thử nghiệm XQW1 chạy CPU: nhúng tên, điện thoại, mã số tự tăng; kiểm giải mã MP4 trước QA V5; lập hồ sơ SHA-256/dHash/UTC. Không thay đổi phim đã đăng. Xem COPYRIGHT-GUARD.md về cấu hình riêng, giới hạn và kiểm thử; chưa thử qua YouTube thực tế.
+
+## PERF-P01 • V6 CP13 • 18/12/2026
+
+Nhánh codex/performance-v6-resume từ 8511c8c. Đã khảo sát hai trình dựng CPU, sửa lỗi cổng tên MC, mốc OCR, đối chiếu hit_frame và ghi sheet Hiệu năng CPU trong V6_MASTER_MATRIX.xlsx. 25 ca kiểm thử qua. [Báo cáo P01](PERFORMANCE_REPORT.md). Đang đo dựng mới, chưa kết luận tốc độ. Không dùng API trả phí, không xuất bản.
