@@ -62,7 +62,11 @@ window.setup = async function (ep) {
   for (const pj of Object.values(projectiles)) { pj.mesh = buildProjectile(pj.side); pj.mesh.visible = false; scene.add(pj.mesh); }
   S = { ep, W, H, renderer, scene, field, camera, director, fx, units, choreo, canvas, lastPos: {} };
   renderer.compile(scene, camera);
-  return { units: Object.keys(units).length, triangles: renderer.info.render.triangles, shots: (ep.shots || []).length };
+  const gl = renderer.getContext();
+  const debug = gl.getExtension('WEBGL_debug_renderer_info');
+  return { units: Object.keys(units).length, shots: (ep.shots || []).length,
+    backend: debug ? gl.getParameter(debug.UNMASKED_RENDERER_WEBGL) : 'unknown',
+    antialias: gl.getContextAttributes().antialias, samples: gl.getParameter(gl.SAMPLES) };
 };
 
 function shotAt(t) {
@@ -128,6 +132,8 @@ function worldTime(t) {
   return t;
 }
 
+// Reusing a Chromium process must not leak a victim position from another segment.
+window.beginSegment = () => { S.lastPos = {}; };
 window.renderAt = function (tReal, quality = 0.92) {
   const { renderer, scene, camera, director, field, fx, choreo, units } = S;
   const t = worldTime(tReal);

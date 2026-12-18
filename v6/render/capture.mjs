@@ -10,7 +10,8 @@ import { createRequire } from 'node:module';
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
-import { spawn } from 'node:child_process';
+import { spawn, execFileSync } from 'node:child_process';
+import { once } from 'node:events';
 import { fileURLToPath } from 'node:url';
 
 const require = createRequire(import.meta.url);
@@ -40,9 +41,14 @@ function serve() {
 
 async function openPage(width, height) {
   const srv = await serve();
+  const mesa = process.env.XQ_CPU_RENDERER === 'llvmpipe';
+  if (mesa && !process.env.DISPLAY) throw new Error('llvmpipe requires a private Xvfb DISPLAY');
   const browser = await chromium.launch({
+    headless: !mesa,
+    env: mesa ? { ...process.env, LIBGL_ALWAYS_SOFTWARE: '1', GALLIUM_DRIVER: 'llvmpipe' } : process.env,
     executablePath: process.env.CHROMIUM || undefined,
-    args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--disable-gpu-vsync', '--enable-webgl',
+    args: [...(mesa ? ['--use-gl=angle', '--use-angle=gl', '--enable-gpu', '--ozone-platform=x11']
+                    : ['--use-angle=swiftshader', '--enable-unsafe-swiftshader']), '--ignore-gpu-blocklist', '--disable-gpu-vsync', '--enable-webgl',
       '--js-flags=--max-old-space-size=4096'],
   });
   const page = await browser.newPage({ viewport: { width: Math.min(width, 1920), height: Math.min(height, 1920) } });
@@ -55,6 +61,12 @@ async function openPage(width, height) {
 const jpeg = (url) => Buffer.from(url.slice(url.indexOf(',') + 1), 'base64');
 
 async function main() {
+  if (cmd === 'versions') {
+    const bin = process.env.CHROMIUM || chromium.executablePath();
+    console.log(JSON.stringify({ node: process.version, playwright: require('playwright/package.json').version,
+      chromium: execFileSync(bin, ['--version'], { encoding: 'utf8' }).trim(), bin }));
+    return;
+  }
   const t0 = Date.now();
   if (cmd === 'frames' || cmd === 'still' || cmd === 'probe') {
     const ep = JSON.parse(fs.readFileSync(opt.episode, 'utf8'));
@@ -63,6 +75,9 @@ async function main() {
     const { srv, browser, page } = await openPage(ep.width, ep.height);
     const info = await page.evaluate((e) => window.setup(e), ep);
     const tSetup = (Date.now() - t0) / 1000;
+    const expected = process.env.XQ_CPU_RENDERER || 'swiftshader';
+    if (!info.backend.toLowerCase().includes(expected) || (ep.antialias !== false && !info.antialias))
+      throw new Error('CPU renderer or antialias mismatch: ' + JSON.stringify(info));
     if (opt.js) {
       const r = await page.evaluate((code) => eval(code), opt.js);
       console.log(JSON.stringify(r));
@@ -80,33 +95,44 @@ async function main() {
       }
       console.log(JSON.stringify({ setup_s: tSetup, ...info }));
     } else {
-      const fps = ep.fps || 30;
-      const start = parseInt(opt.start || '0', 10);
-      const end = parseInt(opt.end || String(Math.round(ep.duration * fps) - 1), 10);
-      fs.mkdirSync(path.dirname(path.resolve(opt.out)), { recursive: true });
-      const tmp = opt.out + '.part.mp4';
-      const ff = spawn('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-',
-        '-c:v', 'libx264', '-preset', opt.preset || 'veryfast', '-crf', opt.crf || '14', '-pix_fmt', 'yuv420p',
-        '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', tmp], { stdio: ['pipe', 'inherit', 'inherit'] });
-      const statsOut = opt.stats ? fs.createWriteStream(opt.stats) : null;
-      let tRender = 0;
-      for (let f = start; f <= end; f++) {
-        const tf = Date.now();
-        const { url, stats } = await page.evaluate((t) => ({
-          url: window.renderAt(t, 0.94), stats: window.lastStats,
-        }), f / fps);
-        const ms = Date.now() - tf; tRender += ms;
-        if (!ff.stdin.write(jpeg(url))) await new Promise((r) => ff.stdin.once('drain', r));
-        if (statsOut) statsOut.write(JSON.stringify({ f, ms, ...stats }) + '\n');
-        if ((f - start) % 60 === 0) process.stderr.write(`[capture] frame ${f}/${end} ${ms}ms\n`);
+      // One scene, shader set and texture set per worker. FFmpeg closes every segment
+      // independently so the Python parent can validate it before the next finishes.
+      const tasks = opt.tasks ? JSON.parse(fs.readFileSync(opt.tasks, 'utf8')) : [opt];
+      for (const [idx, task] of tasks.entries()) {
+        await page.evaluate(() => window.beginSegment());
+        const fps = ep.fps || 30;
+        const start = parseInt(task.start || '0', 10);
+        const end = parseInt(task.end ?? String(Math.round(ep.duration * fps) - 1), 10);
+        fs.mkdirSync(path.dirname(path.resolve(task.out)), { recursive: true });
+        const tmp = task.out + '.part.mp4';
+        const ff = spawn('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-',
+          '-c:v', 'libx264', '-preset', task.preset || 'veryfast', '-crf', task.crf || '14', '-pix_fmt', 'yuv420p',
+          '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', tmp], { stdio: ['pipe', 'inherit', 'inherit'] });
+        const statsOut = task.stats ? fs.createWriteStream(task.stats) : null;
+        let tRender = 0, triangles = 0;
+        const closed = once(ff, 'close');
+        let failure;
+        ff.stdin.on('error', err => { failure = err; });
+        for (let f = start; f <= end; f++) {
+          const tf = Date.now();
+          const { url, stats } = await page.evaluate((t) => ({
+            url: window.renderAt(t, 0.94), stats: window.lastStats,
+          }), f / fps);
+          const ms = Date.now() - tf; tRender += ms;
+          triangles = Math.max(triangles, stats.triangles);
+          if (failure) throw failure;
+          if (!ff.stdin.write(jpeg(url))) await once(ff.stdin, 'drain');
+          if (statsOut) statsOut.write(JSON.stringify({ f, ms, ...stats }) + '\n');
+          if ((f - start) % 60 === 0) process.stderr.write(`[capture] frame ${f}/${end} ${ms}ms\n`);
+        }
+        ff.stdin.end();
+        const [code] = await closed;
+        if (statsOut) await new Promise((resolve) => statsOut.end(resolve));
+        if (code !== 0) throw new Error('ffmpeg failed ' + code);
+        fs.renameSync(tmp, task.out);
+        const n = end - start + 1;
+        console.log(JSON.stringify({ out: task.out, frames: n, triangles, setup_s: idx ? 0 : tSetup, render_s: tRender / 1000, s_per_frame: tRender / 1000 / n, ...info }));
       }
-      ff.stdin.end();
-      const code = await new Promise((r) => ff.on('close', r));
-      if (statsOut) statsOut.end();
-      if (code !== 0) throw new Error('ffmpeg failed ' + code);
-      fs.renameSync(tmp, opt.out);
-      const n = end - start + 1;
-      console.log(JSON.stringify({ out: opt.out, frames: n, setup_s: tSetup, render_s: tRender / 1000, s_per_frame: tRender / 1000 / n, ...info }));
     }
     await browser.close(); srv.close();
   } else if (cmd === 'gallery') {

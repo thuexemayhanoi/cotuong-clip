@@ -13,7 +13,7 @@ from jade import jade, drop
 from .speech import voice_file
 from . import CACHE, save
 from .audit import require
-from .copyright_guard import Watermark, load_owner, register, seal, write_evidence
+from .copyright_guard import load_owner, seal, write_evidence
 
 FPS = 30
 RATE = 48000
@@ -571,7 +571,17 @@ def encode(plan, tmp, watermark=None):
             out.mux(p)
 
 
-def render(src, preview=False):
+def render(src, preview=False, *, jobs=None):
+    from .render_cache import locked
+
+    work = CACHE / "render" / src.stem
+    with locked(work):
+        return _render(src, preview, jobs, work)
+
+
+def _render(src, preview, jobs, work):
+    from .parallel import cached_sound, encode_v5, reserve
+
     start = time.monotonic()
     from .namegate import pre
 
@@ -582,7 +592,7 @@ def render(src, preview=False):
         require(not src.with_suffix(".mp4").exists() and not src.with_suffix(".copyright.json").exists(), "Bản dựng đã tồn tại")
     tmp = CACHE / (src.stem + ".mp4")
     wav = tmp.with_suffix(".wav")
-    sound(plan, wav)
+    audio_cached = cached_sound(plan, wav, work)
     audio_done = time.monotonic()
     save(src.with_suffix(".timeline.json"), plan)
     src.with_suffix(".srt").write_text(subtitles(plan["scenes"]))
@@ -600,8 +610,8 @@ def render(src, preview=False):
 
         sequence(plan, source(plan))
     checked = time.monotonic()
-    raw = register(src.stem)
-    encode(plan, tmp, Watermark(raw, *image_size(plan)))
+    raw = reserve(work, src.stem)
+    segments = encode_v5(plan, tmp, raw, work / "parts", jobs=jobs)
     encoded = time.monotonic()
     final = src.with_suffix(".mp4")
     with tempfile.TemporaryDirectory(dir=src.parent) as folder:
@@ -624,6 +634,8 @@ def render(src, preview=False):
         src.with_suffix(".timing.json"),
         dict(
             mix=audio_done - start,
+            audio_cached=audio_cached,
+            segments=segments,
             proof=checked - audio_done,
             animation_encode=encoded - checked,
             mux=muxed - encoded,

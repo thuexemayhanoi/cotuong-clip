@@ -1,7 +1,7 @@
 """Tổng hợp cục bộ từ preset theo model card. Không dùng mẫu giọng ngoài."""
 
 from pathlib import Path
-import json, re, sys, hashlib
+import json, os, re, sys, hashlib, tempfile, wave
 from . import CACHE, digest
 from .vo import direction, raw, script, STYLES
 
@@ -29,6 +29,25 @@ def voiced(text):
     return DOMAIN.sub(lambda m: f"{m.group(1)} chấm {m.group(2)}", text)
 
 
+def usable(path, text):
+    """Không bỏ qua câu có WAV cụt, im lặng hoặc sai định dạng."""
+    import numpy as np
+
+    try:
+        with wave.open(str(path), "rb") as f:
+            n = f.getnframes()
+            if (f.getnchannels(), f.getsampwidth(), f.getframerate()) != (1, 2, 48000) or not n:
+                return False
+            data = f.readframes(n)
+        if len(data) != 2 * n:
+            return False
+        pcm = np.frombuffer(data, dtype="<i2")
+        return (2.25 < len(voiced(text).split()) * 48000 / n < 6.4
+                and max(abs(int(pcm.min())), abs(int(pcm.max()))) > 0.03 * 32768)
+    except (OSError, EOFError, wave.Error):
+        return False
+
+
 def generate(src, shard=(0, 1)):
     """shard=(k, n): chỉ tổng hợp câu có i % n == k, seed giữ theo chỉ số câu như khi chạy một tiến trình."""
     from offline import isolate
@@ -36,17 +55,11 @@ def generate(src, shard=(0, 1)):
     isolate()
     import numpy as np
     import soundfile as sf
-    from vieneu.v3turbo import V3TurboVieNeuTTS
-    from vieneu._v3_turbo_engine.onnx_runtime_lite import OnnxV3LiteEngine
-
     for row in Path("storm.sha256").read_text().splitlines():
-        sha, path = row.split()
-        if digest(CACHE / Path(path).relative_to("cache")) != sha:
-            raise ValueError(path)
-    OnnxV3LiteEngine._fetch = staticmethod(lambda *args: CACHE / "codec")
-    model = V3TurboVieNeuTTS(
-        backbone_repo=str(CACHE / "model"), onnx_dir=str(CACHE / "model/onnx_int8"), threads=1
-    )
+        sha, asset = row.split()
+        if digest(CACHE / Path(asset).relative_to("cache")) != sha:
+            raise ValueError(asset)
+    model = None
     (CACHE / "speech").mkdir(exist_ok=True)
     if str(src) in STYLES:
         style = str(src)
@@ -71,8 +84,16 @@ def generate(src, shard=(0, 1)):
         if style:
             preset, _, temp = direction(style, c["role"])
             path = raw(style, c["role"], s)
-        if path.exists():
+        if usable(path, s):
             continue
+        if model is None:
+            from vieneu.v3turbo import V3TurboVieNeuTTS
+            from vieneu._v3_turbo_engine.onnx_runtime_lite import OnnxV3LiteEngine
+
+            OnnxV3LiteEngine._fetch = staticmethod(lambda *args: CACHE / "codec")
+            model = V3TurboVieNeuTTS(
+                backbone_repo=str(CACHE / "model"), onnx_dir=str(CACHE / "model/onnx_int8"), threads=1
+            )
         for j in range(3):
             np.random.seed(1307 + 3 * i + j)
             x = np.asarray(model.infer(voiced(s), voice=preset, temperature=temp, denoise=False)).flatten()
@@ -82,7 +103,12 @@ def generate(src, shard=(0, 1)):
         else:
             raise ValueError((i, s, rate))
         print(i, round(len(x) / 48000, 2), round(rate, 2), s, flush=True)
-        sf.write(path, x, 48000)
+        with tempfile.TemporaryDirectory(dir=path.parent) as tmp:
+            target = Path(tmp) / "line.wav"
+            sf.write(target, x, 48000)
+            if not usable(target, s):
+                raise ValueError(("WAV không đạt sau ghi", i))
+            os.replace(target, path)
 
 
 if __name__ == "__main__":

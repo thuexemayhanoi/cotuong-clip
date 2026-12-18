@@ -12,11 +12,12 @@ import struct
 import subprocess
 import zlib
 from contextlib import closing
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageChops
 
 MAGIC = b"XQW1"
 NAME_BYTES = 32
@@ -113,16 +114,21 @@ class Watermark:
     def apply(self, im):
         if im.size != (self.width, self.height):
             raise ValueError("Kích thước frame thay đổi")
-        gray = im.convert("L")
-        coefficient = project(gray, self.nx, self.ny)
-        quantized = STEP * (2 * np.rint((coefficient / STEP - self.target) / 2) + self.target)
+        return self._apply(im, self.target)
+
+    def _apply(self, im, target):
+        ny, nx = target.shape
+        coefficient = project(im.convert("L"), nx, ny)
+        quantized = STEP * (2 * np.rint((coefficient / STEP - target) / 2) + target)
         delta = quantized - coefficient
         mask = (delta[:, :, None, None] * self.pattern[None, None, :, :]).transpose(0, 2, 1, 3)
-        mask = mask.reshape(self.ny * 20, self.nx * 20)
+        mask = mask.reshape(ny * 20, nx * 20)
         correction = np.asarray(Image.fromarray(mask).resize(im.size, Image.Resampling.BILINEAR))
-        rgb = np.asarray(im, dtype=np.int16)
-        RGB = np.clip(rgb + np.rint(correction).astype(np.int16)[:, :, None], 0, 255).astype(np.uint8)
-        return Image.fromarray(RGB)
+        # delta nằm trong ±STEP, mẫu có trị tuyệt đối ≤ 1. Dời gốc để
+        # ImageChops cộng bão hòa vào RGB, giữ nguyên phép làm tròn ties-to-even.
+        bias = int(np.ceil(STEP))
+        offset = Image.fromarray((np.rint(correction) + bias).astype(np.uint8))
+        return ImageChops.add(im, offset.convert("RGB"), offset=-bias)
 
 
 def scores(im):
@@ -152,19 +158,25 @@ def probe(path):
 
 def frame_at(path, t, nx, ny):
     w, h = nx * 20, ny * 20
-    data = command(["ffmpeg", "-v", "error", "-ss", str(t), "-i", str(path), "-frames:v", "1",
+    data = command(["ffmpeg", "-v", "error", "-threads", "1", "-ss", str(t), "-i", str(path), "-frames:v", "1",
                     "-vf", f"scale={w}:{h}", "-f", "rawvideo", "-pix_fmt", "gray", "-threads", "1", "-"])
     if len(data) != w * h:
         raise ValueError("Không đọc được khung hình")
     return Image.frombytes("L", (w, h), data)
 
 
-def decode_video(path, samples=15):
+def _samples(path, count):
+    from .render_cache import workers
+
     w, h, duration, _ = probe(path)
-    nx, ny = layout(w, h)
-    results = []
-    for t in np.linspace(0, max(0, duration - 0.15), samples):
-        results.append(scores(frame_at(path, float(t), nx, ny)))
+    grid = layout(w, h)
+    times = np.linspace(0, max(0, duration - 0.15), count)
+    with ThreadPoolExecutor(max_workers=min(count, workers(memory_mb=384), 4)) as pool:
+        yield from pool.map(lambda t: frame_at(path, float(t), *grid), times)
+
+
+def decode_video(path, samples=15):
+    results = [scores(im) for im in _samples(path, samples)]
     # Global average is usually strongest; median and groups allow shortened/edited clips.
     pool = [np.mean(results, axis=0), np.median(results, axis=0)]
     pool.extend(np.mean(results[i:i+5], axis=0) for i in range(0, len(results), 5))
@@ -199,11 +211,9 @@ def register(episode):
 
 
 def fingerprint(path, count=12):
-    w, h, duration, _ = probe(path)
-    # Perceptual dHash sequence; supporting similarity only, not an ownership verdict.
     output = []
-    for t in np.linspace(0, max(0, duration - 0.15), count):
-        im = frame_at(path, float(t), *layout(w, h)).resize((9, 8), Image.Resampling.LANCZOS)
+    for frame in _samples(path, count):
+        im = frame.resize((9, 8), Image.Resampling.LANCZOS)
         a = np.asarray(im)
         output.append(np.packbits((a[:, 1:] > a[:, :-1]).flatten()).tobytes().hex())
     return output

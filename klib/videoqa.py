@@ -99,6 +99,10 @@ def verify(src):
     if plan.get("format") == "short":
         require(40 * 30 <= plan["frames"] <= 60 * 30, "Shorts")
     report = sequence(plan, g)
+    _media(src, plan, g, report, CACHE / (src.stem + ".wav"))
+
+
+def _media(src, plan, g, report, wav):
     scenes = plan["scenes"]
     require(src.with_suffix(".srt").read_text() == subtitles(scenes), "Sai SRT")
     streams = json.loads(
@@ -150,7 +154,7 @@ def verify(src):
                 mae.append(float(tiles.max()))
             count += 1
     require(count == plan["frames"] and len(mae) == len(probes), "Giải mã thiếu")
-    hz, ref = wavfile.read(CACHE / (src.stem + ".wav"), mmap=True)
+    hz, ref = wavfile.read(wav, mmap=True)
     require(hz == RATE and len(ref) == count * BLOCK, "Độ dài WAV")
     data = subprocess.check_output(
         ["ffmpeg", "-v", "error", "-xerror", "-i", str(src), "-map", "0:a", "-f", "s16le", "-"]

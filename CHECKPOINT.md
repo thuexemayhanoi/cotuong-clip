@@ -177,3 +177,7 @@ Bổ sung watermark thử nghiệm XQW1 chạy CPU: nhúng tên, điện thoại
 ## PERF-P01 • V6 CP13 • 18/12/2026
 
 Nhánh codex/performance-v6-resume từ 8511c8c. Đã khảo sát hai trình dựng CPU, sửa lỗi cổng tên MC, mốc OCR, đối chiếu hit_frame và ghi sheet Hiệu năng CPU trong V6_MASTER_MATRIX.xlsx. 25 ca kiểm thử qua. [Báo cáo P01](PERFORMANCE_REPORT.md). Đang đo dựng mới, chưa kết luận tốc độ. Không dùng API trả phí, không xuất bản.
+
+## PERF-P02 • Dựng song song và phục hồi
+
+Đã chia đoạn V5/V6, dùng lại scene 3D và bản phối, kiểm khung và SHA khi phục hồi, giữ nguyên XQW1 và QA cờ. Sửa lỗi DTS đoạn cuối, vùng đệm nội suy và nhận diện dải màu của lớp trung gian. Đạt hồi quy V3, 96 kiểm thử và 2 kiểm thử bổ sung. [Báo cáo](PERFORMANCE_REPORT.md) · [Đo thử](v6/evidence/performance/P02.json). Đối chứng toàn tập còn đang chạy. Không tự xuất bản.

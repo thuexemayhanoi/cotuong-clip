@@ -27,7 +27,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "out/v6"
 
 
-def make(code, f0=None, f1=None, jobs=4, watermark=True, tag=None):
+def make(code, f0=None, f1=None, jobs=None, watermark=True, tag=None):
     plan = ROOT / "out/v5" / f"{code}.json"
     timeline = plan.with_suffix(".timeline.json")
     namegate.pre(plan)
@@ -50,7 +50,7 @@ def make(code, f0=None, f1=None, jobs=4, watermark=True, tag=None):
     ep = episode.build(code, f0, f1, width=560, height=912)
     ep_path.write_text(json.dumps(ep, ensure_ascii=False, indent=1))
     battle, bench = render(ep_path, jobs=jobs)
-    res = compose(ep_path, watermark=watermark)
+    res = compose(ep_path, watermark=watermark, jobs=jobs)
     res["bench"] = bench
     res["gates"] = gates(name, ep, tl)
     if not watermark:
@@ -107,7 +107,7 @@ if __name__ == "__main__":
     ap.add_argument("code")
     ap.add_argument("--from", dest="f0", type=int)
     ap.add_argument("--to", dest="f1", type=int)
-    ap.add_argument("--jobs", type=int, default=4)
+    ap.add_argument("--jobs", type=int)
     ap.add_argument("--tag")
     ap.add_argument("--no-watermark", action="store_true")
     a = ap.parse_args()

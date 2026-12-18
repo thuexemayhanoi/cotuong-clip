@@ -83,3 +83,7 @@ Môi trường Linux, CPU-only, cgroup 4 CPU và 16 GiB. Chạy các bản song 
 ## P01 • Khảo sát V6 CP13
 
 Năm khung chung 576×928, AI đấu AI. Thời gian renderAt gồm lần khởi động đầu, SwiftShader 49,493 giây và llvmpipe 32,867 giây. Có tải đồng thời nên không tính hệ số. [Bằng chứng](v6/evidence/performance/P01.json) · [Điều kiện đo](PERFORMANCE_REPORT.md).
+
+## PERF-P02 • Khôi phục cache
+
+[Phép đo](v6/evidence/performance/P02.json) · [Cấu hình và cách chạy](PERFORMANCE_REPORT.md). Tái sử dụng 9 WAV S02 mất 0,419 giây so với 2,416 giây. Thử hỏng một đoạn 3D, dựng lại 1/2 đoạn và giữ SHA. Tổng thời gian bản đối chứng V5 tính từ kiểm kịch bản tới niêm phong thử nghiệm là 31,969 giây cho 15 giây, 82,162 giây cho 75 giây, 55,868 giây cho Short 43,27 giây. Chưa tính thời gian videoqa hoặc cổng tên MC sau dựng.
