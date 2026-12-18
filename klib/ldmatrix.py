@@ -106,7 +106,7 @@ def build(dest):
                 "và chấm hình LD01 bản cũ làm trong phiên lúc bị chặn (ghi vision_mode). Không tự nâng giới hạn."],
         ["Bố cục V6", "Duyệt 18/12: chiến trường 3D cột trái cho mọi nước thật, bảng máy cột phải. LD01 đã dựng lại theo bố cục này "
                       "(QA 91,7). Chủ kênh duyệt mẫu; LD02 (QA 92,5) và LD03 (QA 93,2) đã dựng lại theo V6, 3D lệch 0 khung. "
-                      "Mẫu B (khung 3D giữ quân đi/quân bị bắt) mới áp cho LD01 ở nhánh chung, chưa áp LD02–LD03."],
+                      "Mẫu B (máy quay giữ quân đi/quân bị bắt, có nhãn) đã áp cả LD01–LD03: QA 92,5 / 92,9 / 93,4."],
         ["Lỗi đã sửa 18/12", "Cảnh dừng suy nghĩ in tên nước sắp đi ở cột phải (lộ đáp án) → nay ghi CÂU ĐỐ CHO KHÁN GIẢ; "
                              "thẻ Tuyệt kỹ/so sánh biến đè chú thích máy → bỏ chú thích khi có thẻ; thẻ Tuyệt kỹ bên Đỏ bị 3D che → luôn ở cột phải. "
                              "Bản LD01 cũ (v2) đã gửi trước đó có lỗi lộ đáp án; 25 video Tam Hùng/lô 1 không có cảnh dừng nên không bị."],
@@ -243,6 +243,8 @@ def build(dest):
                      "sửa lộ đáp án ở cảnh dừng và thẻ đè chữ; LD01 dựng lại QA_PASS 91,7/100 (Vision API 6,0/10), chờ duyệt mẫu", "xem git log"],
         ["LDT CP07", "LD02, LD03 dựng lại bố cục V6: QA 92,5 và 93,2; Shorts LD01S–LD03S dựng lại vì câu phụ đề 4 dòng đè dòng cuối; "
                      "gộp PR #4 (tăng tốc CPU) và mẫu B 3D LD01 từ phiên khác", "xem git log"],
+        ["LDT CP08", "Áp mẫu B cho 3D cả LD01–LD03 (dựng lại 3D, video, Shorts), chấm QA 3 tập song song bằng API: "
+                     "92,5 / 92,9 / 93,4; 3D Vision 6/6/5 (trước 4/5/5); dựng nhanh hơn nhờ PR #4", "xem git log"],
     ], [12, 90, 14])
     wb.save(dest)
     print(dest, "sheets", wb.sheetnames)

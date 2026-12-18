@@ -1,3 +1,9 @@
+# LDT-CP08 • 18/12/2026 • Mẫu B cho 3D cột trái LD01–LD03 • QA_PASS 92,5 / 92,9 / 93,4 • REVIEW, chưa đăng
+- Chủ kênh cho phép tăng tốc. API không thay được dựng hình CPU, nên tăng tốc bằng bản PR #4 đã gộp (3D 63 s/đoạn 144 khung; dựng video 18 phút ≈ 14 phút thay vì ≈ 45 phút) và chấm QA 3 tập song song bằng API.
+- Mẫu B (`focusMove`, máy quay giữ quân đi và quân bị bắt, nhãn tên quân, quân bị bắt gạch chéo) áp cho mọi tập LDT trong `klib.ldt battle3d` (trước chỉ LD01). Dựng lại 3D: LD02 51 đoạn, LD03 83, LD01 40; tất cả lệch 0 khung.
+- QA: LD01 **92,5**, LD02 **92,9**, LD03 **93,4**; đồng bộ 15/15; cổng tên MC PASS cả 3 tập dài và 3 Short. Điểm 3D của Vision API 6 / 6 / 5 (bản trước 4 / 5 / 5). Còn chê: cảnh tối, hai nhãn cùng tên quân khó phân biệt bên (“Tốt”/“Tốt”), chữ nhãn khung nhỏ.
+- Bản trước mẫu B cất ở `cache/ldt/cp07_nofocus`. Sổ chi API chung 19,19/40 USD.
+
 # LDT-CP07 • 18/12/2026 • LD02, LD03 dựng lại bố cục V6 • QA_PASS 92,5 và 93,2 • REVIEW, chưa đăng
 - Chủ kênh duyệt mẫu LD01 V6, yêu cầu làm lại LD02 và LD03. **LD02** 17:58, 3D 51 đoạn (6.724 khung), lệch 0 khung, QA **92,5/100**. **LD03** 29:29, 3D 83 đoạn (12.247 khung), lệch 0 khung, QA **93,2/100**. Cả hai −14 LUFS, cổng tên MC PASS, gói SEO `out/v5/goi_ldt/0{2,3}_LD0{2,3}`.
 - **Lỗi tìm thấy và đã sửa:** câu phụ đề 4 dòng trong Short đè lên dòng “Xem trọn ván trong video dài” (mỗi Short LD01S/LD02S/LD03S có 1 câu như vậy). `ldseo.compose` thu cỡ chữ đến khi dòng cuối dừng trên chân khung; dựng lại cả 3 Short, cổng tên MC PASS, chấm QA lại (LD01 91,7; LD02 92,5; LD03 93,2). Bản LD01S, LD02S gửi trước đó có lỗi này.

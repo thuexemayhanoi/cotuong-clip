@@ -7,474 +7,514 @@
   "kind": "intro",
   "sync": {
    "events": 0,
+   "expected": 0,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L004211_004361.battle.mp4",
+  "file": "out/v6/LD01_L004211_004361_focus1.battle.mp4",
   "from": 4211,
   "to": 4361,
   "ply": 1,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L004405_004555.battle.mp4",
+  "file": "out/v6/LD01_L004405_004555_focus1.battle.mp4",
   "from": 4405,
   "to": 4555,
   "ply": 2,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L004583_004733.battle.mp4",
+  "file": "out/v6/LD01_L004583_004733_focus1.battle.mp4",
   "from": 4583,
   "to": 4733,
   "ply": 3,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L004763_004913.battle.mp4",
+  "file": "out/v6/LD01_L004763_004913_focus1.battle.mp4",
   "from": 4763,
   "to": 4913,
   "ply": 4,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L004936_005086.battle.mp4",
+  "file": "out/v6/LD01_L004936_005086_focus1.battle.mp4",
   "from": 4936,
   "to": 5086,
   "ply": 5,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L005128_005278.battle.mp4",
+  "file": "out/v6/LD01_L005128_005278_focus1.battle.mp4",
   "from": 5128,
   "to": 5278,
   "ply": 6,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L005278_005428.battle.mp4",
+  "file": "out/v6/LD01_L005278_005428_focus1.battle.mp4",
   "from": 5278,
   "to": 5428,
   "ply": 7,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L005458_005608.battle.mp4",
+  "file": "out/v6/LD01_L005458_005608_focus1.battle.mp4",
   "from": 5458,
   "to": 5608,
   "ply": 8,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L005626_005776.battle.mp4",
+  "file": "out/v6/LD01_L005626_005776_focus1.battle.mp4",
   "from": 5626,
   "to": 5776,
   "ply": 9,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L005796_005946.battle.mp4",
+  "file": "out/v6/LD01_L005796_005946_focus1.battle.mp4",
   "from": 5796,
   "to": 5946,
   "ply": 10,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L005972_006122.battle.mp4",
+  "file": "out/v6/LD01_L005972_006122_focus1.battle.mp4",
   "from": 5972,
   "to": 6122,
   "ply": 11,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L006161_006311.battle.mp4",
+  "file": "out/v6/LD01_L006161_006311_focus1.battle.mp4",
   "from": 6161,
   "to": 6311,
   "ply": 12,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L006328_006478.battle.mp4",
+  "file": "out/v6/LD01_L006328_006478_focus1.battle.mp4",
   "from": 6328,
   "to": 6478,
   "ply": 13,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L007158_007308.battle.mp4",
+  "file": "out/v6/LD01_L007158_007308_focus1.battle.mp4",
   "from": 7158,
   "to": 7308,
   "ply": 14,
   "kind": "main",
   "sync": {
    "events": 2,
+   "expected": 2,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L008608_008758.battle.mp4",
+  "file": "out/v6/LD01_L008608_008758_focus1.battle.mp4",
   "from": 8608,
   "to": 8758,
   "ply": 15,
   "kind": "main",
   "sync": {
    "events": 2,
+   "expected": 2,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L009473_009623.battle.mp4",
+  "file": "out/v6/LD01_L009473_009623_focus1.battle.mp4",
   "from": 9473,
   "to": 9623,
   "ply": 16,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L009915_010065.battle.mp4",
+  "file": "out/v6/LD01_L009915_010065_focus1.battle.mp4",
   "from": 9915,
   "to": 10065,
   "ply": 17,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L010643_010793.battle.mp4",
+  "file": "out/v6/LD01_L010643_010793_focus1.battle.mp4",
   "from": 10643,
   "to": 10793,
   "ply": 18,
   "kind": "main",
   "sync": {
    "events": 2,
+   "expected": 2,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L011572_011722.battle.mp4",
+  "file": "out/v6/LD01_L011572_011722_focus1.battle.mp4",
   "from": 11572,
   "to": 11722,
   "ply": 19,
   "kind": "main",
   "sync": {
    "events": 2,
+   "expected": 2,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L012452_012591.battle.mp4",
+  "file": "out/v6/LD01_L012452_012591_focus1.battle.mp4",
   "from": 12452,
   "to": 12591,
   "ply": 20,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L012795_012945.battle.mp4",
+  "file": "out/v6/LD01_L012795_012945_focus1.battle.mp4",
   "from": 12795,
   "to": 12945,
   "ply": 21,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L013583_013733.battle.mp4",
+  "file": "out/v6/LD01_L013583_013733_focus1.battle.mp4",
   "from": 13583,
   "to": 13733,
   "ply": 22,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L014292_014442.battle.mp4",
+  "file": "out/v6/LD01_L014292_014442_focus1.battle.mp4",
   "from": 14292,
   "to": 14442,
   "ply": 23,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L015405_015516.battle.mp4",
+  "file": "out/v6/LD01_L015405_015516_focus1.battle.mp4",
   "from": 15405,
   "to": 15516,
   "ply": 24,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L016005_016146.battle.mp4",
+  "file": "out/v6/LD01_L016005_016146_focus1.battle.mp4",
   "from": 16005,
   "to": 16146,
   "ply": 25,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L016737_016870.battle.mp4",
+  "file": "out/v6/LD01_L016737_016870_focus1.battle.mp4",
   "from": 16737,
   "to": 16870,
   "ply": 26,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L017873_018023.battle.mp4",
+  "file": "out/v6/LD01_L017873_018023_focus1.battle.mp4",
   "from": 17873,
   "to": 18023,
   "ply": 27,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L018959_019067.battle.mp4",
+  "file": "out/v6/LD01_L018959_019067_focus1.battle.mp4",
   "from": 18959,
   "to": 19067,
   "ply": 28,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L019566_019716.battle.mp4",
+  "file": "out/v6/LD01_L019566_019716_focus1.battle.mp4",
   "from": 19566,
   "to": 19716,
   "ply": 29,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L019896_020019.battle.mp4",
+  "file": "out/v6/LD01_L019896_020019_focus1.battle.mp4",
   "from": 19896,
   "to": 20019,
   "ply": 30,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L020196_020343.battle.mp4",
+  "file": "out/v6/LD01_L020196_020343_focus1.battle.mp4",
   "from": 20196,
   "to": 20343,
   "ply": 31,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L020914_021003.battle.mp4",
+  "file": "out/v6/LD01_L020914_021003_focus1.battle.mp4",
   "from": 20914,
   "to": 21003,
   "ply": 32,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L021514_021661.battle.mp4",
+  "file": "out/v6/LD01_L021514_021661_focus1.battle.mp4",
   "from": 21514,
   "to": 21661,
   "ply": 33,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L022156_022248.battle.mp4",
+  "file": "out/v6/LD01_L022156_022248_focus1.battle.mp4",
   "from": 22156,
   "to": 22248,
   "ply": 34,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L022957_023106.battle.mp4",
+  "file": "out/v6/LD01_L022957_023106_focus1.battle.mp4",
   "from": 22957,
   "to": 23106,
   "ply": 35,
   "kind": "main",
   "sync": {
    "events": 2,
+   "expected": 2,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L023736_023865.battle.mp4",
+  "file": "out/v6/LD01_L023736_023865_focus1.battle.mp4",
   "from": 23736,
   "to": 23865,
   "ply": 36,
   "kind": "main",
   "sync": {
    "events": 2,
+   "expected": 2,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L024080_024209.battle.mp4",
+  "file": "out/v6/LD01_L024080_024209_focus1.battle.mp4",
   "from": 24080,
   "to": 24209,
   "ply": 37,
   "kind": "main",
   "sync": {
    "events": 2,
+   "expected": 2,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L024460_024610.battle.mp4",
+  "file": "out/v6/LD01_L024460_024610_focus1.battle.mp4",
   "from": 24460,
   "to": 24610,
   "ply": 38,
   "kind": "main",
   "sync": {
    "events": 2,
+   "expected": 2,
    "max_offset_frames": 0,
    "pass": true
   }
  },
  {
-  "file": "out/v6/LD01_L025039_025175.battle.mp4",
+  "file": "out/v6/LD01_L025039_025175_focus1.battle.mp4",
   "from": 25039,
   "to": 25175,
   "ply": 39,
   "kind": "main",
   "sync": {
    "events": 1,
+   "expected": 1,
    "max_offset_frames": 0,
    "pass": true
   }

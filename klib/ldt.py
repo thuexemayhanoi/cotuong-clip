@@ -615,7 +615,7 @@ def battle3d(code, workers=4):
     def one(sg):
         kind, ply, a, b = sg
         # Tách bộ nhớ đệm khỏi CP06 để không dùng lại MP4 cũ khi duyệt A/B.
-        focus = code == "LD01" and kind == "main"
+        focus = kind == "main"  # mẫu B (đã duyệt): giữ quân đi và quân bị bắt trong khung, áp cho mọi tập LDT
         suffix = "_focus1" if focus else ""
         ep_path = ROOT / "out/v6" / f"{code}_L{a:06d}_{b:06d}{suffix}.ep.json"
         battle = ep_path.with_suffix("").with_suffix(".battle.mp4")
