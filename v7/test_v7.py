@@ -50,7 +50,10 @@ def test_deterministic_audio():
 
 def test_qa_rejects_desync(reel):
     s, e = reel["scenes"][0], reel["events"][0]
-    rows = [{"age": i - HIT, "i": i, "replay": False, "heads": [[200, 300]]} for i in range(e["frames"])]
+    rows = [
+        {"age": i - HIT, "i": i, "replay": False, "heads": [[200, 300]]}
+        for i in range(e["frames"])
+    ]
     cues = {(HIT * BLOCK, "impact")}
     verify_scene(s, e, rows, cues)
     with pytest.raises(ValueError, match="Lệch cue"):
@@ -86,3 +89,48 @@ def test_missing_registry_is_not_created(tmp_path, monkeypatch):
     with pytest.raises(FileNotFoundError):
         seal("reel")
     assert not missing.exists()
+
+
+def test_channel_check():
+    from .foley import earth, field_echo, trumpet
+    from .qa import stereo
+
+    x = earth(7, True)
+    y = trumpet(9)[: len(x)]
+    assert np.isfinite(y).all()
+    assert np.array_equal(x, earth(7, True))
+    assert not np.array_equal(y, trumpet(11)[: len(x)])
+    for bad in (x, -x, 0 * x):
+        with pytest.raises(ValueError):
+            stereo(np.column_stack([x, bad]))
+    original = np.column_stack([x + 0.15 * y, x - 0.15 * y])
+    echoed = original.copy()
+    field_echo(echoed, 8)
+    assert np.max(np.abs(echoed[:1600] - original[:1600])) < 1e-12
+    assert not np.allclose(echoed, original)
+    assert stereo(echoed)["side_mid_db"] < 0
+
+
+def test_guard_on_replay(reel):
+    s, e = reel["scenes"][0], reel["events"][0]
+    rows = [
+        {
+            "i": i,
+            "age": i - HIT,
+            "replay": False,
+            "detailed": True,
+            "heads": [[90, 330], [380, 345]],
+            "contactError": 0.001,
+        }
+        for i in range(e["frames"])
+    ]
+    cues = {(HIT * BLOCK, "impact")}
+    for row in rows[47:131]:
+        row.update(replay=True, age=(row["i"] - 87) * 0.4)
+    with pytest.raises(ValueError, match="Lệch âm phát lại"):
+        verify_scene(s, e, rows, cues)
+    cues.add((87 * BLOCK, "replay_du_am"))
+    assert verify_scene(s, e, rows, cues)["anchor_error"] == 0.001
+    rows[68]["heads"][1] = [118, 329]
+    with pytest.raises(ValueError, match="Che đầu"):
+        verify_scene(s, e, rows, cues)

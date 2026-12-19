@@ -2,6 +2,7 @@
 import fs from 'node:fs'
 import { execFileSync } from 'node:child_process'
 import { cue } from './motion.mjs'
+import { journal } from './resume.mjs'
 import http from 'node:http'
 import path from 'node:path'
 import { createHash } from 'node:crypto'
@@ -13,6 +14,7 @@ if (
   !['probe', 'full', 'gallery'].includes(mode)
 )
   throw Error('reel|ld01 probe|full|gallery')
+const detailed = process.env.XQ_CLOSEUP === undefined ? name === 'reel' : process.env.XQ_CLOSEUP === '1'
 const out = 'cache/v7/' + name
 execFileSync(process.env.PYTHON || 'python', ['-m', 'klib.namegate', 'pre', out + '/plan.json'], {
   stdio: 'inherit',
@@ -36,9 +38,10 @@ try {
   const page = await browser.newPage()
   page.on('pageerror', console.error)
   await page.goto('http://127.0.0.1:' + server.address().port + '/battle/index.html')
-  await page.evaluate(async () => {
+  await page.evaluate(async (detailed) => {
+    window.detailed = detailed
     window.shot = (await import('/v7/stage.mjs')).render
-  })
+  }, detailed)
   if (mode === 'gallery') {
     // Duyệt tạo hình tĩnh 14 mẫu, hoàn toàn tách khỏi các cảnh ván đấu.
     const folder = out + '/gallery'
@@ -63,6 +66,7 @@ try {
   const fingerprint = createHash('sha256')
   for (const file of [
     'v7/stage.mjs',
+    'v7/closeup.mjs',
     'v7/valley.mjs',
     'v6/web/package-lock.json',
     ...fs
@@ -71,7 +75,7 @@ try {
       .map((f) => 'v6/web/battle/js/' + f),
   ])
     fingerprint.update(fs.readFileSync(file))
-  const version = fingerprint.digest('hex')
+  const version = fingerprint.update(String(detailed)).digest('hex')
   for (const e of events.slice(+start, +stop)) {
     const dir = out + '/' + mode + '-' + e.scene
     fs.mkdirSync(dir, { recursive: true })
@@ -79,8 +83,7 @@ try {
       .update(JSON.stringify([version, e]))
       .digest('hex')
     const file = dir + '/frames.json'
-    const old = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file)) : {}
-    const cached = new Map(old.key === key ? old.frames.map((f) => [f.i, f]) : [])
+    const cache = journal(file, key)
     let reused = 0
     const frames = []
     const begin = Date.now()
@@ -88,13 +91,9 @@ try {
       ? [0, 12, 16, 21, 78, 143]
       : Array.from({ length: e.frames }, (_, i) => i)) {
       const state = JSON.stringify(cue(e, i))
-      const prev = cached.get(i)
       const img = dir + '/' + i + '.jpg'
-      if (
-        prev?.state === state &&
-        fs.existsSync(img) &&
-        createHash('sha256').update(fs.readFileSync(img)).digest('hex') === prev.sha
-      ) {
+      const prev = cache.verified(i, state, img)
+      if (prev) {
         frames.push(prev)
         reused++
         continue
@@ -104,9 +103,9 @@ try {
       fs.writeFileSync(img + '.part', bytes)
       fs.renameSync(img + '.part', img)
       frames.push({ i, ...meta, state, sha: createHash('sha256').update(bytes).digest('hex') })
+      if (frames.length % 24 === 0) cache.write(frames)
     }
-    fs.writeFileSync(file + '.part', JSON.stringify({ key, frames }))
-    fs.renameSync(file + '.part', file)
+    cache.write(frames, true)
     console.log(e.scene, e.type, frames.length, reused, (Date.now() - begin) / 1000)
   }
 } finally {

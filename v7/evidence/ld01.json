@@ -1,6 +1,11 @@
 {
   "sha256": "55e1d42990b9b444c870b0bae5392d9af37913857c146b2005203f4849f196d8",
   "frames": 5904,
+  "stereo": {
+    "lr_correlation": 0.98707,
+    "lr_balance_db": 0.045,
+    "side_mid_db": -21.86
+  },
   "scenes": [
     {
       "code": "LD01",

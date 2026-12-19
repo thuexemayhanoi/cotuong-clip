@@ -2,6 +2,13 @@
 
 Nhánh 3D tiếp tục từ LDT CP09 và V7 CP03. Giữ lệnh V6 và phương án atlas ngoại tuyến `node v7/bake.mjs` của CP03. Bản dựng cận cảnh dùng cùng Three.js và 14 bộ xương với tùy chọn `cinema`, lấy mẫu trực tiếp ở 560 × 912. Không dùng atlas 160 px khi quay cận.
 
+## Chọn phiên bản
+
+- CP05 `3935a24` có hai bản LD01 và bản đối chứng bảy pha. CP06 áp dụng trước cho reel. Cùng một đường dựng, cùng lời và nhịp. Bật lớp cận cảnh bằng `XQ_CLOSEUP=1` khi chạy capture cho LD01 hoặc v7.layer, hoặc đặt `XQ_CLOSEUP=0` để so với bản cũ. Mặc định reel bật, tập dài tắt. Dùng cùng giá trị khi tạo gallery và clip. Tạo cache riêng nếu cần giữ cả hai lần thử.
+- Ở chế độ cận cảnh, bộ dựng thêm chi tiết vào mesh trước khi gắn bộ xương. Phép tính tầm với dùng đúng tư thế ở khung chạm. Chênh lệch lớn hơn biên bước chân được bù bằng khoảng cách dàn cảnh. `anchor_error` là khoảng cách giữa đầu vũ khí và điểm đỡ quy ước trong hệ tọa độ 3D. Điểm đỡ chưa phải phép phát hiện va chạm tam giác. `nearest_heads_px` là khoảng cách chiếu ngắn nhất giữa hai khớp đầu trước khi quân bị bắt mờ dần. Bóng chân chiếu lên mặt đất theo khớp xương.
+- Cảnh bảy pha có góc sau vai, góc thấp theo kỵ binh và góc cao bám đạn. Cột 3D chỉ phát lại sau nước thật. Phần âm nhận diện chế độ từ thông tin khung, thêm tiếng đất sỏi và phản xạ ngắn riêng từng kênh. Phép đo stereo so tương quan trái phải, chênh mức hai kênh và tỷ lệ năng lượng tín hiệu hiệu trên tín hiệu tổng.
+- Đọc [QA.md](QA.md) để xem ma trận và sai số. Không dùng các mốc đo trong đợt thử thay cho kiểm thử bản dựng mới.
+
 ## Nguồn và giới hạn
 
 - LD01 là trọn 39 lượt theo `klib/records/LD01.json`. Reel là 7 trích đoạn độc lập trong LD01, TH01, TH06. Mỗi thế được dựng lại từ đầu ván bằng pyffish. Đường đi, quân bị bắt, quân ngòi và mã quân do `v6.episode.build` đối chiếu.
@@ -32,9 +39,16 @@ for f in cache/v7/reel/reel-review.mp4 cache/v7/ld01/{ld01,iphone}-review.mp4; d
 done
 ```
 
-Để kiểm nhanh, dùng `node v7/capture.mjs reel probe` lấy sáu khung mỗi cảnh. Hai đối số sau `full` là chỉ số cảnh đầu và cuối (không gồm cuối). Chạy lại lệnh capture sau gián đoạn để so SHA từng JPEG, trạng thái chuyển động và phiên bản dựng. Manifest hoàn tất từng cảnh được đổi tên nguyên tử. Không chạy hai tiến trình ghi vào cùng một cảnh. `--follow` khi ghép dành cho thư mục mới đang dựng, đợi tối đa 300 giây mỗi cảnh.
+Để kiểm nhanh, dùng `node v7/capture.mjs reel probe` lấy sáu khung mỗi cảnh. Hai đối số sau `full` là chỉ số cảnh đầu và cuối (không gồm cuối). Chạy lại lệnh capture sau gián đoạn để so SHA từng JPEG, trạng thái chuyển động và phiên bản dựng. Ghi tiến độ sau mỗi 24 khung vào frames.json.pending. Chỉ đổi sang frames.json khi đã đủ cảnh. Tệp cuối được đổi tên nguyên tử. Không chạy hai tiến trình ghi vào cùng một cảnh. `--follow` khi ghép dành cho thư mục mới đang dựng, đợi tối đa 300 giây mỗi cảnh.
 
-Chạy `node v7/motion.test.mjs` và `python -m pytest v7 klib/test_copyright_guard.py klib/test_namegate.py klib/test_seopack.py klib/test_longform.py`. Cần xem lại hình, nghe trực tiếp AAC và duyệt mọi cảnh camera_review. Các phép đo không thay thế đánh giá nghệ thuật.
+Lệnh kiểm thử CP06 từ gốc kho với Bash
+
+```sh
+node --test v7/*.test.mjs
+python -m pytest -q -rs v7 klib/test_{copyright_guard,namegate,seopack,longform,audio_mux,perf_gates,mix,render_cache,history,referee,noname,uci}.py
+```
+
+Cần xem lại hình, nghe trực tiếp AAC và duyệt mọi cảnh camera_review. Các phép đo không thay thế đánh giá nghệ thuật.
 
 ## XQW1
 

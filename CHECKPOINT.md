@@ -1,3 +1,9 @@
+# V7 CP06 • 19/12/2026 • Duyệt bảy pha chiến đấu • Chưa nghiệm thu
+- Nối CP05 `3935a24` trên nhánh `codex/v7-han-so-cinema`. Bản 42 giây gồm 7 pha bắt theo kỳ phổ thật dùng CP06. LD01 196,8 giây và bản 720p giữ CP05. Dùng `XQ_CLOSEUP=1` để thử lớp mới với tập dài. Chưa đo toàn bộ tập ở chế độ này.
+- Thêm giáp vai và cổ áo, cơ ngựa, bóng theo khớp chân, góc sau vai và phép tính tầm với cho Tướng, Sĩ, Mã, Tốt. Đã sửa hiện tượng giật khi chỉnh hướng cổ tay và kích vượt điểm đỡ. Tách giai điệu theo quân, thêm tiếng đất sỏi và phản xạ hai kênh. Ghi tiến độ mỗi 24 khung, thử khôi phục cảnh Mã thành công.
+- Clip bảy pha đạt −13,9 LUFS và −1,6 dBTP. Hai bản LD01 đạt −14 LUFS và −2,2 dBTP. Cổng tên PASS, lệch chạm 0 khung và trễ AAC tối đa 1 ms ở cả ba bản. Bảng xem ảnh trước và sau kèm sáu giai đoạn và góc phát lại đã kiểm ở ba độ rộng. Xem [báo cáo](v7/QA.md) và [cách chạy lại](v7/README.md).
+- Vẫn thiếu tệp cấu hình và registry XQW1 gốc. Chưa xuất bản phát hành. Chưa kiểm thiết bị iPhone thật. Tiếp tục với khuôn mặt, động tác chân thú và tiếp xúc vật lý. Không dùng API trả phí, không đăng YouTube.
+
 # V7 CP05 • 19/12/2026 • Ba bản xem thử nội bộ • Chưa nghiệm thu
 - Nhánh `codex/v7-han-so-cinema` kế thừa V6 CP09, gộp atlas V7 CP03 và cập nhật CP10. Mã mới chỉ bật khi chọn V7. Giữ bàn V5, kỳ phổ, luật và XQW1.
 - Đã dựng LD01 39 lượt, 8 pha bắt, 196,8 giây ở 1080p và 720p. Đã dựng riêng 7 pha bắt thật cho đủ 7 loại quân, 42 giây. Dùng Master Timeline thử vì không có bản xuất tập dài trong Git. Chỉ thử ghép lớp hình CP09 trên một cảnh.

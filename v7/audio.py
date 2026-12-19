@@ -12,6 +12,8 @@ from klib.speech import voice_file
 from v6 import sfx
 from v6.sfx import SR, bp, env
 
+from .foley import earth, field_echo
+from .foley import trumpet as wild_call
 from .plan import FPS, OUT
 
 BLOCK = SR // FPS
@@ -41,7 +43,9 @@ def strings(seed, pitch):
         out += (np.sin(phase) + 0.53 * np.sin(phase * 1.0027)) * (
             np.sin(0.31 * np.pi * k) / k * np.exp(-t * (2.5 + k * 0.77))
         )
-    out += bp(np.random.default_rng(seed).normal(size=len(t)), 350, 5400) * env(len(t), 0.002, 0.036)
+    out += bp(np.random.default_rng(seed).normal(size=len(t)), 350, 5400) * env(
+        len(t), 0.002, 0.036
+    )
     return out * np.clip(t * 340, 0, 1)
 
 
@@ -52,7 +56,8 @@ def strike(seed, wood):
     partials = (136, 219, 427, 717) if wood else (450, 944, 1567, 2320)
     grain = bp(rng.normal(size=n), 320, 7600) * env(n, 0.001, 0.057)
     return grain + sum(
-        np.sin(2 * np.pi * f * t) * np.exp(-t * (20 + 6 * i)) / (i + 1) for i, f in enumerate(partials)
+        np.sin(2 * np.pi * f * t) * np.exp(-t * (20 + 6 * i)) / (i + 1)
+        for i, f in enumerate(partials)
     )
 
 
@@ -78,6 +83,7 @@ def render_scene(s, e, meta):
     bed = np.zeros_like(fx)
     voice = np.zeros(n)
     cues = []
+    detailed = meta[0].get("detailed", False)
     t = e["type"]
     hit = e["hit_frame"] - e["from_frame"]
 
@@ -96,7 +102,10 @@ def render_scene(s, e, meta):
             pan = np.clip((f["feet"][0][0] - 280) / 380, -0.67, 0.67)
         gain *= np.clip((3.25 / distance) ** 0.75, 0.55, 1.24)
         angle = (
-            np.linspace(*(pan if isinstance(pan, tuple) else (pan, pan)), len(x)) * np.pi / 4 + np.pi / 4
+            np.linspace(*(pan if isinstance(pan, tuple) else (pan, pan)), len(x))
+            * np.pi
+            / 4
+            + np.pi / 4
         )
         fx[start : start + len(x)] += (
             gain * x[:, None] * np.stack([np.cos(angle), np.sin(angle)], axis=1)
@@ -121,7 +130,45 @@ def render_scene(s, e, meta):
     # Nhịp kết của từng cảnh nhường chỗ cho lời. Thay đổi âm vực theo cao trào.
     notes = (146.83, 164.81, 196, 220, 293.66, 329.63, 392, 440)
     root = (e["ply"] // 3 + e["scene"]) % 4
-    if not e["mate"]:
+    if detailed and e["victim"] and not e["mate"]:
+        # Câu nhạc riêng theo quân. Khoảng trống để nghe đuôi âm của vũ khí.
+        motifs = {
+            "k": ((0, 0), (12, 3), (28, 4)),
+            "a": ((6, 6), (11, 5), (18, 4), (34, 2)),
+            "b": ((3, 0), (5, 3)),
+            "n": ((0, 2), (7, 3), (14, 4), (21, 6), (34, 5)),
+            "r": ((2, 3), (26, 1)),
+            "c": ((13, 5), (21, 7), (32, 6)),
+            "p": ((0, 4), (12, 3), (24, 0), (25, 4)),
+        }
+        for j, (beat, note_id) in enumerate(motifs[t]):
+            play(
+                "day_gay",
+                strings(seed + 19 * j, notes[note_id]),
+                n // BLOCK - 58 + beat,
+                (0.084 if t in "br" else 0.109) / (1 + 0.14 * j),
+                (-0.32, 0.26)[j % 2],
+            )
+        for j, beat in enumerate(
+            {
+                "k": [0, 27],
+                "a": [34],
+                "b": [0, 20, 35],
+                "n": [0, 14],
+                "r": [0, 9, 18, 29],
+                "c": [24],
+                "p": [23],
+            }[t]
+        ):
+            play(
+                "trong",
+                sfx.war_drum(seed + j),
+                n // BLOCK - 58 + beat,
+                0.29 / (1 + 0.22 * j),
+                (-0.18, 0.21)[j % 2],
+                0.93 + 0.08 * j,
+            )
+    elif not e["mate"]:
         for j, beat in enumerate(
             ([0, 10, 26, 38] if root % 2 else [0, 16, 22])
             if e["victim"]
@@ -140,16 +187,31 @@ def render_scene(s, e, meta):
         play("tu_va", horn(seed, 110), 0, 0.105, 0.25)
     play("giap", sfx.armor(seed), 0.5, 0.095)
     if t in "nr":
-        gait = "gallop" if e["victim"] or e["check"] else ("run" if seed % 3 else "walk")
+        gait = (
+            "gallop" if e["victim"] or e["check"] else ("run" if seed % 3 else "walk")
+        )
         play(gait, hoofbeat(seed, gait), 0, 0.36, (-0.55, 0.15))
         if t == "r":
             play("banh_xe", sfx.chariot(0.87, seed), 0, 0.42, (-0.42, 0.2))
     elif t == "b":
         trumpet = sfx.elephant_trumpet(seed)
-        trumpet += 0.47 * bp(rng.normal(size=len(trumpet)), 280, 1800) * env(len(trumpet), 0.12, 1.4)
-        play("voi", trumpet, 0, 0.142, rate=0.67)
+        trumpet += (
+            0.47
+            * bp(rng.normal(size=len(trumpet)), 280, 1800)
+            * env(len(trumpet), 0.12, 1.4)
+        )
+        if detailed:
+            play("voi", wild_call(seed), 0, 0.142, rate=0.97)
+        else:
+            play("voi", trumpet, 0, 0.142, rate=0.67)
         for j in (1, 13):
-            play("buoc_voi", sfx.war_drum(seed + j), j, 0.37, rate=0.79)
+            play(
+                "buoc_voi",
+                earth(seed + j, True) if detailed else sfx.war_drum(seed + j),
+                j,
+                0.37,
+                rate=0.79,
+            )
     elif e.get("screenId"):
         play("len_day", sfx.crossbow(seed), 0, 0.23, -0.58, 0.7)
         play("phong", sfx.trebuchet_launch(seed), hit * 0.375, 0.48, -0.55)
@@ -163,15 +225,34 @@ def render_scene(s, e, meta):
         play("qua_song", sfx.splash(seed), hit * 0.64, 0.35)
     if e["victim"]:
         if t in "kapn":
-            play("kiem" if t == "k" else "thuong", sfx.sword_clash(seed), hit, 0.34, 0.11, 0.77)
+            play(
+                "kiem" if t == "k" else "thuong",
+                sfx.sword_clash(seed),
+                hit,
+                0.34,
+                0.11,
+                0.77,
+            )
             play("khien", strike(seed, True), hit, 0.48, 0.24)
         play("impact", sfx.impact_boom(seed), hit, 0.83 if t == "c" else 0.54, 0.29)
         play("phan_ung", sfx.armor(seed + 1), hit + 4, 0.13, 0.5)
+        if detailed:
+            play("nga", earth(seed + 6, t in "brc"), hit + 8, 0.28, 0.35)
+            if t in "kapn":
+                play(
+                    "vuot",
+                    bp(rng.normal(size=BLOCK * 7), 245, 1450) * np.hanning(BLOCK * 7),
+                    hit - 7,
+                    0.21,
+                    (-0.59, 0.31),
+                )
         # Phát lại 0,4× sau 31 khung. Không tạo thêm nước trên bàn.
         if e["frames"] >= 150:
             moment = hit + 31 + hit / 0.4
             if t == "c":
-                play("replay_day", sfx.crossbow(seed + 9), moment - 25, 0.19, -0.6, 0.74)
+                play(
+                    "replay_day", sfx.crossbow(seed + 9), moment - 25, 0.19, -0.6, 0.74
+                )
                 play(
                     "replay_bay",
                     bp(rng.normal(size=BLOCK * 24), 260, 1900) * np.hanning(BLOCK * 24),
@@ -182,11 +263,36 @@ def render_scene(s, e, meta):
                 play("replay_da", sfx.impact_boom(seed + 3), moment, 0.57, 0.38, 0.73)
             elif t == "b":
                 play("replay_voi", sfx.war_drum(seed + 8), moment, 0.54, 0.21, 0.82)
-                play("replay_dat", sfx.splash(seed), moment + 3, 0.12, 0.3, 0.46)
+                if detailed:
+                    play("replay_dat", earth(seed, True), moment + 3, 0.37, 0.3, 0.76)
+                    play(
+                        "replay_hoi",
+                        wild_call(seed + 1),
+                        moment - 28,
+                        0.12,
+                        -0.48,
+                        0.72,
+                    )
+                else:
+                    play("replay_dat", sfx.splash(seed), moment + 3, 0.12, 0.3, 0.46)
             elif t in "rn":
-                play("replay_vo", hoofbeat(seed + 2, "gallop"), moment - 22, 0.28, (-0.5, 0.1), 0.76)
+                play(
+                    "replay_vo",
+                    hoofbeat(seed + 2, "gallop"),
+                    moment - 22,
+                    0.28,
+                    (-0.5, 0.1),
+                    0.76,
+                )
                 if t == "r":
-                    play("replay_banh", sfx.chariot(0.72, seed + 4), moment - 19, 0.18, -0.2, 0.68)
+                    play(
+                        "replay_banh",
+                        sfx.chariot(0.72, seed + 4),
+                        moment - 19,
+                        0.18,
+                        -0.2,
+                        0.68,
+                    )
                 play("replay_xung_phong", strike(seed, True), moment, 0.43, 0.26, 0.8)
                 play("replay_giap", sfx.armor(seed + 6), moment + 3, 0.22, 0.36, 0.58)
             else:
@@ -206,11 +312,39 @@ def render_scene(s, e, meta):
                     0.2,
                     {"k": 0.76, "a": 0.62, "p": 0.47}[t],
                 )
+            if detailed:
+                play(
+                    "replay_du_am",
+                    earth(seed + 34, True),
+                    moment,
+                    0.37 if t in "rbc" else 0.19,
+                    0.13,
+                    0.81,
+                )
+                play(
+                    "replay_roi",
+                    earth(seed + 31),
+                    moment + 9 + seed % 8,
+                    0.21 if t in "nr" else 0.14,
+                    0.33,
+                    0.69,
+                )
+                if e["victim"][1] == "c":
+                    play(
+                        "replay_go",
+                        strike(seed + 43, True),
+                        moment + 7,
+                        0.37,
+                        0.45,
+                        0.71,
+                    )
     else:
         play("land", strike(seed, t in "rc"), hit, 0.24, 0.05)
     if e["check"]:
         for j in range(3):
-            play("chieu", sfx.war_drum(seed + j), hit + j * 11, 0.41, (-0.3, 0.3)[j % 2])
+            play(
+                "chieu", sfx.war_drum(seed + j), hit + j * 11, 0.41, (-0.3, 0.3)[j % 2]
+            )
         play(
             "chieu_bi" if e["mate"] else "bao_hieu",
             horn(seed, 196 if e["mate"] else 130),
@@ -233,6 +367,9 @@ def render_scene(s, e, meta):
     # Phản xạ ngắn khác nhau hai phía, giữ lời bình chính giữa.
     for ch, delay in enumerate((1824, 2688)):
         fx[delay:, ch] += 0.12 * fx[:-delay, 1 - ch]
+    if detailed:
+        field_echo(fx, seed)
+        bed *= 0.82
     mix = voice[:, None] + (fx + bed) * duck[:, None]
     fade = np.linspace(0, 1, 720)[:, None]
     mix[:720] *= fade

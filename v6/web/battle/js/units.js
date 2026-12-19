@@ -778,7 +778,7 @@ function pedestal(R, type) {
 export const LOD_LEVELS = [{ detail: 1.0, dist: 0 }, { detail: 0.55, dist: 9 }, { detail: 0.32, dist: 18 }];
 const PROTO = new Map();
 function proto(type, side, detail, cinema) {
-  const key = `${type}${side}${detail}${cinema}`;
+  const key = `${type}${side}${detail}${typeof cinema === "function" ? cinema.name : cinema}`;
   if (PROTO.has(key)) return PROTO.get(key);
   const R = new RigBuilder(RIGS[RIG_OF[type]], detail);
   const anchors = BUILDERS[type](R, side) || {};
@@ -786,6 +786,7 @@ function proto(type, side, detail, cinema) {
   else {
     // Chỉ dùng khi quay cận. Hoa văn giáp, gờ sáng và khiên tay theo phe.
     const o = frame(R);
+    if (typeof cinema === 'function') cinema(R, type, side, o);
     if (type === 'p') roundShield(R, o, { r: 0.215, emblem: side === 'r' ? 'sun' : 'star' });
     for (const sign of [-1, 1]) {
       const arm = 'upperarm.' + (sign > 0 ? 'L' : 'R');

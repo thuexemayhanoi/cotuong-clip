@@ -1,6 +1,6 @@
 # V7 · kiểm tra chiến trường Hán Sở
 
-**Trạng thái: bản dựng thử nội bộ. Chưa nghiệm thu và chưa cấp mã phát hành.** Không dùng API trả phí hay đăng video. Các tệp nguồn nhạy cảm, trọng số, MP4 và registry không nằm trong Git.
+**Bản dựng thử nội bộ CP06. Chưa nghiệm thu và chưa cấp mã phát hành.** Không dùng API trả phí hay đăng video. Các tệp nguồn nhạy cảm, trọng số, MP4 và registry không nằm trong Git.
 
 ## Điểm xuất phát
 
@@ -16,7 +16,7 @@
 | claude/charming-thompson-ggiotd | e43981e | V5 CP21 |
 | main | b234f0f | Thông báo bản quyền, không đẩy vào main |
 
-Các nhánh còn lại là V3, KLIB, tích hợp Shorts, kho nguồn cờ thế, bình luận và kiểm tên. Không dùng các nhánh đó thay V6. Trong lúc dựng, nhánh V6 tiến tới CP10 `2598443` (chỉ thay CHECKPOINT.md), đã hợp nhất. CP04 `b48d4c1` đưa vào sân khấu 3D và bộ ghép thử. CP05 tiếp tục sửa nhạc phát lại, đường ghép CP09 và phép đo AAC.
+Các nhánh còn lại là V3, KLIB, tích hợp Shorts, kho nguồn cờ thế, bình luận và kiểm tên. Không dùng các nhánh đó thay V6. Trong lúc dựng, nhánh V6 tiến tới CP10 `2598443` (chỉ thay CHECKPOINT.md), đã hợp nhất. CP04 `b48d4c1` đưa vào sân khấu 3D và bộ ghép thử. CP05 `3935a24` sửa nhạc phát lại, đường ghép CP09 và phép đo AAC. Hai bản LD01 ở CP05. Clip bảy pha kiểm thêm lớp cận cảnh ở CP06. Chưa áp dụng lớp này cho trọn ván LD01.
 
 ## Phạm vi
 
@@ -29,24 +29,32 @@ Các nhánh còn lại là V3, KLIB, tích hợp Shorts, kho nguồn cờ thế,
 ## Các vòng sửa
 
 1. Khung V6 có quân nền, đế chồng và cỡ nhân vật nhỏ. Đặt sân đấu cận, bỏ đế riêng khi bật chế độ điện ảnh. Giảm phơi sáng, chỉnh hướng vũ khí và cán thương. Hiện ngòi thật, nhãn phát lại và kết quả.
-2. Bản đầu nhảy zoom ngay lúc quân bị bắt mờ hết. Trì hoãn tiến máy đến sau phát lại. Khi không tính cắt sang phát lại, bước nhảy lớn nhất của điểm đầu Tướng giảm từ 60 xuống 25,6 px và Sĩ từ 56 xuống 22,8 px. Đây là phép đo chuyển điểm trên màn hình, không tự chứng minh chuyển động tự nhiên.
+2. Ở CP05, bản đầu nhảy zoom ngay lúc quân bị bắt mờ hết. Trì hoãn tiến máy đến sau phát lại. Khi không tính cắt sang phát lại, bước nhảy lớn nhất của điểm đầu Tướng giảm từ 60 xuống 25,6 px và Sĩ từ 56 xuống 22,8 px. Đây là phép đo chuyển điểm trên màn hình, không tự chứng minh chuyển động tự nhiên.
 3. Nghe thử phát hiện tiếng gió như nhiễu và âm va chạm phát lại lặp. Đã giảm nền, thêm dây gảy, tách xung lực theo từng loại, rồi nghe lại AAC. Mô phỏng tiếng voi và tù và vẫn thiếu độ tự nhiên. Đánh giá nghe qua bản trích mono, không chấm không gian stereo bằng tai.
 4. Khung 504 × 526 nhập vào Left3D bị dải đen. Nới vùng lấy nền mà không kéo giãn quân. Thử lấy riêng khung số 16 ra khỏi cache, chạy lại dùng 143/144 ảnh và tái tạo khung thiếu cùng SHA-256 `eabd98196fb5b07ffaf811563f3b359480959930c7e7785fe3c8f58726199375`.
-5. Kiểm thử Python đạt 77, bỏ qua 1 ca thiếu ván c01b và gói đo sâu. Hai kiểm thử mốc JS đạt. Ruff đạt. Không thay đổi bất cứ mã kiểm luật hay XQW1 nào.
+5. Lượt thử CP06 thêm áo giáp, đai, điểm neo đầu vũ khí, bóng khớp chân, cơ ngựa và ba kiểu máy khi phát lại. Đầu Tướng nhảy tối đa 47,2 px trong một khung vì vị trí tấn công phụ thuộc hướng cổ tay tức thời. Cố định tầm với ở tư thế chạm, sau đó nội suy theo bước. Đo lại còn 29,2 px. Với Sĩ, mũi kích vượt điểm đỡ 0,125 đơn vị sân khấu. Bù khoảng cách dàn cảnh từ khung đầu đưa sai số về dưới 0,000001 ở cả lần chính và phát lại. Phép đo không kiểm được toàn bộ bề mặt giáp và vũ khí.
+6. Nghe trích đoạn Tượng phát hiện âm nước khi giậm trên đất. Thay bằng tiếng đất sỏi, biến đổi tiếng rống, thêm tiếng gỗ đổ cho mục tiêu là Pháo và phản xạ ngắn đã tách khỏi đường giọng bình luận. Nghe lại cả bảy pha thấy các câu dây gảy bị lặp. Đã viết lại nhịp trống và giai điệu riêng cho từng loại quân. Đo riêng cả hai kênh trên MP4. Tương quan gần 1 cho thấy tín hiệu giữa hai kênh còn rất giống nhau, nhất là lúc có giọng.
+7. Kiểm thử Python mở rộng đạt 111, bỏ qua 2 ca thiếu ván c01b cùng gói đo sâu và thiếu chương trình Fairy-Stockfish ngoài. Có thư viện pyffish để kiểm luật từng nước. Ba kiểm thử JS đạt. CP06 thử khôi phục cảnh Mã bằng tệp tiến độ giữa chừng. Dùng lại 168 khung, dựng thêm 12 khung, manifest khớp bản đủ 180 khung đến từng byte, bao gồm SHA-256 từng JPEG. Ruff đạt. Không thay đổi bất cứ mã kiểm luật hay XQW1 nào.
 
 ## Đo trên bản xem thử
 
 | Bản thử | Thời lượng | Khung | Cảnh | Lệch hình tối đa | Trễ AAC tối đa | LUFS | dBTP | OCR | Kiểm ảnh |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Bảy pha | 42.0 s | 1260 | 7 | 0 khung | 48 mẫu | -14.0 | -2.1 | 35 | 70 |
+| Bảy pha | 42.0 s | 1260 | 7 | 0 khung | 48 mẫu | -13.9 | -1.6 | 35 | 112 |
 | LD01 1080p | 196.8 s | 5904 | 39 | 0 khung | 48 mẫu | -14.0 | -2.2 | 88 | 390 |
 | iPhone 720p | 196.8 s | 5904 | 39 | 0 khung | 48 mẫu | -14.0 | -2.2 | 88 | 390 |
 
-Mỗi cảnh kiểm 5 ảnh trong MP4 (đầu, trước va chạm, va chạm, phản ứng, gần cuối), đối chiếu riêng cột trái với JPEG nguồn và bàn với bộ vẽ V5. Kiểm PTS mọi khung. Đo trễ AAC trên hai kênh cộng lại, tương quan chéo với bản phối 48 kHz trong 0,5 giây quanh mốc chạm. 48 mẫu bằng 1 ms. Cổng tên kiểm chữ, lời, OCR và SHA file. Chi tiết từng nước nằm trong thư mục `v7/evidence`.
+Mỗi cảnh kiểm 5 khung trong MP4 (đầu, trước va chạm, va chạm, phản ứng, gần cuối). Ở CP06, kiểm thêm 3 khung trong phát lại. Mỗi khung đối chiếu riêng cột trái với JPEG nguồn và bàn với bộ vẽ V5 nên tính hai lượt kiểm ảnh. Kiểm PTS mọi khung. Đo trễ AAC trên hai kênh cộng lại, tương quan chéo với bản phối 48 kHz trong 0,5 giây quanh mốc chạm. 48 mẫu bằng 1 ms. Cổng tên kiểm chữ, lời, OCR và SHA file. Chi tiết từng nước nằm trong thư mục `v7/evidence`.
+
+### Không gian stereo
+
+- Bảy pha · Tương quan trái/phải 0.97593, chênh -0.004 dB, mức hiệu so với tổng -19.14 dB.
+- LD01 1080p · Tương quan trái/phải 0.98707, chênh 0.045 dB, mức hiệu so với tổng -21.86 dB.
+- iPhone 720p · Tương quan trái/phải 0.98707, chênh 0.045 dB, mức hiệu so với tổng -21.86 dB.
 
 ### SHA-256 bản xem thử
 
-- Bảy pha · `f94bd18fb8f79f27fd8dbc6b017ecdd05e7417278c66b7264cf829f8f2d479c7`
+- Bảy pha · `129687f330ddcfe29cc4153434c6910c79376e9dd87033c1268bd721e93e4af0`
 - LD01 1080p · `55e1d42990b9b444c870b0bae5392d9af37913857c146b2005203f4849f196d8`
 - iPhone 720p · `485acc0673373ae141c58d30e1a00e94117e51c94d197f10f3c6d0393b860943`
 
@@ -56,13 +64,13 @@ Mỗi cảnh kiểm 5 ảnh trong MP4 (đầu, trước va chạm, va chạm, ph
 
 | Hạng mục | V6 | V7 | Mục tiêu | Nhận xét |
 |---|---:|---:|---:|---|
-| Chiến trường | 6 | 7.5 | 9 | Thành, sông và hai cờ lùi sau nhân vật. Núi và mặt đất vẫn là nền nhiều lớp. Bóng chân chưa bám từng móng. |
-| Nhân vật | 5 | 7 | 9 | Nhận ra 14 mẫu bằng giáp, vật cưỡi, đội pháo và màu phe. Gương mặt còn ít biểu cảm. Chân ngựa và tay pháo thủ còn thô. |
-| Chuyển động | 5 | 7 | 9 | Có chùng gối, chuyển trọng lượng, xoay bánh xe và đổi hướng của Mã. IK mới áp dụng cho chân người đứng và hướng vũ khí. Chưa chứng minh hết trượt chân. |
-| Góc quay | 5 | 7.5 | 9 | Theo quân, chuyển góc khi phát lại, kiểm biên đầu và chân. Đã sửa cú nhảy cỡ cảnh lúc quân bị bắt biến mất. Chưa có góc qua vai chuẩn. |
-| Giao chiến | 4 | 7 | 9 | Bảy đòn bắt từ kỳ phổ thật. Có đỡ, va chạm và ngã. Cảnh Pháo có ngòi và đạn. Vẫn dùng chung hiệu ứng sáng và chưa kiểm chứng mọi điểm tiếp xúc. |
+| Chiến trường | 6 | 7.5 | 9 | Thành, sông và hai cờ lùi sau nhân vật. Núi và mặt đất vẫn là nền nhiều lớp. CP06 thêm bóng mềm ở chân và bánh xe. |
+| Nhân vật | 5 | 7 | 9 | Nhận ra 14 mẫu bằng giáp, vật cưỡi và màu phe. CP06 thêm giáp vai, khăn cổ, cơ ngựa và mặt pháo thủ. Nét mặt còn cứng. |
+| Chuyển động | 5 | 7 | 9 | Chùng gối, xoay bánh, đổi hướng của Mã. CP06 tính tầm với từ khớp tay. Chân thú còn thiếu độ nặng. Chưa loại trừ trượt chân. |
+| Góc quay | 5 | 7.5 | 9 | Theo quân, kiểm biên đầu và chân. Đã sửa cú nhảy khi đối thủ biến mất. CP06 thêm góc sau vai và góc thấp, có lúc cắt một phần áo choàng hoặc đuôi ngựa. |
+| Giao chiến | 4 | 7 | 9 | Bảy đòn bắt thật. Có đỡ, va chạm, ngòi và đạn. CP06 kiểm điểm đỡ cho Tướng, Sĩ, Mã, Tốt. Chưa loại hết xuyên hình. Hiệu ứng sáng còn lặp. |
 | Điện thoại | 5 | 8 | 9 | Bàn ngọc không đổi. Tên phe và chủ thể rõ khi thu nhỏ khung ngang. Ba quân trong cảnh Pháo nhỏ hơn, chữ bảng máy mảnh. Chưa thử thiết bị thật. |
-| Âm thanh | 9 | 7.5 | 10 | Lời rõ, stereo và tiếng phát lại phân biệt tốt hơn sau khi phối lại. Voi và tù và còn nghe như âm tổng hợp. Chưa có bản V6 gốc cùng lời để đối chứng nghe mù. |
+| Âm thanh | 9 | 7.5 | 10 | Lời rõ và tiếng phát lại phân biệt tốt hơn khi phối lại. Voi và tù và còn chất tổng hợp. Không có bản V6 cùng lời để đối chứng nghe mù. |
 | Đồng bộ | 10 | 10 | 10 | Theo phạm vi mẫu đã kiểm. Khung chạm so với bàn V5 và cue, độ trễ AAC đo riêng bằng tương quan với bản phối. Không suy rộng sang mọi ván. |
 
 ## Điều kiện còn thiếu
