@@ -777,12 +777,27 @@ function pedestal(R, type) {
 // ------------------------------------------------------------------ prototype geometry cache (per type, side, LOD)
 export const LOD_LEVELS = [{ detail: 1.0, dist: 0 }, { detail: 0.55, dist: 9 }, { detail: 0.32, dist: 18 }];
 const PROTO = new Map();
-function proto(type, side, detail) {
-  const key = `${type}${side}${detail}`;
+function proto(type, side, detail, cinema) {
+  const key = `${type}${side}${detail}${cinema}`;
   if (PROTO.has(key)) return PROTO.get(key);
   const R = new RigBuilder(RIGS[RIG_OF[type]], detail);
   const anchors = BUILDERS[type](R, side) || {};
-  pedestal(R, type);
+  if (!cinema) pedestal(R, type);
+  else {
+    // Chỉ dùng khi quay cận. Hoa văn giáp, gờ sáng và khiên tay theo phe.
+    const o = frame(R);
+    if (type === 'p') roundShield(R, o, { r: 0.215, emblem: side === 'r' ? 'sun' : 'star' });
+    for (const sign of [-1, 1]) {
+      const arm = 'upperarm.' + (sign > 0 ? 'L' : 'R');
+      const a = R.world[arm];
+      for (let i = 0; i < 3; i++) {
+        const r = 0.099 - 0.008 * i;
+        const xyz = [a.x + sign * 0.012, a.y - i * 0.037, a.z];
+        R.cyl(i === 1 ? 'lacquer' : 'primary', arm, xyz, r * 0.83, r, 0.046, { seg: 16 });
+        R.torus('secondary', arm, [xyz[0], xyz[1] - 0.022, xyz[2]], r, 0.005, { rot: [PI/2,0,0] });
+      }
+    }
+  }
   const geoms = [], slots = [];
   for (const s of SLOTS) {
     const list = R.parts[s];
@@ -807,7 +822,7 @@ function skeletonFor(defs) {
 }
 
 // Build one board unit: { object, holder, skeleton, bones, rest, meshes, materials, stats, scale, type, side, height, rig, anchors }
-export function buildUnit(type, side, { lods = true } = {}) {
+export function buildUnit(type, side, { lods = true, cinema = false } = {}) {
   const rig = RIG_OF[type], defs = RIGS[rig];
   const materials = makeMaterials(side, type);
   const skeleton = skeletonFor(defs);
@@ -815,7 +830,7 @@ export function buildUnit(type, side, { lods = true } = {}) {
   const meshes = [], stats = [];
   let anchorsRaw = null, world = null;
   for (const L of levels) {
-    const pr = proto(type, side, L.detail);
+    const pr = proto(type, side, L.detail, cinema);
     const mesh = new THREE.SkinnedMesh(pr.geom, pr.slots.map((s) => materials[s]));
     mesh.frustumCulled = false; mesh.castShadow = true; mesh.receiveShadow = true;
     mesh.bind(skeleton, new THREE.Matrix4());

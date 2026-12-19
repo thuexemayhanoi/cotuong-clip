@@ -1,0 +1,118 @@
+"""Đọc lại MP4, đối chiếu JPEG 3D, bàn V5 và cue âm thanh theo khung."""
+
+import json
+import sys
+from pathlib import Path
+
+import av
+import cv2
+import numpy as np
+
+from engine import board
+from klib import digest, namegate, save
+from klib.master import measure
+from klib.studio import table
+from v6.episode import screen_of
+
+from .audio import BLOCK
+from .plan import FPS, OUT, game
+
+
+def require(ok, why):
+    if not ok:
+        raise ValueError(why)
+
+
+def verify_scene(s, e, rows, cues):
+    src = game(e["code"])[1][e["ply"] - 1]
+    for field in ("before", "after", "move", "capture", "check"):
+        require(src[field] == s[field], (field, e["ply"]))
+    require(s["move"] == e["from"] + e["to"], "Sai ICCS")
+    require(bool(e["victim"]) == bool(s["capture"]), "Sai đích")
+    if e["victim"] and e["type"] == "c":
+        require(e["screen"] == screen_of(board(s["before"]), e["from"], e["to"]), "Sai ngòi")
+        require(rows[s["hit_frame"] - s["from_frame"]]["ball"] is not None, "Mất đạn")
+    hit = [s["from_frame"] + r["i"] for r in rows if not r["replay"] and r["age"] == 0]
+    require(hit == [s["hit_frame"]] == [e["hit_frame"]], ("Sai chạm", hit))
+    require(len(rows) == e["frames"] == s["to_frame"] - s["from_frame"], "Sai độ dài")
+    require([r["i"] for r in rows] == list(range(len(rows))), "Thiếu khung")
+    require((hit[0] * BLOCK, "impact" if e["victim"] else "land") in cues, "Lệch cue")
+    heads = np.array([r["heads"][0] for r in rows])
+    jumps = np.linalg.norm(np.diff(heads, axis=0), axis=1)
+    for j, (r, prev) in enumerate(zip(rows[1:], rows)):
+        if prev["replay"] != r["replay"]:
+            jumps[j] = 0
+    margins = [min(x, 560 - x, y - 85, 850 - y) for r in rows for x, y in r["heads"]]
+    require(min(margins) > 0, ("Đầu ngoài khung", e["ply"], min(margins)))
+    return dict(
+        code=e["code"],
+        ply=e["ply"],
+        hit=hit[0],
+        offset=hit[0] - s["hit_frame"],
+        head_margin=round(min(margins), 1),
+        max_jump=round(float(max(jumps)), 1),
+    )
+
+
+def audit(video):
+    video = Path(video)
+    name = video.stem.split("-")[0]
+    folder = OUT / ("ld01" if name == "iphone" else name)
+    plan = json.loads(video.with_suffix(".timeline.json").read_text())
+    cues = {(row["sample"], row["name"]) for row in json.loads((folder / "cues.json").read_text())}
+    picks = {}
+    reports = []
+    for i, (s, e) in enumerate(zip(plan["scenes"], plan["events"], strict=True)):
+        path = folder / f"full-{i}"
+        rows = json.loads((path / "frames.json").read_text())["frames"]
+        reports.append(verify_scene(s, e, rows, cues))
+        for h in [0, 15, 16, 24, e["frames"] - 5]:
+            picks[h + s["from_frame"]] = (path, h, s)
+    with av.open(str(video)) as container:
+        v = container.streams.video[0]
+        a = container.streams.audio[0]
+        require(v.average_rate == FPS and v.frames == plan["frames"], "Sai FPS hoặc số khung")
+        require(a.channels == 2 and a.rate == 48000 and a.start_time == v.start_time == 0, "Sai audio")
+        require(abs(float(a.duration * a.time_base) - plan["frames"] / FPS) < 1 / FPS, "Lệch đuôi")
+        require(
+            (v.width, v.height) == ((1280, 720) if name == "iphone" else (1920, 1080)),
+            "Sai độ phân giải",
+        )
+        v.thread_count = 2
+        errors = []
+        for i, f in enumerate(container.decode(v)):
+            require(f.pts * f.time_base * FPS == i, ("PTS", i))
+            if i not in picks:
+                continue
+            path, h, s = picks.pop(i)
+            rgb = f.to_ndarray(format="rgb24")
+            if h == 16:
+                cv2.imwrite(str(folder / f"{name}-{i}.jpg"), cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR))
+            if v.width == 1280:
+                rgb = cv2.resize(rgb, (1920, 1080))
+            left = cv2.cvtColor(cv2.imread(str(path / f"{h}.jpg")), cv2.COLOR_BGR2RGB)
+            board_im = np.asarray(table(s)(h))
+            for image, ref in [(rgb[10:922, 8:568], left), (rgb[2:932, 588:1428], board_im)]:
+                errors.append(float(cv2.absdiff(image, ref).mean()))
+        require(not picks and i + 1 == v.frames, "Không giải mã đủ")
+        require(max(errors) < 16, ("Sai ảnh nguồn", max(errors)))
+    loud, peak = measure(video)
+    require(abs(loud + 14) <= 0.5 and peak <= -1, (loud, peak))
+    result = dict(
+        sha256=digest(video),
+        frames=plan["frames"],
+        scenes=reports,
+        lufs=loud,
+        true_peak=peak,
+        checks=len(errors),
+        max_rgb_mae=round(max(errors), 3),
+        namegate=namegate.passed(video),
+        camera_review=[r["ply"] for r in reports if r["max_jump"] > 40],
+    )
+    save(video.with_suffix(".metrics.json"), result)
+    print(name, {k: v for k, v in result.items() if k != "scenes"})
+    require(result["namegate"], "Chưa qua cổng tên")
+
+
+if __name__ == "__main__":
+    audit(sys.argv[1])

@@ -1,5 +1,41 @@
-# Chiến trường 2D
+# V7 · Hán Sở
 
-V7 dùng nguyên bố cục V6. Lớp 560 × 912 lấy từ atlas RGBA trực giao dựng ngoại tuyến. Mọi khung dùng chỉ số tuyệt đối từ timeline. Giữ đường dựng 3D qua python -m v6.make. Không tạo lại nhân vật hay thế giới WebGL khi ghép phim.
+Nhánh 3D tiếp tục từ LDT CP09 và V7 CP03. Giữ lệnh V6 và phương án atlas ngoại tuyến `node v7/bake.mjs` của CP03. Bản dựng cận cảnh dùng cùng Three.js và 14 bộ xương với tùy chọn `cinema`, lấy mẫu trực tiếp ở 560 × 912. Không dùng atlas 160 px khi quay cận.
 
-Nguồn nhân vật trong v6/web/battle/js. units.js định nghĩa 14 mẫu cùng vật liệu và texture thủ tục, sculpt.js tạo hình, rig.js và rigs6.js định nghĩa xương, clips6.js áp tư thế theo thời gian. Tướng và Sĩ giữ kiếm, Tốt cầm giáo, Tượng chở quản tượng, Mã có kỵ binh, Xe hai ngựa, Pháo là máy bắn đá kéo dây. Giữ cấp chi tiết cao nhất và các phe gốc. Mỗi loại có 3–5 đòn, chọn ba đòn đầu. Dùng góc ba phần tư và phản chiếu theo hướng ngang để giữ rõ mặt.
+## Nguồn và giới hạn
+
+- LD01 là trọn 39 lượt theo `klib/records/LD01.json`. Reel là 7 trích đoạn độc lập trong LD01, TH01, TH06. Mỗi thế được dựng lại từ đầu ván bằng pyffish. Đường đi, quân bị bắt, quân ngòi và mã quân do `v6.episode.build` đối chiếu.
+- Bản sao Git không chứa timeline đã xuất của tập dài. Hai kịch bản thử có Master Timeline riêng, 30 fps, dùng `HIT` của V5. Chỉ hình bên trái phát lại. Dữ liệu bảng phải lấy từ `ld01_facts.txt` hoặc nhật ký UCI CP17, đối chiếu chuỗi nước trước khi hiển thị. Không suy đoán số nước tới bí.
+- Cảnh minh họa dùng sân khấu đấu đôi, giữ thứ tự bên đi, ngòi, bên bị bắt. Khoảng cách chiến trường rút gọn để thấy rõ hành động. Vị trí chính xác đọc trên bàn ngọc V5. Nền núi, thành, cờ, mặt nước và bụi là đồ họa thủ tục nhiều lớp, bóng tiếp xúc xấp xỉ. Nhân vật, vũ khí, chuyển động và máy quay dựng 3D. Không thêm dữ kiện lịch sử.
+- Âm thanh tổng hợp từ V6 và V7, phối theo khoảng cách trong ảnh, lời từ preset của dự án. Không gọi API. Kiểm quyền trong LICENSE_REGISTER.md trước khi phát hành.
+
+## Dựng thử từ gốc repo
+
+Dùng Python 3.12, phụ thuộc repo, OpenCV, PyAV, VieNeu và bộ trọng số đã kiểm SHA theo `klib/setup-voice.sh`, Node 24, Playwright, Chromium, ffmpeg, Noto Sans và CJK. Cổng sau dựng cần tesseract vie, faster-whisper base và small nếu có nghi vấn. Có thể dùng XQ_WHISPER_DIR cho mô hình cục bộ. Không đưa cache vào Git.
+
+```sh
+npm ci --prefix v6/web
+npm install --prefix cache playwright
+export NODE_PATH="$PWD/cache/node_modules" CHROMIUM=/usr/bin/chromium
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+python -m v7.plan
+for t in reel ld01; do
+  python -m klib.speech cache/v7/$t/plan.json
+done
+python -m v7.plan --timed
+for t in reel ld01; do
+  node v7/capture.mjs "$t" full
+  python -m v7.compose "$t"
+done
+for f in cache/v7/reel/reel-review.mp4 cache/v7/ld01/{ld01,iphone}-review.mp4; do
+  python -m klib.namegate post "$f" --threads 4 && python -m v7.qa "$f" || exit 1
+done
+```
+
+Để kiểm nhanh, dùng `node v7/capture.mjs reel probe` lấy sáu khung mỗi cảnh. Hai đối số sau `full` là chỉ số cảnh đầu và cuối (không gồm cuối). Chạy lại lệnh capture sau gián đoạn để so SHA từng JPEG, trạng thái chuyển động và phiên bản dựng. Manifest hoàn tất từng cảnh được đổi tên nguyên tử. Không chạy hai tiến trình ghi vào cùng một cảnh. `--follow` khi ghép dành cho thư mục mới đang dựng, đợi tối đa 300 giây mỗi cảnh.
+
+Chạy `node v7/motion.test.mjs` và `python -m pytest v7 klib/test_copyright_guard.py klib/test_namegate.py klib/test_seopack.py klib/test_longform.py`. Cần xem lại hình, nghe trực tiếp AAC và duyệt mọi cảnh camera_review. Các phép đo không thay thế đánh giá nghệ thuật.
+
+## XQW1
+
+Tệp trong cache là bản xem thử nội bộ. Để cấp mã, cần đúng cấu hình và sổ đang sử dụng theo COPYRIGHT-GUARD.md. Không tạo sổ khác. Đặt XQ_COPYRIGHT_CONFIG và XQ_COPYRIGHT_REGISTRY tới đường dẫn riêng. Với mỗi tên `reel`, `ld01`, `iphone`, chạy `python -m v7.compose TÊN --seal` một lần. Lệnh kiểm cổng tên, đánh dấu vào MP4 mới, kiểm giải mã, tạo hồ sơ riêng rồi chạy lại cổng tên và đo âm lượng. Chạy `python -m v7.qa out/v7/TÊN.mp4` và duyệt bản đã đánh dấu trước khi bàn giao. Không đăng tự động.
