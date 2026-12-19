@@ -1,3 +1,15 @@
+# V7 CP06 • 19/12/2026 • Duyệt bảy pha chiến đấu • Chưa nghiệm thu
+- Nối CP05 `3935a24` trên nhánh `codex/v7-han-so-cinema`. Bản 42 giây gồm 7 pha bắt theo kỳ phổ thật dùng CP06. LD01 196,8 giây và bản 720p giữ CP05. Dùng `XQ_CLOSEUP=1` để thử lớp mới với tập dài. Chưa đo toàn bộ tập ở chế độ này.
+- Thêm giáp vai và cổ áo, cơ ngựa, bóng theo khớp chân, góc sau vai và phép tính tầm với cho Tướng, Sĩ, Mã, Tốt. Đã sửa hiện tượng giật khi chỉnh hướng cổ tay và kích vượt điểm đỡ. Tách giai điệu theo quân, thêm tiếng đất sỏi và phản xạ hai kênh. Ghi tiến độ mỗi 24 khung, thử khôi phục cảnh Mã thành công.
+- Clip bảy pha đạt −13,9 LUFS và −1,6 dBTP. Hai bản LD01 đạt −14 LUFS và −2,2 dBTP. Cổng tên PASS, lệch chạm 0 khung và trễ AAC tối đa 1 ms ở cả ba bản. Bảng xem ảnh trước và sau kèm sáu giai đoạn và góc phát lại đã kiểm ở ba độ rộng. Xem [báo cáo](v7/QA.md) và [cách chạy lại](v7/README.md).
+- Vẫn thiếu tệp cấu hình và registry XQW1 gốc. Chưa xuất bản phát hành. Chưa kiểm thiết bị iPhone thật. Tiếp tục với khuôn mặt, động tác chân thú và tiếp xúc vật lý. Không dùng API trả phí, không đăng YouTube.
+
+# V7 CP05 • 19/12/2026 • Ba bản xem thử nội bộ • Chưa nghiệm thu
+- Nhánh `codex/v7-han-so-cinema` kế thừa V6 CP09, gộp atlas V7 CP03 và cập nhật CP10. Mã mới chỉ bật khi chọn V7. Giữ bàn V5, kỳ phổ, luật và XQW1.
+- Đã dựng LD01 39 lượt, 8 pha bắt, 196,8 giây ở 1080p và 720p. Đã dựng riêng 7 pha bắt thật cho đủ 7 loại quân, 42 giây. Dùng Master Timeline thử vì không có bản xuất tập dài trong Git. Chỉ thử ghép lớp hình CP09 trên một cảnh.
+- Ba cổng tên PASS, lệch mốc hình 0 khung, độ trễ AAC tối đa 48 mẫu ở 48 kHz, −14 LUFS, đỉnh từ −2,2 tới −2,1 dBTP. Đã sửa cú nhảy zoom, âm phát lại và dải đen lớp CP09. Xem cách dựng ở [v7/README.md](v7/README.md), điểm và lỗi ở [v7/QA.md](v7/QA.md) cùng số đo từng lượt trong `v7/evidence`.
+- Chưa có cấu hình và registry gốc XQW1. Không cấp mã cho preview, không phát hành. Cần kiểm tra quyền nguồn LDT, iPhone thật, chuyển động và âm sắc. Không dùng API trả phí, không đăng YouTube.
+
 # LDT-CP10 • 19/12/2026 • Giao 28 clip dài đánh số 01–28 + 3 Short lên Drive • chưa đăng
 - Theo yêu cầu chủ kênh: gửi lại từng clip dài theo thứ tự đăng, mỗi tin một file: 01 PV01M, 02 C01, 03 C02, 04 B01, 05 B02, 06–25 TH01–TH20, 26–28 LD01–LD03. Tên file `out/v5/giao1080/NN_CODE.mp4` (liên kết cứng tới bản master 1080p); cổng tên MC PASS cả 28.
 - Công cụ gửi giới hạn 400 MiB: C02 (404 MiB) và LD03 (498 MiB) nén lại x264 2 lượt, vẫn 1080p30, gắn BT.709, tiếng chép nguyên (MD5 âm thanh trùng bản master): C02 373 MiB (SSIM 0,9986), LD03 376 MiB (SSIM 0,998). Bản master gốc giữ nguyên.
@@ -246,3 +258,11 @@ Tối ưu vùng ảnh tĩnh và cổng MC đã qua đối chiếu từng SHA. T�
 ## PERF-P09 • Đồng bộ V6 đến 11e188f và thử khẩu lệnh Chiến Quốc
 
 Giữ thế cờ 3D lúc ngắt đoạn và kiểm lại mốc va chạm. Đã thêm trống trận, tù và và nhịp hô riêng cho bản nghe AI đấu AI PV01. Chín câu giữ mốc phụ đề, có 6 lượt thật, một biến 2 lượt và một lần về thế gốc. Đạt 128 kiểm thử, 2 ca con và hồi quy V3. [Kết quả](v6/evidence/performance/P09.json) · [Hướng dẫn nghe và kiểm](PERFORMANCE_REPORT.md). Chờ duyệt giọng và hiệu ứng. Chưa dựng tập dài bằng bản phối mới, chưa phát hành.
+
+## V7 CP01–02 · Nhánh 2D
+
+PR #4 hợp nhất tại 384bb21, gồm LDT CP06 và PERF P09. Đọc sổ gốc 4 sheet, KLIB 21, kế hoạch 100 tập 9, V6 6 và Lâm Dịch Tiên 11. Giữ đường chạy v6.make và ngăn đầu ra V7 riêng. Chưa có cấu hình chủ sở hữu cùng registry thật. Chỉ thử với sổ QA biệt lập.
+
+## V7 CP03 · Atlas
+
+Xuất thành công 14 atlas PNG trong 47,85 giây CPU-only (thời gian thực). Mỗi mẫu có 94 tư thế, gồm ba đòn, hai chu kỳ di chuyển và các phản ứng. Ảnh giữ cục bộ, tái tạo bằng node v7/bake.mjs.

@@ -1,0 +1,7 @@
+TH06 57 Tướng đỏ lùi về hàng đáy, tự tay bắt Pháo đen.
+TH01 91 Sĩ đỏ bước chéo vào giữa cung, bắt Tốt đen.
+LD01 38 Tượng đen vượt qua mắt Tượng, bắt Mã đỏ.
+LD01 15 Mã đỏ đi qua chân Mã rồi rẽ chéo, bắt Pháo đen.
+TH01 12 Xe đen đi ngang một bước, bắt lại Pháo đỏ.
+LD01 35 Hai Pháo đỏ cùng lộ. Pháo sau vượt ngòi, bắt Tượng đen và chiếu!
+LD01 18 Tốt đen tiến thẳng một bước, bắt Tốt đỏ ngay bên sông.

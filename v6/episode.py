@@ -128,8 +128,8 @@ def is_mate(fen):
     return not legal(fen)
 
 
-def build(code, f0, f1, *, width=576, height=928, theme="hanso", spawn=False):
-    tl = json.loads((ROOT / "out/v5" / f"{code}.timeline.json").read_text())
+def build(code, f0, f1, *, width=576, height=928, theme="hanso", spawn=False, timeline=None):
+    tl = timeline if timeline is not None else json.loads((ROOT / "out/v5" / f"{code}.timeline.json").read_text())
     scenes = tl["scenes"]
     main_states = replay_main(scenes)
     world = World.start()

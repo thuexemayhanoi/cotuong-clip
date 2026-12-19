@@ -1,0 +1,98 @@
+{
+  "sha256": "129687f330ddcfe29cc4153434c6910c79376e9dd87033c1268bd721e93e4af0",
+  "frames": 1260,
+  "stereo": {
+    "lr_correlation": 0.97593,
+    "lr_balance_db": -0.004,
+    "side_mid_db": -19.14
+  },
+  "scenes": [
+    {
+      "nearest_heads_px": 176.59,
+      "replay_frame": 87,
+      "anchor_error": 0.0,
+      "code": "TH06",
+      "ply": 57,
+      "hit": 16,
+      "offset": 0,
+      "head_margin": 57.8,
+      "max_jump": 29.2,
+      "aac_delay_samples": 47
+    },
+    {
+      "nearest_heads_px": 314.85,
+      "replay_frame": 87,
+      "anchor_error": 0.0,
+      "code": "TH01",
+      "ply": 91,
+      "hit": 196,
+      "offset": 0,
+      "head_margin": 46.6,
+      "max_jump": 25.3,
+      "aac_delay_samples": 47
+    },
+    {
+      "nearest_heads_px": 217.65,
+      "replay_frame": 87,
+      "code": "LD01",
+      "ply": 38,
+      "hit": 376,
+      "offset": 0,
+      "head_margin": 56.6,
+      "max_jump": 19.1,
+      "aac_delay_samples": 47
+    },
+    {
+      "nearest_heads_px": 314.12,
+      "replay_frame": 87,
+      "anchor_error": 0.0,
+      "code": "LD01",
+      "ply": 15,
+      "hit": 556,
+      "offset": 0,
+      "head_margin": 53.3,
+      "max_jump": 28.5,
+      "aac_delay_samples": 47
+    },
+    {
+      "nearest_heads_px": 338.92,
+      "replay_frame": 87,
+      "code": "TH01",
+      "ply": 12,
+      "hit": 736,
+      "offset": 0,
+      "head_margin": 52.5,
+      "max_jump": 11.4,
+      "aac_delay_samples": 48
+    },
+    {
+      "nearest_heads_px": 336.32,
+      "replay_frame": 87,
+      "code": "LD01",
+      "ply": 35,
+      "hit": 916,
+      "offset": 0,
+      "head_margin": 45.5,
+      "max_jump": 7.0,
+      "aac_delay_samples": 47
+    },
+    {
+      "nearest_heads_px": 263.6,
+      "replay_frame": 87,
+      "anchor_error": 0.0,
+      "code": "LD01",
+      "ply": 18,
+      "hit": 1096,
+      "offset": 0,
+      "head_margin": 58.1,
+      "max_jump": 16.3,
+      "aac_delay_samples": 47
+    }
+  ],
+  "lufs": -13.9,
+  "true_peak": -1.6,
+  "checks": 112,
+  "max_rgb_mae": 3.412,
+  "namegate": true,
+  "camera_review": []
+}
