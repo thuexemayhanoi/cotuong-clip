@@ -15,7 +15,7 @@ export function cue(e, i) {
   // Không đổi cỡ cảnh đột ngột khi đối thủ vừa khuất. Đợi hết phát lại rồi mới tiến máy.
   const end = e.victim
     ? e.frames >= 150
-      ? ramp(i, hit + 115, e.frames - 10)
+      ? ramp(i, hit + 115, Math.max(e.frames - 10, Math.min(e.frames - 1, hit + 137)))
       : ramp(age, 26, 52)
     : ramp(age, 0, 46)
   const zoom = replay ? 1.1 : 1

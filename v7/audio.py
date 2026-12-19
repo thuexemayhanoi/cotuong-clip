@@ -83,7 +83,7 @@ def render_scene(s, e, meta):
 
     def play(name, sound, at, gain, pan=None, rate=1):
         # Biến thiên cao độ, giữ nguyên mẫu bắt đầu.
-        start = int(round(BLOCK * at))
+        start = round(BLOCK * at)
         if start >= n:
             return
         rate *= rng.uniform(0.945, 1.055)
@@ -102,13 +102,13 @@ def render_scene(s, e, meta):
             gain * x[:, None] * np.stack([np.cos(angle), np.sin(angle)], axis=1)
         )
         cues.append(
-            dict(
-                name=name,
-                sample=e["from_frame"] * BLOCK + start,
-                gain=round(gain, 4),
-                distance=round(distance, 3),
-                rate=round(rate, 3),
-            )
+            {
+                "name": name,
+                "sample": e["from_frame"] * BLOCK + start,
+                "gain": round(gain, 4),
+                "distance": round(distance, 3),
+                "rate": round(rate, 3),
+            }
         )
 
     length = n / SR
@@ -169,7 +169,43 @@ def render_scene(s, e, meta):
         play("phan_ung", sfx.armor(seed + 1), hit + 4, 0.13, 0.5)
         # Phát lại 0,4× sau 31 khung. Không tạo thêm nước trên bàn.
         if e["frames"] >= 150:
-            play("replay", sfx.impact_boom(seed + 3), hit + 31 + hit / 0.4, 0.36, 0.28, 0.68)
+            moment = hit + 31 + hit / 0.4
+            if t == "c":
+                play("replay_day", sfx.crossbow(seed + 9), moment - 25, 0.19, -0.6, 0.74)
+                play(
+                    "replay_bay",
+                    bp(rng.normal(size=BLOCK * 24), 260, 1900) * np.hanning(BLOCK * 24),
+                    moment - 24,
+                    0.27,
+                    (-0.58, 0.55),
+                )
+                play("replay_da", sfx.impact_boom(seed + 3), moment, 0.57, 0.38, 0.73)
+            elif t == "b":
+                play("replay_voi", sfx.war_drum(seed + 8), moment, 0.54, 0.21, 0.82)
+                play("replay_dat", sfx.splash(seed), moment + 3, 0.12, 0.3, 0.46)
+            elif t in "rn":
+                play("replay_vo", hoofbeat(seed + 2, "gallop"), moment - 22, 0.28, (-0.5, 0.1), 0.76)
+                if t == "r":
+                    play("replay_banh", sfx.chariot(0.72, seed + 4), moment - 19, 0.18, -0.2, 0.68)
+                play("replay_xung_phong", strike(seed, True), moment, 0.43, 0.26, 0.8)
+                play("replay_giap", sfx.armor(seed + 6), moment + 3, 0.22, 0.36, 0.58)
+            else:
+                play(
+                    "replay_vut",
+                    bp(rng.normal(size=BLOCK * 9), 480, 3200) * np.hanning(BLOCK * 9),
+                    moment - 9,
+                    0.15,
+                    (-0.4, 0.3),
+                )
+                play("replay_khien", strike(seed, t != "k"), moment, 0.33, 0.11, 0.82)
+                play(
+                    "replay_kim_loai",
+                    sfx.sword_clash(seed + 1),
+                    moment,
+                    0.25,
+                    0.2,
+                    {"k": 0.76, "a": 0.62, "p": 0.47}[t],
+                )
     else:
         play("land", strike(seed, t in "rc"), hit, 0.24, 0.05)
     if e["check"]:
@@ -212,7 +248,7 @@ def mix(name, draft=False):
     for s, e in zip(plan["scenes"], plan["events"], strict=True):
         path = folder / f"full-{e['scene']}" / "frames.json"
         if draft and not path.exists():
-            meta = [dict(feet=[[140, 500]], distance=3.6)] * e["frames"]
+            meta = [{"feet": [[140, 500]], "distance": 3.6}] * e["frames"]
         else:
             meta = json.loads(path.read_text())["frames"]
         samples, log = render_scene(s, e, meta)

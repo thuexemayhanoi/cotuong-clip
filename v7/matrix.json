@@ -1,0 +1,10 @@
+[
+  ["Chiến trường",6,7.5,"Thành, sông và hai cờ lùi sau nhân vật. Núi và mặt đất vẫn là nền nhiều lớp. Bóng chân chưa bám từng móng."],
+  ["Nhân vật",5,7,"Nhận ra 14 mẫu bằng giáp, vật cưỡi, đội pháo và màu phe. Gương mặt còn ít biểu cảm. Chân ngựa và tay pháo thủ còn thô."],
+  ["Chuyển động",5,7,"Có chùng gối, chuyển trọng lượng, xoay bánh xe và đổi hướng của Mã. IK mới áp dụng cho chân người đứng và hướng vũ khí. Chưa chứng minh hết trượt chân."],
+  ["Góc quay",5,7.5,"Theo quân, chuyển góc khi phát lại, kiểm biên đầu và chân. Đã sửa cú nhảy cỡ cảnh lúc quân bị bắt biến mất. Chưa có góc qua vai chuẩn."],
+  ["Giao chiến",4,7,"Bảy đòn bắt từ kỳ phổ thật. Có đỡ, va chạm và ngã. Cảnh Pháo có ngòi và đạn. Vẫn dùng chung hiệu ứng sáng và chưa kiểm chứng mọi điểm tiếp xúc."],
+  ["Điện thoại",5,8,"Bàn ngọc không đổi. Tên phe và chủ thể rõ khi thu nhỏ khung ngang. Ba quân trong cảnh Pháo nhỏ hơn, chữ bảng máy mảnh. Chưa thử thiết bị thật."],
+  ["Âm thanh",9,7.5,"Lời rõ, stereo và tiếng phát lại phân biệt tốt hơn sau khi phối lại. Voi và tù và còn nghe như âm tổng hợp. Chưa có bản V6 gốc cùng lời để đối chứng nghe mù."],
+  ["Đồng bộ",10,10,"Theo phạm vi mẫu đã kiểm. Khung chạm so với bàn V5 và cue, độ trễ AAC đo riêng bằng tương quan với bản phối. Không suy rộng sang mọi ván."]
+]

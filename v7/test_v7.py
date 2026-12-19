@@ -50,7 +50,7 @@ def test_deterministic_audio():
 
 def test_qa_rejects_desync(reel):
     s, e = reel["scenes"][0], reel["events"][0]
-    rows = [dict(age=i - HIT, i=i, replay=False, heads=[[200, 300]]) for i in range(e["frames"])]
+    rows = [{"age": i - HIT, "i": i, "replay": False, "heads": [[200, 300]]} for i in range(e["frames"])]
     cues = {(HIT * BLOCK, "impact")}
     verify_scene(s, e, rows, cues)
     with pytest.raises(ValueError, match="Lệch cue"):
@@ -58,3 +58,31 @@ def test_qa_rejects_desync(reel):
     rows[HIT]["age"] = -1
     with pytest.raises(ValueError, match="Sai chạm"):
         verify_scene(s, e, rows, cues)
+
+
+def test_ldt_preserves_hit_and_screen(tmp_path, monkeypatch):
+    from .layer import extract
+
+    monkeypatch.setattr(plan, "OUT", tmp_path)
+    plan.prepare("ld01")
+    doc = json.loads((tmp_path / "ld01/plan.json").read_text())
+    doc["players"] = ["Đỏ", "Đen"]
+    s = doc["scenes"][13]
+    a = s["from_frame"]
+    (shot,) = extract(doc, "LD01", [("main", 14, a, a + 150)])
+    assert shot["screen"] == "g3"
+    assert shot["hit_frame"] == s["hit_frame"] == a + HIT
+    assert shot["frames"] == 150
+    s["hit_frame"] += 1
+    with pytest.raises(ValueError, match="Sai mốc"):
+        extract(doc, "LD01", [("main", 14, a, a + 150)])
+
+
+def test_missing_registry_is_not_created(tmp_path, monkeypatch):
+    from .compose import guard, seal
+
+    missing = tmp_path / "private.sqlite3"
+    monkeypatch.setattr(guard, "REGISTRY", missing)
+    with pytest.raises(FileNotFoundError):
+        seal("reel")
+    assert not missing.exists()

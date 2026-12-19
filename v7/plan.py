@@ -26,17 +26,17 @@ def game(code):
         if not world.matches(after):
             raise ValueError((code, ply))
         scenes.append(
-            dict(
-                move=move,
-                before=fen,
-                after=after,
-                kind="main",
-                ply=ply,
-                check=ff.gives_check(V, fen, [up(move)]),
-                capture=board(fen).get(move[2:]),
-                marks=[],
-                code=code,
-            )
+            {
+                "move": move,
+                "before": fen,
+                "after": after,
+                "kind": "main",
+                "ply": ply,
+                "check": ff.gives_check(V, fen, [up(move)]),
+                "capture": board(fen).get(move[2:]),
+                "marks": [],
+                "code": code,
+            }
         )
         fen = after
     return record, scenes
@@ -72,7 +72,7 @@ def prepare(name, timed=False):
             )
             for i, row in enumerate(history[: ply - 1])
         ]
-        timeline = dict(scenes=prefix + [s], players=[record[k]["name"] for k in ("red", "black")])
+        timeline = {"scenes": prefix + [s], "players": [record[k]["name"] for k in ("red", "black")]}
         ep = build(code, f, f + n, timeline=timeline, width=560, height=912)
         (e,) = ep["events"]
         e.update(frames=n, code=code, scene=len(scenes))
@@ -83,7 +83,7 @@ def prepare(name, timed=False):
         events.append(e)
         scenes.append(s)
         f += n
-    plan = dict(fps=FPS, frames=f, scenes=scenes, events=events)
+    plan = {"fps": FPS, "frames": f, "scenes": scenes, "events": events}
     save(dest / "plan.json", plan)
     print(name, namegate.pre(dest / "plan.json"), f / FPS)
     (dest / "plan.srt").write_text(subtitles(scenes))

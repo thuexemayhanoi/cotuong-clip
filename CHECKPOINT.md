@@ -1,3 +1,9 @@
+# V7 CP05 • 19/12/2026 • Ba bản xem thử nội bộ • Chưa nghiệm thu
+- Nhánh `codex/v7-han-so-cinema` kế thừa V6 CP09, gộp atlas V7 CP03 và cập nhật CP10. Mã mới chỉ bật khi chọn V7. Giữ bàn V5, kỳ phổ, luật và XQW1.
+- Đã dựng LD01 39 lượt, 8 pha bắt, 196,8 giây ở 1080p và 720p. Đã dựng riêng 7 pha bắt thật cho đủ 7 loại quân, 42 giây. Dùng Master Timeline thử vì không có bản xuất tập dài trong Git. Chỉ thử ghép lớp hình CP09 trên một cảnh.
+- Ba cổng tên PASS, lệch mốc hình 0 khung, độ trễ AAC tối đa 48 mẫu ở 48 kHz, −14 LUFS, đỉnh từ −2,2 tới −2,1 dBTP. Đã sửa cú nhảy zoom, âm phát lại và dải đen lớp CP09. Xem cách dựng ở [v7/README.md](v7/README.md), điểm và lỗi ở [v7/QA.md](v7/QA.md) cùng số đo từng lượt trong `v7/evidence`.
+- Chưa có cấu hình và registry gốc XQW1. Không cấp mã cho preview, không phát hành. Cần kiểm tra quyền nguồn LDT, iPhone thật, chuyển động và âm sắc. Không dùng API trả phí, không đăng YouTube.
+
 # LDT-CP10 • 19/12/2026 • Giao 28 clip dài đánh số 01–28 + 3 Short lên Drive • chưa đăng
 - Theo yêu cầu chủ kênh: gửi lại từng clip dài theo thứ tự đăng, mỗi tin một file: 01 PV01M, 02 C01, 03 C02, 04 B01, 05 B02, 06–25 TH01–TH20, 26–28 LD01–LD03. Tên file `out/v5/giao1080/NN_CODE.mp4` (liên kết cứng tới bản master 1080p); cổng tên MC PASS cả 28.
 - Công cụ gửi giới hạn 400 MiB: C02 (404 MiB) và LD03 (498 MiB) nén lại x264 2 lượt, vẫn 1080p30, gắn BT.709, tiếng chép nguyên (MD5 âm thanh trùng bản master): C02 373 MiB (SSIM 0,9986), LD03 376 MiB (SSIM 0,998). Bản master gốc giữ nguyên.

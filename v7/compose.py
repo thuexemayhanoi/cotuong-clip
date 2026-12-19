@@ -102,21 +102,21 @@ def panel(s, landed):
         alert = ("CHIẾU BÍ" if is_mate(history[ply - 1]["after"]) else "CHIẾU TƯỚNG", "#912717")
     draw_panel(
         d,
-        dict(
-            history=hist,
-            opening=opening_name(history[0]["move"]),
-            recent=recent,
-            ply=ply,
-            variation=False,
-            move_text=recent[-1][1] if recent else "",
-            eval=score,
-            bound=bound,
-            graph=graph,
-            graph_span=len(graph) + 3,
-            engine_line=line,
-            best_line="BẢN XEM THỬ  ·  V7",
-            alert=alert,
-        ),
+        {
+            "history": hist,
+            "opening": opening_name(history[0]["move"]),
+            "recent": recent,
+            "ply": ply,
+            "variation": False,
+            "move_text": recent[-1][1] if recent else "",
+            "eval": score,
+            "bound": bound,
+            "graph": graph,
+            "graph_span": len(graph) + 3,
+            "engine_line": line,
+            "best_line": "BẢN XEM THỬ  ·  V7",
+            "alert": alert,
+        },
     )
     if score is None:
         text = "Đỏ có thế sát" if graph else "Kỳ phổ  ·  " + s["code"]
@@ -147,9 +147,9 @@ def encode(folder, plan, dest, follow=False):
 
     with av.open(str(dest), "w") as out:
         stream = out.add_stream("libx264", rate=FPS)
-        stream.width, stream.height = 1920, 1080
-        stream.pix_fmt = "yuv420p"
-        stream.options = {"preset": "veryfast", "crf": "18", "threads": "2"}
+        stream.codec_context.width, stream.codec_context.height = 1920, 1080
+        stream.codec_context.pix_fmt = "yuv420p"
+        stream.codec_context.options = {"preset": "veryfast", "crf": "18", "threads": "2"}
         for idx, s in enumerate(plan["scenes"]):
             print("UI", folder.name, idx, flush=True)
             stage = folder / f"full-{idx}"
@@ -169,8 +169,8 @@ def encode(folder, plan, dest, follow=False):
                     planes = yuv(np.asarray(panel(s, h >= HIT)))
                 if h <= 28:
                     paste(planes, yuv(np.asarray(at(h))), BOARD_XY)
-                path=stage / f"{h}.jpg"
-                if f.get('sha')!=digest(path):
+                path = stage / f"{h}.jpg"
+                if f.get("sha") != digest(path):
                     raise ValueError(f"Khung {path} bị thay đổi, chạy lại capture.mjs")
                 shot = cv2.imread(str(path))
                 if shot is None or shot.shape != (912, 560, 3):
@@ -199,6 +199,12 @@ def preview(name, follow=False):
     plan = json.loads((folder / "plan.json").read_text())
     dest = folder / f"{name}-review.mp4"
     encode(folder, plan, folder / "video.mp4", follow)
+    soundtrack(folder, name, dest)
+    if name == "ld01":
+        phone_preview(folder, dest)
+
+
+def soundtrack(folder, name, dest):
     mix(name)
     ffmpeg(
         "-i",
@@ -217,34 +223,36 @@ def preview(name, follow=False):
     )
     master(folder / "pre.mp4", dest)
     companions(folder, dest)
-    if name == "ld01":
-        phone = folder / "iphone-review.mp4"
-        ffmpeg(
-            "-i",
-            dest,
-            "-vf",
-            "scale=1280:720:flags=lanczos",
-            "-c:v",
-            "libx264",
-            "-preset",
-            "veryfast",
-            "-threads",
-            "2",
-            "-crf",
-            "18",
-            "-profile:v",
-            "high",
-            "-level",
-            "3.1",
-            "-pix_fmt",
-            "yuv420p",
-            "-c:a",
-            "copy",
-            "-movflags",
-            "+faststart",
-            phone,
-        )
-        companions(folder, phone)
+
+
+def phone_preview(folder, dest):
+    phone = folder / "iphone-review.mp4"
+    ffmpeg(
+        "-i",
+        dest,
+        "-vf",
+        "scale=1280:720:flags=lanczos",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-threads",
+        "2",
+        "-crf",
+        "18",
+        "-profile:v",
+        "high",
+        "-level",
+        "3.1",
+        "-pix_fmt",
+        "yuv420p",
+        "-c:a",
+        "copy",
+        "-movflags",
+        "+faststart",
+        phone,
+    )
+    companions(folder, phone)
 
 
 def seal(name):
@@ -254,6 +262,9 @@ def seal(name):
     guard.load_owner()
     folder = OUT / ("ld01" if name == "iphone" else name)
     source = folder / f"{name}-review.mp4"
+    metrics = json.loads(source.with_suffix(".metrics.json").read_text())
+    if metrics["sha256"] != digest(source) or metrics["camera_review"] or not metrics["namegate"]:
+        raise ValueError("Cần kiểm tra lại bản dựng trước khi cấp mã")
     if not namegate.passed(source):
         raise ValueError("Chưa qua cổng tên")
     dest = Path("out/v7") / f"{name}.mp4"
@@ -263,10 +274,17 @@ def seal(name):
     loud, peak = measure(dest)
     if not namegate.passed(dest) or abs(loud + 14) > 0.5 or peak > -1:
         raise ValueError("Chưa đạt QA")
+    from .qa import audit
+
+    audit(dest)
     print(dest, digest(dest))
 
 
 if __name__ == "__main__":
+    if len(sys.argv) < 2 or sys.argv[1] not in (
+        ("reel", "ld01", "iphone") if "--seal" in sys.argv else ("reel", "ld01")
+    ):
+        raise SystemExit("Chọn reel hoặc ld01 để xem thử. Có thể thêm --seal cho reel, ld01, iphone.")
     if "--seal" in sys.argv:
         seal(sys.argv[1])
     else:

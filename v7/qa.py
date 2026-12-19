@@ -1,12 +1,15 @@
 """Đọc lại MP4, đối chiếu JPEG 3D, bàn V5 và cue âm thanh theo khung."""
 
 import json
+import subprocess
 import sys
 from pathlib import Path
 
 import av
 import cv2
 import numpy as np
+from scipy.io import wavfile
+from scipy.signal import correlate
 
 from engine import board
 from klib import digest, namegate, save
@@ -44,14 +47,40 @@ def verify_scene(s, e, rows, cues):
             jumps[j] = 0
     margins = [min(x, 560 - x, y - 85, 850 - y) for r in rows for x, y in r["heads"]]
     require(min(margins) > 0, ("Đầu ngoài khung", e["ply"], min(margins)))
-    return dict(
-        code=e["code"],
-        ply=e["ply"],
-        hit=hit[0],
-        offset=hit[0] - s["hit_frame"],
-        head_margin=round(min(margins), 1),
-        max_jump=round(float(max(jumps)), 1),
+    return {
+        "code": e["code"],
+        "ply": e["ply"],
+        "hit": hit[0],
+        "offset": hit[0] - s["hit_frame"],
+        "head_margin": round(min(margins), 1),
+        "max_jump": round(float(max(jumps)), 1),
+    }
+
+
+def audio_offsets(video, folder, scenes):
+    """Đo trễ thực của bộ mã hóa/limiter ở cửa sổ 0,5 s quanh từng hit."""
+    rate, mix = wavfile.read(folder / "mix.wav", mmap=True)
+    require(rate == 48000, "Sai tần số phối")
+    pcm = subprocess.check_output(
+        ["ffmpeg", "-v", "error", "-xerror", "-i", str(video), "-vn", "-ac", "2", "-f", "f32le", "-"]
     )
+    decoded = np.frombuffer(pcm, "<f4").reshape(-1, 2)
+    require(abs(len(decoded) - len(mix)) < BLOCK, "Lệch độ dài AAC")
+    offsets = []
+    for s in scenes:
+        start = s["hit_frame"] * BLOCK - 12000
+        ref = mix[start : start + 24000].sum(1)
+        actual = decoded[start - 2 * BLOCK : start + 24000 + 2 * BLOCK].sum(1)
+        c = correlate(actual, ref, mode="valid", method="fft")
+        j = int(c.argmax())
+        y = actual[j : j + len(ref)]
+        norm = float(c[j]) / max(1e-12, float(np.linalg.norm(y) * np.linalg.norm(ref)))
+        require(
+            abs(j - 2 * BLOCK) <= BLOCK and norm > 0.75,
+            ("Không khớp tiếng", s["ply"], j - 2 * BLOCK, norm),
+        )
+        offsets.append(j - 2 * BLOCK)
+    return offsets
 
 
 def audit(video):
@@ -72,13 +101,19 @@ def audit(video):
         v = container.streams.video[0]
         a = container.streams.audio[0]
         require(v.average_rate == FPS and v.frames == plan["frames"], "Sai FPS hoặc số khung")
-        require(a.channels == 2 and a.rate == 48000 and a.start_time == v.start_time == 0, "Sai audio")
+        require(
+            a.codec_context.channels == 2
+            and a.codec_context.sample_rate == 48000
+            and a.start_time == v.start_time == 0,
+            "Sai audio",
+        )
         require(abs(float(a.duration * a.time_base) - plan["frames"] / FPS) < 1 / FPS, "Lệch đuôi")
         require(
-            (v.width, v.height) == ((1280, 720) if name == "iphone" else (1920, 1080)),
+            (v.codec_context.width, v.codec_context.height)
+            == ((1280, 720) if name == "iphone" else (1920, 1080)),
             "Sai độ phân giải",
         )
-        v.thread_count = 2
+        v.codec_context.thread_count = 2
         errors = []
         for i, f in enumerate(container.decode(v)):
             require(f.pts * f.time_base * FPS == i, ("PTS", i))
@@ -88,7 +123,7 @@ def audit(video):
             rgb = f.to_ndarray(format="rgb24")
             if h == 16:
                 cv2.imwrite(str(folder / f"{name}-{i}.jpg"), cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR))
-            if v.width == 1280:
+            if v.codec_context.width == 1280:
                 rgb = cv2.resize(rgb, (1920, 1080))
             left = cv2.cvtColor(cv2.imread(str(path / f"{h}.jpg")), cv2.COLOR_BGR2RGB)
             board_im = np.asarray(table(s)(h))
@@ -96,19 +131,21 @@ def audit(video):
                 errors.append(float(cv2.absdiff(image, ref).mean()))
         require(not picks and i + 1 == v.frames, "Không giải mã đủ")
         require(max(errors) < 16, ("Sai ảnh nguồn", max(errors)))
+    for row, delay in zip(reports, audio_offsets(video, folder, plan["scenes"]), strict=True):
+        row["aac_delay_samples"] = delay
     loud, peak = measure(video)
     require(abs(loud + 14) <= 0.5 and peak <= -1, (loud, peak))
-    result = dict(
-        sha256=digest(video),
-        frames=plan["frames"],
-        scenes=reports,
-        lufs=loud,
-        true_peak=peak,
-        checks=len(errors),
-        max_rgb_mae=round(max(errors), 3),
-        namegate=namegate.passed(video),
-        camera_review=[r["ply"] for r in reports if r["max_jump"] > 40],
-    )
+    result = {
+        "sha256": digest(video),
+        "frames": plan["frames"],
+        "scenes": reports,
+        "lufs": loud,
+        "true_peak": peak,
+        "checks": len(errors),
+        "max_rgb_mae": round(max(errors), 3),
+        "namegate": namegate.passed(video),
+        "camera_review": [r["ply"] for r in reports if r["max_jump"] > 40],
+    }
     save(video.with_suffix(".metrics.json"), result)
     print(name, {k: v for k, v in result.items() if k != "scenes"})
     require(result["namegate"], "Chưa qua cổng tên")

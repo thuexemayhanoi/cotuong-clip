@@ -39,3 +39,20 @@ Chạy `node v7/motion.test.mjs` và `python -m pytest v7 klib/test_copyright_gu
 ## XQW1
 
 Tệp trong cache là bản xem thử nội bộ. Để cấp mã, cần đúng cấu hình và sổ đang sử dụng theo COPYRIGHT-GUARD.md. Không tạo sổ khác. Đặt XQ_COPYRIGHT_CONFIG và XQ_COPYRIGHT_REGISTRY tới đường dẫn riêng. Với mỗi tên `reel`, `ld01`, `iphone`, chạy `python -m v7.compose TÊN --seal` một lần. Lệnh kiểm cổng tên, đánh dấu vào MP4 mới, kiểm giải mã, tạo hồ sơ riêng rồi chạy lại cổng tên và đo âm lượng. Chạy `python -m v7.qa out/v7/TÊN.mp4` và duyệt bản đã đánh dấu trước khi bàn giao. Không đăng tự động.
+
+## Dùng với tập LDT đã có Master Timeline
+
+`python -m v7.layer LD01` đọc hai tệp kế hoạch và timeline trong `out/v5`. Lệnh tạo manifest riêng trong `cache/v7/ldt-LD01`, giữ đoạn intro V6, kiểm từng nước thật theo `left_segments` và để nhánh biến cho bàn gốc. Phiên bản này xuất **lớp hình** 504 × 526 của CP09, giữ âm thanh tập cũ. Chỉ dùng `--install` trên một bản dựng mới chưa có manifest, lệnh từ chối ghi đè. Khi dùng manifest này phải giữ nguyên cache chứa clip. Các lệnh dựng cuối, kiểm XQW1 và cổng tên của dự án vẫn áp dụng.
+
+## Tái hiện báo cáo
+
+Sau khi dựng và chạy QA cho cả ba video, tạo bảng nhân vật bằng `node v7/capture.mjs reel gallery`. Để chụp nền đối chiếu, chạy từ gốc repo với cùng môi trường:
+
+```sh
+for t in k a b n r c p; do
+  node v6/render/capture.mjs still --episode cache/v7/reel/$t.json --t 0.53333334 --out cache/v7/old-$t.jpg
+done
+python -m v7.report cache/v7/qa.html
+```
+
+Điểm chủ quan trong `matrix.json` chỉ dành cho đợt thử mô tả trong báo cáo. Phải duyệt lại nếu thay hình, âm thanh hoặc nguồn.

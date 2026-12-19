@@ -8,8 +8,11 @@ import { createHash } from 'node:crypto'
 import { createRequire } from 'node:module'
 const { chromium } = createRequire(import.meta.url)('playwright')
 const [name = 'reel', mode = 'probe', start = 0, stop = Infinity] = process.argv.slice(2)
-if (!['reel', 'ld01'].includes(name) || !['probe', 'full'].includes(mode))
-  throw Error('reel|ld01 probe|full')
+if (
+  (!['reel', 'ld01'].includes(name) && !/^ldt-[A-Za-z0-9_]+$/.test(name)) ||
+  !['probe', 'full', 'gallery'].includes(mode)
+)
+  throw Error('reel|ld01 probe|full|gallery')
 const out = 'cache/v7/' + name
 execFileSync(process.env.PYTHON || 'python', ['-m', 'klib.namegate', 'pre', out + '/plan.json'], {
   stdio: 'inherit',
@@ -36,6 +39,27 @@ try {
   await page.evaluate(async () => {
     window.shot = (await import('/v7/stage.mjs')).render
   })
+  if (mode === 'gallery') {
+    // Duyệt tạo hình tĩnh 14 mẫu, hoàn toàn tách khỏi các cảnh ván đấu.
+    const folder = out + '/gallery'
+    fs.mkdirSync(folder, { recursive: true })
+    for (const side of 'rb')
+      for (const type of 'kabnrcp') {
+        const e = {
+          id: side + type,
+          side,
+          type,
+          ply: 1,
+          frames: 180,
+          from: 'a0',
+          from_frame: 0,
+          hit_frame: 16,
+        }
+        const { jpg } = await page.evaluate((e) => window.shot(e, 142), e)
+        fs.writeFileSync(folder + '/' + e.id + '.jpg', Buffer.from(jpg, 'base64'))
+      }
+    events.length = 0
+  }
   const fingerprint = createHash('sha256')
   for (const file of [
     'v7/stage.mjs',
