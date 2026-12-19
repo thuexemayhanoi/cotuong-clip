@@ -1,3 +1,9 @@
+# LDT-CP10 • 19/12/2026 • Giao 28 clip dài đánh số 01–28 + 3 Short lên Drive • chưa đăng
+- Theo yêu cầu chủ kênh: gửi lại từng clip dài theo thứ tự đăng, mỗi tin một file: 01 PV01M, 02 C01, 03 C02, 04 B01, 05 B02, 06–25 TH01–TH20, 26–28 LD01–LD03. Tên file `out/v5/giao1080/NN_CODE.mp4` (liên kết cứng tới bản master 1080p); cổng tên MC PASS cả 28.
+- Công cụ gửi giới hạn 400 MiB: C02 (404 MiB) và LD03 (498 MiB) nén lại x264 2 lượt, vẫn 1080p30, gắn BT.709, tiếng chép nguyên (MD5 âm thanh trùng bản master): C02 373 MiB (SSIM 0,9986), LD03 376 MiB (SSIM 0,998). Bản master gốc giữ nguyên.
+- 3 Short LD01S–LD03S tải lên thư mục Drive “Kỳ Đài Phong Vân – Shorts Lâm Dịch Tiên (3 clip, 2026-12-19)”, dung lượng khớp từng byte. Connector Drive lúc này trỏ tới tài khoản khác tài khoản chứa gói SEO 25 video, nên thư mục mới nằm ở gốc Drive của tài khoản đang kết nối.
+- Còn chặn trước khi đăng: PV01M phải dựng lại từ gói duyệt; C02 chờ xác nhận tên khai cuộc; LDT chờ duyệt LICENSE_REGISTER. LD04 BLOCKED_OWNER_DECISION; LD05–LD10 HOLD.
+
 # LDT-CP09 • 18/12/2026 • Nhãn 3D ghi phe + sáng hơn • LD01–LD03 QA_PASS 92,7 / 93,0 / 93,2 • REVIEW, chưa đăng
 - Theo đề xuất CP08, chủ kênh đồng ý: biển tên quân trong ô 3D ghi kèm phe (“Tốt Đỏ” / “Tốt Đen”, “Tượng Đen” / “Mã Đỏ”), chữ tự co (49→34 px) cho vừa nửa khung khi có quân bị bắt; phơi sáng cảnh cận 1,1 (sân mặc định 0,92). Đoạn mới đặt tên `_focus2` (mẫu B gốc `_focus1` giữ nguyên).
 - Dựng lại 3D (LD02 51, LD03 83, LD01 40 đoạn; lệch 0 khung), video, Shorts; cổng tên MC PASS cả 6 file. QA: LD01 **92,7**, LD02 **93,0**, LD03 **93,2**. Điểm 3D Vision 6 / 5,5 / 5: vẫn chê khung nhỏ, cảnh xa còn tối — giới hạn của cột 504 px khi giữ nguyên bàn 2D V5.
