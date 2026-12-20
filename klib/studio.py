@@ -11,6 +11,7 @@ from engine import board, ff, V, up, legal
 from film import font, label, gold, cream, pos
 from jade import jade, drop
 from .speech import voice_file
+from .move_cue import draw_move_cue, move_landed, landing_frame
 from . import CACHE, OUT, save
 
 ROOT = OUT.parent.parent
@@ -438,21 +439,6 @@ def upright(plan, c):
     for j, x in enumerate([170, 910]):
         label(d, x, 306, plan["players"][j], 37, COL[j], 1)
     d.line((45, 1480, 1035, 1480), gold, 3)
-    tag = (
-        ("CHIẾU BÍ  •  " if not legal(c["after"]) else "CHIẾU  •  ")
-        if c["check"]
-        else "ĂN QUÂN  •  "
-        if c["capture"]
-        else ""
-    )
-    label(
-        d,
-        540,
-        1523,
-        tag + note(c["before"], c["move"]) if c["move"] else "KỲ ĐÀI PHONG VÂN",
-        41,
-        gold,
-    )
     for size in range(52, 37, -2):
         lines = [""]
         for word in c["text"].split():
@@ -715,11 +701,23 @@ def frames(plan, c, pip=None, engine=None):
     scaled = end.resize((1008, 1116), Image.Resampling.BILINEAR) if vertical else None
     h = 0
     comparison = None
+    cue_landed = None
+    if vertical:
+        move_name = note(c["before"], c["move"]) if c["move"] else "KỲ ĐÀI PHONG VÂN"
+        cue_event = ""
+        if c["move"] and c.get("check"):
+            cue_event = "CHIẾU TƯỚNG" if legal(c["after"]) else "CHIẾU BÍ"
+        elif c["move"] and c.get("capture"):
+            cue_event = "ĂN QUÂN"
     while h < stop:
         f = c["from_frame"] + h
         n = 1 if c["move"] and h < 22 else min(5 if vertical else 6, stop - h)
         if c["move"] and h == 22:
             n = min(6, stop - h)
+        if vertical and c.get("move"):
+            hit = landing_frame(c, HIT)
+            if f < hit < f + n:
+                n = hit - f
         if pip is not None and pip.covers(f, n):
             n = 1
         for j in (0, 1):
@@ -732,6 +730,11 @@ def frames(plan, c, pip=None, engine=None):
                 base.paste(character(plan, j, tick, act, True), (42 + 740 * j, 79))
             else:
                 base.paste(character(plan, j, tick, act), (13 + j * 1384, 98))
+        if vertical:
+            landed = move_landed(c, f, HIT)
+            if landed != cue_landed:
+                draw_move_cue(ImageDraw.Draw(base), landed, cue_event, move_name, font)
+                cue_landed = landed
         if engine is not None and not vertical:
             engine.draw(base, c, not c["move"] or h >= HIT)
         if plan.get("style") and not vertical:

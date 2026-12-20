@@ -11,6 +11,7 @@ from PIL import Image, ImageDraw
 
 from engine import legal
 from film import font, label, gold, cream
+from klib.move_cue import move_landed
 from klib.studio import table, caption, note, HIT, COL, BRANCH
 
 W, H = 1920, 1080
@@ -263,6 +264,8 @@ class UI:
         alert = None
         if var and s.get("move") and landed:
             move_text = note(s["before"], s["move"])
+            if s.get("check"):
+                alert = ("CHIẾU TƯỚNG", "#a3201a") if legal(s["after"]) else ("CHIẾU BÍ", "#7d0d0d")
         elif row:
             move_text = note(row["before"], row["move"])
             if row["check"]:
@@ -318,7 +321,7 @@ class UI:
         while f < f1:
             idx, s = self.scene_at(f)
             h = f - s["from_frame"]
-            landed = (not s.get("move")) or h >= HIT
+            landed = move_landed(s, f, HIT)
             if idx not in boards:
                 boards = {idx: (table(s), None)}
             at, end = boards[idx]
