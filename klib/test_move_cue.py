@@ -1,6 +1,7 @@
 import unittest
 from PIL import Image, ImageDraw, ImageFont
-from .move_cue import BOX, WAITING, draw_move_cue, landing_frame, move_landed
+from .move_cue import (BOX, WAITING, draw_move_cue, landing_frame, move_landed,
+                       split_at_landing, subtitle_start)
 
 def font(size):
     return ImageFont.load_default(size=size)
@@ -20,6 +21,24 @@ class MoveCueTests(unittest.TestCase):
         self.assertTrue(move_landed(s,111,16))
         self.assertTrue(move_landed({"move":"b2b9","from_frame":90},106,16))
         self.assertTrue(move_landed({"move":None},90,16))
+
+    def test_subtitle_starts_at_landing_not_scene_start(self):
+        for hit in (16, 17, 42):
+            with self.subTest(hit=hit):
+                scene = {"move": "b2b9", "from_frame": 100, "hit_frame": 100 + hit}
+                self.assertEqual(subtitle_start(scene, 16), 100 + hit)
+                self.assertFalse(move_landed(scene, 99 + hit, 16))
+                self.assertTrue(move_landed(scene, 100 + hit, 16))
+                self.assertTrue(move_landed(scene, 101 + hit, 16))
+        self.assertEqual(subtitle_start({"move": "b2b9", "from_frame": 100}, 16), 116)
+        self.assertEqual(subtitle_start({"move": None, "from_frame": 100}, 16), 100)
+
+    def test_batch_never_carries_unrevealed_caption_past_landing(self):
+        scene = {"move": "b2b9", "from_frame": 100, "hit_frame": 142}
+        self.assertEqual(split_at_landing(scene, 139, 6, 16), 3)
+        self.assertEqual(split_at_landing(scene, 139, 3, 16), 3)
+        self.assertEqual(split_at_landing(scene, 142, 6, 16), 6)
+        self.assertEqual(split_at_landing({**scene, "move": None}, 139, 6, 16), 6)
 
     def test_no_disclosure_before_landing(self):
         self.assertEqual(self.cue(False),WAITING)

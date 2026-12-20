@@ -10,6 +10,20 @@ def landing_frame(scene, default_delay):
 def move_landed(scene, frame, default_delay):
     return not scene.get("move") or frame>=landing_frame(scene,default_delay)
 
+def subtitle_start(scene, default_delay):
+    """Hold the whole move caption so wording cannot reveal the outcome early."""
+    return landing_frame(scene, default_delay) if scene.get("move") else scene["from_frame"]
+
+
+def split_at_landing(scene, frame, count, default_delay):
+    """Do not repeat a pre-landing image over the first landed frame."""
+    if scene.get("move"):
+        hit = landing_frame(scene, default_delay)
+        if frame < hit < frame + count:
+            return hit - frame
+    return count
+
+
 def draw_move_cue(draw, landed, event, move, font):
     text=(f"{event}  •  {move}" if event else move) if landed else WAITING
     for size in range(41,17,-1):

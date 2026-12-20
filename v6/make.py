@@ -19,7 +19,8 @@ from pathlib import Path
 from . import episode
 from klib import digest, namegate, save
 from klib.copyright_guard import load_owner
-from klib.studio import subtitles
+from klib.move_cue import landing_frame
+from klib.studio import HIT, subtitles
 from .render.render import render, NODE
 from .compose import compose
 from klib.render_cache import locked, key, write_json
@@ -89,9 +90,16 @@ def check_sync(ep, probes):
 def clip_timeline(tl, ep):
     """Mốc OCR và SRT tính theo đầu clip, kể cả hai cảnh bị cắt."""
     a, b = ep["f0"], ep["f1"]
-    scenes = [dict(text=c["text"], kind=c["kind"], ply=c["ply"],
-                   from_frame=max(a, c["from_frame"]) - a, to_frame=min(b, c["to_frame"]) - a)
-              for c in tl["scenes"] if c["from_frame"] < b and c["to_frame"] > a]
+    scenes = []
+    for c in tl["scenes"]:
+        if c["from_frame"] >= b or c["to_frame"] <= a:
+            continue
+        scene = dict(text=c["text"], kind=c["kind"], ply=c["ply"],
+                     from_frame=max(a, c["from_frame"]) - a, to_frame=min(b, c["to_frame"]) - a)
+        if c.get("move"):
+            scene["move"] = c["move"]
+            scene["hit_frame"] = max(a, landing_frame(c, HIT)) - a
+        scenes.append(scene)
     return dict(frames=b - a, scenes=scenes)
 
 
