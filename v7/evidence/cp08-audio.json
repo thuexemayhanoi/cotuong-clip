@@ -1,0 +1,130 @@
+{
+  "sha256": "f4742f7f116250db260bd739a0feb9621180a629f6b72fd10a6aed44c6d1420b",
+  "frames": 1260,
+  "stereo": {
+    "lr_correlation": 0.97714,
+    "lr_balance_db": -0.002,
+    "side_mid_db": -19.37
+  },
+  "scenes": [
+    {
+      "nearest_heads_px": 156.01,
+      "replay_frame": 87,
+      "anchor_error": 0.0,
+      "code": "TH06",
+      "ply": 57,
+      "hit": 16,
+      "offset": 0,
+      "head_margin": 56.6,
+      "max_jump": 38.0,
+      "aac_delay_samples": 47
+    },
+    {
+      "nearest_heads_px": 314.85,
+      "replay_frame": 87,
+      "anchor_error": 0.0,
+      "code": "TH01",
+      "ply": 91,
+      "hit": 196,
+      "offset": 0,
+      "head_margin": 46.6,
+      "max_jump": 45.6,
+      "aac_delay_samples": 47
+    },
+    {
+      "nearest_heads_px": 198.08,
+      "replay_frame": 87,
+      "code": "LD01",
+      "ply": 38,
+      "hit": 376,
+      "offset": 0,
+      "head_margin": 66.9,
+      "max_jump": 25.2,
+      "aac_delay_samples": 47
+    },
+    {
+      "nearest_heads_px": 286.19,
+      "replay_frame": 87,
+      "anchor_error": 0.0,
+      "code": "LD01",
+      "ply": 15,
+      "hit": 556,
+      "offset": 0,
+      "head_margin": 53.3,
+      "max_jump": 20.3,
+      "aac_delay_samples": 47
+    },
+    {
+      "nearest_heads_px": 338.92,
+      "replay_frame": 87,
+      "code": "TH01",
+      "ply": 12,
+      "hit": 736,
+      "offset": 0,
+      "head_margin": 52.5,
+      "max_jump": 11.4,
+      "aac_delay_samples": 48
+    },
+    {
+      "nearest_heads_px": 336.32,
+      "replay_frame": 87,
+      "code": "LD01",
+      "ply": 35,
+      "hit": 916,
+      "offset": 0,
+      "head_margin": 45.5,
+      "max_jump": 11.8,
+      "aac_delay_samples": 47
+    },
+    {
+      "nearest_heads_px": 247.33,
+      "replay_frame": 87,
+      "anchor_error": 0.0,
+      "code": "LD01",
+      "ply": 18,
+      "hit": 1096,
+      "offset": 0,
+      "head_margin": 58.1,
+      "max_jump": 43.3,
+      "aac_delay_samples": 47
+    }
+  ],
+  "lufs": -13.9,
+  "true_peak": -1.9,
+  "checks": 112,
+  "max_rgb_mae": 3.393,
+  "namegate": true,
+  "camera_review": [
+    91,
+    18
+  ],
+  "qa_status": "REVIEW/private render; no watermark",
+  "duration_s": 42,
+  "source_visual": "CP07 1260 verified JPEGs reused",
+  "audio_samples": 2016000,
+  "sample_rate": 48000,
+  "ocr_frames": 35,
+  "asr_segments": 7,
+  "baseline_raw": {
+    "lufs": -19.8,
+    "true_peak": -4.4,
+    "lr_correlation": 0.98061,
+    "lr_balance_db": -0.026,
+    "side_mid_db": -20.09
+  },
+  "cp08_raw": {
+    "lufs": -19.9,
+    "true_peak": -6.7,
+    "lr_correlation": 0.98052,
+    "lr_balance_db": -0.011,
+    "side_mid_db": -20.07
+  },
+  "materials_spectral_centroid_hz": {
+    "blade": 1620,
+    "shield": 258,
+    "hoof": 327,
+    "wheel": 140,
+    "earth": 119,
+    "stone": 129
+  }
+}

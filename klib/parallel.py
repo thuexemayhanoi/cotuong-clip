@@ -49,7 +49,7 @@ def visual_key(raw, extra=()):
     from film import font
 
     files = ["klib/parallel.py", "klib/studio.py", "klib/stage.py", "klib/copyright_guard.py",
-             "klib/render_cache.py", "film.py", "engine.py", "jade.py", "assets/rig.webp", "assets/hall.jpg"]
+             "klib/render_cache.py", "klib/storm_intro.py", "v7/sound_cp08.py", "film.py", "engine.py", "jade.py", "assets/rig.webp", "assets/hall.jpg"]
     return key({f: digest(ROOT / f) for f in [*files, *extra]},
                [digest(font(24, i).path) for i in range(3)], PIL.__version__, np.__version__,
                av.__version__, av.library_versions, hashlib.sha256(raw).hexdigest() if raw else None)
@@ -64,7 +64,7 @@ def cached_sound(plan, path, work):
     sources = [raw(style, c["role"], c["text"]) if style else voice_file(c["text"])
                for c in plan["scenes"] if c["text"]]
     signature = key(plan, [digest(p) for p in sources],
-                    [digest(ROOT / "klib" / p) for p in ("score.py", "vo.py", "studio.py", "speech.py")],
+                    [digest(ROOT / p) for p in ("klib/score.py", "klib/vo.py", "klib/studio.py", "klib/speech.py", "klib/storm_intro.py", "v7/sound_cp08.py", "v6/sfx.py")],
                     scipy.__version__, np.__version__, subprocess.check_output(["ffmpeg", "-version"]).decode())
     meta = work / "sound.json"
     timeline = work / "sound.timeline.json"

@@ -1,0 +1,27 @@
+{
+  "status": "REVIEW",
+  "frames": 96,
+  "duration": 3.2,
+  "storm_window_frames": [
+    0,
+    59
+  ],
+  "flash_frame": 15,
+  "thunder_samples": 96000,
+  "after_frame_60_board_equal": true,
+  "effect_tail_samples_after_2s": 0,
+  "master": {
+    "source_lufs": -17.1,
+    "source_peak": -4.2,
+    "lufs": -13.8,
+    "true_peak": -1.8,
+    "gain_db": 3.5,
+    "file": "CP08-Intro-REVIEW.mp4"
+  },
+  "note": "Private QA, no XQW1; no publish",
+  "sha256": "e95dfc2525c038a310498a1f9a12c6dd342bd08f91814281ff231e9cde6e2019",
+  "namegate": "PASS",
+  "ocr_frames": 4,
+  "asr_segments": 1,
+  "profile_guard_verified": true
+}

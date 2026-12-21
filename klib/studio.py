@@ -106,6 +106,9 @@ def sound(plan, path):
 
         return mix(plan, path)
     rng = np.random.default_rng(5)
+    from .storm_intro import match, eligible
+    from v7.sound_cp08 import INTRO_FRAMES, match_effects
+    cinematic=match(plan)
     track = []
     frame = 0
     for j, c in enumerate(plan["scenes"]):
@@ -127,6 +130,9 @@ def sound(plan, path):
             duration = max(duration, 141)
         if j == len(plan["scenes"]) - 1:
             duration += 26
+        intro=j==0 and eligible(plan,c,0)
+        if intro:
+            duration=max(duration,INTRO_FRAMES)
         mix = np.zeros(duration * BLOCK)
         if plan.get("format"):
             music(mix, frame, bool(text))
@@ -161,10 +167,18 @@ def sound(plan, path):
             voice_samples=len(voice),
             hit_frame=frame + HIT if c["move"] else None,
         )
+        if cinematic:
+            vocal=np.zeros(duration*BLOCK)
+            vocal[lead*BLOCK:lead*BLOCK+len(voice)]=voice
+            effects=match_effects(c,duration*BLOCK,frame,vocal,intro)
+            track.append(np.int16(np.tanh(mix[:,None]+effects)*31700))
+        else:
+            track.append(np.int16(np.tanh(mix) * 31700))
         frame += duration
-        track.append(np.int16(np.tanh(mix) * 31700))
     wavfile.write(path, RATE, np.concatenate(track))
     plan["frames"] = frame
+    if cinematic:
+        plan["sound_profile"] = "CP08"
     limits = {"long": (900, 1800 if plan.get("history") else 1200), "short": (40, 60)}
     if plan.get("format") in limits:
         a, b = limits[plan["format"]]
@@ -708,6 +722,7 @@ class Left3D:
 
 def frames(plan, c, pip=None, engine=None):
     vertical = plan.get("format") == "short"
+    from .storm_intro import enabled, overlay_board
     base = upright(plan, c) if vertical else banner(plan, c)
     at = table(c)
     stop = c["to_frame"] - c["from_frame"]
@@ -722,6 +737,9 @@ def frames(plan, c, pip=None, engine=None):
             n = min(6, stop - h)
         if pip is not None and pip.covers(f, n):
             n = 1
+        storm = not vertical and enabled(plan,c,f)
+        if storm:
+            n=1
         for j in (0, 1):
             lead = int(c["before"].split()[1] == "b")
             act = (2 if 6 <= h < 23 else 1 if h < 36 else 0) if c["move"] and lead == j else 0
@@ -768,7 +786,8 @@ def frames(plan, c, pip=None, engine=None):
             canvas(plan, base, at(h) if moving else end)
         if pip is not None:
             pip.paste(base, f, c)
-        yield base, n
+        # Chỉ compositing tạm trên ảnh giao, base/board đã duyệt không bị sửa.
+        yield (overlay_board(base,f,size=end.size) if storm else base), n
         h += n
 
 

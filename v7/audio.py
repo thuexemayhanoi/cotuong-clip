@@ -5,7 +5,6 @@ import sys
 
 import numpy as np
 from scipy.io import wavfile
-from scipy.ndimage import maximum_filter1d, uniform_filter1d
 from scipy.signal import resample_poly
 
 from klib.speech import voice_file
@@ -14,6 +13,7 @@ from v6.sfx import SR, bp, env
 
 from .foley import earth, field_echo
 from .foley import trumpet as wild_call
+from .sound_cp08 import material_hit, hoof_run, rope_snap, air_pass, voice_duck
 from .plan import FPS, OUT
 
 BLOCK = SR // FPS
@@ -50,29 +50,11 @@ def strings(seed, pitch):
 
 
 def strike(seed, wood):
-    rng = np.random.default_rng(seed)
-    n = int(SR * 0.54)
-    t = np.arange(n) / SR
-    partials = (136, 219, 427, 717) if wood else (450, 944, 1567, 2320)
-    grain = bp(rng.normal(size=n), 320, 7600) * env(n, 0.001, 0.057)
-    return grain + sum(
-        np.sin(2 * np.pi * f * t) * np.exp(-t * (20 + 6 * i)) / (i + 1)
-        for i, f in enumerate(partials)
-    )
+    return material_hit('shield' if wood else 'blade', seed)
 
 
 def hoofbeat(seed, gait):
-    intervals = {
-        "walk": (0, 0.24, 0.46, 0.70),
-        "run": (0, 0.06, 0.29, 0.35),
-        "gallop": (0, 0.078, 0.15, 0.245, 0.38, 0.46),
-    }
-    y = np.zeros(SR)
-    for j, at in enumerate(intervals[gait]):
-        a = int(SR * at)
-        x = strike(seed + j, True)[: SR - a]
-        y[a : a + len(x)] += x * (0.74 if j % 2 else 1)
-    return y
+    return hoof_run(seed, gait)
 
 
 def render_scene(s, e, meta):
@@ -90,7 +72,7 @@ def render_scene(s, e, meta):
     def play(name, sound, at, gain, pan=None, rate=1):
         # Biến thiên cao độ, giữ nguyên mẫu bắt đầu.
         start = round(BLOCK * at)
-        if start >= n:
+        if start < 0 or start >= n:
             return
         rate *= rng.uniform(0.945, 1.055)
         x = resample_poly(sound, 100, round(100 * rate))[: n - start]
@@ -213,10 +195,9 @@ def render_scene(s, e, meta):
                 rate=0.79,
             )
     elif e.get("screenId"):
-        play("len_day", sfx.crossbow(seed), 0, 0.23, -0.58, 0.7)
-        play("phong", sfx.trebuchet_launch(seed), hit * 0.375, 0.48, -0.55)
-        noise = bp(rng.normal(size=BLOCK * 10), 350, 2500) * np.hanning(BLOCK * 10)
-        play("duong_dan", noise, hit * 0.375, 0.28, (-0.63, 0.6))
+        play("len_day", rope_snap(seed), 0, 0.15, -0.58, 0.82)
+        play("phong", rope_snap(seed + 7), hit * 0.375, 0.44, -0.55)
+        play("duong_dan", air_pass(seed+1, hit * 0.625 / FPS), hit * 0.375, 0.30, (-0.63, 0.6), 1.0)
     elif t == "c":
         play("keo_phao", sfx.chariot(0.67, seed), 0, 0.26, rate=0.72)
     else:
@@ -224,18 +205,15 @@ def render_scene(s, e, meta):
     if e["river"]:
         play("qua_song", sfx.splash(seed), hit * 0.64, 0.35)
     if e["victim"]:
+        # Điểm va chạm theo vị trí mục tiêu thực trong khung, không pan cố định.
+        targets = meta[hit]["feet"]
+        target_pan = float(np.clip(((targets[1] if len(targets)>1 else targets[0])[0]-280)/280,-.78,.78))
         if t in "kapn":
-            play(
-                "kiem" if t == "k" else "thuong",
-                sfx.sword_clash(seed),
-                hit,
-                0.34,
-                0.11,
-                0.77,
-            )
-            play("khien", strike(seed, True), hit, 0.48, 0.24)
-        play("impact", sfx.impact_boom(seed), hit, 0.83 if t == "c" else 0.54, 0.29)
-        play("phan_ung", sfx.armor(seed + 1), hit + 4, 0.13, 0.5)
+            play("kiem" if t == "k" else "thuong",material_hit('blade',seed),hit,.46,target_pan)
+            play("khien", material_hit('shield',seed+1), hit, .23,target_pan)
+        material={'k':'shield','a':'shield','p':'shield','n':'hoof','r':'wheel','b':'earth','c':'stone'}[t]
+        play("impact", material_hit(material,seed+2), hit, .79 if t=='c' else .51,target_pan)
+        play("phan_ung", material_hit('shield',seed+3), hit+4,.14,target_pan)
         if detailed:
             play("nga", earth(seed + 6, t in "brc"), hit + 8, 0.28, 0.35)
             if t in "kapn":
@@ -260,9 +238,9 @@ def render_scene(s, e, meta):
                     0.27,
                     (-0.58, 0.55),
                 )
-                play("replay_da", sfx.impact_boom(seed + 3), moment, 0.57, 0.38, 0.73)
+                play("replay_da", material_hit("stone", seed + 3), moment, 0.57, 0.38, 0.81)
             elif t == "b":
-                play("replay_voi", sfx.war_drum(seed + 8), moment, 0.54, 0.21, 0.82)
+                play("replay_voi", material_hit("earth", seed + 8), moment, 0.54, 0.21, 0.82)
                 if detailed:
                     play("replay_dat", earth(seed, True), moment + 3, 0.37, 0.3, 0.76)
                     play(
@@ -306,7 +284,7 @@ def render_scene(s, e, meta):
                 play("replay_khien", strike(seed, t != "k"), moment, 0.33, 0.11, 0.82)
                 play(
                     "replay_kim_loai",
-                    sfx.sword_clash(seed + 1),
+                    material_hit("blade", seed + 1),
                     moment,
                     0.25,
                     0.2,
@@ -361,16 +339,18 @@ def render_scene(s, e, meta):
     v = bp(x.astype(float) / 32768, 85, 14500)
     v = 0.31 * np.tanh(v * 0.36 / max(0.001, np.std(v)))
     offset = (s["speech_frame"] - s["from_frame"]) * BLOCK
+    if offset + len(v) > n:
+        raise ValueError("Thoại dài hơn cảnh; chạy lại plan --timed")
     voice[offset : offset + len(v)] = v
-    envelope = uniform_filter1d(maximum_filter1d(abs(voice), size=9600), size=4320)
-    duck = 1 - 0.54 * np.clip(envelope / 0.13, 0, 1)
+    duck = voice_duck(voice)
     # Phản xạ ngắn khác nhau hai phía, giữ lời bình chính giữa.
     for ch, delay in enumerate((1824, 2688)):
         fx[delay:, ch] += 0.12 * fx[:-delay, 1 - ch]
     if detailed:
         field_echo(fx, seed)
-        bed *= 0.82
-    mix = voice[:, None] + (fx + bed) * duck[:, None]
+        bed *= 0.78
+    # Nền nhường lời nhiều hơn, phần đòn đánh còn nghe rõ; không xử lý stereo giọng.
+    mix = voice[:, None] + fx * duck[:,None] + bed*(.63+.37*duck[:,None])
     fade = np.linspace(0, 1, 720)[:, None]
     mix[:720] *= fade
     mix[-720:] *= fade[::-1]
