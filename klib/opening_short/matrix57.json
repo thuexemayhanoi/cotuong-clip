@@ -436,5 +436,226 @@
         true
       ]
     ]
+  },
+  {
+    "id": "CT009",
+    "matrix": "CT009",
+    "series": "matrix57",
+    "duration": 54,
+    "fen": "4k4/R8/9/p8/7N1/9/9/9/9/5K3 w - - 0 1",
+    "title": "Cờ thế khó: Tìm nước khóa cửa cung bằng Mã",
+    "cover": [
+      "KHÓA CỬA CUNG",
+      "MÃ ĐI ĐÂU?"
+    ],
+    "keyword": "cờ thế",
+    "tags": [
+      "cờ thế",
+      "cờ tướng",
+      "giải thế cờ tướng",
+      "phối hợp Xe Mã"
+    ],
+    "hashtags": [
+      "#CoTuong",
+      "#CoThe",
+      "#Shorts"
+    ],
+    "description": "Thử chiếu Xe ngay rồi tìm cửa thoát của Tướng. Quay về thế gốc, dùng Mã khống chế ô đó trước khi chiếu. Thế tự soạn; nhánh chiếu bí chỉ áp dụng sau nước Tốt Đen minh họa.",
+    "question": "Trong thế này, Mã cần khóa ô nào trước khi Xe chiếu?",
+    "playlist": "Giải thế cờ tướng",
+    "scenes": [
+      [
+        "?",
+        "THỬ THÁCH",
+        "e8 d9 f9",
+        "Đừng chỉ nhìn Tướng. Hãy tìm ô nó có thể chạy nếu Xe lên chiếu ngay."
+      ],
+      [
+        "a8a9",
+        "A · CHIẾU NGAY",
+        "a9 e9",
+        "Xe lên hàng cuối và chiếu ngang. Hai ô bên cạnh Tướng đều nằm trên đường Xe.",
+        true
+      ],
+      [
+        "e9e8",
+        "TƯỚNG VẪN THOÁT",
+        "e8",
+        "Tướng đen đi vào giữa cung. Vậy chiếu ngay chưa phải là chiếu bí.",
+        false
+      ],
+      [
+        "@0",
+        "VỀ THẾ GỐC",
+        "h5 f6 e8",
+        "Quay lại. Muốn khóa cửa này, hãy đưa Mã tới một điểm có thể nhảy đến ô Tướng vừa dùng."
+      ],
+      [
+        "h5f6",
+        "B · MÃ KHÓA CỬA",
+        "f6 e8",
+        "Mã lên vị trí mới. Nếu chân Mã vẫn thoáng, nó khống chế ô thoát ở giữa cung.",
+        false
+      ],
+      [
+        "a6a5",
+        "MỘT NƯỚC ĐÁP MINH HỌA",
+        "a5",
+        "Trong nhánh này, Đen đi Tốt. Bây giờ mới thử nước Xe.",
+        false
+      ],
+      [
+        "a8a9",
+        "XE CHIẾU · ĐÃ KHÓA CỬA",
+        "e9 e8",
+        "Xe chiếu. Hai ô bên bị Xe giữ, ô giữa bị Mã giữ. Trong nhánh này là chiếu bí. Bạn đã thấy ô Mã khóa chưa?",
+        true
+      ]
+    ]
+  },
+  {
+    "id": "CT010",
+    "matrix": "CT010",
+    "series": "matrix57",
+    "duration": 54,
+    "fen": "4k4/9/9/4n4/9/1C4R1r/9/9/9/5K3 w - - 0 1",
+    "title": "Học cờ tướng qua một đòn Pháo bắt đôi",
+    "cover": [
+      "PHÁO BẮT ĐÔI",
+      "ĐEN ĐỠ THẾ NÀO?"
+    ],
+    "keyword": "học cờ tướng",
+    "tags": [
+      "học cờ tướng",
+      "cờ tướng cơ bản",
+      "cờ tướng",
+      "Pháo bắt đôi"
+    ],
+    "hashtags": [
+      "#CoTuong",
+      "#HocCoTuong",
+      "#Shorts"
+    ],
+    "description": "Một Pháo có hai đường với hai ngòi khác nhau: chiếu Tướng và dọa ăn Xe. Xem vì sao chỉ né chiếu chưa đủ, rồi thử một nước Mã hóa giải cả hai. Thế cờ tự soạn.",
+    "question": "Mã Đen phải đến ô nào để vừa gỡ chiếu, vừa cứu Xe?",
+    "playlist": "Cờ tướng cơ bản",
+    "scenes": [
+      [
+        "?",
+        "THỬ THÁCH",
+        "b4 e4 e9 i4",
+        "Một nước Pháo có thể vừa chiếu Tướng vừa dọa Xe. Đen có cách gỡ cả hai không?"
+      ],
+      [
+        "b4e4",
+        "PHÁO BẮT ĐÔI",
+        "e4 e6 g4",
+        "Pháo bình vào giữa. Đường dọc dùng Mã đen làm ngòi chiếu. Đường ngang dùng Xe đỏ làm ngòi bắt Xe đen.",
+        true
+      ],
+      [
+        "e9d9",
+        "A · CHỈ NÉ CHIẾU",
+        "d9 i4",
+        "Nếu Tướng chỉ chạy sang bên thì hết chiếu, nhưng Xe vẫn nằm trên đường ngang của Pháo.",
+        false
+      ],
+      [
+        "e4i4",
+        "PHÁO ĂN XE QUA MỘT NGÒI",
+        "g4 i4",
+        "Pháo nhảy qua đúng một quân, ăn Xe ở cuối đường.",
+        false
+      ],
+      [
+        "@1",
+        "QUAY VỀ NƯỚC CHIẾU",
+        "e6 f4 g4",
+        "Quay lại lúc vừa bị chiếu. Thử dùng chính con Mã đang làm ngòi."
+      ],
+      [
+        "e6f4",
+        "B · GỠ CẢ HAI ĐƯỜNG",
+        "e6 f4 g4 i4",
+        "Mã nhảy ra. Đường dọc mất ngòi, đường ngang lại có hai quân chắn. Bạn thấy vì sao Xe được cứu chưa?",
+        false
+      ]
+    ]
+  },
+  {
+    "id": "CT012",
+    "matrix": "CT012",
+    "series": "matrix57",
+    "duration": 54,
+    "fen": "4k4/4a4/9/9/9/9/4P4/1C7/9/3R1K3 w - - 0 1",
+    "title": "Cờ thế: Thí Xe kéo Sĩ ra khỏi cung giữa",
+    "cover": [
+      "THÍ XE KÉO SĨ",
+      "ĐEN CÓ BẮT BUỘC ĂN?"
+    ],
+    "keyword": "cờ thế",
+    "tags": [
+      "cờ thế",
+      "cờ tướng",
+      "giải thế cờ tướng",
+      "thí Xe"
+    ],
+    "hashtags": [
+      "#CoTuong",
+      "#CoThe",
+      "#Shorts"
+    ],
+    "description": "Cùng kiểm hai cách ăn Xe ở góc cung. Nếu Sĩ ăn, Pháo Đỏ có một ngòi để chiếu. Nếu Tướng ăn, vị trí hai quân thay đổi và Pháo không chiếu. Thế tự soạn, không phải đòn thắng bắt buộc.",
+    "question": "Cầm Đen, bạn dùng Sĩ hay Tướng ăn Xe? Vì sao?",
+    "playlist": "Giải thế cờ tướng",
+    "scenes": [
+      [
+        "?",
+        "THỬ THÁCH",
+        "d9 e8 e9",
+        "Đỏ định đưa Xe vào góc cung. Nếu Sĩ ăn Xe, đường Pháo sẽ đổi ra sao?"
+      ],
+      [
+        "d0d9",
+        "ĐỎ ĐƯA XE ÁP CUNG",
+        "d9 e9",
+        "Xe lên sát Tướng và chiếu. Đen có hai quân có thể ăn Xe trong thế này.",
+        true
+      ],
+      [
+        "e8d9",
+        "A · SĨ ĂN XE",
+        "d9 e8",
+        "Sĩ ăn ở góc, rời tâm cung. Cột giữa bây giờ có đúng một ngòi nếu Pháo bình vào.",
+        false
+      ],
+      [
+        "b2e2",
+        "PHÁO CHIẾU QUA TỐT",
+        "e2 e3 e9",
+        "Đỏ bình Pháo vào giữa và chiếu qua Tốt đỏ. Đây là một nhịp chiếu, chưa phải thắng.",
+        true
+      ],
+      [
+        "@1",
+        "THỬ CÁCH ĂN KHÁC",
+        "e9 d9 e8",
+        "Quay lại lúc Xe vừa lên chiếu. Đen có thể dùng Tướng ăn, không cần dời Sĩ."
+      ],
+      [
+        "e9d9",
+        "B · TƯỚNG ĂN XE",
+        "d9 e8",
+        "Tướng sang góc cung, Sĩ vẫn giữ ô giữa.",
+        false
+      ],
+      [
+        "b2e2",
+        "CÙNG NƯỚC PHÁO · KHÔNG CHIẾU",
+        "e2 d9",
+        "Bình Pháo như cũ không chiếu được Tướng đã đổi cột. Nếu là Đen, bạn chọn Sĩ hay Tướng ăn Xe?",
+        false
+      ]
+    ]
   }
 ]

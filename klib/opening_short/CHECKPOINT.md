@@ -37,3 +37,17 @@ Loại CT002, CT007, CT011 khỏi hàng 57; giữ nguyên KC01–KC03. Trong 57 
 Đã dùng `prepare --episode`, `klib.speech`, `render`, `namegate post` và `verify_preview` trên từng video. Ba tệp MP4 đều qua giải mã toàn bộ, Namegate đủ lớp và kiểm biên SRT; mở bìa và ba khung thật. Kiểm engine xác nhận CT005 nhảy phải không hợp lệ khi còn Xe chắn, CT006 chỉ dời Pháo trước tạo chiếu, CT008 nhịp chiếu chỉ xảy ra khi Tốt vào lộ giữa và tiến sát Tướng trong nhánh minh họa. Không coi kiểm ASR/tín hiệu là đã nghe thủ công.
 
 **Tổng: 6/57 preview, 51 chưa dựng; 6/6 đã xác minh trong YouTube Studio ở trạng thái Riêng tư; 0 đã lên lịch công khai.** Lô 02 đã giao bốn tệp riêng tư mỗi mã, rồi tải ba video lên đúng kênh. Tiêu đề, mô tả, tags và bản SRT Tiếng Việt do kênh cung cấp đã lưu; không công khai trước khi đủ XQW1. Lô 03 tiếp **CT009, CT010, CT012**. Chỉ hẹn 21:00 Việt Nam khi có bản phát hành được xác minh XQW1 bằng sổ gốc. Không làm lại KC01–KC03, không merge main.
+
+## Matrix 57 · Lô 03/19 · 21/12/2026
+
+| Mã | Chủ đề | Giây | Khung | Nước | Cue SRT | OCR khung / ASR đoạn | LUFS / dBTP | Phát hành |
+|---|---|---:|---:|---:|---:|---:|---|---|
+| CT009 | Khóa cửa cung bằng Mã | 54 | 1620 | 5 | 17 | 41 / 7 | −15,91 / −1,36 | REVIEW XQW1 |
+| CT010 | Pháo bắt đôi, Mã cắt ngòi | 54 | 1620 | 4 | 13 | 39 / 6 | −15,72 / −1,20 | REVIEW XQW1 |
+| CT012 | Thí Xe kéo Sĩ | 54 | 1620 | 5 | 13 | 41 / 7 | −15,90 / −1,22 | REVIEW XQW1 |
+
+Ba clip dựng tuần tự. `prepare`, `klib.speech`, `render`, `namegate post`, `verify_preview` chạy đạt; mở thumbnail và ba khung thực tế của từng clip. Đã chỉnh lời CT009 từ “lùi” thành “đi vào giữa cung” và render/QA lại trước giao. Engine kiểm CT009 hết nước đỡ ở nhánh cuối; CT010 dời Mã đồng thời bỏ ngòi chiếu dọc và thêm vật cản ngang; CT012 kiểm đúng hai lựa chọn ăn Xe của Đen. Files đi kèm nằm ngoài Git. Matrix thêm đúng 3 ô trạng thái lô này; không đổi giờ nghiên cứu hay metadata nguồn.
+
+Theo chỉ đạo mới, không nhắn báo tiến độ từng clip. Chỉ phát hành sau XQW1 gốc; không điều chỉnh lịch cũ. Lô tiếp **CT013, CT014, CT015**.
+
+Đã đối chiếu **9/57** đã dựng, **9/57** có đủ bốn tệp ở kho riêng tư, **9/57** đã xác minh Riêng tư trong Studio đúng kênh. Ba video lô 03 lưu tiêu đề, mô tả, tags và SRT tiếng Việt do kênh cung cấp. **0 hẹn công khai**, còn 48 chưa dựng. Không đưa URL/ID riêng tư vào Git.
