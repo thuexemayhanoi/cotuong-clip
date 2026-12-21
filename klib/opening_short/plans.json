@@ -1,0 +1,50 @@
+[
+ {"id":"KC01","matrix":"CT002","duration":172,"title":"Khai cuộc cờ tướng: Pháo đầu nên lên Mã nào?","cover":["PHÁO ĐẦU","LÊN MÃ NÀO?"],"keyword":"khai cuộc cờ tướng","tags":["khai cuộc cờ tướng","pháo đầu","học cờ tướng","mã chính diện","mã biên","cờ tướng cơ bản","cotuong","xiangqi"],"scenes":[
+ ["","CHỌN NƯỚC ĐI","h0 g2 i2","Cùng một thế Pháo đầu, chỉ một nước Mã khác nhau cũng có thể tạo nên hai cách triển khai rất khác. Nếu bạn mới học cờ tướng, hãy nhìn kỹ hai ô này."],
+ ["h2e2","PHÁO ĐẦU","e2 e6","Đỏ bình Pháo hai vào lộ năm. Khẩu Pháo đứng giữa, nhắm vào Tốt đầu bên Đen. Nhưng chỉ riêng khai cuộc Pháo đầu chưa tạo ra một ưu thế chắc chắn."],
+ ["h9g7","ĐEN LÊN MÃ","g7 e6","Đen lên Mã tám tiến bảy. Con Mã bảo vệ Tốt giữa nếu chân Mã thông. Bạn hãy xem đường đi của Mã từ gần cung Tướng đến Tốt ở trung tâm."],
+ ["?","THỬ THÁCH","g2 i2","Đến lượt Đỏ. Mã hai có thể nhảy vào trong tới lộ ba, hoặc nhảy ra biên tới lộ một. Bạn sẽ chọn ô nào để chuẩn bị ra Xe?"],
+ ["h0g2","PHƯƠNG ÁN A","g2 e3","Mã hai tiến ba. Đây là cách lên Mã vào phía trong. Con Mã hướng về trung tâm, và nếu chân Mã không bị chặn, nó có thể bảo vệ Tốt đầu bên mình."],
+ ["b9c7","ĐEN PHÁT TRIỂN","c7 g7","Đen triển khai thêm con Mã bên kia. Hai Mã đứng gần khu vực trung tâm. Ta chưa tính thắng thua tại đây. Điều quan trọng là mỗi nước có thêm quân tham gia."],
+ ["i0h0","MỞ ĐƯỜNG CHO XE","h0","Đỏ bình Xe một sang lộ hai. Vị trí Mã cũ đã trống, Xe có thể đưa sang cột mới. Đây là đường ra Xe thường gặp khi phối hợp cùng Pháo đầu."],
+ ["","NHÌN KỸ LỘ HAI","h0 h6","Xe có thể hoạt động theo lộ này, nhưng vẫn phải kiểm tra các quân đang chặn hoặc khống chế trên đường đi. Đừng vội tiến Xe nếu chưa xem nước đáp của Đen."],
+ ["@2","TRỞ VỀ THẾ GỐC","h0 g2 i2","Bây giờ quay về thế ngay trước khi Đỏ lên Mã. Lần này chúng ta thử phương án còn lại, để thấy rõ sự khác biệt thay vì chỉ học thuộc một nước."],
+ ["h0i2","PHƯƠNG ÁN B","i2 e3 g3","Mã hai tiến một, Mã ra biên. Nó vẫn khai triển được và mở ô cho Xe, nhưng từ đây không thể trực tiếp bảo vệ Tốt giữa. Nó chỉ có ít hướng nhảy hơn."],
+ ["b9c7","SO SÁNH HAI MÃ","i2 g3","Sau khi Đen lên Mã bên kia, hãy so vị trí Mã đỏ này với phương án lúc nãy. Mã biên thiên về cánh ngoài, còn Mã vào trong gần chiến trường trung tâm hơn."],
+ ["i0h0","XE VẪN CÓ THỂ RA","h0 i2","Đỏ vẫn bình Xe sang lộ hai hợp lệ. Vì vậy ra Xe không phải lý do duy nhất để chọn Mã chính diện. Khả năng phối hợp ở trung tâm mới là điểm đáng chú ý."],
+ ["@5","GHI NHỚ","g2 e3 h0","Với thế minh họa này, người mới có thể ưu tiên Mã chính diện để dễ phối hợp. Nếu thế trận cụ thể đòi hỏi tấn công biên, Mã biên vẫn là một lựa chọn có lý."],
+ ["","TỔNG KẾT","g2 h0 e2","Ba việc cần nhớ. Đưa Pháo vào giữa, lên Mã để giữ trung tâm, rồi tìm đường phát triển Xe. Luôn kiểm tra nước đáp của đối thủ. Bạn thường chọn Mã chính diện hay Mã biên?"]
+ ]},
+ {"id":"KC02","matrix":"CT007","duration":173,"title":"Cờ tướng khai cuộc: Ra Xe thẳng hay Xe ngang?","cover":["RA XE","THẲNG HAY NGANG?"],"keyword":"cờ tướng khai cuộc","tags":["cờ tướng khai cuộc","ra xe","xe thẳng","xe ngang","pháo đầu","học cờ tướng","chiến thuật cờ tướng","cotuong","xiangqi"],"scenes":[
+ ["","CHỌN LỐI RA XE","i0","Trong khai cuộc, Xe là quân có sức mạnh lớn, nhưng nếu dùng sai nhịp, bạn mất thời gian chạy Xe. Cùng xem hai phương án phát triển Xe bên phải của Đỏ."],
+ ["h2e2","ĐỎ PHÁO ĐẦU","e2","Đỏ bình Pháo vào giữa. Đường lộ hai được mở ở vị trí Pháo cũ. Tuy nhiên ở hàng đáy, Mã vẫn đang nằm sát cạnh Xe nên phải triển khai quân hợp lý."],
+ ["h9g7","ĐEN LÊN MÃ","g7","Đen lên Mã bảo vệ khu trung tâm. Đây là thế minh họa, không phải một ván đấu danh thủ. Bây giờ chúng ta chuẩn bị giải phóng Xe của Đỏ."],
+ ["h0g2","MỞ Ô CHO XE","h0 g2","Đỏ lên Mã hai tiến ba. Từ góc bàn, Xe có hai hướng thuận tiện. Bạn hãy thử nghĩ xem nên bình Xe sang lộ hai, hay tiến Xe lên hàng kế tiếp?"],
+ ["b9c7","THẾ SO SÁNH","i0 h0 i1","Đen phát triển Mã còn lại. Chúng ta sẽ xuất phát đúng thế này ở cả hai phương án để quan sát công dụng của mỗi đường Xe. Hãy nhìn ba ô được đánh dấu."],
+ ["i0h0","A. XE THẲNG","h0","Phương án thứ nhất, Xe một bình hai. Xe chuyển sang cột của Pháo vừa rời đi. Từ lộ hai, Xe có thể tìm điểm đứng cao để gây áp lực hoặc hỗ trợ quân khác."],
+ ["i9h9","ĐEN RA XE","h9 h0","Đen cũng bình Xe sang lộ phía đối diện. Hai Xe có thể nhìn thẳng nhau qua nhiều ô trống, vì thế cần kiểm tra quân cản, quân bảo vệ và khả năng đổi Xe."],
+ ["","ĐỪNG TIẾN MÁY MÓC","h0 h9","Nếu cứ tiến Xe thật nhanh mà bỏ qua Xe đối thủ thì có thể để mất quân hoặc bị đổi ngoài ý muốn. Ra Xe là tạo cơ hội hoạt động, không đồng nghĩa phải tiến ngay."],
+ ["@4","TRỞ VỀ THẾ GỐC","i0","Quay lại đúng thế sau bốn nước đầu. Lần này Đỏ chọn ra Xe ngang. Bạn sẽ thấy cách này cũng có thể đưa Xe tham chiến với một kế hoạch khác."],
+ ["i0i1","B. XE NGANG","i1","Xe một tiến một. Xe lên hàng kế bên, nơi nhiều ô còn trống, từ đó có thể bình sang giữa hoặc chuyển sang cánh khác. Đây là bước chuẩn bị linh hoạt."],
+ ["a9a8","ĐEN TIẾN XE","a8","Đen cũng đưa một Xe lên một hàng. Hãy quan sát bên Đỏ, các quân ở hàng ngang này chưa cản đường Xe tiến tới lộ bốn. Chúng ta thử chuyển Xe sang đó."],
+ ["i1f1","CHUYỂN XE SANG CÁNH","f1","Xe một bình bốn. Xe đã chuyển ra một lộ gần trung tâm, có thêm lựa chọn triển khai. Tùy cấu trúc Tốt và quân đối phương, bạn có thể chọn điểm đứng khác."],
+ ["@6","SO SÁNH","h0 h9","Trở lại phương án Xe thẳng. Xe thẳng thường tiếp cận một lộ dọc nhanh, còn Xe ngang có khả năng đổi lộ sớm. Cả hai đều cần quan sát quân cản và điểm bị tấn công."],
+ ["","BA CÂU HỎI","h0 e2 g2","Trước khi ra Xe, hãy hỏi ba điều. Xe có đường trống không? Điểm đến có an toàn không? Xe phối hợp được với quân nào? Ghi nhớ ba câu hỏi này, bạn sẽ khai cuộc có kế hoạch hơn."]
+ ]},
+ {"id":"KC03","matrix":"CT011","duration":174,"title":"Khai cuộc Bình phong Mã: Pháo đầu nên đánh cánh nào?","cover":["BÌNH PHONG MÃ","ĐÁNH CÁNH NÀO?"],"keyword":"bình phong mã","tags":["bình phong mã","khai cuộc cờ tướng","pháo đầu bình phong mã","học cờ tướng","cờ tướng đỉnh cao","tốt 3 tốt 7","cotuong","xiangqi"],"scenes":[
+ ["","HAI MÃ GIỮ GIỮA","b9 h9","Đối thủ dùng Bình phong Mã chống Pháo đầu, bạn nên triển khai ở cánh nào? Hãy nhìn hai cánh và cách các Tốt ảnh hưởng đến đường nhảy của Mã, thay vì tấn công theo thói quen."],
+ ["h2e2","ĐỎ PHÁO ĐẦU","e2 e6","Đỏ bình Pháo hai vào lộ năm. Pháo có thể nhắm Tốt giữa nhờ quân làm ngòi. Đây là điểm xuất phát của rất nhiều biến khai cuộc trong cờ tướng."],
+ ["h9g7","MÃ THỨ NHẤT","g7 e6","Đen lên Mã tám tiến bảy. Mã hướng về trung tâm và góp phần giữ Tốt đầu. Khi tính đường đánh, luôn nhìn cả vị trí quân và ô chân Mã."],
+ ["h0g2","ĐỎ LÊN MÃ","g2","Đỏ tiếp tục phát triển Mã trong, mở đường ra Xe bên phải. Một khai cuộc bình tĩnh giúp bạn đưa nhiều quân vào cuộc trước khi tính tới các đòn mạnh."],
+ ["b9c7","BÌNH PHONG MÃ","g7 c7 e6","Đen lên Mã còn lại vào trong. Hai Mã đứng hai bên Tốt giữa, tạo bố cục Bình phong Mã. Nhìn thế này, Đỏ có thể chuẩn bị áp lực qua một trong hai cánh."],
+ ["?","CHỌN TỐT","c3 g3","Ta có hai Tốt nằm trước khu vực Mã. Từ phía Đỏ, đây là Tốt bảy và Tốt ba. Bạn muốn mở hướng hoạt động cho quân ở bên nào?"],
+ ["g3g4","A. TỐT BA TIẾN","g4 g2","Đỏ tiến Tốt ba. Ô ngay trước con Mã lộ ba được giải phóng. Đây là một cách mở đường cho Mã có thêm cơ hội phát triển, tùy các ô đến có an toàn không."],
+ ["i9h9","ĐEN RA XE","h9","Đen bình Xe ra lộ tám của mình. Đừng chỉ nhìn Tốt mới tiến. Hãy nhìn đường Xe Đen, bởi đối phương cũng đang có kế hoạch triển khai riêng."],
+ ["i0h0","ĐỎ RA XE","h0 h9","Đỏ đưa Xe ra lộ hai. Xe đỏ và Xe đen cùng hướng trên cột này. Mỗi khi tiến quân ở một cánh, cần tính khả năng đối phương tranh lộ hoặc đổi quân."],
+ ["@4","TRỞ VỀ THẾ GỐC","c3 g3","Bây giờ chúng ta quay lại sau bốn nước đầu, tại thế Bình phong Mã ban đầu. Thử tiến Tốt bảy để thấy cách phát triển ở cánh còn lại."],
+ ["c3c4","B. TỐT BẢY TIẾN","c4","Tốt bảy tiến một. Đỏ mở không gian phía cánh trái của mình, tạo điều kiện cho con Mã còn ở hàng đáy có kế hoạch nhập cuộc. Thế trận thay đổi theo nước đáp."],
+ ["g6g5","ĐEN TIẾN TỐT","g5 g3","Đen tiến Tốt ở cánh đối diện. Bên Đỏ cần để ý khi hai cánh cùng thay đổi, vì nếu dồn lực quá sớm, quân phòng thủ ở phía kia có thể trở nên thiếu linh hoạt."],
+ ["b0c2","ĐỎ LÊN MÃ","c2 c4","Đỏ phát triển Mã tám tiến bảy. Hãy quan sát Tốt bảy đã đi lên, ô chân Mã phía trước được giải phóng. Mã có thêm lựa chọn hoạt động khi các nước tiếp theo cho phép."],
+ ["","TỔNG KẾT","g2 c2 e2","Không có một cánh đánh đúng cho mọi thế Bình phong Mã. Hãy quan sát Tốt, chân Mã, đường Xe và nước đáp. Bạn thích tiến Tốt ba hay tiến Tốt bảy khi gặp Bình phong Mã?"]
+ ]}
+]
