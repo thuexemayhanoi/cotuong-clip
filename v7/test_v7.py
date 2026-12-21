@@ -134,3 +134,15 @@ def test_guard_on_replay(reel):
     rows[68]["heads"][1] = [118, 329]
     with pytest.raises(ValueError, match="Che đầu"):
         verify_scene(s, e, rows, cues)
+
+
+def test_crop_keeps_weapon_and_feet():
+    from .layer import crop_bounds
+
+    rows = [{"heads": [[150, 350], [420, 400]], "feet": [[150, 690], [420, 700]],
+             "ball": None, "silhouette": [[240, 80], [430, 831]]}]
+    top, bottom = crop_bounds(rows, 498)
+    assert top <= 80 and bottom >= 831
+    rows[0]["silhouette"] = [[230, -1]]
+    with pytest.raises(ValueError, match="Mất neo"):
+        crop_bounds(rows, 498)

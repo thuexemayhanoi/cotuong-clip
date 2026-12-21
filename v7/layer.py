@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import math
 import os
 import re
 import subprocess
@@ -41,6 +42,25 @@ def extract(timeline, code, segments):
     return shots
 
 
+def crop_bounds(rows, wanted):
+    """Giữ toàn bộ neo vũ khí/chân/đuôi đã kiểm khi thu lớp trái sang CP09."""
+    top = max(95, int(min(y for r in rows for _, y in r["heads"])) - 84)
+    top = min(top, *([int(r["ball"][1]) - 20 for r in rows if r["ball"]] or [top]))
+    low = min(839, int(max(y for r in rows for _, y in r["feet"])) + 30)
+    ys = [y for r in rows for _, y in r.get("silhouette", [])]
+    if ys:
+        top = min(top, math.floor(min(ys)) - 8)
+        low = max(low, math.ceil(max(ys)) + 8)
+    top, low = max(0, top), min(912, low)
+    # Chỉ mở rộng khung khi còn thiếu chiều cao, không thu lại đến mức mất neo.
+    if low - top < wanted:
+        top = max(0, min(912 - wanted, (top + low - wanted) // 2))
+        low = top + wanted
+    if top >= low or any(not top <= y <= low for y in ys):
+        raise ValueError(("Mất neo khi thu lớp trái", top, low))
+    return top, low
+
+
 def fit(folder, e, dest):
     """Cùng tỉ lệ trục x,y. Khóa khung cho cả cảnh để tránh thở theo từng tư thế."""
     rows = json.loads((folder / "frames.json").read_text())["frames"]
@@ -52,18 +72,23 @@ def fit(folder, e, dest):
     offset = abs(hit["i"] + e["from_frame"] - e["hit_frame"])
     if offset or len(hit["heads"]) < subjects or (e.get("screenId") and not hit["ball"]):
         raise ValueError(("Lệch chạm", e["ply"]))
-    top = max(95, int(min(y for r in rows for _, y in r["heads"])) - 84)
-    top = min(top, *([int(r["ball"][1]) - 20 for r in rows if r["ball"]] or [top]))
-    low = min(839, int(max(y for r in rows for _, y in r["feet"])) + 30)
     w, h = LEFT3D["width"], LEFT3D["height"]
-    # Nếu hai chân và đỉnh mũ đã vừa, mở rộng vùng lấy từ ảnh gốc cho hết chiều cao ô.
+    # Giữ dáng quân và đỉnh vũ khí khi cắt ảnh dọc sang lớp trái của phim dài.
     wanted = round((h - 78) * 560 / w)
-    if low - top < wanted:
-        top = max(95, min(842 - wanted, (top + low - wanted) // 2))
-        low = top + wanted
-    scale = min(w / 560, (h - 78) / (low - top))
+    top, low = crop_bounds(rows, wanted)
+    # Nếu mũi vũ khí tiến vào dải nhãn nguồn, giữ cả nhãn trong cùng khung,
+    # tránh lặp hai lần viền nhãn và không cắt vũ khí.
+    embedded_header = top < 91
+    header_h = 0 if embedded_header else 78
+    if embedded_header:
+        top = 0
+    # Dải kết quả chỉ chèn khi vùng ảnh không bao gồm nó.
+    separate_result = low < 808
+    footer_h = 36 if separate_result else 0
+    available = h - header_h - footer_h
+    scale = min(w / 560, available / (low - top))
     width, height = round(560 * scale), round((low - top) * scale)
-    x, y = (w - width) // 2, 78 + (h - 78 - height) // 2
+    x, y = (w - width) // 2, header_h + (available - height) // 2
     dest.parent.mkdir(parents=True, exist_ok=True)
     tmp = dest.with_suffix(".part.mp4")
     with av.open(str(tmp), "w") as container:
@@ -78,16 +103,20 @@ def fit(folder, e, dest):
             im = cv2.imread(str(path))
             # Chừa dải cho nhãn phát lại và bù tăng sáng 1,28 của Left3D.paste.
             canvas = np.full((h, w, 3), (19, 26, 28), np.uint8)
-            canvas[:78] = cv2.resize(im[:91], (w, 78), interpolation=cv2.INTER_AREA)
+            if header_h:
+                canvas[:header_h] = cv2.resize(im[:91], (w, header_h), interpolation=cv2.INTER_AREA)
+            # Nền bù hai bên làm mờ và tối, không kéo căng một cột pixel
+            # thành sọc. Phần chứa quân cờ luôn dùng đúng tỷ lệ x/y.
+            source = im[top:low]
+            if width < w:
+                matte = cv2.resize(source, (84, max(32, available // 6)), interpolation=cv2.INTER_AREA)
+                matte = cv2.GaussianBlur(matte, (0, 0), sigmaX=3, sigmaY=3)
+                matte = cv2.resize(matte, (w, available), interpolation=cv2.INTER_LINEAR)
+                canvas[header_h : header_h + available] = cv2.convertScaleAbs(matte, alpha=0.48, beta=5)
             canvas[y : y + height, x : x + width] = cv2.resize(
-                im[top:low], (width, height), interpolation=cv2.INTER_AREA
+                source, (width, height), interpolation=cv2.INTER_AREA
             )
-            if x > 0:
-                canvas[y : y + height, :x] = cv2.resize(im[top:low, :1], (x, height))
-                canvas[y : y + height, x + width :] = cv2.resize(
-                    im[top:low, -1:], (w - x - width, height)
-                )
-            if row["replay"]:
+            if separate_result:
                 canvas[-36:, w // 2 - 112 : w // 2 + 112] = cv2.resize(im[772:828, 110:450], (224, 36))
             frame = av.VideoFrame.from_ndarray(cv2.convertScaleAbs(canvas, alpha=0.78), format="bgr24")
             frame.pts = i

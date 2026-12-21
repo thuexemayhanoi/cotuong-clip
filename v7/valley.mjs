@@ -1,5 +1,6 @@
 // Tranh nền nhiều lớp, sông và doanh trại tạo bằng hàm thuần, không lấy ảnh ngoài.
 import {ramp} from './motion.mjs'
+import {impactStyle} from './battle_quality.mjs'
 const W=560,H=912, pi=Math.PI, sin=Math.sin
 const noise=n=>{const x=sin(n*782.17)*27633;return x-Math.floor(x)}
 function grad(g,y,h,...colors){
@@ -129,21 +130,32 @@ export function overlay(g,e,d){
   }
   if(ball){
     const [bx,by]=ball
-    halo(g,bx,by,32,32,'#ffd466cc')
-    g.beginPath();g.arc(bx,by,11,0,2*pi);g.fillStyle='#572a18';g.fill();g.strokeStyle='#ffdf88';g.lineWidth=3;g.stroke()
-    for(let k=1;k<=10;k++)halo(g,bx-k*4,by-k*(d.flight-.5)*6,12-k,12-k,'#ffce6298')
-  }
-  if(e.victim && age>=0 && age<18){
-    const u=age/18
-    halo(g,x,y,72,76,'#ffda7cdc')
-    halo(g,x,y,114,6,'#fff9d2cc')
-    g.save();g.globalAlpha=1-u
-    for(let k=0;k<30;k++){
-      const a=noise(k+e.ply)*pi*2,v=(.2+noise(-k))*165
-      const xx=x+v*u*Math.cos(a),yy=y+v*u*sin(a)+80*u*u
-      line(g,xx,yy,xx+v*.08*Math.cos(a),yy+v*.08*sin(a),k%3?'#ffdd80':'#fff8d2',2)
+    for(const [j,[tx,ty]] of (d.trail||[]).entries()){
+      g.save();g.globalAlpha=(1-j/7)*.38;halo(g,tx,ty,12+j*1.8,8+j*1.5,'#dfc092ab');g.restore()
     }
-    g.restore()
+    halo(g,bx,by,18,18,'#e9c18f66')
+    g.beginPath();g.arc(bx,by,10,0,2*pi);g.fillStyle='#634b3e';g.fill();g.strokeStyle='#d9b587';g.lineWidth=2;g.stroke()
+  }
+  if(e.victim){
+    const f=impactStyle(e.type,age)
+    if(f.energy){
+      const u=f.progress, x0=x, y0=y
+      g.save();g.globalAlpha=f.energy
+      // Bụi nặng quẩn ở mặt đất; tia giáp ngắn theo hướng đánh, không lấp mặt nhân vật.
+      if(f.kind==='dust'||f.kind==='stone'||f.kind==='charge'){
+        for(let k=0;k<9;k++){
+          const q=noise(k*5+e.ply), px=x0+(q-.5)*f.reach*(.25+u),py=feet[0][1]+(noise(-k)-.5)*20-38*u
+          halo(g,px,py,22+u*28,10+u*16,'#c39b716e')
+        }
+      }
+      if(f.kind==='steel'||f.kind==='charge')halo(g,x0,y0,f.radius,f.radius*.72,f.color+'90')
+      for(let k=0;k<f.sparks;k++){
+        const a=(noise(k+e.ply)-.5)*Math.PI*1.55, v=(.3+noise(-k))*f.reach
+        const xx=x0+v*u*Math.cos(a),yy=y0+v*u*sin(a)+46*u*u
+        line(g,xx,yy,xx+v*.07*Math.cos(a),yy+v*.07*sin(a),f.color,k%3?1.4:2.2)
+      }
+      g.restore()
+    }
   }
   g.fillStyle=grad(g,0,188,'#07141bd9','#0e151900');g.fillRect(0,0,W,188)
   g.fillStyle=grad(g,730,182,'#1a120900','#130f0aee');g.fillRect(0,730,W,182)

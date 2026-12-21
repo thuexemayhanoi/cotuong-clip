@@ -4,6 +4,7 @@ import { buildUnit, buildProjectile } from '/battle/js/units.js'
 import { clipFor, blendPose, applyPose, samplePose, attackNames } from '/battle/js/clips6.js'
 import { cue, clamp, ramp } from './motion.mjs'
 import { field, overlay } from './valley.mjs'
+import { reaction, trajectory } from './battle_quality.mjs'
 
 import { closeup } from './closeup.mjs'
 const detailed = window.detailed
@@ -147,12 +148,13 @@ export function render(e, i, measureOnly = false) {
   a.object.rotation.y = (b ? 1.43 : 1.04) - (1 - turn) * 0.785
   if (b) {
     const guard = pose(b, 'block', frame / (hit * 1.35))
-    const fall = blendPose(pose(b, 'hit', age / 12), pose(b, 'defeat', age / 24), ramp(age, 3, 12))
-    applyPose(b, blendPose(guard, fall, ramp(age, 0, 3)))
+    const response = reaction(age)
+    const fall = blendPose(pose(b, 'hit', age / 12), pose(b, 'defeat', age / 24), detailed ? response.fall : ramp(age, 3, 12))
+    applyPose(b, blendPose(guard, fall, response.hit))
     b.object.rotation.y = -1.28
-    b.object.position.set(gap / 2 + 0.11 * ramp(age, 0, 11), 0, -0.045)
-    b.object.visible = age < 26
-    for (const m of Object.values(b.materials)) m.opacity = 1 - ramp(age, 14, 26)
+    b.object.position.set(gap / 2 + (detailed ? response.recoil : 0.11 * ramp(age, 0, 11)), 0, -0.045)
+    b.object.visible = detailed ? response.visible : age < 26
+    for (const m of Object.values(b.materials)) m.opacity = detailed ? response.opacity : 1 - ramp(age, 14, 26)
   }
   // Hướng vũ khí tới mặt trước của đối thủ trong sáu khung cuối.
   if (!detailed && b && 'kapn'.includes(a.type)) {
@@ -172,7 +174,7 @@ export function render(e, i, measureOnly = false) {
     s.object.visible = age < 21
     for (const m of Object.values(s.materials)) m.opacity = 1 - ramp(age, 9, 21)
     a.materials.stone.visible = frame <= wind
-    rock.position.set(mix(ax, gap / 2, flight), mix(0.91, 0.52, flight) + 3.6 * flight * (1 - flight), 0)
+    rock.position.set(...trajectory(ax, gap / 2, flight))
     rock.rotation.x = flight * 11
     rock.scale.setScalar(1.42)
   }
@@ -275,6 +277,20 @@ export function render(e, i, measureOnly = false) {
     }
   }
   if (rock.visible) points.push(rock.position)
+  // Khung cận không chỉ giữ đầu: bổ sung đầu vũ khí, vành bánh, đuôi và ngà.
+  // Chỉ dùng neo của rig, không tuyên bố đây là kiểm va chạm mesh.
+  const silhouettes = []
+  if (detailed) for (const u of active) {
+    const weapon = u.anchors.weapon
+    if (weapon) silhouettes.push(u.bones[weapon[0]].localToWorld(V(...weapon[1])))
+    for (const [name, bone] of Object.entries(u.bones)) {
+      if (!/^(horse\.tail|ele\.tail|trunk\.3|ear\.[LR]|h[12]\.tail|wheel\.|foot\.)/.test(name)) continue
+      // Bánh và chân cần giữ sát đất nhưng không tính các vật thể nền.
+      silhouettes.push(bone.getWorldPosition(V()))
+      if (name.includes('tail')) silhouettes.push(bone.localToWorld(V(0, -0.12, -0.36)))
+      if (name.startsWith('wheel.')) silhouettes.push(bone.localToWorld(V(0, -0.32, 0)))
+    }
+  }
   for (let j = 0; j < 8; j++) {
     camera.position.copy(aim).addScaledVector(direction, distance)
     camera.lookAt(aim)
@@ -283,6 +299,11 @@ export function render(e, i, measureOnly = false) {
     for (const v of points) {
       const [x, y] = project(v)
       ratio = Math.max(ratio, Math.abs(x - 280) / 235, Math.abs(y - 456) / 338)
+    }
+    // Neo phụ được phép gần mép hơn chủ thể chính để tránh lùi máy quá xa.
+    for (const v of silhouettes) {
+      const [x, y] = project(v)
+      ratio = Math.max(ratio, Math.abs(x - 280) / 264, Math.abs(y - 456) / 376)
     }
     if (ratio <= 1.001) break
     distance *= 1 + 0.8 * (ratio - 1)
@@ -303,6 +324,7 @@ export function render(e, i, measureOnly = false) {
     yaw,
     elevation,
     ball: rock.visible ? project(rock.position) : null,
+    trail: rock.visible ? Array.from({length: 7}, (_, j) => project(V(...trajectory(ax, gap / 2, Math.max(0, flight - (j + 1) * 0.045))))) : [],
   }
   field(g, e, data)
   if (detailed)
@@ -339,6 +361,6 @@ export function render(e, i, measureOnly = false) {
   overlay(g, e, data)
   return {
     jpg: output.toDataURL('image/jpeg', 0.942).split(',')[1],
-    meta: { heads, feet, distance, replay, age, ball: data.ball, contactError, detailed, yaw },
+    meta: { heads, feet, distance, replay, age, ball: data.ball, contactError, detailed, yaw, silhouette: silhouettes.map(project), victimAlpha: b ? (detailed ? reaction(age).opacity : 1 - ramp(age, 14, 26)) : null },
   }
 }
