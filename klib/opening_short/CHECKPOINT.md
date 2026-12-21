@@ -25,3 +25,15 @@ Nguồn: `matrix/Matrix-Co-Tuong-60-Shorts(2).xlsx`, bản cập nhật riêng c
 Bốn tệp mỗi clip lưu riêng tư ngoài Git và giao qua Drive/ChatGPT. Không có cấu hình và registry XQW1 gốc trên máy dựng, không tạo thay thế. Sau chỉ đạo bổ sung, 3/3 đã tải lên YouTube Studio đúng kênh, với tiêu đề, mô tả, tags và SRT tiếng Việt; xác minh trạng thái **Riêng tư**, chưa hẹn công khai. Không ghi ID video riêng tư lên Git. Giờ phát hành theo chỉ đạo cuối: **21:00 Asia/Ho_Chi_Minh**, tối đa một Short mới/ngày sau video dài 20:00, chỉ sau QA phát hành, đối chiếu lịch có sẵn. Gắn Video liên quan đúng chủ đề, chỉ khi video dài đủ điều kiện hiển thị, không công khai trước giờ. Không đăng Facebook, không merge main.
 
 Loại CT002, CT007, CT011 khỏi hàng 57; giữ nguyên KC01–KC03. Trong 57 mã: **3 preview đã dựng, 54 chưa dựng, 0 đã hẹn YouTube**. Lô kế: **CT005, CT006, CT008**.
+
+## Matrix 57 · Lô 02/19 · 21/12/2026
+
+| Mã | Chủ đề | Giây | Khung | Nước | Cue SRT | OCR khung / ASR đoạn | LUFS / dBTP | Phát hành |
+|---|---|---:|---:|---:|---:|---:|---|---|
+| CT005 | Chân Mã | 53 | 1590 | 4 | 12 | 40 / 6 | −15,77 / −1,30 | REVIEW XQW1 |
+| CT006 | Song Pháo | 54 | 1620 | 2 | 11 | 40 / 7 | −15,75 / −1,12 | REVIEW XQW1 |
+| CT008 | Xe đấu Tốt | 54 | 1620 | 7 | 14 | 43 / 9 | −15,84 / −1,21 | REVIEW XQW1 |
+
+Đã dùng `prepare --episode`, `klib.speech`, `render`, `namegate post` và `verify_preview` trên từng video. Ba tệp MP4 đều qua giải mã toàn bộ, Namegate đủ lớp và kiểm biên SRT; mở bìa và ba khung thật. Kiểm engine xác nhận CT005 nhảy phải không hợp lệ khi còn Xe chắn, CT006 chỉ dời Pháo trước tạo chiếu, CT008 nhịp chiếu chỉ xảy ra khi Tốt vào lộ giữa và tiến sát Tướng trong nhánh minh họa. Không coi kiểm ASR/tín hiệu là đã nghe thủ công.
+
+**Tổng: 6/57 preview, 51 chưa dựng; 3/6 đã thấy trong YouTube Studio ở trạng thái Riêng tư (lô 01); 0 đã lên lịch công khai.** Lô 02 giao riêng tư, cần tải bản riêng tư lên Studio lần lượt theo chỉ đạo người dùng; không đi lại lô 01. Lô 03 tiếp **CT009, CT010, CT012**. Chỉ hẹn 21:00 Việt Nam khi có bản phát hành được xác minh XQW1 bằng sổ gốc. Không làm lại KC01–KC03, không merge main.
