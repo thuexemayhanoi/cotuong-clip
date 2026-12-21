@@ -46,14 +46,14 @@ def canvas(p,c,i,thumb=False):
         d.rounded_rectangle((46,334,944,397),12,fill='#183B3C')
         txt(d,(495,365),c['label'],fit(c['label'],33,850),TEAL)
     else:
-        txt(d,(494,365),'HỌC KHAI CUỘC CỜ TƯỚNG',32,TEAL)
+        txt(d,(494,365),'BÀI HỌC CỜ TƯỚNG' if p.get('series') else 'HỌC KHAI CUỘC CỜ TƯỚNG',32,TEAL)
     d.rounded_rectangle((39,408,952,1421),18,fill='#09141B',outline=GOLD,width=3)
     if not thumb:
         if c['move']:
             mover='ĐỎ' if c['before'].split()[1]=='w' else 'ĐEN'
             title=mover+'  '+note(c['before'],c['move']).upper()
         elif c['kind']=='return':title='BIẾN MINH HỌA • VỀ THẾ GỐC'
-        else:title='BÀI HỌC KHAI CUỘC'
+        else:title='BÀI HỌC CỜ TƯỚNG' if p.get('series') else 'BÀI HỌC KHAI CUỘC'
         txt(d,(495,1473),title,fit(title,36,895),GOLD)
         d.rounded_rectangle((45,1524,944,1741),18,fill='#091923',outline='#42615D',width=2)
         d.rounded_rectangle((45,1783,944,1791),4,fill='#2F4D4C')
@@ -61,9 +61,9 @@ def canvas(p,c,i,thumb=False):
         txt(d,(46,1830),f'BÀI {p["id"][-2:]}  /  {i+1:02d}–{len(p["scenes"]):02d}',23,MUTED,True,'lm')
         txt(d,(946,1830),'THẾ MINH HỌA',23,MUTED,True,'rm')
     else:
-        txt(d,(494,1510),'HỌC CỜ TRONG 3 PHÚT',55,GOLD)
+        txt(d,(494,1510),('THỬ TÀI TRONG %d GIÂY' % p['duration']) if p.get('series') else 'HỌC CỜ TRONG 3 PHÚT',55,GOLD)
         txt(d,(494,1595),'XEM NƯỚC ĐI • HIỂU Ý ĐỒ',32,CREAM)
-        txt(d,(494,1700),'KHAI CUỘC  /  '+p['id'],29,MUTED)
+        txt(d,(494,1700),('BÀI TẬP  /  ' if p.get('series') else 'KHAI CUỘC  /  ')+p['id'],29,MUTED)
     return im
 
 def frame(im,plate,sub):
@@ -137,7 +137,7 @@ def run(id):
     lead=25
     base=[lead+math.ceil(len(a)/BLOCK)+30 for a in wavs]
     spare=target-sum(base)
-    if spare<0:raise ValueError('Lời quá dài so với 175s')
+    if spare<0:raise ValueError(f'Lời quá dài cho {p["id"]}: {p["duration"]} giây')
     weight=[2 if 'THỬ THÁCH' in c['label'] or 'CHỌN TỐT' in c['label'] else 1 for c in scenes]
     extra=[spare*w//sum(weight) for w in weight];extra[-1]+=spare-sum(extra)
     durations=[b+e for b,e in zip(base,extra)]
@@ -204,14 +204,18 @@ def run(id):
         if video.exists(): raise FileExistsError(video)
         subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-safe','0','-f','concat','-i',str(listing),'-i',str(audio),'-vf','fps=30,format=yuv420p','-frames:v',str(target),'-t',str(p['duration']),'-c:v','libx264','-preset','veryfast','-crf','19','-threads','5','-c:a','aac','-b:a','160k','-movflags','+faststart',str(video)],check=True)
     srttext=''.join(f'{i+1}\n{stamp(a)} --> {stamp(b)}\n{s}\n\n' for i,(a,b,s) in enumerate(srt));stem.with_suffix('.srt').write_text(srttext)
-    hi=5 if id=='KC02' else 4; hero=scenes[hi]; thumbnail=frame(canvas(p,hero,hi,True),table(hero)(HIT+12),'');thumbnail.save(stem.with_suffix('.jpg'),quality=94)
+    hi=0 if p.get('series') else (5 if id=='KC02' else 4); hero=scenes[hi]; thumbnail=frame(canvas(p,hero,hi,True),table(hero)(HIT+12),'');thumbnail.save(stem.with_suffix('.jpg'),quality=94)
     desc=p['title']+'\n\nMinh họa khai cuộc trên bàn 2D từ thế cờ tự soạn. Xem từng nước, so sánh hai phương án và thử trả lời câu hỏi trước khi xem đáp án.\n\nBạn chọn phương án nào? Bình luận nước đi của bạn. Đăng ký Kỳ Đài Phong Vân để học thêm khai cuộc và giải thế cờ.\n\n#CoTuong #KhaiCuoc #Shorts'
     seo=dict(title=p['title'],description=desc,tags=p['tags'],keywords=p['tags'],primary_keyword=p['keyword'],hashtags=['#CoTuong','#KhaiCuoc','#Shorts'],categoryId=20,defaultLanguage='vi',defaultAudioLanguage='vi',privacyStatus='private',playlist='Học khai cuộc cờ tướng',duration_seconds=p['duration'],aspect_ratio='9:16',resolution='1080x1920',matrix_id=p['matrix'],episode=id,pinned_comment='Bạn chọn phương án A hay B? Hãy giải thích nước đi của mình.',status='REVIEW',source='Thế minh họa tự soạn, kiểm từng nước bằng pyffish.')
+    if p.get('series') == 'matrix57':
+        seo.update(description=f"{p['description']}\n\n{p['question']}\n\n" + ' '.join(p['hashtags']),
+                   hashtags=p['hashtags'], pinned_comment=p['question'], playlist=p['playlist'])
     require_clean(list(strings(seo)),'seo');stem.with_suffix('.json').write_text(json.dumps(seo,ensure_ascii=False,indent=2))
     stem.with_suffix('.timeline.json').write_text(json.dumps(dict(title=p['title'],fps=FPS,frames=target,scenes=timeline),ensure_ascii=False,indent=2))
     meta=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_entries','stream=codec_type,codec_name,width,height,r_frame_rate,nb_frames:format=duration','-of','json',str(video)]))
     dur=float(meta['format']['duration']);v=next(s for s in meta['streams'] if s['codec_type']=='video')
-    assert 170<=dur<=175 and v['width']==1080 and v['height']==1920 and int(v['nb_frames'])==target
+    low, high = (50, 55) if p.get('series') == 'matrix57' else (170, 175)
+    assert low<=dur<=high and v['width']==1080 and v['height']==1920 and v['r_frame_rate']=='30/1' and int(v['nb_frames'])==target
     assert all(0<=a<b<=target for a,b,s in srt) and all(a>=srt[i-1][1] for i,(a,b,s) in enumerate(srt) if i)
     qa=dict(status='REVIEW',duration=dur,frames=target,resolution=[W,H],legal_moves=sum(bool(c['move']) for c in scenes),srt_cues=len(srt),audio='VieNeu TTS local; speech cue timing measured from WAV; individual cue boundaries via ASR when available and silence alignment',sha256=digest(video),watermark='XQW1 pending existing private owner config and persistent registry',source_commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),dhash={})
     for sec in (8,p['duration']//2,p['duration']-10):
