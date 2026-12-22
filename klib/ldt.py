@@ -11,6 +11,7 @@ Không nêu tên người dẫn. Không tự đăng.
 """
 
 import json
+import os
 import re
 import subprocess
 import sys
@@ -577,6 +578,26 @@ def battle(code):
 LEFT3D = dict(width=504, height=526)  # khung 3D cột trái của studio (Left3D.BOX trừ dải nhãn)
 SEG3D = 150  # mỗi nước thật: 5 giây chiến trường tính từ đầu cảnh, va chạm ở hit_frame
 INTRO3D = 300  # mở đầu: 10 giây toàn cảnh hai đạo quân
+# Góc quay cột trái. "ban": máy đặt cao, đứng yên, thấy trọn bàn ô đậm nhạt như bàn cờ vua (chủ kênh duyệt 22/12/2026).
+# "can": mẫu B cũ, quay sát quân đi và quân bị bắt. Đổi lại bằng XQ_LEFT3D=can.
+VIEW3D = "ban"
+
+
+def left_episode(code, kind, a, b, view=None, timeline=None):
+    """Cảnh 3D của một đoạn cột trái và hậu tố tệp (mỗi góc quay một bộ nhớ đệm riêng, không dùng lẫn MP4)."""
+    from v6 import episode
+    view = view or os.environ.get("XQ_LEFT3D") or VIEW3D
+    require(view in ("ban", "can"), ("Góc quay cột trái không hợp lệ", view))
+    if view == "ban":
+        ep = episode.build(code, a, b, theme="hanso_ban", timeline=timeline, **LEFT3D)
+        ep["boardView"] = True
+        return ep, "_ban1"
+    ep = episode.build(code, a, b, timeline=timeline, **LEFT3D)
+    if kind == "main":  # mẫu B: giữ quân đi và quân bị bắt trong khung
+        ep["focusMove"] = True
+        ep["exposure"] = 1.1  # cảnh cận tối trên điện thoại (Vision QA); mặc định sân 0,92
+        return ep, "_focus2"  # focus2: biển ghi phe, phơi sáng 1,1 (focus1 = mẫu B gốc)
+    return ep, ""
 
 
 def left_segments(code):
@@ -607,22 +628,15 @@ def battle3d(code, workers=4):
     """Chiến trường V6 ở cột trái cho mọi nước thật, dựng song song từng đoạn (tiếp tục được), kiểm đồng bộ ≤ 1 khung,
     ghi out/v5/<mã>.left3d.json. Bàn 2D V5 giữ nguyên; bảng máy chấm ở cột phải luôn hiện."""
     from concurrent.futures import ThreadPoolExecutor
-    from v6 import episode
     from v6.render.render import render
     from .render_cache import workers as capacity, write_json
     (ROOT / "out/v6").mkdir(parents=True, exist_ok=True)
 
     def one(sg):
         kind, ply, a, b = sg
-        # Tách bộ nhớ đệm khỏi CP06 để không dùng lại MP4 cũ khi duyệt A/B.
-        focus = kind == "main"  # mẫu B (đã duyệt): giữ quân đi và quân bị bắt trong khung, áp cho mọi tập LDT
-        suffix = "_focus2" if focus else ""  # focus2: biển ghi phe, phơi sáng 1,1 (focus1 = mẫu B gốc)
+        ep, suffix = left_episode(code, kind, a, b)
         ep_path = ROOT / "out/v6" / f"{code}_L{a:06d}_{b:06d}{suffix}.ep.json"
         battle = ep_path.with_suffix("").with_suffix(".battle.mp4")
-        ep = episode.build(code, a, b, **LEFT3D)
-        if focus:
-            ep["focusMove"] = True
-            ep["exposure"] = 1.1  # cảnh cận tối trên điện thoại (Vision QA); mặc định sân 0,92
         write_json(ep_path, ep)
         # render xác minh băm mỗi đoạn, kể cả khi MP4 đã tồn tại.
         render(ep_path, jobs=1, seg=b - a)

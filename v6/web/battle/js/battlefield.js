@@ -48,6 +48,22 @@ export const BATTLEFIELDS = {
   },
 };
 
+// Sân "nhìn như bàn cờ vua": giữ nguyên doanh trại, quân và cờ xí của Hán Sở; ô đậm nhạt xen kẽ, nắng cao để bóng ngắn.
+BATTLEFIELDS.hanso_ban = {
+  ...BATTLEFIELDS.hanso,
+  exposure: 0.74,   // studio.Left3D còn nâng sáng ×1,28 khi ghép
+  sun: { elev: 50, azim: 236, color: 0xffeed2, intensity: 2.7 },
+  hemi: { sky: 0xe6eefc, ground: 0x9a8262, intensity: 0.85 },
+  fill: { color: 0xdfe8ff, intensity: 0.7, pos: [3, 7, 9] },
+  rim: { color: 0xffffff, intensity: 0.9, pos: [5, 7, -10] },
+  envIntensity: 0.42,
+  checker: { light: [198, 176, 140], dark: [128, 84, 52], palaceLight: [214, 176, 112], palaceDark: [172, 106, 62], rim: [74, 44, 28] },
+  outer: { grass: [74, 80, 46], dirt: [112, 90, 62] },
+  lineColor: 0x3a2213, studColor: 0x5a3a20, haloAlpha: 0,
+  water: { color: 0x2b7784, bed: 0x2a4a4c, opacity: 0.9 },
+  stoneDark: 0x5b3a24,
+};
+
 // ------------------------------------------------------------------ small helpers
 const _e = new THREE.Euler(), _q = new THREE.Quaternion(), _p = new THREE.Vector3(), _s = new THREE.Vector3();
 function M(x = 0, y = 0, z = 0, rx = 0, ry = 0, rz = 0, sx = 1, sy = sx, sz = sx) {
@@ -201,7 +217,25 @@ function boardSegments() {
   return s;
 }
 
+function checkerTexture(def) {
+  const S = 1024, W = 9.2, D = 10, C = def.checker;
+  const tex = noiseCanvas(S, hashStr('hanso-ban'), (u, v, fbm) => {
+    const x = u / 8 * W - W / 2, z = v / 8 * D - D / 2;
+    let c = C.rim;
+    if (Math.abs(x) < 4 && Math.abs(z) < 4.5 && Math.abs(z) > 0.5) {
+      const i = Math.floor(x + 4), j = Math.floor(z + 4.5), palace = Math.abs(x) < 1 && Math.abs(z) > 2.5;
+      const light = (i + j) % 2 === 0;
+      c = palace ? (light ? C.palaceLight : C.palaceDark) : (light ? C.light : C.dark);
+    }
+    const k = 0.93 + 0.14 * fbm(u * 2.2, v * 2.2);
+    return [c[0] * k, c[1] * k, c[2] * k];
+  });
+  tex.wrapS = tex.wrapT = THREE.ClampToEdgeWrapping; tex.anisotropy = 8; tex.needsUpdate = true;
+  return tex;
+}
+
 function fieldTexture(def, segs) {
+  if (def.checker) return checkerTexture(def);
   const S = 512, W = 9.2, D = 10, E = def.earth;
   const tex = noiseCanvas(S, hashStr('hanso-field'), (u, v, fbm) => {
     const x = u / 8 * W - W / 2, z = v / 8 * D - D / 2;
