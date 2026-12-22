@@ -14,7 +14,7 @@
  "event_zh": "1977年全国象棋团体赛",
  "year": 1977,
  "date": null,
- "place": null,
+ "place": "Thái Nguyên",
  "round": null,
  "result": "1-0",
  "moves": [
@@ -102,9 +102,27 @@
    "result": "1-0"
   }
  ],
- "context": [],
+ "context": [
+  {
+   "text": "Giải toàn quốc năm 1977 tổ chức ở Thái Nguyên, từ ngày 11 tháng 9 đến ngày 4 tháng 10.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Nội dung đồng đội năm 1977: Quảng Đông nhất, Tứ Xuyên nhì, Hắc Long Giang ba, Thượng Hải năm.",
+   "url": "https://blog.sina.com.cn/s/blog_14fa234ab0102yr37.html"
+  },
+  {
+   "text": "Năm 1977, mỗi đội cờ tướng gồm 3 kỳ thủ người lớn và 2 kỳ thủ thiếu niên.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Năm 1977 ở Ma Cao, Hồ Vinh Hoa đánh cờ mù cùng lúc với 4 người, thắng 2, hòa 2; ông từng đánh cờ mù cùng lúc 14 bàn.",
+   "url": "https://www.shobserver.cn/wx/detail.do?id=4531"
+  }
+ ],
  "notes": [
   "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
-  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn."
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: Giải và năm khớp nguồn. Vòng đấu và tỷ số trận Hắc Long Giang - Thượng Hải chưa kiểm được. Chuyện Hồ vô địch cá nhân 1977 đã dùng ở TH16, chỉ nhắc lướt."
  ]
 }

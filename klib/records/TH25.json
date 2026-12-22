@@ -10,7 +10,7 @@
   "zh": "胡荣华",
   "team": "Thượng Hải"
  },
- "event": "Giải đồng đội toàn quốc Trung Quốc năm 1963",
+ "event": "Ván đấu năm 1963, kho kỳ phổ ghi nhãn giải đồng đội",
  "event_zh": "1963年全国象棋团体赛",
  "year": 1963,
  "date": null,
@@ -98,9 +98,23 @@
    "result": "1-0"
   }
  ],
- "context": [],
+ "context": [
+  {
+   "text": "Năm 1963 không có giải cờ tướng toàn quốc, các địa phương thay bằng những giải mời và giao lưu.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Bảng thành tích đồng đội toàn quốc ghi giải năm 1960, rồi tới giải năm 1977, không có dòng 1963.",
+   "url": "https://blog.sina.com.cn/s/blog_14fa234ab0102yr37.html"
+  },
+  {
+   "text": "Lối đánh mạnh, thiên về công sát, khiến Vương Gia Lương có biệt danh Đông Bắc Hổ; người cùng thời đặt ông ở phía bắc cạnh Dương Quan Lân ở phía nam.",
+   "url": "https://www.thepaper.cn/newsDetail_forward_31791419"
+  }
+ ],
  "notes": [
   "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
-  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn."
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: KHO NGHI SAI NHÃN: kho ghi đồng đội toàn quốc 1963, nhưng JI, hồi ký Vương và bảng thành tích đều không có giải đó. Một trang kỳ phổ (xqipu) cũng ghi nhãn này, ngày 5/8/1963, nhiều khả năng cùng gốc dữ liệu. Lời chỉ nói: theo kho kỳ phổ, ván đấu năm 1963; tên giải chưa kiểm được. Không nêu địa điểm, không nêu đội vô địch."
  ]
 }

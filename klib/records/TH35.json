@@ -10,7 +10,7 @@
   "zh": "胡荣华",
   "team": "Thượng Hải"
  },
- "event": "3 Chu Cup năm 1982 (tên theo kho kỳ phổ)",
+ "event": "Cúp Tam Sở năm 1982",
  "event_zh": "1982年三楚杯象棋赛",
  "year": 1982,
  "date": null,
@@ -170,9 +170,19 @@
    "result": "1/2-1/2"
   }
  ],
- "context": [],
+ "context": [
+  {
+   "text": "Năm 1982 có Cúp Tam Sở lần thứ nhất, một giải mời danh thủ, và Hồ Vinh Hoa vô địch.",
+   "url": "https://blog.sina.com.cn/s/blog_46a126760100o04u.html"
+  },
+  {
+   "text": "Cùng năm 1982, Hồ Vinh Hoa còn vô địch Cúp Thượng Hải, giải mời 16 đại sư.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  }
+ ],
  "notes": [
   "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
-  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn."
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: Kho ghi 3 Chu Cup, tức 三楚杯: gọi là Cúp Tam Sở, đừng đọc là cúp ba chu. Vũ Hán mới chắc cho lần thứ ba (1984); lần đầu chỉ thấy qua đoạn trích nên không nêu địa điểm. Tháng, số người dự, hạng của Vương chưa kiểm được. Nghĩa chữ Tam Sở chưa có nguồn mở được, không giải thích."
  ]
 }

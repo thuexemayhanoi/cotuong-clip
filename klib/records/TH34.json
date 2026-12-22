@@ -14,7 +14,7 @@
  "event_zh": "1978年全国象棋团体赛",
  "year": 1978,
  "date": null,
- "place": null,
+ "place": "Hạ Môn",
  "round": null,
  "result": "1/2-1/2",
  "moves": [
@@ -130,9 +130,27 @@
    "result": "1/2-1/2"
   }
  ],
- "context": [],
+ "context": [
+  {
+   "text": "Giải đồng đội toàn quốc năm 1978 diễn ra vào tháng 4 ở Hạ Môn, có 96 kỳ thủ dự.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014oqd.html"
+  },
+  {
+   "text": "Liêu Ninh lần đầu vô địch đồng đội năm 1978, Hắc Long Giang nhì, Thượng Hải thứ sáu.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014oqd.html"
+  },
+  {
+   "text": "Năm 1978, mỗi đội 4 người, kỳ thủ ngồi cố định theo bàn suốt giải.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014oqd.html"
+  },
+  {
+   "text": "Vương Gia Lương cùng Lý Đức Lâm viết các sách Tiền phong cờ tướng, Trung phong cờ tướng, Hậu vệ cờ tướng và Quất Trung Đởm; ông cùng Mạnh Lập Quốc viết sách về đấu pháo.",
+   "url": "https://www.thepaper.cn/newsDetail_forward_31791419"
+  }
+ ],
  "notes": [
   "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
-  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn."
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: Giải và năm khớp nguồn. Số vòng của ván chưa kiểm được."
  ]
 }

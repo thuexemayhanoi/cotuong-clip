@@ -14,7 +14,7 @@
  "event_zh": "1981年全国象棋团体赛",
  "year": 1981,
  "date": null,
- "place": null,
+ "place": "Triệu Khánh",
  "round": null,
  "result": "0-1",
  "moves": [
@@ -131,9 +131,23 @@
    "result": "0-1"
   }
  ],
- "context": [],
+ "context": [
+  {
+   "text": "Giải đồng đội toàn quốc năm 1981 tổ chức vào tháng 4 ở Triệu Khánh, tỉnh Quảng Đông.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Thượng Hải bằng điểm Quảng Đông năm 1981 nhưng kém chỉ số phụ, nên đứng thứ hai.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Từ giải năm 1981, bên Đỏ được đi trước thay cho bên Đen, để khớp với luật châu Á.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  }
+ ],
  "notes": [
   "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
-  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn."
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: Giải và năm khớp nguồn. Hắc Long Giang không nằm trong sáu đội đầu năm 1981 (bảng thành tích). Số vòng của ván chưa kiểm được."
  ]
 }

@@ -132,9 +132,31 @@
    "result": "1-0"
   }
  ],
- "context": [],
+ "context": [
+  {
+   "text": "Đại hội thể thao toàn quốc năm 1979 có vòng loại cờ tướng ở Tô Châu, vòng chung kết ở Bắc Kinh.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014oqg.html"
+  },
+  {
+   "text": "Ở chung kết năm 1979, Thượng Hải vô địch đồng đội, Hắc Long Giang đứng thứ sáu.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014oqg.html"
+  },
+  {
+   "text": "Hồ Vinh Hoa và Vương Gia Lương đều có mặt trong nhóm 10 kỳ thủ dự chung kết cá nhân năm 1979.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014oqg.html"
+  },
+  {
+   "text": "Hồ Vinh Hoa vô địch cá nhân năm 1979, Liễu Đại Hoa đứng thứ hai, Phó Quang Minh thứ ba.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014oqg.html"
+  },
+  {
+   "text": "Ở chung kết cá nhân năm 1979, trước vòng áp chót Hồ Vinh Hoa kém Phó Quang Minh 1 điểm, thắng ván đối đầu rồi vô địch lần thứ 10 liên tiếp.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  }
+ ],
  "notes": [
   "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
-  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn."
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: Giải và năm khớp nguồn. Không rõ ván thuộc vòng loại Tô Châu hay chung kết Bắc Kinh, đồng đội hay cá nhân: đừng khẳng định. Hạng của Vương ở chung kết cá nhân chưa kiểm được (không nằm trong sáu người đầu)."
  ]
 }

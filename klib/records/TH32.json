@@ -14,7 +14,7 @@
  "event_zh": "1982年全国象棋团体赛",
  "year": 1982,
  "date": null,
- "place": null,
+ "place": "Vũ Hán",
  "round": null,
  "result": "0-1",
  "moves": [
@@ -89,9 +89,27 @@
    "result": "0-1"
   }
  ],
- "context": [],
+ "context": [
+  {
+   "text": "Giải đồng đội toàn quốc năm 1982 tổ chức vào tháng 5 ở Vũ Hán, 11 vòng.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014plr.html"
+  },
+  {
+   "text": "Đồng đội nam năm 1982: Quảng Đông nhất, Hà Bắc nhì, Thượng Hải ba, Hắc Long Giang tư.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014plr.html"
+  },
+  {
+   "text": "Hồ Vinh Hoa đứng đầu nhóm kỳ thủ bàn một ở giải đồng đội năm 1982.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Triệu Quốc Vinh, Tôn Chí Vĩ và Trương Hiểu Bình đều là học trò của Vương Gia Lương; Triệu Quốc Vinh về sau vô địch toàn quốc.",
+   "url": "https://www.thepaper.cn/newsDetail_forward_31791419"
+  }
+ ],
  "notes": [
   "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
-  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn."
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: Giải và năm khớp nguồn. Số vòng của ván chưa kiểm được."
  ]
 }

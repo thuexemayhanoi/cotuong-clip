@@ -10,7 +10,7 @@
   "zh": "胡荣华",
   "team": "Thượng Hải"
  },
- "event": "Giải 5 tỉnh thành năm 1960 (tên theo kho kỳ phổ)",
+ "event": "Giải mời 5 tỉnh thành ở Hàng Châu năm 1960",
  "event_zh": "1960年五省市象棋赛",
  "year": 1960,
  "date": null,
@@ -95,9 +95,27 @@
    "result": "0-1"
   }
  ],
- "context": [],
+ "context": [
+  {
+   "text": "Năm 1960, Hàng Châu tổ chức giải mời 5 tỉnh thành: An Huy, Chiết Giang, Hắc Long Giang, Liêu Ninh và Thượng Hải.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Hồ Vinh Hoa thắng 7 ván, hòa 3 ván và vô địch giải mời 5 tỉnh thành ở Hàng Châu.",
+   "url": "https://cbgc.scol.com.cn/home/176874"
+  },
+  {
+   "text": "Hồ Vinh Hoa kể lại rằng ở giải Hàng Châu năm ấy, mình có thắng Vương Gia Lương.",
+   "url": "https://cbgc.scol.com.cn/home/176874"
+  },
+  {
+   "text": "Theo hồi ký của Vương Gia Lương, trước giải này ông Mạnh Lập Quốc giới thiệu Hồ Vinh Hoa nhận Vương Gia Lương làm thầy trên danh nghĩa; Vương Gia Lương viết vào một quyển sổ tay ở Bắc Cao Phong và chỉ cách đánh thuận pháo.",
+   "url": "https://blog.sina.com.cn/s/blog_4d68de3501000bho.html"
+  }
+ ],
  "notes": [
   "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
-  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn."
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: Nhãn kho đáng tin: Hồ kể có thắng Vương ở giải này, khớp kết quả kho. Tháng lệch (JI ghi tháng 6, SCOL ghi tháng 5) nên không nêu tháng. Hạng của Vương ở giải này chưa kiểm được."
  ]
 }

@@ -10,7 +10,7 @@
   "zh": "胡荣华",
   "team": "Thượng Hải"
  },
- "event": "Cúp Thượng Hải năm 1982 (tên theo kho kỳ phổ)",
+ "event": "Cúp Thượng Hải năm 1982",
  "event_zh": "1982年上海杯象棋赛",
  "year": 1982,
  "date": null,
@@ -111,9 +111,23 @@
    "result": "0-1"
   }
  ],
- "context": [],
+ "context": [
+  {
+   "text": "Cúp Thượng Hải năm 1982 diễn ra từ ngày 9 đến ngày 26 tháng 10, có 16 đại sư tham dự.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Hồ Vinh Hoa vô địch Cúp Thượng Hải năm 1982, Dương Quan Lân đứng thứ hai.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Tháng 4 năm 1982 Trung Quốc ban hành đẳng cấp kỳ thủ cờ tướng; đợt đầu chỉ có 2 đặc cấp đại sư là Hồ Vinh Hoa và Dương Quan Lân, Vương Gia Lương ở nhóm đại sư.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  }
+ ],
  "notes": [
   "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
-  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn."
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: Giải và năm khớp nguồn. Hạng của Vương chưa kiểm được. Ngày 25/10/1982 chỉ thấy trong tiêu đề một video, không nêu."
  ]
 }
