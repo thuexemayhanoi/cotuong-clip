@@ -28,7 +28,7 @@
 15|A|Nếu dùng dằng bằng Pháo 8 thoái 1, Đen đáp Tốt 3 tiến 1, thế là Đỏ mất đứt một con mã.
 15|A|Đếm lại: mỗi bên còn 1 mã, 2 pháo, 2 xe, riêng tốt thì Đỏ hơn 5 với 4.
 15|C|Hai khẩu pháo Đỏ cùng nằm trên hàng tốt của Đen, một khẩu ở cánh, một khẩu chiếm trọn trục giữa.
-15|A|Khẩu pháo giữa bắn qua con tượng mà chiếu, nên Đen phải thêm một quân nữa vào cung.
+15|A|Khẩu pháo giữa bắn qua con tượng mà chiếu, nên Đen phải chen một quân sĩ vào, hoặc nhấc con tượng đi.
 15|C|Nhìn thì Đỏ rất oai, nhưng pháo đứng xa nhà mà thiếu quân đi cùng thì khó làm nên chuyện lớn.
 16|A|Sĩ 6 tiến 5, quân sĩ vào giữa cung, đứng chồng sau con tượng, nước chiếu lập tức hết hiệu lực.
 16|B|Máy thích Sĩ 4 tiến 5 hơn, chọn quân sĩ bên kia, song đằng nào thì cung Đen cũng đã kín.
@@ -188,9 +188,9 @@
 56|B|Chiếc xe ở trục giữa đang đứng cùng hàng, nên khẩu pháo ấy có người giữ hẳn hoi.
 57|C|Xe 7 bình 1, xe Đỏ quét hết hàng ngang, lấy quân tốt biên của Đen!
 57|B|Đen còn 2 tốt, đổi qua đổi lại toàn những quân tốt ở rìa bàn.
-57|B|Máy thích Pháo 2 tiến 2 hơn, cho pháo lên bờ sông bên kia, nhưng ăn tốt thì cũng chẳng sai.
+57|B|Máy thích Pháo 2 tiến 2 hơn, cho pháo lên hàng tốt của Đen, nhưng ăn tốt thì cũng chẳng sai.
 58|A|Tượng trước thoái 5, con tượng đi lạc từ lúc nãy quay về giữa, đứng lại bên bạn.
-58|A|Chỗ hở kéo dài hơn mười lượt nay mới được vá, và Đỏ thì không còn cơ hội lấy tượng nữa.
+58|A|Chỗ hở kéo dài hơn mười lượt nay mới được vá, hai con tượng Đen lại trông được cho nhau.
 58|B|Máy thích Tốt 1 tiến 1 hơn, vì quân tốt biên bên kia đang nằm trong tầm xe.
 59|A|Xe 1 bình 9, xe Đỏ lướt một mạch sang biên bên kia, lấy thêm một quân tốt.
 59|A|Đen chỉ còn 1 tốt, Đỏ có 3 tốt; tính theo số quân thì Đỏ đang lời.
@@ -246,7 +246,7 @@
 74|A|Hai quân tốt quay lưng vào nhau, một quân đi lên, một quân đi xuống, một hình ảnh hiếm gặp.
 74|B|Máy thích Xe 5 bình 6 hơn, nhưng cho rằng đường nào cũng về hòa.
 75|A|Pháo 3 bình 2, pháo Đỏ bước lại sát pháo Đen, hai khẩu kề nhau ở góc đáy.
-75|A|Pháo Đen hết chỗ dạt sang bên, từ nay chỉ còn lối đi lên theo cột biên.
+75|A|Pháo Đen hết chỗ dạt sang bên; muốn lui thì chỉ còn lối đi lên theo cột biên.
 75|B|Máy thích Tốt 9 tiến 1 hơn, muốn quân tốt biên đi tiếp.
 76|A|Xe 5 bình 6, xe Đen sang cột sĩ, nhìn thẳng xuống quân sĩ Đỏ ở đáy.
 76|A|Quân sĩ ấy đang đứng cạnh tướng, và mất nó thì cung Đỏ hở cả một bên.
