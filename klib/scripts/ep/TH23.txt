@@ -141,7 +141,7 @@
 65|B|Nước hay, vì thử lấy xe đỡ bằng Xe 8 bình 7, máy cho thấy Pháo 1 bình 2 của Đen sẽ quật ngã Đỏ.
 65|A|Mỗi bên giờ còn 1 xe, 1 mã, 2 pháo.
 66|A|Xe 3 thoái 3, xe Đen rút lên, đứng cạnh con mã Đỏ và dọa ăn nó.
-66|B|Dọa được mã nhưng nhà cũng chưa yên, khẩu pháo ở biên cũng đang bị tốt Đỏ dọa.
+66|B|Dọa được mã nhưng nhà chưa yên, khẩu pháo ở biên đang bị tốt Đỏ nhắm.
 66|A|Đúng ra nên Pháo 1 bình 4 trước, vừa chạy vừa ngắm xuống cung Đỏ.
 67|A|Pháo 2 tiến 1, pháo Đỏ lên cùng hàng, mượn chính tốt giữa của Đen làm ngòi để giữ mã.
 67|B|Khéo thì khéo, máy vẫn chê kém chính xác, vì Mã 6 tiến 5 ăn tượng còn mạnh hơn.

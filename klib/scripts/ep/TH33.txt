@@ -90,7 +90,7 @@
 32|A|Tính lại quân: Đỏ còn 1 xe, 2 mã, 2 pháo; Đen còn 2 xe, 2 pháo.
 32|A|Một bên đông quân hơn, một bên nhiều xe hơn, và cung Đỏ chỉ còn 1 sĩ.
 33|A|Tượng Bay Nghênh Kiếm, Tượng 7 tiến 9, con tượng rời đáy, thế là khẩu pháo Đen mất ngòi, nước chiếu tan.
-33|A|Nước chiếu đã tan, mà con mã Đỏ phía trên vẫn nhìn xuống khẩu pháo ở đáy.
+33|A|Con mã Đỏ phía trên thì vẫn nhìn xuống khẩu pháo ở đáy.
 33|B|Máy cũng giải chiếu đúng cách này, và chấm phần hơn nhẹ cho Đen.
 34|A|Pháo 2 bình 1, khẩu pháo né vó mã, chui vào góc bàn.
 34|B|Máy đánh giá đây là sai lầm, vì điểm số đảo chiều, Đỏ nhích lên một chút.
