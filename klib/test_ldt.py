@@ -117,7 +117,7 @@ def test_th_brief_belongs_to_its_series(stage, tmp_path):
         assert "theo một nguồn" in text and "loạt Tam Hùng Kỳ Đài, kênh Kỳ Đài Phong Vân" in text
         assert "CHỐNG LẶP" not in text
     assert f"TỐI ĐA {SUMMARY_WORDS} từ" in p1 and f"trong {SUMMARY_SECONDS} giây" in p1 and "trước giây 43" in p1 and '"có thật"' in p1
-    assert "ĐĂNG KÝ KÊNH" in p2 and "bình luận" in p2 and "bài học" in p2
+    assert "đăng ký kênh" in p2 and "bình luận" in p2 and "bài học" in p2
 
 
 def test_th_brief_includes_the_shared_table(stage, tmp_path):
@@ -166,7 +166,7 @@ def test_teaser_reaches_the_facts_table_only_for_this_group():
 def test_system_prompt_for_th():
     text, old = (SCRIPTS / "system_hv.txt").read_text(), (SCRIPTS / "system.txt").read_text()
     assert not re.search(r"Lâm Dịch Tiên|Trung Pháo|\bquê\b|đối chiếu nhiều nguồn", text)
-    assert '"theo một nguồn"' in text and "ĐĂNG KÝ KÊNH" in text and "Tam Hùng Kỳ Đài" in text
+    assert '"theo một nguồn"' in text and "đăng ký kênh" in text and "Tam Hùng Kỳ Đài" in text
     assert f"tối đa {SUMMARY_SECONDS} giây" in text and f"không quá {SUMMARY_WORDS} từ" in text
     keep = [x for x in old.splitlines() if x not in text.splitlines()]
     assert len(keep) == 5, "chỉ đổi đoạn mở, luật A, F, 2 và 4; mọi luật cứng khác giữ nguyên"
