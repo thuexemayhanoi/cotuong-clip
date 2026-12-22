@@ -114,7 +114,7 @@ Hai người đã có 5 tập: TH02, TH06, TH09, TH14, TH16. Kho wxf.ca (qua wuk
 | TH23 | 6332 | 151 | xong | đang soát | chưa | chưa | chưa |
 | TH24 | 27617 | 68 | xong | sạch | chưa | chưa | chưa |
 | TH25 | 6236 | 69 | xong | sạch | chưa | chưa | chưa |
-| TH26 | 6244 | 128 | xong | đang soát | chưa | chưa | chưa |
+| TH26 | 6244 | 128 | xong | sạch | chưa | chưa | chưa |
 | TH27 | 26602 | 73 | xong | sạch | chưa | chưa | chưa |
 | TH28 | 6412 | 103 | xong | sạch | chưa | chưa | chưa |
 | TH29 | 3245 | 50 | xong | sạch | chưa | chưa | chưa |
