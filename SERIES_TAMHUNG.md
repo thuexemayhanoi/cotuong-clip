@@ -4,7 +4,7 @@ Loạt tập dài 15–30 phút trên kênh Kỳ Đài Phong Vân. Mỗi tập t
 
 ## Luật của loạt
 
-- Giữ nguyên diễn biến lịch sử. Mỗi nước, điểm dừng và kết quả phải có ít nhất 2 nguồn độc lập trùng khớp (`python -m klib.history verify THxx`). Ván chưa đủ nguồn thì không dựng.
+- Giữ nguyên diễn biến lịch sử. Mỗi nước, điểm dừng và kết quả phải có ít nhất 2 nguồn độc lập trùng khớp (`python -m klib.history verify THxx`). Ván chưa đủ nguồn thì không dựng. Ngoại lệ: ván Hồ Vinh Hoa – Vương Gia Lương chỉ cần 1 nguồn, xem mục riêng bên dưới.
 - Máy Fairy-Stockfish NNUE chỉ chấm sau ván: 1M nút mỗi thế, MultiPV 2. Nhánh biến được đo sâu 3M nút và luôn được nói rõ là biến máy thử, không có trong ván thật.
 - Không gán suy nghĩ, cảm xúc, lời nói hay tiểu sử chưa kiểm cho kỳ thủ. Bộ kiểm (`INNER`) chặn các cụm như thầm nghĩ, run tay, nói rằng… và mọi dấu ngoặc kép.
 - Bối cảnh (năm, giải, xếp hạng) chỉ dùng mục `context` trong `klib/records/THxx.json`, mỗi mục có địa chỉ nguồn.
@@ -72,6 +72,36 @@ Cả 20 tập đều **VERIFIED**: mỗi nước, điểm dừng và kết quả
 
 Chín ván trong kế hoạch đầu không tìm được nguồn thứ hai có đủ chuỗi nước, hoặc nguồn thứ hai dừng ở lượt khác. Chúng đã được thay, không nới luật kiểm:
 3179 (1956 Dương–Vương), 3227 (1960 Dương–Vương), 6352 (1960 Vương–Hồ), 3188 (1965 Dương–Hồ), 6332 (1965 Hồ–Vương, sách 179 lượt so với wxf 151), 3191 (1966 Hồ–Dương), 3195 (1978 Dương–Hồ), 24137 (1980 Hồ–Dương, Lạc Sơn), 832 (1981 Dương–Hồ). TH18 (3239) giữ nguyên vì đã có bản xqipu 172/172 lượt.
+
+### Ngoại lệ Hồ Vinh Hoa – Vương Gia Lương: một nguồn là đủ (chủ kênh duyệt 22/12/2026)
+
+- Chỉ áp cho ván giữa đúng hai người này, bất kể ai cầm Đỏ (`klib.history.ONE_SOURCE`). Mọi cặp khác vẫn cần 2 nguồn.
+- Nguồn duy nhất đó phải có đủ mọi nước, điểm dừng và kết quả. Nước đi vẫn phải hợp lệ từng lượt.
+- Ván chỉ có một nguồn thì lời đọc phải nói rõ "theo một nguồn"; `longform check` chặn câu khoe đã đối chiếu nhiều nguồn. Mô tả YouTube tự ghi đúng như vậy.
+- **Không làm lại ván cũ:** `klib.history` so nước đi với mọi hồ sơ trong `klib/records/`, trùng từ 60% trở lên tính từ nước đầu là dừng và báo mã tập đã làm. Áp cho mọi loạt.
+
+Hai người đã có 5 tập: TH02, TH06, TH09, TH14, TH16. Kho wxf.ca (qua wukong-xiangqi) còn 18 ván đủ nước đi, đều qua được luật mới. Tên giải và năm lấy theo kho, cần kiểm lại khi viết bối cảnh; kho này từng ghi sai nhãn giải.
+
+| Mã wxf | Giải | Đỏ – Đen | Kết quả | Lượt | Ghi chú |
+|---|---|---|---|---|---|
+| 6352 | Giải 5 tỉnh thành 1960 | Vương Gia Lương – Hồ Vinh Hoa | 0-1 | 66 |  |
+| 27617 | Kho không ghi giải, 1963 | Hồ Vinh Hoa – Vương Gia Lương | 0-1 | 68 |  |
+| 6236 | Giải đồng đội 1963 | Vương Gia Lương – Hồ Vinh Hoa | 1-0 | 69 |  |
+| 6244 | Giải 5 tỉnh thành 1964 | Hồ Vinh Hoa – Vương Gia Lương | 0-1 | 128 |  |
+| 6332 | Giải cá nhân toàn quốc 1965 | Hồ Vinh Hoa – Vương Gia Lương | 1-0 | 151 | Sách 胡荣华妙局精萃 ghi 179 lượt, kho ghi 151: phải chọn một bản và nói rõ |
+| 26602 | Giải đồng đội 1977 | Vương Gia Lương – Hồ Vinh Hoa | 1-0 | 73 |  |
+| 11821 | Giải đồng đội 1978 | Vương Gia Lương – Hồ Vinh Hoa | ½ | 101 |  |
+| 6412 | Đại hội Thể thao toàn quốc 1979 | Hồ Vinh Hoa – Vương Gia Lương | 1-0 | 103 |  |
+| 3245 | Giải đồng đội 1980 | Vương Gia Lương – Hồ Vinh Hoa | 0-1 | 50 |  |
+| 6415 | Giải cá nhân toàn quốc 1980 | Hồ Vinh Hoa – Vương Gia Lương | ½ | 70 | Bản 1993 cùng ván, thiếu 2 lượt cuối |
+| 1797 | Giải đồng đội 1981 | Vương Gia Lương – Hồ Vinh Hoa | 0-1 | 102 |  |
+| 1798 | Cúp Thượng Hải 1982 | Vương Gia Lương – Hồ Vinh Hoa | 0-1 | 82 |  |
+| 1799 | Giải đồng đội 1982 | Vương Gia Lương – Hồ Vinh Hoa | 0-1 | 60 |  |
+| 1800 | "3 Chu Cup" 1982 (tên theo kho) | Vương Gia Lương – Hồ Vinh Hoa | ½ | 141 |  |
+| 29047 | Giải cá nhân toàn quốc 1982 | Vương Gia Lương – Hồ Vinh Hoa | 0-1 | 70 |  |
+| 3269 | Giải đồng đội 1985 | Vương Gia Lương – Hồ Vinh Hoa | ½ | 139 |  |
+| 8699 | Giải đồng đội 1986 | Vương Gia Lương – Hồ Vinh Hoa | ½ | 93 |  |
+| 29038 | Đối kháng Nam Bắc 1987 | Vương Gia Lương – Hồ Vinh Hoa | ½ | 67 |  |
 
 ### Thông tin chỉ có một nguồn (phải nói rõ trong lời)
 
