@@ -50,7 +50,7 @@ def test_jade_board_selectable(monkeypatch):
 
 
 def test_board_themes_are_not_checkered():
-    """Bàn cờ tướng không tô ô xen kẽ (chủ kênh yêu cầu 23/12/2026)."""
+    """Bàn cờ tướng không tô ô xen kẽ (chủ kênh yêu cầu 23/12/2026, LDT-CP20)."""
     js = (ROOT / "v6/web/battle/js/battlefield.js").read_text()
     for theme, _ in ldt.BOARD3D.values():
         assert f"BATTLEFIELDS.{theme} = {{" in js
