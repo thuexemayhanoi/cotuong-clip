@@ -1,0 +1,141 @@
+MÃ TẬP: TH31 (loạt Tam Hùng Kỳ Đài, kênh Kỳ Đài Phong Vân)
+Ván có thật: Đỏ Vương Gia Lương (đội Hắc Long Giang), Đen Hồ Vinh Hoa (đội Thượng Hải).
+Cúp Thượng Hải năm 1982. Kết quả ghi nhận: Đen thắng. Kỳ phổ 82 lượt.
+NGUỒN: kỳ phổ ván này chỉ theo MỘT nguồn. Trong lời đọc phải có ít nhất một câu nói rõ kỳ phổ "theo một nguồn". Cấm nói đã đối chiếu hai, ba hay nhiều nguồn, cấm "nguồn độc lập".
+TIÊU ĐỀ: đề xuất trong khóa "title" của khối json một tiêu đề tiếng Việt 50–85 ký tự, gây tò mò nhưng đúng sự thật, có tên ít nhất một trong hai kỳ thủ; không mở đầu bằng số hay mã tập; không gán năm, giải, nơi đấu nếu dòng lượt 0 không ghi.
+TRỌNG TÂM CHUYÊN MÔN: bám đúng thế trận hiện trên bàn (xem facts): quân nào, ô nào, mục đích gì về thế cờ; chỉ ra chỗ ván đổi chiều theo máy; không gán ý nghĩ cho người.
+NHỊP (bắt buộc, giọng đọc khoảng 4.37 từ mỗi giây): khai cuộc 5–8 giây mỗi lượt (1 câu, khoảng 22 từ), trung cuộc 10–20 giây (2–3 câu, khoảng 52 từ), nước then chốt 20–40 giây (4–6 câu, khoảng 106 từ: vì sao nước này, vì sao không nước khác theo máy, bên kia có thể đáp thế nào). Không đọc liền như biên bản kỳ phổ; mỗi lượt phải có ít nhất 1 câu.
+NGÂN SÁCH TỪ: lời chính cả tập khoảng 6104 từ (phần 1 khoảng 2578, phần 2 khoảng 3526), ước 25 phút. Dưới 3772 hoặc trên 6757 từ là ra ngoài 15–30 phút và bị chặn. Lượt có nhánh: ba câu của nhánh đã nằm trong nhịp của lượt đó, nên lời chính bớt khoảng 40 từ (vẫn phải có ít nhất 1 câu).
+DỪNG SUY NGHĨ: chọn 3 hoặc 4 lượt trong danh sách [27, 36, 37, 38, 40, 48, 53, 54, 55, 57, 58, 59, 60, 61, 64, 65, 67, 69, 80] để video dừng 5 giây cho khán giả tự tìm nước, ghi vào khóa "pauses" của json dạng {"lượt": 5}. Câu CUỐI của lượt liền trước mỗi lượt dừng phải là câu hỏi mời khán giả tự tìm nước, kết thúc bằng dấu hỏi, không lộ đáp án.
+MÁY: Fairy-Stockfish NNUE chấm SAU ván, không chọn nước; nhãn sai lầm, nước hay là cái nhìn của máy ngày nay. Phương án máy đề xuất phải nói rõ là của máy, tách khỏi nước lịch sử.
+Người dẫn KHÔNG nêu tên mình, không xưng tên; xưng "tôi" hoặc "chúng ta", gọi khán giả "quý vị".
+
+=== CHỐNG LẶP ===
+## Luật lời
+- Không gán suy nghĩ, cảm xúc, lời nói cho kỳ thủ. Không trích lời, không ngoặc kép. Không nêu tên người dẫn.
+- Ván chỉ có một nguồn: nói rõ theo một nguồn, theo kho kỳ phổ. Không nói đã đối chiếu nhiều nguồn.
+- Chuyện chỉ có hồi ký hoặc một bài viết: phải nói theo hồi ký, theo một bài viết.
+- Cột Lưu ý là phần cấm nói hoặc phải nói kèm; không đọc cột này thành lời.
+- Lượt 0 tối đa 5–6 câu, không quá 100 từ. Chuyện dài thì đưa vào các lượt sau.
+
+## 1. Đã dùng ở tập cũ, cấm lặp
+
+| Tập | Câu móc đã dùng | Chuyện đã kể | Câu kết đã dùng |
+|---|---|---|---|
+| TH02 | Trong một ván giao hữu năm 1962, những bước nhảy của kỵ binh Đen đã đi theo đường nào? | Giải Hợp Phì 1962, 26 kỳ thủ, Hồ và Dương Quan Lân đồng vô địch; liên quân Đông Bắc gặp Thượng Hải | Hỏi nước nào đáng nhớ nhất, mời bình luận, cảm ơn, hẹn tập sau |
+| TH06 | Ván thua duy nhất của Hồ Vinh Hoa ở vòng chung kết năm 1960 đến từ đâu, và nó diễn ra thế nào trên bàn cờ? | Bắc Kinh 1960, Hồ 5 thắng 4 hòa 1 thua, xếp trên Hà Thuận An và Dương Quan Lân | Hỏi nước đáng nhớ nhất, cảm ơn, hẹn gặp lại với một ván đấu có thật khác trên kỳ đài |
+| TH09 | Ván thua nào đã chặn bước Hồ Vinh Hoa ngay giữa giải năm 1964, và quân cờ đã kể lại điều đó ra sao? | Hàng Châu 1964, Hồ thua Vương giữa giải vẫn vô địch; ván Hồ – Dương hay nhất giải | Hỏi nước đáng nhớ nhất, cảm ơn, hẹn tập sau |
+| TH14 | Năm 1974, làm thế nào Vương Gia Lương hạ được nhà vô địch Hồ Vinh Hoa? | Thành Đô 1974, Hồ 13 thắng 1 hòa 2 thua, Dương nhì | Hỏi nước đáng nhớ nhất, cảm ơn, hẹn tập sau |
+| TH16 | Nhà vô địch năm 1977 đã lật ngược thế cờ trước Vương Gia Lương bằng những đường xe nào? | Thái Nguyên 1977, Hồ vô địch, Chu Vĩnh Khang nhì; ví xe như kiếm, mã như khinh công, pháo như ám khí | Hỏi nước đáng nhớ nhất, cảm ơn, hẹn tập sau |
+
+Khuôn chung cấm dùng lại:
+- Mở bằng câu hỏi dạng … nào, … thế nào, … ra sao (trừ TH24 và TH35, hỏi đúng kiểu đã giao).
+- Đọc danh sách nguồn dài ngay đầu phim.
+- Các câu: để quân cờ tự kể câu chuyện của mình; mời quý vị bước lên kỳ đài; mời quý vị cùng bước vào bàn cờ.
+- Câu kết: nước nào đáng nhớ nhất, hãy để lại bình luận, cảm ơn, hẹn gặp lại ở tập sau.
+- Lặp nhiều lần câu mọi nhãn là cái nhìn của máy ngày nay, không phải phán xét kỳ thủ. Nói một lần, đổi cách diễn đạt.
+- Chuyện Lạc Sơn 1980 (Hồ hạng mười bảng A, Liễu Đại Hoa vô địch) là bối cảnh TH21, tập khác không kể lại.
+
+## Phần giao riêng cho TH31
+- Ván (theo kho): Cúp Thượng Hải 1982 · Hồ (Đen) thắng · 82 lượt
+- Chuyện riêng: Danh hiệu đầu tiên: tháng 4 năm 1982 Trung Quốc ban hành đẳng cấp kỳ thủ; đợt đầu chỉ Hồ Vinh Hoa và Dương Quan Lân là đặc cấp đại sư, Vương Gia Lương ở nhóm đại sư.
+- Lưu ý: Danh hiệu 1984 của Vương để dành cho TH36.
+- Kiểu câu móc: Danh sách hai người: cả nước, đợt đầu chỉ có hai đặc cấp đại sư.
+- Kiểu câu kết: So hai danh hiệu trên giấy với thế cờ cuối trên bàn.
+
+Tập này là TH31: dùng đúng kiểu câu móc và kiểu câu kết được giao; KHÔNG trùng câu móc hay câu kết của tập khác; CHỈ kể chuyện tiểu sử được giao cho TH31. Số và năm trong chuyện chỉ dùng khi có trong facts của lượt 0; không có thì nói bằng lời không có số. Cột Lưu ý không đọc thành lời.
+=== HẾT CHỐNG LẶP ===
+
+BẢNG NHỊP TỪNG LƯỢT (máy tính rút từ facts; mọi chi tiết vẫn phải khớp facts):
+- Lượt 1 (Đỏ) Tượng 3 tiến 5: opening → 5–8 giây, khoảng 22 từ
+- Lượt 2 (Đen) Pháo 2 bình 6: opening → 5–8 giây, khoảng 22 từ
+- Lượt 3 (Đỏ) Tốt 7 tiến 1: opening → 5–8 giây, khoảng 22 từ
+- Lượt 4 (Đen) Mã 2 tiến 3: opening → 5–8 giây, khoảng 22 từ
+- Lượt 5 (Đỏ) Pháo 8 bình 6: opening → 5–8 giây, khoảng 22 từ
+- Lượt 6 (Đen) Mã 8 tiến 7: opening → 5–8 giây, khoảng 22 từ
+- Lượt 7 (Đỏ) Mã 8 tiến 7: opening → 5–8 giây, khoảng 22 từ
+- Lượt 8 (Đen) Tốt 7 tiến 1: opening → 5–8 giây, khoảng 22 từ
+- Lượt 9 (Đỏ) Xe 9 bình 8: opening → 5–8 giây, khoảng 22 từ
+- Lượt 10 (Đen) Tượng 3 tiến 5: key → 20–40 giây, khoảng 106 từ [máy: nước kém chính xác]
+- Lượt 11 (Đỏ) Pháo 2 tiến 4: key → 20–40 giây, khoảng 106 từ [máy: nước kém chính xác]
+- Lượt 12 (Đen) Mã 7 tiến 6: opening → 5–8 giây, khoảng 22 từ
+- Lượt 13 (Đỏ) Pháo 2 bình 7: middle → 10–20 giây, khoảng 52 từ [ăn quân]
+- Lượt 14 (Đen) Sĩ 4 tiến 5: middle → 10–20 giây, khoảng 52 từ
+- Lượt 15 (Đỏ) Mã 2 tiến 3: middle → 10–20 giây, khoảng 52 từ
+- Lượt 16 (Đen) Xe 1 bình 4: middle → 10–20 giây, khoảng 52 từ
+- Lượt 17 (Đỏ) Sĩ 4 tiến 5: middle → 10–20 giây, khoảng 52 từ
+- Lượt 18 (Đen) Xe 9 bình 8: middle → 10–20 giây, khoảng 52 từ
+- Lượt 19 (Đỏ) Xe 8 tiến 5: key → 20–40 giây, khoảng 106 từ [máy: nước kém chính xác]
+- Lượt 20 (Đen) Mã 6 tiến 7: middle → 10–20 giây, khoảng 52 từ [ăn quân]
+- Lượt 21 (Đỏ) Tốt 7 tiến 1: middle → 10–20 giây, khoảng 52 từ
+- Lượt 22 (Đen) Pháo 8 tiến 2: middle → 10–20 giây, khoảng 52 từ
+- Lượt 23 (Đỏ) Xe 1 bình 2: key → 20–40 giây, khoảng 106 từ [máy: nước kém chính xác]
+- Lượt 24 (Đen) Pháo 6 bình 8: key → 20–40 giây, khoảng 106 từ [máy: sai lầm]
+- Lượt 25 (Đỏ) Xe 2 bình 4: middle → 10–20 giây, khoảng 52 từ
+- Lượt 26 (Đen) Pháo trước bình 3: middle → 10–20 giây, khoảng 52 từ [ăn quân]
+- Lượt 27 (Đỏ) Xe 8 thoái 1: key → 20–40 giây, khoảng 106 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 28 (Đen) Pháo 8 bình 6: middle → 10–20 giây, khoảng 52 từ
+- Lượt 29 (Đỏ) Mã 7 tiến 6: middle → 10–20 giây, khoảng 52 từ
+- Lượt 30 (Đen) Pháo 3 bình 4: middle → 10–20 giây, khoảng 52 từ
+- Lượt 31 (Đỏ) Pháo 6 bình 7: middle → 10–20 giây, khoảng 52 từ
+- Lượt 32 (Đen) Xe 8 tiến 5: middle → 10–20 giây, khoảng 52 từ
+- Lượt 33 (Đỏ) Pháo trước thoái 3: middle → 10–20 giây, khoảng 52 từ
+- Lượt 34 (Đen) Pháo 4 bình 5: middle → 10–20 giây, khoảng 52 từ
+- Lượt 35 (Đỏ) Pháo sau tiến 5: middle → 10–20 giây, khoảng 52 từ [ăn quân]
+- Lượt 36 (Đen) Pháo 6 bình 3: key → 20–40 giây, khoảng 106 từ [ăn quân, máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 37 (Đỏ) Pháo 7 bình 3: key → 20–40 giây, khoảng 106 từ [ăn quân, máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 38 (Đen) Xe 8 bình 4: key → 20–40 giây, khoảng 106 từ [ăn quân, máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 39 (Đỏ) Xe 4 tiến 8: middle → 10–20 giây, khoảng 52 từ
+- Lượt 40 (Đen) Tượng 7 tiến 9: key → 20–40 giây, khoảng 106 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 41 (Đỏ) Xe 8 tiến 3: key → 20–40 giây, khoảng 106 từ [máy: sai lầm]
+- Lượt 42 (Đen) Pháo 3 thoái 1: middle → 10–20 giây, khoảng 52 từ
+- Lượt 43 (Đỏ) Xe 4 thoái 2: middle → 10–20 giây, khoảng 52 từ
+- Lượt 44 (Đen) Tốt 7 tiến 1: middle → 10–20 giây, khoảng 52 từ
+- Lượt 45 (Đỏ) Pháo 3 bình 2: middle → 10–20 giây, khoảng 52 từ
+- Lượt 46 (Đen) Tốt 7 tiến 1: middle → 10–20 giây, khoảng 52 từ
+- Lượt 47 (Đỏ) Pháo 2 tiến 6: key → 20–40 giây, khoảng 106 từ [chiếu]
+- Lượt 48 (Đen) Tượng 9 thoái 7: key → 20–40 giây, khoảng 106 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 49 (Đỏ) Xe 8 tiến 1: key → 20–40 giây, khoảng 106 từ [máy: nước kém chính xác]
+- Lượt 50 (Đen) Pháo 3 thoái 1: key → 20–40 giây, khoảng 106 từ [máy: sai lầm]
+- Lượt 51 (Đỏ) Tốt 5 tiến 1: key → 20–40 giây, khoảng 106 từ [máy: sai lầm]
+- Lượt 52 (Đen) Xe trước bình 5: key → 20–40 giây, khoảng 106 từ [ăn quân, máy: sai lầm nặng]
+- Lượt 53 (Đỏ) Xe 4 tiến 2: key → 20–40 giây, khoảng 106 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 54 (Đen) Xe 4 tiến 6: key → 20–40 giây, khoảng 106 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 55 (Đỏ) Xe 8 bình 5: key → 20–40 giây, khoảng 106 từ [ăn quân, chiếu, máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 56 (Đen) Tướng 5 bình 4: middle → 10–20 giây, khoảng 52 từ
+- Lượt 57 (Đỏ) Xe 5 bình 7: key → 20–40 giây, khoảng 106 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 58 (Đen) Xe 5 bình 3: key → 20–40 giây, khoảng 106 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 59 (Đỏ) Xe 7 tiến 1: key → 20–40 giây, khoảng 106 từ [ăn quân, chiếu, máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 60 (Đen) Xe 3 thoái 5: key → 20–40 giây, khoảng 106 từ [ăn quân, máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 61 (Đỏ) Mã 3 tiến 5: key → 20–40 giây, khoảng 106 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 62 (Đen) Xe 3 tiến 6: key → 20–40 giây, khoảng 106 từ [máy: sai lầm]
+- Lượt 63 (Đỏ) Mã 5 tiến 6: key → 20–40 giây, khoảng 106 từ [máy: sai lầm nặng]
+- Lượt 64 (Đen) Xe 4 thoái 2: key → 20–40 giây, khoảng 106 từ [ăn quân, máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 65 (Đỏ) Xe 4 tiến 1: key → 20–40 giây, khoảng 106 từ [ăn quân, chiếu, máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 66 (Đen) Tướng 4 tiến 1: middle → 10–20 giây, khoảng 52 từ
+- Lượt 67 (Đỏ) Xe 4 bình 6: key → 20–40 giây, khoảng 106 từ [chiếu, máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 68 (Đen) Tướng 4 bình 5: middle → 10–20 giây, khoảng 52 từ
+- Lượt 69 (Đỏ) Xe 6 thoái 4: key → 20–40 giây, khoảng 106 từ [ăn quân, máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 70 (Đen) Xe 3 bình 6: middle → 10–20 giây, khoảng 52 từ
+- Lượt 71 (Đỏ) Xe 6 tiến 4: middle → 10–20 giây, khoảng 52 từ
+- Lượt 72 (Đen) Tượng 7 tiến 9: middle → 10–20 giây, khoảng 52 từ
+- Lượt 73 (Đỏ) Xe 6 thoái 5: key → 20–40 giây, khoảng 106 từ [máy: nước kém chính xác]
+- Lượt 74 (Đen) Pháo 5 tiến 2: middle → 10–20 giây, khoảng 52 từ
+- Lượt 75 (Đỏ) Xe 6 bình 2: key → 20–40 giây, khoảng 106 từ [máy: sai lầm]
+- Lượt 76 (Đen) Tướng 5 bình 6: middle → 10–20 giây, khoảng 52 từ
+- Lượt 77 (Đỏ) Xe 2 thoái 4: middle → 10–20 giây, khoảng 52 từ
+- Lượt 78 (Đen) Tốt 7 tiến 1: middle → 10–20 giây, khoảng 52 từ
+- Lượt 79 (Đỏ) Pháo 2 bình 8: middle → 10–20 giây, khoảng 52 từ
+- Lượt 80 (Đen) Tốt 7 tiến 1: key → 20–40 giây, khoảng 106 từ [máy: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai]
+- Lượt 81 (Đỏ) Pháo 8 thoái 6: middle → 10–20 giây, khoảng 52 từ
+- Lượt 82 (Đen) Xe 6 thoái 1: key → 20–40 giây, khoảng 106 từ
+
+NHÁNH: chọn 6 đến 10 nhánh từ các dòng "biến" của facts (đã đo sâu ở các lượt: 10, 11, 23, 27, 36, 37, 38, 40, 41, 49, 50, 51, 52, 53, 55, 57, 58, 59, 60, 61, 62, 63, 64, 65, 67, 69, 73, 75, 80), ưu tiên lượt máy gắn nhãn; chép đúng line.
+CHƯƠNG: 8 đến 14 chương theo diễn biến ván, tên 1–5 từ, chương đầu là "0".
+WINDOWS (câu C chỉ ở đây): tối đa 6 đoạn, chọn quanh các lượt ăn quân hoặc chiếu quan trọng.
+
+PHẦN 2/2: phần 1 (khối json và lời lượt 0 đến 42) đã viết xong, nằm trong file th31_out1.txt. KHÔNG viết lại json, KHÔNG lặp lời phần 1.
+Chỉ viết MỘT khối ```text cho lượt 43 đến 82, nối mạch kể, đúng bảng nhịp. Câu hỏi trước lượt dừng (nếu lượt dừng thuộc phần này) đặt ở cuối lượt liền trước.
+Nếu phần 1 chưa nói kỳ phổ theo một nguồn thì phần này phải nói.
+Lượt 82 có thêm khoảng 150 từ câu kết, theo thứ tự: kỳ phổ dừng ở đâu và kết quả ghi nhận như dòng lượt 0; bài học của ván, rút từ đúng thế cờ vừa kể; nhắc nhãn của máy là cái nhìn ngày nay (cả tập chỉ nói ý này một lần); mời khán giả bình luận bằng một câu hỏi cụ thể về đúng ván này (không hỏi chung nước nào đáng nhớ nhất); mời ĐĂNG KÝ KÊNH "Kỳ Đài Phong Vân"; chào loạt "Tam Hùng Kỳ Đài". DẪN SANG TẬP SAU bằng ĐÚNG MỘT câu gợi mở, đúng sự thật về ván kế: Giải đồng đội toàn quốc Trung Quốc năm 1982; Vương Gia Lương cầm Đỏ, Hồ Vinh Hoa cầm Đen. Nói "tập sau", không đọc mã tập, KHÔNG tiết lộ hay ám chỉ kết quả ván kế.
+(Chỉ để tránh nói sai, tuyệt đối không đưa vào lời: kết quả ván kế là Đen thắng.)
