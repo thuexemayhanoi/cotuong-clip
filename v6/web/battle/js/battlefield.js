@@ -59,6 +59,7 @@ BATTLEFIELDS.hanso_ban = {
   envIntensity: 0.42,
   checker: { light: [198, 176, 140], dark: [128, 84, 52], palaceLight: [214, 176, 112], palaceDark: [172, 106, 62], rim: [74, 44, 28] },
   outer: { grass: [74, 80, 46], dirt: [112, 90, 62] },
+  fog: { color: 0xd8b48e, density: 0.003 },        // ống kính dài đứng xa: sương mỏng để quân không bạc màu
   lineColor: 0x3a2213, studColor: 0x5a3a20, haloAlpha: 0,
   water: { color: 0x2b7784, bed: 0x2a4a4c, opacity: 0.9 },
   stoneDark: 0x5b3a24,
@@ -580,8 +581,10 @@ export function buildBattlefield(scene, renderer, name = 'hanso', opts = {}) {
       T.box('matte', def.stone, 0, 0, 0, 1.7, 0.46, 0.06);
       T.geo('text', 0xffffff, faceGeo(1.6, 0.4, half), M(0, 0, 0.032));
     };
-    tab(-2, -0.19, Math.PI, 'top');      // 楚 河 on the black half, read from -z
-    tab(2, 0.19, 0, 'bottom');           // 漢 界 on the red half, read from +z
+    if (!def.checker) {                    // góc bàn cờ vẽ chữ nằm trên mặt nước (boardView.js) thay cho bia chìm
+      tab(-2, -0.19, Math.PI, 'top');      // 楚 河 on the black half, read from -z
+      tab(2, 0.19, 0, 'bottom');           // 漢 界 on the red half, read from +z
+    }
     // boundary steles standing in the river beyond the field edges, both faces carved
     for (const sx of [-1, 1]) {
       const S = W0.sub(sx * 5.9, 0, 0);

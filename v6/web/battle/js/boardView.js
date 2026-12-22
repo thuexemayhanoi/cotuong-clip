@@ -2,29 +2,60 @@
 // Quân, biên đạo và nhịp va chạm giữ nguyên của V6; mô-đun này chỉ đặt máy quay, vệt đường đi và biển tên.
 // Hàm thuần của t, không đọc đồng hồ, không Math.random.
 import * as THREE from 'three';
-import { sqToVec, smooth, seg, clamp } from './util.js';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+import { sqToVec, smooth, seg, clamp, FILES } from './util.js';
 import { UNIT_NAMES, SIDES } from './units.js';
+import { XOAY, TU_THE } from './boardUnits.js';
 
 const VANG = 0xffd83a;
 const phang = (color, opacity = 1) => new THREE.MeshBasicMaterial({ color, transparent: true, opacity, depthWrite: false, toneMapped: false, fog: false });
 
+const _q = new THREE.Quaternion();
+
+// Đế tượng tròn hai bậc, khối thật có bóng: màu phe, viền vàng (Đỏ) hoặc bạc (Đen); đế Tướng cao hơn một bậc.
+export const DE_CAO = 0.14;
+const DE = {};
+function deQuan(side, type) {
+  const vua = type === 'k', key = vua ? 'k' : '';
+  const g = (DE[key] ||= {
+    than: new THREE.LatheGeometry([[0, 0], [0.42, 0], [0.42, 0.05], [0.4, 0.065], [0.365, 0.068], [0.35, 0.125], [0.33, DE_CAO], [0, DE_CAO]].map(([r, y]) => new THREE.Vector2(r, y)), 40),
+    vien: mergeGeometries([[0.408, 0.057, vua ? 0.03 : 0.022], [0.34, 0.134, vua ? 0.03 : 0.02]].map(([r, y, k]) => new THREE.TorusGeometry(r, k, 6, 40).rotateX(Math.PI / 2).translate(0, y, 0))),
+  });
+  const mat = (color, metalness = 0) => new THREE.MeshStandardMaterial({ color, roughness: 0.45, metalness });
+  const than = new THREE.Mesh(g.than, vua ? mat(side === 'r' ? 0xe9a92c : 0xdfe8f7, 0.3) : mat(side === 'r' ? 0xc51f14 : 0x1a45cf));
+  const vien = new THREE.Mesh(g.vien, mat(side === 'r' ? 0xffd46a : 0xeef4ff, 0.3));
+  than.castShadow = true; than.receiveShadow = vien.receiveShadow = true;
+  return [than, vien];
+}
+
+// 楚河 漢界 nằm trên mặt sông, đọc từ phía người xem
+function chuSong(scene) {
+  const c = document.createElement('canvas'); if (!c.getContext) return; c.width = 1024; c.height = 96;
+  const g = c.getContext('2d'); g.font = '900 80px "Noto Serif CJK TC",serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.lineJoin = 'round'; g.lineWidth = 12; g.strokeStyle = '#0d2f3a'; g.fillStyle = '#fff3cf';
+  [['楚', 176], ['河', 336], ['漢', 688], ['界', 848]].forEach(([s, x]) => { g.strokeText(s, x, 47); g.fillText(s, x, 47); });
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(8, 0.75).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, toneMapped: false }));
+  m.position.y = -0.03; m.renderOrder = 2; scene.add(m);
+}
+
 export class BoardView {
   constructor(ep, units, scene, fx, opts = {}) {
     this.ep = ep; this.units = units;
-    this.elev = opts.elev ?? 55; this.fov = opts.fov ?? 28; this.scale = opts.scale ?? 1.24; this.push = opts.push ?? 1;
+    this.elev = opts.elev ?? 52; this.fov = opts.fov ?? 14; this.push = opts.push ?? 1;
     const moves = ep.events.filter(e => e.kind === 'move');
     if (moves.length > 1 || moves.some(e => e.variation)) throw new Error('BoardView chỉ nhận một nước của ván thật mỗi đoạn');
     this.event = moves[0] || null;
-    // phe Đen vốn rất tối: nâng nhẹ để vẫn thấy giáp và áo khi nhìn từ trên cao
-    for (const u of ep.units) if (u.side === 'b') for (const k of ['primary', 'cloth', 'cape', 'lacquer', 'hide', 'wood', 'dark']) { const m = units[u.id].materials[k]; if (m) m.color.lerp(new THREE.Color(k === 'hide' ? 0x8a7c74 : k === 'wood' ? 0x9a7a58 : 0x5f86e8), k === 'cloth' || k === 'cape' ? 0.32 : 0.2); }
-    // đế quân: đĩa màu phe nằm sát sân, để phe nào đứng đâu nhìn một cái là biết
     for (const u of ep.units) {
-      const ch = units[u.id];
-      ch.holder.scale.multiplyScalar(this.scale);
-      const de = new THREE.Mesh(new THREE.CircleGeometry(0.43, 40), phang(u.side === 'r' ? 0xd8281a : 0x1f49d8, 0.95));
-      const vien = new THREE.Mesh(new THREE.RingGeometry(0.4, 0.455, 48), phang(u.side === 'r' ? 0xffd27a : 0xd6ecff, 1));
-      for (const [m, y, o] of [[de, 0.02, 2], [vien, 0.024, 3]]) { m.rotation.x = -Math.PI / 2; m.position.y = y; m.renderOrder = o; ch.object.add(m); }
-      ch.deBan = [de, vien];
+      const ch = units[u.id], do_ = u.side === 'r', x = FILES.indexOf(u.id[3] ?? u.square?.[0]);
+      ch.holder.position.y = DE_CAO;
+      ch.deBan = deQuan(u.side, u.type); ch.object.add(...ch.deBan);
+      // quay nghiêng về phía giữa bàn để lộ dáng ngựa, voi, xe, pháo; tính theo cột xuất phát nên cả ván không đổi bên
+      // lính cầm khiên (Sĩ, Tốt) luôn quay cho mặt khiên hướng về người xem
+      ch.xoay = (do_ ? -1 : 1) * (x > 4 || 'ap'.includes(u.type) ? -1 : 1) * XOAY[u.side][u.type] * Math.PI / 180;
+      ch.tam = (ch.style?.tam[u.type] || 0) * (ch.scale || 0);
+      const T = TU_THE[u.type] || {};
+      ch.the = Object.entries(T.rot || {}).map(([n, r]) => [n, new THREE.Quaternion().setFromEuler(new THREE.Euler(...r))]); ch.nhich = Object.entries(T.off || {});
     }
     fx.events = fx.events.filter(f => f.kind !== 'flash');
     if (this.event) {
@@ -48,6 +79,7 @@ export class BoardView {
         units[vua.id].object.add(this.chieu); this.oVua = sqToVec(vua.square);
       }
     }
+    chuSong(scene);
     this.canvas = document.createElement('canvas'); this.canvas.width = ep.width; this.canvas.height = ep.height;
   }
 
@@ -56,7 +88,7 @@ export class BoardView {
     const el = this.elev * Math.PI / 180, dir = new THREE.Vector3(0, Math.sin(el), Math.cos(el));
     if (!this.pose) {
       camera.fov = this.fov; camera.updateProjectionMatrix();
-      const goc = [[-4.5, 0, 4.98], [4.5, 0, 4.98], [-4.5, 0, -4.9], [4.5, 0, -4.9]].map(q => new THREE.Vector3(...q));
+      const goc = [[-4.68, 0, 4.98], [4.68, 0, 4.98], [-4.5, 0, -4.9], [4.5, 0, -4.9]].map(q => new THREE.Vector3(...q));
       let d = 14, cz = 0;
       for (let it = 0; it < 80; it++) {
         const tg = new THREE.Vector3(0, 0, cz);
@@ -89,8 +121,25 @@ export class BoardView {
       const nhip = 1 + 0.16 * Math.exp(-3 * Math.max(0, t - e.tHit)); this.dich.scale.setScalar(nhip);
       if (this.chieu) { this.chieu.visible = t >= e.tHit; this.chieu.scale.setScalar(1 + 0.07 * Math.sin((t - e.tHit) * Math.PI * 3)); }
     }
-    for (const u of this.ep.units) { const ch = this.units[u.id], op = ch.getOpacity(); ch.deBan[0].material.opacity = 0.95 * op; ch.deBan[1].material.opacity = op; }
+    for (const u of this.ep.units) {
+      const ch = this.units[u.id], op = ch.getOpacity(), w = this.dungYen(u.id, t);
+      for (const m of ch.deBan) { m.material.opacity = op; m.material.transparent = op < 1; }
+      const y = ch.xoay * w, c = ch.tam || 0;
+      ch.holder.rotation.y = y; ch.holder.position.set(-Math.sin(y) * c, DE_CAO, -Math.cos(y) * c);
+      if (!ch.bones || w <= 0) continue;
+      for (const [n, q] of ch.the) ch.bones[n]?.quaternion.multiply(_q.identity().slerp(q, w));
+      for (const [n, o] of ch.nhich) { const b = ch.bones[n]; b.position.x += o[0] * w; b.position.y += o[1] * w; b.position.z += o[2] * w; }
+    }
     return { target: tg };
+  }
+
+  // 1 = đứng thế tượng (quay nghiêng), 0 = đang đi, đánh hoặc bị đánh. Khung cuối đoạn luôn về 1 để nối liền nước sau.
+  dungYen(id, t) {
+    const e = this.event; if (!e) return 1;
+    if (id === e.victim) return 1 - smooth(seg(t, e.tHit - 0.3, e.tHit - 0.05));
+    if (id !== e.id) return 1;
+    const ve = Math.min(e.tHit + (e.victim ? 2.0 : 0.35), this.ep.duration - 0.6);
+    return Math.max(1 - smooth(seg(t, e.t0 - 0.05, e.t0 + 0.2)), smooth(seg(t, ve, ve + 0.5)));
   }
 
   // Đặt máy ở góc toàn bàn (k = 0) hoặc tiến về ô đến (k tới 1).
@@ -112,7 +161,7 @@ export class BoardView {
     const them = (unit, mat) => {
       const op = unit.getOpacity() * (mat ? 1 - smooth(seg(t, e.tHit + 0.7, e.tHit + 1.1)) : 1);
       if (!unit.object.visible || op < 0.02) return;
-      const p = unit.object.position.clone().setY(unit.height * this.scale).project(camera);
+      const p = unit.object.position.clone().setY(unit.height + DE_CAO).project(camera);
       const text = `${UNIT_NAMES[unit.type].vi} ${unit.side === 'r' ? 'Đỏ' : 'Đen'}`;
       g.font = `bold ${26 * k}px "Noto Sans", sans-serif`; const half = g.measureText(text).width / 2 + 10 * k, x = (1 + p.x) * w / 2;
       muc.push({ unit, mat, op, text, half, x, cx: clamp(x, half + 4, w - half - 4), y: Math.max(24 * k, (1 - p.y) * h / 2 - 30 * k) });

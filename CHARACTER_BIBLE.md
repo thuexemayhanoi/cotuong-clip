@@ -44,6 +44,22 @@ Mọi hình khối, chất liệu và động tác đều **nguyên bản, sinh 
 Chiều cao trên bàn (khoảng cách giao điểm = 1): Tướng 1,0 · Sĩ 0,9 · Tượng 1,18 · Mã 1,06 · Xe 1,0 · Pháo 1,0 · Tốt 0,82.
 Dấu chân: người và ngựa bán kính ≤ 0,42. Voi, xe và pháo dài ≤ 1,12, rộng ≤ 0,85.
 
+## 3b. Bộ tượng lính cho góc "bàn cờ" (cột trái video dài)
+
+Mã: `v6/web/battle/js/boardUnits.js`. Chỉ dùng khi `boardView` bật; cảnh cận và V7 giữ quân ở mục 3. Lý do: nhìn từ trên cao ở ô 504×526, quân cũ gần giống nhau. Hai phe cùng loại thì **cùng dáng**, chỉ khác màu (Đỏ vàng / Xanh bạc). Đế tròn hai bậc theo màu phe, riêng Tướng đế vàng/bạc. Mỗi quân mang chữ trùng bàn 2D ở giữa (車 馬 炮, không dùng 俥 傌).
+
+| Quân | Dấu nhận ra | Chữ nằm ở |
+|---|---|---|
+| Tướng | Cao nhất, bốn cờ lưng xòe quạt, lông trĩ | Bảng lớn trên đầu |
+| Sĩ | Khiên cao, đao lưỡi trăng | Mặt khiên |
+| Tượng | Voi giơ vòi, cõng tháp | Áo voi hai bên |
+| Mã | Ngựa chồm hai chân trước, giáo dài | Áo ngựa hai bên |
+| Xe | Bánh lớn, hai ngựa kéo | Cờ vuông và áo ngựa |
+| Pháo | Máy bắn đá giơ cần, tảng đá to (vẫn không thuốc súng) | Bảng bên thành |
+| Tốt | Nhỏ nhất, nón tròn rộng, khiên tròn, giáo | Mặt khiên |
+
+Tên xương giữ nguyên nên mọi đòn đánh trong `clips6.js` chạy được. Thế đứng và góc xoay nằm ở `TU_THE`, `XOAY`.
+
 ## 4. 32 thực thể
 
 Mỗi quân có mã cố định theo ô xuất phát, ví dụ `rc_b2` là Pháo Đỏ xuất phát ở b2 và `bp_e6` là Tốt Đen ở e6 (`v6/episode.py:start_ids`). Mã này theo quân suốt ván, kể cả nhánh biến và lúc trở về ván chính. Quân bị ăn được ẩn, không xóa, nên có thể "đứng dậy" khi cảnh trở về ván chính.

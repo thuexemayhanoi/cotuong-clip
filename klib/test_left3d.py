@@ -37,7 +37,7 @@ def test_default_shows_whole_board(monkeypatch):
     tl = timeline("LD01")
     for kind, s in (("intro", tl["scenes"][0]), ("main", tl["scenes"][1])):
         ep, suffix = ldt.left_episode("LD01", kind, s["from_frame"], s["to_frame"], timeline=tl)
-        assert ep["boardView"] is True and ep["theme"] == "hanso_ban" and suffix == "_ban1"
+        assert ep["boardView"] is True and ep["theme"] == "hanso_ban" and suffix == "_ban2"
         assert "focusMove" not in ep and (ep["width"], ep["height"]) == (504, 526)
 
 
