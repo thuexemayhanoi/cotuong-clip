@@ -103,6 +103,31 @@ Hai người đã có 5 tập: TH02, TH06, TH09, TH14, TH16. Kho wxf.ca (qua wuk
 | 8699 | Giải đồng đội 1986 | Vương Gia Lương – Hồ Vinh Hoa | ½ | 93 |  |
 | 29038 | Đối kháng Nam Bắc 1987 | Vương Gia Lương – Hồ Vinh Hoa | ½ | 67 |  |
 
+### Trạng thái loạt TH21–TH38 (cập nhật 22/12/2026)
+
+Đọc bảng này khi chủ kênh nói "Tiếp tục". Dựng hình lần lượt từng tập; TH22 trở đi chờ chủ kênh duyệt TH21.
+
+| Tập | Ván wxf | Lượt | Kịch bản | Soát | Giọng | Dựng | Giao |
+|---|---|---|---|---|---|---|---|
+| TH21 | 6415 | 70 | xong | sạch | xong | đang dựng 3D, chờ cấu hình XQW1 | chưa |
+| TH22 | 6352 | 66 | xong | sạch | chưa | chưa | chưa |
+| TH23 | 6332 | 151 | chưa | chưa | chưa | chưa | chưa |
+| TH24 | 27617 | 68 | xong | sạch | chưa | chưa | chưa |
+| TH25 | 6236 | 69 | xong | sạch | chưa | chưa | chưa |
+| TH26 | 6244 | 128 | chưa | chưa | chưa | chưa | chưa |
+| TH27 | 26602 | 73 | xong | sạch | chưa | chưa | chưa |
+| TH28 | 6412 | 103 | chưa | chưa | chưa | chưa | chưa |
+| TH29 | 3245 | 50 | xong | sạch | chưa | chưa | chưa |
+| TH30 | 1797 | 102 | chưa | chưa | chưa | chưa | chưa |
+| TH31 | 1798 | 82 | xong | sạch | chưa | chưa | chưa |
+| TH32 | 1799 | 60 | xong | sạch | chưa | chưa | chưa |
+| TH33 | 29047 | 70 | xong | sạch | chưa | chưa | chưa |
+| TH34 | 11821 | 101 | chưa | chưa | chưa | chưa | chưa |
+| TH35 | 1800 | 141 | chưa | chưa | chưa | chưa | chưa |
+| TH36 | 3269 | 139 | chưa | chưa | chưa | chưa | chưa |
+| TH37 | 8699 | 93 | xong | sạch | chưa | chưa | chưa |
+| TH38 | 29038 | 67 | xong | sạch | chưa | chưa | chưa |
+
 ### Thông tin chỉ có một nguồn (phải nói rõ trong lời)
 
 - TH05, TH10, TH13, TH17: tên giải, ngày và nơi đấu chỉ có trong sách 胡荣华妙局精萃 (bản trên xiangqiqipu). Tên sự kiện ghi "(theo sách)".
