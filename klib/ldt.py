@@ -330,7 +330,7 @@ Tỷ lệ theo số từ: A khoảng 60%, B khoảng 30%, C khoảng 10% (C ch�
 PHẦN 2/2: phần 1 (khối json và lời lượt 0 đến {split}) đã viết xong, nằm trong file {code.lower()}_out1.txt. KHÔNG viết lại json, KHÔNG lặp lời phần 1.
 Chỉ viết MỘT khối ```text cho lượt {split + 1} đến {n}, nối mạch kể, đúng bảng nhịp. Câu hỏi trước lượt dừng (nếu lượt dừng thuộc phần này) đặt ở cuối lượt liền trước.
 Nếu phần 1 chưa nói kỳ phổ theo một nguồn thì phần này phải nói.
-Lượt {n} có thêm khoảng {OUTRO_WORDS} từ câu kết, theo thứ tự: kỳ phổ dừng ở đâu và kết quả ghi nhận như dòng lượt 0; bài học của ván, rút từ đúng thế cờ vừa kể; nhắc nhãn của máy là cái nhìn ngày nay (cả tập chỉ nói ý này một lần); mời khán giả bình luận bằng một câu hỏi cụ thể về đúng ván này (không hỏi chung nước nào đáng nhớ nhất); mời ĐĂNG KÝ KÊNH "{s.channel}"; chào loạt "{s.brand}". {lead}
+Lượt {n} có thêm khoảng {OUTRO_WORDS} từ câu kết, theo thứ tự: kỳ phổ dừng ở đâu và kết quả ghi nhận như dòng lượt 0; bài học của ván, rút từ đúng thế cờ vừa kể; nhắc nhãn của máy là cái nhìn ngày nay (cả tập chỉ nói ý này một lần); mời khán giả bình luận bằng một câu hỏi cụ thể về đúng ván này (không hỏi chung nước nào đáng nhớ nhất); mời đăng ký kênh (viết chữ thường) "{s.channel}"; chào loạt "{s.brand}". {lead}
 {secret}"""
     WORK.mkdir(parents=True, exist_ok=True)
     (WORK / f"{code.lower()}_brief1.txt").write_text(p1)

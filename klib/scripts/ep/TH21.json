@@ -3,7 +3,7 @@
  "source": "history/TH21",
  "history": "TH21",
  "brand": "Tam Hùng Kỳ Đài",
- "title": "Hồ Vinh Hoa – Vương Gia Lương",
+ "title": "Hồ Vinh Hoa gặp Vương Gia Lương: đối thủ trên bàn cờ, đồng đội năm 1980",
  "opening": "",
  "seconds": [
   900,
@@ -11,11 +11,132 @@
  ],
  "want": 1112,
  "chapters": {
-  "0": "Ván cờ có thật"
+  "0": "Đối thủ và đồng đội",
+  "1": "Tượng vào trung lộ",
+  "11": "Đổi xe đầu tiên",
+  "13": "Đôi pháo qua sông",
+  "18": "Xe nhập cuộc",
+  "23": "Củng cố đội hình",
+  "27": "Căng thẳng lộ xe",
+  "30": "Pháo vượt ải",
+  "35": "Cửa đổi xe mở",
+  "40": "Ván cờ đổi chiều",
+  "45": "Tốt biên lên đường",
+  "52": "Mã lui giữ thế",
+  "58": "Pháo đổi pháo",
+  "63": "Mã tốt tàn cuộc"
  },
- "windows": [],
- "branches": {},
- "pauses": {},
+ "windows": [
+  [
+   11,
+   12
+  ],
+  [
+   30,
+   32
+  ],
+  [
+   35,
+   39
+  ],
+  [
+   42,
+   44
+  ],
+  [
+   57,
+   59
+  ],
+  [
+   66,
+   70
+  ]
+ ],
+ "branches": {
+  "12": {
+   "line": [
+    "g9e7",
+    "h9h4"
+   ],
+   "text": [
+    "Nếu thay bằng Tượng 7 tiến 5, máy cho thấy Đen dựng tượng vào giữa mà chưa ăn lại xe.",
+    "Đỏ đáp Xe 2 thoái 5, xe rút khỏi đáy địch an toàn và thế cờ nghiêng hẳn về Đỏ."
+   ],
+   "back": "Trở lại ván thật, Mã 7 thoái 8 thu hồi xe và giữ thế cờ gần cân bằng."
+  },
+  "35": {
+   "line": [
+    "h6c6",
+    "h8h0"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo 2 bình 7, máy cho thấy pháo Đỏ cũng rời lộ xe nhưng dừng ở một điểm khác.",
+    "Đen vẫn đáp Xe 8 tiến 8, song máy chấm Đỏ chỉ kém nhẹ, dễ chịu hơn nước đã đi."
+   ],
+   "back": "Quay về ván thật, Pháo 2 bình 8 đã nằm trên bàn, và ưu thế của Đen lớn lên rõ rệt."
+  },
+  "37": {
+   "line": [
+    "b7e7",
+    "g8e7"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo trước bình 5, máy cho thấy Đỏ tung pháo vào lộ giữa mà chưa thu lại xe.",
+    "Đen đáp Mã 7 tiến 5, và thế cờ trong biến này nghiêng hẳn về Đen."
+   ],
+   "back": "Về lại ván thật, Mã 3 thoái 2 ăn xe Đen, cuộc đổi xe khép lại sòng phẳng."
+  },
+  "40": {
+   "line": [
+    "g8f6",
+    "b6i6"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 7 tiến 6, máy cho thấy mã Đen lên gần trung lộ và giữ nguyên sức ép.",
+    "Đỏ đáp Pháo sau bình 1, nhưng thế cờ vẫn nghiêng về Đen."
+   ],
+   "back": "Ván thật lại đi Pháo 3 bình 4, và máy chấm thế cờ trở về gần cân bằng."
+  },
+  "46": {
+   "line": [
+    "i6i5",
+    "i4i5"
+   ],
+   "text": [
+    "Nếu thay bằng Tốt 9 tiến 1, máy cho thấy Đen đẩy tốt biên mà để con mã đứng yên.",
+    "Đỏ đáp Tốt 1 tiến 1, ăn luôn quân tốt ấy và chiếm ưu thế rõ."
+   ],
+   "back": "Trở về ván thật, Mã 6 thoái 4 giữ cho thế cờ gần cân bằng."
+  },
+  "48": {
+   "line": [
+    "e5e4",
+    "e3e4"
+   ],
+   "text": [
+    "Nếu thay bằng Tốt 5 tiến 1, máy cho thấy tốt giữa của Đen vượt sông ngay lập tức.",
+    "Đỏ đáp Tốt 5 tiến 1, ăn quân tốt vừa sang sông, và thế cờ nghiêng hẳn về Đỏ."
+   ],
+   "back": "Ván thật đi Pháo 4 bình 2, nhờ đó Đen giữ được thế gần cân bằng."
+  },
+  "52": {
+   "line": [
+    "d7c5",
+    "a6a7"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 4 tiến 3, máy cho thấy một mã Đen nhảy lên, còn mã biên ở lại chỗ cũ.",
+    "Đỏ đáp Tốt 9 tiến 1, tốt biên ăn luôn con mã ấy và thế cờ nghiêng hẳn về Đỏ."
+   ],
+   "back": "Quay lại ván thật, Mã 1 thoái 2 đưa mã rời điểm nóng, thế cờ vẫn gần cân bằng."
+  }
+ },
+ "pauses": {
+  "12": 5,
+  "46": 5,
+  "52": 5,
+  "68": 5
+ },
  "engine_panel": true,
  "pace": {
   "classes": {
