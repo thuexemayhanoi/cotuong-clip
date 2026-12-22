@@ -1,15 +1,15 @@
-0|B|151 và 179: cùng một ván cờ, mà có hai bản chép dài ngắn khác nhau.
-0|A|Ván đấu có thật này diễn ra ở giải cá nhân toàn quốc năm 1965, tại Ngân Xuyên.
-0|A|Hồ Vinh Hoa, đội Thượng Hải, cầm Đỏ; Vương Gia Lương, đội Hắc Long Giang, cầm Đen.
-0|A|Phim dùng bản 151 lượt, và cả hai bản đều ghi Hồ Vinh Hoa thắng.
-0|A|Máy chỉ chấm sau ván; giờ mời quý vị xem nước đầu tiên.
+0|B|151 và 179: một ván cờ, hai bản chép dài ngắn khác nhau.
+0|A|Ván có thật ở giải cá nhân toàn quốc năm 1965, ở Ngân Xuyên.
+0|A|Hồ Vinh Hoa của Thượng Hải cầm Đỏ, Vương Gia Lương của Hắc Long Giang cầm Đen.
+0|A|Phim dùng bản 151 lượt của kho kỳ phổ, một cuốn sách chép tới 179, cả hai đều ghi Hồ Vinh Hoa thắng.
+0|A|Máy chỉ chấm sau ván; mời quý vị xem nước đầu.
 1|A|Tượng 3 tiến 5, Đỏ mở ván bằng một con tượng, nhường đối phương lộ bài trước rồi mới chọn cách đánh.
 2|A|Pháo 8 bình 5, Đen nhận lời ngay, kéo pháo vào giữa và nhắm quân tốt đầu của Đỏ.
 3|A|Mã 2 tiến 3, mã Đỏ bên cánh phải nhảy lên đỡ tốt giữa, trung lộ có người trông coi.
 4|A|Tốt 7 tiến 1, Đen lấn một bước ở cánh phải của Đỏ, dọn sẵn lối cho con mã còn ở nhà.
 5|A|Tốt 7 tiến 1, Đỏ cũng lấn một bước, nhưng ở cánh bên kia, thành ra mỗi bên giữ một nửa bàn cờ.
 6|A|Pháo 2 bình 3, pháo Đen sang nằm sau tốt nhà, ngắm qua đầu nó vào quân tốt Đỏ vừa tiến.
-7|A|Mã 8 tiến 7, con mã Đỏ còn lại ra quân, đứng ngay phía sau quân tốt đang bị ngắm.
+7|A|Mã 8 tiến 7, con mã Đỏ còn lại ra quân, đứng cùng lộ, phía sau quân tốt đang bị ngắm.
 8|A|Tốt 3 tiến 1, tốt Đen bước tới sát mặt tốt Đỏ, một lời khiêu chiến rất thẳng thừng.
 9|A|Mã 7 tiến 8, Đỏ không ăn tốt mà cho mã vọt ra bờ sông, nhìn sang quân tốt biên của Đen.
 9|A|Nhưng con mã vừa đi cũng để lại một khoảng trống sau lưng, Đen nên khai thác ngay hay chờ?
@@ -124,7 +124,7 @@
 57|B|Từ chỗ bị đuổi, nó thành quân uy hiếp cả hai sĩ, máy chấm nước hay.
 58|A|Tốt 5 tiến 1, tốt giữa Đen bước lên, đứng cạnh con mã Đỏ ở trung tâm.
 58|B|Kém chính xác thêm lần nữa, máy vẫn muốn thấy Mã 6 tiến 5.
-58|A|Hai con mã Đỏ đang đỡ nhau, Đen cần nhanh tay phá thế liên kết ấy chứ không phải đi vòng.
+58|A|Con mã Đỏ ở trung tâm đang đỡ con mã sát cung, Đen cần nhanh tay phá thế ấy chứ không phải đi vòng.
 59|A|Tốt 9 tiến 1, tốt biên Đỏ sang sông, lẳng lặng nhập cuộc từ mép bàn cờ.
 59|B|Quý vị hãy để mắt tới quân tốt này, từ giờ nó có thể đi ngang.
 60|A|Xe 3 tiến 4, xe Đen lại xuống đất Đỏ, nhìn ngang vào khẩu pháo giữa.
@@ -132,7 +132,7 @@
 61|A|Tượng 1 tiến 3, con tượng duy nhất của Đỏ lên bờ sông, đỡ cho pháo giữa.
 61|B|Máy cũng chọn vậy, và điểm số nằm ngay giữa vạch cân bằng.
 62|A|Mã 8 thoái 6, mã Đen quay về, đe con mã Đỏ ở trung tâm và con tượng bên bờ sông.
-62|B|Đen muốn đổi bớt mã, vì đôi mã Đỏ đứng quá gần cung tướng.
+62|B|Nước này mời đổi bớt mã, vì đôi mã Đỏ đang đứng quá gần cung tướng.
 63|A|Tốt 9 tiến 1, Đỏ không lùi mã mà đẩy tốt lên, dọa ngược khẩu pháo Đen ở biên.
 63|B|Bên này đe mã, bên kia đe pháo, không ai chịu nhường nhịp.
 64|A|Mã trước tiến 4, mã Đen ăn mã Đỏ ở trung tâm, tiện đà dọa cả xe lẫn mã còn lại.
@@ -160,7 +160,7 @@
 73|B|Vẫn còn cách giữ tượng ở lại, đó là cho xe sang đỡ bằng Xe 8 bình 3.
 73|A|Tượng ra biên thì sống, song hàng bờ sông bỏ trống, xe Đen mặc sức đi ngang.
 74|A|Xe 3 bình 6, xe Đen quét ngang rồi chiếu thẳng xuống tướng Đỏ, tiếng chiếu đầu tiên của ván.
-74|B|Tướng ra lộ sườn thì phải trả giá như vậy, và Đỏ có 3 cách đáp, cách nào cũng làm đội hình xáo động.
+74|B|Tướng ra lộ sườn thì phải trả giá như vậy, và Đỏ có 3 cách đáp: kéo pháo, lên sĩ hoặc đưa tướng về giữa.
 75|A|Pháo 5 bình 4, pháo Đỏ rời trung lộ về che tướng, lại ngắm được con mã Đen qua đầu chiếc xe.
 75|B|Một công hai việc mà vẫn bị ghi kém chính xác, vì pháo giữa là quân đang gây khó cho Đen.
 75|A|Máy khuyên đơn giản là Tướng 4 bình 5, trở vào giữa cho yên.
@@ -245,7 +245,7 @@
 112|B|Mối đe dọa rất thật, song máy đánh giá kém chính xác.
 112|A|Hướng mạnh hơn là Xe 8 bình 5 ăn tốt giữa kèm chiếu, Đỏ lánh Tướng 5 bình 6 và Đen có thêm một tốt.
 113|C|Pháo 2 thoái 1, pháo Đỏ lùi một bước, mở đường cho xe phía sau chiếu tướng!
-113|C|Nước hay hiếm gặp: pháo đứng đúng chân mã, thế là con mã Đen hết ăn được xe.
+113|C|Nước hay và rất khéo: pháo đứng đúng chân mã, thế là con mã Đen hết ăn được xe.
 113|A|Còn rút Xe 1 thoái 3 thì Đen có Xe 8 thoái 6 bắt đứt khẩu pháo.
 114|A|Sĩ 5 thoái 6, sĩ Đen lui về đáy, chắn giữa xe và tướng.
 114|C|Cửa giữa trước mặt tướng vì thế bỏ trống, và con mã Đỏ bên cánh trái đang chờ đúng lúc này.
@@ -257,7 +257,7 @@
 117|C|Mã 7 thoái 6, mã Đỏ quay lại một bước, chiếu thêm lần nữa!
 117|A|Hai lượt liền cùng một con mã ra đòn, nên có tên Liên Kỵ Thúc Thành.
 117|B|Sau bao nhiêu lượt bị đuổi, giờ tới tướng Đen phải chạy.
-118|A|Tướng 5 bình 4, tướng Đen lánh sang lộ sườn, ngay phía trên con mã Đỏ.
+118|A|Tướng 5 bình 4, tướng Đen lánh sang lộ sườn, đứng cùng lộ với con mã Đỏ, cách đúng một ô.
 118|C|Vị trí ấy nhìn thì yên, nhưng chỉ một khẩu pháo tới sau lưng mã là có chuyện!
 119|A|Pháo 2 thoái 4, pháo Đỏ lùi về bờ sông, từ đây có thể sang lộ sườn, lấy mã làm ngòi đánh tướng.
 119|B|Ý đồ rất hiểm, nhưng máy ghi sai lầm nặng, vì khẩu pháo đáp xuống ngay miệng xe Đen.
@@ -293,9 +293,9 @@
 132|B|Đen dồn xe, pháo, tốt vào trung lộ, tìm một đòn phản công cuối.
 133|A|Tướng 5 bình 6, tướng Đỏ né trước sang lộ sườn, tránh xa đường pháo.
 133|B|Cẩn thận hơi quá, máy đánh giá kém chính xác, trong khi quân tốt giữa vẫn không có ai giữ.
-133|A|Xe 6 thoái 2 là phương án của máy, xe lên đối đầu với pháo ngay.
+133|A|Xe 6 thoái 2 là phương án của máy, xe lùi hai bước, đánh thẳng vào pháo.
 134|A|Pháo 5 tiến 3, pháo Đen bay qua đầu tốt nhà, ăn tốt giữa Đỏ, đúng tên Cờ Hồng Vượt Ải.
-134|B|Ngờ đâu máy ghi sai lầm, vì quân tốt mới là quân nên ăn.
+134|B|Ngờ đâu máy ghi sai lầm, vì nên để con tốt ăn, chứ không phải khẩu pháo.
 134|A|Tốt 5 tiến 1 thì tốt Đen vừa có quân vừa áp sát cung, pháo ở phía sau vẫn yểm trợ.
 135|A|Sĩ 6 thoái 5, sĩ Đỏ lùi vào giữa, đứng cạnh tướng và đỡ cho quân sĩ kia.
 135|B|Đỏ chưa vội ăn tượng, chặn hết đường chiếu của Đen rồi hãy hay.
@@ -339,7 +339,7 @@
 151|A|Kho kỳ phổ dừng đúng ở lượt 151 này, phim dùng bản ấy và kể theo một nguồn.
 151|A|Một cuốn sách tuyển ván của Hồ Vinh Hoa chép tiếp tới lượt 179; cả hai đều ghi Hồ Vinh Hoa thắng.
 151|A|Bài học lớn nhất nằm ở khẩu pháo Đỏ bỏ lại nơi bờ sông: quân biếu không cũng cần soi xem ai được đi nước kế tiếp.
-151|A|Bài học thứ hai là quân tốt biên: đi từng bước nhỏ từ giữa ván, tới tàn cuộc lại là quân tốt duy nhất Đỏ còn giữ.
+151|A|Bài học thứ hai là quân tốt từng đứng ở biên: đi từng bước nhỏ từ giữa ván, tới tàn cuộc lại là quân tốt duy nhất Đỏ còn giữ.
 151|A|Những nhãn đúng sai trong phim do máy ngày nay chấm lại, còn trên bàn năm ấy chỉ có hai người và một thế cờ rất rối.
 151|A|Quý vị nghĩ sao: nếu cầm Đen khi khẩu pháo ấy vừa lùi về bờ sông, quý vị có ăn không?
 151|A|Mời quý vị đăng ký kênh Kỳ Đài Phong Vân và đi tiếp loạt Tam Hùng Kỳ Đài, chặng Hồ Vinh Hoa gặp Vương Gia Lương.
