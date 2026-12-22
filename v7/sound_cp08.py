@@ -3,10 +3,10 @@ import numpy as np
 from scipy.ndimage import maximum_filter1d, uniform_filter1d
 from v6.sfx import SR, bp, lp
 
+from klib.brand_intro import STORM_FRAMES, STRIKES  # số đo mở đầu chỉ đặt ở một nơi
+
 FPS = 30
 BLOCK = SR // FPS
-INTRO_FRAMES = 60
-FLASH_FRAME = 15
 
 
 def unit(x):
@@ -19,32 +19,33 @@ def taper(n, ms=18):
     return np.minimum(1, t / (ms / 1000)) * np.minimum(1, np.maximum(0, (n-1-np.arange(n)) / (SR * ms / 1000)))
 
 
-def thunderclap(seed=8173):
-    """Một tiếng sấm tại khung 15, mây/gió nhẹ trước đó, đuôi tắt đúng 2 giây."""
-    n = INTRO_FRAMES * BLOCK
+def thunder(seed=8173):
+    """Giông mở trận: gió nổi, hai tiếng sét đúng khung STRIKES, sấm rền nối nhau, tắt hẳn trước khi MC nói."""
+    n = STORM_FRAMES * BLOCK
     rng = np.random.default_rng(seed)
     t = np.arange(n) / SR
-    a = FLASH_FRAME * BLOCK
-    u = t[a:] - t[a]
-    # Tầng dưới nghe được cả bằng loa nhỏ, không dựa hoàn toàn vào sub-bass.
-    noise = rng.standard_normal(n)
-    wind = 0.035 * unit(bp(noise, 140, 1200)) * np.sin(np.pi * t / 2) ** 2
-    crack = unit(bp(noise[a:], 450, 9000)) * np.exp(-u*22) * np.minimum(1, u*1700)
-    tail = unit(bp(noise[a:], 32, 270)) * (1-np.exp(-u*36))*np.exp(-u*2.6)
-    body = np.sin(2*np.pi*np.cumsum(58+45*np.exp(-u*6))/SR) * (1-np.exp(-u*28))*np.exp(-u*4.0)
-    event = 0.95*crack + 1.10*tail + 0.23*body
-    out = np.stack([wind, wind*.93],axis=1)
-    out[a:,0] += event
-    out[a:,1] += event*.82
-    for ch, delay, gain in [(0, int(.07*SR), .14),(1,int(.095*SR),.20)]:
-        out[a+delay:,ch] += lp(event[:-delay],1500)*gain
-    # Stereo rumble riêng dưới đuôi, không tạo phát nổ thứ hai.
-    for ch in range(2):
-        d = unit(bp(rng.standard_normal(len(u)), 55, 380))
-        out[a:,ch] += .20*d*(1-np.exp(-u*12))*np.exp(-u*3.2)
-    out *= taper(n, 45)[:,None]
-    out[-int(.25*SR):] *= np.linspace(1,0,int(.25*SR))[:,None]**2
-    return (0.76*unit(out)).astype(np.float32)
+    wind = unit(bp(rng.standard_normal(n), 120, 1100)) * np.sin(np.pi * np.minimum(1, t / t[-1])) ** 1.3
+    out = np.stack([.060 * wind, .052 * np.roll(wind, 700)], axis=1)
+    for k, (frame, level, side) in enumerate(zip(STRIKES, (.86, 1.0), (.82, 1.18), strict=True)):
+        a = frame * BLOCK
+        u = t[:n - a]
+        noise = rng.standard_normal(len(u))
+        # Tiếng sét xé gắt, rồi thân sấm và đuôi rền. Tầng giữa nghe được cả bằng loa điện thoại.
+        crack = unit(bp(noise, 450, 9000)) * np.exp(-u * 20) * np.minimum(1, u * 1700)
+        rip = unit(bp(rng.standard_normal(len(u)), 900, 6000)) * np.exp(-u * 9) * (rng.random(len(u)) > .55) * np.minimum(1, u * 900)
+        tail = unit(bp(noise, 32, 270)) * (1 - np.exp(-u * 36)) * np.exp(-u * 1.9)
+        roll = unit(bp(rng.standard_normal(len(u)), 60, 620)) * (1 - np.exp(-u * 9)) * np.exp(-u * 1.5) * (.7 + .3 * np.sin(2 * np.pi * 3.1 * u + k))
+        body = np.sin(2 * np.pi * np.cumsum(58 + 45 * np.exp(-u * 6)) / SR) * (1 - np.exp(-u * 28)) * np.exp(-u * 3.4)
+        event = level * (.95 * crack + .22 * rip + 1.05 * tail + .42 * roll + .23 * body)
+        out[a:, 0] += event * (2 - side)
+        out[a:, 1] += event * side
+        for ch, delay, gain in ((0, .07, .14), (1, .095, .20)):
+            d = int(delay * SR)
+            out[a + d:, ch] += lp(event[:-d], 1500) * gain
+    out *= taper(n, 45)[:, None]
+    fade = int(.55 * SR)
+    out[-fade:] *= np.linspace(1, 0, fade)[:, None] ** 1.6
+    return (.80 * unit(np.tanh(1.15 * unit(out) * 1.4))).astype(np.float32)
 
 
 def material_hit(kind, seed):
@@ -151,15 +152,18 @@ def long_move_bus(c, total, frame):
     return bus
 
 
-def match_effects(c, total, frame, vocal, intro=False):
-    """Cùng hàm cho V5/score và mẫu QA, sấm luôn chỉ ở frame 0 của giới thiệu."""
+def match_effects(c, total, frame, vocal, storm=False):
+    """Cùng hàm cho V5/score và mẫu QA. `frame` tính từ đầu ván; giông chỉ ở khung 0 của cảnh giới thiệu."""
     if len(vocal)!=total:raise ValueError('Sai số mẫu giọng/bus')
     from .battle_sound import battle_bus, is_battle, room_for_voice
     if is_battle(c):                       # nước ăn quân: tiếng trận đầy đủ, chủ kênh duyệt 22/12/2026
         return battle_bus(c,total,frame)*room_for_voice(vocal)[:,None]
     out=long_move_bus(c,total,frame)
-    if intro:
-        if frame!=0 or c.get('move') or c.get('ply')!=0 or total<INTRO_FRAMES*BLOCK:
-            raise ValueError('Sấm phải nằm trong 60 khung giới thiệu ván')
-        out[:INTRO_FRAMES*BLOCK]+=0.72*thunderclap()
+    if storm:
+        n=STORM_FRAMES*BLOCK
+        if frame!=0 or c.get('move') or c.get('ply')!=0 or total<n:
+            raise ValueError('Giông phải nằm ngay đầu cảnh giới thiệu ván')
+        if np.any(vocal[:n]):
+            raise ValueError('MC không được nói khi đang giông')
+        out[:n]+=.80*thunder()
     return out*voice_duck(vocal)[:,None]

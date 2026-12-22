@@ -95,7 +95,7 @@ def verify(src):
     g = source(plan)
     if plan.get("format") == "long":
         require(
-            900 * 30 <= plan["frames"] - brand_intro.offset(plan) <= (1800 if plan.get("history") else 1200) * 30
+            900 * 30 <= plan["frames"] - brand_intro.overhead(plan) <= (1800 if plan.get("history") else 1200) * 30
             and plan["scenes"][-1]["ply"] == len(g["rows"]),
             "Thời lượng / lượt cuối",
         )
@@ -103,7 +103,7 @@ def verify(src):
         require(40 * 30 <= plan["frames"] <= 60 * 30, "Shorts")
     report = sequence(plan, g)
     if brand_intro.applies(plan):
-        report["opening"] = brand_intro.gate(plan)  # cổng bắt buộc: intro 10 giây, giông 2 giây, giới thiệu ván ≤ 30 giây
+        report["opening"] = brand_intro.gate(plan)  # cổng bắt buộc, số đo ở brand_intro.table()
     _media(src, plan, g, report, CACHE / (src.stem + ".wav"))
 
 
@@ -134,6 +134,9 @@ def _media(src, plan, g, report, wav):
         if c["move"]:
             for h in (8, HIT):
                 probes[c["from_frame"] + h] = (c, h)
+    if brand_intro.offset(plan):  # giông phải thấy thật trong MP4: tia sét và trời đen phủ bàn
+        for k in (*brand_intro.STRIKES, 30, 62):
+            probes[scenes[0]["from_frame"] + k] = (scenes[0], 50)
     vertical = plan.get("format") == "short"
     mae = []
     count = 0
@@ -185,7 +188,7 @@ def _media(src, plan, g, report, wav):
         a0, b0 = brand_intro.samples().astype(float).mean(1), ref[:skip * BLOCK].astype(float).mean(1)
         require(np.dot(a0, b0) / np.linalg.norm(a0) / np.linalg.norm(b0) > 0.99, "Sai nhạc hiệu")
         report.setdefault("opening", {}).update(picture_error=round(max(intro_error), 2), pictures_checked=len(intro_error))
-        scenes = [dict(voice_start=t * RATE // 100, voice_samples=1, move="") for t in (120, 550, 812, 900)] + scenes
+        scenes = [dict(voice_start=t * RATE // 100, voice_samples=1, move="") for t in (120, 550, 812, 900, 1050, 1153)] + scenes
     for c in scenes:
         for t in [
             c["voice_start"] if c["voice_samples"] else None,

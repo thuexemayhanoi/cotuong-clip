@@ -23,6 +23,7 @@ from . import OUT
 from . import history as H
 from . import longform as L
 from .audit import require
+from .brand_intro import SUMMARY_SECONDS, SUMMARY_WORDS
 from .mix import words
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -37,7 +38,7 @@ WPS = 4.37  # tốc độ đọc đo trên các tập trước (từ/giây)
 TARGET_WORDS = {"opening": 22, "middle": 55, "key": 115}
 SPAN = (900, 1790)  # đề bài: 15–30 phút; chừa 10 giây cho sai số giọng
 MIN_BRANCHES = 4
-INTRO_WORDS, OUTRO_WORDS = 100, 150  # giới thiệu ván tối đa 30 giây (chủ kênh, 22/12/2026)
+INTRO_WORDS, OUTRO_WORDS = SUMMARY_WORDS, 150  # GIỚI THIỆU VÁN, số đo đặt ở brand_intro.py
 
 
 def sh(cmd, log=None):
@@ -151,7 +152,7 @@ WINDOWS (câu C chỉ ở đây): tối đa 6 đoạn, chọn quanh các lượt
 """
     p1 = head + f"""
 PHẦN 1/2: viết khối json cho CẢ TẬP (title, chapters phủ tới lượt {n}, windows, pauses, 6 đến 10 branches) và khối text CHỈ cho lượt 0 đến {split}.
-Lượt 0 TỐI ĐA {INTRO_WORDS} từ, 5 đến 6 câu, đọc hết trong 30 giây (vượt là bị cổng QA chặn; trước đó đã có intro 10 giây): câu móc theo tiêu đề; ván có thật; hai kỳ thủ và quê; máy chỉ chấm sau ván; mời vào nước đầu.
+Lượt 0 là phần GIỚI THIỆU VÁN, tóm tắt trận đấu: TỐI ĐA {INTRO_WORDS} từ, 5 đến 6 câu, đọc hết trong {SUMMARY_SECONDS} giây (vượt là bị cổng QA chặn). Trước đó video đã có INTRO KÊNH và GIÔNG do máy tự chèn, MC không nói ở hai phần này, nên KHÔNG viết lời cho chúng và không tả sấm sét. Nội dung lượt 0: câu móc theo tiêu đề; ván có thật; hai kỳ thủ và quê; máy chỉ chấm sau ván; mời vào nước đầu.
 Phần còn lại dời sang các lượt sau, xen vào lượt trung cuộc ít biến, mỗi lượt một ý, vẫn đúng bảng nhịp: cách kỳ phổ ghi sự kiện và nguồn kỳ phổ (theo dòng lượt 0); các câu Bối cảnh đã kiểm (nói đúng như nguồn, nêu cả chỗ nguồn không thống nhất); giới thiệu loạt {BRAND} và sở trường Pháo đầu của Lâm Dịch Tiên theo tiểu sử.
 Tỷ lệ theo số từ: A khoảng 60%, B khoảng 30%, C khoảng 10% (C chỉ trong windows).
 """
@@ -610,7 +611,7 @@ def left_segments(code):
     sc = tl["scenes"]
     segs = []
     if not sc[0].get("move"):
-        a = sc[0]["from_frame"]  # sau intro thương hiệu 10 giây
+        a = sc[0]["from_frame"]  # sau INTRO KÊNH; "intro" ở đây là toàn cảnh 3D, không phải INTRO KÊNH
         segs.append(("intro", 0, a, min(sc[0]["to_frame"], a + INTRO3D)))
     for c in sc:
         if c.get("move") and c["kind"] == "main":

@@ -39,7 +39,7 @@ def make(code, f0=None, f1=None, jobs=None, watermark=True, tag=None):
         load_owner()
     tl = json.loads(timeline.read_text())
     if (f0 or 0) < offset(tl):
-        raise ValueError("Phim dài có intro thương hiệu 10 giây: trọn ván dựng bằng `klib.ldt final` hoặc `klib.studio`; "
+        raise ValueError("Phim dài có INTRO KÊNH và GIÔNG ở đầu: trọn ván dựng bằng `klib.ldt final` hoặc `klib.studio`; "
                          f"v6.make chỉ dựng đoạn từ khung {offset(tl)}")
     f0 = 0 if f0 is None else f0
     f1 = tl["frames"] if f1 is None else f1
@@ -103,6 +103,8 @@ def clip_timeline(tl, ep):
         if c.get("move"):
             scene["move"] = c["move"]
             scene["hit_frame"] = max(a, landing_frame(c, HIT)) - a
+        elif c.get("caption_frame") is not None:
+            scene["caption_frame"] = max(a, c["caption_frame"]) - a
         scenes.append(scene)
     return dict(frames=b - a, scenes=scenes)
 

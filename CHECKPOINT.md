@@ -1,4 +1,10 @@
-# LDT-CP15 • 22/12/2026 • Mở đầu chuẩn cho video dài: intro 10 giây → giông → giới thiệu ván ≤ 30 giây • Chủ kênh duyệt intro bản 4
+# LDT-CP16 • 22/12/2026 • GIÔNG 3 giây tách riêng khỏi lời giới thiệu, đồng bộ số đo giữa mã, QA, tài liệu và đề bài • Chủ kênh yêu cầu
+- Thứ tự chuẩn: INTRO KÊNH 10 giây → GIÔNG 3 giây (trời đen phủ kín bàn cờ, hai tia sét rạch ngang, MC im lặng, chưa có phụ đề) → GIỚI THIỆU VÁN tối đa 30 giây → nước đầu, chậm nhất giây 43. Thay cho bản CP15 (giông 2 giây chạy chồng lên lời, nước đầu trước giây 40).
+- Số đo chỉ còn một nơi: `klib/brand_intro.py`. `AGENTS.md`, `v7/QA-MO-DAU.md`, đề bài `klib.ldt brief` và `system.txt` có kiểm thử bắt phải khớp mã. Tên gọi thống nhất ở `v7/QA-MO-DAU.md`.
+- Timeline phối bằng mã CP08 hoặc CP15 không còn hợp lệ cho video dài mới: phối lại tiếng và timeline.
+- **Chưa làm:** chưa dựng tập dài nào với phần mở đầu này; chủ kênh chưa nghe duyệt tiếng sấm mới. Không đăng.
+
+# LDT-CP15 • 22/12/2026 • (Thứ tự và số giây ĐÃ THAY bởi LDT-CP16) Mở đầu chuẩn cho video dài: intro 10 giây → giông → giới thiệu ván ≤ 30 giây • Chủ kênh duyệt intro bản 4
 - Luật và cổng: `AGENTS.md` mục "Mở đầu video dài", `v7/QA-MO-DAU.md`, mã `klib/brand_intro.py`. Áp tự động cho mọi video dài dựng mới; Shorts và video đã giao không đổi.
 - Intro `assets/brand/mo-man-10s.mp4`: nhạc hiệu tự soạn, hình dựng từ bộ quân 3D của kho, mã ở `v7/brand/`.
 - Đề bài cho người viết (`klib.ldt brief`) đổi: lượt 0 từ khoảng 480 từ xuống tối đa 100 từ, bối cảnh dời vào trong ván.
@@ -24,7 +30,7 @@
 
 # GỘP NHÁNH • 22/12/2026 • `main` gồm đủ V6, V7 CP08, Shorts khai cuộc và phụ đề theo nước • Chủ kênh yêu cầu gộp
 - Đã gộp `pilot-portrait-move-cue`, `codex/v7-han-so-cinema` (CP07–CP08) và `codex/opening-shorts-20261221` (lô 01–03) vào `main`. Hai chỗ trùng ở `klib/studio.py` và `klib/parallel.py`: giữ cả hai phần. Từ nay làm việc trên `main`.
-- **Thay đổi khi dựng mới phim dài:** có 2 giây giông mở trận, tiếng đánh trận theo quân, và phụ đề của câu gắn với nước đi chỉ hiện khi quân đã đáp (`hit_frame`, trễ 16 khung) để không lộ kết quả. Dựng lại LD01–LD03 sẽ mang cả ba thay đổi, không chỉ ô 3D.
+- **Thay đổi khi dựng mới phim dài:** có giông mở trận (số đo hiện hành ở LDT-CP16), tiếng đánh trận theo quân, và phụ đề của câu gắn với nước đi chỉ hiện khi quân đã đáp (`hit_frame`, trễ 16 khung) để không lộ kết quả. Dựng lại LD01–LD03 sẽ mang cả ba thay đổi, không chỉ ô 3D.
 - Đã kiểm: 156 kiểm thử Python, 8 kiểm thử Node; dựng thử 150 khung LD03 lượt 73 đủ ba khung và tiếng; khung 60 của cảnh mở sạch mây; nhãn "ĐANG ĐI QUÂN" đổi đúng khi quân đáp ở bản dọc.
 - **Chưa làm:** chưa dựng trọn tập nào bằng bản gộp; chủ kênh chưa nghe duyệt tiếng CP08; 48/57 Shorts Matrix chưa dựng. Không đăng.
 

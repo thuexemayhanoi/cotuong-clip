@@ -560,17 +560,17 @@ def estimate(n_plies, lines, branches):
 
 
 def opening_seconds(code):
-    """Ước giây giới thiệu ván: mọi câu ở lượt 0, trước nước đầu."""
+    """Ước giây GIỚI THIỆU VÁN: mọi câu ở lượt 0, từ hết giông tới nước đầu."""
     return estimate(0, [(k, tone, text) for k, tone, text in load_script(code) if k == 0], [])
 
 
 def check_opening(code):
     """Chặn trước khi tổng hợp giọng. Cổng đo thật nằm ở score.mix và videoqa."""
-    from .brand_intro import GAME_INTRO_SECONDS
+    from .brand_intro import SUMMARY_SECONDS
 
     seconds = opening_seconds(code)
-    require(seconds <= GAME_INTRO_SECONDS,
-            ("Giới thiệu ván quá 30 giây", code, round(seconds, 1), "rút bớt câu ở lượt 0 hoặc dời sang lượt sau"))
+    require(seconds <= SUMMARY_SECONDS,
+            (f"Giới thiệu ván quá {SUMMARY_SECONDS} giây", code, round(seconds, 1), "rút bớt câu ở lượt 0 hoặc dời sang lượt sau"))
     return round(seconds, 1)
 
 

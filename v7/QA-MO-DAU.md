@@ -2,31 +2,62 @@
 
 Chủ kênh duyệt ngày 22/12/2026. Áp cho mọi video dài dựng mới có hai đối thủ. Shorts và video đã giao trước đó không đổi.
 
-| Thời điểm | Nội dung | Cổng kiểm |
+| Thứ tự | Phần | Giây | Khung (30 fps) | Người xem thấy và nghe | MC nói? |
+|---|---|---|---|---|---|
+| 1 | INTRO KÊNH | 0–10 | 0–299 | Tệp cố định `assets/brand/mo-man-10s.mp4`: trận 3D, nhạc hiệu, tên kênh | Không |
+| 2 | GIÔNG | 10–13 | 300–389 | Trời đen phủ kín bàn cờ, 2 tia sét rạch ngang bàn, tiếng sấm | Không, chưa có phụ đề |
+| 3 | GIỚI THIỆU VÁN | 13 tới chậm nhất 43 | 390 tới chậm nhất 1289 | Trời quang, MC tóm tắt trận đấu, tối đa 30 giây | Có |
+| 4 | NƯỚC ĐẦU TIÊN | chậm nhất giây 43 | chậm nhất khung 1290 | Ván cờ bắt đầu | Có |
+
+Ba phần nối nhau, không chồng lên nhau. Số đo chỉ đặt ở `klib/brand_intro.py`. Bảng trên in bằng `python -m klib.brand_intro`; `klib/test_brand_intro.py` báo lỗi nếu tài liệu, đề bài và mã lệch nhau.
+
+## Tên gọi, để không hiểu lầm
+| Gọi là | Nghĩa | Trong mã |
 |---|---|---|
-| 0:00–0:10 | Intro thương hiệu: nhạc hiệu tự soạn, trận 3D, bàn 2D và tên kênh | Đúng tệp đã duyệt (SHA-256), đủ 300 khung, hình và nhạc khớp tệp gốc |
-| 0:10–0:12 | Giông sấm trên bàn cờ, báo vào trận | Bắt đầu đúng khung 300, tiếng sấm ở khung 315, sạch mây từ khung 360 |
-| 0:10–0:40 | Giới thiệu ván (chạy cùng lúc với giông) | Tối đa 30 giây = 900 khung, đo trên timeline thật sau khi có giọng |
-| Chậm nhất 0:40 | Nước đi đầu tiên của ván | Khung bắt đầu của lượt 1 không quá 1.200 |
+| INTRO KÊNH | 10 giây nhạc hiệu và tên kênh, giống nhau ở mọi video | `brand_intro.FRAMES`, khóa `brand_intro` của timeline |
+| GIÔNG | 3 giây trời đen và sấm sét trên bàn cờ, báo vào trận | `brand_intro.STORM_FRAMES`, `STRIKES`; hình `klib/storm_intro.py`, tiếng `v7/sound_cp08.thunder` |
+| GIỚI THIỆU VÁN | MC tóm tắt trận đấu, tối đa 30 giây | `brand_intro.SUMMARY_FRAMES`; kịch bản là các dòng `0|...` (lượt 0) |
+| Toàn cảnh 3D | Đoạn 3D đầu tiên ở cột trái, chạy cùng lúc với GIÔNG và GIỚI THIỆU VÁN | `kind: "intro"` trong `left3d.json`. Không phải INTRO KÊNH |
+| Khai cuộc | Những nước đầu của ván | `opening` trong mã. Không phải phần mở đầu video |
+
+## Ai làm phần nào
+- **Máy tự làm:** INTRO KÊNH và GIÔNG. Không ghép tay, không viết lại mã sấm sét, không viết lời cho hai phần này.
+- **Người viết kịch bản:** GIỚI THIỆU VÁN. 5–6 câu, không quá 100 từ: câu móc, ván có thật (hoặc AI đấu AI), hai kỳ thủ, vai trò của máy, mời vào nước đầu. Không tả sấm sét.
+
+## GIÔNG trông và nghe thế nào
+- Trời đen kéo ngang từ trái qua, phủ kín bàn cờ trong khoảng 0,4 giây. Quân chỉ còn bóng mờ.
+- Tia sét thứ nhất ở giây 10,5, tia thứ hai ở giây 11,5, đều rạch suốt bề ngang bàn. Tiếng sét nổ đúng khung có tia sét, sấm rền nối tới hết giông.
+- Trời quang dần trong 0,7 giây cuối. Khung 390 bàn cờ trở về nguyên bản, MC bắt đầu nói và phụ đề bắt đầu hiện.
+- Chỉ phủ bàn cờ, không phủ cột trái, cột phải. Mỗi giây tối đa một chớp, không nháy trắng cả màn hình.
 
 ## Cổng nằm ở đâu
-1. `python -m klib.longform opening <MÃ>`: ước từ kịch bản, chưa tốn giọng đọc. `klib.ldt tune` và `klib.ldt voice` tự gọi.
+1. `python -m klib.longform opening <MÃ>`: ước GIỚI THIỆU VÁN từ kịch bản, chưa tốn giọng đọc. `klib.ldt tune` và `klib.ldt voice` tự gọi.
 2. `klib.score.mix` và `klib.studio`: đo thật khi phối tiếng, dừng ngay nếu quá 30 giây, trước khi dựng 3D.
-3. `klib.videoqa`: so 8 khung intro và nhạc hiệu trong MP4 với tệp gốc, ghi mục `opening` vào `.qa.json`.
+3. `klib.videoqa`: so trong MP4 thật 8 khung INTRO KÊNH, nhạc hiệu, hai khung có tia sét và hai khung trời đen; ghi mục `opening` vào `.qa.json`.
 4. `klib.ldqa`: thiếu mục này thì không chấm điểm.
 
-## Khi bị chặn vì giới thiệu dài
-Rút lượt 0 còn 5–6 câu, không quá 100 từ: câu móc, ván có thật (hoặc AI đấu AI), hai kỳ thủ, vai trò của máy, mời vào nước đầu. Nguồn kỳ phổ, tiểu sử và bối cảnh dời sang lượt trung cuộc ít biến, mỗi lượt một ý. Không tăng tốc giọng, không nới cổng.
+## Khi bị chặn
+| Báo lỗi | Cách sửa |
+|---|---|
+| Giới thiệu ván quá 30 giây | Rút lượt 0 còn 5–6 câu. Nguồn kỳ phổ, tiểu sử, bối cảnh dời sang lượt trung cuộc ít biến, mỗi lượt một ý. Không tăng tốc giọng, không nới cổng |
+| Thiếu intro kênh hoặc timeline theo chuẩn cũ | Phối lại tiếng và timeline bằng mã mới nhất của `main`, rồi dựng lại 3D và hình |
+| MC hoặc phụ đề chen vào lúc đang giông | Không sửa tay timeline. Phối lại tiếng và timeline |
 
-Kịch bản viết trước ngày này đều có phần giới thiệu dài 48–145 giây (B01, B02, C01, C02, TH01–TH20, LD01–LD04). Video đã giao giữ nguyên; muốn dựng lại thì phải rút lượt 0 trước. LD04 đang chờ chủ kênh cũng vậy (ước 136 giây).
+Kịch bản viết trước ngày này đều có lượt 0 dài 48–145 giây (B01, B02, C01, C02, TH01–TH20, LD01–LD04). Video đã giao giữ nguyên; muốn dựng lại thì phải rút lượt 0 trước. LD04 đang chờ chủ kênh cũng vậy (ước 136 giây).
 
 ## Kỹ thuật
-- Intro là phần đầu của Master Timeline: cảnh đầu của ván có `from_frame = 300`. Phụ đề, mốc chạm quân, ô 3D trái, chương YouTube, SEO và OCR tự dời theo. Khóa `brand_intro` trong timeline ghi số khung và SHA-256. Timeline cũ không có khóa này nên giữ nguyên.
-- Nhạc hiệu được đưa về cùng mức to với phần ván trước khi master, để cả phim cùng −14 LUFS.
-- Thủy vân XQW1 phủ cả 10 giây intro.
+- Cả ba phần nằm trong Master Timeline: cảnh đầu của ván có `from_frame = 300`, `caption_frame = 390`. Phụ đề, mốc chạm quân, ô 3D trái, chương YouTube, SEO và OCR tự dời theo. Timeline cũ không có khóa `brand_intro` nên giữ nguyên.
+- Giới hạn 15–30 phút tính riêng phần ván, không gồm 13 giây INTRO KÊNH và GIÔNG.
+- Nhạc hiệu được đưa về cùng mức to với phần ván trước khi master, để cả phim cùng −14 LUFS. Nhạc nền hạ xuống khi đang giông.
+- Thủy vân XQW1 phủ cả INTRO KÊNH.
 - `v6.make` chỉ dựng đoạn từ khung 300 trở đi; trọn ván dựng bằng `klib.ldt final` hoặc `klib.studio`.
-- Đổi intro: thay `assets/brand/mo-man-10s.mp4`, cập nhật SHA-256 trong `klib/brand_intro.py`, chủ kênh duyệt lại. Mã dựng intro ở `v7/brand/` và `v6/web/battle/js/intro.js`:
+- Đổi INTRO KÊNH: thay `assets/brand/mo-man-10s.mp4`, cập nhật SHA-256 trong `klib/brand_intro.py`, chủ kênh duyệt lại. Mã dựng ở `v7/brand/` và `v6/web/battle/js/intro.js`:
   `node v7/brand/capture.mjs <thư mục> 1920 1080 0 269 1` rồi `python -m v7.brand.film <thư mục> <ra.mp4>` (cần gói `musescore-general-soundfont` và FluidSynth; bộ tiếng không đưa vào Git).
 
 ## Đã kiểm ngày 22/12/2026
-Chạy bộ mã hóa thật với intro và 9 giây ván mẫu, có thủy vân thử: 570 khung đủ PTS, sai số hình intro 3,3 (ngưỡng 9), tương quan tiếng 0,994, trễ 0 ms, giông vào đúng khung 300, chạy lại dùng được đệm. Chưa dựng trọn tập dài nào với phần mở đầu này; chủ kênh chưa yêu cầu làm video.
+Chạy bộ mã hóa thật với INTRO KÊNH, GIÔNG và 10 giây ván mẫu (một câu đọc thật, thủy vân thử), rồi qua `videoqa` và master:
+- 677 khung đủ PTS; INTRO KÊNH sai số hình 3,3 (ngưỡng 9); 11 mẫu bàn cờ gồm 4 khung giông, sai số tối đa 6,3 (ngưỡng 14).
+- Tương quan tiếng 0,995, trễ 0 ms. Master −14,0 LUFS, đỉnh −1,9 dBTP.
+- Phụ đề đầu tiên hiện đúng 00:00:13,000, không có chữ nào lúc đang giông.
+
+Chưa dựng trọn tập dài nào với phần mở đầu này. Chủ kênh chưa nghe duyệt tiếng sấm mới.

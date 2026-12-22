@@ -15,7 +15,7 @@ Loạt tập dài 15–30 phút trên kênh Kỳ Đài Phong Vân. Mỗi tập t
 1. `klib/records/THxx.json`: chuỗi nước chuẩn và các nguồn (site, url, note, moves, ends_at, result). Chạy `python -m klib.history verify THxx`.
 2. `python -m klib.history analyse THxx` (niêm phong `out/v5/history/THxx/seal.json`), sau đó `audit`.
 3. `klib/scripts/ep/THxx.json` (`source: history/THxx`, `history`, `brand`, `seconds`). Chạy `python -m klib.longform deep THxx`, rồi `facts`.
-4. Viết lời qua API theo 2 phần. Sau đó `python -m klib.longform check THxx` → `build` → TTS → `studio` → `videoqa` → `master`.
+4. Viết lời qua API theo 2 phần. Lượt 0 là GIỚI THIỆU VÁN, tối đa 30 giây, không quá 100 từ; INTRO KÊNH và GIÔNG do máy tự chèn (`v7/QA-MO-DAU.md`). Sau đó `python -m klib.longform check THxx` → `build` → TTS → `studio` → `videoqa` → `master`.
 
 ## Kho kỳ phổ đã khảo sát (17/12/2026)
 
