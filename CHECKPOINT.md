@@ -1,3 +1,9 @@
+# LDT-CP11 • 22/12/2026 • Ô 3D cột trái đổi sang góc "bàn cờ vua" • Chủ kênh duyệt mẫu tĩnh và yêu cầu hợp nhất
+- Lý do: chủ kênh thấy ô 3D khó theo dõi. Nay máy đặt cao, đứng yên, thấy trọn bàn ô kem và nâu; vệt vàng chỉ đường đi, đế đỏ/xanh phân phe, vòng đỏ khi chiếu; ăn quân thì tiến nhẹ rồi lùi về. Bàn 2D V5, bảng máy chấm, quân 3D, đòn đánh, tiếng và nhịp không đổi.
+- Mã: `v6/web/battle/js/boardView.js`, sân `hanso_ban`, `klib.ldt.left_episode` (hậu tố `_ban1`). Trở lại mẫu B: `XQ_LEFT3D=can`.
+- Đã kiểm: mọi nước thật của LD01–LD03 theo độ dài đoạn đã giao, quân đi, quân bị bắt và Tướng bị chiếu luôn trong khung (`klib/test_left3d.py`). Dựng thử 5 đoạn qua đường ống của kho: lệch va chạm 0 khung, khoảng 0,31–0,45 s/khung trên máy 2 lõi (llvmpipe).
+- **Chưa làm:** LD01–LD03 đã giao vẫn là góc cũ. Muốn đổi phải chạy lại `battle3d`, `final` và QA trên máy còn `out/v5` của tập đó. Chưa chấm lại Vision QA. Không đăng.
+
 # V7 CP06 • 19/12/2026 • Duyệt bảy pha chiến đấu • Chưa nghiệm thu
 - Nối CP05 `3935a24` trên nhánh `codex/v7-han-so-cinema`. Bản 42 giây gồm 7 pha bắt theo kỳ phổ thật dùng CP06. LD01 196,8 giây và bản 720p giữ CP05. Dùng `XQ_CLOSEUP=1` để thử lớp mới với tập dài. Chưa đo toàn bộ tập ở chế độ này.
 - Thêm giáp vai và cổ áo, cơ ngựa, bóng theo khớp chân, góc sau vai và phép tính tầm với cho Tướng, Sĩ, Mã, Tốt. Đã sửa hiện tượng giật khi chỉnh hướng cổ tay và kích vượt điểm đỡ. Tách giai điệu theo quân, thêm tiếng đất sỏi và phản xạ hai kênh. Ghi tiến độ mỗi 24 khung, thử khôi phục cảnh Mã thành công.

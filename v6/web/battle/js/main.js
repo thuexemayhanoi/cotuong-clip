@@ -8,6 +8,7 @@ import { buildUnit, buildProjectile, UNIT_TYPES, UNIT_NAMES } from './units.js';
 import { Choreographer } from './choreo6.js';
 import { CameraDirector6 } from './camera6.js';
 import { MoveFocus } from './moveFocus.js';
+import { BoardView } from './boardView.js';
 import { FX } from './fx.js';
 import { clipFor, samplePose, applyPose } from './clips6.js';
 import { sqToVec, FILES, clamp } from './util.js';
@@ -61,7 +62,7 @@ window.setup = async function (ep) {
   const projectiles = {};
   const choreo = new Choreographer(ep, units, fx, field, { projectiles });
   for (const pj of Object.values(projectiles)) { pj.mesh = buildProjectile(pj.side); pj.mesh.visible = false; scene.add(pj.mesh); }
-  const focus = ep.focusMove ? new MoveFocus(ep, units, scene, fx) : null;
+  const focus = ep.boardView ? new BoardView(ep, units, scene, fx, ep.boardView === true ? {} : ep.boardView) : ep.focusMove ? new MoveFocus(ep, units, scene, fx) : null;
   S = { ep, focus, W, H, renderer, scene, field, camera, director, fx, units, choreo, canvas, lastPos: {} };
   renderer.compile(scene, camera);
   const gl = renderer.getContext();
@@ -156,7 +157,7 @@ window.renderAt = function (tReal, quality = 0.92) {
     height: (id) => units[id]?.height,
   };
   const pose = S.focus ? S.focus.frame(camera, t) : director.apply(s, t, ctx);
-  const hidden = S.ep.noOccluders ? [] : hideOccluders(S.focus?.event || s.params || {}, pose.target);
+  const hidden = S.ep.noOccluders || S.ep.boardView ? [] : hideOccluders(S.focus?.event || s.params || {}, pose.target);
   renderer.render(scene, camera);
   for (const o of hidden) { if (o.restore) o.restore(); else o.visible = true; }
   window.lastStats = { t: tReal, tWorld: +t.toFixed(3), shot: S.focus ? 'focus' : s.shot, triangles: renderer.info.render.triangles, calls: renderer.info.render.calls,
