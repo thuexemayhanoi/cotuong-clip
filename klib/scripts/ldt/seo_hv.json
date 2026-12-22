@@ -26,7 +26,7 @@
    "pháo đầu bình phong mã",
    "kỳ phổ cờ tướng"
   ],
-  "angle": "Ván đấu có thật ở Giải mời 5 tỉnh thành tại Hàng Châu năm 1960, Hồ Vinh Hoa cầm Đen thắng Vương Gia Lương. Một quân tốt cột 7 qua sông, đuổi xe, hạ mã rồi bước thẳng vào cung Đỏ.",
+  "angle": "Ván đấu có thật ở Giải mời 5 tỉnh thành tại Hàng Châu năm 1960, Hồ Vinh Hoa cầm Đen thắng Vương Gia Lương. Một quân tốt cột 7 qua sông, đuổi xe, hạ mã rồi bước thẳng vào cung Đỏ. Về cờ tướng khai cuộc, đây là pháo đầu gặp bình phong mã.",
   "ask": "Nếu cầm Đỏ lúc đôi pháo Đen vừa sang sông, quý vị có đẩy tốt cột 3 như trong ván không?"
  },
  "TH23": {
@@ -58,7 +58,7 @@
    "kỳ phổ 1963"
   ],
   "angle": "Ván đấu có thật năm 1963, pháo đầu gặp bình phong mã. Theo máy chấm lại, nước xe Đỏ lùi về hàng đáy đuổi pháo ở hiệp 18 làm thế cờ từ ngang nhau nghiêng rõ về Đen.",
-  "ask": "Nếu cầm Đỏ ở hiệp 18, quý vị sẽ lùi xe đuổi pháo hay cho mã nhảy lên bờ sông?"
+  "ask": "Thử tư duy cờ tướng của mình: nếu cầm Đỏ ở hiệp 18, quý vị sẽ lùi xe đuổi pháo hay cho mã nhảy lên bờ sông?"
  },
  "TH25": {
   "title": "Đông Bắc Hổ ra đòn: Vương Gia Lương hạ Hồ Vinh Hoa bằng mũi pháo giữa",
@@ -73,12 +73,12 @@
    "cờ tướng tấn công",
    "Tam Hùng Kỳ Đài"
   ],
-  "angle": "Ván đấu năm 1963, kho kỳ phổ ghi nhãn giải đồng đội (tên giải chưa kiểm được). Vương Gia Lương cầm Đỏ, sau hai lần chậm nhịp ở hàng đáy vẫn dồn được pháo vào trung lộ, nhảy mã làm ngòi chiếu và thắng khi kỳ phổ dừng ở lượt 69, theo một nguồn.",
+  "angle": "Ván đấu năm 1963, kho kỳ phổ ghi nhãn giải đồng đội (tên giải chưa kiểm được). Vương Gia Lương cầm Đỏ, sau hai lần chậm nhịp ở hàng đáy vẫn dồn được pháo vào trung lộ, nhảy mã làm ngòi chiếu và thắng khi kỳ phổ dừng ở lượt 69, theo một nguồn. Một ván cờ tướng hay về sức nặng của khẩu pháo ở trung lộ.",
   "ask": "Ở lượt 62, thay vì cho tốt bước ngang, Đen có nên đưa mã chạy trước không?"
  },
  "TH26": {
   "title": "Vị giám khảo của các nhà vô địch: Vương Gia Lương gặp Hồ Vinh Hoa năm 1964",
-  "hook": "CHƯA TỪNG VÔ ĐỊCH",
+  "hook": "GIÁM KHẢO NHÀ VÔ ĐỊCH",
   "keyword": "cờ tướng cơ bản",
   "extra_tags": [
    "Hồ Vinh Hoa",
@@ -88,7 +88,7 @@
    "ván cờ tướng",
    "cờ tướng kịch tính"
   ],
-  "angle": "Ván đấu có thật năm 1964, kho kỳ phổ ghi nhãn giải 5 tỉnh thành: Vương Gia Lương cầm Đen kém quân suốt trung cuộc rồi lật được thế cờ trước Hồ Vinh Hoa. Theo một bài viết, người chưa lần nào vô địch cá nhân toàn quốc này từng được gọi là vị giám khảo của các nhà vô địch.",
+  "angle": "Ván đấu có thật năm 1964, kho kỳ phổ ghi nhãn giải 5 tỉnh thành: Vương Gia Lương cầm Đen kém quân suốt trung cuộc rồi lật được thế cờ trước Hồ Vinh Hoa. Theo một bài viết, người chưa lần nào vô địch cá nhân toàn quốc này từng được gọi là vị giám khảo của các nhà vô địch. Người đang học cờ tướng cơ bản có thể rút ra một bài: đừng để hai con tượng rời khỏi nhau.",
   "ask": "Lúc bị pháo Đen ngắm, con mã trái của Đỏ nên lùi về góc cung hay lùi ra biên? Quý vị chọn nước nào, và vì sao?"
  },
  "TH27": {
@@ -104,7 +104,7 @@
    "đánh cờ mù",
    "kỳ phổ cờ tướng"
   ],
-  "angle": "Ván đấu có thật ở Giải đồng đội toàn quốc Trung Quốc năm 1977, Vương Gia Lương cầm Đỏ thắng Hồ Vinh Hoa. Một quân tốt cột 7 đi từ khai cuộc tới tận nước cuối cùng, tự tay bắt sĩ và tượng trong cung Đen.",
+  "angle": "Ván đấu có thật ở Giải đồng đội toàn quốc Trung Quốc năm 1977, Vương Gia Lương cầm Đỏ thắng Hồ Vinh Hoa. Một quân tốt cột 7 đi từ khai cuộc, qua cờ tàn, tới tận nước cuối cùng, tự tay bắt sĩ và tượng trong cung Đen.",
   "ask": "Ở lượt mã Đen ăn tốt cột 3, quý vị sẽ dùng mã như trong ván hay dùng pháo như máy?"
  },
  "TH28": {
@@ -137,7 +137,7 @@
    "song mã tấn công"
   ],
   "angle": "Ván đấu có thật ở giải đồng đội toàn quốc Trung Quốc năm 1980, chỉ 25 hiệp và 7 quân bị ăn. Đôi mã Đen của Hồ Vinh Hoa tràn qua giữa bàn, rồi một cú nhảy dọa cùng lúc xe và pháo Đỏ khép lại kỳ phổ.",
-  "ask": "Dừng hình ở thế cuối, cầm Đỏ, quý vị sẽ cứu xe hay cứu pháo trước?"
+  "ask": "Rèn tư duy chơi cờ tướng: dừng hình ở thế cuối, cầm Đỏ, quý vị sẽ cứu xe hay cứu pháo trước?"
  },
  "TH30": {
   "title": "Năm Đỏ được đi trước, Hồ Vinh Hoa vẫn cầm Đen hạ Vương Gia Lương",
@@ -152,7 +152,7 @@
    "pháo đầu",
    "Tam Hùng Kỳ Đài"
   ],
-  "angle": "Giải đồng đội toàn quốc Trung Quốc năm 1981 ở Triệu Khánh, giải mà Đỏ bắt đầu được đi trước thay cho Đen. Đỏ dùng pháo đầu, nhưng một chiếc xe rẽ lệch một lộ và đòn hiến mã của Đen đổi hướng ván cờ; kỳ phổ 102 lượt theo một nguồn.",
+  "angle": "Giải đồng đội toàn quốc Trung Quốc năm 1981 ở Triệu Khánh, giải mà Đỏ bắt đầu được đi trước thay cho Đen. Đỏ dùng pháo đầu, nhưng một chiếc xe rẽ lệch một lộ và đòn hiến mã của Đen đổi hướng ván cờ; kỳ phổ 102 lượt theo một nguồn. Quý vị học cờ tướng có thể xem kỹ lượt 28 và lượt 30: tốt bước ngang làm ngòi, rồi hiến mã.",
   "ask": "Ở lượt 97, nếu cầm Đỏ, quý vị sẽ ăn quân sĩ cuối cùng hay để pháo ở lại giữ nhà?"
  },
  "TH31": {
@@ -167,7 +167,7 @@
    "phi tượng cục",
    "Tam Hùng Kỳ Đài"
   ],
-  "angle": "Cúp Thượng Hải năm 1982, cùng năm Trung Quốc phong đợt đầu 2 đặc cấp đại sư, trong đó có Hồ Vinh Hoa. Con mã Đỏ bị treo nhiều nhịp trong lúc hai xe Đỏ phá sĩ cung Đen, đôi bên đổi xe rồi vào tàn cuộc nghiêng về Đen; kỳ phổ 82 lượt theo một nguồn.",
+  "angle": "Một trận cờ tướng hay ở Cúp Thượng Hải năm 1982, cùng năm Trung Quốc phong đợt đầu 2 đặc cấp đại sư, trong đó có Hồ Vinh Hoa. Con mã Đỏ bị treo nhiều nhịp trong lúc hai xe Đỏ phá sĩ cung Đen, đôi bên đổi xe rồi vào tàn cuộc nghiêng về Đen; kỳ phổ 82 lượt theo một nguồn.",
   "ask": "Nếu cầm Đỏ, ở lượt nào quý vị sẽ rút con mã cánh phải về nơi an toàn?"
  },
  "TH32": {
@@ -183,7 +183,7 @@
    "cờ tướng 1982",
    "Tam Hùng Kỳ Đài"
   ],
-  "angle": "Giải đồng đội toàn quốc Trung Quốc năm 1982: Hồ Vinh Hoa đi sau, một quân tốt cánh trái bước từng nhịp, lần lượt ăn pháo, tượng và sĩ rồi mở đường cho xe. Kỳ phổ 60 lượt theo một nguồn, ghi Đen thắng.",
+  "angle": "Giải đồng đội toàn quốc Trung Quốc năm 1982: Hồ Vinh Hoa đi sau, một quân tốt cánh trái bước từng nhịp, lần lượt ăn pháo, tượng và sĩ rồi mở đường cho xe. Kỳ phổ 60 lượt theo một nguồn, ghi Đen thắng. Bình luận cờ tướng từng nước, có máy chấm lại sau ván.",
   "ask": "Đỏ nên dừng cuộc đua tốt từ lúc nào để kịp quay về che cánh trái?"
  },
  "TH33": {
@@ -220,7 +220,7 @@
  },
  "TH35": {
   "title": "Bên nào còn cửa thắng? Vương Gia Lương đấu Hồ Vinh Hoa ở Cúp Tam Sở 1982",
-  "hook": "AI CÒN CỬA THẮNG",
+  "hook": "BÊN NÀO THẮNG?",
   "keyword": "cách chơi cờ tướng",
   "extra_tags": [
    "Hồ Vinh Hoa",
@@ -228,9 +228,9 @@
    "Tam Hùng Kỳ Đài",
    "Cúp Tam Sở 1982",
    "cờ tàn mã tốt",
-   "cờ tàn pháo tốt"
+   "cờ tàn mã pháo"
   ],
-  "angle": "Ván đấu có thật ở Cúp Tam Sở năm 1982, Vương Gia Lương cầm Đỏ và Hồ Vinh Hoa cầm Đen hòa sau 141 lượt. Từ sau lượt 112 không còn quân nào bị ăn: hai mã một tốt gặp mã pháo một tốt, sĩ tượng hai bên còn nguyên.",
+  "angle": "Ván đấu có thật ở Cúp Tam Sở năm 1982, Vương Gia Lương cầm Đỏ và Hồ Vinh Hoa cầm Đen hòa sau 141 lượt. Từ sau lượt 112 không còn quân nào bị ăn: hai mã một tốt gặp mã pháo một tốt, sĩ tượng hai bên còn nguyên. Quý vị tìm hiểu cách chơi cờ tướng ở tàn cuộc có thể xem hai bên giữ đủ sĩ tượng tới nước cuối.",
   "ask": "Khi đôi mã Đỏ đã đứng sóng đôi trước cung Đen, quý vị có cho con mã giữa quay về không, hay còn cách nào giữ sức ép?"
  },
  "TH36": {
@@ -245,7 +245,7 @@
    "vương gia lương đặc cấp đại sư",
    "thí tốt chiếu tướng"
   ],
-  "angle": "Ván Vương Gia Lương cầm Đỏ hòa Hồ Vinh Hoa sau 139 lượt ở Giải đồng đội toàn quốc 1985, kể ngược từ nước cuối: tượng Đỏ ăn mã Đen. Theo máy, bên Đỏ hai lần hơn rất xa rồi để vuột, tới cờ tàn thì Đen lại nhỉnh hơn.",
+  "angle": "Ván Vương Gia Lương cầm Đỏ hòa Hồ Vinh Hoa sau 139 lượt ở Giải đồng đội toàn quốc 1985; phim mở đầu bằng nước cuối cùng: tượng Đỏ ăn mã Đen. Theo máy, bên Đỏ hai lần hơn rất xa rồi để vuột, tới cờ tàn thì Đen lại nhỉnh hơn.",
   "ask": "Ở lượt mã Đỏ ăn pháo rồi mất luôn mã, quý vị sẽ ăn như trong ván hay lùi về giữ đôi mã?"
  },
  "TH37": {
@@ -261,7 +261,7 @@
    "tam bộ hổ",
    "kỳ phổ cờ tướng"
   ],
-  "angle": "Ván hòa có thật ở Giải đồng đội toàn quốc Trung Quốc năm 1986, Vương Gia Lương cầm Đỏ, Hồ Vinh Hoa cầm Đen. Hai sai lầm liền nhau quanh cặp tượng Đen đưa thế cờ nghiêng đi rồi lại về cân bằng.",
+  "angle": "Ván hòa có thật ở Giải đồng đội toàn quốc Trung Quốc năm 1986, Vương Gia Lương cầm Đỏ, Hồ Vinh Hoa cầm Đen. Hai sai lầm liền nhau quanh cặp tượng Đen đưa thế cờ nghiêng đi rồi lại về cân bằng. Phim bình luận cờ tướng theo từng lượt và chỉ ra chỗ máy nghĩ khác người.",
   "ask": "Cầm Đỏ ở đoạn hai sai lầm liền nhau, quý vị sẽ xuống ăn tượng ngay hay ở lại cứu con mã?"
  },
  "TH38": {

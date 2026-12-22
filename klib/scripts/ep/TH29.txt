@@ -26,7 +26,7 @@
 14|B|Trông rất tự nhiên, thế mà máy lại đánh dấu nước kém chính xác, và cán cân nghiêng nhẹ sang Đỏ.
 14|A|Lựa chọn của máy là Xe 9 bình 8, tức là cho chiếc xe bên kia ra quân, bởi cánh đó mới là nơi đang nóng.
 14|A|Ở đấy Đỏ có cả mã lẫn pháo dồn về một phía, còn Đen chỉ có một con mã trông cho khẩu pháo.
-14|B|Nếu chiếc xe bên ấy ra kịp, Đỏ có tiến Mã 2 tiến 1 ăn tốt biên thì Đen cũng đủ sức chống đỡ.
+14|B|Nếu chiếc xe bên ấy ra kịp, Đỏ có đi Mã 2 tiến 1 ăn tốt biên thì Đen cũng đủ sức chống đỡ.
 14|A|Còn bây giờ, khẩu pháo Đỏ bị nhắm vẫn có pháo bên kia đỡ qua đầu con mã, nên Đen chưa ăn được gì.
 15|A|Xe 1 tiến 1, chiếc xe cuối cùng của Đỏ rời góc, đúng quân mà máy chờ từ trước.
 15|B|Nhấc lên một hàng là đủ để nó nhìn suốt chiều ngang trận địa nhà, sẵn sàng sang bất cứ cánh nào.
@@ -77,7 +77,7 @@
 28|C|Khai Hỏa Đôi Bờ! Pháo 1 tiến 4, ám khí Đen bay qua đầu tốt nhà, hạ con tốt biên của Đỏ bên kia sông!
 28|A|Số tốt trở lại bằng nhau, mỗi bên còn 4 tốt, nhưng chất lượng chỗ đứng thì đã lệch.
 28|B|Máy cũng chọn nước này, và phần hơn của Đen từ mức nhỉnh nhẹ lên thành rõ ràng.
-29|A|Pháo trước tiến 1, khẩu pháo Đỏ ở tuyến trên nhích thêm một bước, đứng sau con mã xung kích tính từ biên vào.
+29|A|Pháo trước tiến 1, khẩu pháo Đỏ ở tuyến trên nhích thêm một bước, đứng kề con mã xung kích, về phía biên.
 29|C|Nó mượn đúng con mã ấy làm ngòi để ngắm sang con tốt đầu của Đen, quân này lúc này không ai giữ.
 29|A|Đen vừa ăn tốt xong, giờ lại bị dọa tốt; quý vị cầm Đen thì đỡ thụ động, hay tìm được nước nào vừa đỡ vừa đánh?
 30|C|Pháo 1 thoái 2! Khẩu pháo Đen lùi về, mượn chính con tốt nhà làm ngòi, ngắm thẳng chiếc xe Đỏ!

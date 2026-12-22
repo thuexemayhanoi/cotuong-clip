@@ -191,7 +191,7 @@
 60|A|Nếu đi sâu bằng Xe 3 tiến 5, xe Đen sẽ chạm tới sát hàng đáy, khép vòng vây quanh cung Đỏ.
 60|A|Máy cho Đỏ đánh lạc hướng bằng Xe 1 bình 3, nhưng Đen vẫn đi trước một nhịp.
 60|A|Đuổi mã thì mã chạy, mà chỗ nó chạy tới lại tốt hơn chỗ cũ.
-60|B|Dù vậy đôi xe Đen đã ở cả bên này sông, nhà Đỏ bắt đầu chật chội.
+60|B|Dù vậy đôi xe Đen đều đã qua sông, nhà Đỏ bắt đầu chật chội.
 61|A|Mã 1 tiến 3, con mã Đỏ nhảy vào trong, có con tượng giữa đỡ ở phía sau.
 61|A|Đứng cạnh sông và hướng lên phía trước, nó tìm lại được chút sinh khí.
 61|B|Quân Đỏ còn đủ cả xe, mã, pháo, thứ thiếu là một mục tiêu chung.
