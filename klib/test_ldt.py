@@ -115,15 +115,22 @@ def test_th_brief_belongs_to_its_series(stage, tmp_path):
         assert not re.search(r"Lâm Dịch Tiên|Trung Pháo|\bquê\b|Shorts", text)
         assert "Đỏ Hồ Vinh Hoa (đội Thượng Hải), Đen Vương Gia Lương (đội Hắc Long Giang)" in text
         assert "theo một nguồn" in text and "loạt Tam Hùng Kỳ Đài, kênh Kỳ Đài Phong Vân" in text
-        assert "BẢNG CHỐNG LẶP" not in text
+        assert "CHỐNG LẶP" not in text
     assert f"TỐI ĐA {SUMMARY_WORDS} từ" in p1 and f"trong {SUMMARY_SECONDS} giây" in p1 and "trước giây 43" in p1 and '"có thật"' in p1
     assert "ĐĂNG KÝ KÊNH" in p2 and "bình luận" in p2 and "bài học" in p2
 
 
 def test_th_brief_includes_the_shared_table(stage, tmp_path):
-    (tmp_path / "hv_chong_lap.md").write_text("| TH21 | câu móc riêng |\n")
-    for text in th_brief(stage, tmp_path, "TH21")[0]:
-        assert "| TH21 | câu móc riêng |" in text and "CHỈ kể chuyện tiểu sử được giao cho TH21" in text
+    table = (SCRIPTS / "hv_chong_lap.md").read_text()
+    (tmp_path / "hv_chong_lap.md").write_text(table)
+    for text in th_brief(stage, tmp_path, "TH23")[0]:
+        assert "Chuyện riêng: Một ván, hai độ dài" in text and "Kiểu câu móc: Con số: 151 và 179." in text and "- TH23: kho cụt" in text
+        assert "## Luật lời" in text and "| TH16 | Nhà vô địch năm 1977" in text and "CHỈ kể chuyện tiểu sử được giao cho TH23" in text
+        assert "Đông Bắc Hổ" not in text and "http" not in text and "dự phòng" not in text
+    for code in S.TH.codes:
+        assert f"## Phần giao riêng cho {code}" in ldt.apart_for(code, table)
+    with pytest.raises(ValueError, match="chống lặp"):
+        ldt.apart_for("TH21", table.replace("| TH21 |", "| TH99 |"))
 
 
 @pytest.mark.parametrize("code", S.TH.codes)

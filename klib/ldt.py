@@ -251,6 +251,26 @@ def closing(code):
         f"(Chỉ để tránh nói sai, tuyệt đối không đưa vào lời: kết quả ván kế là {result}.)\n"
 
 
+def apart_for(code, text):
+    """Phần của bảng chống lặp (hv_chong_lap.md) cần cho một tập: luật lời, bảng 1 (đã dùng ở tập cũ) nguyên văn,
+    còn bảng 2 và mục nguồn lệch chỉ lấy dòng của tập này. Nguồn (URL) bỏ vì không đọc thành lời."""
+    out = []
+    for part in re.split(r"(?m)^(?=## )", text)[1:]:
+        title, _, body = part.partition("\n")
+        if title.startswith("## 2"):
+            rows = [[x.strip() for x in l.strip().strip("|").split("|")] for l in body.splitlines() if l.startswith("|")]
+            mine = [r for r in rows if r[0] == code]
+            require(len(mine) == 1 and len(mine[0]) == len(rows[0]), ("Bảng chống lặp thiếu hoặc sai dòng của tập", code))
+            out.append(f"## Phần giao riêng cho {code}\n" + "\n".join(
+                f"- {k}: {v}" for k, v in zip(rows[0], mine[0]) if k not in ("Tập", "Nguồn")))
+        elif title.startswith("## 3"):
+            mine = [l for l in body.splitlines() if l.startswith(f"- {code}:")]
+            out += ["## Chỗ nguồn lệch của ván này\n" + "\n".join(mine)] if mine else []
+        elif not title.startswith("## 4"):
+            out.append(part.strip())
+    return "\n\n".join(out)
+
+
 def brief_hv(code):
     """Đề bài hai phần cho TH21–TH38: hai kỳ thủ cố định, mỗi ván một nguồn kỳ phổ, nhịp theo budget()."""
     s = series(code)
@@ -274,9 +294,11 @@ def brief_hv(code):
     branches = f"{min(few, len(deep))} đến {min(many, len(deep))}"
     table = WORK / "hv_chong_lap.md"
     apart = "" if not table.exists() else f"""
-BẢNG CHỐNG LẶP CỦA CẢ LOẠT (câu móc, chuyện tiểu sử được giao, câu kết của từng tập):
-{table.read_text().strip()}
-Tập này là {code}. Dùng câu móc, chuyện và câu kết giao cho {code}; KHÔNG trùng câu móc hay câu kết của tập khác; CHỈ kể chuyện tiểu sử được giao cho {code}, không kể chuyện của tập khác. Số và năm trong chuyện chỉ dùng được khi có trong facts; số nào không có trong facts thì nói bằng lời không có số.
+=== CHỐNG LẶP ===
+{apart_for(code, table.read_text())}
+
+Tập này là {code}: dùng đúng kiểu câu móc và kiểu câu kết được giao; KHÔNG trùng câu móc hay câu kết của tập khác; CHỈ kể chuyện tiểu sử được giao cho {code}. Số và năm trong chuyện chỉ dùng khi có trong facts của lượt 0; không có thì nói bằng lời không có số. Cột Lưu ý không đọc thành lời.
+=== HẾT CHỐNG LẶP ===
 """
     head = f"""MÃ TẬP: {code} (loạt {s.brand}, kênh {s.channel})
 Ván có thật: Đỏ {red['name']} (đội {red['team']}), Đen {black['name']} (đội {black['team']}).
@@ -308,7 +330,7 @@ Tỷ lệ theo số từ: A khoảng 60%, B khoảng 30%, C khoảng 10% (C ch�
 PHẦN 2/2: phần 1 (khối json và lời lượt 0 đến {split}) đã viết xong, nằm trong file {code.lower()}_out1.txt. KHÔNG viết lại json, KHÔNG lặp lời phần 1.
 Chỉ viết MỘT khối ```text cho lượt {split + 1} đến {n}, nối mạch kể, đúng bảng nhịp. Câu hỏi trước lượt dừng (nếu lượt dừng thuộc phần này) đặt ở cuối lượt liền trước.
 Nếu phần 1 chưa nói kỳ phổ theo một nguồn thì phần này phải nói.
-Lượt {n} có thêm khoảng {OUTRO_WORDS} từ câu kết, theo thứ tự: kỳ phổ dừng ở đâu và kết quả ghi nhận như dòng lượt 0; bài học của ván, rút từ đúng thế cờ vừa kể; nhắc nhãn của máy là cái nhìn ngày nay; mời khán giả bình luận nước đáng nhớ nhất; mời ĐĂNG KÝ KÊNH "{s.channel}"; chào loạt "{s.brand}". {lead}
+Lượt {n} có thêm khoảng {OUTRO_WORDS} từ câu kết, theo thứ tự: kỳ phổ dừng ở đâu và kết quả ghi nhận như dòng lượt 0; bài học của ván, rút từ đúng thế cờ vừa kể; nhắc nhãn của máy là cái nhìn ngày nay (cả tập chỉ nói ý này một lần); mời khán giả bình luận bằng một câu hỏi cụ thể về đúng ván này (không hỏi chung nước nào đáng nhớ nhất); mời ĐĂNG KÝ KÊNH "{s.channel}"; chào loạt "{s.brand}". {lead}
 {secret}"""
     WORK.mkdir(parents=True, exist_ok=True)
     (WORK / f"{code.lower()}_brief1.txt").write_text(p1)
