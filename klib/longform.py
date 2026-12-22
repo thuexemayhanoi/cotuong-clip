@@ -586,6 +586,14 @@ def check_sources(texts, h):
     require(not claim, ("Lời nói quá số nguồn kỳ phổ", claim and claim.group()))
 
 
+def check_name(code, lines, data):
+    """Bắt tên MC ngay ở kịch bản và hồ sơ tập, trước khi tốn công tổng hợp giọng."""
+    from .namegate import require_clean, strings
+
+    require_clean([(f"{code}.txt lượt {k}", t) for k, _, t in lines], "kịch bản")
+    require_clean(strings(data), f"{code}.json")
+
+
 def check(code):
     data = spec(code)
     g = game(data)
@@ -593,6 +601,7 @@ def check(code):
     n = len(rows)
     base = facts(data, g)
     lines = load_script(code)
+    check_name(code, lines, data)
     plies = [k for k, _, _ in lines]
     require(plies == sorted(plies) and plies[0] == 0 and plies[-1] == n, "Lượt phải tăng dần từ 0 tới hết ván")
     if history_mode(g):

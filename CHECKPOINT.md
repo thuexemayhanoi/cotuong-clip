@@ -1,3 +1,8 @@
+# LDT-CP19 • 22/12/2026 • Gộp nốt PR #2, đồng bộ luật nguồn kỳ phổ vào AGENTS.md • Chủ kênh yêu cầu
+- PR #2 (17/12, chặn tên MC) đã được `klib/namegate.py` thay bằng bản mạnh hơn. Gộp nhánh theo bản `main`, không giữ `klib/public_guard.py` để khỏi có hai cổng. Lấy lại một điểm hay: `longform check` bắt tên MC ngay ở kịch bản và hồ sơ tập.
+- Luật nguồn kỳ phổ, ngoại lệ Hồ – Vương và chống làm lại ván cũ nay có trong `AGENTS.md`, `LICENSE_REGISTER.md`, `SERIES_TAMHUNG.md`.
+- Sau mốc này không còn nhánh nào chứa thay đổi chưa vào `main`.
+
 # LDT-CP18 • 22/12/2026 • Ván Hồ Vinh Hoa – Vương Gia Lương chỉ cần một nguồn kỳ phổ; chặn làm lại ván cũ • Chủ kênh quyết
 - Ngoại lệ nằm ở `klib.history.ONE_SOURCE`; cặp khác vẫn 2 nguồn. Ván một nguồn thì lời đọc và mô tả phải nói rõ, có cổng trong `longform check`.
 - Hồ sơ mới trùng nước đi với tập đã làm thì `klib.history` dừng và báo mã tập.
