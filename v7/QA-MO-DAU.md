@@ -61,4 +61,4 @@ Chạy bộ mã hóa thật với INTRO KÊNH, GIÔNG và 10 giây ván mẫu (m
 - Tương quan tiếng 0,995, trễ 0 ms. Master −14,0 LUFS, đỉnh −1,9 dBTP.
 - Phụ đề đầu tiên hiện đúng 00:00:13,000, không có chữ nào lúc đang giông.
 
-Chưa dựng trọn tập dài nào với phần mở đầu này. Chủ kênh chưa nghe duyệt tiếng sấm mới.
+Chưa dựng trọn tập dài nào với phần mở đầu này. Tiếng sét thu thật (CC0) được chủ kênh nghe thử và cho đưa vào kho ngày 22/12/2026.

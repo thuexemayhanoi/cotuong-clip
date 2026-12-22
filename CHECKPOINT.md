@@ -1,6 +1,7 @@
 # LDT-CP17 • 22/12/2026 • Tiếng GIÔNG dùng bản thu sét thật CC0 thay tiếng tổng hợp • Chủ kênh yêu cầu tiếng sét hay hơn
 - `assets/brand/giong-3s.flac` (3 giây giông + 2 giây rền dưới lời MC), dựng bằng `v7/brand/giong.py`, nguồn trong `LICENSE_REGISTER.md`. Hình, mốc sét và thời lượng GIÔNG không đổi.
 - Bản cũ dồn năng lượng dưới 250 Hz nên loa điện thoại gần như không phát được. Bản mới mạnh ở 250–2000 Hz; kiểm thử chặn quay lại bản cũ.
+- Chủ kênh nghe thử và cho đưa lên ngày 22/12/2026, chấp nhận dùng mẫu thu âm CC0 cho riêng tiếng sét.
 - Tiếng và timeline đã phối trước CP17 vẫn hợp lệ, nhưng muốn có tiếng sét mới thì phối lại.
 
 # LDT-CP16 • 22/12/2026 • GIÔNG 3 giây tách riêng khỏi lời giới thiệu, đồng bộ số đo giữa mã, QA, tài liệu và đề bài • Chủ kênh yêu cầu
