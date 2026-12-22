@@ -1,0 +1,137 @@
+```text
+31|A|Sĩ 4 tiến 5, Đỏ lên sĩ ngay, và kẽ hở ở hai góc cung được khép lại.
+31|A|Giờ thì quân sĩ còn lại đã có thêm một chỗ dựa, cú thí xe ban nãy không còn nữa.
+31|B|Nói tới Vương Gia Lương, làng cờ còn nhắc một vai trò khác: người thầy của lớp kỳ thủ trẻ Hắc Long Giang.
+32|A|Pháo 2 tiến 2, pháo Đen bước lên bờ sông, chờ một chiếc ngòi để bắn ngang sang cánh phải.
+32|A|Mục tiêu là quân tốt Đỏ đã qua sông, đang làm bình phong cho mã.
+32|B|Máy lại muốn Đen lên Sĩ 4 tiến 5 trước, củng cố nhà cửa rồi mới tính chuyện bắn phá.
+33|A|Tốt 7 tiến 1, Đỏ đẩy tốt cánh trái, vừa tránh chiếc xe Đen nằm bên cạnh, vừa định mở lối.
+33|B|Máy ghi nước kém chính xác, bởi quân tốt tránh được xe này thì lại chui vào tầm xe kia.
+33|A|Chiếc xe Đen ở bờ sông đang nhìn suốt hàng ngang, và giữa nó với quân tốt không có vật cản nào.
+33|A|Gợi ý của máy là Tốt 3 tiến 1, cho tốt cánh phải lấn sâu thêm, gây sức ép ngay lên nhà Đen.
+33|A|Chỗ mạnh nhất của Đỏ nằm bên phải, thế mà nhịp quý lại tiêu ở bên trái.
+33|B|Phần nhỉnh nhẹ Đỏ gìn giữ từ đầu trung cuộc đến đây coi như hết.
+34|A|Tượng 3 tiến 5, tượng Đen vào giữa, vừa che tướng vừa dòm quân tốt Đỏ bên kia bờ sông.
+34|A|Một quân phòng thủ mà đặt được câu hỏi cho đối phương thì nước đi ấy có lời.
+34|B|Còn quân tốt lẻ ở cánh trái của Đỏ, Đen cứ để đó, chưa cần ăn vội.
+35|A|Tốt 3 bình 2, tốt Đỏ bước ngang né tượng, nhường lộ thẳng cho mã và xe phía sau.
+35|A|Nước này khớp với lựa chọn của máy, dù cán cân đã nhích sang Đen một chút.
+35|B|Trong số học trò của Vương Gia Lương có Triệu Quốc Vinh, Tôn Chí Vĩ và Trương Hiểu Bình, những cái tên quen thuộc của cờ Hắc Long Giang.
+36|A|Sĩ 4 tiến 5, sĩ Đen lên giữa, và bộ khung sĩ tượng của Đen đã đứng ngay ngắn.
+36|A|Nhà đã yên thì hai chiếc xe ở tiền tuyến có thể thoải mái hoạt động.
+36|B|So với mười nước trước, trận địa Đen kín hơn hẳn, còn bên Đỏ mã, xe và tốt đang dồn hết sang một cánh.
+37|A|Xe 2 bình 4, xe Đỏ vào lộ sườn, đứng ngay phía trên xe Đen và thách đổi.
+37|A|Sau lưng xe Đỏ là con mã sẵn sàng bắt lại, còn xe Đen thì đang đứng một mình.
+37|B|Đen phải chọn: đổi xe để giảm nhịp, hay rời đi và mang theo chút lợi lộc.
+38|C|Xe 6 bình 3, xe Đen rời đi và cuỗm luôn quân tốt cánh trái!
+38|B|Cú đánh này có tên Kéo Lưới Thu Binh: xe quét ngang phần sân đối phương, lấy tốt mà không bị bắt lại.
+38|A|Đỏ còn 3 tốt, Đen còn 4, và chiếc xe vẫn nhìn suốt hàng ngang về phía con mã.
+38|A|Quan trọng hơn, con đường của quân tốt Đen ở cánh ấy từ nay không còn ai chặn.
+39|B|Pháo 8 bình 6, pháo Đỏ chen vào giữa xe Đen và quân sĩ, dựa lưng vào sĩ giữa.
+39|A|Khẩu pháo đứng im từ đầu ván cuối cùng cũng có việc, và máy đánh giá nước hay.
+39|A|Hai xe Đen đang chĩa vào bên trái cung Đỏ, một chiếc nhắm sĩ, một chiếc nhắm con tượng ở hàng đáy.
+39|A|Khẩu pháo đặt ở đây chặn đứng chiếc thứ nhất, đồng thời giăng sẵn một cái bẫy.
+39|A|Ai ăn nó bằng xe sẽ bị quân sĩ bắt lại, mà mất xe lấy pháo thì lỗ nặng.
+39|C|Phòng tuyến Đỏ mỏng, nhưng vẫn còn gai!
+40|A|Tốt 3 tiến 1, quân tốt Đen bên cánh trái bắt đầu cuộc hành trình của mình.
+40|A|Xin quý vị để mắt tới nó, vì đây chính là nhân vật tôi đã nhắc ở đầu phim.
+40|B|Bước đầu tiên đã sinh lợi: tốt làm ngòi, khẩu pháo bờ sông lập tức nhắm sang quân tốt Đỏ ở cánh phải.
+41|B|Mã 3 tiến 2, mã Đỏ băng qua sông, đứng kề xe nhà và nhìn vào cung tướng Đen.
+41|A|Lộ phía sau nó vừa mở, chiếc xe Đỏ bên dưới nhìn thẳng tới con tượng góc của Đen.
+41|A|Đỏ bỏ mặc quân tốt đang bị pháo nhắm để đổi lấy tốc độ tấn công.
+41|B|Mã Đỏ sắp có đường nhảy vào sát tướng, Đen cần đưa quân nào về để canh cửa?
+42|A|Pháo 2 thoái 3, pháo Đen bỏ quân tốt trước mặt, lùi một mạch về đứng cùng hàng với sĩ giữa.
+42|B|Máy gọi đây là nước hay, một nước lùi mà giữ được cả góc nhà.
+42|A|Từ chỗ mới, pháo mượn quân sĩ làm ngòi và canh đúng ô mà con mã Đỏ định nhảy tới để chiếu.
+42|A|Nghĩa là con mã đứng gần cung tướng nhưng lối vào đẹp nhất đã có người gác.
+42|C|Bỏ mồi ngon để giữ cửa, một nước lùi trầm như núi!
+43|A|Tốt 2 bình 3, tốt Đỏ bước ngang trở lại, chuẩn bị cùng xe và mã ép góc phải.
+43|A|Cái dở là nó lại đứng chắn ngay trước chiếc xe nhà đang nhìn lên con tượng Đen.
+43|B|Máy thích Xe 4 bình 3 hơn, cho hai xe chồng lên một lộ, sức nặng dồn thẳng vào góc ấy.
+44|A|Xe 3 bình 5, xe Đen chuyển vào trục giữa, nhìn con tượng Đỏ và che luôn cho tốt đầu nhà.
+44|A|Một chỗ đứng mà gánh cả công lẫn thủ, đúng kiểu xe trung lộ.
+44|B|Và khi xe rời đi, lối tiến cho quân tốt cánh trái cũng thông.
+45|A|Tốt 3 tiến 1, tốt Đỏ lên đứng cùng hàng với xe và mã, ba quân dàn thành một hàng ngang bên đất Đen.
+45|A|Nhìn vào cánh phải, ai cũng thấy Đỏ đông quân.
+45|B|Điểm yếu là chưa quân nào chạm được tới tướng, trong khi pháo và đôi sĩ Đen vẫn trực sẵn.
+46|A|Tốt 3 tiến 1, bên kia bàn cờ, quân tốt Đen cũng vừa sang sông.
+46|A|Hai quân tốt ở hai cánh cùng chạy ngược chiều nhau, mỗi quân nhắm một cung tướng.
+46|B|Khác biệt nằm ở chỗ đi cùng tốt Đen là cặp xe đã vào sâu, còn bạn đường của tốt Đỏ đang bị kìm chân.
+47|A|Tốt 3 tiến 1, tốt Đỏ xuống thêm một bước, tiến gần con tượng góc của Đen.
+47|B|Theo máy, nước này kém chính xác, vì Đỏ đang đua một cuộc đua mà mình chậm chân hơn.
+47|A|Nước cần thiết là Xe 3 tiến 3, đem xe lên bờ sông tranh chấp với chiếc xe Đen ở trung lộ.
+47|A|Đổi được một xe thì sức công phá của Đen giảm một nửa, còn quân tốt có thể đi sau.
+47|A|Đáng tiếc là chiếc xe Đỏ ấy vẫn nằm yên ở hàng dưới, đứng sau lưng quân tốt mà chờ.
+47|B|Trong khi đó, quân tốt Đen chỉ còn cách khẩu pháo Đỏ đúng một nhịp chuẩn bị.
+48|A|Tốt 3 tiến 1, tốt Đen xuống đứng sát bên chiếc xe nhà, từ đây nhìn thẳng vào hàng phòng ngự cuối của Đỏ.
+48|B|Một nước hay trong mắt máy, dù quân di chuyển chỉ là quân nhỏ nhất bàn cờ.
+48|A|Khẩu pháo Đỏ bên dưới không có đường lui dễ chịu, vì nó đang phải che cho quân sĩ phía sau.
+48|A|Cái ghim tạo ra từ chiếc xe trên cùng lộ đến giờ mới phát huy hết tác dụng.
+49|A|Tốt 3 tiến 1, tốt Đỏ vẫn đi, áp ngay dưới chân con tượng góc của Đen.
+49|B|Đây là sai lầm nặng, và ván cờ từ chỗ còn giằng co chuyển sang thế nghiêng hẳn về Đen.
+49|A|Bắt được con tượng thì cũng quý, nhưng Đỏ cần thêm một nước nữa, mà nước ấy sẽ không đến kịp.
+49|C|Hai mũi tốt chạy đua, và chỉ một mũi về đích đúng giờ!
+49|B|Lượt của Đen, quý vị sẽ đuổi con mã Đỏ, giữ tượng, hay có một nước mạnh hơn?
+50|C|Tốt 3 tiến 1, quân tốt Đen áp sát khẩu pháo Đỏ, đòn chí mạng từ người lính bé nhất!
+50|B|Lại thêm một nước hay, và lần này máy thấy Đen thắng thế rõ rệt.
+50|A|Pháo rời đi thì xe Đen xuống ăn sĩ, chiếu tướng; pháo ở lại thì tốt ăn pháo.
+50|A|Bắt quân tốt cũng không được, vì chẳng quân Đỏ nào với tới nó.
+51|C|Mã 2 tiến 4, con mã Đỏ lao vào chiếu tướng, một cú thí quân liều lĩnh!
+51|A|Đen chỉ có đúng 1 cách đáp, đó là dùng sĩ giữa bắt mã.
+51|B|Máy coi đây là nước kém chính xác, bởi mất mã xong, Đỏ cũng chỉ giật lại được một quân sĩ.
+51|A|Phương án của máy là Tốt 3 bình 4, đưa tốt vào cạnh cung tướng và giữ con mã lại để phối hợp.
+51|A|Thế nhưng cả ở phương án ấy, khẩu pháo Đỏ vẫn mất và Đen vẫn hơn hẳn.
+51|A|Nói cách khác, cú thí mã làm tình hình xấu thêm, chứ gốc rễ khó khăn đã có từ mấy nước trước.
+52|C|Sĩ 5 tiến 6, sĩ Đen quật ngã con mã cuối cùng của Đỏ!
+52|A|Đỏ còn 2 xe, 1 pháo, mà khẩu pháo thì đang nằm dưới chân quân tốt Đen.
+52|B|Đổi lại, sĩ giữa đã rời chỗ, cung tướng Đen lần đầu có khoảng trống cho xe Đỏ khai thác.
+53|A|Xe 4 tiến 1, xe Đỏ ăn sĩ, xuống sát cung và đứng cạnh con tượng giữa của Đen.
+53|B|Máy ghi nước hay: trong hoàn cảnh ấy, lấy lại được chút vốn và duy trì sức ép là cách tốt nhất.
+53|A|Đen còn 1 sĩ, và nó đang bị chính chiếc xe này nhắm từ xa.
+53|A|Nếu Đỏ dùng Tốt 3 bình 4 thay vì ăn sĩ, Đen cũng đáp Tốt 3 bình 4, ăn pháo mà chưa mất gì thêm.
+53|A|Chỉ cần được đi liền hai nước, Đỏ có thể gây sóng gió lớn quanh cung tướng Đen.
+53|B|Tiếc cho Đỏ, cờ tướng không cho ai đi liền hai nước.
+54|C|Tốt 3 bình 4, quân tốt Đen ăn pháo, chiến lợi phẩm đầu tiên của chuyến đi!
+54|B|Tất nhiên máy xếp vào nước hay, vì thế trận bên cánh trái của Đỏ vỡ từ đây.
+54|A|Quân sĩ giữa có thể ăn tốt, nhưng ăn xong thì chiếc xe Đen ngay phía trên sẽ bắt sĩ và áp vào cung.
+54|A|Đỏ còn 2 xe và 3 tốt; Đen còn 2 xe, 1 mã, 1 pháo cùng 4 tốt.
+54|A|Chênh nhau trọn hai quân lớn, Đỏ chỉ còn trông vào tốc độ của đôi xe.
+54|C|Và quân tốt kia vẫn chưa chịu dừng chân!
+55|A|Tốt 3 bình 4, tốt Đỏ ngoặt vào cạnh cung, đe quân sĩ cuối cùng của Đen.
+55|B|Máy đánh giá là sai lầm, vì tướng Đỏ đang ngồi đúng trên trục mà Đen sắp đánh vào.
+55|A|Ngay phía trước tướng là tượng giữa, và con tượng ấy cùng lúc bị cả xe lẫn tốt Đen nhìn thấy.
+55|A|Tốt rẽ ngang có mặt hay là mở lộ cho chiếc xe phía dưới, nhưng cái hay ấy đến quá muộn.
+56|C|Tốt 4 bình 5, quân tốt Đen ăn tiếp con tượng giữa, đứng ngay trước cung tướng!
+56|A|Có xe từ trung lộ chống lưng, nó chẳng ngại con tượng còn lại của Đỏ.
+56|B|Sau pháo là tượng, và phía trước mũi tốt bây giờ là quân sĩ giữa, tấm chắn cuối cùng của tướng Đỏ.
+56|A|Tấm chắn ấy còn được hai quân nhà và chiếc xe ở hàng dưới cùng giữ.
+57|A|Xe 3 tiến 8, xe Đỏ phóng tới tận hàng đáy, ăn con tượng góc, đúng cảnh Truy Ngà Tới Đáy.
+57|B|Nhưng máy chấm sai lầm nặng, và lần này là loại không thể sửa: Đen có đường chiếu bí.
+57|A|Chiếc xe vừa rời đi chính là quân đang canh hàng ngang trước tướng nhà.
+57|A|Ngay cả Tốt 4 tiến 1 để hù dọa cũng chỉ khiến tướng Đen né bằng Tướng 5 bình 4 rồi tiếp tục cuộc săn.
+57|A|Máy vẫn khuyên Tướng 5 bình 4, tức là đưa tướng ra khỏi trục giữa, dù thế cờ đã rất khó.
+57|C|Đỏ được một con tượng, còn Đen được cả đường vào cung!
+58|C|Tốt trước tiến 1, quân tốt Đen ăn sĩ giữa, chiếu thẳng vào tướng Đỏ!
+58|A|Pháo, tượng, sĩ, ba quân Đỏ lần lượt ngã trước cùng một quân tốt.
+58|B|Tên chiêu là Tốt Ép Hai Cửa, vì Đỏ chỉ còn 2 cách đáp.
+58|A|Tướng Đỏ không thể tự tay bắt tốt, bởi chiếc xe Đen đang canh dọc trung lộ.
+58|A|Một cách là sĩ góc bước lên ăn tốt, cách còn lại là tướng né sang bên.
+58|A|Né sang bên thì quân tốt vẫn nằm trong cung, còn ăn tốt thì góc cung bên trái sẽ trống, và phía trên góc ấy có một chiếc xe.
+58|B|Đường nào cũng gian nan, đó là dấu hiệu của một thế cờ đã ngã ngũ.
+59|A|Sĩ 6 tiến 5, sĩ Đỏ bắt quân tốt, chiêu Hộ Giá Đoạt Kỳ, và chuyến đi dài của quân tốt dừng lại ở đây.
+59|A|Tướng Đỏ hết bị chiếu, nhưng lộ bên trái cung giờ đã trống trơn, xe Đen nhìn suốt tới hàng đáy.
+59|A|Phía bên kia, xe và tốt Đỏ cũng đang kề sát quân sĩ cuối cùng của Đen.
+59|B|Một nước lặng lẽ, không ăn quân, không chiếu, sẽ khép lại ván cờ, theo quý vị là nước nào?
+60|A|Tướng 5 bình 4, tướng Đen bước sang bên, đứng đúng vào lộ có chiếc xe nhà.
+60|B|Nước đi êm ru mà nặng ngàn cân: khi xe Đen xuống đáy chiếu, tướng Đỏ sẽ không được bắt xe.
+60|A|Bắt xe thì hai tướng nhìn mặt nhau trên lộ trống, luật cờ không cho phép.
+60|C|Tướng cũng thành quân tấn công, và máy thấy chiếu bí cho Đen!
+60|A|Kỳ phổ dừng tại lượt 60, hiệp 30, và ghi Hồ Vinh Hoa cầm Đen thắng; cách ván cờ khép lại thì chưa đủ nguồn xác nhận.
+60|A|Nhìn lại, Đỏ dồn xe, mã, tốt sang cánh phải, còn cánh trái để ngỏ cho một quân tốt đi từng bước tới tận cung tướng.
+60|B|Bài học là đừng xem nhẹ quân nhỏ khi phía sau nó có xe chống lưng, và đừng để xe rời hàng phòng thủ khi tướng còn ở giữa.
+60|A|Khen hay chê từng nước trong phim đều do máy ngày nay chấm lại, với những phép tính mà bàn đấu năm 1982 không có.
+60|A|Theo quý vị, Đỏ nên dừng cuộc đua tốt từ lúc nào để kịp quay về che cánh trái, xin để lại ý kiến dưới video.
+60|A|Nếu thấy ván cờ đáng xem, mời quý vị đăng ký kênh Kỳ Đài Phong Vân và theo tiếp loạt Tam Hùng Kỳ Đài.
+60|A|Tập sau vẫn là năm 1982, vẫn Vương Gia Lương cầm Đỏ gặp Hồ Vinh Hoa cầm Đen, nhưng ở giải cá nhân toàn quốc.
+60|B|Còn câu chuyện người thầy Hắc Long Giang thì chưa dừng ở ván này, vì học trò của ông, Triệu Quốc Vinh, về sau đã vô địch toàn quốc.
+```
