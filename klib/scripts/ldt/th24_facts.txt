@@ -1,0 +1,87 @@
+0|Ván đấu có thật, kỳ phổ lịch sử, không phải AI đấu AI. Đỏ: Hồ Vinh Hoa (Thượng Hải); Đen: Vương Gia Lương (Hắc Long Giang). Giải: Ván đấu năm 1963, kho kỳ phổ không ghi tên giải. Kết quả theo kỳ phổ: Đen thắng. Kỳ phổ có 68 lượt, dừng ở hiệp 34; cách kết thúc chưa đủ 2 nguồn xác nhận. Kỳ phổ này theo một nguồn (wxf.ca), chưa có nguồn thứ hai đối chiếu đủ ván; lời phải nói rõ điều đó. Máy Fairy-Stockfish NNUE chấm sau ván, 1000000 nút mỗi thế; máy chỉ chấm, không chọn nước. Bối cảnh đã kiểm: Năm 1963 không có giải cá nhân toàn quốc; giải trước đó là năm 1962, giải sau là năm 1964. Bối cảnh đã kiểm: Theo hồi ký của Vương Gia Lương, năm 1963 Cáp Nhĩ Tân mời đội Thượng Hải lên thi đấu. Bối cảnh đã kiểm: Trận Cáp Nhĩ Tân năm 1963 đấu ngoài trời ở công viên Triệu Lân, hơn 2000 người xem, theo hồi ký. Có 9 lần ăn quân, lần cuối ở lượt 67.
+1|hiệp 1; Đỏ (Hồ Vinh Hoa); Pháo 2 bình 5; sau nước này máy chấm [+49] cho Đỏ; máy thích Pháo 8 bình 5 hơn (máy chấm [+41] cho Đỏ)
+2|hiệp 1; Đen (Vương Gia Lương); Mã 8 tiến 7; sau nước này máy chấm [+31] cho Đỏ; trùng nước máy chọn
+3|hiệp 2; Đỏ (Hồ Vinh Hoa); Mã 2 tiến 3; sau nước này máy chấm [+37] cho Đỏ; trùng nước máy chọn
+4|hiệp 2; Đen (Vương Gia Lương); Xe 9 bình 8; sau nước này máy chấm [+34] cho Đỏ; trùng nước máy chọn
+5|hiệp 3; Đỏ (Hồ Vinh Hoa); Tốt 7 tiến 1; sau nước này máy chấm [+29] cho Đỏ; máy thích Xe 1 bình 2 hơn (máy chấm [+34] cho Đỏ)
+6|hiệp 3; Đen (Vương Gia Lương); Tốt 7 tiến 1; sau nước này máy chấm [+31] cho Đỏ; máy thích Pháo 8 bình 9 hơn (máy chấm [+29] cho Đỏ)
+7|hiệp 4; Đỏ (Hồ Vinh Hoa); Mã 8 tiến 7; sau nước này máy chấm [+49] cho Đỏ; máy thích Xe 1 bình 2 hơn (máy chấm [+31] cho Đỏ)
+8|hiệp 4; Đen (Vương Gia Lương); Mã 2 tiến 3; sau nước này máy chấm [+17] cho Đỏ; máy thích Pháo 8 bình 9 hơn (máy chấm [+49] cho Đỏ)
+9|hiệp 5; Đỏ (Hồ Vinh Hoa); Xe 1 tiến 1; sau nước này máy chấm [-4] cho Đỏ; máy thích Xe 1 bình 2 hơn (máy chấm [+17] cho Đỏ)
+10|hiệp 5; Đen (Vương Gia Lương); Xe 1 tiến 1; sau nước này máy chấm [+31] cho Đỏ; máy thích Tượng 3 tiến 5 hơn (máy chấm [-4] cho Đỏ)
+11|hiệp 6; Đỏ (Hồ Vinh Hoa); Xe 1 bình 6; sau nước này máy chấm [+17] cho Đỏ; trùng nước máy chọn
+12|hiệp 6; Đen (Vương Gia Lương); Tượng 7 tiến 5; sau nước này máy chấm [+53] cho Đỏ; máy thích Mã 7 tiến 6 hơn (máy chấm [+17] cho Đỏ)
+13|hiệp 7; Đỏ (Hồ Vinh Hoa); Pháo 8 bình 9; sau nước này máy chấm [-16] cho Đỏ; máy thích Xe 9 tiến 1 hơn (máy chấm [+53] cho Đỏ)
+14|hiệp 7; Đen (Vương Gia Lương); Pháo 2 thoái 1; sau nước này máy chấm [+0] cho Đỏ; máy thích Mã 7 tiến 6 hơn (máy chấm [-16] cho Đỏ)
+15|hiệp 8; Đỏ (Hồ Vinh Hoa); Xe 6 tiến 7; sau nước này máy chấm [+0] cho Đỏ; trùng nước máy chọn
+16|hiệp 8; Đen (Vương Gia Lương); Pháo 2 tiến 5; sau nước này máy chấm [+0] cho Đỏ; trùng nước máy chọn
+17|hiệp 9; Đỏ (Hồ Vinh Hoa); Xe 6 thoái 5; sau nước này máy chấm [+0] cho Đỏ; trùng nước máy chọn
+18|hiệp 9; Đen (Vương Gia Lương); Pháo 2 thoái 5; sau nước này máy chấm [+0] cho Đỏ; trùng nước máy chọn
+19|hiệp 10; Đỏ (Hồ Vinh Hoa); Xe 6 tiến 5; sau nước này máy chấm [+0] cho Đỏ; trùng nước máy chọn
+20|hiệp 10; Đen (Vương Gia Lương); Pháo 2 tiến 5; sau nước này máy chấm [+0] cho Đỏ; trùng nước máy chọn
+21|hiệp 11; Đỏ (Hồ Vinh Hoa); Xe 6 bình 9; ăn xe Đen; sau nước này máy chấm [-85] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Xe 6 thoái 5 hơn (máy chấm [+0] cho Đỏ); máy đánh giá: nước kém chính xác; Đỏ còn 2 xe, 2 mã, 2 pháo, 5 tốt, 2 sĩ, 2 tượng; Đen còn 1 xe, 2 mã, 2 pháo, 5 tốt, 2 sĩ, 2 tượng
+22|hiệp 11; Đen (Vương Gia Lương); Mã 3 thoái 1; ăn xe Đỏ; sau nước này máy chấm [-34] cho Đỏ; trùng nước máy chọn; máy đánh giá: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai; Đỏ còn 1 xe, 2 mã, 2 pháo, 5 tốt, 2 sĩ, 2 tượng; Đen còn 1 xe, 2 mã, 2 pháo, 5 tốt, 2 sĩ, 2 tượng
+23|hiệp 12; Đỏ (Hồ Vinh Hoa); Tốt 5 tiến 1; sau nước này máy chấm [-99] cho Đỏ; trùng nước máy chọn
+24|hiệp 12; Đen (Vương Gia Lương); Mã 1 tiến 3; sau nước này máy chấm [-25] cho Đỏ; máy thích Sĩ 6 tiến 5 hơn (máy chấm [-99] cho Đỏ); máy đánh giá: nước kém chính xác
+25|hiệp 13; Đỏ (Hồ Vinh Hoa); Xe 9 bình 8; sau nước này máy chấm [-29] cho Đỏ; trùng nước máy chọn
+26|hiệp 13; Đen (Vương Gia Lương); Pháo 2 bình 3; sau nước này máy chấm [-11] cho Đỏ; trùng nước máy chọn
+27|hiệp 14; Đỏ (Hồ Vinh Hoa); Tốt 5 tiến 1; sau nước này máy chấm [-44] cho Đỏ; máy thích Pháo 5 thoái 1 hơn (máy chấm [-11] cho Đỏ)
+28|hiệp 14; Đen (Vương Gia Lương); Sĩ 6 tiến 5; sau nước này máy chấm [-18] cho Đỏ; máy thích Tốt 5 tiến 1 hơn (máy chấm [-44] cho Đỏ)
+29|hiệp 15; Đỏ (Hồ Vinh Hoa); Mã 3 tiến 5; sau nước này máy chấm [-25] cho Đỏ; trùng nước máy chọn
+30|hiệp 15; Đen (Vương Gia Lương); Xe 8 bình 6; sau nước này máy chấm [-12] cho Đỏ; trùng nước máy chọn
+31|hiệp 16; Đỏ (Hồ Vinh Hoa); Xe 8 tiến 3; sau nước này máy chấm [-25] cho Đỏ; trùng nước máy chọn
+32|hiệp 16; Đen (Vương Gia Lương); Pháo 3 tiến 3; ăn tượng Đỏ; pháo bắn qua ngòi mã; chiếu, bên kia chỉ còn 2 nước đáp; sau nước này máy chấm [-61] cho Đỏ; trùng nước máy chọn; Đỏ còn 1 xe, 2 mã, 2 pháo, 5 tốt, 2 sĩ, 1 tượng; Đen còn 1 xe, 2 mã, 2 pháo, 5 tốt, 2 sĩ, 2 tượng
+33|hiệp 17; Đỏ (Hồ Vinh Hoa); Sĩ 6 tiến 5; sau nước này máy chấm [-73] cho Đỏ; trùng nước máy chọn; máy đánh giá: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai
+34|hiệp 17; Đen (Vương Gia Lương); Xe 6 tiến 6; sau nước này máy chấm [-11] cho Đỏ; máy thích Tốt 5 tiến 1 hơn (máy chấm [-73] cho Đỏ)
+35|hiệp 18; Đỏ (Hồ Vinh Hoa); Xe 8 thoái 3; sau nước này máy chấm [-294] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Mã 7 tiến 6 hơn (máy chấm [-11] cho Đỏ); máy đánh giá: sai lầm
+36|hiệp 18; Đen (Vương Gia Lương); Pháo 3 thoái 1; sau nước này máy chấm [-266] cho Đỏ; trùng nước máy chọn
+37|hiệp 19; Đỏ (Hồ Vinh Hoa); Mã 5 tiến 6; sau nước này máy chấm [-437] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Xe 8 tiến 1 hơn (máy chấm [-266] cho Đỏ); máy đánh giá: sai lầm
+38|hiệp 19; Đen (Vương Gia Lương); Pháo 3 thoái 3; ăn tốt Đỏ; pháo bắn qua ngòi mã; sau nước này máy chấm [-422] cho Đỏ; máy thích Tốt 5 tiến 1 hơn (máy chấm [-437] cho Đỏ); Đỏ còn 1 xe, 2 mã, 2 pháo, 4 tốt, 2 sĩ, 1 tượng; Đen còn 1 xe, 2 mã, 2 pháo, 5 tốt, 2 sĩ, 2 tượng
+39|hiệp 20; Đỏ (Hồ Vinh Hoa); Mã 6 tiến 8; sau nước này máy chấm [-612] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Mã 7 tiến 5 hơn (máy chấm [-422] cho Đỏ); máy đánh giá: sai lầm
+40|hiệp 20; Đen (Vương Gia Lương); Pháo 3 bình 5; sau nước này máy chấm [-623] cho Đỏ; trùng nước máy chọn; máy đánh giá: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai
+41|hiệp 21; Đỏ (Hồ Vinh Hoa); Tốt 5 bình 6; sau nước này máy chấm [-600] cho Đỏ; trùng nước máy chọn
+42|hiệp 21; Đen (Vương Gia Lương); Tướng 5 bình 6; sau nước này máy chấm [-624] cho Đỏ; trùng nước máy chọn
+43|hiệp 22; Đỏ (Hồ Vinh Hoa); Tướng 5 bình 6; sau nước này máy chấm [-664] cho Đỏ; trùng nước máy chọn
+44|hiệp 22; Đen (Vương Gia Lương); Xe 6 bình 4; chiếu, bên kia chỉ còn 3 nước đáp; sau nước này máy chấm [-622] cho Đỏ; trùng nước máy chọn
+45|hiệp 23; Đỏ (Hồ Vinh Hoa); Pháo 5 bình 6; sau nước này máy chấm [-646] cho Đỏ; trùng nước máy chọn
+46|hiệp 23; Đen (Vương Gia Lương); Xe 4 thoái 2; ăn tốt Đỏ; sau nước này máy chấm [-403] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Mã 7 tiến 8 hơn (máy chấm [-646] cho Đỏ); máy đánh giá: sai lầm; Đỏ còn 1 xe, 2 mã, 2 pháo, 3 tốt, 2 sĩ, 1 tượng; Đen còn 1 xe, 2 mã, 2 pháo, 5 tốt, 2 sĩ, 2 tượng
+47|hiệp 24; Đỏ (Hồ Vinh Hoa); Xe 8 tiến 4; sau nước này máy chấm [-524] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; trùng nước máy chọn; máy đánh giá: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai
+48|hiệp 24; Đen (Vương Gia Lương); Tốt 5 tiến 1; sau nước này máy chấm [-399] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; trùng nước máy chọn
+49|hiệp 25; Đỏ (Hồ Vinh Hoa); Xe 8 thoái 1; sau nước này máy chấm [-425] cho Đỏ; trùng nước máy chọn; máy đánh giá: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai
+50|hiệp 25; Đen (Vương Gia Lương); Pháo 5 bình 6; sau nước này máy chấm [-392] cho Đỏ; trùng nước máy chọn
+51|hiệp 26; Đỏ (Hồ Vinh Hoa); Xe 8 tiến 1; sau nước này máy chấm [-407] cho Đỏ; trùng nước máy chọn; máy đánh giá: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai
+52|hiệp 26; Đen (Vương Gia Lương); Pháo 6 thoái 4; sau nước này máy chấm [-433] cho Đỏ; máy thích Pháo 6 bình 5 hơn (máy chấm [-407] cho Đỏ)
+53|hiệp 27; Đỏ (Hồ Vinh Hoa); Xe 8 bình 2; sau nước này máy chấm [-402] cho Đỏ; trùng nước máy chọn
+54|hiệp 27; Đen (Vương Gia Lương); Pháo 8 tiến 2; sau nước này máy chấm [-337] cho Đỏ; trùng nước máy chọn; máy đánh giá: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai
+55|hiệp 28; Đỏ (Hồ Vinh Hoa); Mã 7 tiến 6; sau nước này máy chấm [-533] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Mã 7 tiến 8 hơn (máy chấm [-337] cho Đỏ); máy đánh giá: sai lầm
+56|hiệp 28; Đen (Vương Gia Lương); Xe 4 bình 3; sau nước này máy chấm [-522] cho Đỏ; trùng nước máy chọn; máy đánh giá: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai
+57|hiệp 29; Đỏ (Hồ Vinh Hoa); Pháo 6 bình 4; chiếu; sau nước này máy chấm [-512] cho Đỏ; trùng nước máy chọn
+58|hiệp 29; Đen (Vương Gia Lương); Tướng 6 bình 5; sau nước này máy chấm [-561] cho Đỏ; trùng nước máy chọn; máy đánh giá: nước hay: trùng nước máy chọn và hơn hẳn nước thứ hai
+59|hiệp 30; Đỏ (Hồ Vinh Hoa); Pháo 9 bình 7; sau nước này máy chấm [-726] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Mã 6 tiến 4 hơn (máy chấm [-561] cho Đỏ); máy đánh giá: sai lầm
+60|hiệp 30; Đen (Vương Gia Lương); Mã 3 thoái 1; sau nước này máy chấm [-749] cho Đỏ; trùng nước máy chọn
+61|hiệp 31; Đỏ (Hồ Vinh Hoa); Pháo 4 tiến 4; sau nước này máy chấm [-821] cho Đỏ; máy thích Mã 8 tiến 9 hơn (máy chấm [-749] cho Đỏ); máy đánh giá: nước kém chính xác
+62|hiệp 31; Đen (Vương Gia Lương); Mã 1 tiến 2; ăn mã Đỏ; sau nước này máy chấm [-848] cho Đỏ; máy thích Tốt 5 tiến 1 hơn (máy chấm [-821] cho Đỏ); Đỏ còn 1 xe, 1 mã, 2 pháo, 3 tốt, 2 sĩ, 1 tượng; Đen còn 1 xe, 2 mã, 2 pháo, 5 tốt, 2 sĩ, 2 tượng
+63|hiệp 32; Đỏ (Hồ Vinh Hoa); Pháo 4 bình 8; ăn mã Đen; pháo bắn qua ngòi tốt; sau nước này máy chấm [-887] cho Đỏ; trùng nước máy chọn; Đỏ còn 1 xe, 1 mã, 2 pháo, 3 tốt, 2 sĩ, 1 tượng; Đen còn 1 xe, 1 mã, 2 pháo, 5 tốt, 2 sĩ, 2 tượng
+64|hiệp 32; Đen (Vương Gia Lương); Tốt 5 tiến 1; sau nước này máy chấm [-665] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Tốt 7 tiến 1 hơn (máy chấm [-887] cho Đỏ); máy đánh giá: sai lầm
+65|hiệp 33; Đỏ (Hồ Vinh Hoa); Xe 2 bình 5; ăn tốt Đen; sau nước này máy chấm [-896] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Mã 6 tiến 5 hơn (máy chấm [-665] cho Đỏ); máy đánh giá: sai lầm; Đỏ còn 1 xe, 1 mã, 2 pháo, 3 tốt, 2 sĩ, 1 tượng; Đen còn 1 xe, 1 mã, 2 pháo, 4 tốt, 2 sĩ, 2 tượng
+66|hiệp 33; Đen (Vương Gia Lương); Mã 7 tiến 6; sau nước này máy chấm [-881] cho Đỏ; trùng nước máy chọn
+67|hiệp 34; Đỏ (Hồ Vinh Hoa); Pháo 8 bình 1; ăn tốt Đen; pháo bắn qua ngòi tốt; sau nước này máy chấm [-883] cho Đỏ; máy thích Tướng 6 bình 5 hơn (máy chấm [-881] cho Đỏ); Đỏ còn 1 xe, 1 mã, 2 pháo, 3 tốt, 2 sĩ, 1 tượng; Đen còn 1 xe, 1 mã, 2 pháo, 3 tốt, 2 sĩ, 2 tượng; chiêu có thể gọi tên: Dẫn Binh Phá Binh (Pháo dùng tốt đối phương làm ngòi để bắt một tốt khác cùng hàng.)
+68|hiệp 34; Đen (Vương Gia Lương); Xe 3 tiến 1; sau nước này máy chấm [-888] cho Đỏ; trùng nước máy chọn; hết kỳ phổ: Đen thắng; ván của tập sau (chỉ dùng ở câu dẫn cuối, không nói kết quả): Ván đấu năm 1963, kho kỳ phổ ghi nhãn giải đồng đội; Vương Gia Lương cầm Đỏ, Hồ Vinh Hoa cầm Đen
+21|biến|thay vì Xe 6 bình 9 (máy chấm [-93] cho Đỏ), có thể đi Xe 6 thoái 5, Đen đáp Pháo 2 thoái 5 (máy chấm [+0] cho Đỏ); [nước: d8d3 b3b8]; biến tốt hơn cho bên đi
+22|biến|thay vì Mã 3 thoái 1 (máy chấm [-100] cho Đỏ), có thể đi Pháo 2 bình 7, Đỏ đáp Xe trước bình 3 (máy chấm [+307] cho Đỏ); [nước: b3g3 a8g8]; nước đã đi tốt hơn hoặc ngang
+24|biến|thay vì Mã 1 tiến 3 (máy chấm [-37] cho Đỏ), có thể đi Sĩ 6 tiến 5, Đỏ đáp Mã 7 tiến 6 (máy chấm [-75] cho Đỏ); [nước: f9e8 c2d4]; biến tốt hơn cho bên đi
+33|biến|thay vì Sĩ 6 tiến 5 (máy chấm [-97] cho Đỏ), có thể đi Tướng 5 tiến 1, Đen đáp Xe 6 tiến 6 (máy chấm [-642] cho Đỏ); [nước: e0e1 f9f3]; nước đã đi tốt hơn hoặc ngang
+35|biến|thay vì Xe 8 thoái 3 (máy chấm [-308] cho Đỏ), có thể đi Mã 7 tiến 6, Đen đáp Xe 6 bình 7 (máy chấm [+0] cho Đỏ); [nước: c2d4 f3g3]; biến tốt hơn cho bên đi
+37|biến|thay vì Mã 5 tiến 6 (máy chấm [-431] cho Đỏ), có thể đi Xe 8 bình 6, Đen đáp Xe 6 bình 7 (máy chấm [-387] cho Đỏ); [nước: b0d0 f3g3]; biến tốt hơn cho bên đi
+40|biến|thay vì Pháo 3 bình 5 (máy chấm [-633] cho Đỏ), có thể đi Xe 6 bình 3, Đỏ đáp Mã 8 thoái 7 (máy chấm [-274] cho Đỏ); [nước: f3c3 b6c4]; nước đã đi tốt hơn hoặc ngang
+46|biến|thay vì Xe 4 thoái 2 (máy chấm [-416] cho Đỏ), có thể đi Mã 7 tiến 6, Đỏ đáp Mã 7 tiến 8 (máy chấm [-669] cho Đỏ); [nước: g7f5 c2b4]; biến tốt hơn cho bên đi
+47|biến|thay vì Xe 8 tiến 4 (máy chấm [-409] cho Đỏ), có thể đi Xe 8 tiến 3, Đen đáp Mã 7 tiến 6 (máy chấm [-600] cho Đỏ); [nước: b0b3 g7f5]; nước đã đi tốt hơn hoặc ngang
+49|biến|thay vì Xe 8 thoái 1 (máy chấm [-418] cho Đỏ), có thể đi Xe 8 bình 6, Đen đáp Xe 4 bình 2 (máy chấm [-642] cho Đỏ); [nước: b4d4 d5b5]; nước đã đi tốt hơn hoặc ngang
+51|biến|thay vì Xe 8 tiến 1 (máy chấm [-411] cho Đỏ), có thể đi Mã 7 tiến 8, Đen đáp Xe 4 bình 2 (máy chấm [-643] cho Đỏ); [nước: c2b4 d5b5]; nước đã đi tốt hơn hoặc ngang
+54|biến|thay vì Pháo 8 tiến 2 (máy chấm [-378] cho Đỏ), có thể đi Pháo 6 tiến 2, Đỏ đáp Mã 8 tiến 7 (máy chấm [-19] cho Đỏ); [nước: f8f6 b6c8]; nước đã đi tốt hơn hoặc ngang
+55|biến|thay vì Mã 7 tiến 6 (máy chấm [-514] cho Đỏ), có thể đi Mã 7 tiến 8, Đen đáp Xe 4 thoái 1 (máy chấm [-371] cho Đỏ); [nước: c2b4 d5d6]; biến tốt hơn cho bên đi
+56|biến|thay vì Xe 4 bình 3 (máy chấm [-497] cho Đỏ), có thể đi Tốt 7 tiến 1, Đỏ đáp Xe 2 bình 3 (máy chấm [+0] cho Đỏ); [nước: g5g4 h4g4]; nước đã đi tốt hơn hoặc ngang
+58|biến|thay vì Tướng 6 bình 5 (máy chấm [-535] cho Đỏ), có thể đi Sĩ 5 tiến 6, Đỏ đáp Pháo 4 tiến 6 (máy chấm [+28] cho Đỏ); [nước: e8f7 f2f8]; nước đã đi tốt hơn hoặc ngang
+59|biến|thay vì Pháo 9 bình 7 (máy chấm [-733] cho Đỏ), có thể đi Mã 6 tiến 4, Đen đáp Xe 3 tiến 5 (máy chấm [-575] cho Đỏ); [nước: d4f5 c5c0]; biến tốt hơn cho bên đi
+61|biến|thay vì Pháo 4 tiến 4 (máy chấm [-873] cho Đỏ), có thể đi Mã 8 tiến 9, Đen đáp Pháo 6 bình 1 (máy chấm [-719] cho Đỏ); [nước: b6a8 f8a8]; biến tốt hơn cho bên đi
+64|biến|thay vì Tốt 5 tiến 1 (máy chấm [-653] cho Đỏ), có thể đi Tốt 7 tiến 1, Đỏ đáp Tốt 3 tiến 1 (máy chấm [-878] cho Đỏ); [nước: g5g4 g3g4]; biến tốt hơn cho bên đi
