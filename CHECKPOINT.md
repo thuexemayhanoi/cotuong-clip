@@ -1,7 +1,7 @@
-# LDT-CP12 • 22/12/2026 • Chủ kênh BỎ 3 video dài LD01, LD02, LD03
-- Không dựng lại, không đăng 3 video này. Mục "Chưa làm" về dựng lại LD01–LD03 ở LDT-CP11 và phần gộp nhánh hết hiệu lực.
-- Trong Git không có file video nên không có gì để xóa. Trên máy đã dựng: xóa file video của LD01–LD03 sau khi liệt kê cho chủ kênh xem.
-- **Giữ lại:** lời đọc, kỳ phổ, số liệu máy chấm và điểm QA cũ trong kho, vì mã V7 và kiểm thử ô 3D đang dùng làm dữ liệu mẫu. Bảng Excel giữ nguyên. 3 Short LD01S–LD03S chưa có quyết định. LD04 vẫn chờ chủ kênh.
+# LDT-CP12 • 22/12/2026 • Chủ kênh BỎ 3 video dài LD01, LD02, LD03 và 3 Short LD01S, LD02S, LD03S
+- Không dựng lại, không đăng 6 video này. 3 Short trên Google Drive đã chuyển vào thùng rác ngày 22/12/2026. Mục "Chưa làm" về dựng lại LD01–LD03 ở LDT-CP11 và phần gộp nhánh hết hiệu lực.
+- Trong Git không có file video nên không có gì để xóa. Trên máy đã dựng: xóa file video của LD01–LD03 và LD01S–LD03S sau khi liệt kê cho chủ kênh xem.
+- **Giữ lại:** lời đọc, kỳ phổ, số liệu máy chấm và điểm QA cũ trong kho, vì mã V7 và kiểm thử ô 3D đang dùng làm dữ liệu mẫu. Bảng Excel giữ nguyên. LD04 vẫn chờ chủ kênh.
 - Góc "bàn cờ vua", tiếng trận và phụ đề theo nước áp cho các video dài dựng mới.
 
 # GỘP NHÁNH • 22/12/2026 • `main` gồm đủ V6, V7 CP08, Shorts khai cuộc và phụ đề theo nước • Chủ kênh yêu cầu gộp
