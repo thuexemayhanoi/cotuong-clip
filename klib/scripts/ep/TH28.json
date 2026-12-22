@@ -1,0 +1,301 @@
+{
+ "code": "TH28",
+ "source": "history/TH28",
+ "history": "TH28",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Trước chức vô địch thứ mười, Hồ Vinh Hoa đổi pháo mã lấy xe của Vương Gia Lương",
+ "opening": "",
+ "seconds": [
+  900,
+  1790
+ ],
+ "want": 1550,
+ "chapters": {
+  "0": "Chức thứ 10 phía trước",
+  "9": "Chồng pháo chồng xe",
+  "16": "Pháo Đen sang sông",
+  "25": "Tốt mở đường",
+  "27": "Đổi quân dây chuyền",
+  "33": "Pháo cản chân mã",
+  "39": "Thu tốt giữa sông",
+  "48": "Tốt Đen quấy phá",
+  "57": "Bệ phóng cho mã",
+  "62": "Mã lao vào cung",
+  "69": "Pháo vòng sang cánh",
+  "82": "Pháo đổi lấy tốt",
+  "91": "Ép đổi xe",
+  "99": "Khép vòng vây"
+ },
+ "windows": [
+  [
+   26,
+   30
+  ],
+  [
+   39,
+   42
+  ],
+  [
+   57,
+   59
+  ],
+  [
+   63,
+   67
+  ],
+  [
+   82,
+   85
+  ],
+  [
+   99,
+   103
+  ]
+ ],
+ "branches": {
+  "12": {
+   "line": [
+    "h9h6",
+    "h4a4"
+   ],
+   "text": [
+    "Ăn luôn khẩu pháo trước mặt bằng Xe 8 tiến 3 thì sao?",
+    "Đỏ đáp Pháo 2 bình 9, xe Đỏ phía sau lộ ra bắt xe Đen, còn pháo ngắm chiếc xe góc bên kia."
+   ],
+   "back": "Món quà ấy có gai, nên ván thật chọn cách lùi về."
+  },
+  "24": {
+   "line": [
+    "g6g5",
+    "h6c6"
+   ],
+   "text": [
+    "Máy muốn Tốt 7 tiến 1 hơn, để hai xe Đen khỏi phải dồn chung một cột.",
+    "Đỏ đáp Pháo trước bình 7 ăn tốt, phần hơn của Đỏ nhỏ lại thấy rõ."
+   ],
+   "back": "Ở ván thật, Đen đã chồng hai xe lên nhau."
+  },
+  "27": {
+   "line": [
+    "h6h8",
+    "b3b5"
+   ],
+   "text": [
+    "Nếu đẩy khẩu pháo đứng trước bằng Pháo trước tiến 2 thì cơ hội trôi mất.",
+    "Đen đáp Pháo 2 thoái 2 rút về an toàn, máy chấm hai bên gần như bằng nhau."
+   ],
+   "back": "Đáp án của ván thật nằm ở khẩu pháo đứng sau."
+  },
+  "28": {
+   "line": [
+    "b8d8",
+    "b0b3"
+   ],
+   "text": [
+    "Tránh đổi bằng Xe trước bình 4 thì giữ được xe nhưng bỏ rơi khẩu pháo.",
+    "Đỏ đáp Xe 8 tiến 3 ăn pháo không mất gì, thế cờ của Đen còn khổ hơn."
+   ],
+   "back": "Vì vậy ván thật chọn lao vào đổi, dù phải mất một xe."
+  },
+  "52": {
+   "line": [
+    "g5g1",
+    "g6g7"
+   ],
+   "text": [
+    "Lựa chọn của máy là Pháo 7 tiến 4, cho pháo xuống sát đáy nhà Đỏ mà quấy.",
+    "Đỏ đáp Xe 3 tiến 1, và phần hơn chỉ còn mỏng như tờ giấy."
+   ],
+   "back": "Trên bàn cờ thật, Đen dùng quân tốt, không dùng pháo."
+  },
+  "54": {
+   "line": [
+    "a6a5",
+    "h4i6"
+   ],
+   "text": [
+    "Một nước chờ như Tốt 1 tiến 1 lại vững hơn, vì con mã được ở yên giữ nhà.",
+    "Đỏ đáp Mã 2 tiến 1, vẫn hơn, nhưng chưa có gì phải vội kết luận."
+   ],
+   "back": "Ván thật thì con mã đã bỏ vị trí."
+  },
+  "64": {
+   "line": [
+    "d7e8",
+    "e7d5"
+   ],
+   "text": [
+    "Nếu lo khép cung bằng Sĩ 4 thoái 5, Đen để sót con mã Đỏ đang đứng giữa nhà mình.",
+    "Đỏ đáp Mã 5 thoái 6 ăn luôn chiếc xe, ván cờ khép lại tại đó."
+   ],
+   "back": "Ván thật không có sơ hở ấy, con tượng đáy đã lên tiếng."
+  },
+  "66": {
+   "line": [
+    "g5g3",
+    "f6f7"
+   ],
+   "text": [
+    "Máy thích Pháo 7 tiến 2 hơn, đưa pháo xuống nhà Đỏ tìm đòn phản công.",
+    "Đỏ đáp Xe 4 tiến 1 vẫn ăn được khẩu pháo kia, nhưng Đen còn chỗ xoay xở."
+   ],
+   "back": "Trở về ván chính, quân tốt giữa đã bước xuống."
+  },
+  "67": {
+   "line": [
+    "h7e7",
+    "i7g8"
+   ],
+   "text": [
+    "Có một cám dỗ là Pháo 2 bình 5, ăn con tượng cuối cùng của Đen.",
+    "Đen đáp Mã 9 thoái 7 dọa lại pháo, và gần hết phần hơn của Đỏ tan biến."
+   ],
+   "back": "Ván thật chọn khẩu pháo, không chọn con tượng."
+  },
+  "92": {
+   "line": [
+    "c6c4",
+    "e2c4"
+   ],
+   "text": [
+    "Máy cho rằng nên đổi xe luôn bằng Xe 3 tiến 2.",
+    "Đỏ đáp Tượng 5 tiến 7 bắt lại, Đen vẫn kém nhưng đỡ bị ép hơn."
+   ],
+   "back": "Ván thật từ chối đổi, xe Đen né sang bên."
+  }
+ },
+ "pauses": {
+  "12": 5,
+  "27": 5,
+  "65": 5,
+  "71": 5
+ },
+ "engine_panel": true,
+ "pace": {
+  "classes": {
+   "1": "opening",
+   "2": "opening",
+   "3": "opening",
+   "4": "opening",
+   "5": "opening",
+   "6": "opening",
+   "7": "opening",
+   "8": "opening",
+   "9": "opening",
+   "10": "opening",
+   "11": "opening",
+   "12": "key",
+   "13": "middle",
+   "14": "middle",
+   "15": "middle",
+   "16": "middle",
+   "17": "middle",
+   "18": "middle",
+   "19": "middle",
+   "20": "middle",
+   "21": "key",
+   "22": "middle",
+   "23": "middle",
+   "24": "key",
+   "25": "middle",
+   "26": "middle",
+   "27": "key",
+   "28": "key",
+   "29": "key",
+   "30": "key",
+   "31": "middle",
+   "32": "middle",
+   "33": "middle",
+   "34": "middle",
+   "35": "middle",
+   "36": "middle",
+   "37": "key",
+   "38": "middle",
+   "39": "key",
+   "40": "middle",
+   "41": "middle",
+   "42": "middle",
+   "43": "middle",
+   "44": "middle",
+   "45": "middle",
+   "46": "middle",
+   "47": "middle",
+   "48": "middle",
+   "49": "middle",
+   "50": "middle",
+   "51": "middle",
+   "52": "key",
+   "53": "middle",
+   "54": "key",
+   "55": "middle",
+   "56": "middle",
+   "57": "middle",
+   "58": "middle",
+   "59": "middle",
+   "60": "middle",
+   "61": "middle",
+   "62": "key",
+   "63": "key",
+   "64": "key",
+   "65": "key",
+   "66": "key",
+   "67": "key",
+   "68": "middle",
+   "69": "key",
+   "70": "key",
+   "71": "key",
+   "72": "middle",
+   "73": "middle",
+   "74": "key",
+   "75": "middle",
+   "76": "middle",
+   "77": "key",
+   "78": "key",
+   "79": "middle",
+   "80": "middle",
+   "81": "middle",
+   "82": "key",
+   "83": "key",
+   "84": "middle",
+   "85": "middle",
+   "86": "middle",
+   "87": "middle",
+   "88": "middle",
+   "89": "middle",
+   "90": "middle",
+   "91": "middle",
+   "92": "key",
+   "93": "middle",
+   "94": "middle",
+   "95": "middle",
+   "96": "middle",
+   "97": "middle",
+   "98": "middle",
+   "99": "middle",
+   "100": "key",
+   "101": "middle",
+   "102": "key",
+   "103": "key"
+  },
+  "seconds": {
+   "opening": [
+    5,
+    8
+   ],
+   "middle": [
+    10,
+    20
+   ],
+   "key": [
+    20,
+    40
+   ]
+  },
+  "mode": "standard",
+  "words": {
+   "opening": 21,
+   "middle": 46,
+   "key": 93
+  }
+ }
+}
