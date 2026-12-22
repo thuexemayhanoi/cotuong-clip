@@ -1,0 +1,270 @@
+{
+ "code": "TH27",
+ "source": "history/TH27",
+ "history": "TH27",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Quân tốt đi tới nước cuối cùng: Vương Gia Lương gặp Hồ Vinh Hoa năm 1977",
+ "opening": "",
+ "seconds": [
+  900,
+  1790
+ ],
+ "want": 1389,
+ "chapters": {
+  "0": "Quân tốt cánh trái",
+  "9": "Bước chân đầu tiên",
+  "16": "Pháo Đen hỏi xe",
+  "21": "Bốn bàn cờ mù",
+  "24": "Mã Đen tham tốt",
+  "30": "Đổi xe trong cung",
+  "36": "Cánh trái dậy sóng",
+  "44": "Tượng Đỏ bị trói",
+  "50": "Tướng Đen né trục giữa",
+  "55": "Hai quân tốt chạy đua",
+  "61": "Tốt làm ngòi",
+  "67": "Tốt vào cung",
+  "71": "Lưới khép lại"
+ },
+ "windows": [
+  [
+   24,
+   28
+  ],
+  [
+   30,
+   35
+  ],
+  [
+   45,
+   49
+  ],
+  [
+   59,
+   63
+  ],
+  [
+   64,
+   67
+  ],
+  [
+   69,
+   73
+  ]
+ ],
+ "branches": {
+  "13": {
+   "line": [
+    "b0c2",
+    "i8g8"
+   ],
+   "text": [
+    "Phương án máy ưa hơn là Mã 8 tiến 7, đưa nốt con mã cánh trái ra trận.",
+    "Đen đáp Pháo 9 bình 7 để hỏi thăm xe Đỏ, và Đỏ vẫn giữ phần nhỉnh nhẹ."
+   ],
+   "back": "Trong ván thật, con mã ấy còn phải chờ rất lâu."
+  },
+  "17": {
+   "line": [
+    "c2c6",
+    "g8g6"
+   ],
+   "text": [
+    "Giả sử Đỏ tham tốt mà đi Pháo 7 tiến 4, máy cho thấy món lời ấy quá đắt.",
+    "Đen đáp Pháo 7 tiến 2, bắn qua đầu mã nhà, ăn đứt chiếc xe Đỏ."
+   ],
+   "back": "Vì vậy trong ván thật, xe Đỏ rời chỗ ngay."
+  },
+  "25": {
+   "line": [
+    "h1d1",
+    "b7b2"
+   ],
+   "text": [
+    "Nhánh máy thử là Xe 2 bình 6, lo tránh xe trước và bỏ qua nước chiếu.",
+    "Đen đáp Pháo 2 tiến 5 quấy vào hàng pháo Đỏ, và thế cờ nghiêng sang Đen."
+   ],
+   "back": "Trở về ván thật, pháo Đỏ đã chọn nước chiếu."
+  },
+  "26": {
+   "line": [
+    "e8d9",
+    "h1f1"
+   ],
+   "text": [
+    "Máy thích Sĩ 5 thoái 4 hơn, rút quân sĩ làm ngòi để nước chiếu tự tan.",
+    "Đỏ đáp Xe 2 bình 4 chồng đôi xe một lộ, Đỏ vẫn hơn nhưng Đen còn đủ quân."
+   ],
+   "back": "Quay lại ván thật, xe Đen đang đứng chắn ở trung lộ."
+  },
+  "33": {
+   "line": [
+    "c2e2",
+    "c7e6"
+   ],
+   "text": [
+    "Một nhánh khác máy đo là Pháo 7 bình 5, chưa bắt mã mà chiếm trung lộ trước.",
+    "Đen đáp Mã 3 tiến 5 nhảy lên chắn, phần hơn của Đỏ còn lớn hơn nữa."
+   ],
+   "back": "Ván thật đơn giản hơn, Đỏ đã lấy quân ngay."
+  },
+  "35": {
+   "line": [
+    "c2e2",
+    "g3g0"
+   ],
+   "text": [
+    "Nếu Đỏ bỏ qua khẩu pháo ấy mà đi Pháo 7 bình 5, máy thấy lợi thế tan sạch.",
+    "Đen đáp Pháo 7 tiến 3 ăn tượng Đỏ, và thế cờ trở về gần cân bằng."
+   ],
+   "back": "Ván thật không có chuyện đó, xe Đỏ đã bắt pháo."
+  },
+  "39": {
+   "line": [
+    "g3d3",
+    "b1a1"
+   ],
+   "text": [
+    "Máy nghiêng về Xe 3 bình 6, đưa xe sang cột sĩ để ép thẳng cung Đen.",
+    "Đen đáp Pháo 2 bình 1 mở đường cho xe, song Đỏ vẫn hơn rõ rệt."
+   ],
+   "back": "Ở ván thật, tướng Đỏ là quân được chọn."
+  },
+  "62": {
+   "line": [
+    "a3d3",
+    "b9b8"
+   ],
+   "text": [
+    "Máy thích Xe 1 bình 4 hơn, đem xe về đứng chắn trước khẩu pháo Đỏ.",
+    "Đỏ đáp Xe 8 thoái 1 chiếu tiếp, Đen vẫn khó nhưng hàng sĩ còn nguyên chỗ."
+   ],
+   "back": "Trong ván thật, quân sĩ đã bước lên đỡ đòn."
+  },
+  "64": {
+   "line": [
+    "d8e8",
+    "d2e2"
+   ],
+   "text": [
+    "Nếu tướng Đen vội chạy bằng Tướng 4 bình 5, máy tìm ra ngay đường kết thúc.",
+    "Đỏ đáp Pháo 6 bình 5 đón đầu ở trục giữa, và máy báo có đường chiếu bí."
+   ],
+   "back": "Bởi thế trong ván thật, Đen phải chiếu trước đã."
+  },
+  "67": {
+   "line": [
+    "b9b8",
+    "e8e9"
+   ],
+   "text": [
+    "Máy thích Xe 8 thoái 1 hơn, chiếu một nhịp rồi mới tính chuyện ăn quân.",
+    "Đen đáp Tướng 5 thoái 1 về đáy, và phần hơn của Đỏ còn lớn thêm."
+   ],
+   "back": "Ván thật thì quân tốt không đợi nhịp ấy."
+  }
+ },
+ "pauses": {
+  "25": 5,
+  "46": 5,
+  "64": 5,
+  "73": 5
+ },
+ "engine_panel": true,
+ "pace": {
+  "classes": {
+   "1": "opening",
+   "2": "opening",
+   "3": "opening",
+   "4": "opening",
+   "5": "opening",
+   "6": "opening",
+   "7": "opening",
+   "8": "opening",
+   "9": "opening",
+   "10": "opening",
+   "11": "opening",
+   "12": "opening",
+   "13": "key",
+   "14": "middle",
+   "15": "middle",
+   "16": "middle",
+   "17": "key",
+   "18": "middle",
+   "19": "middle",
+   "20": "middle",
+   "21": "middle",
+   "22": "middle",
+   "23": "middle",
+   "24": "key",
+   "25": "key",
+   "26": "key",
+   "27": "key",
+   "28": "key",
+   "29": "middle",
+   "30": "key",
+   "31": "middle",
+   "32": "key",
+   "33": "key",
+   "34": "middle",
+   "35": "key",
+   "36": "middle",
+   "37": "middle",
+   "38": "key",
+   "39": "key",
+   "40": "middle",
+   "41": "middle",
+   "42": "middle",
+   "43": "middle",
+   "44": "key",
+   "45": "middle",
+   "46": "key",
+   "47": "key",
+   "48": "middle",
+   "49": "middle",
+   "50": "middle",
+   "51": "key",
+   "52": "middle",
+   "53": "middle",
+   "54": "key",
+   "55": "middle",
+   "56": "middle",
+   "57": "middle",
+   "58": "middle",
+   "59": "key",
+   "60": "middle",
+   "61": "key",
+   "62": "key",
+   "63": "middle",
+   "64": "key",
+   "65": "key",
+   "66": "middle",
+   "67": "key",
+   "68": "middle",
+   "69": "middle",
+   "70": "middle",
+   "71": "key",
+   "72": "middle",
+   "73": "key"
+  },
+  "seconds": {
+   "opening": [
+    5,
+    8
+   ],
+   "middle": [
+    10,
+    20
+   ],
+   "key": [
+    20,
+    40
+   ]
+  },
+  "mode": "standard",
+  "words": {
+   "opening": 22,
+   "middle": 55,
+   "key": 115
+  }
+ }
+}
