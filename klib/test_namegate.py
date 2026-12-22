@@ -74,3 +74,14 @@ def test_delivery_requires_pass(tmp_path):
     assert namegate.passed(video)
     video.write_bytes(b"y")  # video đổi sau khi kiểm → phải kiểm lại
     assert not namegate.passed(video)
+
+
+def test_script_check_stops_the_name_before_any_voice_is_made():
+    from klib.longform import check_name
+
+    clean = [(0, "A", "Mời quý vị theo dõi ván cờ có thật.")]
+    check_name("TEST", clean, {"title": "Ván cờ", "branches": {"4": {"text": ["Xe tiến một."], "back": "Trở lại ván."}}})
+    with pytest.raises(ValueError, match="QA FAIL"):
+        check_name("TEST", clean + [(1, "A", f"{MC} xin chào.")], {})
+    with pytest.raises(ValueError, match="QA FAIL"):
+        check_name("TEST", clean, {"branches": {"4": {"text": ["Xe tiến một."], "back": f"{MC} nói tiếp."}}})

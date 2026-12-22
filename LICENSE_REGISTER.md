@@ -102,7 +102,7 @@ Hồi quy. Bản cũ có dùng Pikafish. Không nhập sản xuất.
 
 https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
 
-Mã MIT; kho ván lấy từ wxf.ca, MIT không bảo đảm quyền dữ liệu ván. Chỉ đối chiếu chuỗi nước Tam Hùng; không phân phối kho.
+Mã MIT; kho ván lấy từ wxf.ca, MIT không bảo đảm quyền dữ liệu ván. Đối chiếu chuỗi nước Tam Hùng; riêng ván Hồ Vinh Hoa – Vương Gia Lương được dùng làm nguồn duy nhất (chủ kênh quyết 22/12/2026). Không phân phối kho.
 
 ## xqipu-th • xqipu.com • kỳ phổ Tam Hùng • REVIEW
 

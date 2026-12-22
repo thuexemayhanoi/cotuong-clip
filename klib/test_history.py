@@ -71,6 +71,46 @@ class Record(unittest.TestCase):
         with self.assertRaises(ValueError):
             H.verify(data)
 
+    def pair(self, one=True):
+        """Ván thử giữa Hồ Vinh Hoa và Vương Gia Lương, chỉ một nguồn đủ nước."""
+        data = fake()
+        data["red"]["zh"], data["black"]["zh"] = "王嘉良", "胡荣华"
+        if one:
+            data["sources"] = data["sources"][:1]
+        return data
+
+    def test_one_source_is_enough_only_for_ho_and_vuong(self):
+        H.verify(self.pair())
+        for zh in ("杨官璘", "林奕仙"):
+            data = self.pair()
+            data["red"]["zh"] = zh
+            with self.assertRaises(ValueError):
+                H.verify(data)
+
+    def test_one_source_must_still_cover_the_whole_game(self):
+        for change in (dict(moves="".join(self.pair()["moves"][:10])), dict(ends_at=10), dict(result="1-0")):
+            data = self.pair()
+            data["sources"][0].update(change)
+            with self.assertRaises(ValueError):
+                H.verify(data)
+
+    def test_single_source_is_told_to_the_viewer(self):
+        self.assertTrue(H.public(self.pair())["single_source"])
+        self.assertFalse(H.public(self.pair(one=False))["single_source"])
+        h = dict(single_source=True)
+        L.check_sources(["Kỳ phổ ván này chỉ theo một nguồn."], h)
+        for t in ("Ván có thật năm 1980.", "Theo một nguồn, đã đối chiếu với 2 nguồn khác.", "Một nguồn, thêm nguồn độc lập."):
+            with self.assertRaises(ValueError):
+                L.check_sources([t], h)
+        L.check_sources(["Kỳ phổ đối chiếu 2 nguồn độc lập."], dict(single_source=False))
+
+    def test_no_game_is_made_twice(self):
+        used = H.record("TH16")
+        for moves in (used["moves"], used["moves"][:70], used["moves"][:90] + ["a0a1"]):
+            self.assertEqual(H.twin(dict(used, id="TH21", moves=moves)), "TH16")
+        for f in H.RECORDS.glob("*.json"):
+            H.record(f.stem)
+
     def test_public_hides_source_moves(self):
         data = copy.deepcopy(fake())
         pub = H.public(data)

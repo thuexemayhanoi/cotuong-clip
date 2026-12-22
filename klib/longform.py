@@ -247,8 +247,10 @@ def history_facts(data, g):
             + (f" ({where})" if where else "")
             + f". Kết quả theo kỳ phổ: {result}. Kỳ phổ có {n} lượt, dừng ở hiệp {(n + 1) // 2}"
             + ("; bên phải đi không còn nước hợp lệ." if not legal(end) else "; cách kết thúc chưa đủ 2 nguồn xác nhận.")
-            + f" Kỳ phổ đối chiếu {len(agree)} nguồn độc lập ({', '.join(agree)}): mỗi nước có ít nhất {sup['min_per_ply']} nguồn trùng khớp, "
-            + f"điểm dừng có {len(sup['ends'])} nguồn, kết quả có {len(sup['results'])} nguồn."
+            + (f" Kỳ phổ này theo một nguồn ({', '.join(agree)}), chưa có nguồn thứ hai đối chiếu đủ ván; lời phải nói rõ điều đó."
+               if h.get("single_source") else
+               f" Kỳ phổ đối chiếu {len(agree)} nguồn độc lập ({', '.join(agree)}): mỗi nước có ít nhất {sup['min_per_ply']} nguồn trùng khớp, "
+               f"điểm dừng có {len(sup['ends'])} nguồn, kết quả có {len(sup['results'])} nguồn.")
             + f" Máy Fairy-Stockfish NNUE chấm sau ván, {g['nodes']} nút mỗi thế; máy chỉ chấm, không chọn nước."
         )
     }
@@ -574,6 +576,24 @@ def check_opening(code):
     return round(seconds, 1)
 
 
+def check_sources(texts, h):
+    """Ván chỉ có một nguồn thì lời phải nói vậy, không được khoe đã đối chiếu nhiều nguồn."""
+    if not h.get("single_source"):
+        return
+    said = " ".join(texts).lower()
+    require(re.search(r"\b(một|1) nguồn", said), "Ván chỉ có một nguồn kỳ phổ, lời phải nói rõ")
+    claim = re.search(r"nguồn độc lập|nguồn trùng khớp|đối chiếu[^.]{0,30}\b(hai|ba|nhiều|[2-9]) nguồn", said)
+    require(not claim, ("Lời nói quá số nguồn kỳ phổ", claim and claim.group()))
+
+
+def check_name(code, lines, data):
+    """Bắt tên MC ngay ở kịch bản và hồ sơ tập, trước khi tốn công tổng hợp giọng."""
+    from .namegate import require_clean, strings
+
+    require_clean([(f"{code}.txt lượt {k}", t) for k, _, t in lines], "kịch bản")
+    require_clean(strings(data), f"{code}.json")
+
+
 def check(code):
     data = spec(code)
     g = game(data)
@@ -581,6 +601,7 @@ def check(code):
     n = len(rows)
     base = facts(data, g)
     lines = load_script(code)
+    check_name(code, lines, data)
     plies = [k for k, _, _ in lines]
     require(plies == sorted(plies) and plies[0] == 0 and plies[-1] == n, "Lượt phải tăng dần từ 0 tới hết ván")
     if history_mode(g):
@@ -589,6 +610,7 @@ def check(code):
         for k, _, t in lines:
             hit = INNER.search(t)
             require(not hit, ("Gán suy nghĩ hoặc lời cho người thật", k, hit and hit.group()))
+        check_sources([t for _, _, t in lines], g["history"])
     else:
         require(any("máy" in t or "AI" in t for k, _, t in lines if k == 0), "Mở đầu thiếu AI đấu AI")
     windows = [tuple(w) for w in data["windows"]]

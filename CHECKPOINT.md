@@ -1,3 +1,14 @@
+# LDT-CP19 • 22/12/2026 • Gộp nốt PR #2, đồng bộ luật nguồn kỳ phổ vào AGENTS.md • Chủ kênh yêu cầu
+- PR #2 (17/12, chặn tên MC) đã được `klib/namegate.py` thay bằng bản mạnh hơn. Gộp nhánh theo bản `main`, không giữ `klib/public_guard.py` để khỏi có hai cổng. Lấy lại một điểm hay: `longform check` bắt tên MC ngay ở kịch bản và hồ sơ tập.
+- Luật nguồn kỳ phổ, ngoại lệ Hồ – Vương và chống làm lại ván cũ nay có trong `AGENTS.md`, `LICENSE_REGISTER.md`, `SERIES_TAMHUNG.md`.
+- Sau mốc này không còn nhánh nào chứa thay đổi chưa vào `main`.
+
+# LDT-CP18 • 22/12/2026 • Ván Hồ Vinh Hoa – Vương Gia Lương chỉ cần một nguồn kỳ phổ; chặn làm lại ván cũ • Chủ kênh quyết
+- Ngoại lệ nằm ở `klib.history.ONE_SOURCE`; cặp khác vẫn 2 nguồn. Ván một nguồn thì lời đọc và mô tả phải nói rõ, có cổng trong `longform check`.
+- Hồ sơ mới trùng nước đi với tập đã làm thì `klib.history` dừng và báo mã tập.
+- Danh sách 18 ván còn dùng được và 5 tập đã làm: `SERIES_TAMHUNG.md`.
+- **Chưa làm:** chưa chọn ván, chưa viết hồ sơ hay kịch bản tập mới.
+
 # LDT-CP17 • 22/12/2026 • Tiếng GIÔNG dùng bản thu sét thật CC0 thay tiếng tổng hợp • Chủ kênh yêu cầu tiếng sét hay hơn
 - `assets/brand/giong-3s.flac` (3 giây giông + 2 giây rền dưới lời MC), dựng bằng `v7/brand/giong.py`, nguồn trong `LICENSE_REGISTER.md`. Hình, mốc sét và thời lượng GIÔNG không đổi.
 - Bản cũ dồn năng lượng dưới 250 Hz nên loa điện thoại gần như không phát được. Bản mới mạnh ở 250–2000 Hz; kiểm thử chặn quay lại bản cũ.
