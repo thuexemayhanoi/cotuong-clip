@@ -21,7 +21,7 @@ FPS, W, H, FRAMES, CUT2D, BAR = 30, 1920, 1080, 300, 270, 66
 START = "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
 LEFT = (W - jade.width) // 2
 BASE, SMALL, MID = 968, .87, 430        # hàng chữ tên kênh; bàn thu nhỏ và tâm dọc của bàn ở khung kết
-LABEL = "MINH HỌA 3D"
+LABEL = "KỲ ĐÀI PHONG VÂN"      # chủ kênh chọn tên kênh thay nhãn "MINH HỌA 3D" trong riêng đoạn mở màn
 FLASH = (.92, .66, .42, .24, .12, .05)
 
 
@@ -48,8 +48,16 @@ def curve():
 
 @lru_cache(None)
 def label():
-    im = Image.new("RGB", (W, BAR), 0)
-    ImageDraw.Draw(im).text((W - 40, BAR // 2), LABEL, font=font(24), fill="#c9b78c", anchor="rm")
+    im, f, space = Image.new("RGB", (W, BAR), 0), font(32, 1), 7
+    d, wide = ImageDraw.Draw(im), [font(32, 1).getlength(c) + 7 for c in LABEL]
+    x, foot = (W - sum(wide) + space) / 2, BAR // 2 + 12
+    for side in (-1, 1):
+        cx = W / 2 + side * (sum(wide) / 2 + 70)
+        d.line((cx - 44, BAR // 2, cx + 44, BAR // 2), fill="#8a6a35", width=2)
+        d.regular_polygon((cx, BAR // 2, 7), 4, rotation=45, fill="#f4cf86")
+    for c, k in zip(LABEL, wide):
+        d.text((x, foot), c, font=f, fill="#f4cf86", anchor="ls")
+        x += k
     return np.array(im)[:, :, ::-1]
 
 
