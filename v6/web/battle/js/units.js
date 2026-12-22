@@ -427,7 +427,7 @@ function backFlag(R, o, { bone = 'chest', h = 2.32, x = -0.08 } = {}) {
 
 // ------------------------------------------------------------------ animals
 // Horse built on a bone chain (HORSE_RIDER 'horse' or chariot 'h1'/'h2'), placed from the rig's bind positions.
-function horse(R, pre, side, { k = 1, cloth = 'cape', cloth2 = 'secondary', saddle = true, narrow = 1 } = {}) {
+function horse(R, pre, side, { k = 1, cloth = 'cape', cloth2 = 'secondary', saddle = true, narrow = 1, plate = true } = {}) {
   const N = pre === 'horse'
     ? { body: 'horse.body', neck: 'horse.neck', head: 'horse.head', tail: 'horse.tail', leg: (s) => 'leg.' + s }
     : { body: pre + '.body', neck: pre + '.neck', head: pre + '.head', tail: pre + '.tail', leg: (s) => pre + '.' + s };
@@ -460,7 +460,7 @@ function horse(R, pre, side, { k = 1, cloth = 'cape', cloth2 = 'secondary', sadd
   R.add('hide', horseHeadGeometry(R.detail), N.head, { pos: hc, rot: [hr, 0, 0], scale: [k, k, k] });
   const hp = (d, up = 0) => [hc[0], hc[1] - Math.sin(hr) * d * k + Math.cos(hr) * up * k, hc[2] + Math.cos(hr) * d * k + Math.sin(hr) * up * k];
   R.ball('dark', N.head, hp(0.25, -0.01), 0.075 * k, { seg: 10, scale: [1.2, 1.05, 1.1] });
-  R.box('primary', N.head, hp(0.02, 0.095), [0.11 * k, 0.025 * k, 0.34 * k], [hr, 0, 0]);   // chamfron plate
+  if (plate) R.box('primary', N.head, hp(0.02, 0.095), [0.11 * k, 0.025 * k, 0.34 * k], [hr, 0, 0]);   // chamfron plate
   R.ball(cloth, N.head, hp(-0.14, 0.15), 0.05 * k, { seg: 8, scale: [1, 1.6, 1] });        // forehead plume
   for (const sx of [-1, 1]) {
     const e = hp(-0.1, 0.03), ear = hp(-0.24, 0.1);
@@ -777,12 +777,12 @@ function pedestal(R, type) {
 // ------------------------------------------------------------------ prototype geometry cache (per type, side, LOD)
 export const LOD_LEVELS = [{ detail: 1.0, dist: 0 }, { detail: 0.55, dist: 9 }, { detail: 0.32, dist: 18 }];
 const PROTO = new Map();
-function proto(type, side, detail, cinema) {
-  const key = `${type}${side}${detail}${typeof cinema === "function" ? cinema.name : cinema}`;
+function proto(type, side, detail, cinema, style) {
+  const key = `${type}${side}${detail}${typeof cinema === "function" ? cinema.name : cinema}${style ? style.key : ''}`;
   if (PROTO.has(key)) return PROTO.get(key);
-  const R = new RigBuilder(RIGS[RIG_OF[type]], detail);
-  const anchors = BUILDERS[type](R, side) || {};
-  if (!cinema) pedestal(R, type);
+  const R = new RigBuilder(style?.rigs[type] || RIGS[RIG_OF[type]], detail);
+  const anchors = (style ? style.build[type] : BUILDERS[type])(R, side) || {};
+  if (style) { /* đế quân do boardView.js đặt */ } else if (!cinema) pedestal(R, type);
   else {
     // Chỉ dùng khi quay cận. Hoa văn giáp, gờ sáng và khiên tay theo phe.
     const o = frame(R);
@@ -823,15 +823,16 @@ function skeletonFor(defs) {
 }
 
 // Build one board unit: { object, holder, skeleton, bones, rest, meshes, materials, stats, scale, type, side, height, rig, anchors }
-export function buildUnit(type, side, { lods = true, cinema = false } = {}) {
-  const rig = RIG_OF[type], defs = RIGS[rig];
+export function buildUnit(type, side, { lods = true, cinema = false, style = null } = {}) {
+  const rig = RIG_OF[type], defs = style?.rigs[type] || RIGS[rig];
   const materials = makeMaterials(side, type);
+  if (style) { style.paint(materials, side); lods = false; }
   const skeleton = skeletonFor(defs);
-  const levels = lods ? LOD_LEVELS : [LOD_LEVELS[0]];
+  const levels = lods ? LOD_LEVELS : [style ? { detail: style.detail, dist: 0 } : LOD_LEVELS[0]];
   const meshes = [], stats = [];
   let anchorsRaw = null, world = null;
   for (const L of levels) {
-    const pr = proto(type, side, L.detail, cinema);
+    const pr = proto(type, side, L.detail, cinema, style);
     const mesh = new THREE.SkinnedMesh(pr.geom, pr.slots.map((s) => materials[s]));
     mesh.frustumCulled = false; mesh.castShadow = true; mesh.receiveShadow = true;
     mesh.bind(skeleton, new THREE.Matrix4());
@@ -839,11 +840,12 @@ export function buildUnit(type, side, { lods = true, cinema = false } = {}) {
     stats.push({ detail: L.detail, triangles: pr.tris, vertices: pr.verts, materials: pr.slots.length });
     if (!anchorsRaw) { anchorsRaw = pr.anchors; world = pr.world; }
   }
-  const scale = UNIT_HEIGHT[type] / MODEL_HEIGHT[type];
+  const height = style ? style.height[type] : UNIT_HEIGHT[type], scale = height / (style ? style.model[type] : MODEL_HEIGHT[type]);
   const object = new THREE.Group();
   object.name = `${side}${type}`;
   const holder = new THREE.Group();
   holder.scale.setScalar(scale);
+  if (style?.beo[type]) { holder.scale.x *= style.beo[type]; holder.scale.z *= style.beo[type]; }
   object.add(holder);
   holder.add(skeleton.bones[0]);
   if (lods) {
@@ -852,6 +854,7 @@ export function buildUnit(type, side, { lods = true, cinema = false } = {}) {
     holder.add(lod);
   } else holder.add(meshes[0]);
   const bones = Object.fromEntries(skeleton.bones.map((b) => [b.name, b]));
+  if (style) for (const [n, k] of Object.entries(style.bones[type] || {})) bones[n].scale.set(...(Array.isArray(k) ? k : [k, k, k]));
   const rest = Object.fromEntries(skeleton.bones.map((b) => [b.name, b.position.clone()]));
   // anchors in bone-local bind space (weapon tip, head, chest, projectile)
   const local = (bone, p) => { const w = world[bone]; return [+(p[0] - w.x).toFixed(4), +(p[1] - w.y).toFixed(4), +(p[2] - w.z).toFixed(4)]; };
@@ -860,8 +863,11 @@ export function buildUnit(type, side, { lods = true, cinema = false } = {}) {
   if (anchorsRaw.projectile) anchors.projectile = anchorsRaw.projectile;
   anchors.head = [bones.head ? 'head' : 'ele.head', [0, 0.12, 0]];
   anchors.chest = [bones.chest ? 'chest' : 'root', [0, 0.05, 0.1]];
-  return { object, holder, skeleton, bones, rest, meshes, materials, stats, scale, type, side, height: UNIT_HEIGHT[type], rig, anchors };
+  return { object, holder, skeleton, bones, rest, meshes, materials, stats, scale, type, side, height, rig, anchors, style };
 }
+
+// Bộ dựng dùng chung cho kiểu quân của góc bàn cờ (boardUnits.js).
+export const KIT = { frame, P, legs, seatedLegs, arms, torso, coat, capeMesh, head, helmetRound, helmetFlared, horse, handPos, lamellarGeometry, skirtW };
 
 // Trebuchet stone wrapped in rope, already at board scale (about 0.12 across).
 export function buildProjectile(side) {

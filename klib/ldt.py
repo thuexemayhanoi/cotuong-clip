@@ -591,7 +591,7 @@ def left_episode(code, kind, a, b, view=None, timeline=None):
     if view == "ban":
         ep = episode.build(code, a, b, theme="hanso_ban", timeline=timeline, **LEFT3D)
         ep["boardView"] = True
-        return ep, "_ban1"
+        return ep, "_ban2"
     ep = episode.build(code, a, b, timeline=timeline, **LEFT3D)
     if kind == "main":  # mẫu B: giữ quân đi và quân bị bắt trong khung
         ep["focusMove"] = True

@@ -280,7 +280,7 @@ export class Choreographer {
       }
       applyPose(ch, pose);
       // wheels roll with the distance travelled (chariot, trebuchet)
-      const wr = WHEEL_R[ch.type];
+      const wr = ch.style?.wheel[ch.type] ?? WHEEL_R[ch.type];
       if (wr) for (const [n, b] of Object.entries(ch.bones)) if (n.startsWith('wheel')) b.rotation.x = st.odo / (wr * ch.scale);
       // a pawn that has crossed the river glows brighter (it may now move sideways)
       const f = this.flags[u.id];
