@@ -5,7 +5,7 @@ import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { sqToVec, smooth, seg, clamp, FILES } from './util.js';
 import { UNIT_NAMES, SIDES } from './units.js';
-import { XOAY, TU_THE } from './boardUnits.js';
+import { XOAY, TU_THE, anhChu } from './boardUnits.js';
 
 const VANG = 0xffd83a;
 const phang = (color, opacity = 1) => new THREE.MeshBasicMaterial({ color, transparent: true, opacity, depthWrite: false, toneMapped: false, fog: false });
@@ -28,6 +28,18 @@ function deQuan(side, type) {
   return [than, vien];
 }
 
+// Bảng chữ trước đế, luôn ngửa mặt về máy quay kể cả lúc quân đi.
+function bangChu(side, type) {
+  const c = document.createElement('canvas'); if (!c.getContext) return null;
+  const nhom = new THREE.Group(), dat = new THREE.Group(); nhom.add(dat); dat.position.set(0, 0.2, 0.44); dat.rotation.x = -0.78;
+  const vien = new THREE.Mesh(new THREE.BoxGeometry(0.56, 0.5, 0.05), new THREE.MeshStandardMaterial({ color: side === 'r' ? 0xffd46a : 0xeef4ff, roughness: 0.45, metalness: 0.2 }));
+  const chu = new THREE.Mesh(new THREE.PlaneGeometry(0.49, 0.43).translate(0, 0, 0.034), new THREE.MeshBasicMaterial({ map: anhChu(type, side), toneMapped: false, fog: false }));
+  vien.castShadow = true; dat.add(vien, chu);
+  for (const m of [vien, chu]) { m.material.depthTest = false; m.material.transparent = true; m.renderOrder = 8; }   // vẽ sau cùng, xa trước gần sau: quân đứng sát phía trước không che mất chữ
+  nhom.userData.mat = [vien, chu];
+  return nhom;
+}
+
 // 楚河 漢界 nằm trên mặt sông, đọc từ phía người xem
 function chuSong(scene) {
   const c = document.createElement('canvas'); if (!c.getContext) return; c.width = 1024; c.height = 96;
@@ -42,7 +54,7 @@ function chuSong(scene) {
 export class BoardView {
   constructor(ep, units, scene, fx, opts = {}) {
     this.ep = ep; this.units = units;
-    this.elev = opts.elev ?? 52; this.fov = opts.fov ?? 14; this.push = opts.push ?? 1;
+    this.elev = opts.elev ?? 55; this.fov = opts.fov ?? 14; this.push = opts.push ?? 1;
     const moves = ep.events.filter(e => e.kind === 'move');
     if (moves.length > 1 || moves.some(e => e.variation)) throw new Error('BoardView chỉ nhận một nước của ván thật mỗi đoạn');
     this.event = moves[0] || null;
@@ -50,6 +62,7 @@ export class BoardView {
       const ch = units[u.id], do_ = u.side === 'r', x = FILES.indexOf(u.id[3] ?? u.square?.[0]);
       ch.holder.position.y = DE_CAO;
       ch.deBan = deQuan(u.side, u.type); ch.object.add(...ch.deBan);
+      ch.bang = bangChu(u.side, u.type); if (ch.bang) { ch.object.add(ch.bang); ch.deBan.push(...ch.bang.userData.mat); }
       // quay nghiêng về phía giữa bàn để lộ dáng ngựa, voi, xe, pháo; tính theo cột xuất phát nên cả ván không đổi bên
       // lính cầm khiên (Sĩ, Tốt) luôn quay cho mặt khiên hướng về người xem
       ch.xoay = (do_ ? -1 : 1) * (x > 4 || 'ap'.includes(u.type) ? -1 : 1) * XOAY[u.side][u.type] * Math.PI / 180;
@@ -87,7 +100,7 @@ export class BoardView {
   frame(camera, t) {
     const el = this.elev * Math.PI / 180, dir = new THREE.Vector3(0, Math.sin(el), Math.cos(el));
     if (!this.pose) {
-      camera.fov = this.fov; camera.updateProjectionMatrix();
+      camera.fov = this.fov; camera.near = 4; camera.updateProjectionMatrix();   // máy đứng xa: near lớn để mặt chữ sát bảng không bị sọc
       const goc = [[-4.68, 0, 4.98], [4.68, 0, 4.98], [-4.5, 0, -4.9], [4.5, 0, -4.9]].map(q => new THREE.Vector3(...q));
       let d = 14, cz = 0;
       for (let it = 0; it < 80; it++) {
@@ -95,8 +108,8 @@ export class BoardView {
         camera.position.copy(tg).addScaledVector(dir, d); camera.lookAt(tg); camera.updateMatrixWorld(true);
         let x = 0, lo = 9, hi = -9;
         for (const q of goc) { const n = q.clone().project(camera); x = Math.max(x, Math.abs(n.x)); lo = Math.min(lo, n.y); hi = Math.max(hi, n.y); }
-        cz -= (lo + 0.965) * 1.6;                                 // mép bàn phía Đỏ sát đáy khung, phần trên dành cho doanh trại
-        d *= 1 + (Math.max(x / 0.992, (hi + 0.965) / 1.8) - 1) * 0.5;
+        cz -= (lo + 0.95) * 1.6;                                 // mép bàn phía Đỏ sát đáy khung, phần trên dành cho doanh trại
+        d *= 1 + (Math.max(x / 0.992, (hi + 0.95) / 1.8) - 1) * 0.5;
       }
       this.pose = { d, tg: new THREE.Vector3(0, 0, cz) };
     }
@@ -123,8 +136,9 @@ export class BoardView {
     }
     for (const u of this.ep.units) {
       const ch = this.units[u.id], op = ch.getOpacity(), w = this.dungYen(u.id, t);
-      for (const m of ch.deBan) { m.material.opacity = op; m.material.transparent = op < 1; }
+      for (const m of ch.deBan) { m.material.opacity = op; m.material.transparent = op < 1 || !m.material.depthTest; }
       const y = ch.xoay * w, c = ch.tam || 0;
+      if (ch.bang) ch.bang.rotation.y = -ch.object.rotation.y;
       ch.holder.rotation.y = y; ch.holder.position.set(-Math.sin(y) * c, DE_CAO, -Math.cos(y) * c);
       if (!ch.bones || w <= 0) continue;
       for (const [n, q] of ch.the) ch.bones[n]?.quaternion.multiply(_q.identity().slerp(q, w));

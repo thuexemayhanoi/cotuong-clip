@@ -1,7 +1,7 @@
-# LDT-CP13 • 22/12/2026 • Bộ tượng lính mới cho ô 3D góc "bàn cờ" • Chờ chủ kênh duyệt
-- Yêu cầu: quân bên trái dễ nhận ra hơn, không dẹt, ra dáng binh lính và chiến trận. Nay mỗi loại một dáng riêng, đế tròn khối thật, mang chữ trùng bàn 2D; hai phe to gần bằng nhau nhờ ống kính dài; chữ 楚河 漢界 hết bị chìm dưới nước.
+# LDT-CP13 • 22/12/2026 • Bộ tượng lính mới cho ô 3D góc "bàn cờ" • Chủ kênh duyệt ảnh tĩnh và yêu cầu chữ rõ hơn
+- Yêu cầu: quân bên trái dễ nhận ra hơn, không dẹt, ra dáng binh lính và chiến trận. Nay mỗi loại một dáng riêng, đế tròn khối thật, bảng chữ lớn trước đế luôn quay về người xem; hai phe to gần bằng nhau nhờ ống kính dài; chữ 楚河 漢界 hết bị chìm dưới nước.
 - Mã: `v6/web/battle/js/boardUnits.js`, `boardView.js`; hậu tố bộ nhớ đệm `_ban2`. Quân cũ vẫn dùng cho cảnh cận (`XQ_LEFT3D=can`) và V7. Mô tả ở `CHARACTER_BIBLE.md` mục 3b.
-- Đã kiểm: mọi nước thật của LD01–LD03 trong khung, khung cuối nối liền nước sau, 14 mẫu quân dựng được. Dựng thử 5 đoạn qua đường ống: lệch va chạm 0 khung, 0,44–0,57 s/khung (trước 0,31–0,45) trên máy 2 lõi.
+- Đã kiểm: mọi nước thật của LD01–LD03 trong khung, khung cuối nối liền nước sau, 14 mẫu quân dựng được. Dựng thử 5 đoạn qua đường ống: lệch va chạm 0 khung, 0,44–0,65 s/khung (trước 0,31–0,45) trên máy 2 lõi.
 - **Chưa làm:** chưa dựng trọn tập nào với bộ quân này, chưa chấm lại Vision QA. Không đăng.
 
 # LDT-CP12 • 22/12/2026 • Chủ kênh BỎ 3 video dài LD01, LD02, LD03 và 3 Short LD01S, LD02S, LD03S

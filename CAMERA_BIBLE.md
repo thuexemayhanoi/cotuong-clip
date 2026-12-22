@@ -54,7 +54,7 @@ Chỉ đồng hồ hoạt hình chậm, còn Master Timeline, âm thanh và bàn
 
 Mặc định của `klib.ldt battle3d`. Mã: `v6/web/battle/js/boardView.js`, sân `hanso_ban` trong `battlefield.js`. Lý do: cảnh cận mẫu B khó theo dõi quân đang ở đâu.
 
-- Máy đặt cao 52°, ống kính dài (fov 14) để hai phe to gần bằng nhau, nhìn thẳng từ phía Đỏ, **đứng yên và giống hệt nhau ở mọi nước**, thấy trọn 90 giao điểm. Khung cuối luôn trở về góc này vì studio giữ khung đó tới nước sau.
+- Máy đặt cao 55°, ống kính dài (fov 14) để hai phe to gần bằng nhau, nhìn thẳng từ phía Đỏ, **đứng yên và giống hệt nhau ở mọi nước**, thấy trọn 90 giao điểm. Khung cuối luôn trở về góc này vì studio giữ khung đó tới nước sau.
 - Sân ô kem và nâu xen kẽ, sông xanh. Chữ 楚河 漢界 nằm trên mặt sông. Đòn đánh và nhịp va chạm giữ nguyên của V6. Quân dùng **bộ tượng lính riêng** (`boardUnits.js`, xem `CHARACTER_BIBLE.md` mục 3b), đứng nghiêng để lộ dáng; khi đi thì quay theo hướng đi, tới nơi quay nghiêng lại.
 - Đi quân: vệt vàng từ ô cũ sang ô mới, chỉ hiện vòng ở ô đến khi quân đã tới (không lộ nước trước). Bị chiếu: vòng đỏ quanh Tướng.
 - Ăn quân: máy tiến nhẹ rồi lùi về, không cắt cảnh. Ô đi, ô đến và Tướng bị chiếu luôn nằm trong khung.

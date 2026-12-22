@@ -826,7 +826,7 @@ function skeletonFor(defs) {
 export function buildUnit(type, side, { lods = true, cinema = false, style = null } = {}) {
   const rig = RIG_OF[type], defs = style?.rigs[type] || RIGS[rig];
   const materials = makeMaterials(side, type);
-  if (style) { style.paint(materials, side, type); lods = false; }
+  if (style) { style.paint(materials, side); lods = false; }
   const skeleton = skeletonFor(defs);
   const levels = lods ? LOD_LEVELS : [style ? { detail: style.detail, dist: 0 } : LOD_LEVELS[0]];
   const meshes = [], stats = [];

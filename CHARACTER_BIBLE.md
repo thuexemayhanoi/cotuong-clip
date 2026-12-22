@@ -46,17 +46,17 @@ Dấu chân: người và ngựa bán kính ≤ 0,42. Voi, xe và pháo dài ≤
 
 ## 3b. Bộ tượng lính cho góc "bàn cờ" (cột trái video dài)
 
-Mã: `v6/web/battle/js/boardUnits.js`. Chỉ dùng khi `boardView` bật; cảnh cận và V7 giữ quân ở mục 3. Lý do: nhìn từ trên cao ở ô 504×526, quân cũ gần giống nhau. Hai phe cùng loại thì **cùng dáng**, chỉ khác màu (Đỏ vàng / Xanh bạc). Đế tròn hai bậc theo màu phe, riêng Tướng đế vàng/bạc. Mỗi quân mang chữ trùng bàn 2D ở giữa (車 馬 炮, không dùng 俥 傌).
+Mã: `v6/web/battle/js/boardUnits.js`. Chỉ dùng khi `boardView` bật; cảnh cận và V7 giữ quân ở mục 3. Lý do: nhìn từ trên cao ở ô 504×526, quân cũ gần giống nhau. Hai phe cùng loại thì **cùng dáng**, chỉ khác màu (Đỏ vàng / Xanh bạc). Đế tròn hai bậc theo màu phe, riêng Tướng đế vàng/bạc. Mỗi quân có **một bảng chữ lớn trước đế, luôn ngửa mặt về người xem kể cả lúc đang đi, không bị quân đứng phía trước che**; chữ trùng bàn 2D ở giữa (車 馬 炮, không dùng 俥 傌), đọc được ở đúng cỡ ô 504×526.
 
-| Quân | Dấu nhận ra | Chữ nằm ở |
-|---|---|---|
-| Tướng | Cao nhất, bốn cờ lưng xòe quạt, lông trĩ | Bảng lớn trên đầu |
-| Sĩ | Khiên cao, đao lưỡi trăng | Mặt khiên |
-| Tượng | Voi giơ vòi, cõng tháp | Áo voi hai bên |
-| Mã | Ngựa chồm hai chân trước, giáo dài | Áo ngựa hai bên |
-| Xe | Bánh lớn, hai ngựa kéo | Cờ vuông và áo ngựa |
-| Pháo | Máy bắn đá giơ cần, tảng đá to (vẫn không thuốc súng) | Bảng bên thành |
-| Tốt | Nhỏ nhất, nón tròn rộng, khiên tròn, giáo | Mặt khiên |
+| Quân | Dấu nhận ra |
+|---|---|
+| Tướng | Cao nhất, bốn cờ lưng xòe quạt, soái kỳ, lông trĩ |
+| Sĩ | Khiên cao, đao lưỡi trăng |
+| Tượng | Voi giơ vòi, cõng tháp |
+| Mã | Ngựa chồm hai chân trước, giáo dài |
+| Xe | Bánh lớn, hai ngựa kéo, cờ đuôi nheo |
+| Pháo | Máy bắn đá giơ cần, tảng đá to (vẫn không thuốc súng) |
+| Tốt | Nhỏ nhất, nón tròn rộng, khiên tròn, giáo |
 
 Tên xương giữ nguyên nên mọi đòn đánh trong `clips6.js` chạy được. Thế đứng và góc xoay nằm ở `TU_THE`, `XOAY`.
 

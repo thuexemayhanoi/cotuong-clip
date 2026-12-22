@@ -1,6 +1,6 @@
 // Bộ quân "tượng lính" cho góc bàn cờ của ô 3D bên trái: khối nổi, đậm nét, mỗi loại một dáng riêng để nhìn nhỏ vẫn nhận ra.
 // Dùng lại xương, nhịp đánh và biên đạo của units.js/clips6.js; chỉ thay hình dáng, tỉ lệ và màu. Hình học tự viết, không lưới ngoài.
-// Dáng: Tướng bốn cờ lưng + mũ lông trĩ; Sĩ khiên cao + đao trăng; Tượng voi cõng tháp; Mã ngựa chồm + giáo dài;
+// Dáng: Tướng bốn cờ lưng, soái kỳ + mũ lông trĩ; Sĩ khiên cao + đao trăng; Tượng voi cõng tháp; Mã ngựa chồm + giáo dài;
 // Xe bánh lớn, hai ngựa kéo; Pháo máy bắn đá giơ cần, đá to; Tốt nón tròn, khiên tròn, giáo ngắn.
 import * as THREE from 'three';
 import { KIT } from './units.js';
@@ -17,18 +17,15 @@ const MAU = {
 };
 const CHU = { r: { k: '帥', a: '仕', b: '相', n: '馬', r: '車', c: '炮', p: '兵' }, b: { k: '將', a: '士', b: '象', n: '馬', r: '車', c: '砲', p: '卒' } };   // như bàn 2D ở giữa
 const ANH = {};
-function anhChu(type, side) {
+export function anhChu(type, side) {
   if (ANH[side + type]) return ANH[side + type];
-  const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d');
-  g.fillStyle = side === 'r' ? '#a5140c' : '#1238ad'; g.fillRect(0, 0, 128, 128);
-  g.fillStyle = side === 'r' ? '#ffe9a6' : '#ffffff'; g.textAlign = 'center'; g.textBaseline = 'middle';
-  g.font = '900 112px "Noto Sans CJK TC","Noto Serif CJK TC",sans-serif'; g.fillText(CHU[side][type], 64, 69);
+  const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
+  g.fillStyle = side === 'r' ? '#8f0f08' : '#0c2c96'; g.fillRect(0, 0, 256, 256);
+  g.fillStyle = side === 'r' ? '#fff0b0' : '#ffffff'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.font = '900 226px "Noto Sans CJK TC","Noto Serif CJK TC",sans-serif'; g.fillText(CHU[side][type], 128, 138);
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return (ANH[side + type] = t);
 }
-// mảng chữ phẳng dán nổi lên mặt cong; tròn = true khi dán lên khiên tròn
-const mangChu = (w, h = w, tron = false) => (tron ? new THREE.CircleGeometry(w / 2, 20) : new THREE.PlaneGeometry(w, h));
-function paint(m, side, type) {
-  m.banner.map = anhChu(type, side); m.banner.roughness = 0.7;
+function paint(m, side) {
   for (const [k, c] of Object.entries(MAU[side])) m[k].color.set(c);
   for (const k of ['primary', 'secondary']) { m[k].metalness = 0.38; m[k].roughness = 0.42; m[k].bumpScale = 0.3; }
   for (const k of ['cloth', 'cape', 'lacquer', 'hide', 'ele', 'wood']) m[k].bumpScale = 0.2;
@@ -45,21 +42,22 @@ function muiGiao(R, o, y, k = 1) {        // mũi giáo to bản, chùm tua đ�
   R.add('secondary', g, 'hand.R', { pos: [x, o[1] + y + 0.22 * k, z] });
   R.ball('cape', 'hand.R', [x, o[1] + y - 0.08 * k, z], 0.13 * k, { seg: 10, scale: [1, 1.15, 1] });
 }
-// Khiên gắn cẳng tay trái, mặt quay ra sườn. Tay cầm khiên gập khoảng 1,1–1,25 rad nên khiên dựng sẵn góc bù để chữ đứng thẳng.
+// Khiên gắn cẳng tay trái, mặt quay ra sườn. Tay cầm khiên gập khoảng 1,1 rad nên khiên cao dựng sẵn góc bù để đứng thẳng.
 const quanhX = (c, g, dx, dy, dz = 0) => [c[0] + dx, c[1] + dy * Math.cos(g) - dz * Math.sin(g), c[2] + dy * Math.sin(g) + dz * Math.cos(g)];
-function khienTron(R, o, r = 0.4, bu = 1.12) {
+function khienTron(R, o, r = 0.4) {
   const c = P(o, 0.42, 1.08, 0.06), b = 'forearm.L';
   R.add('lacquer', new THREE.SphereGeometry(r, R.seg(22), 8, 0, PI * 2, 0, PI / 2).scale(1, 0.42, 1), b, { pos: c, rot: [0, 0, -PI / 2] });
   R.torus('secondary', b, c, r, 0.055, { seg: 24, rot: [0, PI / 2, 0] });
-  R.add('banner', mangChu(r * 1.62, 0, true), b, { pos: [c[0] + r * 0.44, c[1], c[2]], rot: [bu, PI / 2, 0] });
+  R.ball('secondary', b, [c[0] + r * 0.38, c[1], c[2]], r * 0.32, { seg: 14, scale: [0.7, 1, 1] });
+  R.torus('secondary', b, [c[0] + r * 0.3, c[1], c[2]], r * 0.62, 0.028, { seg: 20, rot: [0, PI / 2, 0] });
 }
 // khiên cao kiểu cổng thành cho Sĩ
 function khienCao(R, o, bu = 1.06) {
-  const c = P(o, 0.44, 0.98, 0.08), b = 'forearm.L', w = 0.36, h = 0.6;
+  const c = P(o, 0.44, 1.02, 0.26), b = 'forearm.L', w = 0.34, h = 0.54;
   const s = (k) => da([[-w * k, -h * k], [w * k, -h * k], [w * k, h * 0.62 * k], [0, h * k], [-w * k, h * 0.62 * k]]);
   R.add('secondary', day(s(1.12), 0.07), b, { pos: c, rot: [bu, PI / 2, 0] });
   R.add('lacquer', day(s(0.92), 0.12), b, { pos: c, rot: [bu, PI / 2, 0] });
-  R.add('banner', mangChu(0.6), b, { pos: quanhX(c, bu, 0.066, -0.1), rot: [bu, PI / 2, 0] });
+  R.add('secondary', day(da([[0, 0.25], [0.17, 0], [0, -0.25], [-0.17, 0]]), 0.17), b, { pos: quanhX(c, bu, 0, -0.06), rot: [bu, PI / 2, 0] });
 }
 function giapVai(R, o, r = 0.2) { for (const s of [1, -1]) { const b = 'upperarm.' + (s > 0 ? 'L' : 'R'); R.ball('primary', b, P(o, 0.27 * s, 1.52, 0), r, { seg: 14, scale: [1.1, 0.78, 1.15] }); R.torus('secondary', b, P(o, 0.28 * s, 1.47, 0), r * 1.06, 0.032, { seg: 16, rot: [PI / 2, 0, 0] }); } }
 // thân lính lùn chắc: chân dày, áo giáp xòe, tay to
@@ -85,7 +83,7 @@ function tot(R) {
   R.add('lacquer', new THREE.ConeGeometry(H.r * 1.75, H.r * 1.1, R.seg(26)), 'head', { pos: [H.x, H.y + H.r * 0.98, H.z - H.r * 0.22], rot: [-0.3, 0, 0] });
   R.torus('secondary', 'head', [H.x, H.y + H.r * 0.46, H.z - H.r * 0.06], H.r * 1.73, H.r * 0.17, { rot: [PI / 2 - 0.3, 0, 0], seg: 26 });
   R.ball('secondary', 'head', [H.x, H.y + H.r * 1.52, H.z - H.r * 0.4], H.r * 0.28, { seg: 10 });
-  khienTron(R, o, 0.38);
+  khienTron(R, o, 0.4);
   can(R, o, 0.12, 2.2); muiGiao(R, o, 2.2, 1);
   return { weapon: ['hand.R', [handPos(o)[0], o[1] + 2.6, 0]] };
 }
@@ -123,9 +121,10 @@ function tuong(R, side) {
     R.limb('wood', 'chest', q(0, 0), q(dx * L, dy * L), 0.032, 0.03, 6); R.ball('secondary', 'chest', q(dx * L, dy * L), 0.065, { seg: 8 });
     for (const [slot, k, d] of [['secondary', 1, 0.03], ['lacquer', 0.76, 0.055]]) R.add(slot, day(da([[0, 0.36 * k], [0.62 * k * s, 0.02], [0, -0.36 * k]]), d), 'chest', { pos: q(dx * (L - 0.42) + 0.04 * s * dy, dy * (L - 0.42)), rot: [nga, 0, -a * 0.9] });
   }
-  R.limb('wood', 'chest', q(0, 0), q(0, 1.72), 0.036, 0.034, 6); R.ball('secondary', 'chest', q(0, 1.78), 0.085, { seg: 8 });
-  R.add('secondary', new THREE.BoxGeometry(0.72, 0.76, 0.05), 'chest', { pos: q(0, 1.32), rot: [nga, 0, 0] });
-  for (const m of [0, PI]) { const z = m ? -0.032 : 0.032; const g = mangChu(0.62, 0.66); if (m) g.rotateY(PI); R.add('banner', g, 'chest', { pos: q(0, 1.32, z), rot: [nga, 0, 0] }); }
+  R.limb('wood', 'chest', q(0, 0), q(0, 0.94), 0.036, 0.034, 6); R.ball('secondary', 'chest', q(0, 1.84), 0.085, { seg: 8 });
+  // soái kỳ không ghi chữ: chữ 帥/將 chỉ có ở bảng trước đế, để không trông như có hai Tướng
+  const vuong = (k) => da([[-0.34 * k, -0.36 * k], [0.34 * k, -0.36 * k], [0.34 * k, 0.36 * k], [-0.34 * k, 0.36 * k]]);
+  for (const [slot, sh, d] of [['secondary', vuong(1), 0.05], ['lacquer', vuong(0.8), 0.075], ['secondary', da([[0, 0.2], [0.18, 0], [0, -0.2], [-0.18, 0]]), 0.1]]) R.add(slot, day(sh, d), 'chest', { pos: q(0, 1.36), rot: [nga, 0, 0] });
   // gươm lệnh to bản
   const [x, , z] = handPos(o), y = o[1] + 0.9;
   R.limb('dark', 'hand.R', [x, y - 0.12, z], [x, y + 0.12, z], 0.04, 0.04, 8);
@@ -135,7 +134,6 @@ function tuong(R, side) {
 }
 // yên phủ màu phe lớn, viền vàng, cho ngựa
 function aoNgua(R, body, c, k = 1) {
-  for (const s of [1, -1]) R.add('banner', mangChu(0.42 * k), body, { pos: [c.x + s * 0.405 * k, c.y - 0.04 * k, c.z - 0.06], rot: [0, s * PI / 2, 0] });
   R.add('cape', skirtGeometry(0.33, 0.4, 0.46, R.detail, 10), body, { pos: [c.x, c.y - 0.05 * k, c.z - 0.06], scale: [k * 0.98, k, k * 1.75] });
   R.torus('secondary', body, [c.x, c.y - 0.28 * k, c.z - 0.06], 0.4 * k, 0.03, { rot: [PI / 2, 0, 0], scale: [0.98, 1.75, 1], seg: 26 });
 }
@@ -189,7 +187,6 @@ function tuongVoi(R, side) {
   R.torus('secondary', 'ele.body', [B.x, B.y - 0.01, B.z - 0.12], 0.65, 0.045, { rot: [PI / 2, 0, 0], scale: [0.98, 1.28, 1], seg: 28 });
   R.add('lacquer', day(da([[-0.2, 0.26], [0.2, 0.26], [0, -0.26]]), 0.07), 'ele.head', { pos: [Hd.x, Hd.y + 0.27, Hd.z + 0.45], rot: [-0.5, 0, 0] });
   R.ball('secondary', 'ele.head', [Hd.x, Hd.y + 0.35, Hd.z + 0.44], 0.07, { seg: 10 });
-  for (const s of [1, -1]) R.add('banner', mangChu(0.5), 'ele.body', { pos: [B.x + s * 0.665, B.y + 0.25, B.z - 0.12], rot: [0, s * PI / 2, 0] });
   // tháp chiến trên lưng: thùng có lỗ châu mai và cờ hiệu
   const h = W.howdah, S = 0.4;
   R.box('lacquer', 'howdah', [h.x, h.y + 0.22, h.z], [S * 2, 0.36, S * 2]);
@@ -204,14 +201,9 @@ function tuongVoi(R, side) {
   return { weapon: ['hand.R', [handPos(o)[0], o[1] + 1.9, 0]] };
 }
 // cờ hiệu đuôi nheo cắm đứng
-function coHieu(R, bone, c, H, L, chu = false) {
+function coHieu(R, bone, c, H, L) {
   R.limb('wood', bone, c, [c[0], c[1] + H, c[2]], 0.032, 0.028, 6);
   R.ball('secondary', bone, [c[0], c[1] + H + 0.04, c[2]], 0.06, { seg: 8 });
-  if (chu) {   // cờ vuông mang chữ quân
-    R.box('secondary', bone, [c[0], c[1] + H - 0.4, c[2] + 0.38], [0.05, 0.74, 0.74]);
-    for (const s of [1, -1]) R.add('banner', mangChu(0.64), bone, { pos: [c[0] + s * 0.03, c[1] + H - 0.4, c[2] + 0.38], rot: [0, s * PI / 2, 0] });
-    return;
-  }
   for (const [slot, k, d] of [['secondary', 1, 0.03], ['lacquer', 0.8, 0.055]]) R.add(slot, day(da([[0, 0.3 * k], [-L * k, 0.2 * k], [-L * 0.72 * k, 0], [-L * k, -0.2 * k], [0, -0.3 * k]]), d), bone, { pos: [c[0], c[1] + H - 0.33, c[2] - 0.02], rot: [0, -PI / 2, 0] });
 }
 function banhXe(R, b, c, r, day_ = 0.07) {
@@ -230,7 +222,7 @@ function xe(R, side) {
   const q = W.pole; R.limb('wood', 'pole', [q.x, q.y - 0.1, q.z - 0.3], [q.x, q.y + 0.15, q.z + 0.95], 0.05, 0.045, 8);
   R.limb('secondary', 'pole', [q.x - 0.46, q.y + 0.3, q.z + 0.72], [q.x + 0.46, q.y + 0.3, q.z + 0.72], 0.045, 0.045, 8);
   for (const p of ['h1', 'h2']) { horse(R, p, side, { k: 0.86, narrow: 0.9, saddle: false, plate: false }); aoNgua(R, p + '.body', W[p + '.body'], 0.86); }
-  coHieu(R, 'car', [C.x, C.y + 0.1, C.z - 0.46], 2.85, 0.62, true);
+  coHieu(R, 'car', [C.x, C.y + 0.1, C.z - 0.46], 2.75, 0.8);
   const o = frame(R);
   legs(R, o, { r: 0.1, trousers: 'cloth' }); coat(R, o, { top: 1.0, hem: 0.5, r0: 0.25, r1: 0.34, rows: 3, robeHem: 0.4 });
   torso(R, o, { w: 1.25, vest: 'primary', rows: 3 }); arms(R, o, { r: 0.085, gr: 0.16, layers: 1, bracer: 'primary', hands: 'skin' }); giapVai(R, o, 0.19);
@@ -245,7 +237,6 @@ function phao(R) {
     for (const dz of [-0.62, 0.62]) R.limb('wood', 'frame', [F.x + s * 0.44, F.y + 0.2, F.z + dz], [A.x + s * 0.4, A.y + 0.06, A.z], 0.085, 0.075, 8);
     R.cyl('secondary', 'frame', [A.x + s * 0.44, A.y, A.z], 0.16, 0.16, 0.14, { seg: 14, rot: [0, 0, PI / 2] });
   }
-  for (const s of [1, -1]) { R.box('secondary', 'frame', [F.x + s * 0.47, F.y + 0.47, F.z], [0.05, 0.5, 0.54]); R.add('banner', mangChu(0.46), 'frame', { pos: [F.x + s * 0.5, F.y + 0.47, F.z], rot: [0, s * PI / 2, 0] }); }
   for (const dz of [-0.7, 0.7]) R.box('wood', 'frame', [F.x, F.y + 0.12, F.z + dz], [0.9, 0.16, 0.16]);
   R.cyl('primary', 'axle', [A.x, A.y, A.z], 0.09, 0.09, 0.98, { seg: 12, rot: [0, 0, PI / 2] });
   for (const s of ['FL', 'FR', 'BL', 'BR']) banhXe(R, 'wheel.' + s, W['wheel.' + s], 0.36, 0.09);
