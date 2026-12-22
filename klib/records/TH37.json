@@ -14,7 +14,7 @@
  "event_zh": "1986年全国象棋团体赛",
  "year": 1986,
  "date": null,
- "place": null,
+ "place": "Hàm Đan",
  "round": null,
  "result": "1/2-1/2",
  "moves": [
@@ -122,9 +122,27 @@
    "result": "1/2-1/2"
   }
  ],
- "context": [],
+ "context": [
+  {
+   "text": "Giải đồng đội toàn quốc năm 1986 tổ chức ở Hàm Đan, từ ngày 20 tháng 4 đến ngày 4 tháng 5.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014rsn.html"
+  },
+  {
+   "text": "Đồng đội nam năm 1986: Thượng Hải vô địch, Hà Bắc nhì, Hắc Long Giang thứ sáu.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014rsn.html"
+  },
+  {
+   "text": "30 đội nam dự giải năm 1986, đấu 12 vòng.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014rsn.html"
+  },
+  {
+   "text": "Từ thập niên 1980 các nhà vô địch lớp sau gọi Hồ Vinh Hoa là Hồ Tư lệnh.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  }
+ ],
  "notes": [
   "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
-  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn."
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: Giải và năm khớp nguồn. Số vòng của ván chưa kiểm được."
  ]
 }

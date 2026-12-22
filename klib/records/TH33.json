@@ -14,7 +14,7 @@
  "event_zh": "1982年全国象棋个人赛",
  "year": 1982,
  "date": null,
- "place": null,
+ "place": "Thành Đô",
  "round": null,
  "result": "0-1",
  "moves": [
@@ -99,9 +99,23 @@
    "result": "0-1"
   }
  ],
- "context": [],
+ "context": [
+  {
+   "text": "Giải cá nhân toàn quốc năm 1982 tổ chức vào tháng 12 ở Thành Đô, có 34 kỳ thủ nam.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014plr.html"
+  },
+  {
+   "text": "Lý Lai Quần thắng 8 ván, hòa 5 ván và vô địch năm 1982, Hồ Vinh Hoa đứng thứ hai.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Cuối năm 1981 Hồ Vinh Hoa cất huy chương và phần thưởng xuống đáy hòm để bắt đầu lại; tháng 11 năm 1983 ở Côn Minh ông giành lại ngôi vô địch.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  }
+ ],
  "notes": [
   "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
-  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn."
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: Giải và năm khớp nguồn. Vương không nằm trong sáu người đầu; hạng chính xác chưa kiểm được."
  ]
 }

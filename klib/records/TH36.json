@@ -14,7 +14,7 @@
  "event_zh": "1985年全国象棋团体赛",
  "year": 1985,
  "date": null,
- "place": null,
+ "place": "Tây An",
  "round": null,
  "result": "1/2-1/2",
  "moves": [
@@ -168,9 +168,31 @@
    "result": "1/2-1/2"
   }
  ],
- "context": [],
+ "context": [
+  {
+   "text": "Giải đồng đội toàn quốc năm 1985 diễn ra ở Tây An, từ ngày 5 đến ngày 20 tháng 4.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014r9x.html"
+  },
+  {
+   "text": "Đồng đội nam năm 1985: Hà Bắc nhất, Hắc Long Giang nhì, Thượng Hải ba.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014r9x.html"
+  },
+  {
+   "text": "Năm 1985 có 26 đội nam dự giải, đấu 13 vòng.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014r9x.html"
+  },
+  {
+   "text": "Năm 1984 Vương Gia Lương được phong đặc cấp đại sư cờ tướng.",
+   "url": "https://www.thepaper.cn/newsDetail_forward_31791419"
+  },
+  {
+   "text": "Theo một bài viết, năm 1985 Kỳ viện Hắc Long Giang xây xong ở Cáp Nhĩ Tân.",
+   "url": "https://www.360kuai.com/pc/9a94462553b51d536"
+  }
+ ],
  "notes": [
   "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
-  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn."
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: Giải và năm khớp nguồn. Số vòng của ván chưa kiểm được. Hắc Long Giang đứng trên Thượng Hải."
  ]
 }

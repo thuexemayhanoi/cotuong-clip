@@ -14,7 +14,7 @@
  "event_zh": "1965年全国象棋个人赛",
  "year": 1965,
  "date": null,
- "place": null,
+ "place": "Ngân Xuyên",
  "round": null,
  "result": "1-0",
  "moves": [
@@ -180,9 +180,27 @@
    "result": "1-0"
   }
  ],
- "context": [],
+ "context": [
+  {
+   "text": "Giải cá nhân toàn quốc năm 1965 diễn ra tháng 11 ở Ngân Xuyên, thủ phủ Ninh Hạ.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014m0q.html"
+  },
+  {
+   "text": "Môn cờ tướng năm 1965 có 40 kỳ thủ, đấu 18 vòng theo thể thức tính điểm.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014m0q.html"
+  },
+  {
+   "text": "Chung cuộc năm 1965: nhất Hồ Vinh Hoa, nhì Dương Quan Lân, ba Vương Gia Lương.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014m0q.html"
+  },
+  {
+   "text": "Một cuốn sách tuyển ván của Hồ Vinh Hoa chép ván này dài 179 lượt, kho kỳ phổ dừng ở lượt 151.",
+   "url": "https://www.xiangqiqipu.com/Category/View-12475.html"
+  }
+ ],
  "notes": [
   "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
-  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn."
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: ĐÃ ĐỐI CHIẾU: 151 lượt của kho trùng khớp từng nước với 151 lượt đầu trong sách 胡荣华妙局精萃 (ván 23); sách đi tiếp 28 lượt nữa, tới 179, ghi Đỏ thắng. Vậy kho bị cụt phần cuối chứ không phải dị bản. Câu nên nói: Kho kỳ phổ dừng ở lượt 151; một cuốn sách chép tiếp tới lượt 179; cả hai đều ghi Hồ Vinh Hoa thắng. Không nói Vương chịu thua ở lượt 151. Không nêu số vòng của ván (hồi ký ngụ ý vòng 7, bài khác ghi vòng 11). Thành tích Hồ lệch nguồn: 13 thắng 3 hòa 2 thua hoặc 12 thắng 5 hòa 1 thua (cùng 29 điểm), nên bỏ. Không kể chuyện mẹo ngoài bàn: các bản kể lệch nhau và là lời một phía."
  ]
 }

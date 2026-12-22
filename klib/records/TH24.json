@@ -97,9 +97,23 @@
    "result": "0-1"
   }
  ],
- "context": [],
+ "context": [
+  {
+   "text": "Năm 1963 không có giải cá nhân toàn quốc; giải trước đó là năm 1962, giải sau là năm 1964.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Theo hồi ký của Vương Gia Lương, năm 1963 Cáp Nhĩ Tân mời đội Thượng Hải lên thi đấu.",
+   "url": "https://blog.sina.com.cn/s/blog_4d68de3501000bho.html"
+  },
+  {
+   "text": "Trận Cáp Nhĩ Tân năm 1963 đấu ngoài trời ở công viên Triệu Lân, hơn 2000 người xem, theo hồi ký.",
+   "url": "https://blog.sina.com.cn/s/blog_4d68de3501000bho.html"
+  }
+ ],
  "notes": [
   "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
-  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn."
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: Kho chỉ ghi năm 1963, KHÔNG ghi giải. Không được nói ván này đánh ở Cáp Nhĩ Tân: chỉ là bối cảnh cùng năm. Hồi ký kể đội Thượng Hải thua ở đó nhưng nêu ván Hồ thua Vương Vĩnh Thắng, không nêu ván với Vương Gia Lương. Có đoạn trích tìm kiếm nhắc trận giao hữu Đông Bắc - Thượng Hải ngày 27/5/1963 mà Hồ thắng, là ván khác."
  ]
 }

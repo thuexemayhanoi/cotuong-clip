@@ -10,7 +10,7 @@
   "zh": "王嘉良",
   "team": "Hắc Long Giang"
  },
- "event": "Giải 5 tỉnh thành năm 1964 (tên theo kho kỳ phổ)",
+ "event": "Ván đấu năm 1964, kho kỳ phổ ghi nhãn giải 5 tỉnh thành",
  "event_zh": "1964年五省市象棋赛",
  "year": 1964,
  "date": null,
@@ -157,9 +157,23 @@
    "result": "0-1"
   }
  ],
- "context": [],
+ "context": [
+  {
+   "text": "Giải cá nhân toàn quốc năm 1964 tổ chức ở Hàng Châu, Hồ Vinh Hoa vô địch, Vương Gia Lương hạng tư.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/2022_48_ding_xiaofeng_wang_ye__.pdf"
+  },
+  {
+   "text": "Vương Gia Lương 3 lần á quân toàn quốc các năm 1956, 1957 và 1959, chưa lần nào vô địch cá nhân toàn quốc.",
+   "url": "https://www.thepaper.cn/newsDetail_forward_31791419"
+  },
+  {
+   "text": "Theo một bài viết, ông được gọi là vị giám khảo của các nhà vô địch vì thường thắng những người lên ngôi.",
+   "url": "https://www.360kuai.com/pc/9a94462553b51d536"
+  }
+ ],
  "notes": [
   "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
-  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn."
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: KHO NGHI SAI NĂM/NHÃN: không tìm được nguồn nào về giải năm tỉnh thành 1964; giải năm tỉnh thành có nguồn là năm 1960 ở Hàng Châu. Không được nói ván này thuộc giải toàn quốc 1964 (ván đó là TH09). Lời: theo kho kỳ phổ, ván đấu năm 1964 ở một giải năm tỉnh thành. Không nêu địa điểm hay người vô địch giải này."
  ]
 }

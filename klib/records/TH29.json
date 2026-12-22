@@ -14,7 +14,7 @@
  "event_zh": "1980年全国象棋团体赛",
  "year": 1980,
  "date": null,
- "place": null,
+ "place": "Phúc Châu",
  "round": null,
  "result": "0-1",
  "moves": [
@@ -79,9 +79,27 @@
    "result": "0-1"
   }
  ],
- "context": [],
+ "context": [
+  {
+   "text": "Giải đồng đội toàn quốc năm 1980 diễn ra ở Phúc Châu, từ ngày 20 tháng 4 đến ngày 2 tháng 5.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014pl8.html"
+  },
+  {
+   "text": "Đồng đội năm 1980: Quảng Đông nhất, Hắc Long Giang nhì, Thượng Hải ba.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014pl8.html"
+  },
+  {
+   "text": "Năm 1980, Hồ Vinh Hoa và Vương Gia Lương chung một bảng, lần lượt xếp thứ hai và thứ tư.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014pl8.html"
+  },
+  {
+   "text": "Năm 1979 Vương Gia Lương sáng lập tạp chí Bắc phương kỳ nghệ và làm chủ biên; tạp chí sau đổi tên thành Kỳ nghệ.",
+   "url": "https://www.thepaper.cn/newsDetail_forward_31791419"
+  }
+ ],
  "notes": [
   "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
-  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn."
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: Khớp nguồn: hai kỳ thủ cùng bảng nên có gặp nhau. Số vòng của ván chưa kiểm được. Không kể lại chuyện Lạc Sơn 1980 (đã là của TH21 và TH19)."
  ]
 }
