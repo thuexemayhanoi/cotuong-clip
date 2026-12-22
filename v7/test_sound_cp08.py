@@ -12,15 +12,34 @@ from .plan import game
 
 
 def test_thunder_strikes_with_the_lightning_and_ends():
-    a=s.thunder();b=s.thunder();n=B.STORM_FRAMES*s.BLOCK
-    assert a.shape==(n,2)==(144000,2) and np.array_equal(a,b)
+    a=s.thunder();n=B.STORM_FRAMES*s.BLOCK
+    assert a.shape==(n+2*s.SR,2)==(240000,2)
     assert np.isfinite(a).all() and 0.70<np.max(np.abs(a))<=0.81
     assert not np.array_equal(a[:,0],a[:,1]) and np.all(a[[0,-1]]==0)
     rms=lambda x:float(np.sqrt(np.mean(x**2)))
     for strike in B.STRIKES:                       # tiếng sét nổ đúng khung có tia sét
         at=strike*s.BLOCK
         assert rms(a[at:at+4800])>2.2*rms(a[at-4800:at])
-    assert rms(a[-4800:])<.02                      # tắt hẳn trước khi MC nói
+    assert rms(a[n:n+4800])<.12*rms(a[B.STRIKES[1]*s.BLOCK:][:4800])   # chỉ còn rền xa khi MC bắt đầu nói
+    assert rms(a[-4800:])<.002
+
+
+def test_thunder_is_heard_on_a_phone():
+    """Loa điện thoại gần như không phát được dưới 400 Hz. Bản tổng hợp cũ dồn hết xuống dưới đó nên nghe yếu."""
+    m=s.thunder().mean(axis=1);power=np.abs(np.fft.rfft(m))**2;hz=np.fft.rfftfreq(len(m),1/s.SR)
+    assert power[(hz>400)&(hz<4000)].sum()>.25*power.sum()
+    side=s.thunder()@np.array([.5,-.5])
+    assert np.sqrt(np.mean(side**2))<.7*np.sqrt(np.mean(m**2))      # gộp một kênh không mất tiếng
+
+
+def test_changed_thunder_file_is_refused(tmp_path, monkeypatch):
+    import pytest
+    bad=tmp_path/'x.flac';bad.write_bytes(s.THUNDER.read_bytes()+b'0')
+    monkeypatch.setattr(s,'THUNDER',bad);s.thunder.cache_clear()
+    try:
+        with pytest.raises(ValueError,match='không phải bản đã duyệt'):s.thunder()
+    finally:
+        s.thunder.cache_clear()
 
 
 def test_storm_only_on_first_match_opening():
@@ -87,13 +106,16 @@ def test_duck_keeps_voice_priority():
     assert .26<=d.min()<=.28
 
 
-def test_storm_bus_ends_before_the_voice():
+def test_storm_tail_gives_way_to_the_voice():
     import pytest
     c={'ply':0,'move':'','kind':'main'}
     vocal=np.zeros(s.SR*5)
     a=s.match_effects(c,len(vocal),0,vocal,True)
     assert np.max(np.abs(a[:s.SR*3]))>.3
-    assert not np.any(a[s.SR*3:])
+    tail=a[s.SR*3:];loud=lambda x:float(np.sqrt(np.mean(x**2)))
+    assert np.any(tail) and np.all(a[-1]==0)
+    speech=vocal.copy();speech[s.SR*3:]=.2
+    assert loud(s.match_effects(c,len(vocal),0,speech,True)[s.SR*3+7200:])<.32*loud(tail[7200:])
     assert not np.any(s.match_effects(c,len(vocal),180,vocal,False))
     with pytest.raises(ValueError,match='Giông'):
         s.match_effects(c,len(vocal),180,vocal,True)

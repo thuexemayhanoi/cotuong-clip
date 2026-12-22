@@ -1,4 +1,9 @@
 """CP08: Foley nguyên bản theo chất liệu, đúng 48 kHz; không trộn giọng vào hiệu ứng."""
+import hashlib
+import subprocess
+from functools import lru_cache
+from pathlib import Path
+
 import numpy as np
 from scipy.ndimage import maximum_filter1d, uniform_filter1d
 from v6.sfx import SR, bp, lp
@@ -19,33 +24,22 @@ def taper(n, ms=18):
     return np.minimum(1, t / (ms / 1000)) * np.minimum(1, np.maximum(0, (n-1-np.arange(n)) / (SR * ms / 1000)))
 
 
-def thunder(seed=8173):
-    """Giông mở trận: gió nổi, hai tiếng sét đúng khung STRIKES, sấm rền nối nhau, tắt hẳn trước khi MC nói."""
-    n = STORM_FRAMES * BLOCK
-    rng = np.random.default_rng(seed)
-    t = np.arange(n) / SR
-    wind = unit(bp(rng.standard_normal(n), 120, 1100)) * np.sin(np.pi * np.minimum(1, t / t[-1])) ** 1.3
-    out = np.stack([.060 * wind, .052 * np.roll(wind, 700)], axis=1)
-    for k, (frame, level, side) in enumerate(zip(STRIKES, (.86, 1.0), (.82, 1.18), strict=True)):
-        a = frame * BLOCK
-        u = t[:n - a]
-        noise = rng.standard_normal(len(u))
-        # Tiếng sét xé gắt, rồi thân sấm và đuôi rền. Tầng giữa nghe được cả bằng loa điện thoại.
-        crack = unit(bp(noise, 450, 9000)) * np.exp(-u * 20) * np.minimum(1, u * 1700)
-        rip = unit(bp(rng.standard_normal(len(u)), 900, 6000)) * np.exp(-u * 9) * (rng.random(len(u)) > .55) * np.minimum(1, u * 900)
-        tail = unit(bp(noise, 32, 270)) * (1 - np.exp(-u * 36)) * np.exp(-u * 1.9)
-        roll = unit(bp(rng.standard_normal(len(u)), 60, 620)) * (1 - np.exp(-u * 9)) * np.exp(-u * 1.5) * (.7 + .3 * np.sin(2 * np.pi * 3.1 * u + k))
-        body = np.sin(2 * np.pi * np.cumsum(58 + 45 * np.exp(-u * 6)) / SR) * (1 - np.exp(-u * 28)) * np.exp(-u * 3.4)
-        event = level * (.95 * crack + .22 * rip + 1.05 * tail + .42 * roll + .23 * body)
-        out[a:, 0] += event * (2 - side)
-        out[a:, 1] += event * side
-        for ch, delay, gain in ((0, .07, .14), (1, .095, .20)):
-            d = int(delay * SR)
-            out[a + d:, ch] += lp(event[:-d], 1500) * gain
-    out *= taper(n, 45)[:, None]
-    fade = int(.55 * SR)
-    out[-fade:] *= np.linspace(1, 0, fade)[:, None] ** 1.6
-    return (.80 * unit(np.tanh(1.15 * unit(out) * 1.4))).astype(np.float32)
+THUNDER = Path(__file__).resolve().parents[1] / 'assets/brand/giong-3s.flac'
+THUNDER_SHA256 = 'df6ae355f355a26366f260a2be24540f7731cdd5501626a8de2d70ead77901d8'
+THUNDER_TAIL = 60                 # số khung sấm còn rền xa dần dưới lời MC sau khi hết GIÔNG
+
+
+@lru_cache(None)
+def thunder():
+    """Giông mở trận từ tiếng sét thật (CC0), ghép sẵn bằng v7/brand/giong.py: sét nổ đúng khung STRIKES, đuôi rền tắt dần."""
+    if hashlib.sha256(THUNDER.read_bytes()).hexdigest() != THUNDER_SHA256:
+        raise ValueError('assets/brand/giong-3s.flac không phải bản đã duyệt')
+    pcm = subprocess.check_output(['ffmpeg', '-v', 'error', '-xerror', '-i', str(THUNDER), '-f', 's16le', '-'])
+    out = np.frombuffer(pcm, '<i2').reshape(-1, 2).astype(np.float32) / 32768
+    if len(out) != (STORM_FRAMES + THUNDER_TAIL) * BLOCK:
+        raise ValueError(f'Tiếng giông sai độ dài: {len(out)} mẫu. Dựng lại bằng v7/brand/giong.py')
+    out.flags.writeable = False
+    return out
 
 
 def material_hit(kind, seed):
@@ -165,5 +159,8 @@ def match_effects(c, total, frame, vocal, storm=False):
             raise ValueError('Giông phải nằm ngay đầu cảnh giới thiệu ván')
         if np.any(vocal[:n]):
             raise ValueError('MC không được nói khi đang giông')
-        out[:n]+=.80*thunder()
+        a=.80*thunder()[:total]              # đuôi rền sau 3 giây tự lùi xuống khi MC nói (voice_duck)
+        cut=min(len(a),BLOCK)
+        a[-cut:]*=np.linspace(1,0,cut)[:,None]
+        out[:len(a)]+=a
     return out*voice_duck(vocal)[:,None]

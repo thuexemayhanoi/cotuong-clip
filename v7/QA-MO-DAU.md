@@ -26,7 +26,8 @@ Ba phần nối nhau, không chồng lên nhau. Số đo chỉ đặt ở `klib/
 
 ## GIÔNG trông và nghe thế nào
 - Trời đen kéo ngang từ trái qua, phủ kín bàn cờ trong khoảng 0,4 giây. Quân chỉ còn bóng mờ.
-- Tia sét thứ nhất ở giây 10,5, tia thứ hai ở giây 11,5, đều rạch suốt bề ngang bàn. Tiếng sét nổ đúng khung có tia sét, sấm rền nối tới hết giông.
+- Tia sét thứ nhất ở giây 10,5, tia thứ hai ở giây 11,5, đều rạch suốt bề ngang bàn. Tiếng sét nổ đúng khung có tia sét.
+- Tiếng sét là **bản thu sét thật, CC0** (ba bản, ghi trong `LICENSE_REGISTER.md`), ghép sẵn thành `assets/brand/giong-3s.flac` bằng `v7/brand/giong.py`. Mã kiểm SHA-256, sai tệp là dừng. Đuôi sấm rền thêm 2 giây sau giây 13, tự lùi xuống khi MC nói. Không thay bằng tiếng tổng hợp, không lấy tiếng sét từ video kênh khác.
 - Trời quang dần trong 0,7 giây cuối. Khung 390 bàn cờ trở về nguyên bản, MC bắt đầu nói và phụ đề bắt đầu hiện.
 - Chỉ phủ bàn cờ, không phủ cột trái, cột phải. Mỗi giây tối đa một chớp, không nháy trắng cả màn hình.
 
@@ -60,4 +61,4 @@ Chạy bộ mã hóa thật với INTRO KÊNH, GIÔNG và 10 giây ván mẫu (m
 - Tương quan tiếng 0,995, trễ 0 ms. Master −14,0 LUFS, đỉnh −1,9 dBTP.
 - Phụ đề đầu tiên hiện đúng 00:00:13,000, không có chữ nào lúc đang giông.
 
-Chưa dựng trọn tập dài nào với phần mở đầu này. Chủ kênh chưa nghe duyệt tiếng sấm mới.
+Chưa dựng trọn tập dài nào với phần mở đầu này. Tiếng sét thu thật (CC0) được chủ kênh nghe thử và cho đưa vào kho ngày 22/12/2026.
