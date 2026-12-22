@@ -37,8 +37,25 @@ def test_default_shows_whole_board(monkeypatch):
     tl = timeline("LD01")
     for kind, s in (("intro", tl["scenes"][0]), ("main", tl["scenes"][1])):
         ep, suffix = ldt.left_episode("LD01", kind, s["from_frame"], s["to_frame"], timeline=tl)
-        assert ep["boardView"] is True and ep["theme"] == "hanso_ban" and suffix == "_ban2"
+        assert ep["boardView"] is True and ep["theme"] == "hanso_san" and suffix == "_ban3"
         assert "focusMove" not in ep and (ep["width"], ep["height"]) == (504, 526)
+
+
+def test_jade_board_selectable(monkeypatch):
+    tl = timeline("LD01")
+    monkeypatch.setenv("XQ_LEFT3D", "ngoc")
+    s = tl["scenes"][1]
+    ep, suffix = ldt.left_episode("LD01", "main", s["from_frame"], s["to_frame"], timeline=tl)
+    assert ep["boardView"] is True and ep["theme"] == "hanso_ngoc" and suffix == "_ngoc1"
+
+
+def test_board_themes_are_not_checkered():
+    """Bàn cờ tướng không tô ô xen kẽ (chủ kênh yêu cầu 23/12/2026)."""
+    js = (ROOT / "v6/web/battle/js/battlefield.js").read_text()
+    for theme, _ in ldt.BOARD3D.values():
+        assert f"BATTLEFIELDS.{theme} = {{" in js
+    assert "checker: null" in js.split("BATTLEFIELDS.hanso_san = {")[1].split("};")[0]
+    assert "checker" not in js.split("BATTLEFIELDS.hanso_ngoc = {")[1].split("};")[0]
 
 
 def test_close_view_still_available(monkeypatch):

@@ -894,17 +894,19 @@ INTRO3D = 300  # mở đầu: 10 giây toàn cảnh hai đạo quân
 # Góc quay cột trái. "ban": máy đặt cao, đứng yên, thấy trọn bàn ô đậm nhạt như bàn cờ vua (chủ kênh duyệt 22/12/2026).
 # "can": mẫu B cũ, quay sát quân đi và quân bị bắt. Đổi lại bằng XQ_LEFT3D=can.
 VIEW3D = "ban"
+BOARD3D = {"ban": ("hanso_san", "_ban3"), "ngoc": ("hanso_ngoc", "_ngoc1")}  # góc toàn bàn: sân và hậu tố bộ nhớ đệm
 
 
 def left_episode(code, kind, a, b, view=None, timeline=None):
     """Cảnh 3D của một đoạn cột trái và hậu tố tệp (mỗi góc quay một bộ nhớ đệm riêng, không dùng lẫn MP4)."""
     from v6 import episode
     view = view or os.environ.get("XQ_LEFT3D") or VIEW3D
-    require(view in ("ban", "can"), ("Góc quay cột trái không hợp lệ", view))
-    if view == "ban":
-        ep = episode.build(code, a, b, theme="hanso_ban", timeline=timeline, **LEFT3D)
+    require(view in (*BOARD3D, "can"), ("Góc quay cột trái không hợp lệ", view))
+    if view in BOARD3D:  # toàn bàn: nền đất đá như INTRO KÊNH ("ban") hoặc xanh ngọc như bàn 2D ("ngoc")
+        theme, suffix = BOARD3D[view]
+        ep = episode.build(code, a, b, theme=theme, timeline=timeline, **LEFT3D)
         ep["boardView"] = True
-        return ep, "_ban2"
+        return ep, suffix
     ep = episode.build(code, a, b, timeline=timeline, **LEFT3D)
     if kind == "main":  # mẫu B: giữ quân đi và quân bị bắt trong khung
         ep["focusMove"] = True

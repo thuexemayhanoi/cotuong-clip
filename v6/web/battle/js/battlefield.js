@@ -65,6 +65,23 @@ BATTLEFIELDS.hanso_ban = {
   stoneDark: 0x5b3a24,
 };
 
+// Sân cờ tướng cho góc toàn bàn: nền đất đá như INTRO KÊNH, kẻ đường đậm, không tô ô xen kẽ kiểu cờ vua.
+BATTLEFIELDS.hanso_san = {
+  ...BATTLEFIELDS.hanso_ban, checker: null, flatText: true, lineScale: 1.5,
+  earth: { a: [158, 126, 86], b: [140, 108, 72], path: [168, 138, 98], pave: [150, 108, 66] }, pebble: 0.45,
+  lineColor: 0x1c120b, studColor: 0x6b4a22, haloAlpha: 0.34,
+  water: { color: 0x3c6461, bed: 0x3b3125, opacity: 0.88 },
+  stoneDark: 0x5b4632,
+};
+// Cùng nền nhưng xanh ngọc theo bàn 2D ở giữa màn hình, đường kẻ vàng kem.
+BATTLEFIELDS.hanso_ngoc = {
+  ...BATTLEFIELDS.hanso_san,
+  earth: { a: [60, 100, 88], b: [50, 88, 78], path: [68, 108, 94], pave: [74, 112, 92] }, pebble: 0.12,
+  lineColor: 0xe2cf9a, studColor: 0xcaa75a, haloAlpha: 0.45,
+  water: { color: 0x1f4a4a, bed: 0x1c3434, opacity: 0.92 },
+  stoneDark: 0x6e4a26,
+};
+
 // ------------------------------------------------------------------ small helpers
 const _e = new THREE.Euler(), _q = new THREE.Quaternion(), _p = new THREE.Vector3(), _s = new THREE.Vector3();
 function M(x = 0, y = 0, z = 0, rx = 0, ry = 0, rz = 0, sx = 1, sy = sx, sz = sx) {
@@ -261,15 +278,15 @@ function fieldTexture(def, segs) {
   const rnd = mulberry32(hashStr('hanso-pebbles'));
   for (let i = 0; i < 2400; i++) {
     const x = rnd() * S, y = rnd() * S, rad = 0.5 + rnd() * 1.7, tone = 90 + rnd() * 100;
-    g.fillStyle = `rgba(${tone | 0},${(tone * 0.92) | 0},${(tone * 0.8) | 0},${0.3 + rnd() * 0.45})`;
+    g.fillStyle = `rgba(${tone | 0},${(tone * 0.92) | 0},${(tone * 0.8) | 0},${(0.3 + rnd() * 0.45) * (def.pebble ?? 1)})`;
     g.beginPath(); g.ellipse(x, y, rad, rad * (0.6 + rnd() * 0.4), rnd() * 3, 0, TAU); g.fill();
-    if (rnd() < 0.3) { g.fillStyle = 'rgba(255,240,215,0.35)'; g.fillRect(x - rad * 0.4, y - rad * 0.5, 1, 1); }
+    if (rnd() < 0.3) { g.fillStyle = `rgba(255,240,215,${0.35 * (def.pebble ?? 1)})`; g.fillRect(x - rad * 0.4, y - rad * 0.5, 1, 1); }
   }
   // dark halo under every board line so the grid stays readable from low cameras
   const px = (x) => (x + W / 2) / W * S, pz = (z) => (z + D / 2) / D * S;
   g.lineCap = 'round';
   g.strokeStyle = `rgba(40,25,14,${def.haloAlpha})`;
-  for (const s of segs) { g.lineWidth = s[4] * 2.8 * S / W; g.beginPath(); g.moveTo(px(s[0]), pz(s[1])); g.lineTo(px(s[2]), pz(s[3])); g.stroke(); }
+  for (const s of segs) { g.lineWidth = s[4] * (def.lineScale || 1) * 2.8 * S / W; g.beginPath(); g.moveTo(px(s[0]), pz(s[1])); g.lineTo(px(s[2]), pz(s[3])); g.stroke(); }
   tex.wrapS = tex.wrapT = THREE.ClampToEdgeWrapping;
   tex.anisotropy = 8;
   tex.needsUpdate = true;
@@ -513,7 +530,8 @@ export function buildBattlefield(scene, renderer, name = 'hanso', opts = {}) {
     group.add(field);
 
     // grid lines: thin raised dark stone; edge files and the border cross the river as stone ribs
-    const line = (x1, z1, x2, z2, w, y0, y1) => {
+    const line = (x1, z1, x2, z2, w0, y0, y1) => {
+      const w = w0 * (def.lineScale || 1);
       const dx = x2 - x1, dz = z2 - z1, L = Math.hypot(dx, dz);
       W0.box('line', 0xffffff, (x1 + x2) / 2, (y0 + y1) / 2, (z1 + z2) / 2, L + w, y1 - y0, w, 0, Math.atan2(-dz, dx), 0);
     };
@@ -581,7 +599,7 @@ export function buildBattlefield(scene, renderer, name = 'hanso', opts = {}) {
       T.box('matte', def.stone, 0, 0, 0, 1.7, 0.46, 0.06);
       T.geo('text', 0xffffff, faceGeo(1.6, 0.4, half), M(0, 0, 0.032));
     };
-    if (!def.checker) {                    // góc bàn cờ vẽ chữ nằm trên mặt nước (boardView.js) thay cho bia chìm
+    if (!def.checker && !def.flatText) {   // góc bàn cờ vẽ chữ nằm trên mặt nước (boardView.js) thay cho bia chìm
       tab(-2, -0.19, Math.PI, 'top');      // 楚 河 on the black half, read from -z
       tab(2, 0.19, 0, 'bottom');           // 漢 界 on the red half, read from +z
     }
