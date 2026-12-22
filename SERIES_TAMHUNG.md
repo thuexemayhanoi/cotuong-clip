@@ -111,7 +111,7 @@ Hai người đã có 5 tập: TH02, TH06, TH09, TH14, TH16. Kho wxf.ca (qua wuk
 |---|---|---|---|---|---|---|---|
 | TH21 | 6415 | 70 | xong | sạch | xong | xong 3D, chờ cấu hình XQW1 | chưa |
 | TH22 | 6352 | 66 | xong | sạch | chưa | chưa | chưa |
-| TH23 | 6332 | 151 | xong | đang soát | chưa | chưa | chưa |
+| TH23 | 6332 | 151 | xong | sạch | chưa | chưa | chưa |
 | TH24 | 27617 | 68 | xong | sạch | chưa | chưa | chưa |
 | TH25 | 6236 | 69 | xong | sạch | chưa | chưa | chưa |
 | TH26 | 6244 | 128 | xong | sạch | chưa | chưa | chưa |
@@ -123,8 +123,8 @@ Hai người đã có 5 tập: TH02, TH06, TH09, TH14, TH16. Kho wxf.ca (qua wuk
 | TH32 | 1799 | 60 | xong | sạch | chưa | chưa | chưa |
 | TH33 | 29047 | 70 | xong | sạch | chưa | chưa | chưa |
 | TH34 | 11821 | 101 | xong | sạch | chưa | chưa | chưa |
-| TH35 | 1800 | 141 | xong | đang soát | chưa | chưa | chưa |
-| TH36 | 3269 | 139 | xong | đang soát | chưa | chưa | chưa |
+| TH35 | 1800 | 141 | xong | sạch | chưa | chưa | chưa |
+| TH36 | 3269 | 139 | xong | sạch | chưa | chưa | chưa |
 | TH37 | 8699 | 93 | xong | sạch | chưa | chưa | chưa |
 | TH38 | 29038 | 67 | xong | sạch | chưa | chưa | chưa |
 
