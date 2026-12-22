@@ -2,7 +2,7 @@
 0|A|Ván đấu có thật hôm nay thuộc Đại hội Thể thao toàn quốc Trung Quốc năm 1979.
 0|A|Hồ Vinh Hoa của Thượng Hải cầm Đỏ, Vương Gia Lương của Hắc Long Giang cầm Đen.
 0|A|Cờ mở đầu rất êm, nhưng tới giữa ván thì quân đổi quân liên hồi.
-0|A|Máy chỉ chấm sau ván, và quân Đỏ đi trước.
+0|A|Máy chỉ chấm sau ván, không chọn nước thay cho ai.
 1|A|Tượng 3 tiến 5, Đỏ không vào pháo đầu mà lên tượng trước, một lối mở kín, giữ nhà rồi mới tính công.
 2|A|Pháo 8 bình 6, pháo Đen đứng vào cột sĩ; máy thích Pháo 2 bình 4 hơn, chênh nhau rất ít.
 3|A|Mã 2 tiến 3, Đỏ ra mã đứng ngang hàng với con tượng giữa, dọn chỗ cho xe góc ra đường.
@@ -20,7 +20,7 @@
 12|A|Ba quân Đỏ xếp hàng ở một cột trông rất dữ, nhưng khi mục tiêu bỏ đi thì chúng cũng đứng hơi chật.
 12|B|Phần nhỉnh lúc này thuộc về Đỏ, và nó sẽ không rời Đỏ cho tới hết ván.
 13|A|Mã 8 tiến 7, Đỏ ra nốt con mã, chưa vội đánh vào đâu khi quân mình còn nằm nhà.
-13|B|Đôi mã đứng cân hai bên con tượng giữa, đỡ cho cả hàng tốt phía trước.
+13|B|Đôi mã đứng cân hai bên con tượng giữa, cùng đỡ quân tốt giữa và mỗi con trông thêm một quân tốt biên.
 13|A|Kỳ đại hội năm ấy, môn cờ tướng đấu vòng loại ở Tô Châu rồi mới lên Bắc Kinh đấu vòng chung kết.
 14|A|Xe 1 bình 2, chiếc xe còn lại của Đen ra lộ, đứng sau lưng khẩu pháo nhà.
 14|B|Máy thích Xe 9 tiến 1 hơn, đưa chiếc xe vừa phải lùi về ra làm việc trước.
@@ -46,7 +46,7 @@
 21|A|Xe 2 bình 4, xe Đỏ rời cột chồng pháo, sang cột sĩ để ngắm khẩu pháo Đen ở phía trên.
 21|B|Máy ghi kém chính xác, vì phần hơn bị vơi đi một khúc.
 21|A|Nước được ưa hơn là Tốt 3 tiến 1, mở đường cho con mã bên phải trước khi xe rời nhà.
-21|A|Hai khẩu pháo ở lại cột cũ, một trước một sau, mỗi khẩu nhìn dọc theo một hàng ngang.
+21|A|Hai khẩu pháo ở lại cột cũ, một trước một sau, mỗi khẩu trông coi một hàng ngang.
 21|B|Hãy nhớ kỹ khẩu pháo đứng sau, vì nó sẽ là nhân vật chính sau vài lượt nữa.
 22|A|Sĩ 4 tiến 5, Đen khép cung, và quân sĩ này cũng kiêm luôn việc đỡ cho khẩu pháo đang bị ngắm.
 22|A|Một nước mà được hai việc, Đen tạm thời không còn điểm yếu nào lộ rõ.
@@ -204,7 +204,7 @@
 65|A|Xe 3 bình 4, xe Đỏ sang đứng ngay trước mặt khẩu pháo ấy, một bước thôi mà trúng huyệt.
 65|C|Nước hay, và cách xa mọi lựa chọn khác.
 65|A|Khẩu pháo không có quân đỡ, mà bỏ chạy thì xe Đỏ sẽ nhìn thẳng tới quân sĩ ở đáy.
-65|A|Nếu xe mải đi ăn tốt bằng Xe 3 bình 1, Đen đáp Tượng 5 thoái 7, và cả công thí mã thành vô ích.
+65|A|Nếu xe mải sang biên dọa mã với tốt bằng Xe 3 bình 1, Đen đáp Tượng 5 thoái 7, và cả công thí mã thành vô ích.
 65|A|Giá trị của việc thí mã nằm ở đây: nó không lấy tướng ngay, nó lấy đi những người bảo vệ.
 66|A|Tốt 5 tiến 1, quân tốt giữa của Đen bước xuống, mở lại tầm nhìn ngang cho chiếc xe.
 66|C|Kém chính xác, vì khẩu pháo bên trong thế là mất mà Đen không đổi được gì tương xứng.
@@ -306,7 +306,7 @@
 92|A|Bên yếu quân thường ngại đổi xe, bởi mất xe là mất nốt hy vọng phản công.
 92|A|Nhưng giữ xe mà mất tốt, lại để hai xe Đỏ tự do đi lại, thì cái giá cũng chẳng rẻ hơn.
 93|A|Xe 3 bình 7, xe Đỏ thu quân tốt từng làm mưa làm gió trước cửa cung mình.
-93|A|Đen còn 2 tốt, cả hai đều ở bên kia sông, xa tướng Đỏ như trời với đất.
+93|A|Đen còn 2 tốt, cả hai vẫn ở đất nhà, chưa qua sông, nên còn xa tướng Đỏ lắm.
 93|B|Từ đây Đỏ hết mối lo ở nhà, và hai chiếc xe có thể đi đánh mà không cần ngoái lại.
 94|A|Tốt 1 tiến 1, quân tốt biên của Đen nhích lên, một nước đi mang tính chờ đợi.
 94|A|Đen không còn quân nào rảnh để tấn công, đi tốt là cách ít làm hại thế trận nhất.
