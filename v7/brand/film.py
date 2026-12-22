@@ -108,16 +108,49 @@ def title():
             (9.5, x1, 962, rule()), (9.5, x2, 962, rule())]
 
 
+@lru_cache(None)
+def corners():
+    """Bỏ bốn góc vải xanh thừa ngoài viền vàng bo tròn của bàn."""
+    w, h = jade.size
+    m = Image.new("L", (w * 4, h * 4))
+    ImageDraw.Draw(m).rounded_rectangle((6, 6, w * 4 - 7, h * 4 - 7), 64, fill=255)
+    return np.float32(m.resize((w, h), Image.LANCZOS))[..., None] / 255
+
+
+@lru_cache(None)
+def embers():
+    r = np.random.default_rng(68)
+    x = np.concatenate([r.uniform(10, LEFT - 30, 45), r.uniform(W - LEFT + 30, W - 10, 45)])
+    return np.stack([x, r.uniform(150, H + 420, 90), r.uniform(260, 520, 90), r.uniform(1.2, 3.4, 90), r.uniform(0, 6.3, 90)], 1)
+
+
+def spark(im, t):
+    """Tàn lửa bay lên hai bên bàn, giữ hình luôn sống tới khung cuối."""
+    lay = np.zeros((H // 2, W // 2, 3), np.uint8)
+    for x, y, v, size, ph in embers():
+        yy, xx = y - v * (t - 9), x + 14 * np.sin(5 * t + ph)
+        if 0 < yy < H:
+            g = .55 + .45 * np.sin(17 * t + 3 * ph)
+            cv2.circle(lay, (int(xx * 8), int(yy * 8)), int(size * 8), (int(70 * g), int(165 * g), int(255 * g)), -1, cv2.LINE_AA, 4)
+    glow = cv2.addWeighted(lay, 1, cv2.GaussianBlur(lay, (0, 0), 5), 1.6, 0)
+    return cv2.add(im, cv2.resize(glow, (W, H), interpolation=cv2.INTER_LINEAR))
+
+
 def stamp(im, item, t):
     at, cx, cy, (color, alpha) = item
     u = (t - at + 1e-6) * FPS / 5
     if u < 0:
         return
     k = 1 + .55 * (1 - ease(u + .2))
+    k += .035 * max(0, t - at)                       # chữ vẫn nhích dần tới khung cuối
     c = cv2.resize(color, None, fx=k, fy=k, interpolation=cv2.INTER_LINEAR)
     a = cv2.resize(alpha, None, fx=k, fy=k, interpolation=cv2.INTER_LINEAR)[..., None] * min(1, .45 + u)
     h, w = a.shape[:2]
     x, y = int(cx - w / 2), int(cy - h / 2)
+    if t > 9.5:                                      # vệt sáng quét qua chữ vàng, trái sang phải
+        yy, xx = np.mgrid[y:y + h, x:x + w].astype(np.float32)
+        band = np.exp(-((xx + .45 * (yy - 780) - (-150 + (t - 9.5) / .5 * (W + 200))) / 70) ** 2)[..., None]
+        c = np.minimum(255, c + band * (c > 90).all(-1, keepdims=True) * np.array([150, 120, 70]))
     sx, sy = max(0, -x), max(0, -y)
     ex, ey = min(w, W - x), min(h, H - y)
     part = im[y + sy:y + ey, x + sx:x + ex]
@@ -136,10 +169,12 @@ def table(n):
         if u > 0:
             drop(plate, (x, y), p, round(90 * (1 - u * u)))
     im = backdrop().copy()
-    im[TOP:TOP + plate.height, LEFT:LEFT + plate.width] = np.array(plate.convert("RGB"))[:, :, ::-1]
-    z = 1 + .34 * (1 - ease(k / 11))
+    part = im[TOP:TOP + plate.height, LEFT:LEFT + plate.width]
+    part[:] = np.uint8(np.array(plate.convert("RGB"))[:, :, ::-1] * corners() + part * (1 - corners()))
+    z = 1 + .34 * (1 - ease(k / 11)) + .025 * k / 29
     if z > 1.0005:
         im = cv2.warpAffine(im, np.float32([[z, 0, W / 2 * (1 - z)], [0, z, H / 2 * (1 - z)]]), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    im = spark(im, t)
     for item in title():
         stamp(im, item, t)
     if k < len(FLASH):

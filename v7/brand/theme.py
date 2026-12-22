@@ -264,7 +264,7 @@ def compose(stems=False):
     music = music + 1.1 * shelf                                             # sáng dây và kèn
     mix = 1.0 * music / np.max(np.abs(music)) + .80 * d2 + .62 * w2 + .55 * hall(w2, 2.6, 33)
     mix *= np.interp(np.arange(N) / SR, [0, 1.9, 2.0, 3.8, 4.9, 5.0, 8, 8.9, 9, 10], [.50, .56, 1.2, 1.25, 1.12, 1.24, 1.2, 1.05, 1.25, 1.2])[:, None]
-    mix[-int(.42 * SR):] *= (np.linspace(1, 0, int(.42 * SR)) ** 1.4)[:, None]
+    mix[-int(.22 * SR):] *= (np.linspace(1, 0, int(.22 * SR)) ** 1.2)[:, None]
     mix = np.tanh(.95 * mix)
     return (mix, keep) if stems else mix
 
