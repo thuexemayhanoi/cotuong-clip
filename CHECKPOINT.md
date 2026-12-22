@@ -1,3 +1,9 @@
+# LDT-CP12 • 22/12/2026 • Chủ kênh BỎ 3 video dài LD01, LD02, LD03
+- Không dựng lại, không đăng 3 video này. Mục "Chưa làm" về dựng lại LD01–LD03 ở LDT-CP11 và phần gộp nhánh hết hiệu lực.
+- Trong Git không có file video nên không có gì để xóa. Trên máy đã dựng: xóa file video của LD01–LD03 sau khi liệt kê cho chủ kênh xem.
+- **Giữ lại:** lời đọc, kỳ phổ, số liệu máy chấm và điểm QA cũ trong kho, vì mã V7 và kiểm thử ô 3D đang dùng làm dữ liệu mẫu. Bảng Excel giữ nguyên. 3 Short LD01S–LD03S chưa có quyết định. LD04 vẫn chờ chủ kênh.
+- Góc "bàn cờ vua", tiếng trận và phụ đề theo nước áp cho các video dài dựng mới.
+
 # GỘP NHÁNH • 22/12/2026 • `main` gồm đủ V6, V7 CP08, Shorts khai cuộc và phụ đề theo nước • Chủ kênh yêu cầu gộp
 - Đã gộp `pilot-portrait-move-cue`, `codex/v7-han-so-cinema` (CP07–CP08) và `codex/opening-shorts-20261221` (lô 01–03) vào `main`. Hai chỗ trùng ở `klib/studio.py` và `klib/parallel.py`: giữ cả hai phần. Từ nay làm việc trên `main`.
 - **Thay đổi khi dựng mới phim dài:** có 2 giây giông mở trận, tiếng đánh trận theo quân, và phụ đề của câu gắn với nước đi chỉ hiện khi quân đã đáp (`hit_frame`, trễ 16 khung) để không lộ kết quả. Dựng lại LD01–LD03 sẽ mang cả ba thay đổi, không chỉ ô 3D.
