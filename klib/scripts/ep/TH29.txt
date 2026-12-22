@@ -25,7 +25,7 @@
 14|A|Xe 1 bình 2, xe Đen chiếm lộ mã và nhìn thẳng xuống khẩu pháo trái của Đỏ.
 14|B|Trông rất tự nhiên, thế mà máy lại đánh dấu nước kém chính xác, và cán cân nghiêng nhẹ sang Đỏ.
 14|A|Lựa chọn của máy là Xe 9 bình 8, tức là cho chiếc xe bên kia ra quân, bởi cánh đó mới là nơi đang nóng.
-14|A|Ở đấy Đỏ có cả mã lẫn pháo dồn về một phía, còn Đen chỉ có mã và pháo tự trông nhau.
+14|A|Ở đấy Đỏ có cả mã lẫn pháo dồn về một phía, còn Đen chỉ có một con mã trông cho khẩu pháo.
 14|B|Nếu chiếc xe bên ấy ra kịp, Đỏ có tiến Mã 2 tiến 1 ăn tốt biên thì Đen cũng đủ sức chống đỡ.
 14|A|Còn bây giờ, khẩu pháo Đỏ bị nhắm vẫn có pháo bên kia đỡ qua đầu con mã, nên Đen chưa ăn được gì.
 15|A|Xe 1 tiến 1, chiếc xe cuối cùng của Đỏ rời góc, đúng quân mà máy chờ từ trước.
@@ -49,7 +49,7 @@
 20|A|Thử hình dung Đen lo chuyện nhỏ hơn như Tốt 1 tiến 1, Đỏ sẽ đáp Xe 1 bình 2 và lộ này thuộc về Đỏ.
 20|B|Nhìn toàn cảnh thì thật cân xứng: 2 xe Đen đứng trên 2 lộ mã, mỗi xe ngắm một khẩu pháo.
 20|A|Phía Đỏ thì có một mã, một xe đã sang sông, nhưng hậu phương bắt đầu phải chia người ra giữ.
-21|A|Pháo 2 tiến 3, khẩu pháo bị ngắm không lùi mà vọt lên, đứng ngang hàng với xe nhà để dựa vào nhau.
+21|A|Pháo 2 tiến 3, khẩu pháo bị ngắm không lùi mà vọt lên, đứng ngang hàng với xe nhà để nhờ xe trông hộ.
 21|B|Máy coi đây là nước kém chính xác, và từ thời điểm này Đen bắt đầu nắm phần nhỉnh hơn.
 21|A|Dồn thêm quân lên tuyến trên nghĩa là hàng dưới càng thưa, trong khi con mã trái của Đỏ vẫn chưa ai trông.
 21|A|Lựa chọn hàng đầu của máy là Pháo 2 bình 4, né sang lộ sĩ và ở lại gần nhà.
@@ -91,7 +91,7 @@
 32|B|Mã 4 tiến 5, kỵ binh Đen nhảy vào đúng chỗ trống ấy, đứng ngay giữa bàn cờ.
 32|B|Một chân nó nhắm con mã xung kích, chân khác nhắm con tốt Đỏ ở bờ sông, đi đâu cũng có mục tiêu.
 32|B|Máy gắn nhãn nước hay, vì chỉ có cách tiến thẳng vào trung tâm mới giữ được đà.
-32|B|Đáng chú ý là con tốt đầu vẫn để ngỏ sau lưng mã, Đen lấy tốc độ đổi lấy một con tốt.
+32|B|Con mã phía sau nay hết bị cản chân nên trông được con tốt đầu, Đen tiến vào giữa mà chưa mất gì.
 32|B|Nhìn lại từ đầu ván, con mã này từng chỉ đứng nhà trông pháo, giờ thành mũi nhọn của cả đội quân.
 33|B|Tượng 3 tiến 5, Đỏ dựng tượng vào giữa, giữ con tốt bờ sông và che bớt cửa trước của tướng.
 33|B|Nước phòng thủ hợp lý, trùng với đề nghị của máy, song nó cũng để lại một ô trống ở hàng đáy bên cánh phải.
@@ -117,7 +117,7 @@
 38|A|Mỗi bên còn đúng 3 tốt, và sau lưng khẩu pháo vừa đi, chiếc xe Đen đã nhìn thẳng vào mã xung kích.
 38|B|Đẹp mắt là thế, máy vẫn xem đây là nước kém chính xác, tức là Đen đã bỏ qua một cách ép mạnh hơn.
 38|A|Phương án của máy là Xe 7 bình 8, cho xe sang bắt khẩu pháo Đỏ đang đứng ở tuyến trên.
-38|A|Đỏ khi ấy có thể đáp Xe 5 bình 8, nhưng các quân ở cánh phải sẽ bị tách khỏi nhau.
+38|A|Đỏ khi ấy có thể đáp Xe 5 bình 8, đưa xe sang đối mặt chiếc xe Đen, nhưng máy vẫn chấm Đen hơn rõ.
 38|B|Ăn tốt trước thì được quân, đổi lại Đỏ có một nhịp quý để sắp xếp lại đội hình.
 39|A|Xe 5 bình 9, xe Đỏ dùng nhịp quý ấy để chạy ra biên ăn thêm một tốt, tiện đường dọa luôn khẩu pháo đứng dưới.
 39|B|Đen chỉ còn 2 tốt so với 3 tốt của Đỏ, nhưng máy cho rằng chiếc xe đã đi hơi xa, và đây là nước kém chính xác.

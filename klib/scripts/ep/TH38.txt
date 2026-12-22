@@ -1,4 +1,4 @@
-0|A|Miền Nam 8 người, phía Bắc 8 người, và đứng đầu hai đội là đúng hai cái tên quý vị đã theo suốt chặng phim này.
+0|A|Miền Nam cử 8 người, và đứng đầu hai bên Nam Bắc là đúng hai cái tên quý vị đã theo suốt chặng phim này.
 0|A|Đây là ván đấu có thật ở trận đối kháng Nam Bắc năm 1987.
 0|A|Vương Gia Lương dẫn đầu phía Bắc, cầm Đỏ; Hồ Vinh Hoa dẫn đầu phía Nam, cầm Đen.
 0|A|Đây cũng là tập khép lại chặng của hai người.
@@ -10,16 +10,16 @@
 5|A|Xe 1 bình 2, hai chiếc xe đứng đối diện nhau qua khẩu pháo Đen, mỗi bên giữ một đầu của lộ dọc.
 6|A|Mã 2 tiến 3, Đen dựng đủ thế bình phong với đôi mã đứng hai bên tốt đầu, một hàng rào rất khó phá.
 7|A|Tốt 3 tiến 1, Đỏ đẩy tốt bên phải, mở đường cho mã mình và chặn lối con mã Đen ở phía đối diện.
-8|A|Tốt 3 tiến 1, Đen đáp lại đúng kiểu ấy ở cánh bên kia; mỗi người giờ có một con mã thông đường, một con mã bị nghẽn.
+8|A|Tốt 3 tiến 1, Đen đáp lại đúng kiểu ấy ở cánh bên kia, mở đường cho con mã bên trái của mình.
 9|A|Pháo 8 bình 7, khẩu pháo thứ hai của Đỏ dịch sang lộ tượng, nấp sau con tốt nhà mà ngắm con tốt Đen vừa lên.
-10|A|Sĩ 4 tiến 5, Đen khép cung tướng, bình thản để ngỏ con tốt đang bị ngắm vì trung lộ mới là chỗ cần chắc trước.
+10|A|Sĩ 4 tiến 5, Đen khép cung tướng, để ngỏ con tốt đang bị ngắm và làm chắc trung lộ trước.
 11|A|Mã 8 tiến 9, mã trái của Đỏ ra biên nhường đường cho xe; máy thì thích Xe 9 tiến 1 đi trước hơn.
 12|A|Mã 3 tiến 2, mã Đen nhảy lên bờ sông bên cánh trái, một lúc nhìn xuống cả tốt biên lẫn tốt lộ tượng của Đỏ.
 13|A|Xe 9 tiến 1, chiếc xe góc nhấc lên một hàng, chuẩn bị vào lộ sĩ, nơi đang không có quân nào canh.
 13|B|Hai con tốt bên trái bị mã Đen dòm ngó, nhưng Đỏ trả lời bằng tốc độ ra quân chứ chưa vội đỡ.
 13|A|Máy đồng tình với cách đi này, và lợi thế của người đi trước vẫn còn nằm ở phía Đỏ.
 14|A|Tượng 3 tiến 5, Đen dựng tượng giữa, tiện thể đỡ luôn cho con tốt đang bị pháo ngắm.
-14|B|Máy thì muốn Đen lo cánh trái trước bằng Tốt 1 tiến 1, đẩy tốt biên lên để con mã có thêm chỗ dựa.
+14|B|Máy thì muốn Đen lo cánh trái trước bằng Tốt 1 tiến 1, đẩy tốt biên lên đứng ngang hàng với con mã.
 14|A|Xin nói rõ một điều: kỳ phổ này chép theo một nguồn, chưa có bản thứ hai để đối chiếu đủ ván.
 15|A|Xe 9 bình 6, xe Đỏ sang lộ sĩ, đứng trên một đường dọc trống suốt tới cung tướng Đen.
 15|B|Vậy là cả 2 xe Đỏ đều có đường: một chiếc ghìm pháo bên phải, một chiếc chờ thời ở giữa.
@@ -66,7 +66,7 @@
 26|B|Không còn xe, cờ chậm lại nhưng không dễ đi: từ đây mã và pháo phải tự tìm lấy đường.
 27|B|Mã 2 tiến 3, con mã ở đáy trở về vị trí cũ và nhắm ngay vào khẩu pháo Đen còn đứng ở giữa.
 27|B|Lần này không còn chiếc xe nào phải canh, nên lời dọa của mã là thật.
-27|B|Máy thì muốn Tướng 5 bình 4, cho tướng ra khỏi trung lộ để khẩu pháo Đen mất chỗ dựa.
+27|B|Máy thì muốn Tướng 5 bình 4, cho tướng rời trung lộ, nơi khẩu pháo Đen đang chĩa xuống.
 28|B|Pháo 5 bình 7, pháo Đen lách sang nằm ngay trên đầu con mã vừa đuổi mình.
 28|B|Mã làm ngòi, pháo ngắm thẳng xuống con tượng ở đáy, và con tượng ấy không có ai đỡ.
 28|A|Bị đuổi mà vẫn tìm được chỗ có đòn, khẩu pháo này đã ba lần di chuyển mà chưa lần nào phí nước.
@@ -81,7 +81,7 @@
 31|B|Câu chuyện không nằm ở con tốt, mà ở chỗ tượng ấy đang phải trông giữ một quân khác nữa.
 32|A|Tượng 5 tiến 7, tượng Đen bay ra ăn lại tốt Đỏ ở bờ sông, mỗi bên còn 4 tốt.
 32|B|Tượng rời giữa thì con tốt bên cánh trái mất người đỡ, và khẩu pháo Đỏ đã chờ sẵn ở đó từ lúc khai cuộc.
-32|A|Đổi qua đổi lại, đôi bên đều biết mình được gì và để lại gì, chưa ai vượt lên được.
+32|A|Đổi qua đổi lại, mỗi bên đều được một quân và mất một quân, chưa ai vượt lên được.
 33|C|Cờ Hồng Vượt Ải! Pháo 7 tiến 3, pháo Đỏ bay qua đầu tốt nhà, hạ con tốt Đen hết người canh!
 33|A|Đỏ còn 4 tốt, Đen còn 3 tốt, và khẩu pháo đã đứng sang đất đối phương.
 33|B|Hơn một tốt là chuyện có thật, nhưng con tượng đáy bên phải của Đỏ thì vẫn đang nằm trong tầm ngắm.
@@ -122,17 +122,17 @@
 43|A|Tiện chân, mã Đỏ còn nhắm con tượng giữa của Đen, dù quân ấy có tượng bạn đỡ sẵn.
 43|B|Từ đây bắt đầu một cuộc so tài thú vị: đôi mã nhanh nhẹn bên này, đôi pháo tầm xa bên kia.
 44|C|Pháo 1 tiến 3! Pháo Đen khai hỏa từ biên, bay qua đầu tốt nhà, hạ con tốt biên của Đỏ!
-44|A|Mỗi bên còn 3 tốt, lực lượng lại bằng nhau từng chút một.
+44|A|Mỗi bên còn 3 tốt, số quân lại bằng nhau, chỉ khác là Đỏ có đôi mã còn Đen có đôi pháo.
 44|B|Nếu nhớ lại, con tốt vừa mất chính là quân đã được đẩy lên để giữ an toàn hồi đầu ván.
 45|A|Mã 3 tiến 5, con mã còn lại của Đỏ vào giữa, hai mã cùng hướng về phía trước.
-45|B|Đôi mã đứng gần nhau thì đỡ được cho nhau, đó là cách chống lại hai khẩu pháo từ xa.
+45|B|Con mã tiên phong đang trông được cho con mã vừa vào giữa, một chỗ dựa trước hai khẩu pháo từ xa.
 45|A|Nhân nhịp cờ êm, nói thêm về người cầm Đen: Hồ Vinh Hoa vô địch cá nhân toàn quốc lần cuối năm 2000, lúc 55 tuổi.
 46|A|Pháo 1 bình 4, pháo Đen vào giữa trận, đứng ngay dưới chân con mã Đỏ tiên phong.
 46|B|Pháo ở đó không ăn được ai ngay, nhưng nó làm tường ngăn hai con mã Đỏ với nhau.
 46|A|Khẩu pháo thứ hai thì đang dòm sang con tốt lộ tượng, nhờ con mã Đỏ vừa vào giữa làm ngòi.
 47|A|Mã 5 tiến 7, mã Đỏ nhảy chéo sang bên trái, đứng trên đầu con tốt nhà.
 47|B|Vừa rời khỏi hàng ngang là khẩu pháo Đen mất ngòi, con tốt được cứu mà không cần quân nào đứng giữ.
-47|A|Máy nhắc tới Mã 5 tiến 3 đuổi pháo ở cánh bên kia, kết quả tính ra cũng chẳng khác bao nhiêu.
+47|A|Máy nhắc tới Mã 5 tiến 3, đưa mã sang cánh bên kia, kết quả tính ra cũng chẳng khác bao nhiêu.
 48|A|Tượng 5 tiến 3, tượng Đen rời giữa, bước lên chặn ngay trước mũi con mã Đỏ vừa sang.
 48|B|Tượng đi khỏi thì mã tiên phong của Đỏ hụt mất mục tiêu, một cách né rất tiết kiệm.
 48|A|Đôi bên lúc này như hai người đẩy tay, lực vừa đủ để không ai phải lùi quá một bước.
@@ -199,8 +199,8 @@
 67|B|Theo quý vị, nếu Đỏ cho xe sang sông thay vì đẩy tốt biên hồi đầu ván, trận hòa này có còn không?
 67|A|Mời quý vị viết câu trả lời dưới phần bình luận, và đăng ký kênh Kỳ Đài Phong Vân để đi cùng những loạt phim sau.
 67|A|Đây là tập cuối của chặng Hồ Vinh Hoa và Vương Gia Lương trong loạt Tam Hùng Kỳ Đài.
-67|A|Ở ván đầu tiên giữa hai người mà loạt phim đã kể, tại Bắc Kinh, Hồ Vinh Hoa cầm Đỏ.
-67|A|Tới ván cuối hôm nay, người cầm Đỏ là Vương Gia Lương, và bàn cờ khép lại bằng một kết quả hòa.
-67|A|Vương Gia Lương đã mất ngày 15 tháng 10 năm 2025, thọ 94 tuổi theo báo đưa tin.
-67|B|Người đi rồi, những nước cờ vẫn còn nguyên trên giấy, để người sau bày ra và học tiếp.
+67|A|Ván sớm nhất giữa hai người mà loạt phim đã kể diễn ra ở Hàng Châu, và Vương Gia Lương cầm Đỏ.
+67|A|Tới ván cuối hôm nay, người cầm Đỏ vẫn là Vương Gia Lương, và bàn cờ khép lại bằng một kết quả hòa.
+67|A|Vương Gia Lương qua đời ngày 15 tháng 10 năm 2025, hưởng thọ 94 tuổi, theo báo đưa tin.
+67|B|Những ván cờ của Vương Gia Lương vẫn còn trong kỳ phổ, để người sau bày ra và học tiếp.
 67|A|Xin mời quý vị xem lại loạt phim từ tập đầu, và xin trân trọng chào quý vị.
