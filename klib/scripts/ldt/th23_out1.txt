@@ -1,0 +1,173 @@
+```json
+{"title": "Một ván cờ, hai độ dài: Hồ Vinh Hoa thắng Vương Gia Lương năm 1965", "chapters": {"0": "Hai con số 151, 179", "1": "Phi tượng gặp pháo đầu", "10": "Tượng xông trận", "22": "Xe Đen áp sát", "31": "Giằng nhau lộ bảy", "39": "Đổi xe", "47": "Mã Đỏ lên đường", "56": "Đen trả lại lợi thế", "69": "Tướng Đỏ ra sườn", "82": "Chuỗi chiếu của Đen", "104": "Đổi pháo", "113": "Ba lần chiếu liền", "119": "Hai sai lầm liền nhau", "139": "Mã kẹt đáy bàn"}, "windows": [[37, 40], [82, 87], [107, 111], [113, 118], [120, 125], [147, 151]], "pauses": {"57": 5, "82": 5, "121": 5, "151": 5}, "branches": {"38": {"line": ["c7c8", "h4h3"], "text": ["Máy khuyên Pháo 3 thoái 1, tránh mã mà vẫn nằm lại trên lộ có hai chiếc xe.", "Đỏ lùi Pháo 2 thoái 1 lo giữ nhà, và Đen vẫn nhỉnh hơn rõ."], "back": "Ván thật thì khác, khẩu pháo rời hẳn lộ ấy."}, "51": {"line": ["a6c5", "a7a2"], "text": ["Lựa chọn của máy là Mã 9 thoái 7, đưa con mã ở biên về bờ sông.", "Đen được Pháo 1 tiến 5 ăn pháo, nhưng mã Đỏ có chỗ đứng đẹp và thế cờ vẫn giằng co."], "back": "Trở lại ván thật, con tượng mới là quân rút về."}, "57": {"line": ["b4b6", "c6c5"], "text": ["Giả sử Đỏ lấy xe che cho mã bằng Xe 8 tiến 2, máy thấy cách ấy quá nặng nề.", "Đen chỉ cần Xe 3 tiến 1 là quay sang đánh con mã còn lại, và Đỏ kém hẳn."], "back": "Ván thật nhẹ nhàng hơn, con mã bị nhắm tự tìm đường."}, "105": {"line": ["h9h5", "f7h8"], "text": ["Máy muốn gọi khẩu pháo ở đáy về bằng Pháo 2 thoái 4, tránh bị bắt lẻ.", "Đen lùi Mã 6 thoái 8, và cán cân gần như trở về giữa."], "back": "Trong ván thật, một quân tốt lại được đi trước."}, "109": {"line": ["f1e1", "h3h1"], "text": ["Nếu Đỏ chỉ lo cho tướng bằng Tướng 4 bình 5, máy báo động ngay.", "Đen chiếu bằng Xe 8 tiến 2, khẩu pháo dưới đáy vẫn bị bỏ rơi, và Đỏ gần như thua."], "back": "Ở ván thật, chiếc xe Đỏ đã chạy tới cứu đúng lúc."}, "116": {"line": ["f8d8", "i9i8"], "text": ["Máy chọn Pháo 6 bình 4, đặt pháo vào chân mã để tắt tiếng chiếu.", "Đỏ đáp Xe 1 thoái 1, trận đấu còn dài, nhưng Đen giữ được phần hơn."], "back": "Ván thật chọn cách khác, tướng Đen tự bước lên."}, "119": {"line": ["h8i8", "h3e3"], "text": ["Phương án của máy là Pháo 2 bình 1, pháo nép vào biên và vẫn khóa con mã Đen.", "Đen lấy tốt kèm chiếu bằng Xe 8 bình 5, thế cờ khi ấy xấp xỉ cân bằng."], "back": "Quay về ván thật, khẩu pháo lại lùi thẳng xuống bờ sông."}, "129": {"line": ["b7d6", "g8h6"], "text": ["Thử để Đỏ đi Mã 8 thoái 6 tìm thêm đòn chiếu, máy lắc đầu.", "Đen thoát được Mã 7 tiến 8, còn hơn một quân pháo, và lợi thế lại đổi bên."], "back": "Vì vậy trong ván thật, Đỏ ăn quân trước đã."}, "139": {"line": ["c9a8", "e3d3"], "text": ["Máy nhắc phải cứu mã trước bằng Mã 7 thoái 9, rời khỏi hàng đáy chật chội.", "Đen có Pháo 5 bình 4 khuấy động quanh tướng Đỏ, nhưng Đỏ vẫn thắng thế rõ."], "back": "Trong ván thật, quân tốt biên được chọn đi trước."}, "149": {"line": ["b6c6", "i4f4"], "text": ["Nếu Đỏ thong thả tiến quân với Tốt 8 bình 7, máy cho thấy cơ hội vụt mất.", "Đen kéo Xe 9 bình 6 về che tướng, và từ đó Đen lại nhỉnh hơn."], "back": "Ván thật không cho Đen nhịp nghỉ ấy."}}}
+```
+```text
+0|B|Con số thứ nhất là 151, con số thứ hai là 179: cùng một ván cờ, mà có hai bản chép dài ngắn khác nhau.
+0|A|Ván đấu có thật này diễn ra ở giải cá nhân toàn quốc năm 1965, tại Ngân Xuyên.
+0|A|Hồ Vinh Hoa, đội Thượng Hải, cầm Đỏ; Vương Gia Lương, đội Hắc Long Giang, cầm Đen.
+0|A|Phim dùng bản 151 lượt, và cả hai bản đều ghi Hồ Vinh Hoa thắng.
+0|A|Máy chỉ chấm sau ván; giờ mời quý vị xem nước đầu tiên.
+1|A|Tượng 3 tiến 5, Đỏ mở ván bằng một con tượng, nhường đối phương lộ bài trước rồi mới chọn cách đánh.
+2|A|Pháo 8 bình 5, Đen nhận lời ngay, kéo pháo vào giữa và nhắm quân tốt đầu của Đỏ.
+3|A|Mã 2 tiến 3, mã Đỏ bên cánh phải nhảy lên đỡ tốt giữa, trung lộ có người trông coi.
+4|A|Tốt 7 tiến 1, Đen lấn một bước ở cánh phải của Đỏ, dọn sẵn lối cho con mã còn ở nhà.
+5|A|Tốt 7 tiến 1, Đỏ cũng lấn một bước, nhưng ở cánh bên kia, thành ra mỗi bên giữ một nửa bàn cờ.
+6|A|Pháo 2 bình 3, pháo Đen sang nằm sau tốt nhà, ngắm qua đầu nó vào quân tốt Đỏ vừa tiến.
+7|A|Mã 8 tiến 7, con mã Đỏ còn lại ra quân, đứng ngay phía sau quân tốt đang bị ngắm.
+8|A|Tốt 3 tiến 1, tốt Đen bước tới sát mặt tốt Đỏ, một lời khiêu chiến rất thẳng thừng.
+9|A|Mã 7 tiến 8, Đỏ không ăn tốt mà cho mã vọt ra bờ sông, nhìn sang quân tốt biên của Đen.
+9|A|Nhưng con mã vừa đi cũng để lại một khoảng trống sau lưng, Đen nên khai thác ngay hay chờ?
+10|A|Tốt 3 tiến 1, Đen ăn tốt, sang sông và ngoảnh sang dọa luôn con mã Đỏ bên cạnh.
+10|B|Máy chấm nước hay, bởi chậm lại một nhịp thì chính Đỏ sẽ là bên ăn trước.
+10|A|Thử đi Tượng 3 tiến 1 chẳng hạn, Đỏ có Tốt 7 tiến 1 mở toang cánh trái.
+11|A|Tượng 5 tiến 7, con tượng Đỏ bước lên bờ sông ăn lại quân tốt, đúng kiểu Tượng Tiến Bạt Cờ.
+11|B|Lại một nước hay: tượng vốn để thủ, nay ra tận tiền tuyến che cho mã.
+11|A|Còn nếu Đỏ mải tiến Mã 8 tiến 7, quân tốt Đen sẽ đi tiếp Tốt 3 tiến 1 và thành mũi dùi khó chịu.
+12|A|Xe 9 tiến 1, xe Đen nhấc lên một hàng, sẵn sàng quét ngang sang bất cứ lộ nào.
+13|A|Tượng trước thoái 5, xong việc thì tượng về nhà, hai con tượng Đỏ lại nối với nhau.
+13|B|Tốt hai bên bằng nhau, Đỏ nhỉnh hơn một chút nhờ con mã đã ra bờ sông.
+14|A|Xe 9 bình 4, xe Đen vào lộ sườn, nhìn suốt xuống quân sĩ Đỏ ở hàng đáy.
+14|B|Ở Ngân Xuyên tháng 11 năm ấy, môn cờ tướng có 40 kỳ thủ, đấu tới 18 vòng.
+15|A|Pháo 2 tiến 2, pháo Đỏ lên hàng sông, đứng cùng hàng với con mã bên cánh trái.
+15|B|Đỏ đang dựng một tuyến phòng ngự cao, không cho xe Đen thoải mái đi ngang.
+16|A|Pháo 3 tiến 4, pháo Đen nhảy xuống hàng tốt Đỏ, mượn tốt giữa làm ngòi nhắm quân tốt cánh phải.
+16|B|Ăn tốt thì được, nhưng nhà chưa ra quân xong, nên máy đánh giá là kém chính xác.
+16|A|Mã 8 tiến 7 trước đã, đó là lời khuyên của máy.
+17|A|Xe 1 bình 2, xe Đỏ ra lộ thoáng, đứng sau khẩu pháo nhà nơi bờ sông.
+17|B|Quân tốt đang bị nhắm được để mặc, Đỏ ưu tiên tốc độ hơn.
+18|A|Mã 8 tiến 7, Đen quay lại với việc cần làm, đưa con mã cánh phải ra trận.
+19|A|Xe 9 tiến 1, chiếc xe Đỏ còn lại cũng nhấc lên một hàng, chuẩn bị đi ngang.
+19|B|Máy thích lên sĩ trước, vì lộ sườn đang có xe Đen nhòm ngó.
+20|A|Pháo 5 bình 3, pháo giữa của Đen dời sang, hai pháo xếp thẳng một lộ nhìn vào con tượng góc.
+20|A|Tượng ấy có tượng giữa đỡ, nên đòn pháo đôi mới chỉ dừng ở mức hăm dọa.
+21|A|Xe 2 tiến 1, đôi xe Đỏ giờ nằm trên cùng một hàng ngang, cái này đỡ cho cái kia.
+21|B|Đội hình lạ mắt, nhưng rất tiện để chuyển quân từ cánh này sang cánh khác.
+22|A|Xe 4 tiến 6, xe Đen xộc xuống sát tượng giữa, một lúc dọa cả pháo lẫn tượng Đỏ.
+22|B|Khẩu pháo cánh trái chưa có ai giữ, Đỏ phải trả lời ngay.
+23|A|Xe 9 bình 8, xe Đỏ bước sang đứng dưới chân pháo, vừa kịp đỡ.
+23|B|Nhờ xe đã nhấc lên từ trước, việc cứu viện chỉ tốn đúng một nhịp.
+24|A|Tượng 3 tiến 5, Đen dựng tượng giữa, vá lại trung lộ sau khi khẩu pháo đầu rời đi.
+24|B|Chỗ trống bên trái cũng là lối cho chiếc xe góc dịch vào.
+25|A|Sĩ 6 tiến 5, sĩ Đỏ lên giữa và quay sang đe chiếc xe Đen đang đứng quá sâu.
+25|B|Một quân sĩ đuổi một chiếc xe, cái giá rẻ cho một nhịp tiên.
+26|A|Xe 4 thoái 4, xe Đen rút về hàng tốt nhà, chặn đường con mã Đỏ nhắm vào tốt biên.
+26|A|Máy cho rằng rút hẳn hai bước nữa sẽ kín đáo hơn.
+27|A|Xe 2 bình 4, xe Đỏ chiếm lộ sườn bên phải, nhìn lên quân sĩ Đen.
+27|B|Đường đẹp nhưng chưa có mục tiêu, máy đánh giá nước kém chính xác.
+27|A|Đẩy Tốt 5 tiến 1 mới là cách mở trung lộ đúng lúc Đen chưa ra hết quân.
+28|A|Mã 2 tiến 4, con mã Đen cuối cùng rời nhà, vòng ra phía sau đội hình.
+28|B|Đến lượt Đen bị ghi nước kém chính xác, vì pháo đang có tốt để ăn mà chưa ăn.
+28|A|Máy muốn Pháo trước bình 7 ngay lập tức, còn con mã ra biên hay vào giữa tính sau.
+29|A|Xe 4 tiến 3, xe Đỏ lên bờ sông, đứng chung hàng với pháo và mã nhà.
+29|B|Lại thêm một nước kém chính xác, Đỏ vẫn chưa động tới quân tốt giữa.
+29|A|Tốt 5 tiến 1 được máy nhắc lần thứ hai, vì trung lộ là nơi Đen mỏng nhất.
+30|A|Pháo trước bình 7, pháo Đen ăn quân tốt cánh phải, ngòi chính là tốt giữa của Đỏ.
+30|B|Dẫn Binh Phá Binh, mượn lính đối phương để bắt lính đối phương, và Đen hơn một quân.
+31|A|Xe 4 bình 7, xe Đỏ trượt sang cánh trái, chĩa thẳng lên khẩu pháo Đen còn lại.
+31|B|Máy ghi kém chính xác, bởi nên dùng chiếc xe kia cho việc này, bằng Xe 8 bình 7.
+31|A|Chiếc xe ở bờ sông đang trông cả một hàng ngang, dời đi thì cánh phải thưa quân.
+32|A|Xe 1 bình 3, xe góc của Đen dịch vào, đứng sau lưng pháo để giữ.
+32|B|Ba quân lớn của hai bên giờ xếp dọc trên một lộ, ai rời đi trước cũng phải tính kỹ.
+33|A|Tốt 9 tiến 1, tốt biên của Đỏ nhích lên, tránh sẵn đường pháo Đen quét ngang hàng tốt.
+33|B|Từ đây cán cân nghiêng rất nhẹ sang phía Đen.
+34|A|Mã 7 tiến 8, mã Đen nhảy ra bờ sông, đối mặt khẩu pháo Đỏ cùng lộ.
+34|A|Cánh phải của Đỏ bắt đầu bị nhiều quân nhòm ngó, trong khi hai xe đều ở cánh trái.
+35|A|Pháo 8 bình 9, pháo Đỏ ra biên, nấp sau tốt nhà và ngắm quân tốt biên của Đen.
+35|B|Đỏ dồn thêm lực vào cánh trái, chấp nhận để cánh phải tự lo.
+36|A|Mã 4 tiến 6, con mã Đen tìm được chỗ đứng cạnh tượng giữa, đỡ cho mã bạn ở phía trước.
+36|B|Máy đồng tình, quân Đen lúc này phối hợp mạch lạc hơn.
+37|C|Mã 8 tiến 9, mã Đỏ ăn quân tốt biên, tiện thể nhìn vào khẩu pháo Đen!
+37|A|Mỗi bên còn 3 tốt, nhưng con mã đã ra tận mép bàn cờ.
+37|B|Máy đánh giá nước kém chính xác, vì tốt giữa của Đỏ vẫn nằm im chờ được đẩy lên.
+38|A|Pháo 3 bình 1, pháo Đen lánh con mã bằng cách chạy ra biên.
+38|B|Máy ghi sai lầm: pháo vừa đi, hai chiếc xe khác màu lập tức nhìn thẳng vào nhau.
+39|C|Xe 7 tiến 5, xe Đỏ không chần chừ, đi hết chiều dài lộ để ăn xe Đen!
+39|A|Một cuộc đổi xe ngã ngũ chỉ trong chớp mắt, phần nhỉnh hơn của Đen gần như bay sạch.
+40|C|Tượng 5 thoái 3, tượng Đen lùi về góc, ăn lại chiếc xe Đỏ!
+40|B|Nước hay, và cũng là nước buộc phải có.
+40|A|Bỏ qua để đi Tốt 7 tiến 1 thì Đỏ rút êm bằng Xe 7 thoái 4, lời trắng cả một chiếc xe.
+40|A|Sau cuộc đổi, mỗi bên còn 1 xe, 2 mã, 2 pháo, quân số ngang nhau hoàn toàn.
+41|A|Xe 8 tiến 3, chiếc xe Đỏ duy nhất lên bờ sông, đỡ cho tốt biên và nối liền với pháo.
+41|B|Máy lại nhắc tới Tốt 5 tiến 1, quân tốt giữa được gợi ý nhiều nhất ván này.
+42|A|Tượng 7 tiến 5, Đen dùng con tượng bên kia lấp vào ô giữa, hai tượng lại đỡ nhau.
+42|B|Đổi xe xong, việc đầu tiên là sửa nhà, trật tự rất đúng bài bản.
+43|A|Sĩ 5 thoái 6, sĩ Đỏ lùi về đáy, chuẩn bị đổi sang thế sĩ khác.
+43|B|Nói thêm về bảng tổng sắp năm ấy: Hồ Vinh Hoa nhất, Dương Quan Lân nhì, Vương Gia Lương ba.
+44|A|Sĩ 6 tiến 5, Đen cũng lên sĩ, cung tướng thành hình với đủ sĩ tượng.
+44|B|Hai người của nhóm ba kỳ thủ đầu bảng đang chơi rất chặt, chưa ai chịu hở trước.
+45|A|Sĩ 4 tiến 5, Đỏ hoàn tất việc đổi sĩ, chừa trống lộ sườn bên phải cho tướng khi cần.
+45|B|Chi tiết nhỏ thôi, nhưng lát nữa tướng Đỏ sẽ dùng tới đúng lối đi này.
+46|A|Pháo 7 bình 8, pháo Đen dịch sang một lộ, đứng đối mặt khẩu pháo Đỏ ở bờ sông.
+46|A|Máy ưa Mã 6 tiến 5 hơn, đưa mã ra giữa trận trước.
+46|B|Lúc này thế cờ cân bằng gần như tuyệt đối.
+47|A|Mã 3 tiến 4, mã Đỏ nhảy lên bờ sông, cùng lúc nhìn pháo, nhìn mã và nhìn tốt giữa của Đen.
+47|B|Nhìn được nhiều nơi thì cũng bị nhiều nơi nhìn lại, con mã này sắp có việc.
+48|A|Tốt 7 tiến 1, tốt Đen sang sông, chen vào giữa mã và pháo Đỏ, dọa cả hai bên.
+48|B|Một quân tốt đứng giữa hai quân lớn, Đỏ có một cách gỡ gọn gàng.
+49|A|Tượng 5 tiến 3, thêm lần nữa tượng Đỏ bước ra bờ sông để dẹp một quân tốt.
+49|B|Vẫn là nước hay, và Đen chỉ còn 2 tốt.
+49|A|Ham công bằng Mã 4 tiến 3 thì tốt Đen đi tiếp Tốt 7 tiến 1, cánh phải Đỏ sẽ vỡ.
+50|A|Pháo 8 tiến 1, pháo Đen lùi sâu vào đất Đỏ, tránh tầm mã mà vẫn nằm sau lưng đối phương.
+50|B|Khẩu pháo ấy chưa đánh ngay, nhưng nó ngăn quân Đỏ quay về nhà dễ dàng.
+51|A|Tượng 3 thoái 1, con tượng dạt ra biên, và ở nhà chỉ còn tượng góc lẻ loi.
+51|B|Máy ghi sai lầm, vì hai tượng Đỏ từ đây không còn đỡ được cho nhau.
+52|A|Xe 4 bình 3, xe Đen dịch một lộ, vừa nhìn con mã ở biên vừa nhìn dọc xuống tượng góc.
+52|B|Đúng chỗ đau nhất, con tượng ấy đã mất người bảo vệ.
+53|A|Mã 4 tiến 6, mã Đỏ sang sông, đổi sự an toàn của tượng lấy một chỗ đứng ở trung tâm.
+53|A|Từ đó nó nhắm con tượng giữa của Đen, tuy vẫn còn tượng bạn đỡ.
+54|A|Xe 3 tiến 6, xe Đen lao xuống đáy ăn tượng, tên chiêu là Truy Ngà Tới Đáy.
+54|B|Đỏ còn 1 tượng, và Đen hơn cả về thế lẫn về cung tướng.
+55|A|Pháo 9 bình 5, pháo Đỏ bỏ biên vào trung lộ, ngắm quân tốt giữa của Đen.
+55|B|Máy đánh giá kém chính xác, vì con mã ở biên vừa mất luôn khẩu pháo đỡ sau lưng.
+55|A|Pháo 9 bình 6 thì kín hơn, chặn được đường xe Đen dưới đáy.
+56|A|Xe 3 thoái 6, xe Đen quay về chỗ cũ, đánh vào con mã không người giữ.
+56|B|Nghe rất hợp lý, vậy mà máy ghi sai lầm, phần hơn lớn nhất của Đen trôi mất.
+56|A|Tấn công bằng Mã 6 tiến 5 mới là hướng mạnh nhất lúc này.
+56|B|Con mã ở biên bị xe dọa, theo quý vị Đỏ nên xử lý ra sao?
+57|A|Mã 9 tiến 7, con mã nhảy sát vào cung Đen, tới đúng ô được mã bạn bảo vệ.
+57|B|Từ chỗ bị đuổi, nó thành quân uy hiếp cả hai sĩ, máy chấm nước hay.
+58|A|Tốt 5 tiến 1, tốt giữa Đen bước lên, đứng cạnh con mã Đỏ ở trung tâm.
+58|B|Kém chính xác thêm lần nữa, máy vẫn muốn thấy Mã 6 tiến 5.
+58|A|Hai con mã Đỏ đang đỡ nhau, Đen cần nhanh tay phá thế liên kết ấy chứ không phải đi vòng.
+59|A|Tốt 9 tiến 1, tốt biên Đỏ sang sông, lẳng lặng nhập cuộc từ mép bàn cờ.
+59|B|Quân tốt này còn đi rất xa, quý vị nhớ giúp cho.
+60|A|Xe 3 tiến 4, xe Đen lại xuống đất Đỏ, nhìn ngang vào khẩu pháo giữa.
+60|B|Cùng lộ dọc, nó vẫn giữ con mã Đỏ phía trên trong tầm mắt.
+61|A|Tượng 1 tiến 3, con tượng duy nhất của Đỏ lên bờ sông, đỡ cho pháo giữa.
+61|B|Máy cũng chọn vậy, và điểm số nằm ngay giữa vạch cân bằng.
+62|A|Mã 8 thoái 6, mã Đen quay về, đe con mã Đỏ ở trung tâm và con tượng bên bờ sông.
+62|B|Đen muốn đổi bớt mã, vì đôi mã Đỏ đứng quá gần cung tướng.
+63|A|Tốt 9 tiến 1, Đỏ không lùi mã mà đẩy tốt lên, dọa ngược khẩu pháo Đen ở biên.
+63|B|Bên này đe mã, bên kia đe pháo, không ai chịu nhường nhịp.
+64|A|Mã trước tiến 4, mã Đen ăn mã Đỏ ở trung tâm, tiện đà dọa cả xe lẫn mã còn lại.
+64|B|Đỏ phải ăn lại ngay, và chỉ có một quân làm được việc đó.
+65|A|Mã 7 thoái 6, con mã Đỏ sát cung quay xuống bắt lại, đứng đúng vào chỗ của mã bạn.
+65|B|Nước hay, vì thử lấy xe đỡ bằng Xe 8 bình 7, máy cho thấy Pháo 1 bình 2 của Đen sẽ quật ngã Đỏ.
+65|A|Mỗi bên giờ còn 1 xe, 1 mã, 2 pháo.
+66|A|Xe 3 thoái 3, xe Đen rút lên, đứng cạnh con mã Đỏ và dọa ăn nó.
+66|B|Máy đánh giá kém chính xác, bởi khẩu pháo ở biên cũng đang bị tốt Đỏ dọa.
+66|A|Đúng ra nên Pháo 1 bình 4 trước, vừa chạy vừa ngắm xuống cung Đỏ.
+67|A|Pháo 2 tiến 1, pháo Đỏ lên cùng hàng, mượn chính tốt giữa của Đen làm ngòi để giữ mã.
+67|B|Khéo thì khéo, máy vẫn chê kém chính xác, vì Mã 6 tiến 5 ăn tượng còn mạnh hơn.
+67|A|Đỏ chọn cách giữ quân, Đen nhờ thế qua được một phen hú vía.
+68|A|Pháo 1 bình 4, pháo Đen rời biên vào lộ sườn, nằm sau con mã Đỏ và ngắm xuống quân sĩ.
+68|B|Cả hai bên cùng nương vào một con mã làm ngòi, thế cờ rối như tơ.
+69|A|Tướng 5 bình 4, tướng Đỏ bước ra lộ sườn, dùng đúng lối đi đã chừa sẵn.
+69|B|Trung lộ hết bị vướng, pháo giữa được rảnh tay, đổi lại tướng đứng ở chỗ lộng gió.
+70|A|Pháo 8 thoái 2, pháo Đen lùi lên bờ sông, mượn con tượng Đỏ làm ngòi ngắm chiếc xe.
+70|B|Xin nhắc quý vị, chuỗi nước trong phim chép theo một nguồn, là kho kỳ phổ dừng ở lượt 151.
+71|A|Xe 8 tiến 2, xe Đỏ tránh pháo, lên hàng tốt Đen và nhìn sang quân tốt biên bên kia.
+71|B|Xe đứng cạnh tốt nhà, hai quân cùng tạo thành một mũi ở cánh trái.
+72|A|Xe 3 tiến 1, xe Đen xuống bờ sông Đỏ, nhìn ngang tới con tượng cuối cùng.
+72|B|Chừng nào Đỏ còn đúng 1 tượng, chừng ấy Đen còn có mục tiêu.
+73|A|Tượng 3 thoái 1, con tượng lại dạt về biên để tránh xe.
+73|B|Máy đánh giá kém chính xác, vì nên lấy công bù thủ bằng Xe 8 bình 3.
+73|A|Tượng ở biên thì sống, song khoảng giữa sông với cung tướng trống hẳn đi.
+74|A|Xe 3 bình 6, xe Đen quét ngang rồi chiếu thẳng xuống tướng Đỏ, tiếng chiếu đầu tiên của ván.
+74|B|Tướng ra lộ sườn thì phải trả giá như vậy, và Đỏ có 3 cách đáp.
+75|A|Pháo 5 bình 4, pháo Đỏ rời trung lộ về che tướng, lại ngắm được con mã Đen qua đầu chiếc xe.
+75|B|Một công hai việc mà vẫn bị ghi kém chính xác, vì pháo giữa là quân đang gây khó cho Đen.
+75|A|Máy khuyên đơn giản là Tướng 4 bình 5, trở vào giữa cho yên.
+76|A|Xe 6 tiến 1, xe Đen dấn thêm một bước, ép sát khẩu pháo và ngó sang hai quân tốt Đỏ.
+76|B|Tham quá hóa chậm, máy chấm kém chính xác và gợi ý lùi lại, Xe 6 thoái 1.
+```

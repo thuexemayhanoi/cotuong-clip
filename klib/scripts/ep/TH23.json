@@ -1,0 +1,349 @@
+{
+ "code": "TH23",
+ "source": "history/TH23",
+ "history": "TH23",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Một ván cờ, hai độ dài: Hồ Vinh Hoa thắng Vương Gia Lương năm 1965",
+ "opening": "",
+ "seconds": [
+  900,
+  1790
+ ],
+ "want": 1546,
+ "chapters": {
+  "0": "Hai con số 151, 179",
+  "1": "Phi tượng gặp pháo đầu",
+  "10": "Tượng xông trận",
+  "22": "Xe Đen áp sát",
+  "31": "Giằng nhau lộ bảy",
+  "39": "Đổi xe",
+  "47": "Mã Đỏ lên đường",
+  "56": "Đen trả lại lợi thế",
+  "69": "Tướng Đỏ ra sườn",
+  "82": "Chuỗi chiếu của Đen",
+  "104": "Đổi pháo",
+  "113": "Ba lần chiếu liền",
+  "119": "Hai sai lầm liền nhau",
+  "139": "Mã ở đáy bàn"
+ },
+ "windows": [
+  [
+   37,
+   40
+  ],
+  [
+   82,
+   87
+  ],
+  [
+   107,
+   111
+  ],
+  [
+   113,
+   118
+  ],
+  [
+   120,
+   125
+  ],
+  [
+   147,
+   151
+  ]
+ ],
+ "branches": {
+  "38": {
+   "line": [
+    "c7c8",
+    "h4h3"
+   ],
+   "text": [
+    "Máy khuyên Pháo 3 thoái 1, tránh mã mà vẫn nằm lại trên lộ có hai chiếc xe.",
+    "Đỏ lùi Pháo 2 thoái 1 lo giữ nhà, và Đen vẫn nhỉnh hơn rõ."
+   ],
+   "back": "Ván thật thì khác, khẩu pháo rời hẳn lộ ấy."
+  },
+  "51": {
+   "line": [
+    "a6c5",
+    "a7a2"
+   ],
+   "text": [
+    "Lựa chọn của máy là Mã 9 thoái 7, đưa con mã ở biên về bờ sông.",
+    "Đen được Pháo 1 tiến 5 ăn pháo, nhưng Đỏ có đòn bù và thế cờ vẫn giằng co."
+   ],
+   "back": "Trở lại ván thật, con tượng mới là quân rút về."
+  },
+  "57": {
+   "line": [
+    "b4b6",
+    "c6c5"
+   ],
+   "text": [
+    "Giả sử Đỏ lấy xe che cho mã bằng Xe 8 tiến 2, máy thấy cách ấy quá nặng nề.",
+    "Đen chỉ cần Xe 3 tiến 1 là quay sang đánh con mã còn lại, và Đỏ kém hẳn."
+   ],
+   "back": "Ván thật nhẹ nhàng hơn, con mã bị nhắm tự tìm đường."
+  },
+  "105": {
+   "line": [
+    "h9h5",
+    "f7h8"
+   ],
+   "text": [
+    "Máy muốn gọi khẩu pháo ở đáy về bằng Pháo 2 thoái 4, tránh bị bắt lẻ.",
+    "Đen lùi Mã 6 thoái 8, và cán cân gần như trở về giữa."
+   ],
+   "back": "Trong ván thật, một quân tốt lại được đi trước."
+  },
+  "109": {
+   "line": [
+    "f1e1",
+    "h3h1"
+   ],
+   "text": [
+    "Nếu Đỏ chỉ lo cho tướng bằng Tướng 4 bình 5, máy báo động ngay.",
+    "Đen chiếu bằng Xe 8 tiến 2, khẩu pháo dưới đáy vẫn bị bỏ rơi, và Đỏ gần như thua."
+   ],
+   "back": "Ở ván thật, chiếc xe Đỏ đã chạy tới cứu đúng lúc."
+  },
+  "116": {
+   "line": [
+    "f8d8",
+    "i9i8"
+   ],
+   "text": [
+    "Máy chọn Pháo 6 bình 4, đặt pháo vào chân mã để tắt tiếng chiếu.",
+    "Đỏ đáp Xe 1 thoái 1, trận đấu còn dài, nhưng Đen giữ được phần hơn."
+   ],
+   "back": "Ván thật chọn cách khác, tướng Đen tự bước lên."
+  },
+  "119": {
+   "line": [
+    "h8i8",
+    "h3e3"
+   ],
+   "text": [
+    "Phương án của máy là Pháo 2 bình 1, pháo nép vào biên, ra khỏi tầm chiếc xe Đen.",
+    "Đen lấy tốt kèm chiếu bằng Xe 8 bình 5, thế cờ khi ấy xấp xỉ cân bằng."
+   ],
+   "back": "Quay về ván thật, khẩu pháo lại lùi thẳng xuống bờ sông."
+  },
+  "129": {
+   "line": [
+    "b7d6",
+    "g8h6"
+   ],
+   "text": [
+    "Thử để Đỏ đi Mã 8 thoái 6 tìm thêm đòn chiếu, máy lắc đầu.",
+    "Đen thoát được Mã 7 tiến 8, còn hơn một quân pháo, và lợi thế lại đổi bên."
+   ],
+   "back": "Vì vậy trong ván thật, Đỏ ăn quân trước đã."
+  },
+  "139": {
+   "line": [
+    "c9a8",
+    "e3d3"
+   ],
+   "text": [
+    "Máy nhắc phải cứu mã trước bằng Mã 7 thoái 9, rời khỏi hàng đáy chật chội.",
+    "Đen có Pháo 5 bình 4 khuấy động quanh tướng Đỏ, nhưng Đỏ vẫn thắng thế rõ."
+   ],
+   "back": "Trong ván thật, quân tốt biên được chọn đi trước."
+  },
+  "149": {
+   "line": [
+    "b6c6",
+    "i4f4"
+   ],
+   "text": [
+    "Nếu Đỏ thong thả tiến quân với Tốt 8 bình 7, máy cho thấy cơ hội vụt mất.",
+    "Đen kéo Xe 9 bình 6 về che tướng, và từ đó Đen lại nhỉnh hơn."
+   ],
+   "back": "Ván thật không cho Đen nhịp nghỉ ấy."
+  }
+ },
+ "pauses": {
+  "57": 5,
+  "82": 5,
+  "121": 5,
+  "151": 5
+ },
+ "engine_panel": true,
+ "pace": {
+  "classes": {
+   "1": "opening",
+   "2": "opening",
+   "3": "opening",
+   "4": "opening",
+   "5": "opening",
+   "6": "opening",
+   "7": "opening",
+   "8": "opening",
+   "9": "opening",
+   "10": "key",
+   "11": "key",
+   "12": "opening",
+   "13": "middle",
+   "14": "middle",
+   "15": "middle",
+   "16": "key",
+   "17": "middle",
+   "18": "middle",
+   "19": "middle",
+   "20": "middle",
+   "21": "middle",
+   "22": "middle",
+   "23": "middle",
+   "24": "middle",
+   "25": "middle",
+   "26": "middle",
+   "27": "key",
+   "28": "key",
+   "29": "key",
+   "30": "middle",
+   "31": "key",
+   "32": "middle",
+   "33": "middle",
+   "34": "middle",
+   "35": "middle",
+   "36": "middle",
+   "37": "key",
+   "38": "key",
+   "39": "middle",
+   "40": "key",
+   "41": "middle",
+   "42": "middle",
+   "43": "middle",
+   "44": "middle",
+   "45": "middle",
+   "46": "middle",
+   "47": "middle",
+   "48": "middle",
+   "49": "key",
+   "50": "middle",
+   "51": "key",
+   "52": "middle",
+   "53": "middle",
+   "54": "middle",
+   "55": "key",
+   "56": "key",
+   "57": "key",
+   "58": "key",
+   "59": "middle",
+   "60": "middle",
+   "61": "middle",
+   "62": "middle",
+   "63": "middle",
+   "64": "middle",
+   "65": "key",
+   "66": "key",
+   "67": "key",
+   "68": "middle",
+   "69": "middle",
+   "70": "middle",
+   "71": "middle",
+   "72": "middle",
+   "73": "key",
+   "74": "key",
+   "75": "key",
+   "76": "key",
+   "77": "middle",
+   "78": "middle",
+   "79": "key",
+   "80": "key",
+   "81": "key",
+   "82": "key",
+   "83": "middle",
+   "84": "key",
+   "85": "middle",
+   "86": "key",
+   "87": "middle",
+   "88": "key",
+   "89": "middle",
+   "90": "middle",
+   "91": "middle",
+   "92": "key",
+   "93": "middle",
+   "94": "key",
+   "95": "middle",
+   "96": "middle",
+   "97": "middle",
+   "98": "key",
+   "99": "middle",
+   "100": "middle",
+   "101": "middle",
+   "102": "key",
+   "103": "middle",
+   "104": "key",
+   "105": "key",
+   "106": "middle",
+   "107": "middle",
+   "108": "middle",
+   "109": "key",
+   "110": "key",
+   "111": "middle",
+   "112": "key",
+   "113": "key",
+   "114": "middle",
+   "115": "key",
+   "116": "key",
+   "117": "key",
+   "118": "middle",
+   "119": "key",
+   "120": "key",
+   "121": "key",
+   "122": "middle",
+   "123": "key",
+   "124": "middle",
+   "125": "middle",
+   "126": "middle",
+   "127": "key",
+   "128": "middle",
+   "129": "key",
+   "130": "middle",
+   "131": "key",
+   "132": "middle",
+   "133": "key",
+   "134": "key",
+   "135": "middle",
+   "136": "key",
+   "137": "middle",
+   "138": "middle",
+   "139": "key",
+   "140": "key",
+   "141": "key",
+   "142": "middle",
+   "143": "key",
+   "144": "key",
+   "145": "key",
+   "146": "middle",
+   "147": "middle",
+   "148": "key",
+   "149": "key",
+   "150": "middle",
+   "151": "key"
+  },
+  "seconds": {
+   "opening": [
+    5,
+    8
+   ],
+   "middle": [
+    5,
+    12
+   ],
+   "key": [
+    10,
+    24
+   ]
+  },
+  "mode": "compact",
+  "words": {
+   "opening": 22,
+   "middle": 26,
+   "key": 56
+  }
+ }
+}
