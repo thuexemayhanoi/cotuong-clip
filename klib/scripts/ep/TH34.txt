@@ -36,7 +36,7 @@
 20|A|Tốt 5 tiến 1, Đen ăn tốt, và máy xác nhận đây là nước hay, hơn hẳn mọi cách khác.
 20|C|Để tốt Đỏ đứng đó thì nó sẽ tự mở lối, cho pháo và mã phía sau tràn vào cùng lúc.
 20|A|Ăn đi thì ít nhất Đen cũng cầm trước một con tốt, dù ai cũng thấy khẩu pháo Đỏ đang chờ ở cuối đường.
-20|A|Đổi quân ở trung lộ bao giờ cũng là đổi luôn đường đi: lối giữa từ đây không còn con tốt nào đứng chắn.
+20|A|Đổi quân ở trung lộ bao giờ cũng là đổi luôn đường đi: lối giữa giờ chỉ còn đúng một con tốt Đen đứng chắn.
 21|C|Pháo 5 tiến 3, pháo Đỏ bay qua đầu mã nhà, ăn tốt và chiếu tướng!
 21|A|Con mã giữa chính là ngòi cho cú bắn, còn con tượng Đen vừa dựng lên lại vô tình thành ngòi cho cú chiếu.
 21|C|Số tốt hai bên lại bằng nhau, mỗi bên còn 4 tốt, nhưng khẩu pháo thì đã cắm được ở ngay trước cung Đen.
@@ -52,7 +52,7 @@
 24|A|Máy muốn Xe 2 tiến 3, cho xe sang đất Đỏ gây sức ép trước khi con tốt bên cánh trái kịp vượt sông.
 24|A|Mỗi bên lỡ một nhịp, nhưng người đang có pháo trong đất địch luôn chịu thiệt ít hơn.
 25|C|Tốt 7 tiến 1, tốt Đỏ ăn tốt Đen và đặt chân sang bờ bên kia!
-25|A|Đỏ còn 4 tốt, Đen còn 3 tốt, mà con tốt vừa qua sông lại đứng ngay trước con mã và sát bên chiếc xe đối phương.
+25|A|Đỏ còn 4 tốt, Đen còn 3 tốt, mà con tốt vừa qua sông lại đứng chắn trước mặt con mã của đối phương.
 25|C|Quân nhỏ nhất bàn cờ giờ đi ngang được, và nó sẽ còn có mặt trong câu chuyện này khá lâu.
 26|A|Xe 9 bình 6, xe Đen dồn sang đứng sau khẩu pháo, xe pháo một lộ, đối đầu với chiếc xe Đỏ ở đầu kia.
 26|B|Máy đánh giá là nước kém chính xác, vì lộ mã bên phải bị bỏ trống cho xe Đỏ tự do đi lên.
@@ -82,13 +82,13 @@
 34|B|Lại một nước kém chính xác theo máy, vì lá chắn vừa dựng ở giữa nay tự tay dỡ xuống.
 34|A|Máy muốn Pháo 6 tiến 4, đưa pháo thọc sâu xuống đất Đỏ để tìm phản công.
 34|B|Đi rồi lại về như vậy, Đen tốn hẳn mấy nhịp quý giá.
-34|B|Mã đi ra rồi mã đi về, còn khẩu pháo giữa của Đỏ thì vẫn chưa phải nhúc nhích bước nào.
+34|B|Trong lúc ấy, khẩu pháo giữa của Đỏ vẫn chưa phải nhúc nhích bước nào.
 35|B|Sĩ 4 tiến 5, Đỏ vá lại cung tướng, đưa con sĩ ra khỏi đường ngắm của pháo Đen bên lộ sĩ.
 35|B|Cẩn thận, nhưng máy vẫn trừ điểm và gọi là nước kém chính xác.
-35|B|Pháo 6 bình 5 là phương án máy theo đuổi từ nãy tới giờ: hai pháo cùng chĩa vào giữa khi mã Đen vừa bỏ đi.
+35|B|Máy lại nhắc Pháo 6 bình 5 như hồi tốt cánh trái mới tiến: hai pháo cùng chĩa vào giữa khi mã Đen vừa bỏ đi.
 35|B|Thế công có thời hạn; mỗi lần dừng tay lo việc nhà là một lần cho đối phương thở.
 36|B|Pháo 6 tiến 2, pháo Đen sang sông, đứng giữa hai chiếc xe đối đầu, như thanh chắn trên đường ray.
-36|B|Ý đồ là nhảy vào trung lộ ở nước sau, nhưng cái giá phải trả làm máy xếp đây là sai lầm.
+36|B|Từ đây nó có thể nhảy vào trung lộ ở nước sau, nhưng cái giá phải trả làm máy xếp đây là sai lầm.
 36|A|Máy muốn Pháo 1 thoái 1, lùi pháo biên về đuổi chiếc xe Đỏ đang cắm sâu trong nhà mình.
 36|A|Không ai đuổi, chiếc xe ấy được tự do chọn con mồi, mà con mã Đen thì đứng ngay sát dưới chân nó.
 37|C|Xe 2 thoái 1, xe Đỏ lùi đúng một bước và ăn gọn con mã Đen!
@@ -247,7 +247,7 @@
 88|A|Mà chuyện chưa dừng ở đó, vì hai con mã trên bàn, một Đỏ một Đen, đều đang nằm dưới lưỡi dao.
 89|A|Xe 7 bình 8, xe Đỏ ăn con mã Đen ở đáy, món quà để ngỏ từ lúc nó lao xuống chiếu.
 89|A|Máy thích Mã 6 thoái 8 cứu mã nhà hơn, song tính ra vẫn là thế ngang nhau.
-90|A|Xe 4 thoái 3, xe Đen ăn lại con mã Đỏ trước cửa cung, mã đổi mã, sòng phẳng.
+90|A|Xe 4 thoái 3, xe Đen ăn lại con mã Đỏ ngay trong cung nhà mình, mã đổi mã, sòng phẳng.
 90|B|Mỗi bên còn 1 xe, 3 tốt, 2 sĩ, 1 tượng: một ván cờ tàn đơn xe cân đối tới từng quân.
 91|C|Trường Xa Gõ Cổng! Xe 8 tiến 9, xe Đỏ chạy suốt chiều dài bàn cờ, chiếu tướng!
 91|A|Nghe thì dữ, nhưng một chiếc xe đơn độc không tự mình bắt được tướng khi sĩ tượng đối phương còn đủ chắc.
@@ -264,7 +264,7 @@
 96|A|Tốt 7 tiến 1, tốt Đen bước lên bờ sông, thoát khỏi hàng ngang đang bị xe Đỏ quét.
 96|B|Cùng lúc, chiếc xe dưới đáy vẫn đang nhìn ngang sang con tượng cuối cùng của Đỏ, nên Đỏ phải lo nhà trước.
 97|A|Tượng 3 tiến 5, tượng Đỏ bay lên giữa, nép ngay trước mặt tướng để được che chở.
-97|A|Đúng nước máy chọn: giữ tượng trước, chuyện ăn tốt để sau cũng chưa muộn, vì con tốt biên của Đen chưa chạy đi đâu được.
+97|A|Đúng nước máy chọn: giữ tượng trước, còn con tốt biên của Đen vẫn nằm trong tầm ngắm của xe Đỏ.
 98|A|Xe 4 thoái 3, xe Đen lùi về hàng tốt của Đỏ, bên trái có tốt, bên phải cũng có tốt.
 98|B|Máy thích Tốt 9 tiến 1 hơn, để con tốt biên của mình khỏi nằm chờ xe Đỏ tới lấy.
 99|A|Xe 9 bình 1, xe Đỏ quét hết chiều ngang sang biên bên kia, ăn thêm con tốt, Đen còn 1 tốt.
