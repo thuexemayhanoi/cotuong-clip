@@ -3,6 +3,7 @@
 Kỳ phổ gốc nằm trong Git (klib/records/<MÃ>.json): người chơi, giải, năm, kết quả, chuỗi nước
 và các nguồn đã đối chiếu. Một kỳ phổ chỉ được dùng khi ít nhất hai trang độc lập cho đúng cùng
 chuỗi nước và cùng kết quả. Nguồn lệch (thiếu đuôi, khác nước) vẫn ghi lại nhưng không được tính.
+Ngoại lệ duy nhất, chủ kênh duyệt 22/12/2026: ván giữa Hồ Vinh Hoa và Vương Gia Lương chỉ cần một nguồn (ONE_SOURCE).
 
 Máy chấm mọi thế của ván (trước mỗi nước và thế cuối), MultiPV 2, cùng một giới hạn nút, có nhật ký
 UCI trong out/v5/history/<MÃ>. audit() kiểm niêm phong, kỳ phổ gốc và từng lần tìm, rồi trả cùng
@@ -26,6 +27,7 @@ from .audit import require, search_proof
 RECORDS = Path(__file__).parent / "records"
 NODES = 1_000_000
 MULTI = 2
+ONE_SOURCE = frozenset({"胡荣华", "王嘉良"})  # Hồ Vinh Hoa – Vương Gia Lương; muốn thêm cặp khác phải được chủ kênh duyệt
 RESULTS = {"1-0": "Đỏ thắng", "0-1": "Đen thắng", "1/2-1/2": "hòa"}
 
 
@@ -62,8 +64,36 @@ def support(data):
     return {k: sorted(v) for k, v in sites.items()}, sorted(ends), sorted(results)
 
 
+def needed(data):
+    """Số nguồn tối thiểu cho từng lượt, điểm dừng và kết quả."""
+    return 1 if {data["red"]["zh"], data["black"]["zh"]} == ONE_SOURCE else 2
+
+
+def single(data):
+    """Có lượt, điểm dừng hoặc kết quả chỉ dựa vào một nguồn: lời đọc và mô tả phải nói rõ."""
+    plies, ends, results = support(data)
+    return min(len(plies.get(k, [])) for k in range(1, len(data["moves"]) + 1)) < 2 or len(ends) < 2 or len(results) < 2
+
+
+def twin(data):
+    """Mã của ván đã có trong kho mà ván này lặp lại (kể cả bản cắt đuôi hoặc ghi sai tên giải), không có thì None."""
+    mine = data["moves"]
+    for f in sorted(RECORDS.glob("*.json")):
+        other = json.loads(f.read_text())
+        if other["id"] == data["id"]:
+            continue
+        same = 0
+        for a, b in zip(mine, other["moves"]):
+            if a != b:
+                break
+            same += 1
+        if same >= .6 * min(len(mine), len(other["moves"])):
+            return other["id"]
+    return None
+
+
 def verify(data):
-    """Kiểm kỳ phổ gốc: nước hợp lệ, người chơi, và mỗi lượt, điểm dừng, kết quả có ít nhất hai nguồn độc lập."""
+    """Kiểm kỳ phổ gốc: nước hợp lệ, người chơi, và mỗi lượt, điểm dừng, kết quả đủ số nguồn độc lập (needed)."""
     for side in ("red", "black"):
         p = data[side]
         require(p["name"] and p["zh"] and p["team"], ("Thiếu tên người chơi", side))
@@ -81,10 +111,11 @@ def verify(data):
         require(s["url"].startswith("http") and s["site"] and s.get("note"), ("Nguồn cần địa chỉ và ghi chú", s.get("site")))
         require(len(s.get("moves", "")) % 4 == 0, ("Chuỗi nước nguồn", s["site"]))
     plies, ends, results = support(data)
-    weak = [k for k in range(1, len(data["moves"]) + 1) if len(plies.get(k, [])) < 2]
-    require(not weak, ("Lượt chưa đủ hai nguồn", weak[:10]))
-    require(len(ends) >= 2, ("Điểm dừng chưa đủ hai nguồn", ends))
-    require(len(results) >= 2, ("Kết quả chưa đủ hai nguồn", results))
+    need = needed(data)
+    weak = [k for k in range(1, len(data["moves"]) + 1) if len(plies.get(k, [])) < need]
+    require(not weak, (f"Lượt chưa đủ {need} nguồn", weak[:10]))
+    require(len(ends) >= need, (f"Điểm dừng chưa đủ {need} nguồn", ends))
+    require(len(results) >= need, (f"Kết quả chưa đủ {need} nguồn", results))
     for c in data.get("context", []):
         require(c["text"] and c["url"].startswith("http"), "Bối cảnh cần nguồn")
     return fen
@@ -94,6 +125,8 @@ def record(rid):
     data = json.loads(path(rid).read_text())
     require(data["id"] == rid, "Mã kỳ phổ")
     verify(data)
+    again = twin(data)
+    require(not again, ("Ván này đã làm rồi", again))
     return data
 
 
@@ -233,6 +266,7 @@ def public(data):
         dict({k: v for k, v in s.items() if k != "moves"}, agree=s["site"] in counted) for s in data["sources"]
     ]
     out["support"] = dict(min_per_ply=min(len(v) for v in plies.values()), ends=ends, results=results)
+    out["single_source"] = single(data)
     return out
 
 

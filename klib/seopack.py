@@ -238,7 +238,9 @@ def metadata(n, code, plan, timeline, qa, gate, ed, record):
                  + (f", {record['place']}" if record.get("place") and record["place"] not in record["event"] else "")
                  + f". Kết quả theo kỳ phổ: {result} sau {plies} lượt ({math.ceil(plies / 2)} hiệp).")
         src = sites(record)
-        notes = [f"Kỳ phổ được đối chiếu từng nước, điểm dừng và kết quả với ít nhất 2 nguồn khác nhau: {', '.join(src)}."]
+        from .history import single
+        notes = [f"Kỳ phổ theo một nguồn ({', '.join(src)}), chưa có nguồn thứ hai đối chiếu đủ ván." if single(record) else
+                 f"Kỳ phổ được đối chiếu từng nước, điểm dừng và kết quả với ít nhất 2 nguồn khác nhau: {', '.join(src)}."]
         if "theo sách" in record["event"] or record.get("date") is None:
             notes.append("Ngày, tên giải hoặc nơi đấu không đủ hai nguồn thì video không khẳng định; chỗ nào theo một nguồn sách đã ghi rõ.")
         notes += ["Phân tích sau ván bằng Fairy-Stockfish NNUE chạy cục bộ. Nhánh viền xanh là biến minh họa, không thay đổi kỳ phổ gốc.",
