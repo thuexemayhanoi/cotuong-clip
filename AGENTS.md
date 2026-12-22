@@ -16,6 +16,12 @@ English equivalent: "Copyright notice: Nguyễn Tuấn Tú claims rights in the 
 
 Dùng tiếng Việt. Không tự đăng, mua dịch vụ, chạy định kỳ hoặc sản xuất hàng loạt. Luôn ghi AI đấu AI cho giải máy. Bảo vệ kỳ phổ gốc, kiểm từng nước và tách biến khỏi thực chiến. Không đưa nhạc, giọng, trọng số hoặc video ngoài vào Git. Duyệt nguồn, quyền và chất lượng sáng tạo riêng trước phát hành.
 
+## Nguồn kỳ phổ và chống làm lại ván cũ (chủ kênh quyết 22/12/2026)
+- Ván có thật: mỗi nước, điểm dừng và kết quả cần ít nhất 2 nguồn khác nhau. **Ngoại lệ duy nhất:** ván giữa Hồ Vinh Hoa và Vương Gia Lương chỉ cần 1 nguồn đủ ván. Không tự thêm cặp khác.
+- Ván chỉ có 1 nguồn thì lời đọc phải nói rõ "theo một nguồn", không được nói đã đối chiếu nhiều nguồn.
+- Mỗi ván chỉ làm một lần. `python -m klib.history verify <MÃ>` tự so với mọi tập đã làm và dừng nếu trùng.
+- Danh sách ván còn dùng được, ván đã làm: `SERIES_TAMHUNG.md`.
+
 ## Luật tên MC (vĩnh viễn, áp dụng cả Autopilot)
 Cấm tuyệt đối hiển thị hoặc đọc tên MC trong mọi video dài và Shorts: lời đọc, phụ đề, chữ trên hình, mở đầu, kết thúc, nhánh phân tích, bìa, SEO. Preset giọng mang tên MC chỉ dùng nội bộ (khóa `preset`, `voice`). QA Gate `klib/namegate.py` là bắt buộc: `pre` trước TTS và render (speech, studio, autopilot tự gọi), `post` sau render trên bản giao (OCR mọi cảnh, ASR lời thật, phụ đề, timeline, SEO, bìa) ghi `<tên>.namegate.json`. Gặp tên MC là QA FAIL (nghi ngờ chưa xác nhận là REVIEW, cũng chặn giao): sửa kịch bản, dựng lại, chạy lại cổng. Đóng gói và giao chỉ nhận video có `namegate.json` PASS, đủ lớp, khớp sha256. Không nới cổng để qua QA.
 
