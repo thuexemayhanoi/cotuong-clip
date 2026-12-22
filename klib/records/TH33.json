@@ -1,0 +1,121 @@
+{
+ "id": "TH33",
+ "red": {
+  "name": "Vương Gia Lương",
+  "zh": "王嘉良",
+  "team": "Hắc Long Giang"
+ },
+ "black": {
+  "name": "Hồ Vinh Hoa",
+  "zh": "胡荣华",
+  "team": "Thượng Hải"
+ },
+ "event": "Giải cá nhân toàn quốc Trung Quốc năm 1982",
+ "event_zh": "1982年全国象棋个人赛",
+ "year": 1982,
+ "date": null,
+ "place": "Thành Đô",
+ "round": null,
+ "result": "0-1",
+ "moves": [
+  "h2e2",
+  "b9c7",
+  "h0g2",
+  "h7f7",
+  "i0h0",
+  "h9g7",
+  "e3e4",
+  "b7a7",
+  "g2e3",
+  "a9b9",
+  "b0c2",
+  "i9i8",
+  "a0b0",
+  "b9b3",
+  "h0h6",
+  "i8d8",
+  "h6g6",
+  "f7f8",
+  "e4e5",
+  "f8g8",
+  "g6h6",
+  "d8d3",
+  "h6h8",
+  "g8d8",
+  "f0e1",
+  "d9e8",
+  "h8h7",
+  "d8d7",
+  "h7g7",
+  "d7d0",
+  "g7c7",
+  "d0b0",
+  "c0a2",
+  "b0a0",
+  "e3d5",
+  "g9e7",
+  "e2e6",
+  "e9d9",
+  "e6d6",
+  "d3d5",
+  "e5d5",
+  "b3b2",
+  "e0d0",
+  "b2c2",
+  "c7d7",
+  "d9e9",
+  "d6e6",
+  "c2c0",
+  "d0d1",
+  "c0c3",
+  "d5e5",
+  "a7a9",
+  "g3g4",
+  "c3c5",
+  "d7c7",
+  "c9a7",
+  "c7e7",
+  "a9d9",
+  "d1d0",
+  "a7c9",
+  "e7c7",
+  "e8d7",
+  "e1d2",
+  "c5e5",
+  "c7c6",
+  "a0a3",
+  "e6a6",
+  "e5e0",
+  "d0d1",
+  "a3d3"
+ ],
+ "sources": [
+  {
+   "site": "wxf.ca",
+   "url": "https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb",
+   "note": "Kho ván cao thủ lấy từ wxf.ca, bản sao trong wukong-xiangqi (MIT), tệp games_html/29047.html: Chinese National Champion 1982, China-HeilongJiang WANG JiaLiang (L) China-Shanghai HU RongHua, 70 lượt.",
+   "moves": "h2e2b9c7h0g2h7f7i0h0h9g7e3e4b7a7g2e3a9b9b0c2i9i8a0b0b9b3h0h6i8d8h6g6f7f8e4e5f8g8g6h6d8d3h6h8g8d8f0e1d9e8h8h7d8d7h7g7d7d0g7c7d0b0c0a2b0a0e3d5g9e7e2e6e9d9e6d6d3d5e5d5b3b2e0d0b2c2c7d7d9e9d6e6c2c0d0d1c0c3d5e5a7a9g3g4c3c5d7c7c9a7c7e7a9d9d1d0a7c9e7c7e8d7e1d2c5e5c7c6a0a3e6a6e5e0d0d1a3d3",
+   "ends_at": 70,
+   "result": "0-1"
+  }
+ ],
+ "context": [
+  {
+   "text": "Giải cá nhân toàn quốc năm 1982 tổ chức vào tháng 12 ở Thành Đô, có 34 kỳ thủ nam.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014plr.html"
+  },
+  {
+   "text": "Lý Lai Quần thắng 8 ván, hòa 5 ván và vô địch năm 1982, Hồ Vinh Hoa đứng thứ hai.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Năm 1981, theo một bài viết, Hồ Vinh Hoa cất huy chương và phần thưởng xuống đáy hòm để bắt đầu lại; tháng 11 năm 1983 ở Côn Minh ông giành lại ngôi vô địch.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  }
+ ],
+ "notes": [
+  "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: Giải và năm khớp nguồn. Vương không nằm trong sáu người đầu; hạng chính xác chưa kiểm được."
+ ]
+}

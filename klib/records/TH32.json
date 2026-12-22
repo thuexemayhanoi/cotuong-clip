@@ -1,0 +1,115 @@
+{
+ "id": "TH32",
+ "red": {
+  "name": "Vương Gia Lương",
+  "zh": "王嘉良",
+  "team": "Hắc Long Giang"
+ },
+ "black": {
+  "name": "Hồ Vinh Hoa",
+  "zh": "胡荣华",
+  "team": "Thượng Hải"
+ },
+ "event": "Giải đồng đội toàn quốc Trung Quốc năm 1982",
+ "event_zh": "1982年全国象棋团体赛",
+ "year": 1982,
+ "date": null,
+ "place": "Vũ Hán",
+ "round": null,
+ "result": "0-1",
+ "moves": [
+  "h2e2",
+  "b9c7",
+  "h0g2",
+  "g6g5",
+  "i0h0",
+  "h7f7",
+  "e3e4",
+  "h9g7",
+  "h0h6",
+  "f7e7",
+  "b0c2",
+  "i9i7",
+  "a0a1",
+  "g7f5",
+  "e4e5",
+  "e7e5",
+  "c2e3",
+  "e5e2",
+  "g0e2",
+  "f5e3",
+  "g2e3",
+  "a9a8",
+  "g3g4",
+  "a8d8",
+  "g4g5",
+  "d8d3",
+  "e3g4",
+  "i7f7",
+  "a1g1",
+  "f7f4",
+  "f0e1",
+  "b7b5",
+  "c3c4",
+  "c9e7",
+  "g5h5",
+  "d9e8",
+  "h6f6",
+  "f4c4",
+  "b2d2",
+  "c6c5",
+  "g4h6",
+  "b5b8",
+  "h5g5",
+  "c4e4",
+  "g5g6",
+  "c5c4",
+  "g6g7",
+  "c4c3",
+  "g7g8",
+  "c3c2",
+  "h6f7",
+  "e8f7",
+  "f6f7",
+  "c2d2",
+  "g8f8",
+  "d2e2",
+  "g1g9",
+  "e2e1",
+  "d0e1",
+  "e9d9"
+ ],
+ "sources": [
+  {
+   "site": "wxf.ca",
+   "url": "https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb",
+   "note": "Kho ván cao thủ lấy từ wxf.ca, bản sao trong wukong-xiangqi (MIT), tệp games_html/1799.html: China Team Championship 1982, China-HeilongJiang WANG JiaLiang (L) China-Shanghai HU RongHua, 60 lượt.",
+   "moves": "h2e2b9c7h0g2g6g5i0h0h7f7e3e4h9g7h0h6f7e7b0c2i9i7a0a1g7f5e4e5e7e5c2e3e5e2g0e2f5e3g2e3a9a8g3g4a8d8g4g5d8d3e3g4i7f7a1g1f7f4f0e1b7b5c3c4c9e7g5h5d9e8h6f6f4c4b2d2c6c5g4h6b5b8h5g5c4e4g5g6c5c4g6g7c4c3g7g8c3c2h6f7e8f7f6f7c2d2g8f8d2e2g1g9e2e1d0e1e9d9",
+   "ends_at": 60,
+   "result": "0-1"
+  }
+ ],
+ "context": [
+  {
+   "text": "Giải đồng đội toàn quốc năm 1982 tổ chức vào tháng 5 ở Vũ Hán, 11 vòng.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014plr.html"
+  },
+  {
+   "text": "Đồng đội nam năm 1982: Quảng Đông nhất, Hà Bắc nhì, Thượng Hải ba, Hắc Long Giang tư.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014plr.html"
+  },
+  {
+   "text": "Hồ Vinh Hoa đứng đầu nhóm kỳ thủ bàn một ở giải đồng đội năm 1982.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Triệu Quốc Vinh, Tôn Chí Vĩ và Trương Hiểu Bình đều là học trò của Vương Gia Lương; Triệu Quốc Vinh về sau vô địch toàn quốc.",
+   "url": "https://www.thepaper.cn/newsDetail_forward_31791419"
+  }
+ ],
+ "notes": [
+  "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: Giải và năm khớp nguồn. Số vòng của ván chưa kiểm được."
+ ]
+}

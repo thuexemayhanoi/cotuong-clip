@@ -1,0 +1,105 @@
+{
+ "id": "TH29",
+ "red": {
+  "name": "Vương Gia Lương",
+  "zh": "王嘉良",
+  "team": "Hắc Long Giang"
+ },
+ "black": {
+  "name": "Hồ Vinh Hoa",
+  "zh": "胡荣华",
+  "team": "Thượng Hải"
+ },
+ "event": "Giải đồng đội toàn quốc Trung Quốc năm 1980",
+ "event_zh": "1980年全国象棋团体赛",
+ "year": 1980,
+ "date": null,
+ "place": "Phúc Châu",
+ "round": null,
+ "result": "0-1",
+ "moves": [
+  "g3g4",
+  "b9c7",
+  "h0g2",
+  "g9e7",
+  "b0c2",
+  "c6c5",
+  "a0a1",
+  "b7a7",
+  "g2h4",
+  "h9f8",
+  "a1f1",
+  "a9a8",
+  "f1f5",
+  "a8b8",
+  "i0i1",
+  "f8d7",
+  "h4g6",
+  "h7g7",
+  "b2b1",
+  "i9h9",
+  "h2h5",
+  "b8b2",
+  "b1h1",
+  "h9g9",
+  "i1i2",
+  "d9e8",
+  "i2d2",
+  "a7a3",
+  "h5h6",
+  "a3a5",
+  "f5f6",
+  "d7e5",
+  "g0e2",
+  "c7d5",
+  "f6e6",
+  "e5f3",
+  "h1f1",
+  "g7g4",
+  "e6a6",
+  "g4g0",
+  "f0e1",
+  "g0i0",
+  "e1f2",
+  "f3h2",
+  "f1h1",
+  "d5f4",
+  "h6h9",
+  "f4g6",
+  "a6g6",
+  "h2f1"
+ ],
+ "sources": [
+  {
+   "site": "wxf.ca",
+   "url": "https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb",
+   "note": "Kho ván cao thủ lấy từ wxf.ca, bản sao trong wukong-xiangqi (MIT), tệp games_html/3245.html: China Team Championship 1980, China-HeilongJiang WANG JiaLiang (L) China-Shanghai HU RongHua, 50 lượt.",
+   "moves": "g3g4b9c7h0g2g9e7b0c2c6c5a0a1b7a7g2h4h9f8a1f1a9a8f1f5a8b8i0i1f8d7h4g6h7g7b2b1i9h9h2h5b8b2b1h1h9g9i1i2d9e8i2d2a7a3h5h6a3a5f5f6d7e5g0e2c7d5f6e6e5f3h1f1g7g4e6a6g4g0f0e1g0i0e1f2f3h2f1h1d5f4h6h9f4g6a6g6h2f1",
+   "ends_at": 50,
+   "result": "0-1"
+  }
+ ],
+ "context": [
+  {
+   "text": "Giải đồng đội toàn quốc năm 1980 diễn ra ở Phúc Châu, từ ngày 20 tháng 4 đến ngày 2 tháng 5.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014pl8.html"
+  },
+  {
+   "text": "Đồng đội năm 1980: Quảng Đông nhất, Hắc Long Giang nhì, Thượng Hải ba.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014pl8.html"
+  },
+  {
+   "text": "Năm 1980, Hồ Vinh Hoa và Vương Gia Lương chung một bảng, lần lượt xếp thứ hai và thứ tư.",
+   "url": "https://blog.sina.com.cn/s/blog_520fb05701014pl8.html"
+  },
+  {
+   "text": "Năm 1979 Vương Gia Lương sáng lập tạp chí Bắc phương kỳ nghệ và làm chủ biên; tạp chí sau đổi tên thành Kỳ nghệ.",
+   "url": "https://www.thepaper.cn/newsDetail_forward_31791419"
+  }
+ ],
+ "notes": [
+  "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: Khớp nguồn: hai kỳ thủ cùng bảng nên có gặp nhau. Số vòng của ván chưa kiểm được. Không kể lại chuyện Lạc Sơn 1980 (đã là của TH21 và TH19)."
+ ]
+}

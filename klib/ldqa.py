@@ -1,7 +1,7 @@
-"""Bảng chấm QA cho tập «Lâm Dịch Tiên – Vô Địch Trung Pháo»: 100 điểm, đạt khi ≥ 85 và không tiêu chí bắt buộc nào 0.
+"""Bảng chấm QA cho hai loạt của klib/ldseries.py (LDxx, TH21–TH38): 100 điểm, đạt khi ≥ 85 và không tiêu chí bắt buộc nào 0.
 
 Điểm đo bằng máy trên tệp thật; chỉ tiêu chí «đọc trên điện thoại» dùng Vision API (khung hạ xuống 640×360
-và Shorts 360×640, giống màn hình điện thoại). Không hạ chuẩn để báo PASS: tiêu chí nào trượt thì trừ điểm và ghi lý do.
+và Shorts 360×640, giống màn hình điện thoại; loạt TH không có Shorts nên bỏ tiêu chí đó). Không hạ chuẩn để báo PASS: tiêu chí nào trượt thì trừ điểm và ghi lý do.
 
     python -m klib.ldqa LD01   → out/v5/LD01.score.json
 """
@@ -11,6 +11,7 @@ from pathlib import Path
 from . import brand_intro, digest
 from .audit import require
 from .history import verify as history_verify
+from .ldseries import series
 from . import longform as L
 from .seopack import cues, check_srt
 from .master import measure
@@ -32,12 +33,24 @@ SYSTEM = ("Bạn là giám khảo QA khả năng đọc trên điện thoại ch
           "Với mỗi tiêu chí nêu lỗi cụ thể nhìn thấy (ảnh số mấy) và một sửa đổi cụ thể.")
 
 
-def schema():
+def criteria(code):
+    """Tiêu chí chấm hình của một tập: loạt không làm Shorts thì không chấm Shorts, điểm chia theo số tiêu chí còn lại."""
+    return [(k, d) for k, d in VISION if k != "shorts" or series(code).shorts]
+
+
+def pace_text(pace):
+    """Khoảng nhịp đã dùng để chấm (pace_report ghi "limits" khi hồ sơ tập có chế độ nhịp)."""
+    limits = pace.get("limits") or {k: list(v) for k, v in L.PACE.items()}
+    name = {"opening": "khai cuộc", "middle": "trung cuộc", "key": "then chốt"}
+    return ("nhịp gọn: " if pace.get("mode") == "compact" else "") + ", ".join(f"{name[k]} {limits[k][0]}–{limits[k][1]} s" for k in name)
+
+
+def schema(crits=VISION):
     crit = {"type": "object", "additionalProperties": False,
             "properties": {"diem": {"type": "number"}, "loi": {"type": "string"}, "sua": {"type": "string"}},
             "required": ["diem", "loi", "sua"]}
-    return {"type": "object", "additionalProperties": False, "properties": {k: crit for k, _ in VISION},
-            "required": [k for k, _ in VISION]}
+    return {"type": "object", "additionalProperties": False, "properties": {k: crit for k, _ in crits},
+            "required": [k for k, _ in crits]}
 
 
 def frame(video, t, size, dest):
@@ -49,6 +62,7 @@ def frame(video, t, size, dest):
 def vision(code, timeline, pip):
     from v6.claude_api import ask_json, image_block
     master = OUT / f"{code}_master.mp4"
+    crits = criteria(code)
     sc = timeline["scenes"]
     pick = [next(c for c in sc if c["kind"] == "main" and c["ply"] == 9),
             next(c for c in sc if c["kind"] == "pause"),
@@ -63,29 +77,29 @@ def vision(code, timeline, pip):
           for i, c in enumerate(pick)]
     shots = [frame(master, t, "640:360", work / f"f{i}.jpg") for i, t in enumerate(at)]
     short = OUT / "shorts" / f"{code}S_master.mp4"
-    if short.exists():
+    if series(code).shorts and short.exists():
         shots.append(frame(short, 6.0, "360:640", work / "short.jpg"))
     content = []
     names = ["khai cuộc (lượt 9)", "màn dừng suy nghĩ", "nhánh máy (biến minh họa)", "nước then chốt có hoạt cảnh 3D", "khung Shorts dọc"]
     for i, p in enumerate(shots):
         content += [{"type": "text", "text": f"Ảnh {i + 1}: {names[i]}"}, image_block(p)]
-    content.append({"type": "text", "text": "Chấm các tiêu chí:\n" + "\n".join(f"- {k}: {d}" for k, d in VISION)})
+    content.append({"type": "text", "text": "Chấm các tiêu chí:\n" + "\n".join(f"- {k}: {d}" for k, d in crits)})
     names_used = [str(p.relative_to(ROOT)) for p in shots]
     from v6.claude_api import ApiUnavailable
     try:
-        data, r = ask_json("vision_qa", SYSTEM, content, schema(), max_tokens=8000, effort="medium", label=f"{code.lower()}_vision_qa")
+        data, r = ask_json("vision_qa", SYSTEM, content, schema(crits), max_tokens=8000, effort="medium", label=f"{code.lower()}_vision_qa")
         return data, round(r.cost_usd, 4), names_used, "api"
     except ApiUnavailable as e:
         # API hết hạn mức: chỉ nhận bản chấm tay theo đúng thang và đúng các ảnh này của đúng bản master (khớp sha256).
         review = OUT / f"{code}.vision_review.json"
         if review.exists():
             rv = json.loads(review.read_text())
-            if rv.get("sha256") == digest(master) and rv.get("frames") == names_used and all(k in rv["scores"] for k, _ in VISION):
+            if rv.get("sha256") == digest(master) and rv.get("frames") == names_used and all(k in rv["scores"] for k, _ in crits):
                 return rv["scores"], 0.0, names_used, "in_session:" + rv.get("reviewer", "?")
         (OUT / f"{code}.vision_request.json").write_text(json.dumps(dict(
             reason=str(e)[:200], sha256=digest(master), frames=names_used, system=SYSTEM,
-            criteria=[dict(key=k, text=d) for k, d in VISION], frame_names=names[:len(shots)]), ensure_ascii=False, indent=1))
-        miss = {k: {"diem": 0, "loi": "Vision API không khả dụng, chưa có bản chấm thay thế", "sua": ""} for k, _ in VISION}
+            criteria=[dict(key=k, text=d) for k, d in crits], frame_names=names[:len(shots)]), ensure_ascii=False, indent=1))
+        miss = {k: {"diem": 0, "loi": "Vision API không khả dụng, chưa có bản chấm thay thế", "sua": ""} for k, _ in crits}
         return miss, 0.0, names_used, "missing"
 
 
@@ -161,16 +175,17 @@ def score(code):
     add("Âm thanh −14 LUFS / ≤ −1 dBTP", 10, 10 if abs(lufs + 14) <= 0.5 and tp <= -1 else 0, f"{lufs} LUFS, true peak {tp} dBFS")
     # 8. Nhịp
     add("Nhịp theo loại nước", 10, 10 * pace["share"],
-        f"{pace['within']}/{pace['plies']} lượt trong khoảng (khai cuộc 5–8 s, trung cuộc 10–20 s, then chốt 20–40 s, ±0,5 s); "
+        f"{pace['within']}/{pace['plies']} lượt trong khoảng ({pace_text(pace)}, ±0,5 s); "
         + ", ".join(f"{k} {v['within']}/{v['count']}" for k, v in pace["by_kind"].items())
         + f"; tổng {pace['seconds']} s; điểm dừng {pace['pauses']}")
     # 9. Vision
     data, cost, shots, mode = vision(code, timeline, pip)
-    vs = [data[k]["diem"] for k, _ in VISION]
+    crits = criteria(code)
+    vs = [data[k]["diem"] for k, _ in crits]
     missing = [] if json.loads((OUT / f"{code}.json").read_text()).get("engine_panel") else ["không có bảng điểm máy và đồ thị lợi thế"]
     add("Đọc rõ trên điện thoại (Vision API)" if mode == "api" else f"Đọc rõ trên điện thoại (chấm thay API: {mode})", 10,
         0 if missing else sum(vs) / len(vs),
-        "; ".join(f"{k} {data[k]['diem']}: {data[k]['loi']}" for k, _ in VISION) + f" (chi {cost} USD)")
+        "; ".join(f"{k} {data[k]['diem']}: {data[k]['loi']}" for k, _ in crits) + f" (chi {cost} USD)")
     total = round(sum(c["score"] for c in crit), 1)
     report = dict(code=code, opening=opening, total=total, threshold=85, passed=total >= 85 and all(c["score"] > 0 for c in crit[:3]),
                   criteria=crit, vision=data, vision_mode=mode, vision_frames=shots, video=master.name, sha256=digest(master))

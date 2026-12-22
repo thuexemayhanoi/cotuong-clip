@@ -1,0 +1,120 @@
+{
+ "id": "TH25",
+ "red": {
+  "name": "Vương Gia Lương",
+  "zh": "王嘉良",
+  "team": "Hắc Long Giang"
+ },
+ "black": {
+  "name": "Hồ Vinh Hoa",
+  "zh": "胡荣华",
+  "team": "Thượng Hải"
+ },
+ "event": "Ván đấu năm 1963, kho kỳ phổ ghi nhãn giải đồng đội",
+ "event_zh": "1963年全国象棋团体赛",
+ "year": 1963,
+ "date": null,
+ "place": null,
+ "round": null,
+ "result": "1-0",
+ "moves": [
+  "h2e2",
+  "b9c7",
+  "h0g2",
+  "h9g7",
+  "i0h0",
+  "i9h9",
+  "c3c4",
+  "g6g5",
+  "h0h6",
+  "g9e7",
+  "b0c2",
+  "g7f5",
+  "e2e6",
+  "c7e6",
+  "h6e6",
+  "a9a8",
+  "a0a1",
+  "a8d8",
+  "e6e5",
+  "f5g7",
+  "b2a2",
+  "f9e8",
+  "g0e2",
+  "h7i7",
+  "c2b4",
+  "h9h2",
+  "g2e1",
+  "h2h1",
+  "e1c2",
+  "h1a1",
+  "c2a1",
+  "d8d1",
+  "a1c2",
+  "d1g1",
+  "e5e4",
+  "i7i3",
+  "f0e1",
+  "g1h1",
+  "e4i4",
+  "h1h0",
+  "e1f0",
+  "g7h5",
+  "i4i6",
+  "e7g9",
+  "a2a6",
+  "e9f9",
+  "b4c6",
+  "h0f0",
+  "e0e1",
+  "g5g4",
+  "a6a4",
+  "g4g3",
+  "i6i9",
+  "f9e9",
+  "c4c5",
+  "b7i7",
+  "i9g9",
+  "e8f9",
+  "g9g5",
+  "i3i1",
+  "a4e4",
+  "g3f3",
+  "c6e7",
+  "d9e8",
+  "e1d1",
+  "c9e7",
+  "g5d5",
+  "f0f1",
+  "d0e1"
+ ],
+ "sources": [
+  {
+   "site": "wxf.ca",
+   "url": "https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb",
+   "note": "Kho ván cao thủ lấy từ wxf.ca, bản sao trong wukong-xiangqi (MIT), tệp games_html/6236.html: China Team Championship 1963, China-HeilongJiang WANG JiaLiang (W) China-Shanghai HU RongHua, 69 lượt.",
+   "moves": "h2e2b9c7h0g2h9g7i0h0i9h9c3c4g6g5h0h6g9e7b0c2g7f5e2e6c7e6h6e6a9a8a0a1a8d8e6e5f5g7b2a2f9e8g0e2h7i7c2b4h9h2g2e1h2h1e1c2h1a1c2a1d8d1a1c2d1g1e5e4i7i3f0e1g1h1e4i4h1h0e1f0g7h5i4i6e7g9a2a6e9f9b4c6h0f0e0e1g5g4a6a4g4g3i6i9f9e9c4c5b7i7i9g9e8f9g9g5i3i1a4e4g3f3c6e7d9e8e1d1c9e7g5d5f0f1d0e1",
+   "ends_at": 69,
+   "result": "1-0"
+  }
+ ],
+ "context": [
+  {
+   "text": "Năm 1963 không có giải cờ tướng toàn quốc, các địa phương thay bằng những giải mời và giao lưu.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Bảng thành tích đồng đội toàn quốc ghi giải năm 1960, rồi tới giải năm 1977, không có dòng 1963.",
+   "url": "https://blog.sina.com.cn/s/blog_14fa234ab0102yr37.html"
+  },
+  {
+   "text": "Lối đánh mạnh, thiên về công sát, khiến Vương Gia Lương có biệt danh Đông Bắc Hổ; người cùng thời đặt ông ở phía bắc cạnh Dương Quan Lân ở phía nam.",
+   "url": "https://www.thepaper.cn/newsDetail_forward_31791419"
+  }
+ ],
+ "notes": [
+  "Một nguồn (ngoại lệ Hồ Vinh Hoa – Vương Gia Lương, chủ kênh duyệt 22/12/2026): lời đọc phải nói rõ theo một nguồn.",
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Soát nguồn 22/12/2026: KHO NGHI SAI NHÃN: kho ghi đồng đội toàn quốc 1963, nhưng JI, hồi ký Vương và bảng thành tích đều không có giải đó. Một trang kỳ phổ (xqipu) cũng ghi nhãn này, ngày 5/8/1963, nhiều khả năng cùng gốc dữ liệu. Lời chỉ nói: theo kho kỳ phổ, ván đấu năm 1963; tên giải chưa kiểm được. Không nêu địa điểm, không nêu đội vô địch."
+ ]
+}

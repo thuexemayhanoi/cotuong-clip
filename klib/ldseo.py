@@ -1,6 +1,7 @@
-"""Gói SEO và Shorts cho loạt «Lâm Dịch Tiên – Vô Địch Trung Pháo». Không đăng, không gọi mạng.
+"""Gói SEO cho hai loạt của klib/ldseries.py và Shorts cho loạt «Lâm Dịch Tiên – Vô Địch Trung Pháo». Không đăng, không gọi mạng.
 
     python -m klib.ldseo pack LD01    → out/v5/goi_ldt/01_LD01/{01_LD01.srt,.jpg,.json}
+    python -m klib.ldseo pack TH21    → out/v5/goi_hv/01_TH21/{01_TH21.srt,.jpg,.json}   (TH21–TH38, không làm Shorts)
     python -m klib.ldseo short LD01   → out/v5/shorts/LD01S_master.mp4 (+ LD01S.srt, LD01S.json, LD01S.namegate.json)
 
 Shorts 1080×1920 cắt từ chính bản master của tập dài: bàn cờ (đã đồng bộ với lời), phụ đề đốt chữ lấy từ
@@ -19,14 +20,16 @@ from .audit import require
 from .namegate import hits, strings, ocr
 from .seopack import cues, srt, check_srt, thumbnail, chapters, tags_within, tag_chars, clock, RESULT, voiced_ascii
 from .longform import notation
+from .ldseries import LD, TH, series
+from . import seopack
 from film import font, label, gold, cream
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "out/v5"
 WORK = ROOT / "klib/scripts/ldt"
 CACHE = ROOT / "cache/ldt"
-ORDER = [f"LD{i:02}" for i in range(1, 11)]
-SERIES = "Lâm Dịch Tiên – Vô Địch Trung Pháo"
+ORDER = list(LD.codes)
+SERIES = LD.brand
 CHANNEL = "Kỳ Đài Phong Vân"
 PLAYLIST = "Lâm Dịch Tiên – Vô Địch Trung Pháo · Ván cờ tướng có thật của danh thủ cận đại"
 GENERIC = ["lâm dịch tiên", "林弈仙", "vô địch trung pháo", "pháo đầu", "trung pháo", "ván cờ tướng kinh điển",
@@ -38,8 +41,9 @@ BOARD = (540, 4, 1380, 932)      # vùng bàn cờ trong khung 1920×1080 của 
 W, H = 1080, 1920
 
 
-def editorial():
-    return json.loads((WORK / "seo.json").read_text())
+def editorial(code="LD01"):
+    """Biên tập SEO của loạt chứa mã này."""
+    return json.loads((WORK / series(code).seo).read_text())
 
 
 def record_of(code):
@@ -121,6 +125,30 @@ def metadata(n, code, plan, timeline, qa, gate, ed, record):
     )
 
 
+FOREIGN = re.compile(r"Lâm Dịch Tiên|Trung Pháo|林弈仙|danh thủ cận đại|LâmDịchTiên|\bshorts?\b|\bTH\d\d\b", re.I)
+
+
+def check_title(title):
+    require(not re.match(r"\W*(\d|tập\s*\d|[A-Z]{1,2}\d)", title, re.I), ("Tiêu đề không được mở đầu bằng số hay mã tập", title))
+
+
+def metadata_hv(n, code, plan, timeline, qa, gate, ed, record):
+    """JSON gói TH21–TH38: dùng chung seopack.metadata (đã có cách ghi một nguồn), thêm bối cảnh có nguồn và ghi chú 3D."""
+    check_title(ed["title"])
+    meta = seopack.metadata(
+        n, code, plan, timeline, qa, gate, ed, record,
+        context=[f"{c['text']} (nguồn: {site(c['url'])})" for c in record.get("context") or []],
+        more_notes=["Hoạt cảnh 3D chỉ minh họa nước vừa đi trên bàn cờ, đồng bộ từng khung hình với kỳ phổ."],
+        research=dict(source="vidIQ, sheet Tu_khoa trong MATRIX_100.xlsx", date="2026-12-16", note="Từ khóa chính có vai trò «Chính»."))
+    meta["release_order"] = n
+    meta["facts"]["context_sources"] = sorted({site(c["url"]) for c in record.get("context") or []})
+    said = [t for _, t in strings({k: meta[k] for k in ("youtube", "seo", "post_publish", "series")})]
+    bad = [t[:120] for t in said if FOREIGN.search(t)]
+    require(not bad, ("Gói TH nhắc loạt khác, Shorts hoặc mã tập", code, bad[:3]))
+    require("theo một nguồn" in meta["youtube"]["snippet"]["description"], ("Mô tả phải ghi kỳ phổ theo một nguồn", code))
+    return meta
+
+
 def gate_package(meta, items, jpg):
     found = [t for _, t in strings(meta) if hits(t)]
     found += [t for *_, t in items if hits(t)]
@@ -131,9 +159,9 @@ def gate_package(meta, items, jpg):
 
 
 def pack(code):
-    n = ORDER.index(code) + 1
-    name = f"{n:02}_{code}"
-    folder = OUT / "goi_ldt" / name
+    s = series(code)
+    n, name = s.number(code), s.package_name(code)
+    folder = OUT / s.package / name
     folder.mkdir(parents=True, exist_ok=True)
     plan = json.loads((OUT / f"{code}.json").read_text())
     timeline = json.loads((OUT / f"{code}.timeline.json").read_text())
@@ -141,11 +169,11 @@ def pack(code):
     gate = json.loads((OUT / f"{code}.namegate.json").read_text())
     require(gate["status"] == "PASS" and gate["sha256"] == digest(OUT / f"{code}_master.mp4"),
             ("Video chưa qua cổng tên MC hoặc khác bản đã kiểm", code))
-    ed = editorial()[code]
+    ed = editorial(code)[code]
     items = cues(timeline, qa["seconds"])
     (folder / f"{name}.srt").write_text(srt(items), encoding="utf-8")
     cover = thumbnail(plan, timeline, ed["hook"], folder / f"{name}.jpg")
-    meta = metadata(n, code, plan, timeline, qa, gate, ed, record_of(code))
+    meta = (metadata_hv if s is TH else metadata)(n, code, plan, timeline, qa, gate, ed, record_of(code))
     meta["file"].update(subtitles=f"{name}.srt", subtitles_sha256=digest(folder / f"{name}.srt"),
                         thumbnail=f"{name}.jpg", thumbnail_sha256=digest(folder / f"{name}.jpg"), cover_ply=cover)
     sq = check_srt(items, qa["seconds"])
@@ -159,6 +187,8 @@ def pack(code):
     require(len(meta["seo"]["chapters"]) >= 3, "Ít hơn 3 chương")
     require(sq["overlaps"] == 0 and sq["within_video"] and sq["max_line"] <= 46 and sq["max_lines"] <= 2, ("SRT lỗi", sq))
     (folder / f"{name}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+    extra = {f.name for f in folder.iterdir()} - {name + x for x in (".srt", ".jpg", ".json")}
+    require(s is LD or not extra, ("Gói phải có đúng 3 tệp, thừa", sorted(extra)))
     print(name, sn["title"], len(sn["title"]), sq, flush=True)
     return meta
 
@@ -301,6 +331,7 @@ def compose(src, c, sec, cue_text, info, revealed):
 
 
 def short(code):
+    require(series(code).shorts, ("Loạt này không làm Shorts", code))
     ed = editorial()[code]["short"]
     plan = json.loads((OUT / f"{code}.json").read_text())
     timeline = json.loads((OUT / f"{code}.timeline.json").read_text())

@@ -223,7 +223,8 @@ def sites(record):
     return names
 
 
-def metadata(n, code, plan, timeline, qa, gate, ed, record):
+def metadata(n, code, plan, timeline, qa, gate, ed, record, context=(), more_notes=(), research=None):
+    """context (câu bối cảnh đã kiểm), more_notes và research chỉ dùng cho gói TH21–TH38 của ldseo; bỏ trống thì như cũ."""
     seconds = qa["seconds"]
     plies = qa["plies_checked"]
     red, black = plan["players"]
@@ -241,7 +242,9 @@ def metadata(n, code, plan, timeline, qa, gate, ed, record):
         from .history import single
         notes = [f"Kỳ phổ theo một nguồn ({', '.join(src)}), chưa có nguồn thứ hai đối chiếu đủ ván." if single(record) else
                  f"Kỳ phổ được đối chiếu từng nước, điểm dừng và kết quả với ít nhất 2 nguồn khác nhau: {', '.join(src)}."]
-        if "theo sách" in record["event"] or record.get("date") is None:
+        if single(record):
+            notes.append("Năm và kết quả theo kho kỳ phổ này; tên giải và bối cảnh theo kho hoặc theo các nguồn ghi ở mục Bối cảnh.")
+        elif "theo sách" in record["event"] or record.get("date") is None:
             notes.append("Ngày, tên giải hoặc nơi đấu không đủ hai nguồn thì video không khẳng định; chỗ nào theo một nguồn sách đã ghi rõ.")
         notes += ["Phân tích sau ván bằng Fairy-Stockfish NNUE chạy cục bộ. Nhánh viền xanh là biến minh họa, không thay đổi kỳ phổ gốc.",
                   "Lời bình do kênh tự viết, giọng đọc tổng hợp (TTS). Video không dùng ảnh, giọng hay lời trích của các kỳ thủ."]
@@ -274,8 +277,9 @@ def metadata(n, code, plan, timeline, qa, gate, ed, record):
         facts = dict(red=red, black=black, players_are="tên vai của máy cờ (AI đấu AI)",
                      result=plan["result"], plies=plies)
     tags = tags_within(tags + ed.get("extra_tags", []))
-    desc = "\n".join([line1, ed["angle"], "", about, "", "Mục lục:", toc, "",
-                      "Nguồn và cách làm:", *("- " + x for x in notes), "",
+    background = ["Bối cảnh (theo nguồn):", *("- " + x for x in context), ""] if context else []
+    desc = "\n".join([line1, ed["angle"], "", about, "", *background, "Mục lục:", toc, "",
+                      "Nguồn và cách làm:", *("- " + x for x in [*notes, *more_notes]), "",
                       ed["ask"], cta, "", " ".join(hashtags[:4])])
     return dict(
         stt=n, code=code, series=series,
@@ -288,8 +292,8 @@ def metadata(n, code, plan, timeline, qa, gate, ed, record):
         seo=dict(primary_keyword=ed["keyword"], secondary_keywords=tags[1:8], search_intent=intent,
                  hashtags=hashtags[:4], chapters=chap, playlist=playlist, thumbnail_text=ed["hook"],
                  pinned_comment=ed["ask"], cta=cta,
-                 keyword_research=dict(source="YouTube Autocomplete (vi, VN)", date="2026-12-17",
-                                       note="Gợi ý tìm kiếm thật, không có lượng tìm kiếm.")),
+                 keyword_research=research or dict(source="YouTube Autocomplete (vi, VN)", date="2026-12-17",
+                                                   note="Gợi ý tìm kiếm thật, không có lượng tìm kiếm.")),
         facts=facts,
         file=dict(video=f"{code}_master.mp4", sha256=gate["sha256"], seconds=round(seconds, 1),
                   duration=clock(round(seconds)), resolution="1920x1080"),
