@@ -316,6 +316,7 @@ class UI:
         f0, f1 = self.ep["f0"], self.ep["f1"]
         f = f0 + start
         f1 = f1 if end is None else min(f0 + end, f1)
+        from klib.brand_intro import offset
         from klib.storm_intro import enabled, overlay_board
         boards = {}
         while f < f1:
@@ -338,7 +339,7 @@ class UI:
             im = self.panel_image(idx, s, landed).copy()
             im.paste(board_im, BOARD_XY)
             if enabled(self.tl, s, f):
-                im = overlay_board(im, f, xy=BOARD_XY, size=board_im.size)
+                im = overlay_board(im, f - offset(self.tl), xy=BOARD_XY, size=board_im.size)
                 n = 1
             yield im, n
             f += n

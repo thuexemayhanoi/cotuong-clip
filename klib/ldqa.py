@@ -8,7 +8,7 @@ và Shorts 360×640, giống màn hình điện thoại). Không hạ chuẩn đ
 
 import json, subprocess, sys
 from pathlib import Path
-from . import digest
+from . import brand_intro, digest
 from .audit import require
 from .history import verify as history_verify
 from . import longform as L
@@ -101,6 +101,9 @@ def score(code):
         (json.loads((OUT / f"{code}.pip.json").read_text()) if (OUT / f"{code}.pip.json").exists() else [])
     master = OUT / f"{code}_master.mp4"
     require(qa["file"] == f"{code}.mp4" and qa["sha256"] == digest(OUT / f"{code}.mp4"), "videoqa không khớp tệp")
+    # Cổng bắt buộc, không tính điểm: intro 10 giây → giông → giới thiệu ván ≤ 30 giây → nước đầu.
+    opening = brand_intro.gate(timeline)
+    require(qa.get("opening", {}).get("intro_sha256") == opening["intro_sha256"], "videoqa chưa kiểm phần mở đầu")
     crit = []
 
     def add(name, mx, sc, ev):
@@ -169,7 +172,7 @@ def score(code):
         0 if missing else sum(vs) / len(vs),
         "; ".join(f"{k} {data[k]['diem']}: {data[k]['loi']}" for k, _ in VISION) + f" (chi {cost} USD)")
     total = round(sum(c["score"] for c in crit), 1)
-    report = dict(code=code, total=total, threshold=85, passed=total >= 85 and all(c["score"] > 0 for c in crit[:3]),
+    report = dict(code=code, opening=opening, total=total, threshold=85, passed=total >= 85 and all(c["score"] > 0 for c in crit[:3]),
                   criteria=crit, vision=data, vision_mode=mode, vision_frames=shots, video=master.name, sha256=digest(master))
     (OUT / f"{code}.score.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
     print(code, "QA", total, "/100", "PASS" if report["passed"] else "FAIL")

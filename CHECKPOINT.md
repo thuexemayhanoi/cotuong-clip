@@ -1,3 +1,10 @@
+# LDT-CP15 • 22/12/2026 • Mở đầu chuẩn cho video dài: intro 10 giây → giông → giới thiệu ván ≤ 30 giây • Chủ kênh duyệt intro bản 4
+- Luật và cổng: `AGENTS.md` mục "Mở đầu video dài", `v7/QA-MO-DAU.md`, mã `klib/brand_intro.py`. Áp tự động cho mọi video dài dựng mới; Shorts và video đã giao không đổi.
+- Intro `assets/brand/mo-man-10s.mp4`: nhạc hiệu tự soạn, hình dựng từ bộ quân 3D của kho, mã ở `v7/brand/`.
+- Đề bài cho người viết (`klib.ldt brief`) đổi: lượt 0 từ khoảng 480 từ xuống tối đa 100 từ, bối cảnh dời vào trong ván.
+- **Việc cho người dựng tiếp:** viết lượt 0 theo khuôn mới; LD04 và mọi kịch bản cũ phải rút lượt 0 trước khi dựng lại. Phần giới thiệu ngắn đi khoảng 100 giây nên kiểm lại tổng thời lượng tối thiểu 15 phút.
+- **Chưa làm:** chưa dựng tập dài nào với phần mở đầu này. Không đăng.
+
 # LDT-CP14 • 22/12/2026 • Tiếng trận đầy đủ cho nước ăn quân trong phim dài • Chủ kênh nghe duyệt, giảm 40% âm lượng
 - Trước đây mỗi pha chỉ có vài tiếng va khoảng 1 giây, nhỏ hơn lời 17–28 dB nên gần như không nghe thấy. Nay có ngựa hí, voi rống, lính hò, xe lăn, đá nổ dội, trống và gió. Mã: `v7/battle_sound.py`; số đo và cách chỉnh to nhỏ ở `v7/QA-CP08.md`.
 - Không đổi giọng, lời, kỳ phổ, mốc chạm khung 16 hay giông mở trận. Áp cho phim dài phối mới từ `main`; không chắp lên timeline cũ.

@@ -102,12 +102,13 @@ def test_production_long_sound_sets_profile_and_stereo(tmp_path, monkeypatch):
     path=tmp_path/'score.wav'
     score.mix(plan,path)
     hz,a=wavfile.read(path)
-    assert hz==s.SR and a.shape==(2*s.SR,2) and np.any(a[:,0]!=a[:,1])
-    assert plan['sound_profile']=='CP08'
-    assert enabled(plan,plan['scenes'][0],s.FLASH_FRAME)
-    assert not enabled(plan,plan['scenes'][0],60)
-    plain=deepcopy(plan);plain.pop('style');plain.pop('sound_profile')
+    # 10 giây intro thương hiệu rồi mới tới 2 giây giông của ván.
+    assert hz==s.SR and a.shape==(12*s.SR,2) and np.any(a[:,0]!=a[:,1])
+    assert plan['sound_profile']=='CP08' and plan['brand_intro']['frames']==300
+    assert not any(enabled(plan,plan['scenes'][0],f) for f in (s.FLASH_FRAME,299,360))
+    assert enabled(plan,plan['scenes'][0],300+s.FLASH_FRAME)
+    plain=deepcopy(plan);plain.pop('style');plain.pop('sound_profile');plain.pop('brand_intro')
     monkeypatch.setattr(studio,'require',require_fixture)
     studio.sound(plain,tmp_path/'plain.wav')
     hz,a=wavfile.read(tmp_path/'plain.wav')
-    assert hz==s.SR and a.ndim==2 and a.shape[1]==2 and plain['sound_profile']=='CP08'
+    assert hz==s.SR and a.ndim==2 and a.shape[1]==2 and plain['sound_profile']=='CP08' and plain['scenes'][0]['from_frame']==300

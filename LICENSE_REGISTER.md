@@ -280,3 +280,6 @@ Mọi tài sản trong video V6 phải có nguồn và quyền rõ ràng. Không
 | Bàn cờ 2D | Mã V5 đã duyệt (`klib.studio.table`) | Mã của chủ kênh | Giữ nguyên, không đổi |
 | Dấu bản quyền XQW1, watermark ẩn | `klib.copyright_guard` | Của chủ kênh | Không tắt cổng |
 | Sử liệu Hán Sở | Sử ký (Tư Mã Thiên), Tả truyện; tham khảo Wikipedia, World History Encyclopedia, historyofwar.org | Dữ kiện lịch sử | Tách sử liệu và hư cấu trong `CHARACTER_BIBLE.md` |
+| Intro thương hiệu 10 giây `assets/brand/mo-man-10s.mp4` | Dựng từ `v7/brand/` và `v6/web/battle/js/intro.js` | Mã, hình, giai điệu của chủ kênh | Chủ kênh duyệt 22/12/2026. Giai điệu tự viết, chưa đối chiếu bằng công cụ nhận diện nhạc |
+| Bộ tiếng nhạc cụ MuseScore General HQ SF3 0.2.1 (dây, kèn đồng, hợp xướng, đàn tranh trong nhạc hiệu) | Gói Debian `musescore-general-soundfont`, S. Christian Collins, Frank Wen, Michael Cowgill và cộng sự | MIT, một phần CC0 / phạm vi công cộng | Chỉ dùng để tạo âm thanh, không đưa bộ tiếng vào Git |
+| FluidSynth 2.3.4 | Gói Debian | LGPL-2.1 (công cụ, không phân phối kèm) | Tạo tiếng nhạc cụ từ nốt nhạc |

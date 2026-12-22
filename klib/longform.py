@@ -559,6 +559,21 @@ def estimate(n_plies, lines, branches):
     return frames / 30
 
 
+def opening_seconds(code):
+    """Ước giây giới thiệu ván: mọi câu ở lượt 0, trước nước đầu."""
+    return estimate(0, [(k, tone, text) for k, tone, text in load_script(code) if k == 0], [])
+
+
+def check_opening(code):
+    """Chặn trước khi tổng hợp giọng. Cổng đo thật nằm ở score.mix và videoqa."""
+    from .brand_intro import GAME_INTRO_SECONDS
+
+    seconds = opening_seconds(code)
+    require(seconds <= GAME_INTRO_SECONDS,
+            ("Giới thiệu ván quá 30 giây", code, round(seconds, 1), "rút bớt câu ở lượt 0 hoặc dời sang lượt sau"))
+    return round(seconds, 1)
+
+
 def check(code):
     data = spec(code)
     g = game(data)
@@ -740,6 +755,8 @@ if __name__ == "__main__":
         deep(code, [int(x) for x in sys.argv[3:]] or None)
     elif action == "check":
         print(json.dumps(check(code), ensure_ascii=False, indent=1))
+    elif action == "opening":
+        print(code, "giới thiệu ván ước", check_opening(code), "giây")
     elif action == "build":
         save(OUT / f"{code}.json", build(code))
         print(OUT / f"{code}.json")

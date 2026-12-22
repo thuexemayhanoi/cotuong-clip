@@ -25,6 +25,7 @@ Loạt tập dài 15–30 phút, 1920×1080, 30 fps trên kênh Kỳ Đài Phong
 
 ## Nhịp và cấu trúc một tập
 
+- **Mở đầu (22/12/2026):** intro kênh 10 giây → giông → giới thiệu ván tối đa 30 giây (lượt 0 không quá 100 từ) → nước đầu. Bối cảnh, nguồn kỳ phổ dời vào các lượt sau. Xem `v7/QA-MO-DAU.md`.
 - Khai cuộc 5–8 giây mỗi nước, trung cuộc phức tạp 10–20 giây, nước then chốt 20–40 giây (`klib.longform.PACE`; đo thật sau phối tiếng, `out/v5/<mã>.pace.json`).
 - Trước nước hay: cảnh **DỪNG LẠI SUY NGHĨ** 5 giây có đếm ngược và câu hỏi “Quý vị sẽ đi nước nào cho Đỏ/Đen?”.
 - Câu bình giải thích vì sao đi nước này, vì sao không đi nước khác (nhánh máy), đối phương đáp thế nào. Tỷ lệ giọng A/B/C trong khoảng 55–65 / 25–35 / 7–13%.

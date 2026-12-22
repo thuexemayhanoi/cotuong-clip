@@ -391,14 +391,21 @@ def mix(plan, path):
     from .storm_intro import match, eligible
     from v7.sound_cp08 import INTRO_FRAMES, match_effects
     cinematic = match(plan)
+    from . import brand_intro
+    # Phim dài: 300 khung intro thương hiệu nằm trước cảnh đầu, mọi mốc của Master Timeline dời theo.
+    skip = brand_intro.FRAMES if brand_intro.applies(plan) else 0
+    started = False
     if battle:
         require(style == "M" and not sample, "Nhịp chiến quốc cần bản phối M không khóa thời gian mẫu")
     rng = np.random.default_rng(118)
-    frame = 0
+    frame = skip
     chunks = []
     durations = []
     previous = None
     for i, c in enumerate(plan["scenes"]):
+        if skip and not started and c["kind"] == "main" and c["move"]:
+            started = True
+            brand_intro.check_start(frame - skip)
         # Tập phối M: giọng theo vai trò câu, nhạc và hiệu ứng theo diễn biến (c["theme"]).
         tone = c["theme"] if style == "M" else style
         accent = c["role"] == "climax"
@@ -439,7 +446,7 @@ def mix(plan, path):
         start = lead * BLOCK
         stop = start + len(voice)
         require(stop <= total, "Thoại tràn cảnh")
-        music = bed(tone, frame, total, accent, rng)
+        music = bed(tone, frame - skip, total, accent, rng)
         if previous not in (None, tone):
             # Đổi chủ đề nhạc: vào mềm 0,4 giây để không gãy sóng ở biên cảnh.
             ramp = min(total, round(0.4 * RATE))
@@ -456,7 +463,7 @@ def mix(plan, path):
         else:
             fx(music,c,tone,rng)
         if battle:
-            battle_orchestra(music, c, tone, frame, start, stop)
+            battle_orchestra(music, c, tone, frame - skip, start, stop)
             project_call(voice, c)
             if accent and len(voice):
                 # Tiếng vọng tắt nhanh để dành chỗ cho câu sau.
@@ -484,7 +491,7 @@ def mix(plan, path):
             # Mới chỉ thêm bus hội chiến dưới lời thật; nguồn giọng và mốc cue giữ nguyên.
             vocal=np.zeros(total)
             vocal[start:stop]=voice
-            effects=match_effects(c,total,frame-duration,vocal,intro)
+            effects=match_effects(c,total,frame-duration-skip,vocal,intro)
             stereo=music[:,None]+effects
             chunks.append(np.int16(30000*np.tanh(stereo)))
         else:
@@ -499,5 +506,9 @@ def mix(plan, path):
         for k, (a, b) in SHARE.items():
             require(a <= plan["mix"][k] <= b, ("Tỷ lệ phối", k, plan["mix"][k]))
     low, high = {"sample": (60, 90), "long": (900, 1800 if plan.get("history") else 1200), "short": (40, 60)}[plan["format"]]
-    require(low * FPS <= frame <= high * FPS, ("Thời lượng", frame / FPS))
-    wavfile.write(path, RATE, np.concatenate(chunks))
+    require(low * FPS <= frame - skip <= high * FPS, ("Thời lượng", (frame - skip) / FPS))
+    body = np.concatenate(chunks)
+    if skip:
+        plan["brand_intro"] = brand_intro.record()
+        body = np.concatenate([brand_intro.matched(body), body])
+    wavfile.write(path, RATE, body)

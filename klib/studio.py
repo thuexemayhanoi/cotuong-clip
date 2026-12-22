@@ -118,9 +118,15 @@ def sound(plan, path):
     from .storm_intro import match, eligible
     from v7.sound_cp08 import INTRO_FRAMES, match_effects
     cinematic=match(plan)
+    from . import brand_intro
+    skip = brand_intro.FRAMES if brand_intro.applies(plan) else 0
+    started = False
     track = []
-    frame = 0
+    frame = skip
     for j, c in enumerate(plan["scenes"]):
+        if skip and not started and c["kind"] == "main" and c["move"]:
+            started = True
+            brand_intro.check_start(frame - skip)
         text = c["text"]
         voice = np.zeros(0)
         if text:
@@ -144,7 +150,7 @@ def sound(plan, path):
             duration=max(duration,INTRO_FRAMES)
         mix = np.zeros(duration * BLOCK)
         if plan.get("format"):
-            music(mix, frame, bool(text))
+            music(mix, frame - skip, bool(text))
             if j == len(plan["scenes"]) - 1:
                 fade = min(len(mix), RATE)
                 mix[-fade:] *= np.linspace(1, 0, fade)
@@ -179,19 +185,23 @@ def sound(plan, path):
         if cinematic:
             vocal=np.zeros(duration*BLOCK)
             vocal[lead*BLOCK:lead*BLOCK+len(voice)]=voice
-            effects=match_effects(c,duration*BLOCK,frame,vocal,intro)
+            effects=match_effects(c,duration*BLOCK,frame-skip,vocal,intro)
             track.append(np.int16(np.tanh(mix[:,None]+effects)*31700))
         else:
             track.append(np.int16(np.tanh(mix) * 31700))
         frame += duration
-    wavfile.write(path, RATE, np.concatenate(track))
+    body = np.concatenate(track)
+    if skip:
+        plan["brand_intro"] = brand_intro.record()
+        body = np.concatenate([brand_intro.matched(body), body])
+    wavfile.write(path, RATE, body)
     plan["frames"] = frame
     if cinematic:
         plan["sound_profile"] = "CP08"
     limits = {"long": (900, 1800 if plan.get("history") else 1200), "short": (40, 60)}
     if plan.get("format") in limits:
         a, b = limits[plan["format"]]
-        require(a <= frame / FPS <= b, ("Thời lượng", frame / FPS))
+        require(a <= (frame - skip) / FPS <= b, ("Thời lượng", (frame - skip) / FPS))
 
 
 def character_parts():
@@ -730,6 +740,7 @@ class Left3D:
 
 def frames(plan, c, pip=None, engine=None):
     vertical = plan.get("format") == "short"
+    from .brand_intro import offset
     from .storm_intro import enabled, overlay_board
     base = (upright if vertical else banner)(plan, c, show_caption=not c.get("move"))
     at = table(c)
@@ -814,7 +825,7 @@ def frames(plan, c, pip=None, engine=None):
         if pip is not None:
             pip.paste(base, f, c)
         # Chỉ compositing tạm trên ảnh giao, base/board đã duyệt không bị sửa.
-        yield (overlay_board(base,f,size=end.size) if storm else base), n
+        yield (overlay_board(base,f-offset(plan),size=end.size) if storm else base), n
         h += n
 
 
@@ -852,6 +863,23 @@ def encode(plan, tmp, watermark=None):
             "x264-params": "colorprim=bt709:transfer=bt709:colormatrix=bt709",
         }
         count = 0
+        if plan.get("_brand"):  # đoạn intro thương hiệu của phim dài, cùng bộ mã hóa và thủy vân với phần ván
+            from . import brand_intro
+
+            for pixels in brand_intro.pictures():
+                im = Image.fromarray(pixels)
+                im = watermark.apply(im) if watermark is not None else im
+                v = av.VideoFrame.from_numpy_buffer(np.ascontiguousarray(im), format="rgb24").reformat(
+                    format="yuv420p", dst_colorspace="ITU709"
+                )
+                v.pts = count
+                count += 1
+                for p in st.encode(v):
+                    out.mux(p)
+            require(count == plan["frames"], "Khung intro")
+            for p in st.encode():
+                out.mux(p)
+            return
         pip = Left3D(plan) or Pip(plan)
         engine = Engine(plan)
         for i, c in enumerate(plan["scenes"]):
@@ -897,7 +925,7 @@ def _render(src, preview, jobs, work):
 
     pre(src)  # QA Gate trước render: tên MC không được có trong bất kỳ chữ/lời nào của plan
     plan = json.loads(src.read_text())
-    require(not {"_panel", "_clips", "_played", "_left"}.intersection(plan), "Dữ liệu bảng máy và clip phải do bộ dựng cấp")
+    require(not {"_panel", "_clips", "_played", "_left", "_brand", "brand_intro"}.intersection(plan), "Dữ liệu bảng máy và clip phải do bộ dựng cấp")
     if not preview:
         load_owner()  # Fail before expensive work if private configuration is absent.
         require(not src.with_suffix(".mp4").exists() and not src.with_suffix(".copyright.json").exists(), "Bản dựng đã tồn tại")
@@ -905,6 +933,11 @@ def _render(src, preview, jobs, work):
     wav = tmp.with_suffix(".wav")
     audio_cached = cached_sound(plan, wav, work)
     audio_done = time.monotonic()
+    if plan.get("format") == "long":
+        from .brand_intro import applies, gate
+
+        if applies(plan):
+            print("Cổng mở đầu", gate(plan), flush=True)
     save(src.with_suffix(".timeline.json"), plan)
     src.with_suffix(".srt").write_text(subtitles(plan["scenes"]))
     if preview:
