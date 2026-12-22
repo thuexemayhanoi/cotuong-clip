@@ -274,7 +274,7 @@
 123|B|Thêm một nước hay, tiếng chiếu nối nhau khiến Đen không kịp xoay quân.
 123|A|Nếu thong thả Tốt 9 bình 8, Đen đưa được mã ra trận bằng Mã 7 tiến 8 và còn cầm cự lâu dài.
 124|A|Tướng 4 bình 5, tướng Đen quay vào giữa, bỏ lại quân sĩ cuối cùng.
-124|B|Đường nào cũng mất quân, chọn đường này còn giữ được tượng.
+124|B|Lối còn lại là bước tướng lên cao, nhưng đi như thế thì xe và mã Đỏ chiếu hết rất nhanh.
 125|C|Xe 4 bình 6, xe Đỏ bước qua, lấy nốt quân sĩ còn lại!
 125|A|Đen hết sĩ, tướng chỉ còn đôi tượng che chắn mà bốn bề gió lùa.
 126|A|Pháo 6 tiến 2, pháo Đen tiến lên, rời khỏi chỗ chật quanh tướng.
