@@ -21,9 +21,9 @@ function deQuan(side, type) {
     than: new THREE.LatheGeometry([[0, 0], [0.42, 0], [0.42, 0.05], [0.4, 0.065], [0.365, 0.068], [0.35, 0.125], [0.33, DE_CAO], [0, DE_CAO]].map(([r, y]) => new THREE.Vector2(r, y)), 40),
     vien: mergeGeometries([[0.408, 0.057, vua ? 0.03 : 0.022], [0.34, 0.134, vua ? 0.03 : 0.02]].map(([r, y, k]) => new THREE.TorusGeometry(r, k, 6, 40).rotateX(Math.PI / 2).translate(0, y, 0))),
   });
-  const mat = (color, metalness = 0) => new THREE.MeshStandardMaterial({ color, roughness: 0.45, metalness });
-  const than = new THREE.Mesh(g.than, vua ? mat(side === 'r' ? 0xe9a92c : 0xdfe8f7, 0.3) : mat(side === 'r' ? 0xc51f14 : 0x1a45cf));
-  const vien = new THREE.Mesh(g.vien, mat(side === 'r' ? 0xffd46a : 0xeef4ff, 0.3));
+  const mat = (color, metalness = 0) => new THREE.MeshStandardMaterial({ color, roughness: 0.85, metalness, envMapIntensity: 0.3 });
+  const than = new THREE.Mesh(g.than, vua ? mat(side === 'r' ? 0xa06d1c : 0x7c8aa3, 0.1) : mat(side === 'r' ? 0x7f130b : 0x142c7a));
+  const vien = new THREE.Mesh(g.vien, mat(side === 'r' ? 0xb5832c : 0x8390a6, 0.1));
   than.castShadow = true; than.receiveShadow = vien.receiveShadow = true;
   return [than, vien];
 }
@@ -32,7 +32,7 @@ function deQuan(side, type) {
 function bangChu(side, type) {
   const c = document.createElement('canvas'); if (!c.getContext) return null;
   const nhom = new THREE.Group(), dat = new THREE.Group(); nhom.add(dat); dat.position.set(0, 0.2, 0.44); dat.rotation.x = -0.78;
-  const vien = new THREE.Mesh(new THREE.BoxGeometry(0.56, 0.5, 0.05), new THREE.MeshStandardMaterial({ color: side === 'r' ? 0xffd46a : 0xeef4ff, roughness: 0.45, metalness: 0.2 }));
+  const vien = new THREE.Mesh(new THREE.BoxGeometry(0.56, 0.5, 0.05), new THREE.MeshStandardMaterial({ color: side === 'r' ? 0xc4933a : 0x94a1b8, roughness: 0.85, metalness: 0 }));
   const chu = new THREE.Mesh(new THREE.PlaneGeometry(0.49, 0.43).translate(0, 0, 0.034), new THREE.MeshBasicMaterial({ map: anhChu(type, side), toneMapped: false, fog: false }));
   vien.castShadow = true; dat.add(vien, chu);
   for (const m of [vien, chu]) { m.material.depthTest = false; m.material.transparent = true; m.renderOrder = 8; }   // vẽ sau cùng, xa trước gần sau: quân đứng sát phía trước không che mất chữ

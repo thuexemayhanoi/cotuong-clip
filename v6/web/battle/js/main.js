@@ -9,7 +9,7 @@ import { Choreographer } from './choreo6.js';
 import { CameraDirector6 } from './camera6.js';
 import { MoveFocus } from './moveFocus.js';
 import { BoardView } from './boardView.js';
-import { BAN } from './boardUnits.js';
+import { BAN_LI } from './boardUnits.js';
 import { FX } from './fx.js';
 import { clipFor, samplePose, applyPose } from './clips6.js';
 import { sqToVec, FILES, clamp } from './util.js';
@@ -53,7 +53,7 @@ window.setup = async function (ep) {
   fx.setScale(H, 42);
   const units = {};
   for (const u of ep.units) {
-    const ch = buildUnit(u.type, u.side, { lods: ep.lods !== false, style: ep.boardView ? BAN : null });
+    const ch = buildUnit(u.type, u.side, { lods: ep.lods !== false, style: ep.boardView ? BAN_LI : null });
     ch.id = u.id;
     makeOpacity(ch);
     units[u.id] = ch;

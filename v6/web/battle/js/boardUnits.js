@@ -278,6 +278,20 @@ export const TU_THE = {
 // Góc xoay ngang so với hướng địch để lộ dáng nghiêng (độ): thú và xe quay nhiều, lính quay vừa.
 export const XOAY = { r: { k: 0, a: 78, p: 78, n: 76, b: 74, r: 74, c: 74 }, b: { k: 0, a: 52, p: 62, n: 68, b: 62, r: 64, c: 68 } };
 
+// Màu quân theo INTRO KÊNH cho ô 3D bên trái: vải trầm, giáp đồng và thép tối, da ngựa tự nhiên. Mặt lì, không phủ bóng.
+const MAU_LI = {
+  r: { primary: 0x8a5722, secondary: 0xb5832c, lacquer: 0x8f150e, cloth: 0x971f14, cape: 0x780d08, dark: 0x3e1d13, hide: 0xb9a588, hair: 0x2a1712, wood: 0x704623, ele: 0x7f766f },
+  b: { primary: 0x47546c, secondary: 0x8390a6, lacquer: 0x142c7a, cloth: 0x1b397f, cape: 0x112468, dark: 0x161924, hide: 0x2a2d37, hair: 0x11131c, wood: 0x5b4938, ele: 0x686c77 },
+};
+function paintLi(m, side) {
+  for (const [k, c] of Object.entries(MAU_LI[side])) m[k].color.set(c);
+  for (const k of ['primary', 'secondary', 'lacquer', 'cloth', 'cape', 'dark', 'skin', 'hide', 'ele', 'ivory', 'wood', 'stone', 'hair']) {
+    const x = m[k]; x.metalness = 0; x.roughness = 0.92; x.roughnessMap = null; x.envMapIntensity = 0.15; x.bumpScale = 0.25;
+    if ('clearcoat' in x) { x.clearcoat = 0; x.sheen = 0; }
+  }
+  for (const k of ['primary', 'secondary']) { m[k].metalness = 0.15; m[k].roughness = 0.75; m[k].envMapIntensity = 0.3; }
+  m.ivory.color.set(0xe9dcc0); m.stone.color.set(0xa59d90);
+}
 export const BAN = {
   key: 'ban2', detail: 0.42, paint,
   build: { k: tuong, a: si, p: tot, n: ma, b: tuongVoi, r: xe, c: phao },
@@ -294,3 +308,5 @@ export const BAN = {
   tam: { n: 0.06, b: 0.2, r: 0.04 },      // tâm khối lệch về trước (m của mô hình): kéo về giữa đế
   beo: { k: 1.12, a: 1.16, p: 1.24 },     // bề ngang lính so với chiều cao: lùn, chắc, dễ thấy
 };
+// Bộ của ô 3D bên trái: dáng như BAN, sơn lì theo intro. BAN giữ nguyên vì mã dựng intro dùng.
+export const BAN_LI = { ...BAN, key: 'ban-li', paint: paintLi };
