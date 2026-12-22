@@ -10,6 +10,42 @@ DỪNG SUY NGHĨ: chọn 3 hoặc 4 lượt trong danh sách [12, 37, 46, 48, 52
 MÁY: Fairy-Stockfish NNUE chấm SAU ván, không chọn nước; nhãn sai lầm, nước hay là cái nhìn của máy ngày nay. Phương án máy đề xuất phải nói rõ là của máy, tách khỏi nước lịch sử.
 Người dẫn KHÔNG nêu tên mình, không xưng tên; xưng "tôi" hoặc "chúng ta", gọi khán giả "quý vị".
 
+=== CHỐNG LẶP ===
+## Luật lời
+- Không gán suy nghĩ, cảm xúc, lời nói cho kỳ thủ. Không trích lời, không ngoặc kép. Không nêu tên người dẫn.
+- Ván chỉ có một nguồn: nói rõ theo một nguồn, theo kho kỳ phổ. Không nói đã đối chiếu nhiều nguồn.
+- Chuyện chỉ có hồi ký hoặc một bài viết: phải nói theo hồi ký, theo một bài viết.
+- Cột Lưu ý là phần cấm nói hoặc phải nói kèm; không đọc cột này thành lời.
+- Lượt 0 tối đa 5–6 câu, không quá 100 từ. Chuyện dài thì đưa vào các lượt sau.
+
+## 1. Đã dùng ở tập cũ, cấm lặp
+
+| Tập | Câu móc đã dùng | Chuyện đã kể | Câu kết đã dùng |
+|---|---|---|---|
+| TH02 | Trong một ván giao hữu năm 1962, những bước nhảy của kỵ binh Đen đã đi theo đường nào? | Giải Hợp Phì 1962, 26 kỳ thủ, Hồ và Dương Quan Lân đồng vô địch; liên quân Đông Bắc gặp Thượng Hải | Hỏi nước nào đáng nhớ nhất, mời bình luận, cảm ơn, hẹn tập sau |
+| TH06 | Ván thua duy nhất của Hồ Vinh Hoa ở vòng chung kết năm 1960 đến từ đâu, và nó diễn ra thế nào trên bàn cờ? | Bắc Kinh 1960, Hồ 5 thắng 4 hòa 1 thua, xếp trên Hà Thuận An và Dương Quan Lân | Hỏi nước đáng nhớ nhất, cảm ơn, hẹn gặp lại với một ván đấu có thật khác trên kỳ đài |
+| TH09 | Ván thua nào đã chặn bước Hồ Vinh Hoa ngay giữa giải năm 1964, và quân cờ đã kể lại điều đó ra sao? | Hàng Châu 1964, Hồ thua Vương giữa giải vẫn vô địch; ván Hồ – Dương hay nhất giải | Hỏi nước đáng nhớ nhất, cảm ơn, hẹn tập sau |
+| TH14 | Năm 1974, làm thế nào Vương Gia Lương hạ được nhà vô địch Hồ Vinh Hoa? | Thành Đô 1974, Hồ 13 thắng 1 hòa 2 thua, Dương nhì | Hỏi nước đáng nhớ nhất, cảm ơn, hẹn tập sau |
+| TH16 | Nhà vô địch năm 1977 đã lật ngược thế cờ trước Vương Gia Lương bằng những đường xe nào? | Thái Nguyên 1977, Hồ vô địch, Chu Vĩnh Khang nhì; ví xe như kiếm, mã như khinh công, pháo như ám khí | Hỏi nước đáng nhớ nhất, cảm ơn, hẹn tập sau |
+
+Khuôn chung cấm dùng lại:
+- Mở bằng câu hỏi dạng … nào, … thế nào, … ra sao (trừ TH24 và TH35, hỏi đúng kiểu đã giao).
+- Đọc danh sách nguồn dài ngay đầu phim.
+- Các câu: để quân cờ tự kể câu chuyện của mình; mời quý vị bước lên kỳ đài; mời quý vị cùng bước vào bàn cờ.
+- Câu kết: nước nào đáng nhớ nhất, hãy để lại bình luận, cảm ơn, hẹn gặp lại ở tập sau.
+- Lặp nhiều lần câu mọi nhãn là cái nhìn của máy ngày nay, không phải phán xét kỳ thủ. Nói một lần, đổi cách diễn đạt.
+- Chuyện Lạc Sơn 1980 (Hồ hạng mười bảng A, Liễu Đại Hoa vô địch) là bối cảnh TH21, tập khác không kể lại.
+
+## Phần giao riêng cho TH21
+- Ván (theo kho): Cá nhân 1980 · hòa · 70 lượt
+- Chuyện riêng: Đối thủ thành đồng đội: năm 1980 giải vô địch châu Á lần đầu mở ở Ma Cao; Hồ Vinh Hoa, Vương Gia Lương, Liễu Đại Hoa cùng khoác áo đội Trung Quốc, giành chức vô địch đồng đội.
+- Lưu ý: Chưa rõ ván này đấu trước hay sau giải châu Á: chỉ nói cùng năm 1980.
+- Kiểu câu móc: Nghịch lý quan hệ: hai người là đối thủ, cùng năm lại chung một đội.
+- Kiểu câu kết: Hình ảnh: hai cái tên đứng cạnh nhau trong một đội.
+
+Tập này là TH21: dùng đúng kiểu câu móc và kiểu câu kết được giao; KHÔNG trùng câu móc hay câu kết của tập khác; CHỈ kể chuyện tiểu sử được giao cho TH21. Số và năm trong chuyện chỉ dùng khi có trong facts của lượt 0; không có thì nói bằng lời không có số. Cột Lưu ý không đọc thành lời.
+=== HẾT CHỐNG LẶP ===
+
 BẢNG NHỊP TỪNG LƯỢT (máy tính rút từ facts; mọi chi tiết vẫn phải khớp facts):
 - Lượt 1 (Đỏ) Tượng 3 tiến 5: opening → 5–8 giây, khoảng 22 từ
 - Lượt 2 (Đen) Pháo 8 bình 4: opening → 5–8 giây, khoảng 22 từ
