@@ -4,7 +4,7 @@
 0|A|Xin quý vị giữ câu trả lời của mình trong tay, tới nước cuối cùng chúng ta mới mở ra.
 0|A|Máy chỉ chấm lại sau ván, không đi thay ai nước nào.
 1|A|Pháo 2 bình 5, Đỏ kéo pháo phải vào giữa, vẫn là lời chào mạnh mẽ nhất của người cầm quân đi trước.
-2|A|Mã 2 tiến 3, Đen lên mã bên cánh ấy trước, một con mã là đủ để đỡ con tốt đầu.
+2|A|Mã 2 tiến 3, Đen lên một con mã trước, và một con mã là đủ để đỡ con tốt đầu.
 3|A|Mã 2 tiến 3, Đỏ cho mã phải rời chuồng, nhường góc bàn cờ lại cho chiếc xe đang chờ ra.
 4|A|Tốt 7 tiến 1, Đen đẩy tốt chặn trước mũi con mã Đỏ, chỗ nhảy đẹp nhất của nó thế là bị khóa.
 5|A|Xe 1 bình 2, xe Đỏ ra lộ mã, từ hàng đáy đã nhìn thấy khẩu pháo Đen ở đầu bên kia.
@@ -84,7 +84,7 @@
 42|B|Lấy một lời dọa để che cho một quân đang lâm nguy, chuyện này sẽ còn lặp lại nhiều lần.
 43|A|Pháo 9 bình 1, pháo Đỏ quét ngang cả bàn cờ, mượn con tốt đầu của Đen làm ngòi, ăn con tốt ở biên kia.
 43|C|Dẫn Binh Phá Binh, lấy lính của người mà bắn lính của người!
-43|C|Đỏ còn 3 tốt, Đen còn 2 tốt, nhưng Đen lại có một con đang ở sâu trong đất Đỏ.
+43|C|Đỏ còn 3 tốt, Đen còn 2 tốt, nhưng Đen lại có một con đã đứng bên đất Đỏ.
 44|A|Tốt 3 bình 2, con tốt qua sông bước ngang, thoát khỏi miệng con tượng.
 44|C|Một con tốt nhỏ mà bắt cả bàn cờ phải để mắt tới!
 45|A|Sĩ 4 tiến 5, Đỏ khép sĩ, phòng trước những cú nhảy của con mã Đen đang lởn vởn gần cung.
@@ -138,7 +138,7 @@
 68|A|Mã 2 tiến 3, con mã Đen quay lại sát đáy, cùng con tốt chĩa vào con tượng giữa của Đỏ.
 68|B|Tốt một mũi, mã một mũi, con tượng ấy bỗng thành nơi đông khách nhất bàn cờ.
 69|A|Tốt 8 tiến 1, Đỏ lo việc của mình, đẩy con tốt trái lên thêm một bậc.
-69|A|Mã 7 thoái 6 về giữ nhà thì chắc hơn, còn đi thế này là lời nhỉnh nhỏ nhoi cũng bay mất.
+69|A|Mã 7 thoái 6 về giữ nhà thì chắc hơn, còn đi thế này là chút nhỉnh nhỏ nhoi cũng bay mất.
 70|B|Mã trước thoái 4, con mã Đen đổi chỗ đứng, bỏ con tượng mà nhìn sang con sĩ giữa của Đỏ.
 70|B|Con tốt ngay cạnh nó thì vẫn dọa tượng, hai lời đe đứng kề vai nhau trước cửa cung.
 71|B|Mã 4 thoái 3, con mã Đỏ bên phải lùi về giữ nhà, tiện chân ngắm luôn con tốt Đen đang đứng trước con tượng.
@@ -187,7 +187,7 @@
 93|A|Mã 5 thoái 6, con mã giữa quay về, và máy ghi nước kém chính xác, bởi đúng lúc cần dồn lên thì Đỏ lại bớt người.
 94|A|Pháo 9 thoái 4, pháo Đen rút về hàng tốt nhà, bắn qua đầu mã mình, dọa con mã Đỏ còn ở lại.
 94|A|Từ thế bị ép, Đen đã có lời đáp trả, tuy vậy cung tướng vẫn còn hở.
-95|A|Mã 4 tiến 6, con mã bị dọa không lùi mà nhảy thẳng vào sườn cung, chiếu tướng.
+95|A|Mã 4 tiến 6, con mã bị dọa không lùi mà nhảy thẳng vào góc cung, chiếu tướng.
 95|A|Kỵ Binh Hai Ngả là tên của thế chiếu này, và tướng Đen đúng là chỉ còn 2 nước để đáp.
 95|B|Nhìn thì rất đẹp, nhưng một con mã đơn độc trong cung địch chỉ dọa được chứ chưa bắt được ai.
 95|A|Muốn thành đòn, nó phải có con mã thứ hai hoặc khẩu pháo tới kịp trong một hai nhịp nữa.
@@ -252,11 +252,11 @@
 119|B|Đi tới đi lui như vậy không phải phí nước, mà là dò xem hàng rào của Đen có chỗ nào mỏng.
 120|A|Pháo 2 thoái 2, pháo Đen lui về đất nhà, chuẩn bị giúp phòng thủ.
 120|B|Có thể ép thêm bằng Tốt 5 bình 4, nhưng đẩy quá tay thì con tốt cuối cùng dễ bị vây bắt.
-121|A|Mã 1 tiến 2, con mã Đỏ sang sông, tới sát cánh phải của Đen, ngắm con tượng ngoài bờ sông.
+121|A|Mã 1 tiến 2, con mã Đỏ tiến sâu thêm bên cánh phải, ngắm con tượng Đen ngoài bờ sông.
 121|A|Hai con mã, một con giữa bàn, một con bên cánh, cùng quay mặt về cung Đen.
 122|A|Pháo 2 bình 9, pháo Đen lướt ngang cả hàng, sang đúng cánh có con mã vừa tới.
 122|B|Địch ở đâu, pháo ở đó: một hàng trống trải là đường cái của pháo.
-123|A|Mã 2 tiến 1, con mã Đỏ nhảy vào tận góc đáy, chỗ xa nhất mà một quân Đỏ từng tới trong ván này.
+123|A|Mã 2 tiến 1, con mã Đỏ nhảy vào tận góc đáy, sâu hơn mọi chỗ mà đôi mã Đỏ từng tới trong ván này.
 123|B|Góc bàn cờ là nơi mã ít đường đi nhất, nhưng từ đó nó có một cú nhảy ngược rất khó chịu.
 124|A|Mã 6 tiến 7, Đen ra tay trước, con mã áp vào sườn cung, chiếu tướng.
 124|C|Tướng Đỏ lại nghe tiếng gõ cửa, và chỉ có 2 nước để đáp!
