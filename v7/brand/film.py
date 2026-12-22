@@ -1,0 +1,199 @@
+"""Dựng mở màn 10 giây: 0–9 s trận 3D (khung do capture.mjs chụp), 9–10 s bàn 2D V5 và tên kênh; nhạc của theme.py.
+
+Chạy: python -m v7.brand.film <thư mục khung> <ra.mp4>            (thêm --thu 272 279 299 để xem khung lẻ)"""
+import subprocess
+import sys
+import tempfile
+from functools import lru_cache
+from pathlib import Path
+
+import cv2
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
+from scipy.io import wavfile
+
+from engine import board
+from film import font, pos
+from jade import drop, hall, jade
+from v7.brand import theme
+
+FPS, W, H, FRAMES, CUT2D, BAR = 30, 1920, 1080, 300, 270, 66
+START = "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
+LEFT, TOP = (W - jade.width) // 2, (H - jade.height) // 2
+LABEL = "MINH HỌA 3D"
+FLASH = (.92, .66, .42, .24, .12, .05)
+
+
+def ease(u):
+    return 1 - (1 - min(1, max(0, u))) ** 3
+
+
+@lru_cache(None)
+def vignette():
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    r = np.hypot((x - W / 2) / (W / 2), (y - H / 2) / (H / 2))
+    v = 1 - .42 * np.clip((r - .55) / .85, 0, 1) ** 1.6
+    return cv2.merge([np.uint8(255 * v)] * 3)
+
+
+@lru_cache(None)
+def curve():
+    """Tương phản nhẹ, bóng tối ngả lạnh, vùng sáng ngả ấm (thứ tự màu BGR)."""
+    u = np.arange(256) / 255
+    s = u + .10 * np.sin(2 * np.pi * (u - .5)) * (u * (1 - u) * 4) * .9
+    out = [np.clip(s * (1 + a * (u - .5)) + b * (1 - u) ** 3, 0, 1) for a, b in ((-.10, .012), (0, .003), (.08, 0))]
+    return np.uint8(np.stack(out, -1)[None] * 255)
+
+
+@lru_cache(None)
+def label():
+    im = Image.new("RGB", (W, BAR), 0)
+    ImageDraw.Draw(im).text((W - 40, BAR // 2), LABEL, font=font(24), fill="#c9b78c", anchor="rm")
+    return np.array(im)[:, :, ::-1]
+
+
+def battle(folder, n):
+    im = cv2.imread(str(Path(folder) / f"{n:04d}.jpg"))
+    assert im is not None and im.shape[:2] == (H, W), n
+    im = cv2.multiply(cv2.LUT(im, curve()), vignette(), scale=1 / 255)
+    if n < 9:
+        im = cv2.convertScaleAbs(im, alpha=(n + 1) / 10)
+    im[:BAR] = 0
+    im[-BAR:] = label()
+    return im
+
+
+@lru_cache(None)
+def backdrop():
+    im = cv2.GaussianBlur(np.array(hall)[:, :, ::-1], (0, 0), 5)
+    return cv2.multiply(cv2.convertScaleAbs(im, alpha=.62), vignette(), scale=1 / 255)
+
+
+def word(text, size):
+    """Chữ vàng kim có viền sẫm, trả về (màu BGR, độ phủ)."""
+    f, pad = font(size, 1), 40
+    x0, y0, x1, y1 = f.getbbox(text, stroke_width=6)
+    w, h = x1 - x0 + 2 * pad, y1 - y0 + 2 * pad
+    at = (pad - x0, pad - y0)
+    face, edge = Image.new("L", (w, h)), Image.new("L", (w, h))
+    ImageDraw.Draw(face).text(at, text, font=f, fill=255)
+    ImageDraw.Draw(edge).text(at, text, font=f, fill=255, stroke_width=6)
+    glow = edge.filter(ImageFilter.GaussianBlur(16))
+    v = np.linspace(0, 1, h)[:, None]
+    ramp = np.stack([np.interp(v, [.2, .48, .52, .85], c) for c in ((168, 96, 60, 130), (236, 196, 152, 214), (255, 246, 214, 250))], -1)
+    a = np.array(face)[..., None] / 255
+    e = np.array(edge)[..., None] / 255
+    color = ramp * a + np.array([12, 20, 44]) * (1 - a)
+    return np.float32(color), np.float32(np.maximum(e, .75 * np.array(glow)[..., None] / 255))
+
+
+def rule(w=330, h=60):
+    """Nét vàng có hạt thoi ở giữa."""
+    im = Image.new("L", (w * 4, h * 4))
+    d = ImageDraw.Draw(im)
+    x, y = w * 2, h * 2
+    d.polygon([(40, y), (x - 90, y - 7), (x - 90, y + 7)], fill=255)
+    d.polygon([(w * 4 - 40, y), (x + 90, y - 7), (x + 90, y + 7)], fill=255)
+    d.polygon([(x - 44, y), (x, y - 44), (x + 44, y), (x, y + 44)], fill=255)
+    a = np.float32(im.resize((w, h), Image.LANCZOS))[..., None] / 255
+    return np.full((h, w, 3), (128, 206, 250), np.float32), a
+
+
+@lru_cache(None)
+def title():
+    """(giây hiện, tâm x, tâm y, chữ): hai vế nằm hai bên bàn cờ, đóng xuống đúng ba nốt hiệu."""
+    x1, x2 = LEFT // 2, W - LEFT // 2
+    return [(9.25, x1, 700, word("KỲ", 122)), (9.25, x1, 852, word("ĐÀI", 122)),
+            (9.375, x2, 700, word("PHONG", 122)), (9.375, x2, 852, word("VÂN", 122)),
+            (9.5, x1, 962, rule()), (9.5, x2, 962, rule())]
+
+
+def stamp(im, item, t):
+    at, cx, cy, (color, alpha) = item
+    u = (t - at + 1e-6) * FPS / 5
+    if u < 0:
+        return
+    k = 1 + .55 * (1 - ease(u + .2))
+    c = cv2.resize(color, None, fx=k, fy=k, interpolation=cv2.INTER_LINEAR)
+    a = cv2.resize(alpha, None, fx=k, fy=k, interpolation=cv2.INTER_LINEAR)[..., None] * min(1, .45 + u)
+    h, w = a.shape[:2]
+    x, y = int(cx - w / 2), int(cy - h / 2)
+    sx, sy = max(0, -x), max(0, -y)
+    ex, ey = min(w, W - x), min(h, H - y)
+    part = im[y + sy:y + ey, x + sx:x + ex]
+    part[:] = np.uint8(part * (1 - a[sy:ey, sx:ex]) + c[sy:ey, sx:ex] * a[sy:ey, sx:ex])
+
+
+def table(n):
+    """Bàn 2D V5 giữ nguyên màu, quân, chữ; chỉ thêm động tác quân rơi xuống và máy lùi ra."""
+    t = n / FPS
+    k = n - CUT2D
+    plate = jade.copy()
+    for sq, p in sorted(board(START).items(), key=lambda q: -int(q[0][1])):
+        x, y = pos(sq)
+        wait = abs(ord(sq[0]) - ord("e")) * .55 + (0 if sq[1] in "36" else 1 if sq[1] in "27" else 2)
+        u = min(1, max(0, (k - wait + 2.5) / 3.5))
+        if u > 0:
+            drop(plate, (x, y), p, round(90 * (1 - u * u)))
+    im = backdrop().copy()
+    im[TOP:TOP + plate.height, LEFT:LEFT + plate.width] = np.array(plate.convert("RGB"))[:, :, ::-1]
+    z = 1 + .34 * (1 - ease(k / 11))
+    if z > 1.0005:
+        im = cv2.warpAffine(im, np.float32([[z, 0, W / 2 * (1 - z)], [0, z, H / 2 * (1 - z)]]), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    for item in title():
+        stamp(im, item, t)
+    if k < len(FLASH):
+        im = cv2.addWeighted(im, 1 - FLASH[k], np.full_like(im, (150, 214, 255)), FLASH[k], 0)
+    return im
+
+
+def frame(folder, n):
+    return battle(folder, n) if n < CUT2D else table(n)
+
+
+def probe(path):
+    """(LUFS, đỉnh thật dBTP) của một tệp tiếng."""
+    log = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", path, "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
+    tail = log[log.rindex("Summary:"):]
+    return float(tail.split("I:")[1].split()[0]), float(tail.split("Peak:")[1].split()[0])
+
+
+def master(path, target=-14.0):
+    """Nâng nhạc hiệu lên −14 LUFS rồi chặn đỉnh; dò độ lợi vì bộ chặn đỉnh ăn bớt độ to."""
+    x, gain = theme.compose(), 1.0
+    for _ in range(7):
+        y = theme.limit(gain * x, .86)
+        wavfile.write(path, theme.SR, np.int16(np.clip(y, -1, 1) * 32767))
+        loud, peak = probe(path)
+        if abs(loud - target) < .1:
+            break
+        gain *= 10 ** ((target - loud) / 20)
+    assert abs(loud - target) < .5 and peak <= -1, (loud, peak)
+    return loud, peak
+
+
+def render(folder, out):
+    out = Path(out)
+    tmp = out.with_name(out.stem + ".tam.mp4")
+    with tempfile.TemporaryDirectory() as d:
+        wav = d + "/nhac.wav"
+        loud, peak = master(wav)
+        p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", wav,
+                              "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p", "-c:v", "libx264", "-crf", "16", "-preset", "medium",
+                              "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "256k", "-ar", "48000",
+                              "-t", "10", "-movflags", "+faststart", str(tmp)], stdin=subprocess.PIPE)
+        for n in range(FRAMES):
+            p.stdin.write(frame(folder, n).tobytes())
+        p.stdin.close()
+        assert p.wait() == 0
+    tmp.replace(out)
+    return dict(lufs=loud, dbtp=peak, tep=str(out))
+
+
+if __name__ == "__main__":
+    if "--thu" in sys.argv:
+        k = sys.argv.index("--thu")
+        for n in map(int, sys.argv[k + 1:]):
+            cv2.imwrite(f"{sys.argv[2]}_{n:04d}.jpg", frame(sys.argv[1], n), [1, 92])
+    else:
+        print(render(sys.argv[1], sys.argv[2]))

@@ -38,6 +38,12 @@ const da = (pts) => new THREE.Shape(pts.map(([x, y]) => new THREE.Vector2(x, y))
 function can(R, o, y0, y1, r = 0.045) { const [x, , z] = handPos(o); R.limb('wood', 'hand.R', [x, o[1] + y0, z], [x, o[1] + y1, z], r, r, 8); return [x, z]; }
 function muiGiao(R, o, y, k = 1) {        // mũi giáo to bản, chùm tua đỏ/xanh
   const [x, , z] = handPos(o);
+  if (R.detail >= 1) {                    // quay cận (mở màn): lưỡi lá thật, tua vải rủ thay chùm tròn
+    const la = new THREE.LatheGeometry([[0.03, 0], [0.05, 0.04], [0.035, 0.09], [0.1, 0.2], [0.085, 0.36], [0.001, 0.62]].map(([a, b]) => new THREE.Vector2(a * k, b * k)), 6); la.scale(1, 1, 0.35);
+    R.add('secondary', la, 'hand.R', { pos: [x, o[1] + y - 0.02, z] });
+    R.add('cape', new THREE.ConeGeometry(0.1 * k, 0.3 * k, 12, 1, true), 'hand.R', { pos: [x, o[1] + y - 0.14 * k, z] });
+    return;
+  }
   const g = new THREE.ConeGeometry(0.13 * k, 0.5 * k, 4); g.scale(1, 1, 0.45);
   R.add('secondary', g, 'hand.R', { pos: [x, o[1] + y + 0.22 * k, z] });
   R.ball('cape', 'hand.R', [x, o[1] + y - 0.08 * k, z], 0.13 * k, { seg: 10, scale: [1, 1.15, 1] });
@@ -114,7 +120,7 @@ function tuong(R, side) {
   }
   capeMesh(R, o, { width: 0.95, len: 1.25 });
   // bốn cờ lưng xòe quạt: dấu nhận ra Tướng
-  const nga = side === 'r' ? 0.62 : -0.62, goc = new THREE.Vector3(...P(o, 0, 1.3, side === 'r' ? -0.3 : -0.27));
+  const nga = R.detail >= 1 ? -0.42 : side === 'r' ? 0.62 : -0.62, goc = new THREE.Vector3(...P(o, 0, 1.3, side === 'r' ? -0.3 : -0.27));
   const q = (x, y, z = 0) => { const v = new THREE.Vector3(x, y, z).applyEuler(new THREE.Euler(nga, 0, 0)).add(goc); return [v.x, v.y, v.z]; };
   for (const a of [-1.12, -0.6, 0.6, 1.12]) {
     const L = 1.5, dx = Math.sin(a), dy = Math.cos(a), s = a > 0 ? 1 : -1;
