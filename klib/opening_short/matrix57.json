@@ -1,0 +1,661 @@
+[
+  {
+    "id": "CT001",
+    "matrix": "CT001",
+    "series": "matrix57",
+    "duration": 53,
+    "fen": "4k4/9/9/4p4/9/3r5/9/1c7/4A4/3RK4 w - - 0 1",
+    "title": "Cờ thế khó: Đỏ có nên ăn Xe ngay?",
+    "cover": [
+      "XE CHO KHÔNG?",
+      "COI CHỪNG PHÁO"
+    ],
+    "keyword": "cờ thế",
+    "tags": [
+      "cờ thế",
+      "cờ tướng",
+      "giải thế cờ tướng",
+      "cờ tướng cơ bản"
+    ],
+    "hashtags": [
+      "#CoTuong",
+      "#CoThe",
+      "#Shorts"
+    ],
+    "description": "Thấy Xe đen hở, Đỏ có nên ăn ngay? Thử hai nhánh trên cùng một thế cờ tướng: lấy Xe rồi ứng phó Pháo chiếu, hoặc dời Sĩ trước để rút ngòi. Đây là thế tự soạn để học cách kiểm tra ngòi Pháo, không phải ván thực chiến.",
+    "question": "Nếu cầm Đỏ, bạn sẽ ăn Xe hay rút ngòi trước? Vì sao?",
+    "playlist": "Giải thế cờ tướng",
+    "scenes": [
+      [
+        "?",
+        "THỬ THÁCH",
+        "d4 b2",
+        "Xe đen đang hở. Bạn dám ăn ngay, hay nhìn con Pháo trước?"
+      ],
+      [
+        "d0d4",
+        "NHÁNH A · ĂN XE",
+        "d4 b2",
+        "Đỏ lên Xe ăn Xe. Nhưng Đen vẫn còn một nước khiến Đỏ phải dừng lại.",
+        false
+      ],
+      [
+        "b2e2",
+        "PHÁO CHIẾU QUA SĨ",
+        "e2 e1 e0",
+        "Đen bình Pháo vào giữa. Sĩ đỏ nằm đúng giữa Pháo và Tướng, thành ngòi chiếu.",
+        true
+      ],
+      [
+        "e0f0",
+        "TƯỚNG ĐỎ ĐI NGANG",
+        "f0",
+        "Đỏ có thể dời Tướng sang bên. Ăn Xe không thua ngay, nhưng đừng bỏ sót nhịp chiếu này.",
+        false
+      ],
+      [
+        "@0",
+        "NHÁNH B · RÚT NGÒI",
+        "e1 f0",
+        "Quay lại thế gốc. Nếu muốn bỏ ngòi trước, hãy nhìn nước Sĩ đi chéo."
+      ],
+      [
+        "e1f0",
+        "ĐỎ DỜI SĨ",
+        "e1 f0",
+        "Sĩ rời ô giữa. Xe đen vẫn còn trên bàn, nhưng đường chiếu của Pháo đã đổi.",
+        false
+      ],
+      [
+        "b2e2",
+        "PHÁO KHÔNG CÒN CHIẾU",
+        "e2 e1 e0",
+        "Cũng bình Pháo vào giữa, giờ giữa Pháo và Tướng không có quân. Bạn chọn ăn Xe hay rút ngòi trước?",
+        false
+      ]
+    ]
+  },
+  {
+    "id": "CT003",
+    "matrix": "CT003",
+    "series": "matrix57",
+    "duration": 53,
+    "fen": "4k4/R8/4P4/9/9/9/4P4/9/9/4K4 w - - 0 1",
+    "title": "Cờ tàn: Tốt qua sông nên đi ngang hay tiến?",
+    "cover": [
+      "TỐT QUA SÔNG",
+      "TIẾN HAY NGANG?"
+    ],
+    "keyword": "cờ tàn",
+    "tags": [
+      "cờ tàn",
+      "học cờ tướng",
+      "cờ tướng cơ bản",
+      "cờ tướng"
+    ],
+    "hashtags": [
+      "#CoTuong",
+      "#CoTan",
+      "#Shorts"
+    ],
+    "description": "Cùng thử hai nước Tốt sau khi qua sông. Tốt tiến có Xe đỡ tạo chiếu; Tốt đi ngang đổi ô khống chế mà không chiếu. Đếm các ô Tướng đen có thể đến trong mỗi nhánh của thế tự soạn.",
+    "question": "Nếu giữ thế này, bạn chọn chiếu ngay hay đổi ô khống chế trước?",
+    "playlist": "Cờ tàn cờ tướng",
+    "scenes": [
+      [
+        "?",
+        "THỬ THÁCH",
+        "e7 e8 d7",
+        "Tốt này đã qua sông. Bạn tiến để ép Tướng, hay đi ngang để đổi hướng?"
+      ],
+      [
+        "e7e8",
+        "A · TỐT TIẾN",
+        "a8 e8 e9",
+        "Tốt tiến một ô và chiếu. Xe đỏ giữ hàng ngang, nên Tướng đen không thể ăn Tốt.",
+        true
+      ],
+      [
+        "",
+        "ĐẾM Ô CÓ THỂ ĐI",
+        "d9 f9",
+        "Tướng đen có hai ô thoát ở hai bên. Đừng nhầm nước chiếu với chiếu bí."
+      ],
+      [
+        "@0",
+        "VỀ THẾ GỐC",
+        "e7 d7",
+        "Bây giờ quay lại trước khi đẩy Tốt. Xem đường đi ngang thay đổi điều gì."
+      ],
+      [
+        "e7d7",
+        "B · TỐT ĐI NGANG",
+        "d7 d8 e9",
+        "Tốt sang trái, khống chế ô phía trước mới, nhưng không chiếu Tướng đen.",
+        false
+      ],
+      [
+        "",
+        "CÙNG HAI Ô · KHÁC NHỊP",
+        "d9 f9",
+        "Trong thế này vẫn có hai ô cho Tướng. Khác biệt là tiến bắt Đen ứng chiếu, còn đi ngang thì không. Bạn chọn phương án nào?"
+      ]
+    ]
+  },
+  {
+    "id": "CT004",
+    "matrix": "CT004",
+    "series": "matrix57",
+    "duration": 54,
+    "fen": "4k4/9/9/4p4/3r5/3N5/9/9/9/R4K3 w - - 0 1",
+    "title": "Cờ tướng đường phố: Vì sao bỏ Mã để bình Xe?",
+    "cover": [
+      "BỎ MÃ",
+      "ĐỔI MỘT NHỊP CHIẾU?"
+    ],
+    "keyword": "cờ tướng đường phố",
+    "tags": [
+      "cờ tướng đường phố",
+      "cờ tướng",
+      "cờ thế",
+      "cờ tướng hay"
+    ],
+    "hashtags": [
+      "#CoTuong",
+      "#CoTuongDuongPho",
+      "#Shorts"
+    ],
+    "description": "Tình huống cờ tướng đường phố mô phỏng, không phải ván thật: Mã đỏ bị Xe đen bắt. Thử bình Xe thay vì rút Mã, rồi kiểm tra một nước đỡ chiếu để thấy vì sao tấn công chưa chắc bù được quân đã mất.",
+    "question": "Biết Đen có thể chặn chiếu bằng Xe, bạn còn chọn bỏ Mã không?",
+    "playlist": "Cờ tướng đường phố",
+    "scenes": [
+      [
+        "?",
+        "THẾ MÔ PHỎNG",
+        "d4 d5 a0",
+        "Mã đỏ bị bắt, nhưng Đỏ lại định bình Xe. Một nước chiếu có đáng đổi cả con Mã không?"
+      ],
+      [
+        "a0b0",
+        "ĐỎ BÌNH XE",
+        "b0 b9",
+        "Đỏ chuyển Xe sang cột trống. Ý đồ là lên hàng đáy của Đen nếu đường vẫn mở.",
+        false
+      ],
+      [
+        "d5d4",
+        "ĐEN ĂN MÃ",
+        "d4",
+        "Đen nhận Mã. Đây là một phương án minh họa, không phải nước đáp bắt buộc.",
+        false
+      ],
+      [
+        "b0b9",
+        "XE ĐỎ CHIẾU",
+        "b9 e9",
+        "Xe đỏ lao lên hàng cuối, chiếu ngang. Nhưng phải tính tiếp trước khi gọi đây là đòn thắng.",
+        true
+      ],
+      [
+        "d4d9",
+        "XE ĐEN CẢN",
+        "d9 e9",
+        "Xe đen có thể lên chặn giữa hai quân. Đỏ chưa chứng minh được rằng bỏ Mã có lời.",
+        false
+      ],
+      [
+        "@0",
+        "LỰA CHỌN CỦA BẠN",
+        "d4 f5",
+        "Quay lại thế ban đầu. Mã có đường rút. Nếu biết Đen chặn được nước chiếu, bạn còn bỏ Mã không?"
+      ]
+    ]
+  },
+  {
+    "id": "CT005",
+    "matrix": "CT005",
+    "series": "matrix57",
+    "duration": 53,
+    "fen": "4k4/9/9/p8/9/4NR3/9/9/9/5K3 w - - 0 1",
+    "title": "Cờ tướng cơ bản: Chân Mã nằm ở đâu?",
+    "cover": [
+      "CHÂN MÃ",
+      "Ô NÀO ĐANG BỊ CHẶN?"
+    ],
+    "keyword": "cờ tướng cơ bản",
+    "tags": [
+      "cờ tướng cơ bản",
+      "học cờ tướng",
+      "cờ tướng",
+      "chân Mã"
+    ],
+    "hashtags": [
+      "#CoTuong",
+      "#HocCoTuong",
+      "#Shorts"
+    ],
+    "description": "Bài học cờ tướng cơ bản về chân Mã: cùng một con Mã, vì sao nhảy trái được mà sang phải bị cản? Xem ô kề Mã theo hướng đi hai ô, rồi thử lại sau khi Xe rời chỗ. Đây là thế minh họa tự soạn.",
+    "question": "Nếu muốn nhảy sang phải, quân nào đang chắn chân Mã?",
+    "playlist": "Cờ tướng cơ bản",
+    "scenes": [
+      [
+        "?",
+        "THỬ THÁCH",
+        "e4 d4 f4",
+        "Mã nhảy sang trái được, sao sang phải lại tắc? Đáp án không nằm ở ô đến."
+      ],
+      [
+        "e4c5",
+        "A · NHẢY TRÁI",
+        "d4 c5",
+        "Mã đi sang trái hai lộ và lên một hàng. Ô sát bên trái trống nên nước này hợp lệ.",
+        false
+      ],
+      [
+        "@0",
+        "NHÌN CHÂN MÃ",
+        "f4 g5",
+        "Quay về thế gốc. Ở hướng sang phải, Xe đỏ đang đứng ngay ô chân Mã. Không được nhảy qua Xe, dù ô đích trống."
+      ],
+      [
+        "f4f5",
+        "DỜI QUÂN CẢN",
+        "f4 f5",
+        "Đỏ nhấc Xe lên trước một ô để giải phóng ô ngay cạnh Mã.",
+        false
+      ],
+      [
+        "a6a5",
+        "ĐEN ĐI TỐT",
+        "a5",
+        "Đen đi Tốt ở cánh kia. Bây giờ tới lượt Đỏ thử lại nước Mã.",
+        false
+      ],
+      [
+        "e4g5",
+        "B · NHẢY PHẢI HỢP LỆ",
+        "f4 g5",
+        "Chân Mã đã thoáng nên nước nhảy phải hợp lệ. Khi tính một nước Mã, bạn sẽ nhìn ô chân nào trước?",
+        false
+      ]
+    ]
+  },
+  {
+    "id": "CT006",
+    "matrix": "CT006",
+    "series": "matrix57",
+    "duration": 54,
+    "fen": "4k4/9/9/9/9/4C4/4P4/4C4/9/5K3 w - - 0 1",
+    "title": "Cờ thế song Pháo: Khẩu nào nên nhúc nhích?",
+    "cover": [
+      "SONG PHÁO",
+      "DỜI KHẨU NÀO?"
+    ],
+    "keyword": "cờ thế",
+    "tags": [
+      "cờ thế",
+      "cờ tướng",
+      "giải thế cờ tướng",
+      "song Pháo"
+    ],
+    "hashtags": [
+      "#CoTuong",
+      "#CoThe",
+      "#Shorts"
+    ],
+    "description": "Thế cờ song Pháo tự soạn: hai khẩu cùng lộ nhưng không khẩu nào đang chiếu. Thử bình Pháo trước để mở đường cho Pháo sau, rồi quay về so với phương án dịch khẩu sau.",
+    "question": "Trong nước chiếu mở này, quân nào làm ngòi cho Pháo sau?",
+    "playlist": "Giải thế cờ tướng",
+    "scenes": [
+      [
+        "?",
+        "THỬ THÁCH",
+        "e2 e3 e4 e9",
+        "Cả hai Pháo đều đứng cùng lộ Tướng. Muốn chiếu ngay, bạn sẽ dời khẩu nào?"
+      ],
+      [
+        "",
+        "ĐẾM QUÂN Ở GIỮA",
+        "e2 e3 e4",
+        "Pháo trước không có ngòi. Pháo sau có tới hai quân chắn: con Tốt và khẩu Pháo phía trước."
+      ],
+      [
+        "e4d4",
+        "A · DỜI PHÁO TRƯỚC",
+        "e2 e3 d4 e9",
+        "Bình Pháo trước sang bên. Bây giờ Pháo sau còn đúng một ngòi là Tốt đỏ, nên nước này mở đường chiếu.",
+        true
+      ],
+      [
+        "@0",
+        "VỀ THẾ GỐC",
+        "e2 e4",
+        "Nếu đảo lại, dời khẩu Pháo phía sau thì chuyện gì xảy ra?"
+      ],
+      [
+        "e2d2",
+        "B · DỜI PHÁO SAU",
+        "d2 e4 e9",
+        "Pháo sau rời lộ giữa, còn Pháo trước vẫn không có ngòi để chiếu.",
+        false
+      ],
+      [
+        "",
+        "NHỚ QUY TẮC MỘT NGÒI",
+        "e3 e4",
+        "Pháo bắt quân hoặc chiếu qua đúng một quân làm ngòi. Trong nhánh đầu, bạn tìm được quân làm ngòi chưa?"
+      ]
+    ]
+  },
+  {
+    "id": "CT008",
+    "matrix": "CT008",
+    "series": "matrix57",
+    "duration": 54,
+    "fen": "3k5/9/9/9/9/R8/9/3p5/9/4K4 w - - 0 1",
+    "title": "Cờ tàn Xe đấu Tốt: Giữ lộ hay đuổi quân?",
+    "cover": [
+      "XE ĐẤU TỐT",
+      "NÊN GIỮ LỘ NÀO?"
+    ],
+    "keyword": "cờ tàn",
+    "tags": [
+      "cờ tàn",
+      "cờ tướng",
+      "học cờ tướng",
+      "Xe đấu Tốt"
+    ],
+    "hashtags": [
+      "#CoTuong",
+      "#CoTan",
+      "#Shorts"
+    ],
+    "description": "Một quân Tốt đã áp sát cung có thể tạo nhịp chiếu dù đối phương còn Xe. Thử hai đường Xe với cùng một nước bình Tốt của Đen để thấy khi nào cần giữ lộ trước cửa Tướng. Thế minh họa tự soạn.",
+    "question": "Nếu cầm Đỏ, bạn đưa Xe về lộ giữa hay dùng Xe ở xa?",
+    "playlist": "Cờ tàn cờ tướng",
+    "scenes": [
+      [
+        "?",
+        "THỬ THÁCH",
+        "a4 d2 e0",
+        "Đỏ còn Xe, Đen chỉ có Tốt. Sao vẫn phải coi chừng con Tốt sát cung này?"
+      ],
+      [
+        "a4e4",
+        "A · XE GIỮ LỘ GIỮA",
+        "e4 e2",
+        "Đỏ bình Xe về lộ giữa, sẵn sàng đón Tốt nếu nó chuyển sang ngay trước cửa Tướng.",
+        false
+      ],
+      [
+        "d2e2",
+        "ĐEN BÌNH TỐT",
+        "e2",
+        "Tốt đen đi ngang vào lộ giữa. Nhưng Xe đỏ đã đứng sẵn trên đường ấy.",
+        false
+      ],
+      [
+        "e4e2",
+        "XE BẮT TỐT",
+        "e2",
+        "Xe ăn được Tốt vì lộ giữa không có quân chắn.",
+        false
+      ],
+      [
+        "@0",
+        "VỀ THẾ GỐC",
+        "a4 d2",
+        "Thử một nhánh khác: Đỏ để Xe hoạt động ở xa, không chắn đường vào cung."
+      ],
+      [
+        "a4a6",
+        "B · XE Ở XA",
+        "a6",
+        "Xe tiến bên cánh, chưa khống chế lộ giữa.",
+        false
+      ],
+      [
+        "d2e2",
+        "CÙNG NƯỚC BÌNH TỐT",
+        "e2",
+        "Đen lại bình Tốt vào giữa.",
+        false
+      ],
+      [
+        "a6b6",
+        "ĐỎ CHƯA VỀ GIỮ LỘ",
+        "b6",
+        "Nếu Đỏ tiếp tục bình Xe ở xa thì sao?",
+        false
+      ],
+      [
+        "e2e1",
+        "TỐT ÁP CUNG CHIẾU",
+        "e1 e0",
+        "Tốt tiến và chiếu Tướng. Trong thế này, bạn chọn giữ lộ hay tiếp tục chạy Xe?",
+        true
+      ]
+    ]
+  },
+  {
+    "id": "CT009",
+    "matrix": "CT009",
+    "series": "matrix57",
+    "duration": 54,
+    "fen": "4k4/R8/9/p8/7N1/9/9/9/9/5K3 w - - 0 1",
+    "title": "Cờ thế khó: Tìm nước khóa cửa cung bằng Mã",
+    "cover": [
+      "KHÓA CỬA CUNG",
+      "MÃ ĐI ĐÂU?"
+    ],
+    "keyword": "cờ thế",
+    "tags": [
+      "cờ thế",
+      "cờ tướng",
+      "giải thế cờ tướng",
+      "phối hợp Xe Mã"
+    ],
+    "hashtags": [
+      "#CoTuong",
+      "#CoThe",
+      "#Shorts"
+    ],
+    "description": "Thử chiếu Xe ngay rồi tìm cửa thoát của Tướng. Quay về thế gốc, dùng Mã khống chế ô đó trước khi chiếu. Thế tự soạn; nhánh chiếu bí chỉ áp dụng sau nước Tốt Đen minh họa.",
+    "question": "Trong thế này, Mã cần khóa ô nào trước khi Xe chiếu?",
+    "playlist": "Giải thế cờ tướng",
+    "scenes": [
+      [
+        "?",
+        "THỬ THÁCH",
+        "e8 d9 f9",
+        "Đừng chỉ nhìn Tướng. Hãy tìm ô nó có thể chạy nếu Xe lên chiếu ngay."
+      ],
+      [
+        "a8a9",
+        "A · CHIẾU NGAY",
+        "a9 e9",
+        "Xe lên hàng cuối và chiếu ngang. Hai ô bên cạnh Tướng đều nằm trên đường Xe.",
+        true
+      ],
+      [
+        "e9e8",
+        "TƯỚNG VẪN THOÁT",
+        "e8",
+        "Tướng đen đi vào giữa cung. Vậy chiếu ngay chưa phải là chiếu bí.",
+        false
+      ],
+      [
+        "@0",
+        "VỀ THẾ GỐC",
+        "h5 f6 e8",
+        "Quay lại. Muốn khóa cửa này, hãy đưa Mã tới một điểm có thể nhảy đến ô Tướng vừa dùng."
+      ],
+      [
+        "h5f6",
+        "B · MÃ KHÓA CỬA",
+        "f6 e8",
+        "Mã lên vị trí mới. Nếu chân Mã vẫn thoáng, nó khống chế ô thoát ở giữa cung.",
+        false
+      ],
+      [
+        "a6a5",
+        "MỘT NƯỚC ĐÁP MINH HỌA",
+        "a5",
+        "Trong nhánh này, Đen đi Tốt. Bây giờ mới thử nước Xe.",
+        false
+      ],
+      [
+        "a8a9",
+        "XE CHIẾU · ĐÃ KHÓA CỬA",
+        "e9 e8",
+        "Xe chiếu. Hai ô bên bị Xe giữ, ô giữa bị Mã giữ. Trong nhánh này là chiếu bí. Bạn đã thấy ô Mã khóa chưa?",
+        true
+      ]
+    ]
+  },
+  {
+    "id": "CT010",
+    "matrix": "CT010",
+    "series": "matrix57",
+    "duration": 54,
+    "fen": "4k4/9/9/4n4/9/1C4R1r/9/9/9/5K3 w - - 0 1",
+    "title": "Học cờ tướng qua một đòn Pháo bắt đôi",
+    "cover": [
+      "PHÁO BẮT ĐÔI",
+      "ĐEN ĐỠ THẾ NÀO?"
+    ],
+    "keyword": "học cờ tướng",
+    "tags": [
+      "học cờ tướng",
+      "cờ tướng cơ bản",
+      "cờ tướng",
+      "Pháo bắt đôi"
+    ],
+    "hashtags": [
+      "#CoTuong",
+      "#HocCoTuong",
+      "#Shorts"
+    ],
+    "description": "Một Pháo có hai đường với hai ngòi khác nhau: chiếu Tướng và dọa ăn Xe. Xem vì sao chỉ né chiếu chưa đủ, rồi thử một nước Mã hóa giải cả hai. Thế cờ tự soạn.",
+    "question": "Mã Đen phải đến ô nào để vừa gỡ chiếu, vừa cứu Xe?",
+    "playlist": "Cờ tướng cơ bản",
+    "scenes": [
+      [
+        "?",
+        "THỬ THÁCH",
+        "b4 e4 e9 i4",
+        "Một nước Pháo có thể vừa chiếu Tướng vừa dọa Xe. Đen có cách gỡ cả hai không?"
+      ],
+      [
+        "b4e4",
+        "PHÁO BẮT ĐÔI",
+        "e4 e6 g4",
+        "Pháo bình vào giữa. Đường dọc dùng Mã đen làm ngòi chiếu. Đường ngang dùng Xe đỏ làm ngòi bắt Xe đen.",
+        true
+      ],
+      [
+        "e9d9",
+        "A · CHỈ NÉ CHIẾU",
+        "d9 i4",
+        "Nếu Tướng chỉ chạy sang bên thì hết chiếu, nhưng Xe vẫn nằm trên đường ngang của Pháo.",
+        false
+      ],
+      [
+        "e4i4",
+        "PHÁO ĂN XE QUA MỘT NGÒI",
+        "g4 i4",
+        "Pháo nhảy qua đúng một quân, ăn Xe ở cuối đường.",
+        false
+      ],
+      [
+        "@1",
+        "QUAY VỀ NƯỚC CHIẾU",
+        "e6 f4 g4",
+        "Quay lại lúc vừa bị chiếu. Thử dùng chính con Mã đang làm ngòi."
+      ],
+      [
+        "e6f4",
+        "B · GỠ CẢ HAI ĐƯỜNG",
+        "e6 f4 g4 i4",
+        "Mã nhảy ra. Đường dọc mất ngòi, đường ngang lại có hai quân chắn. Bạn thấy vì sao Xe được cứu chưa?",
+        false
+      ]
+    ]
+  },
+  {
+    "id": "CT012",
+    "matrix": "CT012",
+    "series": "matrix57",
+    "duration": 54,
+    "fen": "4k4/4a4/9/9/9/9/4P4/1C7/9/3R1K3 w - - 0 1",
+    "title": "Cờ thế: Thí Xe kéo Sĩ ra khỏi cung giữa",
+    "cover": [
+      "THÍ XE KÉO SĨ",
+      "ĐEN CÓ BẮT BUỘC ĂN?"
+    ],
+    "keyword": "cờ thế",
+    "tags": [
+      "cờ thế",
+      "cờ tướng",
+      "giải thế cờ tướng",
+      "thí Xe"
+    ],
+    "hashtags": [
+      "#CoTuong",
+      "#CoThe",
+      "#Shorts"
+    ],
+    "description": "Cùng kiểm hai cách ăn Xe ở góc cung. Nếu Sĩ ăn, Pháo Đỏ có một ngòi để chiếu. Nếu Tướng ăn, vị trí hai quân thay đổi và Pháo không chiếu. Thế tự soạn, không phải đòn thắng bắt buộc.",
+    "question": "Cầm Đen, bạn dùng Sĩ hay Tướng ăn Xe? Vì sao?",
+    "playlist": "Giải thế cờ tướng",
+    "scenes": [
+      [
+        "?",
+        "THỬ THÁCH",
+        "d9 e8 e9",
+        "Đỏ định đưa Xe vào góc cung. Nếu Sĩ ăn Xe, đường Pháo sẽ đổi ra sao?"
+      ],
+      [
+        "d0d9",
+        "ĐỎ ĐƯA XE ÁP CUNG",
+        "d9 e9",
+        "Xe lên sát Tướng và chiếu. Đen có hai quân có thể ăn Xe trong thế này.",
+        true
+      ],
+      [
+        "e8d9",
+        "A · SĨ ĂN XE",
+        "d9 e8",
+        "Sĩ ăn ở góc, rời tâm cung. Cột giữa bây giờ có đúng một ngòi nếu Pháo bình vào.",
+        false
+      ],
+      [
+        "b2e2",
+        "PHÁO CHIẾU QUA TỐT",
+        "e2 e3 e9",
+        "Đỏ bình Pháo vào giữa và chiếu qua Tốt đỏ. Đây là một nhịp chiếu, chưa phải thắng.",
+        true
+      ],
+      [
+        "@1",
+        "THỬ CÁCH ĂN KHÁC",
+        "e9 d9 e8",
+        "Quay lại lúc Xe vừa lên chiếu. Đen có thể dùng Tướng ăn, không cần dời Sĩ."
+      ],
+      [
+        "e9d9",
+        "B · TƯỚNG ĂN XE",
+        "d9 e8",
+        "Tướng sang góc cung, Sĩ vẫn giữ ô giữa.",
+        false
+      ],
+      [
+        "b2e2",
+        "CÙNG NƯỚC PHÁO · KHÔNG CHIẾU",
+        "e2 d9",
+        "Bình Pháo như cũ không chiếu được Tướng đã đổi cột. Nếu là Đen, bạn chọn Sĩ hay Tướng ăn Xe?",
+        false
+      ]
+    ]
+  }
+]
