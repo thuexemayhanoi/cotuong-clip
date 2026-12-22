@@ -26,7 +26,8 @@ Ba phần nối nhau, không chồng lên nhau. Số đo chỉ đặt ở `klib/
 
 ## GIÔNG trông và nghe thế nào
 - Trời đen kéo ngang từ trái qua, phủ kín bàn cờ trong khoảng 0,4 giây. Quân chỉ còn bóng mờ.
-- Tia sét thứ nhất ở giây 10,5, tia thứ hai ở giây 11,5, đều rạch suốt bề ngang bàn. Tiếng sét nổ đúng khung có tia sét, sấm rền nối tới hết giông.
+- Tia sét thứ nhất ở giây 10,5, tia thứ hai ở giây 11,5, đều rạch suốt bề ngang bàn. Tiếng sét nổ đúng khung có tia sét.
+- Tiếng sét là **bản thu sét thật, CC0** (ba bản, ghi trong `LICENSE_REGISTER.md`), ghép sẵn thành `assets/brand/giong-3s.flac` bằng `v7/brand/giong.py`. Mã kiểm SHA-256, sai tệp là dừng. Đuôi sấm rền thêm 2 giây sau giây 13, tự lùi xuống khi MC nói. Không thay bằng tiếng tổng hợp, không lấy tiếng sét từ video kênh khác.
 - Trời quang dần trong 0,7 giây cuối. Khung 390 bàn cờ trở về nguyên bản, MC bắt đầu nói và phụ đề bắt đầu hiện.
 - Chỉ phủ bàn cờ, không phủ cột trái, cột phải. Mỗi giây tối đa một chớp, không nháy trắng cả màn hình.
 
