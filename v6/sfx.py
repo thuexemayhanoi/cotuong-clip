@@ -248,7 +248,8 @@ def mix(ep, out_wav):
     m = voice_mask(ep, n)
     duck = 1.0 - 0.72 * m                     # about −11 dB under the voice
     sfx = (bus * 0.28 + bed * 0.10) * duck
-    out = voice_music + sfx
+    # CP08 V5/CP09 đã có Foley stereo; giữ hai kênh và tránh đè tiếng chạm cũ.
+    out = voice_music + (sfx[:, None] * .25 if voice_music.ndim == 2 else sfx)
     peak = np.max(np.abs(out)) or 1.0
     if peak > 0.98:
         out *= 0.98 / peak

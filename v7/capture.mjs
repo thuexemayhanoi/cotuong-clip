@@ -2,6 +2,7 @@
 import fs from 'node:fs'
 import { execFileSync } from 'node:child_process'
 import { cue } from './motion.mjs'
+import { closeupEnabled, provenFrames } from './battle_quality.mjs'
 import { journal } from './resume.mjs'
 import http from 'node:http'
 import path from 'node:path'
@@ -14,7 +15,7 @@ if (
   !['probe', 'full', 'gallery'].includes(mode)
 )
   throw Error('reel|ld01 probe|full|gallery')
-const detailed = process.env.XQ_CLOSEUP === undefined ? name === 'reel' : process.env.XQ_CLOSEUP === '1'
+const detailed = closeupEnabled(process.env.XQ_CLOSEUP)
 const out = 'cache/v7/' + name
 execFileSync(process.env.PYTHON || 'python', ['-m', 'klib.namegate', 'pre', out + '/plan.json'], {
   stdio: 'inherit',
@@ -66,6 +67,9 @@ try {
   const fingerprint = createHash('sha256')
   for (const file of [
     'v7/stage.mjs',
+    'v7/motion.mjs',
+    'v7/battle_quality.mjs',
+    'v7/capture.mjs',
     'v7/closeup.mjs',
     'v7/valley.mjs',
     'v6/web/package-lock.json',
@@ -88,7 +92,7 @@ try {
     const frames = []
     const begin = Date.now()
     for (const i of mode === 'probe'
-      ? [0, 12, 16, 21, 78, 143]
+      ? provenFrames(e)
       : Array.from({ length: e.frames }, (_, i) => i)) {
       const state = JSON.stringify(cue(e, i))
       const img = dir + '/' + i + '.jpg'

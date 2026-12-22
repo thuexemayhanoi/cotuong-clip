@@ -388,6 +388,9 @@ def mix(plan, path):
     style = plan["style"]
     sample = plan["format"] == "sample"
     battle = plan.get("delivery") == "chien_quoc"
+    from .storm_intro import match, eligible
+    from v7.sound_cp08 import INTRO_FRAMES, match_effects
+    cinematic = match(plan)
     if battle:
         require(style == "M" and not sample, "Nhịp chiến quốc cần bản phối M không khóa thời gian mẫu")
     rng = np.random.default_rng(118)
@@ -426,6 +429,11 @@ def mix(plan, path):
             spent = sum(durations[c["pace_from"]:i]) + duration
             if spent < c["pace_min"]:
                 duration += min(c["pace_min"] - spent, 75)
+        # Cảnh giới thiệu đúng 60 khung tối thiểu, không lấn sang nước đầu.
+        # Các cảnh khác giữ nguyên lead, tail và thời lượng.
+        intro = i == 0 and eligible(plan,c,0)
+        if intro:
+            duration = max(duration,INTRO_FRAMES)
         durations.append(duration)
         total = duration * BLOCK
         start = lead * BLOCK
@@ -441,7 +449,12 @@ def mix(plan, path):
             # Chuyển mức mềm trước và sau giọng, giữ nhạc bên dưới lời.
             gain = np.interp(np.arange(total), [0, start, stop, total], [1, 0.285, 0.285, 1])
             music *= gain
-        fx(music, c, tone, rng)
+        if cinematic and c.get('move'):
+            legacy_fx=np.zeros(total)
+            fx(legacy_fx,c,tone,rng)
+            music+=legacy_fx*.25
+        else:
+            fx(music,c,tone,rng)
         if battle:
             battle_orchestra(music, c, tone, frame, start, stop)
             project_call(voice, c)
@@ -467,8 +480,18 @@ def mix(plan, path):
             hit_frame=frame + HIT if c["move"] else None,
         )
         frame += duration
-        chunks.append(np.int16(30000 * np.tanh(music)))
+        if cinematic:
+            # Mới chỉ thêm bus hội chiến dưới lời thật; nguồn giọng và mốc cue giữ nguyên.
+            vocal=np.zeros(total)
+            vocal[start:stop]=voice
+            effects=match_effects(c,total,frame-duration,vocal,intro)
+            stereo=music[:,None]+effects
+            chunks.append(np.int16(30000*np.tanh(stereo)))
+        else:
+            chunks.append(np.int16(30000 * np.tanh(music)))
     plan["frames"] = frame
+    if cinematic:
+        plan["sound_profile"] = "CP08"
     if style == "M":
         from .mix import shares, SHARE
 

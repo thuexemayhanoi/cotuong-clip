@@ -11,6 +11,7 @@ from engine import board, ff, V, up, legal
 from film import font, label, gold, cream, pos
 from jade import jade, drop
 from .speech import voice_file
+from .move_cue import draw_move_cue, move_landed, split_at_landing, subtitle_start
 from . import CACHE, OUT, save
 
 ROOT = OUT.parent.parent
@@ -33,9 +34,17 @@ def stamp(n):
 
 
 def subtitles(scenes):
+    cues = []
+    for scene in scenes:
+        if not scene["text"]:
+            continue
+        start = subtitle_start(scene, HIT)
+        end = scene["to_frame"]
+        if start < end:
+            cues.append((start, end, scene["text"]))
     return "".join(
-        f"{i}\n{stamp(c['from_frame'])} --> {stamp(c['to_frame'])}\n{c['text']}\n\n"
-        for i, c in enumerate([c for c in scenes if c["text"]], 1)
+        f"{i}\n{stamp(start)} --> {stamp(end)}\n{text}\n\n"
+        for i, (start, end, text) in enumerate(cues, 1)
     )
 
 
@@ -106,6 +115,9 @@ def sound(plan, path):
 
         return mix(plan, path)
     rng = np.random.default_rng(5)
+    from .storm_intro import match, eligible
+    from v7.sound_cp08 import INTRO_FRAMES, match_effects
+    cinematic=match(plan)
     track = []
     frame = 0
     for j, c in enumerate(plan["scenes"]):
@@ -127,6 +139,9 @@ def sound(plan, path):
             duration = max(duration, 141)
         if j == len(plan["scenes"]) - 1:
             duration += 26
+        intro=j==0 and eligible(plan,c,0)
+        if intro:
+            duration=max(duration,INTRO_FRAMES)
         mix = np.zeros(duration * BLOCK)
         if plan.get("format"):
             music(mix, frame, bool(text))
@@ -161,10 +176,18 @@ def sound(plan, path):
             voice_samples=len(voice),
             hit_frame=frame + HIT if c["move"] else None,
         )
+        if cinematic:
+            vocal=np.zeros(duration*BLOCK)
+            vocal[lead*BLOCK:lead*BLOCK+len(voice)]=voice
+            effects=match_effects(c,duration*BLOCK,frame,vocal,intro)
+            track.append(np.int16(np.tanh(mix[:,None]+effects)*31700))
+        else:
+            track.append(np.int16(np.tanh(mix) * 31700))
         frame += duration
-        track.append(np.int16(np.tanh(mix) * 31700))
     wavfile.write(path, RATE, np.concatenate(track))
     plan["frames"] = frame
+    if cinematic:
+        plan["sound_profile"] = "CP08"
     limits = {"long": (900, 1800 if plan.get("history") else 1200), "short": (40, 60)}
     if plan.get("format") in limits:
         a, b = limits[plan["format"]]
@@ -283,7 +306,7 @@ def played(plan):
             if c.get("move") and c["kind"] == "main"}
 
 
-def banner(plan, c):
+def banner(plan, c, *, show_caption=True):
     im = Image.new("RGB", (1920, 1080), DARK)
     d = ImageDraw.Draw(im)
     var = c["kind"] == "variation"
@@ -334,9 +357,8 @@ def banner(plan, c):
     label(d, 1652, 882, desc, min(34, int(464 * 34 / max(1, font(34).getlength(desc)))))
     d.rectangle((0, 936, 1919, 1079), fill="#05101a")
     d.line((0, 936, 1919, 936), col, 3)
-    lines, z = caption(c["text"])
-    for i, s in enumerate(lines):
-        label(d, 960, 1003 + int((i - (len(lines) - 1) / 2) * z * 1.23), s, z, cream)
+    if show_caption:
+        draw_landscape_subtitle(d, c["text"])
     if c.get("root") and var:
         panel = jade.copy()
         for k, piece in board(c["root"]).items():
@@ -345,6 +367,14 @@ def banner(plan, c):
         d.rectangle((35, 114, 500, 165), fill=DARK)
         label(d, 268, 139, "THẾ GỐC", 30, gold)
     return im
+
+
+def draw_landscape_subtitle(draw, text):
+    if not text:
+        return
+    lines, size = caption(text)
+    for i, line in enumerate(lines):
+        label(draw, 960, 1003 + int((i - (len(lines) - 1) / 2) * size * 1.23), line, size, cream)
 
 
 def mark(d, sq, col, r=43):
@@ -420,7 +450,7 @@ def table(c):
     return at
 
 
-def upright(plan, c):
+def upright(plan, c, *, show_caption=True):
     im = Image.new("RGB", (1080, 1920), DARK)
     d = ImageDraw.Draw(im)
     h = plan.get("history")
@@ -438,24 +468,17 @@ def upright(plan, c):
     for j, x in enumerate([170, 910]):
         label(d, x, 306, plan["players"][j], 37, COL[j], 1)
     d.line((45, 1480, 1035, 1480), gold, 3)
-    tag = (
-        ("CHIẾU BÍ  •  " if not legal(c["after"]) else "CHIẾU  •  ")
-        if c["check"]
-        else "ĂN QUÂN  •  "
-        if c["capture"]
-        else ""
-    )
-    label(
-        d,
-        540,
-        1523,
-        tag + note(c["before"], c["move"]) if c["move"] else "KỲ ĐÀI PHONG VÂN",
-        41,
-        gold,
-    )
+    if show_caption:
+        draw_portrait_subtitle(d, c["text"])
+    return im
+
+
+def draw_portrait_subtitle(draw, text):
+    if not text:
+        return
     for size in range(52, 37, -2):
         lines = [""]
-        for word in c["text"].split():
+        for word in text.split():
             line = (lines[-1] + " " + word).strip()
             if font(size).getlength(line) > 912:
                 lines.append(word)
@@ -465,8 +488,7 @@ def upright(plan, c):
             break
     require(len(lines) <= 3, "Phụ đề dọc")
     for i, t in enumerate(lines):
-        label(d, 540, 1660 + round((i - (len(lines) - 1) / 2) * size * 1.32), t, size, cream)
-    return im
+        label(draw, 540, 1660 + round((i - (len(lines) - 1) / 2) * size * 1.32), t, size, cream)
 
 
 @lru_cache(192)
@@ -708,20 +730,34 @@ class Left3D:
 
 def frames(plan, c, pip=None, engine=None):
     vertical = plan.get("format") == "short"
-    base = upright(plan, c) if vertical else banner(plan, c)
+    from .storm_intro import enabled, overlay_board
+    base = (upright if vertical else banner)(plan, c, show_caption=not c.get("move"))
     at = table(c)
     stop = c["to_frame"] - c["from_frame"]
     end = at(28)
     scaled = end.resize((1008, 1116), Image.Resampling.BILINEAR) if vertical else None
     h = 0
     comparison = None
+    cue_landed = None
+    caption_shown = not c.get("move")
+    if vertical:
+        move_name = note(c["before"], c["move"]) if c["move"] else "KỲ ĐÀI PHONG VÂN"
+        cue_event = ""
+        if c["move"] and c.get("check"):
+            cue_event = "CHIẾU TƯỚNG" if legal(c["after"]) else "CHIẾU BÍ"
+        elif c["move"] and c.get("capture"):
+            cue_event = "ĂN QUÂN"
     while h < stop:
         f = c["from_frame"] + h
         n = 1 if c["move"] and h < 22 else min(5 if vertical else 6, stop - h)
         if c["move"] and h == 22:
             n = min(6, stop - h)
+        n = split_at_landing(c, f, n, HIT)
         if pip is not None and pip.covers(f, n):
             n = 1
+        storm = not vertical and enabled(plan,c,f)
+        if storm:
+            n=1
         for j in (0, 1):
             lead = int(c["before"].split()[1] == "b")
             act = (2 if 6 <= h < 23 else 1 if h < 36 else 0) if c["move"] and lead == j else 0
@@ -732,6 +768,15 @@ def frames(plan, c, pip=None, engine=None):
                 base.paste(character(plan, j, tick, act, True), (42 + 740 * j, 79))
             else:
                 base.paste(character(plan, j, tick, act), (13 + j * 1384, 98))
+        landed = move_landed(c, f, HIT)
+        if landed and not caption_shown:
+            draw_subtitle = draw_portrait_subtitle if vertical else draw_landscape_subtitle
+            draw_subtitle(ImageDraw.Draw(base), c["text"])
+            caption_shown = True
+        if vertical:
+            if landed != cue_landed:
+                draw_move_cue(ImageDraw.Draw(base), landed, cue_event, move_name, font)
+                cue_landed = landed
         if engine is not None and not vertical:
             engine.draw(base, c, not c["move"] or h >= HIT)
         if plan.get("style") and not vertical:
@@ -768,7 +813,8 @@ def frames(plan, c, pip=None, engine=None):
             canvas(plan, base, at(h) if moving else end)
         if pip is not None:
             pip.paste(base, f, c)
-        yield base, n
+        # Chỉ compositing tạm trên ảnh giao, base/board đã duyệt không bị sửa.
+        yield (overlay_board(base,f,size=end.size) if storm else base), n
         h += n
 
 

@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "scope": "probe left-layer JPEG; not final MP4, audio or copyright QA",
+  "frames_checked": 91,
+  "scenes": [
+    {
+      "scene": 0,
+      "type": "k",
+      "code": "TH06",
+      "ply": 57,
+      "frames_checked": 13,
+      "hit_offset_frames": 0,
+      "replay_frame": 87,
+      "head_margin_px": 56.61,
+      "silhouette_anchor_margin_px": 15.83,
+      "head_separation_px": 182.31,
+      "max_weapon_anchor_error": 0.0
+    },
+    {
+      "scene": 1,
+      "type": "a",
+      "code": "TH01",
+      "ply": 91,
+      "frames_checked": 13,
+      "hit_offset_frames": 0,
+      "replay_frame": 87,
+      "head_margin_px": 55.92,
+      "silhouette_anchor_margin_px": 15.9,
+      "head_separation_px": 315.16,
+      "max_weapon_anchor_error": 0.0
+    },
+    {
+      "scene": 2,
+      "type": "b",
+      "code": "LD01",
+      "ply": 38,
+      "frames_checked": 13,
+      "hit_offset_frames": 0,
+      "replay_frame": 87,
+      "head_margin_px": 74.24,
+      "silhouette_anchor_margin_px": 15.76,
+      "head_separation_px": 199.31,
+      "max_weapon_anchor_error": null
+    },
+    {
+      "scene": 3,
+      "type": "n",
+      "code": "LD01",
+      "ply": 15,
+      "frames_checked": 13,
+      "hit_offset_frames": 0,
+      "replay_frame": 87,
+      "head_margin_px": 53.29,
+      "silhouette_anchor_margin_px": 15.81,
+      "head_separation_px": 286.19,
+      "max_weapon_anchor_error": 0.0
+    },
+    {
+      "scene": 4,
+      "type": "r",
+      "code": "TH01",
+      "ply": 12,
+      "frames_checked": 13,
+      "hit_offset_frames": 0,
+      "replay_frame": 87,
+      "head_margin_px": 52.5,
+      "silhouette_anchor_margin_px": 34.92,
+      "head_separation_px": 338.92,
+      "max_weapon_anchor_error": null
+    },
+    {
+      "scene": 5,
+      "type": "c",
+      "code": "LD01",
+      "ply": 35,
+      "frames_checked": 13,
+      "hit_offset_frames": 0,
+      "replay_frame": 87,
+      "head_margin_px": 50.93,
+      "silhouette_anchor_margin_px": 15.81,
+      "head_separation_px": 336.32,
+      "max_weapon_anchor_error": null
+    },
+    {
+      "scene": 6,
+      "type": "p",
+      "code": "LD01",
+      "ply": 18,
+      "frames_checked": 13,
+      "hit_offset_frames": 0,
+      "replay_frame": 87,
+      "head_margin_px": 58.12,
+      "silhouette_anchor_margin_px": 15.9,
+      "head_separation_px": 265.12,
+      "max_weapon_anchor_error": 0.0
+    }
+  ]
+}
