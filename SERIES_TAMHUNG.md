@@ -105,11 +105,13 @@ Hai người đã có 5 tập: TH02, TH06, TH09, TH14, TH16. Kho wxf.ca (qua wuk
 
 ### Trạng thái loạt TH21–TH38 (cập nhật 22/12/2026)
 
+Mã bản quyền của loạt cấp từ sổ mới, bắt đầu XQ-00001000 (sổ cũ không còn trong phiên dựng 22/12/2026). Phiên sau phải dùng tiếp sổ này, hoặc cấp từ số lớn hơn mã cao nhất trong bảng; không quay về số nhỏ hơn.
+
 Đọc bảng này khi chủ kênh nói "Tiếp tục". Dựng hình lần lượt từng tập; TH22 trở đi chờ chủ kênh duyệt TH21.
 
 | Tập | Ván wxf | Lượt | Kịch bản | Soát | Giọng | Dựng | Giao |
 |---|---|---|---|---|---|---|---|
-| TH21 | 6415 | 70 | xong | sạch | xong | xong 3D, chờ cấu hình XQW1 | chưa |
+| TH21 | 6415 | 70 | xong | sạch | xong | xong, QA 94,3, XQ-00001000 | đã gửi 22/12 |
 | TH22 | 6352 | 66 | xong | sạch | chưa | chưa | chưa |
 | TH23 | 6332 | 151 | xong | sạch | chưa | chưa | chưa |
 | TH24 | 27617 | 68 | xong | sạch | chưa | chưa | chưa |
