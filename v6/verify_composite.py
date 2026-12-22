@@ -10,6 +10,7 @@ import numpy as np
 from klib import digest, save
 from klib.audit import require
 from klib.studio import HIT, subtitles, table
+from klib.storm_intro import enabled, overlay_board
 from .make import check_sync, clip_timeline
 from .panel_data import prepare
 from .ui import BOARD_XY
@@ -52,7 +53,10 @@ def verify(video, probe):
             require(not frame.is_corrupt and frame.pts * frame.time_base * 30 == count, "PTS")
             if count in target:
                 scene, h = target[count]
-                expected = np.asarray(table(scene)(h), dtype=float)
+                board_im = table(scene)(h)
+                if enabled(tl,scene,count + ep["f0"]):
+                    board_im = overlay_board(board_im,count + ep["f0"],xy=(0,0),size=board_im.size)
+                expected = np.asarray(board_im, dtype=float)
                 pixels = frame.reformat(format="rgb24", src_colorspace="ITU709").to_ndarray()
                 board = pixels[y:y + expected.shape[0], x:x + expected.shape[1]]
                 delta = np.abs(expected - board)[15:915, 15:825]

@@ -8,6 +8,7 @@ from scipy.signal import correlate, correlation_lags
 from scipy.io import wavfile
 from .audit import require, audit
 from .studio import image_size, BLOCK, RATE, HIT, table, subtitles, caption
+from .storm_intro import enabled, overlay_board
 from . import save, digest, CACHE, OUT
 from engine import step, board, V, ff, up
 
@@ -139,7 +140,10 @@ def _media(src, plan, g, report, wav):
             require(abs(float(img.pts * img.time_base) - count / 30) < 0.0001, "PTS")
             if count in probes:
                 c, h = probes[count]
-                expected = np.asarray(table(c)(h), dtype=float)
+                board_im = table(c)(h)
+                if enabled(plan,c,count):
+                    board_im = overlay_board(board_im,count,xy=(0,0),size=board_im.size)
+                expected = np.asarray(board_im, dtype=float)
                 pixels = img.reformat(format="rgb24", src_colorspace="ITU709").to_ndarray()
                 if vertical:
                     from PIL import Image
@@ -160,7 +164,10 @@ def _media(src, plan, g, report, wav):
     data = subprocess.check_output(
         ["ffmpeg", "-v", "error", "-xerror", "-i", str(src), "-map", "0:a", "-f", "s16le", "-"]
     )
-    got = np.frombuffer(data, dtype="<i2")
+    channels = 1 if ref.ndim == 1 else ref.shape[1]
+    require(int(a["channels"]) == channels and channels in (1,2), "Sai số kênh")
+    ref = ref.reshape(-1,channels)
+    got = np.frombuffer(data, dtype="<i2").reshape(-1,channels)
     require(abs(len(ref) - len(got)) < 1024 and abs(got.astype(np.int32)).max() < 32768, "Mẫu âm")
     lags = []
     peaks = []
@@ -173,11 +180,12 @@ def _media(src, plan, g, report, wav):
                 continue
             start = t - 2800
             stop = min(len(got), t + 26000)
-            x, y = ref[start:stop].astype(float), got[start:stop].astype(float)
-            corr = correlate(y, x, method="fft")
-            best = corr.argmax()
-            lags.append(1000 * abs(int(correlation_lags(len(y), len(x))[best])) / RATE)
-            peaks.append(float(corr[best] / np.linalg.norm(x) / np.linalg.norm(y)))
+            for ch in range(channels):
+                x, y = ref[start:stop,ch].astype(float), got[start:stop,ch].astype(float)
+                corr = correlate(y, x, method="fft")
+                best = corr.argmax()
+                lags.append(1000 * abs(int(correlation_lags(len(y), len(x))[best])) / RATE)
+                peaks.append(float(corr[best] / np.linalg.norm(x) / np.linalg.norm(y)))
     require(max(lags) < 80 and min(peaks) > 0.86, "Lệch âm sau mã hóa")
     report.update(
         file=src.name,
