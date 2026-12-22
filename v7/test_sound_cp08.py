@@ -6,24 +6,27 @@ import numpy as np
 from PIL import Image
 
 from . import sound_cp08 as s
+from klib import brand_intro as B
 from klib.storm_intro import eligible, enabled, overlay_board
 from .plan import game
 
 
-def test_thunder_one_cue_exact_window():
-    a=s.thunderclap();b=s.thunderclap()
-    assert a.shape==(96000,2) and np.array_equal(a,b)
-    assert np.isfinite(a).all() and 0.70<np.max(np.abs(a))<=0.77
-    assert np.max(np.abs(a[:s.FLASH_FRAME*s.BLOCK])) < .10
-    assert np.max(np.abs(a[s.FLASH_FRAME*s.BLOCK:s.FLASH_FRAME*s.BLOCK+4000]))>.30
-    assert not np.array_equal(a[:,0],a[:,1])
-    assert np.all(a[[0,-1]]==0)
+def test_thunder_strikes_with_the_lightning_and_ends():
+    a=s.thunder();b=s.thunder();n=B.STORM_FRAMES*s.BLOCK
+    assert a.shape==(n,2)==(144000,2) and np.array_equal(a,b)
+    assert np.isfinite(a).all() and 0.70<np.max(np.abs(a))<=0.81
+    assert not np.array_equal(a[:,0],a[:,1]) and np.all(a[[0,-1]]==0)
+    rms=lambda x:float(np.sqrt(np.mean(x**2)))
+    for strike in B.STRIKES:                       # tiếng sét nổ đúng khung có tia sét
+        at=strike*s.BLOCK
+        assert rms(a[at:at+4800])>2.2*rms(a[at-4800:at])
+    assert rms(a[-4800:])<.02                      # tắt hẳn trước khi MC nói
 
 
 def test_storm_only_on_first_match_opening():
     plan={'format':'long','players':['Đỏ','Đen']}
     scene={'ply':0,'move':'','kind':'main'}
-    assert [f for f in range(100) if eligible(plan,scene,f)]==list(range(60))
+    assert [f for f in range(200) if eligible(plan,scene,f)]==list(range(B.STORM_FRAMES))
     assert not eligible({'format':'short','players':['Đỏ','Đen']},scene,12)
     assert not eligible(plan,{**scene,'move':'h2e2'},12)
     assert not eligible(plan,{**scene,'kind':'variation'},12)
@@ -33,14 +36,26 @@ def test_storm_only_on_first_match_opening():
 
 def test_overlay_outside_board_exact_and_restores():
     src=Image.new('RGB',(1920,1080),(100,164,125))
-    storm=overlay_board(src,24)
+    storm=overlay_board(src,30)
     a,b=np.asarray(src),np.asarray(storm)
     assert np.array_equal(a[:,:540],b[:,:540]) and np.array_equal(a[:,1380:],b[:,1380:])
     assert np.array_equal(a[932:,:,:],b[932:,:,:])
-    assert np.mean(b[2:932,540:1380])<np.mean(a[2:932,540:1380])*.76
-    assert np.array_equal(a,np.asarray(overlay_board(src,60)))
-    assert np.array_equal(a,np.asarray(overlay_board(src,59)))
-    assert np.array_equal(b,np.asarray(overlay_board(src,24)))
+    assert np.mean(b[2:932,540:1380])<np.mean(a[2:932,540:1380])*.30   # trời đen phủ kín bàn
+    for f in (0,B.STORM_FRAMES-1,B.STORM_FRAMES):
+        assert np.array_equal(a,np.asarray(overlay_board(src,f)))
+    assert np.array_equal(b,np.asarray(overlay_board(src,30)))
+
+
+def test_lightning_crosses_the_whole_board_without_strobing():
+    src=Image.new('RGB',(1920,1080),(100,164,125))
+    light=[]
+    for f in range(B.STORM_FRAMES):
+        board=np.asarray(overlay_board(src,f),float)[2:932,540:1380].mean(2)
+        light.append(board.mean())
+        if f in B.STRIKES:
+            assert (board.max(0)>205).mean()>.95   # tia sét rạch suốt bề ngang bàn
+    peaks=[f for f in range(12,66) if light[f]>light[f-1]+8]
+    assert peaks==list(B.STRIKES) and min(np.diff(peaks))>=30   # tối đa một chớp mỗi giây
 
 
 def test_variation_foley_does_not_leak():
@@ -72,16 +87,19 @@ def test_duck_keeps_voice_priority():
     assert .26<=d.min()<=.28
 
 
-def test_intro_bus_no_tail_after_two_seconds():
+def test_storm_bus_ends_before_the_voice():
     import pytest
     c={'ply':0,'move':'','kind':'main'}
-    vocal=np.zeros(s.SR*4)
+    vocal=np.zeros(s.SR*5)
     a=s.match_effects(c,len(vocal),0,vocal,True)
-    assert np.max(np.abs(a[:s.SR*2]))>.3
-    assert not np.any(a[s.SR*2:])
+    assert np.max(np.abs(a[:s.SR*3]))>.3
+    assert not np.any(a[s.SR*3:])
     assert not np.any(s.match_effects(c,len(vocal),180,vocal,False))
-    with pytest.raises(ValueError,match='60 khung'):
+    with pytest.raises(ValueError,match='Giông'):
         s.match_effects(c,len(vocal),180,vocal,True)
+    talk=vocal.copy();talk[s.SR]=.2
+    with pytest.raises(ValueError,match='MC không được nói'):
+        s.match_effects(c,len(vocal),0,talk,True)
 
 
 def test_production_long_sound_sets_profile_and_stereo(tmp_path, monkeypatch):
@@ -92,7 +110,7 @@ def test_production_long_sound_sets_profile_and_stereo(tmp_path, monkeypatch):
     intro=game("LD01")[1][0]
     c={'before':intro['before'],'after':intro['before'],'move':'','capture':None,
        'check':False,'kind':'main','ply':0,'text':'','theme':'A','tone':'A','role':'story'}
-    plan={'format':'long','players':['Đỏ','Đen'],'style':'A','scenes':[dict(c,slot=60)]}
+    plan={'format':'long','players':['Đỏ','Đen'],'style':'A','scenes':[dict(c,slot=120)]}
     original=score.require
     def require_fixture(ok,why):
         if isinstance(why,tuple) and why[0]=='Thời lượng':
@@ -102,11 +120,10 @@ def test_production_long_sound_sets_profile_and_stereo(tmp_path, monkeypatch):
     path=tmp_path/'score.wav'
     score.mix(plan,path)
     hz,a=wavfile.read(path)
-    # 10 giây intro thương hiệu rồi mới tới 2 giây giông của ván.
-    assert hz==s.SR and a.shape==(12*s.SR,2) and np.any(a[:,0]!=a[:,1])
+    # 10 giây intro kênh, 3 giây giông, rồi tới phần giới thiệu ván.
+    assert hz==s.SR and a.shape==(14*s.SR,2) and np.any(a[:,0]!=a[:,1])
     assert plan['sound_profile']=='CP08' and plan['brand_intro']['frames']==300
-    assert not any(enabled(plan,plan['scenes'][0],f) for f in (s.FLASH_FRAME,299,360))
-    assert enabled(plan,plan['scenes'][0],300+s.FLASH_FRAME)
+    assert [f for f in range(600) if enabled(plan,plan['scenes'][0],f)]==list(range(300,390))
     plain=deepcopy(plan);plain.pop('style');plain.pop('sound_profile');plain.pop('brand_intro')
     monkeypatch.setattr(studio,'require',require_fixture)
     studio.sound(plain,tmp_path/'plain.wav')

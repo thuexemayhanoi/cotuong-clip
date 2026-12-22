@@ -101,7 +101,7 @@ def score(code):
         (json.loads((OUT / f"{code}.pip.json").read_text()) if (OUT / f"{code}.pip.json").exists() else [])
     master = OUT / f"{code}_master.mp4"
     require(qa["file"] == f"{code}.mp4" and qa["sha256"] == digest(OUT / f"{code}.mp4"), "videoqa không khớp tệp")
-    # Cổng bắt buộc, không tính điểm: intro 10 giây → giông → giới thiệu ván ≤ 30 giây → nước đầu.
+    # Cổng bắt buộc, không tính điểm: INTRO KÊNH → GIÔNG → GIỚI THIỆU VÁN → nước đầu (số đo ở brand_intro.table()).
     opening = brand_intro.gate(timeline)
     require(qa.get("opening", {}).get("intro_sha256") == opening["intro_sha256"], "videoqa chưa kiểm phần mở đầu")
     crit = []

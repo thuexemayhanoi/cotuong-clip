@@ -6,7 +6,7 @@ Kiểm tra quyền sử dụng và chuẩn bị môi trường theo README. Ch�
 
 ## V6 · Hán Sở Tranh Hùng (chiến trường 3D + bàn 2D + bảng phải)
 Điều kiện: đã có bản V5 được duyệt (`out/v5/<mã>.timeline.json`, `cache/v5/<mã>.wav`), Node 22 và `v6/web/node_modules` (`npm ci` trong `v6/web`), cấu hình chủ sở hữu riêng.
-1. Trọn ván: `python -m v6.make <mã>`. Một đoạn: `python -m v6.make <mã> --from <khung> --to <khung> --tag <tên>`. Bản nháp nội bộ thêm `--no-watermark`.
+1. Video dài trọn ván để giao: `python -m klib.ldt final <mã>` (tự có INTRO KÊNH, GIÔNG, xem `v7/QA-MO-DAU.md`). `python -m v6.make <mã>` chỉ dựng trọn ván với timeline cũ. Một đoạn: `python -m v6.make <mã> --from <khung> --to <khung> --tag <tên>`. Bản nháp nội bộ thêm `--no-watermark`.
 2. Đo đồng bộ: `node v6/render/capture.mjs probe --episode out/v6/<tên>.ep.json --out out/v6/<tên>.probe.json`. Lệch phải ≤1 khung.
 3. Cổng tên MC trên bản giao: `python -m klib.namegate post out/v6/<tên>.mp4`. Phải PASS.
 4. Vision QA (tối đa 3 vòng, giữ bản điểm cao nhất): `python -m v6.qa out/v6/<tên>.mp4 --episode … --probe … --compose out/v6/<tên>.compose.json --round N`.

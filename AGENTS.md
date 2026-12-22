@@ -23,16 +23,23 @@ Cấm tuyệt đối hiển thị hoặc đọc tên MC trong mọi video dài v
 Đọc COPYRIGHT-GUARD.md. Với video sở hữu hợp lệ, mọi đầu ra mới phải có watermark XQW1 và hồ sơ SHA-256 + dHash, kiểm giải mã trước QA/phát hành. V5 và skill Shorts đố thế cờ tự nhúng; các luồng dựng cũ khác phải chạy lệnh mark vào tệp MP4 mới rồi QA lại. Không công khai cấu hình riêng, registry, sidecar chứa điện thoại. Không nhúng watermark lên footage chưa rõ quyền, không tự đăng, không xóa/ghi đè clip đã đăng. Không coi kết quả giải mã là bằng chứng duy nhất hoặc tự động tố cáo.
 
 ## V6 · Hán Sở Tranh Hùng
-Đọc V6_CHECKPOINT.md trước khi làm. Bàn 2D V5 đã duyệt giữ nguyên (màu, quân, chữ Hán, 楚河漢界, luật, giọng); chỉ thêm khung 3D trái và bảng phải. Master Timeline V5 là nguồn thời gian duy nhất: va chạm 3D phải trùng hit_frame (≤1 khung), không chiếu nước tương lai trước lời bình, nhánh biến luôn có nhãn và trở về thế gốc. Phần 3D là minh họa nghệ thuật, luôn có nhãn trên khung (riêng 10 giây intro thương hiệu, chủ kênh chọn đặt tên kênh thay nhãn); dữ kiện lịch sử ghi tách ở CHARACTER_BIBLE.md. Bảng phải chỉ dùng dữ liệu máy thật. API Claude có trần riêng, ghi sổ `v6/evidence/api_cost_ledger.jsonl`, đọc khóa từ biến môi trường, không in hay commit khóa. Không sửa repo cờ vua.
+Đọc V6_CHECKPOINT.md trước khi làm. Bàn 2D V5 đã duyệt giữ nguyên (màu, quân, chữ Hán, 楚河漢界, luật, giọng); chỉ thêm khung 3D trái và bảng phải. Master Timeline V5 là nguồn thời gian duy nhất: va chạm 3D phải trùng hit_frame (≤1 khung), không chiếu nước tương lai trước lời bình, nhánh biến luôn có nhãn và trở về thế gốc. Phần 3D là minh họa nghệ thuật, luôn có nhãn trên khung (riêng 10 giây INTRO KÊNH, chủ kênh chọn đặt tên kênh thay nhãn); dữ kiện lịch sử ghi tách ở CHARACTER_BIBLE.md. Bảng phải chỉ dùng dữ liệu máy thật. API Claude có trần riêng, ghi sổ `v6/evidence/api_cost_ledger.jsonl`, đọc khóa từ biến môi trường, không in hay commit khóa. Không sửa repo cờ vua.
 
 ## Mở đầu video dài (chủ kênh duyệt 22/12/2026, bắt buộc)
-Mọi video dài dựng mới mở đầu theo đúng thứ tự, đọc `v7/QA-MO-DAU.md`:
-1. **0–10 giây:** intro thương hiệu `assets/brand/mo-man-10s.mp4` (khóa SHA-256 trong `klib/brand_intro.py`). Không cắt, không thay nhạc, không phủ chữ, không ghép tay sau khi dựng.
-2. **Ngay sau intro:** giông sấm 2 giây trên bàn cờ, báo vào trận.
-3. **Giới thiệu ván tối đa 30 giây**, tính từ hết intro (gồm cả 2 giây giông). Kịch bản lượt 0: 5–6 câu, không quá 100 từ; phần bối cảnh, nguồn còn lại dời sang lượt sau.
-4. **Chậm nhất giây 40 là nước đầu tiên bắt đầu.**
+Mọi video dài dựng mới có đúng ba phần mở đầu, **nối nhau, không chồng lên nhau**. Số đo chỉ đặt ở `klib/brand_intro.py`; bảng dưới in bằng `python -m klib.brand_intro`, kiểm thử bắt tài liệu phải khớp mã.
 
-Đường ống tự chèn intro và dời toàn bộ Master Timeline 300 khung; không viết lại phần này. Cổng `klib.brand_intro.gate` chặn ở bước phối tiếng, `videoqa` và `ldqa`: thiếu intro, thiếu giông hoặc giới thiệu quá 30 giây là QA FAIL. Không nới cổng, sửa kịch bản rồi dựng lại. Shorts không dùng intro. Video đã giao trước ngày này giữ nguyên.
+| Thứ tự | Phần | Giây | Khung (30 fps) | Người xem thấy và nghe | MC nói? |
+|---|---|---|---|---|---|
+| 1 | INTRO KÊNH | 0–10 | 0–299 | Tệp cố định `assets/brand/mo-man-10s.mp4`: trận 3D, nhạc hiệu, tên kênh | Không |
+| 2 | GIÔNG | 10–13 | 300–389 | Trời đen phủ kín bàn cờ, 2 tia sét rạch ngang bàn, tiếng sấm | Không, chưa có phụ đề |
+| 3 | GIỚI THIỆU VÁN | 13 tới chậm nhất 43 | 390 tới chậm nhất 1289 | Trời quang, MC tóm tắt trận đấu, tối đa 30 giây | Có |
+| 4 | NƯỚC ĐẦU TIÊN | chậm nhất giây 43 | chậm nhất khung 1290 | Ván cờ bắt đầu | Có |
+
+- Máy tự chèn phần 1 và 2, tự dời toàn bộ Master Timeline. **Người viết kịch bản chỉ viết phần 3**, tức lượt 0: tóm tắt trận đấu, 5–6 câu, không quá 100 từ. Không viết lời cho intro hay giông, không ghép tay, không viết lại mã sấm sét.
+- Bối cảnh, tiểu sử, nguồn kỳ phổ chưa kịp nói thì dời sang các lượt sau.
+- Cổng `klib.brand_intro.gate` chặn ở bước phối tiếng, `videoqa` và `ldqa`. Thiếu intro, thiếu giông, MC nói lúc đang giông hoặc giới thiệu quá 30 giây là QA FAIL. Không nới cổng, sửa kịch bản rồi phối lại.
+- Shorts không có phần nào trong ba phần này. Video đã giao trước ngày duyệt giữ nguyên.
+- Chi tiết, cách sửa lỗi và bảng tên gọi: `v7/QA-MO-DAU.md`.
 
 ## CP08 · Âm thanh hội chiến và giông mở trận
-Đọc `v7/QA-CP08.md`. Phim dài có hai đối thủ: giông mở màn đúng 60 khung (2 giây, 30fps) ngay sau intro thương hiệu, tức khung 300–359 của timeline, một tiếng sấm/tia sét, mây chỉ phủ bàn cờ, từ khung 360 sạch hoàn toàn; không lặp ở nước đi, phát lại, biến phân tích hay Shorts dạy khai cuộc. Khi dựng mới phải tạo lại WAV và timeline cùng lúc (`sound_profile=CP08`), không chắp lên timeline/MP4 đã duyệt. Giữ nguyên preset giọng, lời thoại, kỳ phổ và mốc hạ quân. Tách Foley, nền và giọng; ưu tiên lời. Master mục tiêu −14 LUFS ±0,5, true peak ≤−1 dBTP. Kiểm cả hai kênh, đồng bộ hit ≤1 khung, namegate và XQW1 đầy đủ khi giao/phát hành; không tự đăng hoặc chấm cảm quan thay cho người nghe.
+Đọc `v7/QA-CP08.md`. Phim dài có hai đối thủ: GIÔNG mở trận theo đúng bảng ở mục "Mở đầu video dài", trời đen chỉ phủ bàn cờ, hết giông bàn trở về nguyên bản; không lặp ở nước đi, phát lại, biến phân tích hay Shorts dạy khai cuộc. Khi dựng mới phải tạo lại WAV và timeline cùng lúc (`sound_profile=CP08`), không chắp lên timeline/MP4 đã duyệt. Giữ nguyên preset giọng, lời thoại, kỳ phổ và mốc hạ quân. Tách Foley, nền và giọng; ưu tiên lời. Master mục tiêu −14 LUFS ±0,5, true peak ≤−1 dBTP. Kiểm cả hai kênh, đồng bộ hit ≤1 khung, namegate và XQW1 đầy đủ khi giao/phát hành; không tự đăng hoặc chấm cảm quan thay cho người nghe.

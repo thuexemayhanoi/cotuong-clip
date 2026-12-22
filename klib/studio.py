@@ -116,7 +116,7 @@ def sound(plan, path):
         return mix(plan, path)
     rng = np.random.default_rng(5)
     from .storm_intro import match, eligible
-    from v7.sound_cp08 import INTRO_FRAMES, match_effects
+    from v7.sound_cp08 import match_effects
     cinematic=match(plan)
     from . import brand_intro
     skip = brand_intro.FRAMES if brand_intro.applies(plan) else 0
@@ -126,7 +126,7 @@ def sound(plan, path):
     for j, c in enumerate(plan["scenes"]):
         if skip and not started and c["kind"] == "main" and c["move"]:
             started = True
-            brand_intro.check_start(frame - skip)
+            brand_intro.check_summary(frame - skip - brand_intro.STORM_FRAMES)
         text = c["text"]
         voice = np.zeros(0)
         if text:
@@ -145,9 +145,10 @@ def sound(plan, path):
             duration = max(duration, 141)
         if j == len(plan["scenes"]) - 1:
             duration += 26
-        intro=j==0 and eligible(plan,c,0)
-        if intro:
-            duration=max(duration,INTRO_FRAMES)
+        storm = j == 0 and eligible(plan, c, 0)
+        if storm:  # MC chờ hết giông mới nói
+            lead += brand_intro.STORM_FRAMES
+            duration += brand_intro.STORM_FRAMES
         mix = np.zeros(duration * BLOCK)
         if plan.get("format"):
             music(mix, frame - skip, bool(text))
@@ -182,10 +183,12 @@ def sound(plan, path):
             voice_samples=len(voice),
             hit_frame=frame + HIT if c["move"] else None,
         )
+        if storm:
+            c["caption_frame"] = frame + brand_intro.STORM_FRAMES
         if cinematic:
             vocal=np.zeros(duration*BLOCK)
             vocal[lead*BLOCK:lead*BLOCK+len(voice)]=voice
-            effects=match_effects(c,duration*BLOCK,frame-skip,vocal,intro)
+            effects=match_effects(c,duration*BLOCK,frame-skip,vocal,storm)
             track.append(np.int16(np.tanh(mix[:,None]+effects)*31700))
         else:
             track.append(np.int16(np.tanh(mix) * 31700))
@@ -201,7 +204,8 @@ def sound(plan, path):
     limits = {"long": (900, 1800 if plan.get("history") else 1200), "short": (40, 60)}
     if plan.get("format") in limits:
         a, b = limits[plan["format"]]
-        require(a <= (frame - skip) / FPS <= b, ("Thời lượng", (frame - skip) / FPS))
+        own = (frame - brand_intro.overhead(plan)) / FPS
+        require(a <= own <= b, ("Thời lượng", own))
 
 
 def character_parts():
@@ -742,7 +746,8 @@ def frames(plan, c, pip=None, engine=None):
     vertical = plan.get("format") == "short"
     from .brand_intro import offset
     from .storm_intro import enabled, overlay_board
-    base = (upright if vertical else banner)(plan, c, show_caption=not c.get("move"))
+    waits = bool(c.get("move")) or c.get("caption_frame") is not None  # phụ đề chờ quân đáp hoặc chờ hết giông
+    base = (upright if vertical else banner)(plan, c, show_caption=not waits)
     at = table(c)
     stop = c["to_frame"] - c["from_frame"]
     end = at(28)
@@ -750,7 +755,7 @@ def frames(plan, c, pip=None, engine=None):
     h = 0
     comparison = None
     cue_landed = None
-    caption_shown = not c.get("move")
+    caption_shown = not waits
     if vertical:
         move_name = note(c["before"], c["move"]) if c["move"] else "KỲ ĐÀI PHONG VÂN"
         cue_event = ""
@@ -863,7 +868,7 @@ def encode(plan, tmp, watermark=None):
             "x264-params": "colorprim=bt709:transfer=bt709:colormatrix=bt709",
         }
         count = 0
-        if plan.get("_brand"):  # đoạn intro thương hiệu của phim dài, cùng bộ mã hóa và thủy vân với phần ván
+        if plan.get("_brand"):  # INTRO KÊNH của phim dài, cùng bộ mã hóa và thủy vân với phần ván
             from . import brand_intro
 
             for pixels in brand_intro.pictures():

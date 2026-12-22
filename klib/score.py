@@ -389,10 +389,10 @@ def mix(plan, path):
     sample = plan["format"] == "sample"
     battle = plan.get("delivery") == "chien_quoc"
     from .storm_intro import match, eligible
-    from v7.sound_cp08 import INTRO_FRAMES, match_effects
+    from v7.sound_cp08 import match_effects
     cinematic = match(plan)
     from . import brand_intro
-    # Phim dài: 300 khung intro thương hiệu nằm trước cảnh đầu, mọi mốc của Master Timeline dời theo.
+    # Phim dài: INTRO KÊNH nằm trước cảnh đầu, GIÔNG ở đầu cảnh đầu rồi MC mới nói. Mọi mốc của Master Timeline dời theo.
     skip = brand_intro.FRAMES if brand_intro.applies(plan) else 0
     started = False
     if battle:
@@ -405,7 +405,7 @@ def mix(plan, path):
     for i, c in enumerate(plan["scenes"]):
         if skip and not started and c["kind"] == "main" and c["move"]:
             started = True
-            brand_intro.check_start(frame - skip)
+            brand_intro.check_summary(frame - skip - brand_intro.STORM_FRAMES)
         # Tập phối M: giọng theo vai trò câu, nhạc và hiệu ứng theo diễn biến (c["theme"]).
         tone = c["theme"] if style == "M" else style
         accent = c["role"] == "climax"
@@ -417,6 +417,9 @@ def mix(plan, path):
                 lead = HIT + 2 if c["move"] else 12
             elif c["kind"] == "return":
                 lead = 10
+        storm = i == 0 and eligible(plan, c, 0)
+        if storm:
+            lead += brand_intro.STORM_FRAMES
         voice = narration(c, style, lead, battle)
         tail = 12 if c["text"].endswith("?") or accent else 6
         if battle and c["text"] and "slot" not in c:
@@ -436,11 +439,8 @@ def mix(plan, path):
             spent = sum(durations[c["pace_from"]:i]) + duration
             if spent < c["pace_min"]:
                 duration += min(c["pace_min"] - spent, 75)
-        # Cảnh giới thiệu đúng 60 khung tối thiểu, không lấn sang nước đầu.
-        # Các cảnh khác giữ nguyên lead, tail và thời lượng.
-        intro = i == 0 and eligible(plan,c,0)
-        if intro:
-            duration = max(duration,INTRO_FRAMES)
+        if storm:
+            duration = max(duration, brand_intro.STORM_FRAMES)
         durations.append(duration)
         total = duration * BLOCK
         start = lead * BLOCK
@@ -452,6 +452,9 @@ def mix(plan, path):
             ramp = min(total, round(0.4 * RATE))
             music[:ramp] *= np.linspace(0, 1, ramp)
         previous = tone
+        if storm:  # nhường chỗ cho sấm, nhạc dâng lại khi trời quang
+            n = brand_intro.STORM_FRAMES * BLOCK
+            music[:n] *= np.interp(np.arange(n), [0, n * .78, n], [.25, .25, 1])
         if len(voice):
             # Chuyển mức mềm trước và sau giọng, giữ nhạc bên dưới lời.
             gain = np.interp(np.arange(total), [0, start, stop, total], [1, 0.285, 0.285, 1])
@@ -486,12 +489,14 @@ def mix(plan, path):
             voice_samples=len(voice),
             hit_frame=frame + HIT if c["move"] else None,
         )
+        if storm:
+            c["caption_frame"] = frame + brand_intro.STORM_FRAMES
         frame += duration
         if cinematic:
             # Mới chỉ thêm bus hội chiến dưới lời thật; nguồn giọng và mốc cue giữ nguyên.
             vocal=np.zeros(total)
             vocal[start:stop]=voice
-            effects=match_effects(c,total,frame-duration-skip,vocal,intro)
+            effects=match_effects(c,total,frame-duration-skip,vocal,storm)
             stereo=music[:,None]+effects
             chunks.append(np.int16(30000*np.tanh(stereo)))
         else:
@@ -506,9 +511,11 @@ def mix(plan, path):
         for k, (a, b) in SHARE.items():
             require(a <= plan["mix"][k] <= b, ("Tỷ lệ phối", k, plan["mix"][k]))
     low, high = {"sample": (60, 90), "long": (900, 1800 if plan.get("history") else 1200), "short": (40, 60)}[plan["format"]]
-    require(low * FPS <= frame - skip <= high * FPS, ("Thời lượng", (frame - skip) / FPS))
     body = np.concatenate(chunks)
     if skip:
         plan["brand_intro"] = brand_intro.record()
+    own = frame - brand_intro.overhead(plan)
+    require(low * FPS <= own <= high * FPS, ("Thời lượng", own / FPS))
+    if skip:
         body = np.concatenate([brand_intro.matched(body), body])
     wavfile.write(path, RATE, body)

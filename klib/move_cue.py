@@ -8,17 +8,22 @@ def landing_frame(scene, default_delay):
     return scene["from_frame"]+default_delay if hit is None else hit
 
 def move_landed(scene, frame, default_delay):
-    return not scene.get("move") or frame>=landing_frame(scene,default_delay)
+    """Đã được hiện phụ đề chưa. Cảnh giới thiệu ván có `caption_frame`: chờ hết giông."""
+    if not scene.get("move"):
+        return scene.get("caption_frame") is None or frame>=scene["caption_frame"]
+    return frame>=landing_frame(scene,default_delay)
 
 def subtitle_start(scene, default_delay):
     """Hold the whole move caption so wording cannot reveal the outcome early."""
-    return landing_frame(scene, default_delay) if scene.get("move") else scene["from_frame"]
+    if scene.get("move"):
+        return landing_frame(scene, default_delay)
+    return scene["from_frame"] if scene.get("caption_frame") is None else scene["caption_frame"]
 
 
 def split_at_landing(scene, frame, count, default_delay):
     """Do not repeat a pre-landing image over the first landed frame."""
-    if scene.get("move"):
-        hit = landing_frame(scene, default_delay)
+    if scene.get("move") or scene.get("caption_frame") is not None:
+        hit = subtitle_start(scene, default_delay)
         if frame < hit < frame + count:
             return hit - frame
     return count
