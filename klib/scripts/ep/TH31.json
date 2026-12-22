@@ -16,7 +16,7 @@
   "10": "Tranh chủ động",
   "19": "Xe đuổi, mã vào sâu",
   "26": "Pháo đấu pháo",
-  "33": "Bốn quân cùng treo",
+  "33": "Ba con mã bị ngắm",
   "39": "Xe Đỏ vào cung",
   "44": "Tốt Đen bắt hai",
   "49": "Con mã treo",
@@ -100,7 +100,7 @@
    ],
    "text": [
     "Lối đi của máy là Mã 3 thoái 4, cứu con mã trước đã, mọi việc khác tính sau.",
-    "Đen đuổi xe bằng Xe sau tiến 3, vẫn hơn, nhưng Đỏ giữ nguyên được lực lượng."
+    "Đen lên xe đỡ tốt giữa bằng Xe sau tiến 3, vẫn hơn, nhưng Đỏ giữ nguyên được lực lượng."
    ],
    "back": "Trở về ván thật, con mã vẫn đứng yên trong tầm tốt."
   },
