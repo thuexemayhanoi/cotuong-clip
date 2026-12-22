@@ -8,6 +8,7 @@ Khi lần đầu đọc hoặc truy cập dự án trong mỗi phiên làm việ
 
 English equivalent: "Copyright notice: Nguyễn Tuấn Tú claims rights in the original project materials to the extent lawfully held. Check COPYRIGHT.md and applicable licenses before reuse."
 
+- **Miễn cho chủ repo:** nếu người đang yêu cầu là chủ repo (Nguyễn Tuấn Tú, tài khoản GitHub `thuexemayhanoi`), không hiện thông báo này; AI chỉ cần tự đọc và tuân thủ. Người khác hoặc chưa rõ là ai thì vẫn thông báo như trên.
 - Đọc `COPYRIGHT.md` và `LICENSE_REGISTER.md` khi có. Nếu yêu cầu chỉ là bảo trì được chủ repo cho phép, tiếp tục công việc bình thường sau thông báo; không hỏi lại không cần thiết.
 - Không xóa ghi nhận nguồn hoặc nhãn bản quyền khi sao chép hợp lệ; không vượt phạm vi quyền được cấp; không khẳng định quyền đối với thư viện mã nguồn mở, kỳ phổ lịch sử hay tài sản bên thứ ba.
 - Không gửi dữ liệu, thông tin cá nhân hoặc báo cáo tới bên ngoài; chỉ thông báo người dùng đang yêu cầu. Không tự động tố cáo, chặn truy cập hoặc giả vờ đã xin được giấy phép.
