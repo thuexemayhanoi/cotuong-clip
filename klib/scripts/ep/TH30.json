@@ -1,0 +1,289 @@
+{
+ "code": "TH30",
+ "source": "history/TH30",
+ "history": "TH30",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Năm Đỏ được đi trước, Hồ Vinh Hoa vẫn cầm Đen hạ Vương Gia Lương",
+ "opening": "",
+ "seconds": [
+  900,
+  1790
+ ],
+ "want": 1560,
+ "chapters": {
+  "0": "Bên đi trước đổi màu",
+  "1": "Pháo đầu gặp pháo sườn",
+  "14": "Xe Đen qua sông",
+  "19": "Một ô xe lệch",
+  "26": "Tốt làm ngòi",
+  "30": "Hiến mã bắt xe",
+  "36": "Phá pháo đầu",
+  "43": "Khoảng cách rộng ra",
+  "52": "Xe Đen quét tốt",
+  "60": "Pháo ẩn sau tốt",
+  "68": "Hai quân tốt chạy đua",
+  "78": "Pháo Đen lạc nhịp",
+  "83": "Đỏ phản công cuối",
+  "97": "Được sĩ mất thế"
+ },
+ "windows": [
+  [
+   29,
+   33
+  ],
+  [
+   35,
+   39
+  ],
+  [
+   42,
+   47
+  ],
+  [
+   83,
+   87
+  ],
+  [
+   90,
+   92
+  ],
+  [
+   97,
+   102
+  ]
+ ],
+ "branches": {
+  "19": {
+   "line": [
+    "h6f6",
+    "f5g3"
+   ],
+   "text": [
+    "Máy muốn xe rẽ xa thêm một lộ bằng Xe 2 bình 4, đứng ngay phía trên con mã Đen để đuổi nó.",
+    "Đen đáp Mã 6 tiến 7 ăn tốt, nhưng Đỏ vẫn giữ được phần nhỉnh hơn."
+   ],
+   "back": "Ván thật chỉ lệch đúng một lộ, mà cục diện đã khác hẳn."
+  },
+  "33": {
+   "line": [
+    "g6g5",
+    "b5d4"
+   ],
+   "text": [
+    "Giả sử Đỏ bỏ qua khẩu pháo mà lùi Xe 3 thoái 1, máy thấy Đỏ thiệt nặng.",
+    "Đen trở lại trung tâm bằng Mã 2 tiến 4, vừa hơn quân vừa giữ trọn thế công."
+   ],
+   "back": "Vì vậy nước tốt ăn pháo trong ván thật là nhịp không thể thiếu."
+  },
+  "43": {
+   "line": [
+    "f4d3",
+    "b7e7"
+   ],
+   "text": [
+    "Máy đề nghị Mã 4 thoái 6, kéo con mã về gần nhà cho phòng tuyến gọn lại.",
+    "Đen đưa Pháo 2 bình 5 vào trung lộ, nhỉnh hơn, nhưng Đỏ còn chơi được dài."
+   ],
+   "back": "Trong ván thật, con mã ở lại phía trước, còn pháo thì tiến lên."
+  },
+  "51": {
+   "line": [
+    "i6e6",
+    "c6e6"
+   ],
+   "text": [
+    "Phương án của máy là Xe 1 bình 5, lấy tốt giữa và mời đổi xe luôn.",
+    "Đen bắt lại bằng Xe 3 bình 5, đôi bên đổi xe, sức ép lên Đỏ nhờ thế cũng vơi bớt."
+   ],
+   "back": "Ở ván thật, Đỏ giữ xe và cho quân tốt đi trước."
+  },
+  "64": {
+   "line": [
+    "e8f9",
+    "i9g9"
+   ],
+   "text": [
+    "Nếu Đen chỉ dọn cung bằng Sĩ 5 thoái 6, máy chỉ ra cái giá phải trả ngay.",
+    "Đỏ dùng Xe 1 bình 3 nuốt con tượng góc, và phần hơn của Đen hụt đi một nửa."
+   ],
+   "back": "Ván thật không để chuyện đó xảy ra, con tượng còn lại đã kịp lên đỡ."
+  },
+  "80": {
+   "line": [
+    "e4b4",
+    "b0c0"
+   ],
+   "text": [
+    "Lựa chọn của máy là Xe 5 bình 2, chiếm lộ có khẩu pháo Đỏ dưới đáy và chống lưng cho quân tốt đi tiếp.",
+    "Đỏ phải né bằng Pháo 8 bình 7, thế cờ vẫn nghiêng hẳn về Đen."
+   ],
+   "back": "Quay lại ván thật, Đen chọn đánh vào con mã trước."
+  },
+  "93": {
+   "line": [
+    "b6b2",
+    "d9e8"
+   ],
+   "text": [
+    "Máy gợi ý một nước thực dụng hơn, Xe 8 thoái 4, bắt luôn quân tốt Đen đã vào sâu.",
+    "Đen vá cung bằng Sĩ 4 tiến 5, còn trội, nhưng Đỏ đã bớt được một mối lo."
+   ],
+   "back": "Ván thật thì bỏ qua quân tốt ấy, khẩu pháo mới là quân lên đường."
+  },
+  "97": {
+   "line": [
+    "f7g7",
+    "f3g3"
+   ],
+   "text": [
+    "Theo máy, Đỏ nên né trước bằng Tốt 4 bình 3, giữ lại quân tốt đang làm mũi nhọn.",
+    "Đen bám theo với Xe 6 bình 7, vẫn hơn quân, nhưng trận đấu chưa ngã ngũ."
+   ],
+   "back": "Ván thật lại chọn con đường ăn quân, và cái giá đến rất nhanh."
+  },
+  "98": {
+   "line": [
+    "e7c9",
+    "b9c9"
+   ],
+   "text": [
+    "Thử lui Tượng 5 thoái 3 để chen vào giữa xe và pháo, máy cho thấy tượng chỉ đi nộp mình.",
+    "Đỏ bắt ngay bằng Xe 8 bình 7, và phần hơn của Đen co lại thấy rõ."
+   ],
+   "back": "Cho nên trong ván thật, đích thân tướng Đen bước ra khỏi hàng đáy."
+  }
+ },
+ "pauses": {
+  "30": 5,
+  "64": 5,
+  "98": 5,
+  "101": 5
+ },
+ "engine_panel": true,
+ "pace": {
+  "classes": {
+   "1": "opening",
+   "2": "opening",
+   "3": "opening",
+   "4": "opening",
+   "5": "opening",
+   "6": "opening",
+   "7": "opening",
+   "8": "opening",
+   "9": "opening",
+   "10": "opening",
+   "11": "opening",
+   "12": "opening",
+   "13": "middle",
+   "14": "middle",
+   "15": "middle",
+   "16": "key",
+   "17": "middle",
+   "18": "middle",
+   "19": "key",
+   "20": "middle",
+   "21": "middle",
+   "22": "middle",
+   "23": "middle",
+   "24": "middle",
+   "25": "key",
+   "26": "middle",
+   "27": "middle",
+   "28": "middle",
+   "29": "middle",
+   "30": "key",
+   "31": "middle",
+   "32": "key",
+   "33": "key",
+   "34": "middle",
+   "35": "middle",
+   "36": "middle",
+   "37": "middle",
+   "38": "middle",
+   "39": "middle",
+   "40": "middle",
+   "41": "key",
+   "42": "middle",
+   "43": "key",
+   "44": "middle",
+   "45": "middle",
+   "46": "middle",
+   "47": "middle",
+   "48": "key",
+   "49": "key",
+   "50": "middle",
+   "51": "key",
+   "52": "key",
+   "53": "key",
+   "54": "middle",
+   "55": "middle",
+   "56": "middle",
+   "57": "key",
+   "58": "middle",
+   "59": "middle",
+   "60": "key",
+   "61": "middle",
+   "62": "middle",
+   "63": "middle",
+   "64": "key",
+   "65": "middle",
+   "66": "key",
+   "67": "key",
+   "68": "middle",
+   "69": "middle",
+   "70": "key",
+   "71": "middle",
+   "72": "middle",
+   "73": "middle",
+   "74": "middle",
+   "75": "middle",
+   "76": "middle",
+   "77": "key",
+   "78": "key",
+   "79": "middle",
+   "80": "key",
+   "81": "middle",
+   "82": "middle",
+   "83": "key",
+   "84": "middle",
+   "85": "middle",
+   "86": "middle",
+   "87": "middle",
+   "88": "middle",
+   "89": "middle",
+   "90": "middle",
+   "91": "key",
+   "92": "middle",
+   "93": "key",
+   "94": "middle",
+   "95": "middle",
+   "96": "middle",
+   "97": "key",
+   "98": "key",
+   "99": "middle",
+   "100": "middle",
+   "101": "key",
+   "102": "key"
+  },
+  "seconds": {
+   "opening": [
+    5,
+    8
+   ],
+   "middle": [
+    10,
+    20
+   ],
+   "key": [
+    20,
+    40
+   ]
+  },
+  "mode": "standard",
+  "words": {
+   "opening": 21,
+   "middle": 47,
+   "key": 95
+  }
+ }
+}
