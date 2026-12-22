@@ -1,3 +1,8 @@
+# LDT-CP14 • 22/12/2026 • Tiếng trận đầy đủ cho nước ăn quân trong phim dài • Chủ kênh nghe duyệt, giảm 40% âm lượng
+- Trước đây mỗi pha chỉ có vài tiếng va khoảng 1 giây, nhỏ hơn lời 17–28 dB nên gần như không nghe thấy. Nay có ngựa hí, voi rống, lính hò, xe lăn, đá nổ dội, trống và gió. Mã: `v7/battle_sound.py`; số đo và cách chỉnh to nhỏ ở `v7/QA-CP08.md`.
+- Không đổi giọng, lời, kỳ phổ, mốc chạm khung 16 hay giông mở trận. Áp cho phim dài phối mới từ `main`; không chắp lên timeline cũ.
+- **Chưa làm:** chưa phối trọn tập nào với lớp này, chưa duyệt nghe trên loa điện thoại trong cả tập. Không đăng.
+
 # LDT-CP13 • 22/12/2026 • Bộ tượng lính mới cho ô 3D góc "bàn cờ" • Chủ kênh duyệt ảnh tĩnh và yêu cầu chữ rõ hơn
 - Yêu cầu: quân bên trái dễ nhận ra hơn, không dẹt, ra dáng binh lính và chiến trận. Nay mỗi loại một dáng riêng, đế tròn khối thật, bảng chữ lớn trước đế luôn quay về người xem; hai phe to gần bằng nhau nhờ ống kính dài; chữ 楚河 漢界 hết bị chìm dưới nước.
 - Mã: `v6/web/battle/js/boardUnits.js`, `boardView.js`; hậu tố bộ nhớ đệm `_ban2`. Quân cũ vẫn dùng cho cảnh cận (`XQ_LEFT3D=can`) và V7. Mô tả ở `CHARACTER_BIBLE.md` mục 3b.

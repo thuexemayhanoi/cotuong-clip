@@ -65,7 +65,7 @@ def cached_sound(plan, path, work):
     sources = [raw(style, c["role"], c["text"]) if style else voice_file(c["text"])
                for c in plan["scenes"] if c["text"]]
     signature = key(plan, [digest(p) for p in sources],
-                    [digest(ROOT / p) for p in ("klib/score.py", "klib/vo.py", "klib/studio.py", "klib/speech.py", "klib/storm_intro.py", "v7/sound_cp08.py", "v6/sfx.py")],
+                    [digest(ROOT / p) for p in ("klib/score.py", "klib/vo.py", "klib/studio.py", "klib/speech.py", "klib/storm_intro.py", "v7/sound_cp08.py", "v7/battle_sound.py", "v7/foley.py", "v6/sfx.py")],
                     scipy.__version__, np.__version__, subprocess.check_output(["ffmpeg", "-version"]).decode())
     meta = work / "sound.json"
     timeline = work / "sound.timeline.json"

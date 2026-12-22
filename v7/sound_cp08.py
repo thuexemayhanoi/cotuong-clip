@@ -154,6 +154,9 @@ def long_move_bus(c, total, frame):
 def match_effects(c, total, frame, vocal, intro=False):
     """Cùng hàm cho V5/score và mẫu QA, sấm luôn chỉ ở frame 0 của giới thiệu."""
     if len(vocal)!=total:raise ValueError('Sai số mẫu giọng/bus')
+    from .battle_sound import battle_bus, is_battle, room_for_voice
+    if is_battle(c):                       # nước ăn quân: tiếng trận đầy đủ, chủ kênh duyệt 22/12/2026
+        return battle_bus(c,total,frame)*room_for_voice(vocal)[:,None]
     out=long_move_bus(c,total,frame)
     if intro:
         if frame!=0 or c.get('move') or c.get('ply')!=0 or total<INTRO_FRAMES*BLOCK:
