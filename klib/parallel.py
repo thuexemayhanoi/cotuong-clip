@@ -49,7 +49,7 @@ def visual_key(raw, extra=()):
     from film import font
 
     files = ["klib/parallel.py", "klib/studio.py", "klib/stage.py", "klib/copyright_guard.py",
-             "klib/move_cue.py", "klib/render_cache.py", "klib/storm_intro.py", "v7/sound_cp08.py",
+             "klib/move_cue.py", "klib/render_cache.py", "klib/storm_intro.py", "klib/brand_intro.py", "v7/sound_cp08.py",
              "film.py", "engine.py", "jade.py", "assets/rig.webp", "assets/hall.jpg"]
     return key({f: digest(ROOT / f) for f in [*files, *extra]},
                [digest(font(24, i).path) for i in range(3)], PIL.__version__, np.__version__,
@@ -65,7 +65,7 @@ def cached_sound(plan, path, work):
     sources = [raw(style, c["role"], c["text"]) if style else voice_file(c["text"])
                for c in plan["scenes"] if c["text"]]
     signature = key(plan, [digest(p) for p in sources],
-                    [digest(ROOT / p) for p in ("klib/score.py", "klib/vo.py", "klib/studio.py", "klib/speech.py", "klib/storm_intro.py", "v7/sound_cp08.py", "v7/battle_sound.py", "v7/foley.py", "v6/sfx.py")],
+                    [digest(ROOT / p) for p in ("klib/score.py", "klib/vo.py", "klib/studio.py", "klib/speech.py", "klib/storm_intro.py", "klib/brand_intro.py", "assets/brand/mo-man-10s.mp4", "v7/sound_cp08.py", "v7/battle_sound.py", "v7/foley.py", "v6/sfx.py")],
                     scipy.__version__, np.__version__, subprocess.check_output(["ffmpeg", "-version"]).decode())
     meta = work / "sound.json"
     timeline = work / "sound.timeline.json"
@@ -145,9 +145,12 @@ def scene_parts(plan, size):
 
 def render_parts(plan, size):
     """Mang trạng thái bảng điểm qua biên đoạn và khóa theo nội dung clip 3D."""
+    from .brand_intro import offset
     from .studio import Engine, Left3D, Pip, played
     from engine import legal
 
+    if offset(plan):  # khóa đoạn chỉ gồm tệp intro, nên đổi ván không phải mã hóa lại
+        yield dict(format="long", scenes=[], frames=offset(plan), brand_intro=plan["brand_intro"], _brand=True)
     engine = Engine(plan)
     names = played(plan)
     left = [dict(file=str(x["file"]), sha256=digest(ROOT / x["file"]), **{
@@ -206,7 +209,7 @@ def encode_v5(plan, output, raw, work, jobs=None, size=360, pool=None):
         version = visual_key(raw)
         parts, pending = [], []
         for part in render_parts(plan, size):
-            start = part["scenes"][0]["from_frame"]
+            start = part["scenes"][0]["from_frame"] if part["scenes"] else 0
             path = work / f"{start:07d}.mp4"
             identity = key(version, part)
             if not hit(path, identity, part["frames"]):

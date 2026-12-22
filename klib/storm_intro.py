@@ -1,4 +1,6 @@
-"""Giông mở màn: chỉ phủ bàn cờ, không đụng kỳ phổ/nhãn kỳ thủ; frame 60 trở về nguyên bản."""
+"""Giông mở màn: chỉ phủ bàn cờ, không đụng kỳ phổ/nhãn kỳ thủ; frame 60 trở về nguyên bản.
+
+Khung ở đây tính từ đầu ván. Phim dài có intro thương hiệu thì giông vào ngay sau intro (khung 300 của timeline)."""
 from functools import lru_cache
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
@@ -16,8 +18,9 @@ def eligible(plan,c,frame):
 
 
 def enabled(plan,c,frame):
-    """Không thêm mây lên timeline cũ chưa có tiếng sấm CP08."""
-    return plan.get("sound_profile") == "CP08" and eligible(plan,c,frame)
+    """Không thêm mây lên timeline cũ chưa có tiếng sấm CP08. `frame` là khung của Master Timeline."""
+    from .brand_intro import offset
+    return plan.get("sound_profile") == "CP08" and eligible(plan,c,frame-offset(plan))
 
 
 @lru_cache(maxsize=1)

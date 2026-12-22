@@ -37,7 +37,7 @@ WPS = 4.37  # tốc độ đọc đo trên các tập trước (từ/giây)
 TARGET_WORDS = {"opening": 22, "middle": 55, "key": 115}
 SPAN = (900, 1790)  # đề bài: 15–30 phút; chừa 10 giây cho sai số giọng
 MIN_BRANCHES = 4
-INTRO_WORDS, OUTRO_WORDS = 480, 150
+INTRO_WORDS, OUTRO_WORDS = 100, 150  # giới thiệu ván tối đa 30 giây (chủ kênh, 22/12/2026)
 
 
 def sh(cmd, log=None):
@@ -151,7 +151,8 @@ WINDOWS (câu C chỉ ở đây): tối đa 6 đoạn, chọn quanh các lượt
 """
     p1 = head + f"""
 PHẦN 1/2: viết khối json cho CẢ TẬP (title, chapters phủ tới lượt {n}, windows, pauses, 6 đến 10 branches) và khối text CHỈ cho lượt 0 đến {split}.
-Lượt 0 khoảng {INTRO_WORDS} từ (khoảng 22 câu): câu móc theo tiêu đề; ván có thật; hai kỳ thủ và quê; cách kỳ phổ ghi sự kiện; nguồn kỳ phổ (theo dòng lượt 0); vai trò của máy; các câu Bối cảnh đã kiểm (nói đúng như nguồn, nêu cả chỗ nguồn không thống nhất); giới thiệu loạt {BRAND} và sở trường Pháo đầu của Lâm Dịch Tiên theo tiểu sử.
+Lượt 0 TỐI ĐA {INTRO_WORDS} từ, 5 đến 6 câu, đọc hết trong 30 giây (vượt là bị cổng QA chặn; trước đó đã có intro 10 giây): câu móc theo tiêu đề; ván có thật; hai kỳ thủ và quê; máy chỉ chấm sau ván; mời vào nước đầu.
+Phần còn lại dời sang các lượt sau, xen vào lượt trung cuộc ít biến, mỗi lượt một ý, vẫn đúng bảng nhịp: cách kỳ phổ ghi sự kiện và nguồn kỳ phổ (theo dòng lượt 0); các câu Bối cảnh đã kiểm (nói đúng như nguồn, nêu cả chỗ nguồn không thống nhất); giới thiệu loạt {BRAND} và sở trường Pháo đầu của Lâm Dịch Tiên theo tiểu sử.
 Tỷ lệ theo số từ: A khoảng 60%, B khoảng 30%, C khoảng 10% (C chỉ trong windows).
 """
     p2 = head + f"""
@@ -372,6 +373,7 @@ Chỉ dùng sự kiện, ký hiệu nước, số có trong facts của lượt 
 def tune(code):
     """Cân nhịp trước khi tổng hợp giọng: tập quá dài thì bỏ nhánh ở lượt vượt khung nhiều nhất;
     lượt quá ngắn thì nhờ API viết thêm một câu bám facts (rồi kiểm lại bằng fix)."""
+    L.check_opening(code)
     spec = json.loads((EP / f"{code}.json").read_text())
     if spec.get("seconds") != list(SPAN):
         spec["seconds"] = list(SPAN)
@@ -510,6 +512,7 @@ ENV1 = "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1"
 
 def voice(code):
     """Giọng đọc 4 tiến trình song song rồi một lượt kiểm đủ (preset giọng nội bộ, không đọc tên MC)."""
+    L.check_opening(code)
     sh(f"python3 -m klib.longform build {code}", CACHE / f"build_{code}.log")
     plan = f"out/v5/{code}.json"
     procs = [subprocess.Popen(f"{ENV1} cache/v5/tts/bin/python -m klib.speech {plan} --shard={k}/4 > {CACHE}/tts_{code}_{k}.log 2>&1",
@@ -607,7 +610,8 @@ def left_segments(code):
     sc = tl["scenes"]
     segs = []
     if not sc[0].get("move"):
-        segs.append(("intro", 0, 0, min(sc[0]["to_frame"], INTRO3D)))
+        a = sc[0]["from_frame"]  # sau intro thương hiệu 10 giây
+        segs.append(("intro", 0, a, min(sc[0]["to_frame"], a + INTRO3D)))
     for c in sc:
         if c.get("move") and c["kind"] == "main":
             segs.append(("main", c["ply"], c["from_frame"], min(c["to_frame"], c["from_frame"] + SEG3D)))

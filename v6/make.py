@@ -18,6 +18,7 @@ from pathlib import Path
 
 from . import episode
 from klib import digest, namegate, save
+from klib.brand_intro import offset
 from klib.copyright_guard import load_owner
 from klib.move_cue import landing_frame
 from klib.studio import HIT, subtitles
@@ -37,6 +38,9 @@ def make(code, f0=None, f1=None, jobs=None, watermark=True, tag=None):
     if watermark:
         load_owner()
     tl = json.loads(timeline.read_text())
+    if (f0 or 0) < offset(tl):
+        raise ValueError("Phim dài có intro thương hiệu 10 giây: trọn ván dựng bằng `klib.ldt final` hoặc `klib.studio`; "
+                         f"v6.make chỉ dựng đoạn từ khung {offset(tl)}")
     f0 = 0 if f0 is None else f0
     f1 = tl["frames"] if f1 is None else f1
     OUT.mkdir(parents=True, exist_ok=True)

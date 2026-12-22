@@ -148,5 +148,8 @@ Xem [báo cáo hiệu năng](PERFORMANCE_REPORT.md), [số đo từng checkpoint
 
 Nghe thử cách bình luận kiếm hiệp và chiến quốc trên đoạn đổi xe PV01 bằng [hướng dẫn Chiến Quốc](PERFORMANCE_REPORT.md#chạy-thử-giọng-cục-bộ). Kịch bản ở [klib/scripts/vo/chien_quoc.txt](klib/scripts/vo/chien_quoc.txt). Phối M nhận tùy chọn `"delivery": "chien_quoc"` để đổi nhịp dẫn, giữ preset và không đổi nước đi.
 
+## Mở đầu video dài
+Mọi video dài dựng mới: intro thương hiệu 10 giây, giông sấm báo vào trận, giới thiệu ván tối đa 30 giây, chậm nhất giây 40 vào nước đầu. Đường ống tự chèn và tự chặn. Xem [QA mở đầu](v7/QA-MO-DAU.md).
+
 ## CP08 — Giông mở trận và âm thanh điện ảnh
 [Checkpoint CP08](v7/QA-CP08.md): phim dài mới có hai đối thủ được mở bằng 2 giây mây đen/sấm sét đúng một lần, rồi bàn cờ trở lại nguyên bản. Foley hội chiến phân theo chất liệu, stereo, tự nhường lời bình. Dựng lại WAV/timeline cùng nhau; timeline cũ giữ nguyên. Không thêm giông vào Shorts khai cuộc. Giữ cổng duyệt tên MC và bản quyền.

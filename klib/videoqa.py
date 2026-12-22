@@ -9,6 +9,7 @@ from scipy.io import wavfile
 from .audit import require, audit
 from .studio import image_size, BLOCK, RATE, HIT, table, subtitles, caption
 from .storm_intro import enabled, overlay_board
+from . import brand_intro
 from . import save, digest, CACHE, OUT
 from engine import step, board, V, ff, up
 
@@ -20,7 +21,7 @@ def sequence(plan, g):
     last = None
     position = None
     root = None
-    frame = 0
+    frame = brand_intro.offset(plan)
     stats = dict(main=0, variation=0, returns=0)
     for c in scenes:
         f, curr, m, n = c["before"], c["after"], c["move"], c["ply"]
@@ -94,13 +95,15 @@ def verify(src):
     g = source(plan)
     if plan.get("format") == "long":
         require(
-            900 * 30 <= plan["frames"] <= (1800 if plan.get("history") else 1200) * 30
+            900 * 30 <= plan["frames"] - brand_intro.offset(plan) <= (1800 if plan.get("history") else 1200) * 30
             and plan["scenes"][-1]["ply"] == len(g["rows"]),
             "Thời lượng / lượt cuối",
         )
     if plan.get("format") == "short":
         require(40 * 30 <= plan["frames"] <= 60 * 30, "Shorts")
     report = sequence(plan, g)
+    if brand_intro.applies(plan):
+        report["opening"] = brand_intro.gate(plan)  # cổng bắt buộc: intro 10 giây, giông 2 giây, giới thiệu ván ≤ 30 giây
     _media(src, plan, g, report, CACHE / (src.stem + ".wav"))
 
 
@@ -134,15 +137,21 @@ def _media(src, plan, g, report, wav):
     vertical = plan.get("format") == "short"
     mae = []
     count = 0
+    skip = brand_intro.offset(plan)
+    marks = {f: x for f, x in enumerate(brand_intro.pictures()) if f % 45 == 0 or f == skip - 1} if skip else {}
+    intro_error = []
     with av.open(str(src)) as reader:
         reader.streams.video[0].codec_context.thread_count = 2
         for img in reader.decode(video=0):
             require(abs(float(img.pts * img.time_base) - count / 30) < 0.0001, "PTS")
+            if count in marks:
+                intro_error.append(brand_intro.verify_picture(
+                    count, img.reformat(format="rgb24", src_colorspace="ITU709").to_ndarray(), marks.pop(count)))
             if count in probes:
                 c, h = probes[count]
                 board_im = table(c)(h)
                 if enabled(plan,c,count):
-                    board_im = overlay_board(board_im,count,xy=(0,0),size=board_im.size)
+                    board_im = overlay_board(board_im,count-skip,xy=(0,0),size=board_im.size)
                 expected = np.asarray(board_im, dtype=float)
                 pixels = img.reformat(format="rgb24", src_colorspace="ITU709").to_ndarray()
                 if vertical:
@@ -171,6 +180,12 @@ def _media(src, plan, g, report, wav):
     require(abs(len(ref) - len(got)) < 1024 and abs(got.astype(np.int32)).max() < 32768, "Mẫu âm")
     lags = []
     peaks = []
+    if skip:
+        # Nhạc hiệu trong bản phối phải đúng tệp đã duyệt, chỉ khác mức to nhỏ.
+        a0, b0 = brand_intro.samples().astype(float).mean(1), ref[:skip * BLOCK].astype(float).mean(1)
+        require(np.dot(a0, b0) / np.linalg.norm(a0) / np.linalg.norm(b0) > 0.99, "Sai nhạc hiệu")
+        report.setdefault("opening", {}).update(picture_error=round(max(intro_error), 2), pictures_checked=len(intro_error))
+        scenes = [dict(voice_start=t * RATE // 100, voice_samples=1, move="") for t in (120, 550, 812, 900)] + scenes
     for c in scenes:
         for t in [
             c["voice_start"] if c["voice_samples"] else None,
@@ -198,9 +213,9 @@ def _media(src, plan, g, report, wav):
         video="H.264 BT.709",
         audio="AAC 48000 Hz",
         seconds=count / 30,
-        scenes=len(scenes),
+        scenes=len(plan["scenes"]),
         board_samples=len(mae),
-        subtitles=sum(bool(c["text"]) for c in scenes),
+        subtitles=sum(bool(c["text"]) for c in plan["scenes"]),
         max_cell_error=round(max(mae), 3),
         duration_or_start_delta_ms=round(diff, 3),
         max_pcm_lag_ms=max(lags),

@@ -20,7 +20,7 @@ LUẬT CỨNG VỀ DỮ LIỆU:
 1. Mỗi câu chỉ kể lại sự kiện có trong facts ở CÙNG lượt (hoặc dòng lượt 0). Không bịa nước, quân, kết quả, đánh giá.
 2. Mọi con số viết bằng CHỮ SỐ ("hiệp 7", "2 xe", "năm 1879", "Pháo 8 bình 5") và chỉ dùng số có trong facts của cùng lượt hoặc lượt 0. Không viết số bằng chữ cho số lượng, thứ tự, hiệp, tuổi, năm; riêng "một" làm mạo từ thì được. Không đọc điểm máy bằng số, nói định tính: "nhích nhẹ về Đỏ", "nghiêng hẳn về Đen", "gần cân bằng".
 3. Mỗi câu 6–34 từ, kết thúc bằng dấu câu. Không dùng ký tự "|" hay chữ Hán. Không ghi tọa độ ô kiểu "h4", "e2". Dùng ký hiệu Việt như facts ("Xe 9 tiến 1").
-4. Lượt tăng dần, mỗi lượt của ván có ít nhất 1 câu, đúng BẢNG NHỊP của brief (khai cuộc 1 câu, trung cuộc 2–3 câu, then chốt 4–6 câu). Lượt 0 mở đầu theo brief. Lượt cuối có câu kết và lời chào "Lâm Dịch Tiên – Vô Địch Trung Pháo" trên kênh "Kỳ Đài Phong Vân".
+4. Lượt tăng dần, mỗi lượt của ván có ít nhất 1 câu, đúng BẢNG NHỊP của brief (khai cuộc 1 câu, trung cuộc 2–3 câu, then chốt 4–6 câu). Lượt 0 giới thiệu ván tối đa 30 giây (5–6 câu, không quá 100 từ), theo brief; bối cảnh và nguồn chưa kịp nói thì dời sang lượt trung cuộc ít biến. Lượt cuối có câu kết và lời chào "Lâm Dịch Tiên – Vô Địch Trung Pháo" trên kênh "Kỳ Đài Phong Vân".
 5. Tên chiêu (nếu facts ghi "chiêu có thể gọi tên") chỉ nhắc đúng lượt đó, mỗi tên một lần; đó là tên kênh đặt cho thế cờ, không phải tên kỳ thủ dùng.
 6. "windows": tối đa 6 đoạn [a, b] với b − a ≤ 5, không chồng nhau, mỗi đoạn có ít nhất một lượt ăn quân hoặc chiếu. Câu mã C chỉ đặt ở lượt thuộc windows.
 7. "chapters": {"lượt": "tên chương"}, có khóa "0", tối đa 14 chương, mỗi tên 1–5 từ.

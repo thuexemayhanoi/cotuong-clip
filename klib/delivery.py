@@ -70,6 +70,8 @@ def package(path):
             chapters.append(dict(time=sec, stamp=f"{sec // 60:02}:{sec % 60:02}", title=c["label"]))
     if vertical or len(chapters) < 3:
         chapters = []
+    if chapters:
+        chapters[0].update(time=0, stamp="00:00")  # YouTube cần chương đầu ở 0:00, gồm cả intro
     while chapters and qa["seconds"] - chapters[-1]["time"] < 10:
         chapters.pop()
     meta = dict(
