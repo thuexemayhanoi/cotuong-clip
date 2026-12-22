@@ -1,0 +1,179 @@
+{
+ "code": "TH07",
+ "source": "history/TH07",
+ "history": "TH07",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Năm 1962 có đồng vô địch: ván Hồ Vinh Hoa gặp Dương Quan Lân kết thúc ra sao?",
+ "opening": "",
+ "seconds": [
+  900,
+  1350
+ ],
+ "want": 1050,
+ "chapters": {
+  "0": "Ván cờ đồng vô địch",
+  "1": "Pháo vào trung lộ",
+  "9": "Xe góc rời hàng",
+  "17": "Tốt tượng đổi đòn",
+  "23": "Kỵ binh giằng co",
+  "27": "Pháo giữa ăn tốt",
+  "32": "Pháo Đen ăn mã",
+  "34": "Lệnh chiếu trung lộ",
+  "39": "Đổi quân dồn dập",
+  "41": "Đổi xe trong cung",
+  "43": "Pháo dạt ra biên",
+  "47": "Tàn cuộc lộ diện",
+  "53": "Tốt ăn tượng Đen",
+  "57": "Pháo gõ góc bể",
+  "65": "Kỳ phổ khép lại"
+ },
+ "windows": [
+  [
+   17,
+   22
+  ],
+  [
+   23,
+   28
+  ],
+  [
+   29,
+   34
+  ],
+  [
+   37,
+   42
+  ],
+  [
+   43,
+   48
+  ],
+  [
+   53,
+   58
+  ]
+ ],
+ "branches": {
+  "18": {
+   "line": [
+    "b7d7",
+    "c5d5"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo 2 bình 4, máy thử một biến không ăn tốt.",
+    "Đỏ đáp Tốt 7 bình 6, máy chấm thế cờ nghiêng hẳn về Đỏ."
+   ],
+   "back": "Trở lại ván thật, Tượng 5 tiến 3 ăn tốt mới là nước máy chọn."
+  },
+  "19": {
+   "line": [
+    "g3g4",
+    "g5g4"
+   ],
+   "text": [
+    "Nếu thay bằng Tốt 3 tiến 1, máy cho thấy tốt Đỏ dấn lên trước.",
+    "Đen đáp Tốt 7 tiến 1, máy chấm gần cân bằng, nhích nhẹ về Đỏ."
+   ],
+   "back": "Còn ván thật ghi nhận nước Xe 9 bình 8."
+  },
+  "20": {
+   "line": [
+    "a9a7",
+    "g3g4"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 1 tiến 2, máy thử cho xe Đen nhích lên.",
+    "Đỏ đáp Tốt 3 tiến 1, thế cờ theo máy nghiêng hẳn về Đỏ."
+   ],
+   "back": "Về ván thật, Pháo 2 bình 4 giữ thế tốt hơn hẳn."
+  },
+  "22": {
+   "line": [
+    "c5e7",
+    "g4g5"
+   ],
+   "text": [
+    "Nếu thay bằng Tượng 3 thoái 5, máy cho thấy tượng Đen lùi về giữa.",
+    "Đỏ đáp Tốt 3 tiến 1, máy chấm thế cờ nghiêng rõ về Đỏ."
+   ],
+   "back": "Ván thật đi Tốt 7 tiến 1 ăn tốt, đúng nước máy chọn."
+  },
+  "24": {
+   "line": [
+    "c5e7",
+    "c2d2"
+   ],
+   "text": [
+    "Nếu thay bằng Tượng 3 thoái 5, máy cho thấy biến này tốt hơn cho Đen.",
+    "Đỏ đáp Pháo 7 bình 6, thế cờ theo máy nhích nhẹ về Đen."
+   ],
+   "back": "Trở lại ván thật, Đen đã đi Tượng 7 tiến 5."
+  },
+  "25": {
+   "line": [
+    "b0b4",
+    "g4g3"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 8 tiến 4, máy cho thấy xe Đỏ dừng ở tuyến gần hơn.",
+    "Đen đáp Tốt 7 tiến 1, thế cờ theo máy nhích nhẹ về Đỏ."
+   ],
+   "back": "Ván thật ghi nhận Xe 8 tiến 6, xe đâm sâu hơn."
+  },
+  "26": {
+   "line": [
+    "d5c3",
+    "e2e6"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 4 tiến 3, máy thử cho mã Đen lao lên.",
+    "Đỏ đáp Pháo 5 tiến 4, thế cờ theo máy nghiêng về Đỏ."
+   ],
+   "back": "Trong ván thật, Sĩ 6 tiến 5 vững vàng hơn hẳn."
+  },
+  "29": {
+   "line": [
+    "f5g7",
+    "f9f1"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 4 tiến 3, máy cho thấy mã Đỏ lao vào đất địch.",
+    "Đen đáp Xe 6 tiến 8, thế cờ theo máy nghiêng hẳn về Đen."
+   ],
+   "back": "Vì vậy ván thật với Pháo 5 bình 3 vẫn là lựa chọn tốt hơn."
+  },
+  "32": {
+   "line": [
+    "g4g3",
+    "b6d6"
+   ],
+   "text": [
+    "Nếu thay bằng Tốt 7 tiến 1, máy cho thấy Đen chưa ăn mã vội.",
+    "Đỏ đáp Xe 8 bình 6, thế cờ theo máy vẫn nghiêng rõ về Đen."
+   ],
+   "back": "Ván thật lại đi Pháo 8 bình 6 ăn mã, cán cân về gần cân bằng."
+  },
+  "43": {
+   "line": [
+    "e5e6",
+    "e7a7"
+   ],
+   "text": [
+    "Nếu thay bằng Tốt 5 tiến 1, máy cho thấy tốt Đỏ dấn lên.",
+    "Đen đáp Pháo 5 bình 1, thế cờ theo máy nghiêng hẳn về Đen."
+   ],
+   "back": "Ván thật đi Pháo 3 bình 9, đúng nước máy chọn."
+  },
+  "58": {
+   "line": [
+    "f9g7",
+    "h6h9"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 6 tiến 7, máy cho thấy mã Đen nhảy lên thay cho nước lùi tượng.",
+    "Đỏ đáp Xe 2 tiến 3, thế cờ theo máy nghiêng hẳn về Đỏ."
+   ],
+   "back": "Ván thật đi Tượng 5 thoái 7, giữ thế cân bằng."
+  }
+ }
+}

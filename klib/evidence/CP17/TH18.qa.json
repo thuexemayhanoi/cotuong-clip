@@ -1,0 +1,28 @@
+{
+  "main": 172,
+  "variation": 22,
+  "returns": 11,
+  "file": "TH18.mp4",
+  "sha256": "1da796e173788fbac92b3a074b3cebcc69fcd62e00e0c0386cf7f5206d88e280",
+  "game": "history/TH18",
+  "plies_checked": 172,
+  "frames": 46330,
+  "size": "1920x1080",
+  "fps": 30,
+  "video": "H.264 BT.709",
+  "audio": "AAC 48000 Hz",
+  "seconds": 1544.3333333333333,
+  "scenes": 384,
+  "board_samples": 772,
+  "subtitles": 384,
+  "max_cell_error": 7.58,
+  "duration_or_start_delta_ms": 0.333,
+  "max_pcm_lag_ms": 0.0,
+  "min_audio_correlation": 0.9979,
+  "manual": [
+    "Nghe từng câu và kiểm phát âm",
+    "Xem trên điện thoại",
+    "Duyệt quyền hình và nội dung",
+    "Trọng tài WXF nếu có lặp"
+  ]
+}

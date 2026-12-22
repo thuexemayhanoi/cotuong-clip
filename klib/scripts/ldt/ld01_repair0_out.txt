@@ -1,0 +1,6 @@
+```text
+74|21|A|Hiệp 11, Đỏ đi Mã 5 tiến 4, Mã giữa rời trục trung lộ và nhảy sang cánh, đúng nước máy chọn.
+111|29|A|Hiệp 15, Đỏ đi Xe 1 bình 4, chiếc Xe phải cũng chạy ngang vào trong, cả cặp Xe đều đã nhập trận.
+112|29|B|Máy thích Xe 6 tiến 5 hơn, cho Xe đâm sâu ngay, nhưng thế cờ vẫn nghiêng hẳn về Đỏ.
+125|33|A|Hiệp 17, Đỏ đi Xe 6 bình 4, Xe chạy ngang, chồng cùng chiếc Xe còn lại trên một lộ.
+```

@@ -1,0 +1,51 @@
+test_direct_short (klib.test_commentary.Styles.test_direct_short) ... ok
+test_gun_dependencies (klib.test_commentary.Styles.test_gun_dependencies) ... ok
+test_matrix (klib.test_commentary.Styles.test_matrix) ... ok
+test_motifs_witnessed (klib.test_commentary.Styles.test_motifs_witnessed) ... ok
+test_proof_and_cut (klib.test_commentary.Styles.test_proof_and_cut) ... ok
+test_voice_and_slots (klib.test_commentary.Styles.test_voice_and_slots) ... ok
+test_export (klib.test_pilot.Pilot.test_export) ... ok
+test_reject_unknown_seal (klib.test_pilot.Pilot.test_reject_unknown_seal) ... ok
+test_timeline (klib.test_pilot.Pilot.test_timeline) ... ok
+test_unique (klib.test_pilot.Pilot.test_unique) ... ok
+test_19_14_15 (klib.test_referee.Rules.test_19_14_15) ... ok
+test_19_8_20_1 (klib.test_referee.Rules.test_19_8_20_1) ... ok
+test_chase_same_cannon (klib.test_referee.Rules.test_chase_same_cannon) ... ok
+test_clock_6 (klib.test_referee.Rules.test_clock_6) ... ok
+test_exceptions_20 (klib.test_referee.Rules.test_exceptions_20) ... ok
+test_natural_8 (klib.test_referee.Rules.test_natural_8) ... ok
+test_no_moves_3_1 (klib.test_referee.Rules.test_no_moves_3_1) ... ok
+test_duplicates_and_transposition (klib.test_store.TestStore.test_duplicates_and_transposition) ... ok
+test_reject (klib.test_store.TestStore.test_reject) ... ok
+test_round_trip (klib.test_store.TestStore.test_round_trip) ... ok
+test_cycle_advice (klib.test_strategy.Strategy.test_cycle_advice) ... ok
+test_no_false_proof (klib.test_strategy.Strategy.test_no_false_proof) ... ok
+test_profiles_book (klib.test_strategy.Strategy.test_profiles_book) ... ok
+test_rapid (klib.test_strategy.Strategy.test_rapid) ... ok
+test_cache_input (klib.test_uci.Protocol.test_cache_input) ... ok
+test_classical (klib.test_uci.Protocol.test_classical) ... ok
+test_coordinates (klib.test_uci.Protocol.test_coordinates) ... ok
+test_hang (klib.test_uci.Protocol.test_hang) ... ok
+test_missing_option (klib.test_uci.Protocol.test_missing_option) ... ok
+test_official (klib.test_uci.Protocol.test_official) ... ok
+test_pikafish_protocol (klib.test_uci.Protocol.test_pikafish_protocol) ... ok
+test_lines (klib.test_xqf.Format.test_lines) ... ok
+test_malformed (klib.test_xqf.Format.test_malformed) ... ok
+test_rights (klib.test_xqf.Format.test_rights) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 27.054s
+
+OK
+21 100 60
+21 100 60
+21 100 60
+
+real	0m29.461s
+user	0m28.125s
+sys	0m1.160s
+AI đấu AI 152/153, danh trận 33/34, 8 điểm rẽ, 4 sheet 6a38b8735372234db4b102de08845a7d623f6b192c25fdb14fd2dae6f606f003
+
+real	0m1.673s
+user	0m1.570s
+sys	0m0.090s

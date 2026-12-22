@@ -1,6 +1,6 @@
 """Phim trường V5 dùng quân và bàn V3. Mọi mốc thời gian là số khung hình."""
 
-import json, math, os, sys, subprocess, tempfile, time
+import json, math, os, sys, tempfile, time
 from functools import lru_cache
 from pathlib import Path
 from PIL import Image, ImageDraw
@@ -11,9 +11,11 @@ from engine import board, ff, V, up, legal
 from film import font, label, gold, cream, pos
 from jade import jade, drop
 from .speech import voice_file
-from . import CACHE, save
+from . import CACHE, OUT, save
+
+ROOT = OUT.parent.parent
 from .audit import require
-from .copyright_guard import Watermark, load_owner, register, seal, write_evidence
+from .copyright_guard import load_owner, seal, write_evidence
 
 FPS = 30
 RATE = 48000
@@ -99,6 +101,10 @@ def music(mix, frame, talk):
 
 
 def sound(plan, path):
+    if plan.get("style"):
+        from .score import mix
+
+        return mix(plan, path)
     rng = np.random.default_rng(5)
     track = []
     frame = 0
@@ -159,7 +165,7 @@ def sound(plan, path):
         track.append(np.int16(np.tanh(mix) * 31700))
     wavfile.write(path, RATE, np.concatenate(track))
     plan["frames"] = frame
-    limits = {"long": (900, 1200), "short": (40, 60)}
+    limits = {"long": (900, 1800 if plan.get("history") else 1200), "short": (40, 60)}
     if plan.get("format") in limits:
         a, b = limits[plan["format"]]
         require(a <= frame / FPS <= b, ("Thời lượng", frame / FPS))
@@ -258,11 +264,23 @@ def caption(s):
 
 def note(f, m):
     san = ff.get_san(V, f, up(m), False, ff.NOTATION_XIANGQI_WXF)
+    if not san[1].isdigit():
+        # Hai quân cùng cột (WXF "C-+5", "R++7"): ghi trước/sau như lời bình, không đọc dấu thành tiến/thoái.
+        from .longform import notation
+        return notation(f, m)
     return (
         CHESS[san[0]]
         + " "
         + san[1:].replace("=", " bình ").replace("+", " tiến ").replace("-", " thoái ")
     )
+
+
+def played(plan):
+    """Tên nước thật của từng lượt (để các câu bình nối tiếp vẫn ghi nước vừa đi)."""
+    if "_played" in plan:
+        return plan["_played"]
+    return {c["ply"]: note(c["before"], c["move"]) for c in plan["scenes"]
+            if c.get("move") and c["kind"] == "main"}
 
 
 def banner(plan, c):
@@ -274,10 +292,17 @@ def banner(plan, c):
         for y in (94, 665, 802, 918):
             d.line((x - 243, y, x + 243, y), fill="#87693f", width=2)
             d.polygon(((x - 9, y), (x, y + 5), (x + 9, y), (x, y - 5)), fill=gold)
-        label(d, x, 46, (plan.get("brand", "Vân Các").upper(), "AI  ĐẤU  AI")[side], 32, gold, 1)
+        if not plan.get("style"):
+            label(
+                d, x, 46, (plan.get("brand", "Vân Các").upper(), "AI  ĐẤU  AI")[side], 32, gold, 1
+            )
         label(d, x, 710, plan["players"][side], 51, COL[side], 1)
-        label(d, x, 768, ("QUÂN ĐỎ", "QUÂN ĐEN")[side], 24)
-    text = {"main": "THỰC CHIẾN", "return": "VỀ THẾ GỐC", "variation": "BIẾN MINH HỌA"}[c["kind"]]
+        label(d, x, 768, ("QUÂN ĐỎ", "QUÂN ĐEN")[side], 28 if plan.get("engine_panel") else 24)
+    if plan.get("style"):
+        from .stage import header
+
+        header(plan, d, c)
+    text = {"main": "THỰC CHIẾN", "return": "VỀ THẾ GỐC", "variation": "BIẾN MINH HỌA", "pause": "DỪNG SUY NGHĨ"}[c["kind"]]
     label(d, 268, 836, text, 26, col)
     n = c["ply"]
     label(
@@ -292,9 +317,21 @@ def banner(plan, c):
         34,
     )
     tag = ("CHIẾU BÍ" if not legal(c["after"]) else "CHIẾU TƯỚNG") if c["check"] else c["label"]
+    if c["kind"] == "pause":
+        tag = "CÂU ĐỐ CHO KHÁN GIẢ"  # nhãn cảnh dừng là tên nước sắp đi: in ra là lộ đáp án
     label(d, 1652, 837, tag, min(34, int(448 * 34 / max(1, font(34).getlength(tag)))), col)
     m = c["move"]
-    label(d, 1652, 882, note(c["before"], m) if m else plan["title"], 34)
+    if m:
+        desc = note(c["before"], m)
+    elif c["kind"] == "pause":
+        desc = f"Lượt {n + 1}: {'Đỏ' if (n + 1) % 2 else 'Đen'} sắp đi"
+    elif n and c["kind"] == "main":
+        desc = played(plan).get(n, plan["title"])  # câu bình tiếp theo của cùng lượt: giữ tên nước vừa đi
+    elif c["kind"] == "return":
+        desc = f"Tiếp lượt {n + 1} của ván thật"
+    else:
+        desc = plan["title"]
+    label(d, 1652, 882, desc, min(34, int(464 * 34 / max(1, font(34).getlength(desc)))))
     d.rectangle((0, 936, 1919, 1079), fill="#05101a")
     d.line((0, 936, 1919, 936), col, 3)
     lines, z = caption(c["text"])
@@ -386,7 +423,8 @@ def table(c):
 def upright(plan, c):
     im = Image.new("RGB", (1080, 1920), DARK)
     d = ImageDraw.Draw(im)
-    label(d, 540, 55, "KỲ ĐÀI PHONG VÂN    /    AI ĐẤU AI", 37, gold)
+    h = plan.get("history")
+    label(d, 540, 55, f"{plan['brand'].upper()}    /    KỲ PHỔ THẬT {h.get('year') or h.get('era', '')}" if h else "KỲ ĐÀI PHONG VÂN    /    AI ĐẤU AI", 37, gold)
     label(
         d,
         540,
@@ -436,7 +474,24 @@ def bust(j, tick, act):
     return actor(j, tick, act).crop((0, 0, 510, 408)).resize((256, 204), Image.Resampling.BILINEAR)
 
 
+@lru_cache(8)
+def plaque(side, name, team, act):
+    """Ván người thật: huy hiệu tên viết tắt và đơn vị, không vẽ chân dung hay nhân vật."""
+    im = dais(side).copy()
+    d = ImageDraw.Draw(im)
+    r = 150 + 6 * bool(act)
+    d.ellipse((255 - r, 274 - r, 255 + r, 274 + r), fill="#0b1620", outline=COL[side], width=6)
+    d.ellipse((273 - r, 292 - r, 237 + r, 256 + r), outline=COL[side], width=2)
+    label(d, 255, 274, "".join(w[0] for w in name.split()).upper(), 92, COL[side], 1)
+    label(d, 255, 494, team.upper(), 30, cream, 1)
+    return im
+
+
 def character(plan, side, tick, act, small=False):
+    if plan.get("history"):
+        p = plan["history"][("red", "black")[side]]
+        pic = plaque(side, p["name"], p["team"], bool(act))
+        return pic.crop((0, 0, 510, 408)).resize((256, 204), Image.Resampling.BILINEAR) if small else pic
     ident = {"Xích Long": 0, "Huyền Cơ": 1}.get(plan["players"][side], side)
     pic = (bust if small else actor)(ident, tick, act)
     if ident != side:
@@ -455,12 +510,209 @@ def canvas(plan, base, p):
         base.paste(p, (540, 2))
 
 
-def frames(plan, c):
+class Engine:
+    """Bảng máy chấm ở cột phải (thay vòng chân dung bên Đen) cho tập ván lịch sử có cờ engine_panel:
+    điểm sau nước vừa đi theo phía Đỏ, thanh lợi thế và đồ thị lợi thế tới lượt hiện tại (không lộ nước sau).
+    Số liệu lấy từ phân tích Fairy-Stockfish đã niêm phong của ván (longform.game)."""
+
+    BOX = (1404, 94, 1900, 662)
+    CLIP = 800
+
+    def __init__(self, plan):
+        self.evals, self.last, self.over = None, 0, False
+        if "_panel" in plan:
+            self.evals, self.nodes, self.last, self.over = plan["_panel"]
+        elif plan.get("engine_panel") and plan.get("history"):
+            from .longform import game, spec, after_search, evaluation
+            g = game(spec(plan["episode"]))
+            self.evals = [evaluation(*after_search(g, k)) for k in range(len(g["rows"]) + 1)]
+            self.nodes = g.get("nodes")
+
+    def value(self, k):
+        kind, v = self.evals[k]
+        return (self.CLIP if v > 0 else -self.CLIP) if kind == "mate" else max(-self.CLIP, min(self.CLIP, v))
+
+    def text(self, k):
+        kind, v = self.evals[k]
+        if kind == "mate":
+            # "BÍ · ĐỎ" dễ đọc thành Đỏ bị bí: ghi rõ bên nào chiếu bí.
+            who = "ĐỎ" if v > 0 else "ĐEN"
+            return (f"{who} ĐÃ CHIẾU BÍ" if self.over else f"{who} CÓ ĐƯỜNG BÍ"), COL[0] if v > 0 else COL[1]
+        x = round(v / 100, 1)
+        s = "0,0" if x == 0 else f"{x:+.1f}".replace(".", ",")
+        return s, cream if abs(v) < 30 else COL[0] if v > 0 else COL[1]
+
+    def draw(self, base, c, landed=True):
+        if self.evals is None:
+            return
+        if landed and c["kind"] in ("main", "pause"):
+            self.last = min(c["ply"], len(self.evals) - 1)
+            self.over = c["kind"] == "main" and not legal(c["after"])
+        k = self.last  # nhánh biến/quay lại: giữ điểm ván thật trước nhánh
+        l, t, r, b = self.BOX
+        d = ImageDraw.Draw(base)
+        d.rounded_rectangle(self.BOX, 14, fill=DARK, outline=gold, width=2)
+        label(d, (l + r) // 2, t + 26, "MÁY CHẤM · SAU NƯỚC VỪA ĐI", 22, gold)
+        s, col = self.text(k)
+        label(d, (l + r) // 2, t + 80, s, 56 if len(s) <= 6 else 42, col, 1)
+        side = self.evals[k][1]
+        verdict = "cân bằng" if self.evals[k][0] == "cp" and abs(side) < 30 else ("nghiêng Đỏ" if side > 0 else "nghiêng Đen")
+        if self.evals[k][0] == "mate":
+            verdict = "máy thấy thế thắng " + ("Đỏ" if side > 0 else "Đen")
+        label(d, (l + r) // 2, t + 128, f"Lượt {k}  •  {verdict}" if k else "Thế xuất phát  •  " + verdict, 28, cream, 1)
+        x0, x1, y0, y1 = l + 22, r - 22, t + 150, t + 174
+        mid = (x0 + x1) / 2 + self.value(k) / self.CLIP * (x1 - x0) / 2
+        d.rectangle((x0, y0, mid, y1), fill="#c2412f")
+        d.rectangle((mid, y0, x1, y1), fill="#2f7f93")
+        d.line(((x0 + x1) / 2, y0 - 4, (x0 + x1) / 2, y1 + 4), fill=cream, width=2)
+        gx0, gx1, gy0, gy1 = l + 26, r - 22, t + 206, b - 72
+        zero = (gy0 + gy1) / 2
+        span = max(12, k + 6)
+        d.rectangle((gx0, gy0, gx1, gy1), outline="#3b5566", width=1)
+        d.line((gx0, zero, gx1, zero), fill="#5d7684", width=1)
+        label(d, gx0 + 40, gy0 + 18, "Đỏ +", 24, COL[0], 1)
+        label(d, gx0 + 44, gy1 - 18, "Đen +", 24, COL[1], 1)
+        pts = [(gx0 + (gx1 - gx0) * j / span, zero - self.value(j) / self.CLIP * (gy1 - gy0) / 2 * 0.92) for j in range(k + 1)]
+        if len(pts) > 1:
+            d.line(pts, fill=gold, width=5, joint="curve")
+        x, y = pts[-1]
+        d.ellipse((x - 9, y - 9, x + 9, y + 9), fill=gold, outline=DARK, width=2)
+        if c.get("art") or c.get("comparison"):
+            return  # thẻ Tuyệt kỹ / so sánh biến phủ đáy bảng: bỏ hai dòng chú thích để không bị cắt chữ
+        label(d, (l + r) // 2, b - 44, "ĐỒ THỊ LỢI THẾ (điểm theo phía Đỏ)", 24, cream, 1)
+        label(d, (l + r) // 2, b - 16, f"Fairy-Stockfish NNUE • {round((self.nodes or 0) / 1e6, 1)} triệu nút/thế", 22, gold, 1)
+
+
+class Pip:
+    """Khung hoạt cảnh 3D (V6) chèn vào khung chân dung bên phải, đúng từng khung hình của timeline.
+
+    out/v5/<mã>.pip.json: [{"file": "out/v6/X.battle.mp4", "from": f0, "to": f1}] — file dựng bởi
+    python -m v6.make <mã> --from f0 --to f1 từ chính timeline này, nên khung i của file là khung f0 + i.
+    """
+
+    BOX = (1410, 100, 1895, 652)
+
+    def __init__(self, plan):
+        self.clips = []
+        path = OUT / f"{plan.get('episode', '')}.pip.json"
+        clips = plan.get("_clips")
+        if clips is None:
+            clips = json.loads(path.read_text()) if plan.get("episode") and path.exists() else []
+        for x in clips:
+            self.clips.append(dict(x, reader=None, index=-1, image=None))
+
+    def covers(self, f, n):
+        return next((x for x in self.clips if x["from"] < f + n and f < x["to"]), None)
+
+    def frame(self, x, f):
+        if x["reader"] is None:
+            x["container"] = av.open(str(x["file"]))
+            x["reader"] = x["container"].decode(video=0)
+        while x["index"] < f - x["from"]:
+            x["image"] = next(x["reader"]).to_image()
+            x["index"] += 1
+        return x["image"]
+
+    def paste(self, base, f, c=None):
+        x = self.covers(f, 1)
+        if x is None:
+            return
+        l, t, r, b = self.BOX
+        im = self.frame(x, f)
+        h = b - t - 46
+        w = round(im.width * h / im.height)
+        d = ImageDraw.Draw(base)
+        d.rectangle(self.BOX, fill=DARK)
+        from PIL import ImageEnhance
+        im = ImageEnhance.Contrast(ImageEnhance.Brightness(im).enhance(1.3)).enhance(1.08)  # cảnh 3D tối trên điện thoại
+        base.paste(im.resize((w, h), Image.Resampling.LANCZOS), ((l + r - w) // 2, t))
+        d.rectangle((l, b - 44, r, b), fill="#05101a")
+        tag = "HOẠT CẢNH 3D · MINH HỌA NƯỚC VỪA ĐI"
+        label(d, (l + r) // 2, b - 22, tag, min(26, int((r - l - 16) * 26 / font(26, 1).getlength(tag))), gold, 1)
+
+
+class Left3D:
+    """Chiến trường 3D (V6) ở cột trái, thay huy hiệu kỳ thủ, cho MỌI nước của ván thật.
+
+    out/v5/<mã>.left3d.json: [{"file", "from", "to", "ply", "kind"}] do klib.ldt battle3d dựng từ chính timeline
+    này, nên khung i của tệp là khung from + i (va chạm 3D trùng hit_frame của bàn 2D, lệch ≤ 1 khung).
+    Giữa hai nước giữ khung cuối của nước gần nhất; cảnh nhánh máy để cột trái cho bàn thế gốc V5.
+    Khung luôn có nhãn MINH HỌA 3D (phần 3D là minh họa nghệ thuật, không phải ảnh tư liệu).
+    """
+
+    BOX = (15, 92, 519, 660)
+    BAND = 42
+
+    def __init__(self, plan):
+        self.clips = []
+        path = OUT / f"{plan.get('episode', '')}.left3d.json"
+        clips = plan.get("_left")
+        if clips is None:
+            clips = json.loads(path.read_text()) if plan.get("episode") and path.exists() else []
+        for x in sorted(clips, key=lambda x: x["from"]):
+            self.clips.append(dict(x, reader=None, index=-1, image=None, edges=None))
+
+    def __bool__(self):
+        return bool(self.clips)
+
+    def covers(self, f, n):
+        return next((x for x in self.clips if x["from"] < f + n and f < x["to"]), None)
+
+    def frame(self, x, f):
+        if x["reader"] is None:
+            x["container"] = av.open(str(ROOT / x["file"]))
+            x["reader"] = x["container"].decode(video=0)
+        while x["index"] < f - x["from"]:
+            x["image"] = next(x["reader"]).to_image()
+            x["index"] += 1
+        return x["image"]
+
+    def edges(self, x):
+        if x["edges"] is None:
+            with av.open(str(ROOT / x["file"])) as box:
+                first = last = None
+                for fr in box.decode(video=0):
+                    last = fr.to_image()
+                    first = first or last
+            x["edges"] = (first, last)
+        return x["edges"]
+
+    def paste(self, base, f, c=None):
+        if not self.clips or (c is not None and c["kind"] == "variation"):
+            return
+        x = self.covers(f, 1)
+        if x is not None:
+            im = self.frame(x, f)
+            tag = "MINH HỌA 3D · TOÀN CẢNH TRẬN" if x["kind"] == "intro" else f"MINH HỌA 3D · LƯỢT {x['ply']} · NƯỚC THẬT"
+        else:
+            before = [y for y in self.clips if y["to"] <= f]
+            if before:
+                y = before[-1]
+                im = self.edges(y)[1]
+                tag = "MINH HỌA 3D · THẾ XUẤT PHÁT" if y["kind"] == "intro" else f"MINH HỌA 3D · THẾ SAU LƯỢT {y['ply']}"
+            else:
+                im, tag = self.edges(self.clips[0])[0], "MINH HỌA 3D · THẾ XUẤT PHÁT"
+        from PIL import ImageEnhance
+        l, t, r, b = self.BOX
+        d = ImageDraw.Draw(base)
+        d.rectangle(self.BOX, fill=DARK)
+        im = ImageEnhance.Contrast(ImageEnhance.Brightness(im).enhance(1.28)).enhance(1.08)  # cảnh 3D tối trên điện thoại
+        w, h = r - l, b - t - self.BAND
+        if im.size != (w, h):
+            im = im.resize((w, h), Image.Resampling.LANCZOS)
+        base.paste(im, (l, t))
+        d.rectangle((l, b - self.BAND, r, b), fill="#05101a")
+        d.rectangle(self.BOX, outline=gold, width=2)
+        label(d, (l + r) // 2, b - self.BAND // 2, tag, min(25, int((r - l - 20) * 25 / font(25, 1).getlength(tag))), gold, 1)
+
+
+def frames(plan, c, pip=None, engine=None):
     vertical = plan.get("format") == "short"
     base = upright(plan, c) if vertical else banner(plan, c)
     at = table(c)
     stop = c["to_frame"] - c["from_frame"]
     end = at(28)
+    scaled = end.resize((1008, 1116), Image.Resampling.BILINEAR) if vertical else None
     h = 0
     comparison = None
     while h < stop:
@@ -468,6 +720,8 @@ def frames(plan, c):
         n = 1 if c["move"] and h < 22 else min(5 if vertical else 6, stop - h)
         if c["move"] and h == 22:
             n = min(6, stop - h)
+        if pip is not None and pip.covers(f, n):
+            n = 1
         for j in (0, 1):
             lead = int(c["before"].split()[1] == "b")
             act = (2 if 6 <= h < 23 else 1 if h < 36 else 0) if c["move"] and lead == j else 0
@@ -478,6 +732,12 @@ def frames(plan, c):
                 base.paste(character(plan, j, tick, act, True), (42 + 740 * j, 79))
             else:
                 base.paste(character(plan, j, tick, act), (13 + j * 1384, 98))
+        if engine is not None and not vertical:
+            engine.draw(base, c, not c["move"] or h >= HIT)
+        if plan.get("style") and not vertical:
+            from .stage import flourish
+
+            flourish(base, plan, c, h)
         if comparison is not None:
             base.paste(comparison, (1412, 456))
         elif c.get("comparison"):
@@ -492,12 +752,45 @@ def frames(plan, c):
                 gold,
             )
             for k, (move, cp) in enumerate(c["comparison"]):
-                label(d, 1575, 527 + 46 * k, note(c["root"], move), 32)
+                if plan.get("style"):
+                    label(d, 1478, 527 + 46 * k, (c.get("labels") or ["Gốc", "Biến"])[k], 23, gold)
+                    label(d, 1641, 527 + 46 * k, note(c["root"], move), 28)
+                else:
+                    label(d, 1575, 527 + 46 * k, note(c["root"], move), 32)
                 label(d, 1802, 527 + 46 * k, f"{cp:+d}", 32, BRANCH if cp > 0 else COL[0])
+            if plan.get("format") == "sample":
+                label(d, 1653, 621, "Fairy NNUE    •    Độ sâu 21", 23, gold)
             comparison = base.crop((1412, 456, 1895, 653))
-        canvas(plan, base, at(h) if h < 28 else end)
+        moving = c["move"] and h < 28
+        if vertical and not moving:
+            base.paste(scaled, (36, 342))
+        else:
+            canvas(plan, base, at(h) if moving else end)
+        if pip is not None:
+            pip.paste(base, f, c)
         yield base, n
         h += n
+
+
+def marked_actors(mark, image, base):
+    """Chỉ nhân vật đổi khi bàn đã dừng. Đọc thêm hai ô cho bộ lọc XQW1."""
+    if image.size == (1920, 1080):
+        # Nhân vật 510×565 ở (13,98) và (1397,98).
+        patches = ((0, 16, 0, 19, 0, 570, 70, 690),
+                   (32, 48, 0, 19, 1350, 1920, 70, 690))
+    elif image.size == (1080, 1920):
+        # Nhân vật 256×204 ở (42,79) và (782,79).
+        patches = ((0, 10, 0, 10, 0, 330, 0, 330),
+                   (17, 27, 0, 10, 750, 1080, 0, 330))
+    else:
+        return mark.apply(image)
+    current = base.copy()
+    for i, j, top, bottom, x0, x1, y0, y1 in patches:
+        x, y = i * 40, top * 40
+        rect = image.crop((x, y, j * 40, bottom * 40))
+        tile = mark._apply(rect, mark.target[top:bottom, i:j])
+        current.paste(tile.crop((x0 - x, y0 - y, x1 - x, y1 - y)), (x0, y0))
+    return current
 
 
 def encode(plan, tmp, watermark=None):
@@ -513,11 +806,21 @@ def encode(plan, tmp, watermark=None):
             "x264-params": "colorprim=bt709:transfer=bt709:colormatrix=bt709",
         }
         count = 0
+        pip = Left3D(plan) or Pip(plan)
+        engine = Engine(plan)
         for i, c in enumerate(plan["scenes"]):
-            for im, n in frames(plan, c):
+            start = count
+            base = None
+            for im, n in frames(plan, c, pip, engine):
                 if watermark is not None:
-                    im = watermark.apply(im)
-                v = av.VideoFrame.from_ndarray(np.asarray(im), format="rgb24").reformat(
+                    if base is None:
+                        im = watermark.apply(im)
+                        if (not plan.get("style") and not pip.clips and engine.evals is None
+                                and (not c.get("move") or count - start >= 28)):
+                            base = im
+                    else:
+                        im = marked_actors(watermark, im, base)
+                v = av.VideoFrame.from_numpy_buffer(np.asarray(im), format="rgb24").reformat(
                     format="yuv420p", dst_colorspace="ITU709"
                 )
                 for _ in range(n):
@@ -531,15 +834,30 @@ def encode(plan, tmp, watermark=None):
             out.mux(p)
 
 
-def render(src, preview=False):
+def render(src, preview=False, *, jobs=None):
+    from .render_cache import locked
+
+    work = CACHE / "render" / src.stem
+    with locked(work):
+        return _render(src, preview, jobs, work)
+
+
+def _render(src, preview, jobs, work):
+    from .parallel import cached_sound, early_pool, encode_v5, reserve
+    from .audio_mux import mux, soundtrack
+
     start = time.monotonic()
+    from .namegate import pre
+
+    pre(src)  # QA Gate trước render: tên MC không được có trong bất kỳ chữ/lời nào của plan
     plan = json.loads(src.read_text())
+    require(not {"_panel", "_clips", "_played", "_left"}.intersection(plan), "Dữ liệu bảng máy và clip phải do bộ dựng cấp")
     if not preview:
         load_owner()  # Fail before expensive work if private configuration is absent.
         require(not src.with_suffix(".mp4").exists() and not src.with_suffix(".copyright.json").exists(), "Bản dựng đã tồn tại")
     tmp = CACHE / (src.stem + ".mp4")
     wav = tmp.with_suffix(".wav")
-    sound(plan, wav)
+    audio_cached = cached_sound(plan, wav, work)
     audio_done = time.monotonic()
     save(src.with_suffix(".timeline.json"), plan)
     src.with_suffix(".srt").write_text(subtitles(plan["scenes"]))
@@ -551,27 +869,21 @@ def render(src, preview=False):
                     break
             frame.save(CACHE / f"preview{i}.jpg", quality=93)
         return
-    if plan.get("format"):
-        from .videoqa import sequence
-        from .audit import audit
-        from . import OUT
+    with (soundtrack(wav, work, jobs) as sound_job,
+          early_pool(work / "parts", plan["frames"], len(plan["scenes"]), jobs) as pool):
+        if plan.get("format"):
+            from .videoqa import sequence
+            from .preview import source
 
-        sequence(plan, audit(OUT / plan["source"]))
-    checked = time.monotonic()
-    raw = register(src.stem)
-    encode(plan, tmp, Watermark(raw, *image_size(plan)))
+            sequence(plan, source(plan))
+        checked = time.monotonic()
+        raw = reserve(work, src.stem)
+        segments = encode_v5(plan, tmp, raw, work / "parts", jobs=jobs, pool=pool)
     encoded = time.monotonic()
     final = src.with_suffix(".mp4")
     with tempfile.TemporaryDirectory(dir=src.parent) as folder:
         marked = Path(folder) / "sealed.mp4"
-        subprocess.run(
-            [
-                "ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-i", str(wav),
-                "-c:v", "copy", "-c:a", "aac", "-ar", "48000", "-b:a", "160k",
-                "-movflags", "+faststart", str(marked),
-            ],
-            check=True,
-        )
+        aac_cached = mux(tmp, wav, marked, sound_job)
         muxed = time.monotonic()
         evidence = seal(marked, raw, src.stem)
         os.link(marked, final)  # atomic no-overwrite promotion on same filesystem
@@ -582,6 +894,9 @@ def render(src, preview=False):
         src.with_suffix(".timing.json"),
         dict(
             mix=audio_done - start,
+            audio_cached=audio_cached,
+            aac_cached=aac_cached,
+            segments=segments,
             proof=checked - audio_done,
             animation_encode=encoded - checked,
             mux=muxed - encoded,

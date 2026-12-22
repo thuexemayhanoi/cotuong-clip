@@ -1,0 +1,114 @@
+{
+ "id": "TH14",
+ "red": {
+  "name": "Vương Gia Lương",
+  "zh": "王嘉良",
+  "team": "Hắc Long Giang"
+ },
+ "black": {
+  "name": "Hồ Vinh Hoa",
+  "zh": "胡荣华",
+  "team": "Thượng Hải"
+ },
+ "event": "Giải cá nhân toàn quốc Trung Quốc năm 1974",
+ "event_zh": "1974年全国象棋个人赛",
+ "year": 1974,
+ "date": null,
+ "place": "Thành Đô",
+ "round": null,
+ "result": "1-0",
+ "moves": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "g6g5",
+  "i0h0",
+  "i9h9",
+  "h0h6",
+  "b9c7",
+  "c3c4",
+  "h7i7",
+  "h6g6",
+  "i7i8",
+  "b0c2",
+  "f9e8",
+  "a0a1",
+  "i8g8",
+  "g6f6",
+  "g9e7",
+  "c2d4",
+  "a9a8",
+  "d4c6",
+  "b7b3",
+  "a1d1",
+  "a8d8",
+  "c6e7",
+  "g8f8",
+  "d1d8",
+  "f8d8",
+  "c4c5",
+  "h9f9",
+  "f6h6",
+  "d8d7",
+  "c5c6",
+  "c9e7",
+  "c6c7",
+  "d7d6",
+  "h6h4",
+  "f9f5",
+  "g3g4",
+  "d6c6",
+  "g4g5",
+  "f5g5",
+  "h4b4",
+  "b3d3",
+  "g2f4",
+  "d3i3",
+  "f4e6",
+  "g7e6",
+  "e2e6",
+  "g5g6",
+  "b4e4",
+  "c6b6",
+  "c7d7",
+  "g6g0",
+  "d7e7",
+  "i3i0",
+  "e7e8",
+  "e9e8",
+  "e6c6"
+ ],
+ "sources": [
+  {
+   "site": "wxf.ca",
+   "url": "https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb",
+   "note": "Kho 43.878 ván cao thủ lấy từ wxf.ca, bản sao trong wukong-xiangqi (MIT), tệp games_html/7183.html: Chinese National Champion 1974, China-HeilongJiang WANG JiaLiang (W) China-Shanghai HU RongHua, 59 lượt.",
+   "moves": "h2e2h9g7h0g2g6g5i0h0i9h9h0h6b9c7c3c4h7i7h6g6i7i8b0c2f9e8a0a1i8g8g6f6g9e7c2d4a9a8d4c6b7b3a1d1a8d8c6e7g8f8d1d8f8d8c4c5h9f9f6h6d8d7c5c6c9e7c6c7d7d6h6h4f9f5g3g4d6c6g4g5f5g5h4b4b3d3g2f4d3i3f4e6g7e6e2e6g5g6b4e4c6b6c7d7g6g0d7e7i3i0e7e8e9e8e6c6",
+   "ends_at": 59,
+   "result": "1-0"
+  },
+  {
+   "site": "xiangqiqipu.com",
+   "url": "https://www.xiangqiqipu.com/Category/View-12430.html",
+   "note": "Trang xiangqiqipu.com View-12430 (第36局：中炮过河车对屏风马平炮兑车 王嘉良先胜胡荣华); DhtmlXQ tải trực tiếp (robots.txt cho phép, crawl-delay 120 giây): date 1974-07-27, place 成都, round 胡荣华妙局精萃, red 黑龙江王嘉良; 59 lượt. Không chép chú thích.",
+   "moves": "h2e2h9g7h0g2g6g5i0h0i9h9h0h6b9c7c3c4h7i7h6g6i7i8b0c2f9e8a0a1i8g8g6f6g9e7c2d4a9a8d4c6b7b3a1d1a8d8c6e7g8f8d1d8f8d8c4c5h9f9f6h6d8d7c5c6c9e7c6c7d7d6h6h4f9f5g3g4d6c6g4g5f5g5h4b4b3d3g2f4d3i3f4e6g7e6e2e6g5g6b4e4c6b6c7d7g6g0d7e7i3i0e7e8e9e8e6c6",
+   "ends_at": 59,
+   "result": "1-0"
+  }
+ ],
+ "context": [
+  {
+   "text": "Giải năm 1974 tổ chức tại Thành Đô; nhất Hồ Vinh Hoa, nhì Dương Quan Lân, ba Triệu Khánh Các, năm Vương Gia Lương.",
+   "url": "http://m.gdchess.com/Show.asp?id=15539"
+  },
+  {
+   "text": "Năm 1974 Hồ Vinh Hoa vô địch với 13 thắng, 1 hòa, 2 thua ở vòng chung kết 16 vòng.",
+   "url": "https://baike.baidu.com/item/%E5%85%A8%E5%9B%BD%E8%B1%A1%E6%A3%8B%E4%B8%AA%E4%BA%BA%E9%94%A6%E6%A0%87%E8%B5%9B/12757924"
+  }
+ ],
+ "notes": [
+  "Nguồn thứ hai: wxf 7183: 59 lượt | nguồn đọc được 59 lượt | trùng 59 | lệch đầu tiên None | dừng đọc None. Trang ghi nguồn là sách (trường event/round), không ghi lấy từ wxf.ca hay xqipu.",
+  "Ngày, vòng đấu chỉ có ở một nguồn nên không nêu trong lời bình.",
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn. Chủ kênh cần duyệt mục nguồn trong LICENSE_REGISTER.md trước phát hành."
+ ]
+}

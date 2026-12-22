@@ -5,6 +5,7 @@ from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
 from . import OUT, digest
 from .audit import require
+from . import namegate
 from .import_game import APPROVED, EVIDENCE
 
 MOVIES = ("PV01", "S02", "S03", "S04")
@@ -45,6 +46,7 @@ def bundle():
         quality = json.loads(base.with_suffix(".qa.json").read_text())
         meta = json.loads(base.with_suffix(".seo.json").read_text())
         sha = digest(base.with_suffix(".mp4"))
+        require(namegate.passed(base.with_suffix(".mp4")), "QA Gate tên MC chưa PASS: " + k)
         require(sha == quality["sha256"] == meta["sha256"], "Sai phim " + k)
         require(meta["thumbnail_sha256"] == digest(base.with_suffix(".jpg")), "Sai bìa")
         for ext, key in [(".srt", "srt"), (".json", "script"), (".timeline.json", "timeline")]:

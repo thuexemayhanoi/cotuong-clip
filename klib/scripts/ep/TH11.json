@@ -1,0 +1,180 @@
+{
+ "code": "TH11",
+ "source": "history/TH11",
+ "history": "TH11",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Ngân Xuyên 1965: Vương Gia Lương hạ Dương Quan Lân bằng đường xe nào?",
+ "opening": "",
+ "seconds": [
+  1020,
+  1500
+ ],
+ "want": 1200,
+ "chapters": {
+  "0": "Ngân Xuyên năm ấy",
+  "1": "Pháo đầu khai cuộc",
+  "12": "Pháo Đen vượt sông",
+  "19": "Tốt Đỏ dồn lên",
+  "23": "Đổi xe giữa trận",
+  "29": "Mã đổi mã",
+  "33": "Pháo Đỏ vượt ải",
+  "43": "Xe Đỏ chọc sâu",
+  "47": "Xe Đỏ đoạt pháo",
+  "51": "Chiếu đáy hụt đà",
+  "57": "Xe Đen chiếu lặp",
+  "70": "Xe Đen lùi sâu",
+  "75": "Xe Đỏ dồn chiếu",
+  "80": "Pháo Đen ăn tốt",
+  "85": "Cô kiếm vây cung",
+  "89": "Sĩ cuối rời bàn"
+ },
+ "windows": [
+  [
+   23,
+   28
+  ],
+  [
+   31,
+   36
+  ],
+  [
+   43,
+   48
+  ],
+  [
+   51,
+   56
+  ],
+  [
+   70,
+   75
+  ],
+  [
+   84,
+   89
+  ]
+ ],
+ "branches": {
+  "23": {
+   "line": [
+    "f4f5",
+    "c6c5"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 4 tiến 1, máy cho thấy biến thử này khác hẳn ván thật.",
+    "Đen đáp Tốt 3 tiến 1, theo máy thế cờ lật ngược và nghiêng hẳn về Đen."
+   ],
+   "back": "Trở lại ván thật, Xe 4 bình 3 ăn tốt mới là nước máy chọn."
+  },
+  "27": {
+   "line": [
+    "c4c5",
+    "h9h4"
+   ],
+   "text": [
+    "Nếu thay bằng Tốt 7 tiến 1, máy thử một hướng đi chậm rãi hơn.",
+    "Đen đáp Xe 8 tiến 5, theo máy thế cờ chỉ còn nhích nhẹ về Đỏ."
+   ],
+   "back": "Quay về ván thật, Xe 2 tiến 5 ăn xe giữ ưu thế lớn hơn nhiều."
+  },
+  "33": {
+   "line": [
+    "a4a5",
+    "a6a5"
+   ],
+   "text": [
+    "Nếu thay bằng Tốt 9 tiến 1, máy cho thấy Đỏ bỏ lỡ miếng ăn mã.",
+    "Đen đáp Tốt 1 tiến 1, theo máy thế cờ chỉ còn nhích nhẹ về Đỏ."
+   ],
+   "back": "Ván thật thì khác, Pháo 5 tiến 4 ăn mã và chiếu tướng."
+  },
+  "43": {
+   "line": [
+    "g1g3",
+    "h9g7"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo 3 tiến 2, máy cho thấy Đỏ đánh mất đà tấn công.",
+    "Đen đáp Mã 8 tiến 7, theo máy thế cờ chỉ còn nhích nhẹ về Đỏ."
+   ],
+   "back": "Trong ván thật, Xe 8 tiến 3 đẩy ưu thế của Đỏ lên rõ rệt."
+  },
+  "46": {
+   "line": [
+    "g7h5",
+    "e4e5"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 7 tiến 8, máy cho thấy Đen đỡ thiệt hơn ván thật.",
+    "Đỏ đáp Tốt 5 tiến 1, theo máy Đỏ vẫn hơn hẳn nhưng khoảng cách hẹp lại."
+   ],
+   "back": "Trong ván thật, Pháo 2 bình 5 ăn tốt và bị máy gắn nhãn nước kém chính xác."
+  },
+  "47": {
+   "line": [
+    "e0e1",
+    "b5b3"
+   ],
+   "text": [
+    "Nếu thay bằng Tướng 5 tiến 1, máy cho thấy Đỏ bỏ qua khẩu pháo trước mặt.",
+    "Đen đáp Xe 2 tiến 2, theo máy thế cờ đảo chiều, nghiêng về Đen."
+   ],
+   "back": "Về ván thật, Xe 8 bình 1 ăn pháo, đúng nước máy chọn."
+  },
+  "52": {
+   "line": [
+    "e7c9",
+    "b9c9"
+   ],
+   "text": [
+    "Nếu thay bằng Tượng 5 thoái 3, máy cho thấy cung Đen hở hơn nhiều.",
+    "Đỏ đáp Xe 8 bình 7, theo máy thế cờ nghiêng hẳn về Đỏ."
+   ],
+   "back": "Ván thật, Sĩ 5 thoái 4 giải chiếu, đúng nước máy chọn."
+  },
+  "53": {
+   "line": [
+    "b9b7",
+    "e7c9"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 8 thoái 2, máy cho thấy Đỏ giữ ưu thế tốt hơn.",
+    "Đen đáp Tượng 5 thoái 3, theo máy Đỏ vẫn hơn rõ rệt."
+   ],
+   "back": "Trở lại ván thật, Mã 7 tiến 6 được máy chấm là nước kém chính xác."
+  },
+  "55": {
+   "line": [
+    "d3f2",
+    "g1g3"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 6 thoái 4, máy cho thấy Đỏ còn giữ được lợi thế.",
+    "Đen đáp Xe 7 thoái 2, theo máy thế cờ vẫn nghiêng rõ về Đỏ."
+   ],
+   "back": "Ván thật, Mã 6 tiến 5 khiến thế cờ theo máy về gần cân bằng."
+  },
+  "84": {
+   "line": [
+    "g5e5",
+    "g0e2"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 7 bình 5, máy cho thấy Đen chống đỡ được tốt hơn.",
+    "Đỏ đáp Tượng 3 tiến 5, theo máy Đỏ vẫn nghiêng hẳn nhưng bớt áp đảo."
+   ],
+   "back": "Quay về ván thật, Mã 7 thoái 5 bị máy chấm là sai lầm."
+  },
+  "88": {
+   "line": [
+    "g5g9",
+    "b9d9"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 7 thoái 4, máy cho thấy cung Đen càng nguy hiểm.",
+    "Đỏ đáp Xe 8 bình 6, máy thấy chiếu bí, có lợi cho Đỏ."
+   ],
+   "back": "Về ván thật, Xe 7 bình 1 được máy chấm là nước kém chính xác."
+  }
+ }
+}

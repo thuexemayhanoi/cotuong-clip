@@ -1,0 +1,178 @@
+{
+ "code": "TH01",
+ "source": "history/TH01",
+ "history": "TH01",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Cậu bé 15 tuổi hạ nhà vô địch 3 kỳ: ván cờ có thật năm 1960",
+ "opening": "Pháo đầu; Đen tiến Pháo chặn đường Xe",
+ "seconds": [
+  1050,
+  1500
+ ],
+ "chapters": {
+  "0": "Kỳ phổ năm 1960",
+  "7": "Pháo chặn đường Xe",
+  "11": "Pháo bắn qua ngòi",
+  "17": "Nước Tốt định mệnh",
+  "19": "Đổi Xe xuyên bàn",
+  "28": "Thế cờ đổi chủ",
+  "37": "Lợi thế dồn về Đen",
+  "56": "Kỵ binh vây cung",
+  "76": "Tượng Đỏ rời bàn",
+  "82": "Xe Đen ăn Mã",
+  "90": "Tàn cuộc Xe Tốt",
+  "104": "Tốt Đen tiến bước",
+  "123": "Tốt Đỏ chạy biên",
+  "137": "Chiếu qua chiếu lại",
+  "145": "Lưới bí khép lại"
+ },
+ "windows": [
+  [
+   19,
+   23
+  ],
+  [
+   59,
+   64
+  ],
+  [
+   82,
+   83
+  ],
+  [
+   90,
+   93
+  ],
+  [
+   137,
+   141
+  ],
+  [
+   145,
+   150
+  ]
+ ],
+ "branches": {
+  "17": {
+   "line": [
+    "d4e6",
+    "g7e6"
+   ],
+   "text": [
+    "Nếu thay Tốt 7 tiến 1 bằng Mã 6 tiến 5, máy cho thấy Mã Đỏ nhảy thẳng vào trung lộ.",
+    "Đen đáp Mã 7 tiến 5, và theo máy thế cờ vẫn nhích nhẹ về Đỏ."
+   ],
+   "back": "Nhưng trong ván thật, Tốt 7 tiến 1 đã được đi, và cán cân bắt đầu đổi chiều."
+  },
+  "28": {
+   "line": [
+    "f5d4",
+    "h0g2"
+   ],
+   "text": [
+    "Nếu thay Tốt 5 tiến 1 bằng Mã 6 tiến 4, máy cho thấy Mã Đen tiếp tục áp sát.",
+    "Đỏ đáp Mã 2 tiến 3, và theo máy Đen vẫn giữ lợi thế rõ."
+   ],
+   "back": "Trở lại ván thật, Tốt Đen đã tiến và thế cờ gần cân bằng trở lại."
+  },
+  "37": {
+   "line": [
+    "h2h9",
+    "e8f9"
+   ],
+   "text": [
+    "Nếu thay Pháo 2 tiến 2 bằng Pháo 2 tiến 7, máy cho thấy Pháo Đỏ đánh thẳng xuống đáy.",
+    "Đen đáp Sĩ 5 thoái 6, theo máy Đen chỉ còn hơn nhẹ."
+   ],
+   "back": "Ván thật lại đi Pháo 2 tiến 2, và lợi thế Đen nở rộng."
+  },
+  "45": {
+   "line": [
+    "g3f1",
+    "b4b5"
+   ],
+   "text": [
+    "Nếu thay Tượng 5 tiến 3 bằng Mã 3 thoái 4, máy cho thấy Đỏ giữ được thế phòng thủ.",
+    "Đen đáp Xe 2 thoái 1, theo máy thế cờ chỉ hơi nghiêng về Đen."
+   ],
+   "back": "Trong ván thật, Tượng Đỏ đã ăn Tốt và cán cân nghiêng mạnh về Đen."
+  },
+  "47": {
+   "line": [
+    "h9h3",
+    "b3e3"
+   ],
+   "text": [
+    "Nếu thay Mã 3 thoái 5 bằng Pháo 2 thoái 6, máy cho thấy Pháo Đỏ lui về che chắn.",
+    "Đen đáp Pháo 2 bình 5, Đen vẫn hơn rõ nhưng khoảng cách hẹp hơn."
+   ],
+   "back": "Ván thật đi Mã 3 thoái 5, và máy nghiêng hẳn về Đen."
+  },
+  "57": {
+   "line": [
+    "e6e3",
+    "a2b0"
+   ],
+   "text": [
+    "Nếu thay Xe 8 bình 6 bằng Pháo 5 thoái 3, máy cho thấy cửa phòng thủ bị bỏ ngỏ.",
+    "Đen đáp Mã 1 tiến 2, và theo máy thế Đỏ sụp hẳn."
+   ],
+   "back": "Vì vậy Xe 8 bình 6 trong ván thật là nước giữ thế hay."
+  },
+  "59": {
+   "line": [
+    "d6d7",
+    "e3e6"
+   ],
+   "text": [
+    "Nếu thay Pháo 5 thoái 3 bằng Tốt 6 tiến 1, máy thử biến Đỏ không ăn Pháo.",
+    "Đen đáp Pháo 5 thoái 3, và theo máy Đỏ thua thế rất nặng."
+   ],
+   "back": "Trong ván thật, Pháo Đỏ đã ăn Pháo Đen đúng lúc."
+  },
+  "71": {
+   "line": [
+    "e0d0",
+    "c1d3"
+   ],
+   "text": [
+    "Nếu thay Xe 6 thoái 2 bằng Tướng 5 bình 6, máy cho thấy Tướng Đỏ tự rời trung lộ.",
+    "Đen đáp Mã 3 thoái 4, theo máy Đỏ gần như hết đường chống đỡ."
+   ],
+   "back": "Trong ván thật, Xe 6 thoái 2 đã chặn được đòn ấy."
+  },
+  "82": {
+   "line": [
+    "g4i4",
+    "a1a2"
+   ],
+   "text": [
+    "Nếu thay Xe 7 bình 5 bằng Xe 7 bình 9, máy cho thấy Xe Đen chưa vội ăn Mã.",
+    "Đỏ đáp Xe 9 tiến 1, theo máy lợi thế Đen còn lớn hơn hẳn."
+   ],
+   "back": "Còn trong ván thật, Xe Đen đã chọn ăn Mã ngay."
+  },
+  "123": {
+   "line": [
+    "e7e5",
+    "e9d9"
+   ],
+   "text": [
+    "Nếu thay Tốt 9 tiến 1 bằng Xe 5 thoái 2, máy cho thấy Xe Đỏ lui về giữ trung lộ.",
+    "Đen đáp Tướng 5 bình 4, Đen vẫn hơn nhưng khoảng cách hẹp hơn."
+   ],
+   "back": "Ván thật, Tốt 9 của Đỏ vẫn tiếp tục chạy."
+  },
+  "125": {
+   "line": [
+    "a5b5",
+    "f3f2"
+   ],
+   "text": [
+    "Nếu Đỏ đi Tốt 9 bình 8 thay cho Xe 5 thoái 5, đó là biến máy thử.",
+    "Đen đáp Tốt 6 tiến 1, và máy thấy ngay đường chiếu bí có lợi cho Đen."
+   ],
+   "back": "Vì vậy nước Xe 5 thoái 5 trong ván thật là nước giữ thế tốt hơn."
+  }
+ }
+}

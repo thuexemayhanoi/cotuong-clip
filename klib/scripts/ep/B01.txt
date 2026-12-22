@@ -1,0 +1,222 @@
+0|A|Xe đỏ đứng ngay trong tầm Mã đen, ăn được ngay lập tức, vậy Đen có dám ăn hay không?
+0|A|Chào mừng chư vị đến với Kỳ Đài Phong Vân, hôm nay chúng ta cùng nhau giải một thế cờ.
+0|A|Đây là một trận AI đấu AI, Xích Long cầm quân Đỏ, còn Huyền Cơ cầm quân Đen.
+0|A|Cả Xích Long lẫn Huyền Cơ đều là Fairy-Stockfish NNUE, mỗi nước được suy tính 1300000 nút.
+0|A|Sau thế xuất phát, máy tự chọn mọi nước đi, không có bàn tay người nào can thiệp vào ván cờ.
+0|A|Xin nói rõ với chư vị, đây là thế tự dựng, không phải một ván đấu được đánh trọn từ nước đầu tiên.
+0|A|Chúng tôi giữ nguyên 40 lượt đầu của một ván tập AI đấu AI nằm trong kho của kênh.
+0|A|Ở lượt 41 của ván tập gốc, máy đã chọn nước Xe 7 tiến 2 cho quân Đỏ.
+0|A|Chúng tôi thay nước ấy bằng Pháo 6 bình 7, và thế cờ trước mắt chư vị chính là kết quả.
+0|A|Theo khảo sát của máy, Pháo 6 bình 7 không phải nước hỏng, chỉ kém nước tốt nhất một chút mà thôi.
+0|A|Giờ xin chư vị nhìn kỹ bàn cờ, Xe Đỏ ở lộ 7 đang đứng trọn trong tầm Mã Đen.
+0|A|Ngay phía sau chiếc Xe ấy, trên cùng một cột dọc, là khẩu Pháo đỏ vừa bình sang.
+0|A|Nhìn xuống hàng đáy của Đen, cuối cột dọc đó là Tượng Đen, cạnh Tượng là Sĩ, rồi đến Tướng Đen ở giữa.
+0|A|Đến lượt Đen đi, mục tiêu của Đen là tìm nước bền nhất, không để Đỏ có cơ hội trừng phạt.
+0|B|Một chiếc Xe nằm chờ sẵn, như món quà gói kỹ đặt ngay giữa con đường giang hồ!
+0|B|Nhưng quà cho không trong cờ thế, nhiều khi bên trong lại giấu một lưỡi dao sắc lạnh.
+0|A|Bây giờ, xin chư vị tạm dừng video và tự chọn đáp án cho riêng mình trước khi xem lời giải.
+0|A|Câu hỏi đầu tiên là Đen có nên dùng Mã ăn chiếc Xe đỏ kia hay không.
+0|A|Câu hỏi tiếp theo là nếu không ăn Xe, thì Đen nên đi nước nào để giữ thế an toàn.
+0|A|Hãy ghi đáp án vào phần bình luận, rồi mở lại video để xem máy trả lời ra sao.
+0|A|Sau câu đố này, máy còn đánh tiếp 152 lượt, nên chư vị sẽ thấy cả hệ quả về sau.
+1|A|Hết giờ suy nghĩ, ở hiệp 21, máy đã khảo sát toàn bộ 36 nước hợp lệ của Đen.
+1|A|Trong 5 nước tốt nhất máy chấm, Tướng 5 bình 6 và Tượng 3 tiến 1 đứng ở đầu bảng.
+1|B|Còn nước Mã 2 tiến 3 ăn Xe mà có lẽ nhiều chư vị đã chọn thì sao đây?
+1|B|Nước ăn Xe ấy hoàn toàn không có mặt trong 5 nước tốt nhất của máy!
+1|B|Hãy thử đáp án tham quân trước, Huyền Cơ vung Mã 2 tiến 3 ăn gọn chiếc Xe đỏ.
+1|A|Mã đen nhảy vào đúng ô của Xe, nên chính con Mã ấy lại trở thành ngòi cho Pháo đỏ.
+1|B|Xích Long đáp Pháo 7 tiến 7, Pháo bắn qua ngòi Mã, ăn luôn Tượng ở hàng đáy!
+1|B|Rồi Pháo chiếu thẳng Tướng qua ngòi là Sĩ, Đen không còn nước giải, máy thấy chiếu bí ngay!
+1|B|Vậy chiếc Xe kia không phải món quà, mà là mồi nhử đặt ngay trước họng Pháo đỏ.
+1|B|Ván thật, Huyền Cơ chọn Tướng 5 bình 6, né khỏi đường Pháo và để nguyên chiếc Xe ở đó.
+1|A|Sau nước đi điềm tĩnh này, máy chấm thế cờ nhích nhẹ về phía Đen.
+1|A|Bài học đáng nhớ là quân cho không mà đối phương đặt sẵn Pháo phía sau, hãy đếm ngòi trước khi ăn.
+1|A|Nếu chư vị chọn Tướng 5 bình 6 hoặc Tượng 3 tiến 1, xin chúc mừng, chư vị đã nghĩ giống máy.
+2|A|Xích Long giờ mới đi Xe 7 tiến 2, đúng nước máy từng chọn trong ván tập gốc.
+2|B|Nước đi bị gạt bỏ ở lượt 41 nay quay trở lại, nhưng bàn cờ đã khác hẳn rồi!
+2|A|Chiếc Xe tiến sâu hơn vào sân Đen, còn máy vẫn chấm thế cờ nhích nhẹ về Đen.
+3|B|Huyền Cơ ra đòn trước, Xe 8 bình 4 ăn gọn con Mã đỏ ngay giữa trận!
+3|A|Lúc này Đỏ còn 1 xe, 1 mã, 2 pháo, 4 tốt, còn Đen có 1 xe, 2 mã, 2 pháo, 2 tốt.
+3|B|Mã đỏ vừa ngã xuống, liệu Xích Long có ra tay trả món nợ này ngay không?
+4|B|Xích Long lập tức trả đũa, Xe 7 bình 8 quét ngang ăn luôn một Mã đen!
+4|A|Cuộc đổi mã khép lại, mỗi bên còn 1 mã, nhưng Đỏ vẫn nhiều hơn 2 tốt.
+4|A|Dù hơn tốt, máy vẫn chấm thế cờ nhích nhẹ về phía quân Đen của Huyền Cơ.
+5|A|Huyền Cơ đưa Xe 4 bình 3, kéo chiếc Xe sang cánh khác để tìm đường mới.
+5|B|Chiếc Xe đen lướt ngang, như kiếm khách đổi bộ pháp ngay giữa trận tiền!
+6|A|Xích Long rút Xe 8 thoái 4, kéo chiếc Xe lùi về và giữ thế cờ gần cân bằng.
+6|B|Xích Long thu kiếm về, chấp nhận lùi một bước để chờ thời cơ phản đòn.
+7|A|Huyền Cơ nhích Xe 3 tiến 1, chậm rãi dò đường trên lộ của mình.
+7|B|Mỗi bước của Huyền Cơ đều nhỏ, nhưng như mũi kim dò tìm huyệt đạo đối thủ.
+8|A|Xích Long lên Tượng 7 tiến 5, gia cố trung lộ ngay trước Tướng nhà.
+8|B|Tường thành vừa dựng xong, liệu có chặn nổi hỏa lực của quân Đen?
+9|C|Dẫn Binh Phá Binh, Pháo 8 bình 5 mượn tốt đỏ làm ngòi, sấm nổ giữa trung lộ, bắt gọn một tốt!
+9|A|Đỏ giờ còn 3 tốt, Đen vẫn giữ 2 tốt, khoảng cách về quân tốt thu hẹp lại.
+9|B|Nhưng khẩu Pháo vừa xông vào trung lộ, liệu có an toàn giữa vòng vây quân Đỏ?
+10|C|Mã 3 tiến 5, thiết kỵ của Xích Long lao vút vào trung lộ, chém gọn khẩu Pháo đen!
+10|A|Đen giờ chỉ còn 1 pháo, trong khi Đỏ vẫn giữ đủ 2 pháo trên bàn.
+11|C|Huyền Cơ không chậm một nhịp, Xe 3 bình 5 quét ngang như gió lốc, thu lại con Mã đỏ!
+11|A|Đỏ còn 1 xe, 2 pháo, 3 tốt, còn Đen có 1 xe, 1 mã, 1 pháo, 2 tốt.
+11|A|Sau chuỗi đổi quân dồn dập này, máy vẫn chấm thế cờ nhích nhẹ về Đen.
+12|A|Xích Long đẩy Xe 8 tiến 3, tìm cho chiếc Xe một chỗ đứng chủ động hơn.
+12|B|Chiếc Xe đỏ dấn lên, như muốn thách thức cả đội hình của Huyền Cơ!
+13|A|Huyền Cơ bình Pháo 4 bình 1, kéo khẩu Pháo duy nhất ra sát mép bàn cờ.
+13|B|Khẩu Pháo đen lùi ra biên, lặng lẽ ẩn mình chờ thời cơ tung đòn!
+14|A|Đỏ đẩy Tốt 1 tiến 1, con tốt biên bước lên thêm một nhịp.
+14|B|Một bước tốt nhỏ thôi, nhưng có khi lại mở cửa cho đối phương ra tay!
+15|B|Khai Hỏa Đôi Bờ, Pháo 1 tiến 4 bắn qua ngòi tốt, bắt luôn tốt biên của Đỏ!
+15|A|Đỏ giờ chỉ còn 2 tốt, bằng đúng số tốt mà Đen đang có.
+15|A|Máy chấm thế cờ gần cân bằng hơn trước, Đen chỉ còn nhích nhẹ.
+16|B|Xích Long lại đẩy Tốt 1 tiến 1, không chịu lùi trước khẩu Pháo đen.
+16|B|Tốt đỏ lại bước lên ngay trước tầm ngắm, Xích Long đang tính toán điều gì đây?
+17|B|Pháo đen lại khai hỏa, Pháo 1 bình 7 mượn Xe làm ngòi, ăn thêm một tốt nữa!
+17|A|Đỏ giờ chỉ còn 1 tốt, trong khi Đen vẫn giữ nguyên 2 tốt.
+17|A|Đổi lại, Đỏ có 2 pháo, còn Đen có 1 pháo và 1 mã, máy vẫn chỉ nghiêng nhẹ về Đen.
+18|A|Xích Long bình Xe 8 bình 6, chiếc Xe chuyển sang lộ 6 để tìm hướng mới.
+18|B|Mất tốt liên tiếp, Xích Long vẫn bình thản như một cao thủ ẩn mình nơi sơn cốc.
+19|A|Huyền Cơ đưa Pháo 7 bình 9, khẩu Pháo lại dạt ra sát mép bàn.
+19|B|Pháo đen lượn ra biên, như bóng ma lẩn khuất ngoài rìa trận địa!
+20|A|Con tốt còn lại của Đỏ đi Tốt 1 bình 2, bắt đầu di chuyển theo hàng ngang.
+20|B|Chỉ là một con tốt đơn độc, nhưng xin chư vị đừng vội xem thường nó!
+21|A|Huyền Cơ đi Pháo 9 tiến 3, lại điều chỉnh vị trí khẩu Pháo duy nhất.
+21|B|Khẩu Pháo cứ tiến rồi lùi, Huyền Cơ như đang giăng một tấm lưới vô hình!
+22|A|Xích Long đưa Tượng 5 tiến 7, và thế cờ nghiêng thêm một chút về Đen.
+23|A|Huyền Cơ đẩy Tốt 7 tiến 1, bắt đầu cho quân tốt của mình hành quân.
+23|B|Tốt đen bước lên, ván cờ chuyển sang nhịp đấu trí dằng dai và lặng lẽ!
+24|A|Tốt đỏ đáp lại bằng Tốt 2 tiến 1, máy chấm thế cờ gần như cân bằng.
+25|B|Huyền Cơ rút Pháo 9 thoái 5, đặt khẩu Pháo ở thế chờ đợi.
+25|B|Pháo đen lùi lại, nhưng trong cờ, lùi một bước có khi để tung đòn mạnh hơn!
+26|C|Sấm sét giáng xuống cung đen, Pháo 5 tiến 3 mượn Tượng làm ngòi, phá tan một Sĩ!
+26|C|Cung thành rung chuyển, Tướng của Huyền Cơ lần đầu cảm nhận hơi lạnh của lôi phù!
+26|A|Đen giờ chỉ còn 1 sĩ che Tướng, trong khi Đỏ vẫn giữ đủ 2 sĩ.
+27|B|Huyền Cơ không vội vá cung, Pháo 9 bình 7 đặt khẩu Pháo vào thế phản công!
+28|B|Xích Long cũng điều Pháo 7 bình 3, không khí trên bàn cờ bỗng đặc quánh lại!
+29|C|Sĩ 4 tiến 5, kẻ giữ cung cũng rút kiếm, Sĩ đen ăn ngay một khẩu Pháo đỏ!
+29|A|Đỏ còn 1 pháo, còn Đen vẫn giữ 1 pháo cùng 1 mã.
+30|C|Pháo 3 tiến 3, Xích Long nhảy qua ngòi tốt, ăn trả khẩu Pháo đen, lửa đạn rền vang khắp trận!
+30|A|Giờ Đen không còn pháo nào, chỉ còn 1 xe, 1 mã và 2 tốt.
+31|C|Tượng 5 tiến 7, Tượng đen bay chéo, dập tắt khẩu Pháo cuối cùng của quân Đỏ!
+31|C|Chỉ trong vài nước, mọi khẩu Pháo đều đã rời bàn, khói lửa tan dần giữa thiên địa.
+31|A|Trên bàn cờ, Đỏ giờ còn 1 xe và 1 tốt cùng các quân phòng thủ.
+32|C|Quét Ngà Qua Sông, Xe 6 bình 3 lướt ngang đất địch, chém gọn một Tượng đen!
+32|A|Đen chỉ còn 1 sĩ, 1 tượng, hàng rào quanh Tướng đã mỏng đi rất nhiều.
+33|C|Gió đổi chiều, Xe 5 thoái 4, Xe đen lùi về như mãnh hổ rút vào hang giữ ổ!
+34|C|Xe 3 thoái 1, Xích Long lùi một bước mà vẫn đoạt thêm một tốt, kiếm khí chưa hề nguội!
+34|A|Đen còn 1 xe, 1 mã, 1 tốt, còn Đỏ có 1 xe, 1 tốt và đủ 2 sĩ, 2 tượng.
+34|A|Sau cơn mưa đổi quân, máy vẫn chấm thế cờ chỉ nhích nhẹ về phía Đen.
+35|A|Huyền Cơ đi Tướng 6 bình 5, đưa Tướng đen trở lại trung lộ.
+35|B|Tướng về trung cung, Huyền Cơ khép lại cánh cửa vừa bị phá tan!
+36|A|Xích Long đi Tốt 2 bình 3, con tốt đơn độc của Đỏ bắt đầu dò đường ngang.
+37|A|Huyền Cơ lùi Mã 7 thoái 6, con Mã đen lùi một nhịp để chọn hướng khác.
+37|B|Mã lùi không phải vì sợ hãi, mà để tìm một con đường tấn công mới!
+38|B|Tốt 3 bình 4, con tốt đỏ nhích dần về giữa, như thích khách lặng lẽ áp sát!
+39|A|Huyền Cơ đáp Xe 5 tiến 2, chiếc Xe đen tiến lên một đoạn.
+39|B|Chiếc Xe đen chắn ngang, như cánh cổng thành đóng sập trước mặt quân Đỏ!
+40|A|Xích Long đi Tượng 7 thoái 5, thu Tượng về giữa để phòng thủ chắc tay hơn.
+41|B|Xe 5 bình 6, Huyền Cơ đổi trục, thử tìm một khe hở mới trong thế trận Đỏ!
+42|A|Xích Long đi Tốt 4 bình 5, con tốt đỏ đã về đúng trung lộ.
+42|B|Con tốt đỏ đứng giữa trung lộ, như mũi giáo nhỏ chĩa về phía cung đen!
+43|A|Huyền Cơ cũng đẩy Tốt 1 tiến 1, con tốt biên của Đen lên đường hành quân.
+44|B|Xe 3 bình 7, Xe đỏ vờn quanh, kiên nhẫn chờ một sơ hở nhỏ nhất của Đen!
+45|A|Huyền Cơ đi Tượng 3 tiến 5, dựng lại Tượng ở trung lộ.
+45|B|Huyền Cơ vá lại tường thành bằng con Tượng duy nhất còn lại!
+46|B|Xe 7 bình 8, Xích Long lại đổi hướng, chiếc Xe như con báo lượn quanh con mồi!
+47|B|Huyền Cơ không chịu đứng yên, Xe 6 bình 3 cũng xoay trục đối đầu!
+48|B|Xe 8 bình 5, Xe đỏ chiếm trung lộ, áp sát tuyến phòng thủ của Đen!
+49|A|Huyền Cơ đi Tượng 5 thoái 7, lùi Tượng và nhường lại trung lộ.
+49|B|Nhường trung lộ như vậy, phải chăng Huyền Cơ đang dụ Xe đỏ vào thế khó?
+50|B|Xe 5 bình 7, Xích Long lại bình Xe, liệu chiếc Xe đỏ có sắp chạm mặt Xe đen?
+51|C|Xe 3 tiến 1, Huyền Cơ tung đòn chém sấm sét, Xe đen ăn gọn chiếc Xe đỏ!
+51|A|Đỏ giờ chỉ còn 1 tốt cùng 2 sĩ, 2 tượng để giữ thành.
+52|C|Nhưng Tượng 5 tiến 7, Tượng đỏ bay chéo đoạt lại Xe đen, trời đất bỗng lặng như tờ!
+52|C|Thanh kiếm lớn cuối cùng của cả Đỏ lẫn Đen cùng gãy, chiến trường chỉ còn quân nhỏ.
+52|A|Đen còn 1 mã, 1 tốt, 1 sĩ, 1 tượng, còn Đỏ có 1 tốt, 2 sĩ, 2 tượng.
+52|A|Đây là lần ăn quân cuối cùng trong tổng số 15 lần ăn quân của cả ván cờ.
+52|A|Từ đây, xin chư vị nhớ luật đếm tự nhiên, 100 lượt liên tiếp không ăn quân thì xử hòa.
+53|A|Huyền Cơ đi Mã 6 tiến 7, đưa con Mã đen lên phía trước.
+53|B|Không còn Xe, cuộc chiến giờ là Mã đen đấu với bức tường sĩ tượng của Đỏ!
+54|A|Xích Long đi Tượng 7 thoái 5, thu Tượng về giữa để dựng thành lũy.
+55|A|Huyền Cơ đi Mã 7 tiến 8, con Mã đen tiếp tục dò đường.
+55|B|Mã đen phi qua từng ô, kiên nhẫn tìm khe nứt trong thành lũy đỏ!
+56|A|Xích Long đi Tốt 5 bình 6, máy vẫn chấm Đen nhích nhẹ, tàn cuộc chậm rãi bắt đầu.
+57|B|Mã đen như lãng khách độc hành, một mình rong ruổi giữa vùng đất trống trải!
+58|A|Xích Long đáp Sĩ 5 tiến 4, nhích Sĩ ra khỏi trung tâm để điều chỉnh thế phòng thủ.
+59|B|Tốt đen bước tới, Huyền Cơ muốn thêm một mũi tấn công bên cạnh con Mã đơn độc!
+60|A|Xích Long đi Sĩ sau tiến 5, đưa Sĩ về trung tâm, thành lũy lại khép kín như cũ.
+62|A|Xích Long đi Tốt 6 bình 7, con tốt đỏ cũng dạt sang cánh để tránh bị vây bắt.
+63|B|Mã đen lượn vòng như chim ưng, tìm một góc nhìn mới xuống thành lũy quân Đỏ!
+64|A|Hiệp 53, Xích Long đi Tướng 5 bình 4, Tướng đỏ bắt đầu dạo bước trong cung.
+66|A|Xích Long đi Tượng 5 tiến 3, điều chỉnh Tượng để giữ các ô then chốt quanh cung.
+67|B|Tốt đen lần mò từng ô, như thích khách dò tìm khe cửa trong đêm tối!
+68|A|Xích Long đi Tướng 4 tiến 1, Tướng đỏ bước lên một tầng trong cung.
+70|A|Xích Long đi Tướng 4 thoái 1, Tướng đỏ trở về chỗ cũ, không vội vàng chút nào.
+70|B|Tướng lên rồi lại xuống, Xích Long như đang thản nhiên chờ đối thủ ra chiêu trước!
+72|A|Xích Long đi Tướng 4 bình 5, Tướng đỏ cũng trở lại đứng giữa cung.
+74|A|Xích Long đi Tượng trước thoái 5, sắp xếp lại đội hình Tượng ngay trước Tướng.
+75|B|Tốt đen tiến từng tấc một, Huyền Cơ quyết không bỏ cuộc dù thành lũy đỏ vững chãi!
+76|A|Xích Long đi Tượng 5 thoái 7, Tượng đỏ lùi về góc để giữ thế cân đối.
+78|B|Xích Long đi Sĩ 5 thoái 4, đổi chỗ Sĩ để che chắn khoảng trống mà tốt đen nhắm tới.
+79|B|Tốt đen nhấp nhử qua lại, như mũi kiếm thử vào từng huyệt trên tấm khiên đỏ!
+80|A|Xích Long đi Sĩ trước thoái 5, đưa Sĩ trở về trung tâm cung thành.
+82|A|Xích Long đi Tượng 7 tiến 5, Tượng đỏ lại về giữa canh giữ trung lộ.
+84|A|Xích Long đi Tốt 7 bình 6, con tốt đỏ cũng nhích dần vào phía trong.
+85|B|Huyền Cơ mở cửa cung, phải chăng muốn Tướng đen được tự do hơn trong những nước sau?
+86|A|Xích Long đi Tượng 5 tiến 7, Tượng đỏ lại chuyển ra góc.
+88|A|Xích Long đáp Tượng 7 thoái 5, Tượng đỏ lùi về giữa như một nhịp chờ quen thuộc.
+88|B|Tượng đỏ cứ đi rồi về, Xích Long chỉ cần giữ vững tường thành là đủ!
+90|A|Xích Long đi Tướng 5 bình 6, Tướng đỏ né sang bên trong cung thành.
+91|B|Mã đen xoay vòng như bóng ma, nhưng mọi cánh cửa đều đã được Xích Long khóa chặt!
+92|A|Xích Long đi Tượng 5 thoái 7, Tượng đỏ lùi về góc.
+94|A|Xích Long đáp Tượng 7 tiến 5, máy chấm thế cờ gần như cân bằng.
+95|B|Mã lùi để lấy đà, chư vị hãy chú ý, một đòn bất ngờ có thể sắp tới!
+96|A|Xích Long đi Tượng 5 thoái 7, Tượng đỏ lại lùi về góc như mọi lần.
+97|C|Kỵ Binh Hai Ngả, Mã 2 tiến 3 phi thẳng qua sông, vó ngựa đen chiếu thẳng Tướng đỏ!
+97|C|Sấm nổ giữa trời quang, Xích Long chỉ còn 2 nước đáp để thoát khỏi đòn chiếu này!
+98|C|Tướng 6 bình 5, Tướng đỏ bình thản bước về giữa cung, hóa giải đòn chiếu chẳng chút hoảng hốt.
+99|C|Mã 3 thoái 4, con Mã đen thu vó, cơn gió lốc vụt tắt như chưa từng thổi qua.
+99|A|Đòn chiếu không tạo ra thêm lợi thế, máy vẫn chấm thế cờ gần cân bằng.
+100|A|Xích Long đi Tướng 5 bình 6, Tướng đỏ lại dạt sang bên trong cung.
+101|B|Đến cả Tướng đen cũng rời chỗ, Huyền Cơ đang tìm mọi cách để phá thế giằng co!
+102|A|Xích Long đi Tượng 7 tiến 5, Tượng đỏ về giữa, luật đếm tự nhiên vẫn đang lặng lẽ trôi.
+104|A|Xích Long đi Tướng 6 bình 5, Tướng đỏ lại đứng giữa cung.
+106|A|Xích Long đi Tượng 5 tiến 7, Tượng đỏ chuyển ra góc theo nhịp cũ.
+107|A|Hiệp 74, Huyền Cơ đi Tốt 6 bình 5, con tốt đen lại áp sát trung lộ.
+107|B|Tốt đen một lần nữa đứng ngay trước cửa thành, Huyền Cơ vẫn chưa buông tay!
+108|B|Xích Long đi Sĩ 5 thoái 6, đổi vị trí Sĩ để canh giữ ô trống mà tốt đen nhòm ngó.
+110|A|Xích Long đi Sĩ 4 tiến 5, Sĩ đỏ trở về trung tâm, máy chấm thế cờ gần cân bằng.
+112|B|Xích Long đi Tướng 5 bình 4, Tướng đỏ dịch sang bên để tránh mặt đối diện.
+113|B|Hai vị Tướng cứ né nhau, như hai cao thủ vờn kiếm mà không ai chịu ra đòn trước!
+114|A|Xích Long đi Tượng 7 thoái 9, Tượng đỏ lùi ra mép bàn.
+116|A|Xích Long đi Tượng 9 thoái 7, Tượng đỏ quay về vị trí quen.
+118|A|Hiệp 80, Xích Long đi Tượng 7 tiến 5, Tượng đỏ một lần nữa canh giữ trung lộ.
+120|A|Xích Long đi Tượng 5 tiến 7, máy chấm thế cờ chỉ còn nhích rất nhẹ về Đen.
+122|A|Xích Long đi Tượng 3 tiến 5, đưa con Tượng còn lại vào giữa trung lộ.
+123|B|Tốt đen cứ ra vào cửa thành, nhưng bức tường Sĩ Tượng đủ đầy vẫn đứng sừng sững!
+124|B|Xích Long đi Sĩ 5 tiến 6, Sĩ đỏ dịch ra để chặn đường tiến của tốt đen.
+126|A|Xích Long đi Tốt 6 bình 5, con tốt đỏ cũng về trung lộ, máy chấm gần cân bằng hoàn toàn.
+128|A|Hiệp 85, Xích Long đi Tượng 5 thoái 7, máy chấm thế cờ cân bằng hoàn toàn.
+128|A|Con Mã cùng một tốt của Đen không đủ sức xuyên thủng bức tường Sĩ Tượng đủ đầy của Đỏ.
+128|A|Còn tốt đỏ đơn độc cũng chẳng thể tự mình uy hiếp Tướng đen, nên không bên nào phá được thế.
+129|C|Mã 7 tiến 8, vó ngựa đen lại chồm lên chiếu Tướng, Đỏ chỉ còn 2 nước đáp!
+129|C|Đây là tiếng sấm cuối cùng của Huyền Cơ, một lần thử vận may giữa trời yên biển lặng!
+130|C|Tướng 4 bình 5, Tướng đỏ ung dung bước về trung lộ, đòn chiếu lại tan vào hư không.
+131|C|Tướng 5 bình 6, Huyền Cơ cũng thu quân, gió mây lặng xuống, kỳ đài trở lại tĩnh mịch.
+132|A|Xích Long đi Sĩ trước thoái 5, Sĩ đỏ về giữa cung, thế cờ vẫn cân bằng hoàn toàn.
+134|A|Xích Long đi Tốt 5 bình 4, con tốt đỏ bắt đầu đi ngang qua lại.
+134|B|Tốt đỏ đi ngang như kẻ tuần tra, chỉ để giữ nhịp chứ không còn ý định công phá!
+136|A|Xích Long đi Tốt 4 bình 3, con tốt đỏ dịch thêm sang cạnh.
+138|A|Xích Long đi Tốt 3 bình 4, con tốt đỏ quay lại chỗ cũ.
+140|A|Hiệp 91, Xích Long đi Tượng sau tiến 9, Tượng đỏ dạt ra mép bàn.
+140|B|Cả hai bên đều biết không ai còn đường thắng, ván cờ chỉ còn chờ luật đếm phán quyết!
+142|A|Xích Long đi Tượng 9 thoái 7, Tượng đỏ về lại góc.
+144|A|Xích Long đi Tốt 4 bình 5, con tốt đỏ lại về trung lộ.
+146|A|Xích Long đi Tốt 5 bình 4, tốt đỏ tiếp tục nhịp đi ngang quen thuộc.
+148|A|Xích Long đi Tốt 4 bình 5, máy chấm thế cờ vẫn cân bằng hoàn toàn.
+150|A|Xích Long đi Tốt 5 bình 4, chỉ còn vài nhịp nữa là luật đếm chạm mốc.
+151|A|Huyền Cơ đi Sĩ 5 tiến 4, nước đi cuối cùng của Đen trong ván cờ này.
+151|B|Đồng hồ luật đếm sắp điểm, cả hai cao thủ đều lặng lẽ thu kiếm vào vỏ!
+152|A|Hiệp 97, Xích Long đi Sĩ 5 thoái 4, và ván cờ kết thúc với kết quả hòa.
+152|A|Đã tròn 100 lượt không ăn quân kể từ lần ăn quân cuối ở lượt 52, nên ván được xử hòa theo luật đếm tự nhiên.
+152|A|Xin nhắc lại bài học của câu đố hôm nay, quân cho không mà đối phương đặt sẵn Pháo phía sau, hãy đếm ngòi trước khi ăn.
+152|B|Ăn chiếc Xe ấy là chiếu bí ngay, còn né đường Pháo thì Đen đứng vững suốt cả ván!
+152|A|Chư vị đã chọn đáp án nào, hãy để lại trong phần bình luận cho mọi người cùng biết.
+152|A|Cảm ơn chư vị đã đồng hành cùng Kỳ Đài Phong Vân, hẹn gặp lại ở thế cờ tiếp theo.

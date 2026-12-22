@@ -84,6 +84,63 @@ def table(wb, name, header, rows, editable=False):
     ws.auto_filter.ref = ws.dimensions
 
 
+MC_COLUMNS = ("Phong cách MC", "Duyệt MC")
+
+
+def style_columns(ws):
+    from copy import copy
+    from openpyxl.comments import Comment
+    from .vo import STYLES
+
+    for j, title in enumerate(MC_COLUMNS, 9):
+        header = ws.cell(1, j)
+        if header.value == title:
+            continue
+        if any(ws.cell(i, j).value is not None for i in range(1, ws.max_row + 1)):
+            raise ValueError(f"Cột {header.column_letter} đã có dữ liệu trên {ws.title}")
+        header.value = title
+        for i in range(1, ws.max_row + 1):
+            ws.cell(i, j)._style = copy(ws.cell(i, 8)._style)
+        desc = "\n".join(k + " • " + v[0] + " • " + v[1] for k, v in STYLES.items())
+        header.comment = Comment(
+            desc
+            + "\nChỉ ghi DUYỆT kèm đúng mã sau khi xem mẫu. Để trống cả hai cột để giữ quy trình CP13.",
+            "Kỳ Đài Phong Vân",
+            height=140,
+            width=320,
+        )
+        choices = "A,B,C" if j == 9 else "CHỜ,DUYỆT A,DUYỆT B,DUYỆT C"
+        dv = DataValidation(type="list", formula1='"' + choices + '"', allow_blank=True)
+        dv.showErrorMessage = True
+        dv.error = "Chọn từ danh sách"
+        ws.add_data_validation(dv)
+        col = header.column_letter
+        dv.add(f"{col}2:{col}{ws.max_row}")
+        ws.column_dimensions[col].width = 23
+    ws.auto_filter.ref = ws.dimensions
+
+
+def upgrade(src, dest):
+    """Sao chép workbook đã biên tập, không truy vấn lại báo cáo cũ."""
+    if dest.exists() or src.resolve() == dest.resolve():
+        raise ValueError("Cần đích mới")
+    wb = load_workbook(src)
+    old = {s.title: list(s.values) for s in wb}
+    for title in ["DRAFT Phim dài", "DRAFT Shorts"]:
+        style_columns(wb[title])
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    tmp = dest.with_suffix(".new.xlsx")
+    wb.save(tmp)
+    check = load_workbook(tmp)
+    if list(old) != check.sheetnames or any(
+        row != new[: len(row)]
+        for k, rows in old.items()
+        for row, new in zip(rows, check[k].values, strict=True)
+    ):
+        raise ValueError("Thay đổi dữ liệu cũ")
+    tmp.replace(dest)
+
+
 def export(path=TARGET):
     if path.resolve() == BASE.resolve():
         raise ValueError("Bảo vệ V3")
@@ -131,6 +188,7 @@ def export(path=TARGET):
             jobs,
             True,
         )
+        style_columns(wb["DRAFT Phim dài" if prefix == "PV" else "DRAFT Shorts"])
     table(wb, "Nguồn", ["Mã", "Tên", "URL", "Quyền", "Phạm vi"], SRC)
     table(
         wb,

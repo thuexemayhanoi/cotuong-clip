@@ -1,0 +1,22 @@
+{
+ "file": "TH13_master.mp4",
+ "sha256": "de6fa2d1838c8fba19856f0ede3a8c39381ec6e5c55f63514400bffa4b50448b",
+ "names": 1,
+ "layers": {
+  "timeline_strings": 3196,
+  "TH13.json": 3196,
+  "srt_lines": 338,
+  "ocr_frames": 501,
+  "asr_segments": 305,
+  "asr_seconds": 1321.4
+ },
+ "hits": [],
+ "asr_text_sha256": "b4e1306058d893b0e64e96c54528e42f1bdc905b45635f4381852750bf01641d",
+ "status": "PASS",
+ "complete": true,
+ "seconds": 1390.5,
+ "tools": {
+  "ocr": "tesseract vie",
+  "asr": "faster-whisper base/small int8"
+ }
+}

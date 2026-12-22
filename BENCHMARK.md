@@ -67,3 +67,51 @@ CPU-only. Thời gian là giây thực hoặc tổng bộ đếm monotonic của
 Từ đầu lượt TTS thứ nhất lúc 02:02:39 đến khi ghi kết quả QA phim lúc 02:34:55 UTC là khoảng **32 phút 16 giây** trên máy này. Khoảng đo có các tác vụ song song, chờ và sửa mã. Không bao gồm tạo hai ván có sẵn, viết lời ban đầu, chia sẻ, duyệt tay hay chạy lại QA lời. Không cộng thời gian song song. Chưa đo một lượt khởi động mới từ thi đấu đến hết tập dài trong cùng lệnh.
 
 Chạy riêng Autopilot từ một dòng READY trên bản sao Matrix, nguồn masters. Đo 64,67 giây trong hàm sau khi đọc dòng, 67,13 giây toàn lệnh gồm tạo bản sao. Tuyển chọn 5,34, kiểm lại 5,23, chọn đoạn và sinh lời 0,78, VieNeu 18,67, dựng 24,69, QA 9,89, bìa và metadata 0,08 giây. Dùng lại các câu đã có trong bộ nhớ đệm. Bản dọc thử tích hợp 44,57 giây. Xem klib/evidence/S05.stages.json. Chưa ngoại suy cho 160 dòng.
+
+## CP14 • Ba bản 80 giây ngày 17/12/2026
+
+Môi trường Linux, CPU-only, cgroup 4 CPU và 16 GiB. Chạy các bản song song, VieNeu V3 Turbo 3.8.7 ONNX dùng một luồng mỗi tiến trình. Số liệu giây theo đồng hồ thực, gồm tổng hợp câu sửa. Tổng là cộng thời gian từng công đoạn trên mỗi bản. Các bản có thời gian chạy chồng nhau. Không tính cài đặt, biên tập, lượt thử trước, đo lại, đóng gói hoặc thời gian sản xuất ván CP13.
+
+| Bản | TTS | Lập cảnh và kiểm log | Studio | QA | Tổng giây | LUFS-I | Đỉnh dBTP |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| A | 73,034 | 8,016 | 64,889 | 17,044 | 162,983 | −19,5 | −2,6 |
+| B | 76,876 | 7,764 | 64,437 | 19,937 | 169,014 | −19,0 | −2,2 |
+| C | 62,175 | 6,532 | 62,699 | 20,943 | 152,349 | −18,6 | −2,6 |
+
+[Đo từng lệnh](klib/evidence/CP14/benchmark.json) tính cả khởi động Python. [Thời gian nội bộ](klib/evidence/CP14/compare.json) tách phối âm, kiểm log, hoạt hình và mã hóa, ghép tiếng. Độ lớn đo bằng FFmpeg ebur128 trên AAC đã xuất. Chênh lệch giữa các bản tối đa 0,9 LU. Không chạy lại engine thi đấu hoặc nội suy tốc độ dựng tập dài.
+
+## P01 • Khảo sát V6 CP13
+
+Năm khung chung 576×928, AI đấu AI. Thời gian renderAt gồm lần khởi động đầu, SwiftShader 49,493 giây và llvmpipe 32,867 giây. Có tải đồng thời nên không tính hệ số. [Bằng chứng](v6/evidence/performance/P01.json) · [Điều kiện đo](PERFORMANCE_REPORT.md).
+
+## PERF-P02 • Khôi phục cache
+
+[Phép đo](v6/evidence/performance/P02.json) · [Cấu hình và cách chạy](PERFORMANCE_REPORT.md). Tái sử dụng 9 WAV S02 mất 0,419 giây so với 2,416 giây. Thử hỏng một đoạn 3D, dựng lại 1/2 đoạn và giữ SHA. Tổng thời gian bản đối chứng V5 tính từ kiểm kịch bản tới niêm phong thử nghiệm là 31,969 giây cho 15 giây, 82,162 giây cho 75 giây, 55,868 giây cho Short 43,27 giây. Chưa tính thời gian videoqa hoặc cổng tên MC sau dựng.
+
+## PERF-P03 • Đối chứng V5 từ kiểm đầu vào đến niêm phong
+
+[Đo từng bước](v6/evidence/performance/P03.json) · [Phạm vi, CPU và QA](PERFORMANCE_REPORT.md). 15 giây 31,969 → 19,830 giây, 75 giây 82,162 → 44,607 giây, Short 43,27 giây 55,868 → 31,792 giây. Tập 18 phút 21,8 giây 1.039,845 → 424,906 giây (2,45×), dựng hình riêng 2,58×. Tất cả đều ghép lại được từ cache với cùng SHA bản hình. Cổng MC chạy riêng sau dựng, 440,3 giây cho bản dài mới. Chưa đạt 2× cho cả ba mẫu ngắn.
+
+## PERF-P04 • Đo hai vòng tối ưu mẫu ngắn
+
+[Chi tiết](v6/evidence/performance/P04.json). 15 giây 31,969 → 13,457 giây, Short 55,868 → 26,461 giây, 75 giây 82,162 → 46,468 giây. Đo cả kiểm nguồn và niêm phong thử, hậu kiểm tách riêng. Mẫu 75 giây giảm hiệu quả so với P03.
+
+## PERF-P05 • V6 trên bốn lõi CPU
+
+[Đo P05](v6/evidence/performance/P05.json). Lớp 3D 75 giây 2.583,6 → 607,796 giây (4,25×), dùng lại cả 12 đoạn mất 2,187 giây. Ghép V6 277,841 → 140,905 giây (1,97×). Tổng hai bước 3,82×. MP4 có AAC cùng SHA, 2.250 khung khớp mốc và SSIM 0,993753. [Điều kiện, mẫu 15 giây và giới hạn](PERFORMANCE_REPORT.md).
+
+## PERF-P06 • Cổng MC và vùng tĩnh
+
+[Đo P06](v6/evidence/performance/P06.json). Tổng kiểm đầu vào tới niêm phong V5 cho 15 giây, 75 giây, Short và tập dài đạt 2,03×, 1,96×, 2,26× và 2,48×. Cổng tên MC trên cùng MP4 dài giảm từ 440,3 xuống 261,4 giây. Cả bốn cặp trùng SHA của luồng nhận dạng và đủ số mốc kiểm.
+
+## PERF-P07 • AAC và kết quả cuối vòng đo V5
+
+[Đối chứng](v6/evidence/performance/P07.json) · [Điều kiện đo](PERFORMANCE_REPORT.md). 15 giây 12,324 giây (2,59×), 75 giây 36,785 giây (2,23×), dọc 43,27 giây 23,897 giây (2,34×), tập 18 phút 21,8 giây 368,690 giây (2,82×). Cổng MC tách riêng, 256,6 giây cho tập dài. Luồng AAC trùng nền, bốn MP4 trùng SHA với P06. Đây là V5, các phép đo 3D V6 ở P05.
+
+## PERF-P08 • Sau tích hợp V6 và nhịp chiến quốc
+
+[Mẫu hồi quy 15 giây và âm thanh](v6/evidence/performance/P08.json). Dựng 14,611 giây, ghép lại hình 0,258 giây với giao diện mới. WAV thử 46,7 giây ở 48 kHz đạt −14,1 LUFS. Kết quả đo bốn độ dài P07 và hai đoạn 3D P05 giữ riêng theo phiên bản.
+
+## PERF-P09 • Khẩu lệnh Chiến Quốc và cột trái V6
+
+[Phép đo](v6/evidence/performance/P09.json). Bản nghe AI đấu AI PV01 46,7 giây, 48 kHz, −14,1 LUFS, đỉnh −1,8 dBFS. Giữ nguyên SHA-256 phụ đề P08 và vị trí câu giảng sau khẩu lệnh. Kiểm hai clip 3D theo năm đoạn, thay clip đầu chỉ ảnh hưởng ba đoạn đầu. 128 ca và 2 ca con đạt trong 47,26 giây. Thời gian này chỉ tính pytest.

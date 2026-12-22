@@ -1,0 +1,109 @@
+﻿Chiêu,Căn cứ,Điều kiện đồng thời,PGN,Lượt,ICCS,FEN trước
+Mượn Tượng Xuyên Cung,"Pháo nhờ tượng địch làm ngòi, ăn trả pháo ở giữa và tạo thế chiếu.",c center check enemy retake viab xc,first,42,i4e4,2bak4/4a4/4b4/p6rp/4C4/2P1C1B1c/P6c1/6N2/4A4/2BAK2R1 b - - 0 21
+Nhất Xa Dẫn Song Lôi,"Pháo mượn xe địch ăn tượng tạo chiếu, pháo bên kia dùng lại chính xe đó ăn trả.",c check enemy shared viar xb,first,45,e5e7,2bak4/4a4/4b4/p3r3p/4C4/2P1c4/P6c1/4B1N2/4A4/2BAK2R1 w - - 2 23
+Long Giá Dẫn Pháo,Pháo mượn chính tướng đối phương để bắt xe.,c enemy viak xr,masters,286,f0f2,9/4k4/9/9/9/5r3/9/5R3/5K3/5c3 b - - 70 143
+Hộ Phù Xuyên Trướng,"Pháo vượt sĩ nhà, bắt sĩ đối phương ngay trong cung.",c own palace viaa xa,masters,198,e9e1,3kc4/4a4/b4r3/2R6/9/9/9/5A3/4A4/5K3 b - - 26 99
+Đổi Ngòi Trên Đỉnh Ải,"Pháo gỡ chiếu bằng cách nhảy qua xe nhà, bắt lại pháo.",c evade own retake viar xc,first,46,e4e7,2bak4/4a4/4C4/p3r3p/9/2P1c4/P6c1/4B1N2/4A4/2BAK2R1 b - - 0 23
+Pháo Lùi Gối Kiếm,"Pháo lùi qua sông, nhờ xe địch làm ngòi để bắt pháo.",back c enemy viar xc,return,33,h6h4,2bakab2/9/n8/p3C2C1/7r1/6pc1/P3P1c1P/4B1N2/4A4/2BAK3R w - - 4 17
+Hỏa Tiễn Tận Thành,"Pháo nhờ xe địch bắn tận hàng cuối, lấy mã.",base c enemy viar xn,masters,63,d2d9,3nkab2/4a4/4bc3/R7p/2c1pnp2/2R6/3r4P/B2CC4/9/3AKAB2 w - - 8 32
+Nhị Pháo Quét Biên,"Pháo vượt pháo nhà, quét tốt ở biên.",c edge own viac xp,first,38,g3i3,1Cbak4/4a4/4b4/p6rp/4C4/2P1n1B2/P5ccP/6N2/4A4/2BAK2R1 b - - 2 19
+Đảo Hỏa Thu Binh,"Pháo lùi, lấy pháo đối thủ làm ngòi ăn tốt.",c down enemy viac xp,masters,26,c1c4,4kabr1/4a4/2n1b1n2/2N1p3p/6p2/2P6/1r2P1PcP/2C1C1N2/R1c1A4/2BAK1BR1 b - - 2 13
+Tiểu Kỳ Phục Mã,Pháo mượn tốt nhà để bắt lại mã.,c own retake viap xn,first,31,e2e6,1Cbak2r1/2n1a4/4b4/p3n3p/9/2P1P1p2/P5ccP/4C1N2/4A4/2BAK1BR1 w - - 0 16
+Trường Hồng Đoạn Kỵ,"Pháo dùng tốt mình làm ngòi, bắt mã tận hàng đáy địch.",base c own viap xn,return,48,g8g0,2bakab2/6c2/n8/pC7/9/P8/4P1p1P/4B4/4A4/2BAK1N2 b - - 10 24
+Pháo Ngang Gài Yên,"Pháo bình qua tốt nhà, lấy mã đối phương.",across c own viap xn,first,41,b4e4,2bak4/4a4/4b4/p6rp/4C4/1CP1n1B1c/P6c1/6N2/4A4/2BAK2R1 w - - 2 21
+Khai Hỏa Đôi Bờ,"Pháo vượt sông bằng ngòi tốt nhà, bắt tốt ở biên.",c cross edge own viap xp,return,67,a3a6,2b1kab2/4a4/9/p2P5/9/P7P/C1p6/1n2B4/4A4/2BAK4 w - - 17 34
+Lửa Lướt Ven Trời,"Pháo đi ngang ít nhất năm lộ qua tốt nhà, ăn tốt biên.",across c edge long own viap xp,first,176,h3a3,4k4/4a4/3a5/3P5/pNb6/9/Pp5c1/4B4/4A4/3A1KB2 b - - 84 88
+Dẫn Binh Phá Binh,Pháo dùng tốt đối phương làm ngòi để bắt một tốt khác cùng hàng.,across c enemy viap xp,first,12,b3g3,1rbakab1r/9/2n3nc1/p1p1p2Cp/6p2/2P6/Pc2P1P1P/2N1C1N2/9/1RBAKAB1R b - - 11 6
+Hỏa Ấn Trung Tâm,"Pháo bình vào giữa, không ăn quân mà tạo chiếu.",across c center check quiet,return,173,h1e1,4kab2/P8/9/9/6b2/3n5/5p3/3AB4/7C1/3AK1B2 w - - 16 87
+Gõ Thành Từ Góc Bể,"Pháo đến góc cuối bên địch, tạo thế chiếu.",base c check edge quiet,first,178,a3a0,4k4/4a4/2Na5/3P5/p1b6/9/cp7/4B4/4A4/3A1KB2 b - - 1 89
+Khai Lôi Khóa Cửu Cung,"Pháo bình ra biên tạo chiếu bí, hết nước đỡ hợp lệ.",across c check edge reply0,masters,288,f2a2,9/4k4/9/9/9/5r3/9/5c3/9/5K3 b - - 1 144
+Thám Hải Bằng Hỏa Tiễn,"Từ hàng đáy nhà, pháo bắn xa vào cung đối phương và ăn quân.",c fromhome long palace take,masters,198,e9e1,3kc4/4a4/b4r3/2R6/9/9/9/5A3/4A4/5K3 b - - 26 99
+Đoạn Pháo Giữa Dòng,"Pháo ăn trả pháo ở trung lộ, không có nước bắt lại ngay tại đó.",c center retake safe xc,first,42,i4e4,2bak4/4a4/4b4/p6rp/4C4/2P1C1B1c/P6c1/6N2/4A4/2BAK2R1 b - - 0 21
+Cờ Hồng Vượt Ải,"Pháo vượt sông qua tốt nhà, ăn quân mà không thể bị bắt lại ngay trên ô đích.",c cross own safe take viap,first,31,e2e6,1Cbak2r1/2n1a4/4b4/p3n3p/9/2P1P1p2/P5ccP/4C1N2/4A4/2BAK1BR1 w - - 0 16
+Thiết Kỵ Xuyên Hà,"Mã vượt sông, bắt tốt ở lộ giữa.",center cross n xp,first,23,d4e6,1nbaka1r1/9/4b1n2/p1C1p3p/9/2PN2p2/P3P1ccP/4C1N2/4A4/2BAK1BR1 w - - 5 12
+Truy Phong Đổi Kỵ,"Mã nhảy vào giữa, bắt lại mã.",center n retake xn,return,24,g7e6,1nbakab2/2r6/6n2/p1C1N3p/2P6/6pc1/P3P1c1P/4C1N2/4A4/2BAK1B1R b - - 0 12
+Đạp Sóng Cản Mã,"Mã qua sông bắt mã, không thể bị ăn trả ngay tại chỗ.",cross n safe xn,masters,52,f5e3,3nkab2/4a4/R3b4/5c2p/2c1pnp2/1R7/4N1PrP/B1C1C4/4A4/3AK1B2 b - - 0 26
+Hồi Kỵ Trảm Xa,Mã lùi về hàng cuối nhà để ăn trả xe.,down home n retake xr,first,14,c7b9,1Rbakab1r/9/2n3nc1/p1p1p2Cp/6p2/2P6/P3P1c1P/2N1C1N2/9/2BAKAB1R b - - 0 7
+Mã Về Bẻ Kiếm,Mã bắt lại xe để thoát chiếu.,evade n retake xr,return,37,g2h0,2bakab2/9/n8/p3C4/9/6p2/P3P1c1P/4B1N2/4A4/2BAK2r1 w - - 0 19
+Kỵ Binh Lạc Tuyến,"Mã vào cung ăn pháo, ngay lượt sau bị bắt lại.",n palace taken xc,masters,72,g3e2,4kab2/4a4/4bc3/5R2p/4p1p2/9/R1cr2n1P/B3C4/4A4/4KAB2 b - - 7 36
+Thoái Mã Nhổ Cờ,Mã lùi ra biên bắt tốt.,down edge n xp,return,68,b2a4,2b1kab2/4a4/9/C2P5/9/P7P/2p6/1n2B4/4A4/2BAK4 b - - 0 34
+Nhất Kỵ Ép Quan,"Nước mã vượt sông tạo chiếu, bên kia chỉ có một cách đỡ.",check cross n reply1,first,231,f4g6,2bc5/4ak3/3a5/5P3/9/5N3/3p5/8B/2p1A4/3A1KB2 w - - 54 116
+Liên Kỵ Thúc Thành,"Cùng một mã đi liền hai lượt của mình, cả hai lượt đều chiếu.",check follow n,first,233,g6h8,2bc1k3/4a4/3a5/5PN2/9/9/3p5/8B/2p1A4/3A1KB2 w - - 56 117
+Kỵ Binh Hai Ngả,"Mã ở bên kia sông tạo thế chiếu, đối thủ còn hai cách giải.",check far n reply2,first,99,d5c7,2bk1a3/4a4/9/P8/p2N5/9/P6pc/4B4/4A4/2BA1K3 w - - 7 50
+Hồi Kỵ Che Thành,Mã về hàng đáy nhà giải chiếu mà không ăn quân.,evade home n quiet,masters,28,c7d9,R3kabr1/4a4/2n1b1n2/2N1p3p/6p2/2c6/1r2P1PcP/2C1C1N2/4A4/2BAK1BR1 b - - 1 14
+Hoán Mã Dưới Cờ,Mã ăn mã ở chính giữa và bị lấy lại ngay.,center n taken xn,first,30,g7e6,1Cbak2r1/2n1a4/4b1n2/p3N3p/9/2P1P1p2/P5ccP/4C1N2/4A4/2BAK1BR1 b - - 6 15
+Kỵ Binh Bắt Chốt Trống,"Mã qua sông đoạt tốt, không có nước ăn trả ngay vào ô đó.",cross n safe xp,first,34,d6e4,1Cbak2r1/4a4/4b4/p2nC3p/9/2P1P1p2/P5ccP/4B1N2/4A4/2BAK2R1 b - - 2 17
+Tượng Lùi Khép Trướng,Tượng thu về giữa để giải chiếu.,b center down evade,first,43,g4e2,2bak4/4a4/4b4/p6rp/4C4/2P1c1B2/P6c1/6N2/4A4/2BAK2R1 w - - 0 22
+Tượng Giữ Chân Thành,Tượng lùi về hàng đáy cứu tướng.,b down evade home,first,179,e2c0,4k4/4a4/2Na5/3P5/p1b6/9/1p7/4B4/4A4/c2A1KB2 w - - 2 90
+Tượng Bay Nghênh Kiếm,Tượng tiến giải chiếu mà không bắt quân.,b evade quiet up,return,176,e7c5,4kab2/P8/4b4/9/9/2Bn5/5p3/3A5/4C4/3AK1B2 b - - 19 88
+Bạch Ngà Hồi Lôi,"Cùng một tượng vừa tạo chiếu, nay lùi lại tạo chiếu lần nữa.",b check down follow,return,177,c4e2,4kab2/P8/9/9/2b6/2Bn5/5p3/3A5/4C4/3AK1B2 w - - 20 89
+Khai Tượng Nối Uy,"Ngay sau lượt chiếu trước của bên mình, tượng tiến tạo thế chiếu mới.",b check repeat up,return,175,e2c4,4kab2/P8/4b4/9/9/3n5/5p3/3AB4/4C4/3AK1B2 w - - 18 88
+Ngà Vàng Phá Hỏa,"Tượng lùi, ăn trả pháo.",b down retake xc,return,49,e2g0,2bakab2/9/n8/pC7/9/P8/4P1p1P/4B4/4A4/2BAK1c2 w - - 0 25
+Lưỡng Giác Cản Kỵ,"Tượng từ hàng đáy lên giữa, bắt lại mã.",b center fromhome retake xn,masters,73,g0e2,4kab2/4a4/4bc3/5R2p/4p1p2/9/R1cr4P/B3n4/4A4/4KAB2 w - - 0 37
+Lấp Cổng Thu Tốt,Tượng bắt trả tốt ở trung lộ.,b center retake xp,masters,111,g0e2,3akcb2/4a4/4b4/9/6p2/1R7/1cr6/4p2R1/4A4/4KAB2 w - - 0 56
+Tượng Tiến Bạt Cờ,"Tượng tiến ăn tốt, không có nước ăn trả ngay trên ô ấy.",b safe up xp,first,35,e2g4,1Cbak2r1/4a4/4b4/p3C3p/9/2P1n1p2/P5ccP/4B1N2/4A4/2BAK2R1 w - - 0 18
+Sĩ Khép Góc Cung,Sĩ về hàng cuối giải chiếu mà không ăn quân.,a evade home quiet,masters,145,e1d0,2b1kc3/4a1R2/3c1a3/9/9/3R5/9/5A3/4A4/2r2K3 w - - 5 73
+Hộ Giá Đoạt Kỳ,Sĩ bắt lại tốt giữa để giải chiếu.,a center evade retake xp,return,156,f7e8,4k4/3PP4/4ba3/9/5nb2/9/4p4/3AB4/3C5/3AK1B2 b - - 0 78
+Long Bộ Hoàn Đao,"Tướng buộc phải bắt lại xe, không còn nước giải nào khác.",evade forced k retake xr,first,91,e0f0,2bk1a3/4a4/9/2P2N3/p8/9/P3c2p1/4B4/4A4/2BAKr3 w - - 0 46
+Ngự Giá Thu Pháo,Tướng ăn trả pháo trên hàng cuối của mình.,home k retake xc,masters,64,e9d9,3Ckab2/4a4/4bc3/R7p/2c1pnp2/2R6/3r4P/B3C4/9/3AKAB2 b - - 0 32
+Vua Rời Trướng Cũ,Tướng rời hàng đáy tiến lên một bước tránh chiếu.,evade fromhome k quiet up,masters,159,f0f1,2b1kc3/4a1R2/5a3/4c4/9/3R5/9/3A1A3/9/5K1r1 w - - 19 80
+Lùi Một Bước Độc Đạo,Cách giải duy nhất là lùi tướng.,down evade forced k,first,232,f8f9,2bc5/4ak3/3a5/5PN2/9/9/3p5/8B/2p1A4/3A1KB2 b - - 55 116
+Chuyển Giá Vào Trung,Chỉ có thể bình tướng vào lộ giữa để giải chiếu.,across center evade forced k,masters,172,f9e9,2b2k3/9/3acR3/4r4/9/9/9/3A5/4A4/5K3 b - - 0 86
+Thu Vương Về Đáy,Tướng lùi về chính giữa hàng cuối để tránh chiếu.,center down evade home k,masters,176,e8e9,2b6/4kR3/3ac4/4r4/9/9/9/3A5/4A4/5K3 b - - 4 88
+Long Hành Mé Điện,"Tướng bình trên hàng đáy, ăn xe để giải chiếu.",across evade home k xr,first,91,e0f0,2bk1a3/4a4/9/2P2N3/p8/9/P3c2p1/4B4/4A4/2BAKr3 w - - 0 46
+Tốt Lấn Giữa Cung,"Tốt bình vào trung tâm cung, ăn sĩ và tạo chiếu.",across center check p palace xa,return,155,f8e8,4k4/3PaP3/4ba3/9/5nb2/9/4p4/3AB4/3C5/3AK1B2 w - - 86 78
+Tiểu Binh Phá Tượng,"Tốt tiến vào cung, ăn tượng.",p palace up xb,masters,110,e3e2,3akcb2/4a4/4b4/9/6p2/1R7/1cr1p4/4B2R1/4A4/4KAB2 b - - 24 55
+Đổi Cờ Mé Nước,Tốt biên vượt sông bằng một nước bắt tốt.,cross edge p xp,masters,84,i5i4,4kab2/4a4/4b4/9/1R2p1p1p/2R5P/1c2r4/B3B4/4Ac3/4KA3 b - - 10 42
+Bạt Chốt Giữa Dòng,"Tốt giữa tiến ăn tốt, đối thủ chưa thể bắt lại ngay trên ô ấy.",center p safe up xp,masters,40,e6e5,R2nkabr1/4a4/Nr2b1n2/4p2cp/2c1P1p2/9/6P1P/B1C1C1N2/4A4/3AK1BR1 b - - 13 20
+Một Bước Đổi Hai Cờ,"Tốt biên ăn tốt, đối phương bắt lại ngay.",edge p taken xp,masters,22,a6a5,1r2kabr1/4a4/2n1b1n2/p1N1p3p/P5p2/2P6/4P1PcP/2C1C1N2/2c1A4/R1BAK1BR1 b - - 4 11
+Tốt Ép Hai Cửa,"Tốt vừa ăn quân vừa tạo chiếu, chỉ còn hai nước giải.",check p reply2 take,return,155,f8e8,4k4/3PaP3/4ba3/9/5nb2/9/4p4/3AB4/3C5/3AK1B2 w - - 86 78
+Đơn Binh Vào Lưới,Tốt ăn quân trong cung rồi bị bắt lại ngay.,p palace take taken,return,155,f8e8,4k4/3PaP3/4ba3/9/5nb2/9/4p4/3AB4/3C5/3AK1B2 w - - 86 78
+Cửu Bậc Đổi Xa,Xe xuyên từ đáy nhà đến đáy địch lấy xe.,base fromhome r xr,first,13,b0b9,1rbakab1r/9/2n3nc1/p1p1p2Cp/6p2/2P6/P3P1c1P/2N1C1N2/9/1RBAKAB1R w - - 0 7
+Xe Giáng Bến Sông,Xe vượt sông ăn trả tốt ở biên.,cross edge r retake xp,masters,23,a0a5,1r2kabr1/4a4/2n1b1n2/2N1p3p/p5p2/2P6/4P1PcP/2C1C1N2/2c1A4/R1BAK1BR1 w - - 0 12
+Hồi Kiếm Đoạt Xe,Xe lùi dọc biên bắt trả xe.,down edge r retake xr,masters,51,a9a7,R2nkab2/4a4/r3b4/5c2p/2c1pnp2/1R7/4N1PrP/B1C1C4/4A4/3AK1B2 w - - 0 26
+Hoành Đao Chặn Tốt,Xe bình ít nhất năm lộ đến biên để bắt lại tốt.,across edge long r retake xp,masters,85,c4i4,4kab2/4a4/4b4/9/1R2p1p2/2R5p/1c2r4/B3B4/4Ac3/4KA3 w - - 0 43
+Xuất Thành Diệt Hỏa,Xe từ hàng cuối tiến lên ăn pháo.,fromhome r up xc,first,47,h0h3,2bak4/4a4/4c4/p3r3p/9/2P6/P6c1/4B1N2/4A4/2BAK2R1 w - - 0 24
+Vượt Hà Hái Lửa,Xe qua sông bắt lại pháo.,cross r retake xc,return,34,h5h4,2bakab2/9/n8/p3C4/7r1/6pC1/P3P1c1P/4B1N2/4A4/2BAK3R b - - 0 17
+Khóa Kỵ Ngoài Biên,"Xe bình ra biên, bắt mã.",across edge r xn,masters,50,b7a7,R2nkab2/4a4/Nr2b4/5c2p/2c1pnp2/1R7/4N1PrP/B1C1C4/4A4/3AK1B2 b - - 9 25
+Xa Phá Tượng Môn,Xe vào cung lấy tượng trung lộ.,center palace r xb,masters,138,e3e2,2bk1cb2/4a4/3c1a3/9/6R2/7R1/4r4/4BA3/4A4/5K3 b - - 0 69
+Truy Ngà Tới Đáy,Xe tiến tới hàng cuối bên kia ăn tượng.,base r up xb,masters,139,g5g9,2bk1cb2/4a4/3c1a3/9/6R2/7R1/9/4rA3/4A4/5K3 w - - 0 70
+Quét Ngà Qua Sông,"Xe đã ở đất địch, bình ngang ăn tượng.",across far r xb,masters,215,e5c5,1c7/3k5/1r7/9/2b1R4/9/9/9/5K3/9 w - - 11 108
+Xé Bức Rèm Son,"Xe lấy sĩ giữa cung, không có nước bắt lại ngay trên ô ấy.",center palace r safe xa,masters,203,e6e8,3k5/4a4/b8/4R4/9/9/9/5r3/1c7/4K4 w - - 2 102
+Xuyên Sông Bạt Vệ,Xe qua sông ăn sĩ và tạo chiếu.,check cross r xa,masters,171,f4f7,2b2k3/9/3aca3/4r4/9/5R3/9/3A5/4A4/5K3 w - - 0 86
+Dứt Sĩ Ép Vua,"Xe bắt sĩ tạo chiếu, chỉ còn một nước giải.",check r reply1 xa,masters,171,f4f7,2b2k3/9/3aca3/4r4/9/5R3/9/3A5/4A4/5K3 w - - 0 86
+Đổi Kiếm Trong Cung,"Xe bắt xe trong cung, tạo chiếu rồi bị bắt lại.",check palace r taken xr,first,90,g0f0,2bk1a3/4a4/9/2P2N3/p8/9/P3c2p1/4B4/4A4/2BAKRr2 b - - 42 45
+Giáng Kiếm Bắt Xe,"Xe tiến đến đáy địch, bắt xe tạo chiếu.",base check r up xr,return,36,h4h0,2bakab2/9/n8/p3C4/9/6pr1/P3P1c1P/4B1N2/4A4/2BAK2R1 b - - 1 18
+Bẻ Pháo Ngang Thành,"Xe bình trong hàng của cung địch, ăn pháo tạo chiếu.",across check palace r xc,masters,169,g9f9,2b1kcR2/9/3aca3/4r4/9/5R3/9/3A5/4A4/5K3 w - - 29 85
+Kéo Lưới Thu Binh,"Xe bình trên phần sân địch lấy tốt, không thể bị bắt lại ngay tại đó.",across far r safe xp,masters,54,h3g3,3nkab2/4a4/R3b4/5c2p/2c1p1p2/1R7/4n1PrP/BC2C4/4A4/3AK1B2 b - - 1 27
+Trường Xa Gõ Cổng,"Xe đi ít nhất năm bước đến đáy địch, tạo chiếu mà không ăn quân.",base check long quiet r,first,68,g5g0,2b1ka3/4a4/9/p4N3/3P2r2/9/P3cR2p/4B4/4A4/2BAK4 b - - 20 34
+Đao Biên Vọng Thành,"Xe tới góc đáy bên kia, tạo thế chiếu.",base check edge r,masters,27,a1a9,4kabr1/4a4/2n1b1n2/2N1p3p/6p2/2c6/1r2P1PcP/2C1C1N2/R3A4/2BAK1BR1 w - - 0 14
+Thiết Xa Chặn Lối,Chỉ xe lùi về đáy nhà mới giải được chiếu.,down evade forced home r,first,69,f3f0,2b1ka3/4a4/9/p4N3/3P5/9/P3cR2p/4B4/4A4/2BAK1r2 w - - 21 35
+Hoành Xa Cứu Giá,Chỉ có nước bình xe mới đỡ được chiếu.,across evade forced r,masters,285,b2f2,9/4k4/9/9/9/5r3/9/1R7/5K3/5c3 w - - 69 143
+Cô Kiếm Qua Sông,"Xe vượt sông chiếu không ăn quân, chỉ có một nước giải.",check cross quiet r reply1,first,68,g5g0,2b1ka3/4a4/9/p4N3/3P2r2/9/P3cR2p/4B4/4A4/2BAK4 b - - 20 34
+Bức Vương Giữa Điện,"Xe áp trung lộ trong cung, chiếu buộc đúng một lời đáp.",center check palace r reply1,masters,252,e7e1,9/4k4/4r4/9/9/7c1/9/5R3/5K3/9 b - - 36 126
+Sóng Kiếm Cuối Thành,Cùng chiếc xe tiếp tục tạo chiếu ở đáy đối phương mà không bắt quân.,base check follow quiet r,masters,173,f7f9,2b1k4/9/3acR3/4r4/9/9/9/3A5/4A4/5K3 w - - 1 87
+Hồi Đao Tái Kích,"Cùng xe vừa tạo chiếu, lùi lại vẫn tạo thế chiếu mới.",check down follow r,masters,175,f9f8,2b2R3/4k4/3ac4/4r4/9/9/9/3A5/4A4/5K3 w - - 3 88
+Ngang Kiếm Dồn Cung,Xe vừa tạo chiếu lại bình ngang nối tiếp thế chiếu.,across check follow r,first,90,g0f0,2bk1a3/4a4/9/2P2N3/p8/9/P3c2p1/4B4/4A4/2BAKRr2 b - - 42 45
+Lưỡng Lộ Thoát Kiếm,"Xe trong cung địch tạo chiếu, đối thủ còn hai cách giải.",check palace r reply2,masters,169,g9f9,2b1kcR2/9/3aca3/4r4/9/5R3/9/3A5/4A4/5K3 w - - 29 85
+Ba Cửa Dưới Gươm,Xe xuống đáy tạo thế chiếu có đúng ba cách giải.,base check r reply3,masters,144,c2c0,2b1kc3/4a1R2/3c1a3/9/9/3R5/9/2r2A3/4A4/5K3 b - - 4 72
+Bốn Đường Sau Đổi Xe,"Xe lấy xe ở đáy địch tạo chiếu, đối thủ còn bốn nước giải.",base check r reply4 xr,return,36,h4h0,2bakab2/9/n8/p3C4/9/6pr1/P3P1c1P/4B1N2/4A4/2BAK2R1 b - - 1 18
+Ngũ Môn Nghênh Kiếm,Xe ra biên tạo thế chiếu có năm cách giải.,check edge r reply5,masters,27,a1a9,4kabr1/4a4/2n1b1n2/2N1p3p/6p2/2c6/1r2P1PcP/2C1C1N2/R3A4/2BAK1BR1 w - - 0 14
+Xa Dạt Bờ Dậy Sóng,Bình xe ra biên không ăn quân vẫn tạo chiếu.,across check edge quiet r,masters,188,e7i7,2b1c4/3k5/3ar4/9/9/5R3/9/3A5/4A4/4K4 b - - 16 94
+Đáy Thành Nhất Tuyến,Xe ở hàng cuối bên kia tạo chiếu chỉ có một nước giải.,base check r reply1,first,68,g5g0,2b1ka3/4a4/9/p4N3/3P2r2/9/P3cR2p/4B4/4A4/2BAK4 b - - 20 34
+Hồi Xa Ép Độc Lộ,"Xe lùi tạo chiếu, đối phương chỉ có một đáp án.",check down r reply1,masters,175,f9f8,2b2R3/4k4/3ac4/4r4/9/9/9/3A5/4A4/5K3 w - - 3 88
+Xuyên Thành Lưỡng Lộ,"Xe qua sông vào cung tạo chiếu, bên đỡ còn hai lựa chọn.",check cross palace r reply2,masters,255,f2f8,9/4k4/9/9/9/9/9/5R3/4r4/5K1c1 w - - 39 128
+Hoành Xa Ép Chính Môn,"Xe bình vào giữa, tạo thế chiếu.",across center check r,masters,218,f7e7,1c7/3k5/5r3/9/2R6/9/9/9/4K4/9 b - - 2 109
+Độc Kiếm Nối Đòn,"Cùng xe nối chiếu trong cung, đối thủ chỉ có một cách giải.",check follow palace r reply1,first,90,g0f0,2bk1a3/4a4/9/2P2N3/p8/9/P3c2p1/4B4/4A4/2BAKRr2 b - - 42 45
+Đổi Xe Dưới Sấm,"Ở lượt chiếu tiếp theo, xe ăn xe và tạo chiếu.",check r repeat xr,first,90,g0f0,2bk1a3/4a4/9/2P2N3/p8/9/P3c2p1/4B4/4A4/2BAKRr2 b - - 42 45
+Tàn Đăng Bạt Sĩ,"Khi bàn còn tối đa mười quân, xe bắt sĩ.",late r take xa,masters,171,f4f7,2b2k3/9/3aca3/4r4/9/5R3/9/3A5/4A4/5K3 w - - 0 86
+Tàn Kiếm Xuyên Trục,"Bàn còn tối đa mười quân, xe đi xa ít nhất năm bước tới giữa tạo chiếu.",center check late long r,masters,252,e7e1,9/4k4/4r4/9/9/7c1/9/5R3/5K3/9 b - - 36 126
+Tàn Trận Ép Đáy,"Khi còn tối đa mười quân, xe đến hàng đáy trong cung địch tạo chiếu.",base check late palace r,masters,173,f7f9,2b1k4/9/3acR3/4r4/9/9/9/3A5/4A4/5K3 w - - 1 87
+Lửa Dọc Đường Vua,"Pháo qua ngòi địch ăn quân trong cung, không bị bắt lại ngay tại chỗ.",c down enemy palace safe take,masters,286,f0f2,9/4k4/9/9/9/5r3/9/5R3/5K3/5c3 b - - 70 143
+Phản Lôi Ghìm Giữa,Pháo vượt ngòi đối phương bắt trả quân ở trung lộ.,c center enemy retake,first,42,i4e4,2bak4/4a4/4b4/p6rp/4C4/2P1C1B1c/P6c1/6N2/4A4/2BAK2R1 b - - 0 21
+Tiếp Lửa Sau Sông,"Pháo lùi qua sông, nhờ ngòi nhà để bắt lại.",back c own retake,first,46,e4e7,2bak4/4a4/4C4/p3r3p/9/2P1c4/P6c1/4B1N2/4A4/2BAK2R1 b - - 0 23
+Vén Hỏa Lộ Kiếm,"Pháo rời đường xe, xe chiếu bí.",c check openRook reply0,masters,288,f2a2,9/4k4/9/9/9/5r3/9/5c3/9/5K3 b - - 1 144
+Tượng Tách Màn Mây,"Tượng rời trục, pháo còn đúng một ngòi để chiếu.",b check openCannon,return,175,e2c4,4kab2/P8/4b4/9/9/3n5/5p3/3AB4/4C4/3AK1B2 w - - 18 88
+Tượng Dựng Lôi Đài,"Tượng vào giữa tướng đối phương và pháo nhà, tạo ngòi chiếu.",b check newScreen,return,177,c4e2,4kab2/P8/9/9/2b6/2Bn5/5p3/3A5/4C4/3AK1B2 w - - 20 89
+Song Bình Tắt Lửa,"Tượng làm lớp chắn thứ hai, vô hiệu đường chiếu của pháo.",b evade second,first,43,g4e2,2bak4/4a4/4b4/p6rp/4C4/2P1c1B2/P6c1/6N2/4A4/2BAK2R1 w - - 0 22
+Lưỡi Kiếm Gặp Lôi Phù,"Xe bắt buộc phải đỡ chiếu, pháo đối phương bắt xe ngay sau đó.",evade forced lostToCannon r,masters,285,b2f2,9/4k4/9/9/9/5r3/9/1R7/5K3/5c3 w - - 69 143
+Hai Kiếm Đổi Ngôi Vua,"Xe tạo chiếu, tướng ăn xe, chiếc xe khác liền đi tạo chiếu tiếp.",check kingThenRook r taken,masters,169,g9f9,2b1kcR2/9/3aca3/4r4/9/5R3/9/3A5/4A4/5K3 w - - 29 85

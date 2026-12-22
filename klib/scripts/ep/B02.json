@@ -1,0 +1,185 @@
+{
+ "code": "B02",
+ "source": "b02",
+ "title": "Đỡ hay chiếu lại?",
+ "opening": "thế tự dựng, giữ nguyên 15 lượt đầu của một ván tập AI đấu AI trong kho của kênh, rồi ở lượt 16 Đen chủ động chiếu bằng Pháo 2 bình 5 thay cho nước máy đã chọn trong ván tập. Đỏ đang bị chiếu",
+ "prefix": [
+  "b2e2",
+  "b9c7",
+  "b0c2",
+  "a9b9",
+  "a0b0",
+  "c6c5",
+  "h2f2",
+  "b7b3",
+  "h0g2",
+  "h7f7",
+  "i0h0",
+  "h9g7",
+  "g3g4",
+  "f9e8",
+  "f2f6",
+  "b3e3"
+ ],
+ "alternatives": {
+  "1": "e2e6"
+ },
+ "chapters": {
+  "0": "Câu đố cờ thế",
+  "1": "Đáp án lộ diện",
+  "2": "Đổi xe chớp nhoáng",
+  "9": "Pháo mượn ngòi săn tốt",
+  "13": "Giằng co hàng tốt",
+  "27": "Pháo mở màn chiếu",
+  "39": "Gõ cửa góc bể",
+  "49": "Ép tướng về giữa",
+  "52": "Mã Đen phản chiếu",
+  "55": "Đổi pháo giữa trận",
+  "61": "Phá sĩ Đen",
+  "67": "Mã săn tốt biên",
+  "77": "Phá sĩ cuối cùng",
+  "81": "Máy thấy chiếu bí",
+  "85": "Song mã thúc thành",
+  "95": "Thu mã Đen",
+  "101": "Dọn sạch bàn cờ",
+  "105": "Hết nước đi"
+ },
+ "windows": [
+  [
+   2,
+   7
+  ],
+  [
+   49,
+   52
+  ],
+  [
+   55,
+   57
+  ],
+  [
+   77,
+   79
+  ],
+  [
+   83,
+   86
+  ],
+  [
+   101,
+   105
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "e2e6",
+    "c7e6"
+   ],
+   "text": [
+    "Thay vì Mã 3 tiến 5, Đỏ có thể đi Pháo 5 tiến 4, ăn tốt và chiếu ngược Tướng Đen.",
+    "Đen đáp Mã 3 tiến 5 ăn ngay khẩu pháo ấy, cán cân lật sang nghiêng về Đen."
+   ],
+   "back": "Vì thế máy chọn Mã 3 tiến 5, ăn gọn quân đang chiếu."
+  },
+  "2": {
+   "line": [
+    "b9b5",
+    "b0b5"
+   ],
+   "text": [
+    "Huyền Cơ có thể đi Xe 2 tiến 4 thay vì xuyên xuống đáy.",
+    "Đỏ đáp Xe 8 tiến 5, thế cờ còn nghiêng mạnh hơn về Đỏ."
+   ],
+   "back": "Huyền Cơ chọn Xe 2 tiến 9 đổi xe ngay, gọn hơn cho Đen."
+  },
+  "3": {
+   "line": [
+    "h0h8",
+    "b0b1"
+   ],
+   "text": [
+    "Đỏ có thể đi Xe 2 tiến 8 thay vì dùng mã ăn trả xe.",
+    "Đen đáp Xe 2 thoái 1, ưu thế của Đỏ tan biến, cờ nghiêng hẳn về Đen."
+   ],
+   "back": "Mã 7 thoái 8 ăn trả xe mới là cách giữ lợi thế."
+  },
+  "8": {
+   "line": [
+    "g7f9",
+    "f6i6"
+   ],
+   "text": [
+    "Đen có thể đi Mã 7 thoái 6 để giải chiếu theo cách khác.",
+    "Đỏ đáp Pháo 4 bình 1, thế Đen sụp nhanh hơn nhiều."
+   ],
+   "back": "Vì vậy Mã 7 thoái 8 ăn xe là lựa chọn hợp lý của Huyền Cơ."
+  },
+  "14": {
+   "line": [
+    "f7f2",
+    "d0e1"
+   ],
+   "text": [
+    "Đen có thể đi Pháo 6 tiến 5 thay vì cho tượng ăn tốt.",
+    "Đỏ đáp Sĩ 6 tiến 5, ưu thế của Đỏ còn rõ hơn nữa."
+   ],
+   "back": "Huyền Cơ chọn Tượng 5 tiến 7 ăn tốt, giữ thế cờ bớt khó hơn."
+  },
+  "27": {
+   "line": [
+    "h2h1",
+    "i4h2"
+   ],
+   "text": [
+    "Đỏ có thể đi Pháo 2 thoái 1 thay vì lao vào chiếu.",
+    "Đen đáp Mã 9 tiến 8, Đỏ vẫn hơn nhưng kém nước chiếu đôi chút."
+   ],
+   "back": "Xích Long chọn Pháo 2 tiến 7, buộc tướng Đen phải rời chỗ."
+  },
+  "49": {
+   "line": [
+    "h6f6",
+    "f8e8"
+   ],
+   "text": [
+    "Đỏ cũng có thể chiếu bằng Pháo 2 bình 4.",
+    "Đen đáp Tướng 6 bình 5, kết quả gần như tương đương nước đã đi."
+   ],
+   "back": "Xích Long chọn Pháo 1 bình 4, cùng một đích đến."
+  },
+  "52": {
+   "line": [
+    "e8d8",
+    "g7f9"
+   ],
+   "text": [
+    "Đen có thể đi Tướng 5 bình 4 thay vì chiếu bằng mã.",
+    "Đỏ đáp Mã 3 tiến 4, thế Đen còn tệ hơn nhiều."
+   ],
+   "back": "Huyền Cơ chọn Mã 6 tiến 7 chiếu, kéo dài sự kháng cự."
+  },
+  "56": {
+   "line": [
+    "e8d8",
+    "f7d7"
+   ],
+   "text": [
+    "Đen có thể đi Tướng 5 bình 4 thay vì ăn lại pháo.",
+    "Đỏ đáp Pháo trước bình 6, Đen thiệt nặng hơn hẳn."
+   ],
+   "back": "Huyền Cơ chọn Mã 5 thoái 6 ăn lại pháo, ít thiệt hơn."
+  },
+  "85": {
+   "line": [
+    "g7f5",
+    "h7f6"
+   ],
+   "text": [
+    "Đỏ có thể đi Mã 3 thoái 4 thay cho nước ăn tốt.",
+    "Đen đáp Mã 8 tiến 6, máy vẫn thấy chiếu bí có lợi cho Đỏ."
+   ],
+   "back": "Xích Long chọn Mã 7 thoái 5, vừa ăn tốt vừa chiếu."
+  }
+ }
+}

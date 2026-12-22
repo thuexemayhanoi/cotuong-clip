@@ -1,0 +1,180 @@
+{
+ "code": "TH09",
+ "source": "history/TH09",
+ "history": "TH09",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Hàng Châu 1964: Vương Gia Lương hạ Hồ Vinh Hoa, nhà vô địch năm ấy, ra sao?",
+ "opening": "",
+ "seconds": [
+  1020,
+  1500
+ ],
+ "want": 1200,
+ "chapters": {
+  "0": "Kỳ đài Hàng Châu",
+  "1": "Pháo đầu mở màn",
+  "17": "Xe rẽ ngang chuẩn xác",
+  "26": "Mã đen đoạt tốt",
+  "31": "Bước hụt của Xe",
+  "36": "Pháo đen phá Sĩ",
+  "47": "Đổi Xe dưới đáy",
+  "53": "Cán cân chao đảo",
+  "58": "Xe đen đoạt Mã",
+  "65": "Giằng co trung lộ",
+  "69": "Pháo Xe giao tranh",
+  "79": "Tướng đỏ né đòn",
+  "84": "Bước ngoặt đổi chiều",
+  "91": "Loạt đổi quân",
+  "101": "Xe đỏ siết vòng",
+  "115": "Chuỗi chiếu khép lại"
+ },
+ "windows": [
+  [
+   35,
+   40
+  ],
+  [
+   45,
+   50
+  ],
+  [
+   58,
+   63
+  ],
+  [
+   68,
+   73
+  ],
+  [
+   89,
+   94
+  ],
+  [
+   123,
+   127
+  ]
+ ],
+ "branches": {
+  "31": {
+   "line": [
+    "d4e6",
+    "c7e6"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 6 tiến 5, máy thử một biến không có trong ván thật.",
+    "Đen đáp Mã 3 tiến 5, thế cờ theo máy gần như cân bằng."
+   ],
+   "back": "Quay về ván thật, Đỏ đã đi Xe 4 tiến 1."
+  },
+  "35": {
+   "line": [
+    "f4f2",
+    "d8d0"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Xe 4 thoái 2, máy cho thấy một biến khác ngoài ván thật.",
+    "Đen vẫn đáp Pháo 4 tiến 8, nhưng Đỏ bớt thiệt hơn hẳn."
+   ],
+   "back": "Trở lại ván thật, Đỏ đã đi Xe 4 thoái 1."
+  },
+  "37": {
+   "line": [
+    "d4e2",
+    "d0d2"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 6 thoái 5, máy thử cho Mã đỏ lùi về trung lộ.",
+    "Đen đáp Pháo 4 thoái 2, Đỏ vẫn kém nhưng đỡ hơn nước đã đi."
+   ],
+   "back": "Về ván thật, Mã đỏ đã đi Mã 6 tiến 7."
+  },
+  "48": {
+   "line": [
+    "d8d9",
+    "b9b8"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Pháo 4 thoái 1, máy thử một biến không hề xảy ra.",
+    "Đỏ đáp Xe 8 thoái 1, cán cân lập tức nghiêng hẳn về Đỏ."
+   ],
+   "back": "Về ván thật, Mã 3 thoái 2 ăn trả xe mới là đáp án đúng."
+  },
+  "53": {
+   "line": [
+    "f2c2",
+    "i5i4"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Pháo 4 bình 7, máy cho thấy một hướng đi khác.",
+    "Đen đáp Tốt 9 tiến 1, Đỏ vẫn kém nhưng khoảng cách thu hẹp."
+   ],
+   "back": "Trở lại ván thật, Đỏ đã đẩy Tốt 5 tiến 1."
+  },
+  "59": {
+   "line": [
+    "c6a7",
+    "g2g0"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 7 tiến 9, máy thử một biến ngoài ván thật.",
+    "Đen đáp Xe 7 tiến 2, thế cờ theo máy trở về cân bằng."
+   ],
+   "back": "Quay về ván thật, Đỏ đã đi Pháo 4 bình 8."
+  },
+  "61": {
+   "line": [
+    "g0e2",
+    "g2g3"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Tượng 3 tiến 5, máy cho thấy cung Đỏ vững hơn.",
+    "Đen đáp Xe 7 thoái 1, máy chấm thế cờ cân bằng."
+   ],
+   "back": "Về ván thật, Đỏ đã đi Mã 7 tiến 9."
+  },
+  "62": {
+   "line": [
+    "g2g0",
+    "e1f0"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Xe 7 tiến 2, máy thử cho Xe đen lao xuống đáy.",
+    "Đỏ đáp Sĩ 5 thoái 4, thế cờ theo máy nghiêng hẳn về Đen."
+   ],
+   "back": "Trở lại ván thật, Đen đã đi Tướng 5 tiến 1."
+  },
+  "69": {
+   "line": [
+    "b2b0",
+    "g3c3"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo 8 thoái 2, máy cho thấy Pháo đỏ lùi về phòng thủ.",
+    "Đen đáp Xe 7 bình 3, Đỏ vẫn kém nhưng đỡ hơn ván thật."
+   ],
+   "back": "Quay về ván thật, Đỏ đã đi Xe 8 thoái 1."
+  },
+  "84": {
+   "line": [
+    "c3f3",
+    "f0e0"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Xe 3 bình 6, máy thử một biến ngoài ván thật.",
+    "Đỏ đáp Tướng 4 bình 5, thế cờ theo máy nhích nhẹ về Đen."
+   ],
+   "back": "Về ván thật, Đen đã đi Mã 8 tiến 7."
+  },
+  "108": {
+   "line": [
+    "a3c3",
+    "a7c6"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 1 bình 3, máy cho thấy Xe đen ở lại hàng ngang.",
+    "Đỏ đáp Mã 9 thoái 7, Đỏ vẫn áp đảo nhưng bớt đi đôi chút."
+   ],
+   "back": "Trở lại ván thật, Đen đã đi Xe 1 tiến 3."
+  }
+ }
+}

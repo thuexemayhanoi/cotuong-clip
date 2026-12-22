@@ -1,0 +1,180 @@
+{
+ "code": "TH03",
+ "source": "history/TH03",
+ "history": "TH03",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Bắc Kinh 1956: Vương Gia Lương cầm Đỏ hạ nhà vô địch Dương Quan Lân ra sao?",
+ "opening": "",
+ "seconds": [
+  1020,
+  1500
+ ],
+ "want": 1200,
+ "chapters": {
+  "0": "Khai màn ván lịch sử",
+  "14": "Kỵ binh qua sông",
+  "17": "Lợi thế đổi chủ",
+  "24": "Mã lùi hụt nhịp",
+  "32": "Hỗn chiến đổi xe",
+  "41": "Đổi mã giữa trận",
+  "44": "Pháo lùi trả giá",
+  "49": "Pháo tàn tốt tiến",
+  "59": "Tàn cuộc kéo dài",
+  "79": "Pháo phá tượng",
+  "85": "Thành Đỏ lung lay",
+  "93": "Tốt giữa xung phong",
+  "112": "Cân bằng trở lại",
+  "119": "Xe gõ cổng thành",
+  "135": "Chiếu tướng liên hoàn",
+  "144": "Màn hạ cuối cùng"
+ },
+ "windows": [
+  [
+   32,
+   37
+  ],
+  [
+   41,
+   46
+  ],
+  [
+   49,
+   54
+  ],
+  [
+   81,
+   86
+  ],
+  [
+   100,
+   105
+  ],
+  [
+   142,
+   147
+  ]
+ ],
+ "branches": {
+  "17": {
+   "line": [
+    "b2d2",
+    "a9b9"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo 8 bình 6, máy cho thấy pháo đầu Đỏ vẫn ở trung lộ.",
+    "Đen đáp Xe 1 bình 2, thế cờ chỉ nhích nhẹ về Đỏ."
+   ],
+   "back": "Trở lại ván thật, Pháo 5 bình 6 đã được đi."
+  },
+  "18": {
+   "line": [
+    "h9h4",
+    "b2b4"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 8 tiến 5, máy cho thấy Đen giữ được thời cơ.",
+    "Đỏ đáp Pháo 8 tiến 2, cán cân nghiêng nhẹ về Đen."
+   ],
+   "back": "Ván thật đi Sĩ 4 tiến 5, thời cơ ấy trôi qua."
+  },
+  "24": {
+   "line": [
+    "d9d5",
+    "a0c0"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 4 tiến 4, máy cho thấy Đen giữ thế vững hơn.",
+    "Đỏ đáp Xe 9 bình 7, Đỏ vẫn nhỉnh nhưng không áp đảo."
+   ],
+   "back": "Trong ván thật, Mã 7 thoái 8 đã được chọn."
+  },
+  "36": {
+   "line": [
+    "d5b5",
+    "g7h7"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Xe 4 bình 2, máy cho thấy một biến rất nguy hiểm.",
+    "Đỏ đáp Xe 3 bình 2, thế cờ nghiêng hẳn về Đỏ."
+   ],
+   "back": "Ván thật đi Mã 8 thoái 7, giữ thế trận cho Đen."
+  },
+  "44": {
+   "line": [
+    "b6c6",
+    "c0d0"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo 2 bình 3, máy cho thấy Đen vẫn đứng vững.",
+    "Đỏ đáp Xe 7 bình 6, thế cờ gần cân bằng."
+   ],
+   "back": "Ván thật đi Pháo 2 thoái 3, cán cân đổ về Đỏ."
+  },
+  "45": {
+   "line": [
+    "b4b1",
+    "f5d5"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Pháo 8 thoái 3, máy cho thấy lợi thế tan dần.",
+    "Đen đáp Xe 6 bình 4, thế cờ chỉ còn nhích nhẹ về Đỏ."
+   ],
+   "back": "Ván thật đi Tốt 7 tiến 1, Đỏ giữ trọn lợi thế."
+  },
+  "50": {
+   "line": [
+    "e7c9",
+    "c5c6"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Tượng 5 thoái 3, máy cho thấy tình hình xấu đi.",
+    "Đỏ đáp Tốt 7 tiến 1, thế cờ nghiêng hẳn về Đỏ."
+   ],
+   "back": "Ván thật đi Mã 1 thoái 3, thu ngay khẩu pháo Đỏ."
+  },
+  "120": {
+   "line": [
+    "f7g9",
+    "h9g9"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Mã 6 thoái 7, máy cho thấy hậu quả nặng nề.",
+    "Đỏ đáp Xe 2 bình 3, thế cờ nghiêng hẳn về Đỏ."
+   ],
+   "back": "Ván thật đi Tướng 6 tiến 1, thế cờ gần cân bằng."
+  },
+  "132": {
+   "line": [
+    "f8f9",
+    "g0g9"
+   ],
+   "text": [
+    "Nếu thay bằng Tướng 6 thoái 1, máy cho thấy Đen chống đỡ tốt hơn.",
+    "Đỏ đáp Xe 3 tiến 9, Đỏ chỉ nhỉnh hơn đôi chút."
+   ],
+   "back": "Ván thật đi Mã 3 tiến 1, khoảng cách nới rộng."
+  },
+  "142": {
+   "line": [
+    "f8f9",
+    "g2f2"
+   ],
+   "text": [
+    "Nếu thay bằng Tướng 6 thoái 1, máy cho thấy Đen bớt áp lực.",
+    "Đỏ đáp Xe 3 bình 4, Đỏ vẫn hơn rõ nhưng chưa quyết định."
+   ],
+   "back": "Ván thật đi Xe 4 bình 6, Đỏ hơn càng rõ."
+  },
+  "144": {
+   "line": [
+    "e8f7",
+    "g2g8"
+   ],
+   "text": [
+    "Nếu thay bằng Sĩ 5 tiến 6, máy cho thấy Đen còn đường chống đỡ.",
+    "Đỏ đáp Xe 3 tiến 6, thế cờ nghiêng về Đỏ nhưng chưa sụp."
+   ],
+   "back": "Ván thật đi Mã 1 thoái 3, thế Đen sụp hẳn."
+  }
+ }
+}

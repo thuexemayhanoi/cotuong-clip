@@ -1,0 +1,204 @@
+{
+  "stt": 1,
+  "code": "PV01M",
+  "series": "Kỳ Đài Phong Vân",
+  "youtube": {
+    "snippet": {
+      "title": "Cờ tướng AI vs AI: Bốn lần chiếu, hòa sau 138 hiệp",
+      "description": "Cờ tướng AI đấu AI: Xích Long (Đỏ) gặp Huyền Cơ (Đen), hòa sau 276 lượt.\nĐối thủ chiếu bốn lần cùng một đường: lần thứ tư có còn giống ba lần trước? Video bày lại từng nước và các nhánh máy tính.\n\nVán cờ tướng AI đấu AI tại Kỳ Đài Phong Vân. Xích Long cầm quân Đỏ, Huyền Cơ cầm quân Đen; cả hai là tên vai của máy cờ, không phải người thật. Kết quả: hòa sau 276 lượt (138 hiệp).\n\nMục lục:\n0:00 Bốn lần chiếu\n0:12 Dàn thế\n0:53 Đổi xe\n1:35 Mã qua sông\n2:44 Hai ngòi pháo\n3:47 Mượn xe địch\n4:42 Tốt vượt sông\n5:35 Cửa cung\n6:57 Lần thứ tư\n7:19 Mã đấu pháo\n9:02 Vòng sĩ tượng\n11:02 Tốt làm ngòi\n11:45 Đếm lại từ đầu\n13:12 Tốt nhập cung\n14:26 Mã truy kích\n15:14 Đếm tới một trăm\n17:09 Hòa sau 138 hiệp\n\nNguồn và cách làm:\n- Mọi nước sau thế xuất phát do máy tự chọn, kênh không sửa nước đi; biên bản ván được niêm phong để kiểm lại.\n- Nhánh viền xanh là biến minh họa tính riêng bằng Fairy-Stockfish NNUE.\n- Lời bình do kênh tự viết, giọng đọc tổng hợp (TTS).\n\nNếu được bày lại một khoảnh khắc, bạn chọn đường xe dưới đáy hay hai đòn pháo giữa cung?\nĐăng ký kênh Kỳ Đài Phong Vân để xem thêm ván AI đấu AI, khai cuộc và cờ thế.\n\n#CờTướng #AIĐấuAI #KỳĐàiPhongVân",
+      "tags": [
+        "cờ tướng ai vs ai",
+        "cờ tướng máy tính",
+        "ai đánh cờ tướng",
+        "cờ tướng ai",
+        "phân tích ván cờ tướng",
+        "bình luận cờ tướng",
+        "kỳ đài phong vân",
+        "fairy-stockfish",
+        "xiangqi ai",
+        "co tuong"
+      ],
+      "categoryId": "20",
+      "defaultLanguage": "vi",
+      "defaultAudioLanguage": "vi"
+    },
+    "status": {
+      "privacyStatus": "private",
+      "madeForKids": false,
+      "selfDeclaredMadeForKids": false,
+      "license": "youtube",
+      "embeddable": true,
+      "containsSyntheticMedia": false
+    }
+  },
+  "seo": {
+    "primary_keyword": "cờ tướng ai vs ai",
+    "secondary_keywords": [
+      "cờ tướng máy tính",
+      "ai đánh cờ tướng",
+      "cờ tướng ai",
+      "phân tích ván cờ tướng",
+      "bình luận cờ tướng",
+      "kỳ đài phong vân",
+      "fairy-stockfish"
+    ],
+    "search_intent": "Học cờ: khai cuộc, cờ thế và cách máy chấm từng phương án.",
+    "hashtags": [
+      "#CờTướng",
+      "#AIĐấuAI",
+      "#KỳĐàiPhongVân"
+    ],
+    "chapters": [
+      {
+        "seconds": 0,
+        "time": "0:00",
+        "title": "Bốn lần chiếu"
+      },
+      {
+        "seconds": 12,
+        "time": "0:12",
+        "title": "Dàn thế"
+      },
+      {
+        "seconds": 53,
+        "time": "0:53",
+        "title": "Đổi xe"
+      },
+      {
+        "seconds": 95,
+        "time": "1:35",
+        "title": "Mã qua sông"
+      },
+      {
+        "seconds": 164,
+        "time": "2:44",
+        "title": "Hai ngòi pháo"
+      },
+      {
+        "seconds": 227,
+        "time": "3:47",
+        "title": "Mượn xe địch"
+      },
+      {
+        "seconds": 282,
+        "time": "4:42",
+        "title": "Tốt vượt sông"
+      },
+      {
+        "seconds": 335,
+        "time": "5:35",
+        "title": "Cửa cung"
+      },
+      {
+        "seconds": 417,
+        "time": "6:57",
+        "title": "Lần thứ tư"
+      },
+      {
+        "seconds": 439,
+        "time": "7:19",
+        "title": "Mã đấu pháo"
+      },
+      {
+        "seconds": 542,
+        "time": "9:02",
+        "title": "Vòng sĩ tượng"
+      },
+      {
+        "seconds": 662,
+        "time": "11:02",
+        "title": "Tốt làm ngòi"
+      },
+      {
+        "seconds": 705,
+        "time": "11:45",
+        "title": "Đếm lại từ đầu"
+      },
+      {
+        "seconds": 792,
+        "time": "13:12",
+        "title": "Tốt nhập cung"
+      },
+      {
+        "seconds": 866,
+        "time": "14:26",
+        "title": "Mã truy kích"
+      },
+      {
+        "seconds": 914,
+        "time": "15:14",
+        "title": "Đếm tới một trăm"
+      },
+      {
+        "seconds": 1029,
+        "time": "17:09",
+        "title": "Hòa sau 138 hiệp"
+      }
+    ],
+    "playlist": "Kỳ Đài Phong Vân · Cờ tướng AI đấu AI",
+    "thumbnail_text": "4 LẦN CHIẾU",
+    "pinned_comment": "Nếu được bày lại một khoảnh khắc, bạn chọn đường xe dưới đáy hay hai đòn pháo giữa cung?",
+    "cta": "Đăng ký kênh Kỳ Đài Phong Vân để xem thêm ván AI đấu AI, khai cuộc và cờ thế.",
+    "keyword_research": {
+      "source": "YouTube Autocomplete (vi, VN)",
+      "date": "2026-12-17",
+      "note": "Gợi ý tìm kiếm thật, không có lượng tìm kiếm."
+    }
+  },
+  "facts": {
+    "red": "Xích Long",
+    "black": "Huyền Cơ",
+    "players_are": "tên vai của máy cờ (AI đấu AI)",
+    "result": "1/2-1/2",
+    "plies": 276
+  },
+  "file": {
+    "video": "PV01M_master.mp4",
+    "sha256": "9d07b596717d2215016c05f4352175868a356a1efe1c48974e76327cedb221dd",
+    "seconds": 1052.0,
+    "duration": "17:32",
+    "resolution": "1920x1080",
+    "subtitles": "01_PV01M.srt",
+    "subtitles_sha256": "3b87e3b6c2d511b7c54e0b6c3d2a766991da1b03fc92f28b9a63407abd752e02",
+    "thumbnail": "01_PV01M.jpg",
+    "thumbnail_sha256": "4cbd4aa0973a6a145a0f1f2ed207cae7f986742de3665580aef836188fb22e5b",
+    "cover_ply": 90
+  },
+  "qa": {
+    "name_gate": "PASS",
+    "plies_checked": 276,
+    "min_audio_correlation": 0.9895,
+    "srt": {
+      "cues": 299,
+      "max_line": 42,
+      "max_lines": 2,
+      "min_seconds": 1.03,
+      "max_cps": 26.7,
+      "overlaps": 0,
+      "last_end": 1051.99,
+      "within_video": true
+    },
+    "package_name_gate": "PASS",
+    "title_chars": 50,
+    "description_chars": 1156,
+    "tags_chars": 177,
+    "thumbnail_ocr": "KỲ ĐÀI PHONG VÂN - AIĐẤU AI"
+  },
+  "notes": {
+    "category": "Đề xuất 20 (Gaming); có thể chọn 27 (Education). CHỜ DUYỆT.",
+    "made_for_kids": "Đề xuất: không dành cho trẻ em. CHỜ DUYỆT.",
+    "synthetic_media": "Giọng đọc tổng hợp nhưng không mô phỏng người thật; đề xuất không bật nhãn nội dung chỉnh sửa/tổng hợp. CHỜ DUYỆT.",
+    "privacy": "Tải lên ở chế độ riêng tư; không tự đăng."
+  },
+  "blockers": [
+    "Bản xem trước dựng từ first.pgn đã niêm phong; cần dựng lại trên máy có gói duyệt (nhật ký UCI gốc) trước khi phát hành (CP16)."
+  ],
+  "post_publish": [
+    "Ghim bình luận: Nếu được bày lại một khoảnh khắc, bạn chọn đường xe dưới đáy hay hai đòn pháo giữa cung?",
+    "Thêm vào playlist: Kỳ Đài Phong Vân · Cờ tướng AI đấu AI",
+    "End screen và cards trỏ tới tập kế tiếp đã công khai",
+    "Kiểm tra hiển thị, phụ đề và số liệu sau 24–72 giờ"
+  ],
+  "release": "REVIEW, chưa đăng",
+  "release_order": null
+}

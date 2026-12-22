@@ -1,0 +1,20 @@
+{
+ "TH05": {
+  "cues_checked": 29,
+  "median_ms": -25,
+  "p90_abs_ms": 197,
+  "max_abs_ms": 633
+ },
+ "C01": {
+  "cues_checked": 33,
+  "median_ms": -95,
+  "p90_abs_ms": 202,
+  "max_abs_ms": 239
+ },
+ "B02": {
+  "cues_checked": 36,
+  "median_ms": -65,
+  "p90_abs_ms": 195,
+  "max_abs_ms": 509
+ }
+}

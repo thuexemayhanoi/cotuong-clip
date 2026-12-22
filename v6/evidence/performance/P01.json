@@ -1,0 +1,39 @@
+{
+  "base": "8511c8c",
+  "cpu_quota": 4,
+  "memory_gib": 16,
+  "measurements": [
+    {
+      "case": "SwiftShader (ANGLE dự phòng)",
+      "stage": "WebGL 576×928",
+      "frames": 5,
+      "after_s": 49.493,
+      "ms": [
+        22628,
+        7123,
+        6606,
+        6297,
+        6839
+      ],
+      "triangles": 781358,
+      "qa": "Thăm dò đồng thời, không tính hệ số. SSIM 0,982842 trên 5 khung chung.",
+      "comparable": false
+    },
+    {
+      "case": "Mesa llvmpipe trên Xvfb",
+      "stage": "WebGL 576×928",
+      "frames": 5,
+      "after_s": 32.867,
+      "ms": [
+        20694,
+        2462,
+        2980,
+        2487,
+        4244
+      ],
+      "triangles": 781358,
+      "qa": "Thăm dò đồng thời, không tính hệ số. SSIM 0,982842 trên 5 khung chung.",
+      "comparable": false
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+ "source": "YouTube Autocomplete (suggestqueries, ds=yt, hl=vi, gl=vn)",
+ "date": "2026-12-17",
+ "note": "Chỉ là gợi ý tìm kiếm thật, không có lượng tìm kiếm.",
+ "seeds": {
+  "cờ tướng": [
+   "cờ tướng",
+   "cờ tướng đường phố",
+   "cờ tướng đam mê",
+   "cờ tướng đỉnh cao",
+   "cờ tướng kỳ đạo",
+   "cờ tướng hay",
+   "cờ tướng vỉa hè",
+   "cờ tướng sài gòn",
+   "cờ tướng ngô lan hương",
+   "cờ tướng thế giới"
+  ],
+  "cờ tướng hay": [
+   "cờ tướng hay",
+   "cờ tướng hay nhất",
+   "cờ tướng hay nhất việt nam",
+   "cờ tướng hay nhất hiện nay",
+   "cờ tướng hay 4k",
+   "cờ tướng hay nhất hôm nay",
+   "cờ tướng hay của ngô lan hương",
+   "cờ tướng hay nhất trung quốc",
+   "cờ tướng hay nhất năm 2026",
+   "cờ tướng hay mới nhất"
+  ],
+  "cờ tướng kinh điển": [
+   "cờ tướng kinh điển",
+   "trận cờ tướng kinh điển",
+   "ván cờ tướng kinh điển",
+   "cờ tướng siêu kinh điển",
+   "những trận đấu cờ tướng kinh điển",
+   "cờ tướng quốc gia"
+  ],
+  "ván cờ tướng hay nhất": [
+   "ván cờ tướng hay nhất thế giới",
+   "ván cờ tướng kinh điển",
+   "ván cờ tướng hay",
+   "ván cờ tướng hay nhất",
+   "ván cờ tuong hay nhất thế kỷ"
+  ],
+  "kỳ phổ cờ tướng": [
+   "kỳ phổ cờ tướng"
+  ],
+  "cờ tướng trung quốc": [
+   "cờ tướng trung quốc",
+   "cờ tướng trung quốc mới nhất",
+   "cờ tướng trung quốc 2026",
+   "cờ tướng trung quốc năm 2026",
+   "cờ tướng trung quốc 2025",
+   "cờ tướng trung quốc bán độ",
+   "cờ tướng trung quốc đường phố",
+   "cờ tướng trung quốc việt nam",
+   "đánh cờ tướng trung quốc",
+   "cờ tướng nữ trung quốc"
+  ],
+  "giải cờ tướng": [
+   "giải cờ tướng",
+   "giải cờ tướng châu á 2026",
+   "giải cờ tướng thế giới 2026",
+   "giải cờ tướng 2026",
+   "giải cờ tướng thế giới",
+   "giải cờ tướng trung quốc",
+   "giải cờ tướng việt nam",
+   "giải cờ tướng châu á",
+   "giải cờ tướng mới nhất",
+   "giải cờ tướng trung cao tuổi"
+  ],
+  "hồ vinh hoa": [
+   "hồ vinh hoa",
+   "hồ vinh hoa vs vương gia lương",
+   "hồ vinh hoa dạy cờ tướng",
+   "hồ vinh hoa vs vương gia lương 1965",
+   "hồ vinh hoa tượng kỳ nhân sinh",
+   "hồ vinh hoa vs dương quan lân",
+   "hồ vinh hoa vs lữ khâm",
+   "hồ vinh hoa vs lý nghĩa đình",
+   "hồ vinh hoa vịt ú",
+   "hồ vinh hoa phi tượng cục"
+  ],
+  "dương quan lân": [
+   "dương quan lân",
+   "dương quan lân vs hồ vinh hoa",
+   "dương quan lân vs vương gia lương",
+   "dương quan lân vs đổng văn uyên",
+   "dương quan lân vs lý nghĩa đình",
+   "dương quan lân vs hồ vinh hoa 1960",
+   "dương quan lân và lý nghĩa đình",
+   "kỳ ma dương quan lân",
+   "âu dương lân quận 8"
+  ],
+  "vương gia lương": [
+   "vương gia lương",
+   "vương gia lương vs dương quan lân",
+   "vương gia lương cờ tướng",
+   "vương gia lương vs hà thuận an",
+   "vương gia lương hồ vinh hoa",
+   "vương gia lương vs hồ vinh hoa 1960",
+   "vương gia lương vịt ú",
+   "vương gia lương vs hồ vinh hoa",
+   "vương gia lương vs hồ vinh hoa 1965",
+   "vương gia bắc lương"
+  ],
+  "cờ tướng hồ vinh hoa": [
+   "cờ tướng hồ vinh hoa",
+   "cờ tướng hồ vinh hoa vương gia lương",
+   "cờ tướng hồ vinh hoa dương quan lân",
+   "talkshow cờ tướng hồ vinh hoa",
+   "xem cờ tướng hồ vinh hoa",
+   "vịt ú cờ tướng hồ vinh hoa",
+   "cờ tướng đam mê hồ vinh hoa",
+   "cao thủ cờ tướng hồ vinh hoa",
+   "khai cuộc cờ tướng hồ vinh hoa",
+   "cờ tướng uyên ương pháo hồ vinh hoa"
+  ],
+  "hồ vinh hoa vs": [
+   "hồ vinh hoa vs vương gia lương",
+   "hồ vinh hoa vs vương gia lương 1965",
+   "hồ vinh hoa vs dương quan lân",
+   "hồ vinh hoa vs lữ khâm",
+   "hồ vinh hoa vs lý nghĩa đình",
+   "hồ vinh hoa vs vương thiên nhất",
+   "hồ vinh hoa vs dương quan lân 1960",
+   "hồ vinh hoa vs triệu quốc vinh",
+   "hồ vinh hoa vs",
+   "hồ vinh hoa vs lưu tinh"
+  ],
+  "cờ tướng ai": [
+   "cờ tướng ai",
+   "cờ tướng ai vs ai"
+  ],
+  "cờ tướng máy": [
+   "cờ tướng máy tính",
+   "cờ tướng máy",
+   "cờ tướng với máy",
+   "cờ tướng siêu máy tính",
+   "cờ tướng với máy siêu khó",
+   "tải cờ tướng về máy",
+   "cờ tướng người đánh với máy",
+   "cờ tướng người chơi với máy",
+   "đánh cờ tướng cùng máy",
+   "đánh cờ tướng thắng máy"
+  ],
+  "ai đánh cờ tướng": [
+   "ai đánh cờ tướng",
+   "dùng ai đánh cờ tướng",
+   "ai chơi cờ tướng"
+  ],
+  "pháo đầu": [
+   "pháo đầu mã đội",
+   "pháo đầu",
+   "pháo đầu tam binh",
+   "pháo đầu phá bình phong mã",
+   "pháo đầu phá phản cung mã",
+   "pháo đầu đối bình phong mã",
+   "pháo đầu tam binh bài 1",
+   "pháo đầu thất binh",
+   "pháo đầu phá đơn đề mã",
+   "pháo đầu mã đội tấn công thần tốc"
+  ],
+  "pháo đầu bình phong mã": [
+   "pháo đầu bình phong mã",
+   "pháo đầu phá bình phong mã",
+   "pháo đầu đối bình phong mã",
+   "pháo đầu phá bình phong mã hiện đại",
+   "pháo đầu công bình phong mã",
+   "pháo đầu vs bình phong mã",
+   "pháo đầu thắng bình phong mã",
+   "leorank pháo đầu bình phong mã",
+   "pháo đầu phá bình phong mã tốt 7",
+   "pháo đầu phá bình phong mã vịt ú"
+  ],
+  "pháo đầu mã đội": [
+   "pháo đầu mã đội",
+   "pháo đầu mã đội phá bình phong mã",
+   "pháo đầu mã đội tấn công thần tốc",
+   "pháo đầu mã đội hoành xe",
+   "pháo đầu mã đội trần quyết thắng",
+   "pháo đầu mã đội bài 1",
+   "pháo đầu mã đội hay nhất",
+   "pháo đầu mã đội đi hậu",
+   "pháo đầu mã đội phá phản cung mã",
+   "pháo đầu mã đội bài 2"
+  ],
+  "bình phong mã": [
+   "bình phong mã",
+   "bình phong mã phá pháo đầu",
+   "bình phong mã hiện đại",
+   "bình phong mã phá pháo đầu mã đội",
+   "bình phong mã tốt 7",
+   "bình phong mã cơ bản",
+   "bình phong mã đi tiên",
+   "bình phong mã lưỡng đầu xà",
+   "bình phong mã tam binh",
+   "bình phong mã đi hậu"
+  ],
+  "khai cuộc cờ tướng": [
+   "khai cuộc cờ tướng",
+   "khai cuộc cờ tướng mạnh nhất",
+   "khai cuộc cờ tướng đỉnh cao",
+   "khai cuộc cờ tướng pháo đầu",
+   "khai cuộc cờ tướng cơ bản",
+   "khai cuộc cờ tướng đi hậu",
+   "khai cuộc cờ tướng trần quyết thắng",
+   "khai cuộc cờ tướng bình phong mã",
+   "khai cuộc cờ tướng giang hồ",
+   "khai cuộc cờ tướng mr bill"
+  ],
+  "cờ thế": [
+   "có thể",
+   "cờ thế giang hồ",
+   "cờ thế giới",
+   "cờ thế hay",
+   "cờ thế vịt ú",
+   "cờ thế cờ tướng",
+   "cờ thế haga 82",
+   "cờ thế haga 107",
+   "cờ thế zingplay 30",
+   "cờ thế haga 126"
+  ],
+  "cờ thế cờ tướng": [
+   "cờ thế cờ tướng",
+   "các thế cờ hay trong cờ tướng"
+  ],
+  "tàn cuộc cờ tướng": [
+   "tàn cuộc cờ tướng",
+   "học tàn cuộc cờ tướng",
+   "cờ tướng tàn cuộc thực dụng",
+   "cờ tướng tàn cuộc sát chiêu"
+  ],
+  "chiếu bí cờ tướng": [
+   "chiếu bí cờ tướng",
+   "cách chiếu bí cờ tướng",
+   "các thế chiếu bí trong cờ tướng",
+   "các nước chiếu bí trong cờ tướng",
+   "các cách chiếu bí trong cờ tướng"
+  ],
+  "phân tích cờ tướng": [
+   "phân tích cờ tướng",
+   "phân tích cờ tướng lại lý huynh",
+   "phân tích cờ tướng đỉnh cao",
+   "phân tích ván cờ tướng",
+   "phân tích khai cuộc cờ tướng",
+   "phần mềm phân tích cờ tướng",
+   "phân tích nước đi cờ tướng"
+  ],
+  "bình luận cờ tướng": [
+   "bình luận cờ tướng",
+   "bình luận cờ tướng đỉnh cao",
+   "bình luận cờ tướng lại lý huynh",
+   "bình luận cờ tướng hay",
+   "bình luận cờ tướng vịt ú",
+   "bình luận cờ tướng hài hước",
+   "bình luận cờ tướng mới nhất",
+   "bình luận cờ tướng hay nhất",
+   "bình luận cờ tướng mai quý lân",
+   "bình luận cờ tướng vương thiện nhất"
+  ],
+  "lịch sử cờ tướng": [
+   "lịch sử cờ tướng"
+  ],
+  "xiangqi": [
+   "xiangqi",
+   "xiangqing tianxiang yutian",
+   "xiangqi vs chess",
+   "xiangqi openings",
+   "xiangqi chess",
+   "xiangqi chinese chess",
+   "xiangqi ai",
+   "xiangqi strategy",
+   "xiangqi school",
+   "xiangqi tutorial"
+  ],
+  "hu ronghua": [
+   "hu ronghua",
+   "huo tong",
+   "hua chuan"
+  ],
+  "yang guanlin": [
+   "yang nam",
+   "yang nam show",
+   "guanlin"
+  ]
+ }
+}

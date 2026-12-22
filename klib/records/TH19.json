@@ -1,0 +1,140 @@
+{
+ "id": "TH19",
+ "red": {
+  "name": "Hồ Vinh Hoa",
+  "zh": "胡荣华",
+  "team": "Thượng Hải"
+ },
+ "black": {
+  "name": "Dương Quan Lân",
+  "zh": "杨官璘",
+  "team": "Quảng Đông"
+ },
+ "event": "Cúp Ngũ Dương lần thứ nhất, năm 1981",
+ "event_zh": "1981年第01届五羊杯全国象棋冠军邀请赛",
+ "year": 1981,
+ "date": null,
+ "place": "Quảng Châu",
+ "round": null,
+ "result": "1-0",
+ "moves": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "i9h9",
+  "i0h0",
+  "g6g5",
+  "h0h6",
+  "b9c7",
+  "c3c4",
+  "h7i7",
+  "h6g6",
+  "i7i8",
+  "b0c2",
+  "d9e8",
+  "c2d4",
+  "i8g8",
+  "g6f6",
+  "c9e7",
+  "d4c6",
+  "g7h5",
+  "b2c2",
+  "g8g3",
+  "g0i2",
+  "g5g4",
+  "f6f5",
+  "g3h3",
+  "a0b0",
+  "b7b3",
+  "c4c5",
+  "b3c3",
+  "d0e1",
+  "g4g3",
+  "g2h0",
+  "h5g7",
+  "f5f8",
+  "c3c6",
+  "c5c6",
+  "a9b9",
+  "b0b9",
+  "c7b9",
+  "c2c3",
+  "h9h5",
+  "c3g3",
+  "g7f5",
+  "g3g1",
+  "f5d4",
+  "h0g2",
+  "g9i7",
+  "f8f4",
+  "d4c6",
+  "e2e6",
+  "b9d8",
+  "e6e4",
+  "h3a3",
+  "f4f6",
+  "a3a0",
+  "c0e2",
+  "h5d5",
+  "g2f4",
+  "d5d4",
+  "f4g6",
+  "e9d9",
+  "e4h4",
+  "d8e6",
+  "e1d2",
+  "d4d2",
+  "f6e6",
+  "c6b4",
+  "e6b6",
+  "b4c2",
+  "b6b9",
+  "d9d8",
+  "h4h8",
+  "e8f7",
+  "b9b8",
+  "d8d9",
+  "g6e7"
+ ],
+ "sources": [
+  {
+   "site": "wxf.ca",
+   "url": "https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb",
+   "note": "Kho 43.878 ván cao thủ lấy từ wxf.ca, bản sao trong wukong-xiangqi (MIT), tệp games_html/835.html: 5 Ram Cup Xiangqi Championship 1981, China-Shanghai HU RongHua (W) China-Guangdong YANG GuanLin, 77 lượt.",
+   "moves": "h2e2h9g7h0g2i9h9i0h0g6g5h0h6b9c7c3c4h7i7h6g6i7i8b0c2d9e8c2d4i8g8g6f6c9e7d4c6g7h5b2c2g8g3g0i2g5g4f6f5g3h3a0b0b7b3c4c5b3c3d0e1g4g3g2h0h5g7f5f8c3c6c5c6a9b9b0b9c7b9c2c3h9h5c3g3g7f5g3g1f5d4h0g2g9i7f8f4d4c6e2e6b9d8e6e4h3a3f4f6a3a0c0e2h5d5g2f4d5d4f4g6e9d9e4h4d8e6e1d2d4d2f6e6c6b4e6b6b4c2b6b9d9d8h4h8e8f7b9b8d8d9g6e7",
+   "ends_at": 77,
+   "result": "1-0"
+  },
+  {
+   "site": "xiangqiqipu.com",
+   "url": "https://www.xiangqiqipu.com/Category/View-8556.html",
+   "note": "Trang xiangqiqipu.com View-8556 (胡荣华先胜杨官璘,选择1981年五羊杯,中炮过河车对屏风马平炮兑车); DhtmlXQ tải trực tiếp (robots.txt cho phép, crawl-delay 120 giây): title 中炮过河车七路马对屏风马平炮兑车，胡荣华先胜杨官璘, event 象棋名局精解 贾题韬著, date 1981年1月17日, place 广州, red 胡荣华, black 杨官璘, result 红胜, open C44 中炮过河车互进七兵对屏风马平炮兑车; 77 lượt. Không chép chú thích.",
+   "moves": "h2e2h9g7h0g2i9h9i0h0g6g5h0h6b9c7c3c4h7i7h6g6i7i8b0c2d9e8c2d4i8g8g6f6c9e7d4c6g7h5b2c2g8g3g0i2g5g4f6f5g3h3a0b0b7b3c4c5b3c3d0e1g4g3g2h0h5g7f5f8c3c6c5c6a9b9b0b9c7b9c2c3h9h5c3g3g7f5g3g1f5d4h0g2g9i7f8f4d4c6e2e6b9d8e6e4h3a3f4f6a3a0c0e2h5d5g2f4d5d4f4g6e9d9e4h4d8e6e1d2d4d2f6e6c6b4e6b6b4c2b6b9d9d8h4h8e8f7b9b8d8d9g6e7",
+   "ends_at": 77,
+   "result": "1-0"
+  }
+ ],
+ "context": [
+  {
+   "text": "Năm 1980 ở Lạc Sơn, Hồ Vinh Hoa đứng thứ mười bảng A và phải xuống bảng B; chuỗi mười lần vô địch liên tiếp dừng lại.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Theo tài liệu lịch sử cờ vùng Trường Giang, ở ván đầu tại Lạc Sơn năm 1980, Hồ Vinh Hoa đang chiếm ưu thế trước Dương Quan Lân thì chạm nhầm quân và để thua.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Cúp Ngũ Dương lần thứ nhất tổ chức tháng 1 năm 1981, mời Hồ Vinh Hoa, Dương Quan Lân và Liễu Đại Hoa; Liễu Đại Hoa vô địch.",
+   "url": "https://www.ourgame.com/news/db/46/45929.html"
+  },
+  {
+   "text": "Cuối năm 1981, Hồ Vinh Hoa thắng Liễu Đại Hoa và giành Cúp Ngũ Dương lần thứ hai.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  }
+ ],
+ "notes": [
+  "Nguồn thứ hai: wxf 835: 77 lượt | nguồn đọc được 77 lượt | trùng 77 | lệch đầu tiên None | dừng đọc None. Trang ghi nguồn là sách (trường event/round), không ghi lấy từ wxf.ca hay xqipu.",
+  "Ngày, vòng đấu chỉ có ở một nguồn nên không nêu trong lời bình.",
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn. Chủ kênh cần duyệt mục nguồn trong LICENSE_REGISTER.md trước phát hành."
+ ]
+}

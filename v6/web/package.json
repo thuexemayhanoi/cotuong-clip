@@ -1,0 +1,9 @@
+{
+  "name": "cotuong-v6-battle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "V6 Hán Sở battlefield: deterministic three.js page rendered headless on CPU (SwiftShader)",
+  "type": "module",
+  "license": "UNLICENSED",
+  "dependencies": { "three": "0.187.0" }
+}

@@ -1,0 +1,200 @@
+{
+  "clips": {
+    "A": {
+      "style": "Kiếm hiệp truyền thống",
+      "preset": "Thiện Minh",
+      "bpm": 76,
+      "scene_seconds": {
+        "analysis": 48.0,
+        "story": 24.0,
+        "climax": 8.0
+      },
+      "voice_seconds": {
+        "analysis": 36.297,
+        "story": 19.325,
+        "climax": 5.042
+      },
+      "audio": {
+        "lufs": -19.5,
+        "range_lu": 2.4,
+        "peak_db_tp": -2.6
+      },
+      "render_seconds": {
+        "mix": 7.4017409780008165,
+        "proof": 7.53833024100004,
+        "animation_encode": 45.057604157999776,
+        "mux": 3.453821493999385,
+        "total": 63.45149687100002
+      },
+      "qa": {
+        "main": 8,
+        "variation": 4,
+        "returns": 2,
+        "file": "A.mp4",
+        "sha256": "503c5c9ba0c6c4b002b4d67f63b298ff7ddc7b9be67e7e298605cdc3b786c9d8",
+        "game": "rapid/first",
+        "plies_checked": 276,
+        "frames": 2400,
+        "size": "1920x1080",
+        "fps": 30,
+        "video": "H.264 BT.709",
+        "audio": "AAC 48000 Hz",
+        "seconds": 80.0,
+        "scenes": 20,
+        "board_samples": 44,
+        "subtitles": 20,
+        "max_cell_error": 8.119,
+        "duration_or_start_delta_ms": 0.0,
+        "max_pcm_lag_ms": 0.0,
+        "min_audio_correlation": 0.9992,
+        "manual": [
+          "Nghe từng câu và kiểm phát âm",
+          "Xem trên điện thoại",
+          "Duyệt quyền hình và nội dung",
+          "Trọng tài WXF nếu có lặp"
+        ]
+      }
+    },
+    "B": {
+      "style": "Phim chưởng hùng hồn",
+      "preset": "Hải Đăng",
+      "bpm": 116,
+      "scene_seconds": {
+        "analysis": 48.0,
+        "story": 24.0,
+        "climax": 8.0
+      },
+      "voice_seconds": {
+        "analysis": 34.424,
+        "story": 17.554,
+        "climax": 3.993
+      },
+      "audio": {
+        "lufs": -19.0,
+        "range_lu": 2.9,
+        "peak_db_tp": -2.2
+      },
+      "render_seconds": {
+        "mix": 7.459192256000279,
+        "proof": 7.604737749000378,
+        "animation_encode": 44.963036554999235,
+        "mux": 3.2443332170005306,
+        "total": 63.27129977700042
+      },
+      "qa": {
+        "main": 8,
+        "variation": 4,
+        "returns": 2,
+        "file": "B.mp4",
+        "sha256": "439bc3c0e3156a430cc364cc03933fb97cf11d8777aca4780bccc281cd6a2728",
+        "game": "rapid/first",
+        "plies_checked": 276,
+        "frames": 2400,
+        "size": "1920x1080",
+        "fps": 30,
+        "video": "H.264 BT.709",
+        "audio": "AAC 48000 Hz",
+        "seconds": 80.0,
+        "scenes": 20,
+        "board_samples": 44,
+        "subtitles": 20,
+        "max_cell_error": 8.033,
+        "duration_or_start_delta_ms": 0.0,
+        "max_pcm_lag_ms": 0.0,
+        "min_audio_correlation": 0.9985,
+        "manual": [
+          "Nghe từng câu và kiểm phát âm",
+          "Xem trên điện thoại",
+          "Duyệt quyền hình và nội dung",
+          "Trọng tài WXF nếu có lặp"
+        ]
+      }
+    },
+    "C": {
+      "style": "Phong Thần sử thi",
+      "preset": "Thanh Bình",
+      "bpm": 84,
+      "scene_seconds": {
+        "analysis": 48.0,
+        "story": 24.0,
+        "climax": 8.0
+      },
+      "voice_seconds": {
+        "analysis": 35.962,
+        "story": 20.103,
+        "climax": 4.683
+      },
+      "audio": {
+        "lufs": -18.6,
+        "range_lu": 3.0,
+        "peak_db_tp": -2.6
+      },
+      "render_seconds": {
+        "mix": 7.796564397000111,
+        "proof": 5.505520118000277,
+        "animation_encode": 44.66892427699986,
+        "mux": 3.50817592400017,
+        "total": 61.47918471600042
+      },
+      "qa": {
+        "main": 8,
+        "variation": 4,
+        "returns": 2,
+        "file": "C.mp4",
+        "sha256": "4a6383627e09e284479ec9e68b8123d43c0784da9fee464cea00d4155991fd1c",
+        "game": "rapid/first",
+        "plies_checked": 276,
+        "frames": 2400,
+        "size": "1920x1080",
+        "fps": 30,
+        "video": "H.264 BT.709",
+        "audio": "AAC 48000 Hz",
+        "seconds": 80.0,
+        "scenes": 20,
+        "board_samples": 44,
+        "subtitles": 20,
+        "max_cell_error": 7.998,
+        "duration_or_start_delta_ms": 0.0,
+        "max_pcm_lag_ms": 0.0,
+        "min_audio_correlation": 0.9992,
+        "manual": [
+          "Nghe từng câu và kiểm phát âm",
+          "Xem trên điện thoại",
+          "Duyệt quyền hình và nội dung",
+          "Trọng tài WXF nếu có lặp"
+        ]
+      }
+    }
+  },
+  "lines": [
+    {
+      "ply": 42,
+      "played": "i4e4",
+      "alternative": [
+        "h3e3",
+        "e5e3"
+      ],
+      "cp_for_side": {
+        "i4e4": -5,
+        "h3e3": -662,
+        "h6h5": -724
+      },
+      "proof": "da82513bd77b6e27126b53db7035ed1064eb462c508996733949da87a5afb571"
+    },
+    {
+      "ply": 45,
+      "played": "e5e7",
+      "alternative": [
+        "h0h3",
+        "e6e5"
+      ],
+      "cp_for_side": {
+        "e5e7": 12,
+        "h0h3": 7,
+        "e5f5": 7
+      },
+      "proof": "e002bd5384d17e7dcfc13f3fa2fe27e1713bfae5fbc945479b44bc3c34d3601a"
+    }
+  ],
+  "approval": "REVIEW"
+}

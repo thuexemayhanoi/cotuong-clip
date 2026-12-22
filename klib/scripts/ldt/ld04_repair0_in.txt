@@ -1,0 +1,69 @@
+windows: [[14, 16], [42, 46], [61, 64], [100, 102], [114, 118], [119, 124]]
+dòng facts lượt 0: Ván đấu có thật, kỳ phổ lịch sử, không phải AI đấu AI. Đỏ: Lâm Dịch Tiên (Vĩnh Gia, Chiết Giang); Đen: Lý Khánh Toàn (Quảng Đông). Giải: Đối cục danh gia cận đại (kho kỳ phổ không ghi tên giải, năm hay nơi đấu). Kết quả theo kỳ phổ: Đen thắng. Kỳ phổ có 124 lượt, dừng ở hiệp 62; cách kết thúc chưa đủ 2 nguồn xác nhận. Kỳ phổ đối chiếu 2 nguồn độc lập (wxf.ca, xqdao.com): mỗi nước có ít nhất 2 nguồn trùng khớp, điểm dừng có 2 nguồn, kết quả có 2 nguồn. Máy Fairy-Stockfish NNUE chấm sau ván, 1000000 nút mỗi thế; máy chỉ chấm, không chọn nước. Bối cảnh đã kiểm: Theo tiểu sử danh thủ cờ tướng các thời kỳ, Lâm Dịch Tiên sinh năm 1879, mất năm 1969, người Vĩnh Gia, Chiết Giang; tên gốc là Cấn Quý. Bối cảnh đã kiểm: Cũng theo tiểu sử đó, ông giỏi dùng Pháo đầu, thường ra tay trước và tấn công dữ dội, nên được gọi là Vô Địch Trung Pháo. Bối cảnh đã kiểm: Năm 1930 ở Hồng Kông, Lâm Dịch Tiên cùng Chu Đức Dụ đại diện Hoa Đông đấu 16 ván với Lý Khánh Toàn và Phùng Kính Như của Hoa Nam; hai đội hòa nhau. Bối cảnh đã kiểm: Trong cuộc đấu năm 1930 đó, Lý Khánh Toàn là người duy nhất không thua ván nào. Có 21 lần ăn quân, lần cuối ở lượt 114.
+
+[54] 16|A|Sau hiệp 8, Đỏ còn 2 xe, 1 mã, 2 pháo, 4 tốt; Đen vẫn đủ 5 tốt, nhỉnh hơn 1 tốt.
+  lỗi: sai sự kiện ('Số quân sai', 16, '1', 'tốt')
+  facts lượt 16: hiệp 8; Đen (Lý Khánh Toàn); Tốt 5 tiến 1; ăn tốt Đỏ; sau nước này máy chấm [+187] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Tốt 3 tiến 1 hơn (máy chấm [+75] cho Đỏ); máy đánh giá: nước kém chính xác; Đỏ còn 2 xe, 1 mã, 2 pháo, 4 tốt, 2 sĩ, 2 tượng; Đen còn 2 xe, 2 mã, 1 pháo, 5 tốt, 2 sĩ, 2 tượng
+[64] 18|B|Theo máy, Tốt 3 tiến 1 tốt hơn, giữ thế cờ chỉ hơi lệch về Đỏ thay vì để ưu thế phình to.
+  lỗi: sai sự kiện ('Số quân sai', 18, '1', 'tốt')
+  facts lượt 18: hiệp 9; Đen (Lý Khánh Toàn); Tượng 3 tiến 5; sau nước này máy chấm [+289] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Tốt 3 tiến 1 hơn (máy chấm [+109] cho Đỏ); máy đánh giá: sai lầm
+  biến lượt 18: thay vì Tượng 3 tiến 5 (máy chấm [+285] cho Đỏ), có thể đi Xe 1 bình 2, Đỏ đáp Xe 9 tiến 2 (máy chấm [+108] cho Đỏ); [nước: a9b9 a0a2]; biến tốt hơn cho bên đi
+[71] 21|A|Xe 1 bình 6 là đường Xe ngang đúng nghĩa: Xe Đỏ lướt ngang sang đường 6, cùng đường với Mã vượt sông.
+  lỗi: số không có trong facts {'6': 1}
+  facts lượt 21: hiệp 11; Đỏ (Lâm Dịch Tiên); Xe 1 bình 6; sau nước này máy chấm [+236] cho Đỏ; trùng nước máy chọn
+[86] 24|B|Theo máy, Tốt 5 tiến 1 tốt hơn nhiều, giữ cho Đỏ chỉ hơn ở mức vừa phải.
+  lỗi: sai sự kiện ('Số quân sai', 24, '1', 'tốt')
+  facts lượt 24: hiệp 12; Đen (Lý Khánh Toàn); Pháo 8 bình 9; sau nước này máy chấm [+529] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Tốt 5 tiến 1 hơn (máy chấm [+197] cho Đỏ); máy đánh giá: sai lầm nặng
+  biến lượt 24: thay vì Pháo 8 bình 9 (máy chấm [+596] cho Đỏ), có thể đi Mã 7 tiến 6, Đỏ đáp Pháo 8 tiến 3 (máy chấm [+63] cho Đỏ); [nước: g7f5 b2b5]; biến tốt hơn cho bên đi
+[134] 35|A|Hiệp 18, Đỏ đi Xe 8 bình 4, kéo Xe ngang từ cánh trái sang đường 4.
+  lỗi: số không có trong facts {'4': 1}
+  facts lượt 35: hiệp 18; Đỏ (Lâm Dịch Tiên); Xe 8 bình 4; sau nước này máy chấm [+512] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Tốt 7 tiến 1 hơn (máy chấm [+408] cho Đỏ)
+[200] 50|B|Theo máy, Tốt 3 tiến 1 tốt hơn, tranh thủ đẩy tốt để giữ thế ép.
+  lỗi: sai sự kiện ('Số quân sai', 50, '1', 'tốt')
+  facts lượt 50: hiệp 25; Đen (Lý Khánh Toàn); Mã 3 thoái 4; sau nước này máy chấm [-391] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Tốt 3 tiến 1 hơn (máy chấm [-687] cho Đỏ); máy đánh giá: sai lầm
+  biến lượt 50: thay vì Mã 3 thoái 4 (máy chấm [-422] cho Đỏ), có thể đi Tốt 3 tiến 1, Đỏ đáp Pháo 5 bình 7 (máy chấm [-625] cho Đỏ); [nước: c6c5 e7c7]; biến tốt hơn cho bên đi
+[241] 60|B|Theo máy, Xe 7 bình 6 tốt hơn nhiều, giữ Xe gần cung để che chắn.
+  lỗi: sai sự kiện ('Số quân sai', 60, '6', 'tốt')
+  facts lượt 60: hiệp 30; Đen (Lý Khánh Toàn); Xe 7 bình 9; sau nước này máy chấm [-511] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Xe 7 bình 6 hơn (máy chấm [-787] cho Đỏ); máy đánh giá: sai lầm
+  biến lượt 60: thay vì Xe 7 bình 9 (máy chấm [-637] cho Đỏ), có thể đi Xe 7 bình 6, Đỏ đáp Tướng 5 bình 6 (máy chấm [-1057] cho Đỏ); [nước: g7f7 e0d0]; biến tốt hơn cho bên đi
+[252] 62|B|Theo máy, Sĩ 5 thoái 6 tốt hơn, dùng sĩ chặn chiếu để giữ Xe ở vị trí tấn công.
+  lỗi: sai sự kiện ('Số quân sai', 62, '6', 'tốt')
+  facts lượt 62: hiệp 31; Đen (Lý Khánh Toàn); Xe 6 thoái 6; sau nước này máy chấm [-454] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Sĩ 5 thoái 6 hơn (máy chấm [-579] cho Đỏ); máy đánh giá: nước kém chính xác
+[257] 63|B|Theo máy, Pháo 1 bình 5 tốt hơn nhiều, đưa Pháo trở về trung lộ đúng tinh thần Pháo đầu, giảm thiệt hại đáng kể.
+  lỗi: sai sự kiện ('Số quân sai', 63, '5', 'tốt')
+  facts lượt 63: hiệp 32; Đỏ (Lâm Dịch Tiên); Xe 3 thoái 3; sau nước này máy chấm [-895] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Pháo 1 bình 5 hơn (máy chấm [-454] cho Đỏ); máy đánh giá: sai lầm nặng
+  biến lượt 63: thay vì Xe 3 thoái 3 (máy chấm [-1001] cho Đỏ), có thể đi Pháo 1 bình 5, Đen đáp Xe 9 bình 5 (máy chấm [-447] cho Đỏ); [nước: i6e6 i7e7]; biến tốt hơn cho bên đi
+[263] 64|B|Theo máy, Xe 9 bình 6 tốt hơn, đưa Xe về đường 6 áp sát cung Đỏ thay vì đi nhặt tốt.
+  lỗi: sai sự kiện ('Số quân sai', 64, '6', 'tốt')
+  facts lượt 64: hiệp 32; Đen (Lý Khánh Toàn); Pháo 9 bình 1; ăn tốt Đỏ; pháo bắn qua ngòi tốt; sau nước này máy chấm [-767] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Xe 9 bình 6 hơn (máy chấm [-895] cho Đỏ); máy đánh giá: nước kém chính xác; Đỏ còn 2 xe, 1 pháo, 2 tốt, 2 sĩ, 2 tượng; Đen còn 2 xe, 2 mã, 1 pháo, 3 tốt, 2 sĩ
+  biến lượt 64: thay vì Pháo 9 bình 1 (máy chấm [-794] cho Đỏ), có thể đi Xe 9 bình 6, Đỏ đáp Tướng 5 bình 6 (máy chấm [-838] cho Đỏ); [nước: i7f7 e0d0]; biến tốt hơn cho bên đi
+[267] 65|B|Máy thích Xe 3 bình 7 hơn, đưa thanh Xe kia sang đường 7, dù chênh lệch không lớn.
+  lỗi: số không có trong facts {'7': 1}
+  facts lượt 65: hiệp 33; Đỏ (Lâm Dịch Tiên); Xe 2 thoái 6; sau nước này máy chấm [-820] cho Đỏ; máy thích Xe 3 bình 7 hơn (máy chấm [-767] cho Đỏ)
+[291] 72|B|Theo máy, Xe 6 tiến 6 tốt hơn, đưa Xe tiến sâu vào đất Đỏ thay vì đổi tốt.
+  lỗi: sai sự kiện ('Số quân sai', 72, '6', 'tốt')
+  facts lượt 72: hiệp 36; Đen (Lý Khánh Toàn); Tốt 7 tiến 1; ăn tốt Đỏ; sau nước này máy chấm [-684] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Xe 6 tiến 6 hơn (máy chấm [-811] cho Đỏ); máy đánh giá: nước kém chính xác; Đỏ còn 2 xe, 1 tốt, 2 sĩ, 2 tượng; Đen còn 2 xe, 1 mã, 1 pháo, 2 tốt, 2 sĩ
+[315] 82|A|Đen đáp Xe 9 bình 6, đúng nước máy chọn, kéo Xe sang đường 6.
+  lỗi: số không có trong facts {'6': 1}
+  facts lượt 82: hiệp 41; Đen (Lý Khánh Toàn); Xe 9 bình 6; sau nước này máy chấm [-650] cho Đỏ; trùng nước máy chọn
+[339] 90|B|Theo máy, Xe sau tiến 2 tốt hơn, đẩy Xe phía sau lên để cặp Xe cùng ép xuống.
+  lỗi: sai sự kiện ('Số quân sai', 90, '2', 'tốt')
+  facts lượt 90: hiệp 45; Đen (Lý Khánh Toàn); Xe trước thoái 2; sau nước này máy chấm [-912] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Xe sau tiến 2 hơn (máy chấm [-992] cho Đỏ); máy đánh giá: nước kém chính xác
+[376] 102|B|Theo máy, Xe 8 tiến 9 tốt hơn: Xe Đen lao xuống hàng đáy, đánh thẳng vào cung tướng không sĩ của Đỏ.
+  lỗi: sai sự kiện ('Số quân sai', 102, '9', 'tốt')
+  facts lượt 102: hiệp 51; Đen (Lý Khánh Toàn); Pháo 5 tiến 2; ăn xe Đỏ; pháo bắn qua ngòi tượng; sau nước này máy chấm [-885] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Xe 8 tiến 9 hơn (máy chấm [-999] cho Đỏ); máy đánh giá: nước kém chính xác; Đỏ còn 1 xe, 1 tốt, 2 tượng; Đen còn 1 xe, 1 mã, 1 pháo, 1 tốt, 2 sĩ; chiêu có thể gọi tên: Phản Lôi Ghìm Giữa (Pháo vượt ngòi đối phương bắt trả quân ở trung lộ.)
+[386] 106|A|Đen đi Pháo 5 bình 4, khẩu pháo rời trục giữa dạt sang đường 4.
+  lỗi: số không có trong facts {'4': 1}
+  facts lượt 106: hiệp 53; Đen (Lý Khánh Toàn); Pháo 5 bình 4; sau nước này máy chấm [-902] cho Đỏ; máy thích Xe 8 tiến 9 hơn (máy chấm [-974] cho Đỏ); máy đánh giá: nước kém chính xác
+[395] 108|B|Theo máy, Xe 8 bình 7 tốt hơn, giữ Xe hoạt động gần cung Đỏ để siết vòng vây.
+  lỗi: sai sự kiện ('Số quân sai', 108, '7', 'tốt')
+  facts lượt 108: hiệp 54; Đen (Lý Khánh Toàn); Pháo 4 bình 9; sau nước này máy chấm [-842] cho Đỏ; máy thích Xe 8 bình 7 hơn (máy chấm [-919] cho Đỏ); máy đánh giá: nước kém chính xác
+[401] 110|A|Đen đáp Tốt 5 bình 6, đúng nước máy chọn, tốt đã qua sông bình ngang sang đường 6.
+  lỗi: số không có trong facts {'6': 1}
+  facts lượt 110: hiệp 55; Đen (Lý Khánh Toàn); Tốt 5 bình 6; sau nước này máy chấm [-911] cho Đỏ; trùng nước máy chọn
+[403] 111|A|Hiệp 56, Đỏ đi Tốt 7 bình 6, tốt Đỏ bình ngang sang đường 6.
+  lỗi: số không có trong facts {'6': 1}
+  facts lượt 111: hiệp 56; Đỏ (Lâm Dịch Tiên); Tốt 7 bình 6; sau nước này máy thấy chiếu bí, có lợi cho Đen; máy thích Xe 5 bình 1 hơn (máy chấm [-911] cho Đỏ); máy đánh giá: sai lầm nặng, để bên kia có đường chiếu bí
+[408] 112|A|Đen đáp Xe 8 bình 7, đưa Xe sang đường 7.
+  lỗi: số không có trong facts {'7': 1}
+  facts lượt 112: hiệp 56; Đen (Lý Khánh Toàn); Xe 8 bình 7; sau nước này máy chấm [-844] cho Đỏ; máy thích Pháo 9 tiến 1 hơn (máy thấy chiếu bí, có lợi cho Đen); máy đánh giá: bỏ lỡ đường chiếu bí máy thấy

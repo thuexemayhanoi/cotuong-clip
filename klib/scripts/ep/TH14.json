@@ -1,0 +1,165 @@
+{
+ "code": "TH14",
+ "source": "history/TH14",
+ "history": "TH14",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Năm 1974, Vương Gia Lương hạ nhà vô địch Hồ Vinh Hoa bằng cách nào?",
+ "opening": "",
+ "seconds": [
+  900,
+  1350
+ ],
+ "want": 1050,
+ "chapters": {
+  "0": "Ván cờ có thật",
+  "1": "Pháo đầu khai cuộc",
+  "7": "Xe Đỏ qua sông",
+  "14": "Sĩ lên chệch nhịp",
+  "19": "Mã Đỏ vượt sông",
+  "24": "Cửa mở đường xe",
+  "27": "Đổi xe giữa sóng",
+  "33": "Mã đổi mã",
+  "39": "Tốt Đỏ dồn lên",
+  "46": "Pháo mã quần thảo",
+  "53": "Đánh thẳng vào cung",
+  "57": "Chiếu tướng cuối kỳ phổ"
+ },
+ "windows": [
+  [
+   19,
+   24
+  ],
+  [
+   25,
+   30
+  ],
+  [
+   33,
+   38
+  ],
+  [
+   39,
+   44
+  ],
+  [
+   46,
+   51
+  ],
+  [
+   54,
+   59
+  ]
+ ],
+ "branches": {
+  "14": {
+   "line": [
+    "d9e8",
+    "c2d4"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Sĩ 4 tiến 5, máy cho thấy cung tướng vẫn cân đối.",
+    "Đỏ đáp Mã 7 tiến 6, thế cờ gần cân bằng, tốt hơn hẳn cho Đen."
+   ],
+   "back": "Trở lại ván thật, nước đã đi là Sĩ 6 tiến 5."
+  },
+  "17": {
+   "line": [
+    "e2e6",
+    "c7e6"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Pháo 5 tiến 4, máy cho thấy pháo lao vào trung lộ.",
+    "Đen đáp Mã 3 tiến 5, cán cân lật ngược, nghiêng hẳn về Đen."
+   ],
+   "back": "Trong ván thật, Xe 3 bình 4 giữ trọn lợi thế cho Đỏ."
+  },
+  "24": {
+   "line": [
+    "g7h5",
+    "d1d3"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Mã 7 tiến 8, máy cho thấy cánh cửa vẫn khép kín.",
+    "Đỏ đáp Xe 6 tiến 2, thế cờ chỉ nhích nhẹ về Đỏ."
+   ],
+   "back": "Nhưng ván thật ghi Xe 1 bình 4, và cửa đã mở."
+  },
+  "25": {
+   "line": [
+    "d1d8",
+    "g8d8"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Xe 6 tiến 7, máy cho thấy lợi thế hao hụt rất nhiều.",
+    "Đen đáp Pháo 7 bình 4, thế cờ chỉ còn nhích nhẹ về Đỏ."
+   ],
+   "back": "Ván thật đi Mã 7 tiến 5, ăn tượng trước."
+  },
+  "26": {
+   "line": [
+    "e8d7",
+    "d1d3"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Sĩ 5 tiến 4, máy cho thấy cung tướng càng thêm hở.",
+    "Đỏ đáp Xe 6 tiến 2, thế cờ càng nghiêng hẳn về Đỏ."
+   ],
+   "back": "Trở lại ván thật, Pháo 7 bình 6 là đường gỡ tốt nhất."
+  },
+  "28": {
+   "line": [
+    "h9h8",
+    "d8d3"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Xe 8 tiến 1, máy cho thấy xe Đỏ chưa bị thu lại.",
+    "Đỏ đáp Xe 6 thoái 5, Đen thiệt nặng hơn nhiều."
+   ],
+   "back": "Ván thật ghi Pháo 6 bình 4, ăn lại xe ngay."
+  },
+  "37": {
+   "line": [
+    "h6h7",
+    "b3g3"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Xe 2 tiến 1, máy cho thấy xe giữ nguyên sức ép.",
+    "Đen đáp Pháo 2 bình 7, Đỏ còn nghiêng hẳn hơn ván thật."
+   ],
+   "back": "Trong ván thật, xe Đỏ lại đi Xe 2 thoái 2."
+  },
+  "44": {
+   "line": [
+    "g5c5",
+    "c0a2"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Xe 7 bình 3, máy cho thấy thế thủ chắc hơn.",
+    "Đỏ đáp Tượng 7 tiến 9, Đỏ vẫn hơn nhưng khoảng cách hẹp lại."
+   ],
+   "back": "Ván thật ghi Pháo 2 bình 4 cho Đen."
+  },
+  "47": {
+   "line": [
+    "b4b6",
+    "c6c5"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Xe 8 tiến 2, máy cho thấy lợi thế giảm bớt.",
+    "Đen đáp Pháo 3 tiến 1, Đỏ vẫn hơn nhưng kém hẳn nước đã đi."
+   ],
+   "back": "Trở lại ván thật, mã Đỏ lao vào trung lộ."
+  },
+  "49": {
+   "line": [
+    "c7d7",
+    "e8d7"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Tốt 7 bình 6, máy cho thấy cơ hội bị bỏ phí.",
+    "Đen đáp Sĩ 5 tiến 4, lợi thế Đỏ co lại rõ rệt."
+   ],
+   "back": "Ván thật ghi Pháo 5 tiến 4, ăn mã Đen."
+  }
+ }
+}

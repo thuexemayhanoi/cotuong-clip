@@ -98,6 +98,76 @@ local:data/pilot.pgn
 
 Hồi quy. Bản cũ có dùng Pikafish. Không nhập sản xuất.
 
+## wukong • wukong-xiangqi xqdb (dữ liệu wxf.ca) • REVIEW
+
+https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb
+
+Mã MIT; kho ván lấy từ wxf.ca, MIT không bảo đảm quyền dữ liệu ván. Chỉ đối chiếu chuỗi nước Tam Hùng; không phân phối kho.
+
+## xqipu-th • xqipu.com • kỳ phổ Tam Hùng • REVIEW
+
+https://www.xqipu.com/qipu/1da318a5-f42d-432f-959a-44c2977c6e87
+
+Trang ván chặn truy cập tự động (/robotverify); chỉ đọc đoạn trích qua chỉ mục tìm kiếm, không truy cập trực tiếp. Dùng cho TH01, TH03, TH06, TH08, TH11, TH18, TH20 và tiêu đề TH17. Không chép chú thích.
+
+## bili-th • bilibili opus 715731818739925063 • REVIEW
+
+https://www.bilibili.com/opus/715731818739925063
+
+Bài người dùng (2022): 21 hiệp đầu bằng chữ, số hiệp và kết quả TH01. Chỉ đối chiếu, không trích lời bình.
+
+## ctx-th • Bảng thành tích giải cá nhân 1956–1989 • REVIEW
+
+http://www.dpxq.com/hldcg/news_1426.html
+
+Bối cảnh năm, giải, xếp hạng; khớp gdchess.com, zh.wikipedia, sport.gov.cn. Chỉ dùng dữ kiện, không chép văn bản.
+
+## xqq-th • xiangqiqipu.com • kỳ phổ Tam Hùng • REVIEW
+
+https://www.xiangqiqipu.com/Category/View-12581.html
+
+robots.txt cho phép, crawl-delay 120 giây; tải từng trang cách nhau ≥125 giây, chỉ đọc chuỗi nước DhtmlXQ và tiêu đề ván. Các trang dùng: sách 胡荣华妙局精萃 (View-12571, 12575, 12516, 12581, 12464, 12452, 12413, 12349) và 王嘉良棋路 (View-9269), cùng View-8556 (Cúp Ngũ Dương 1981). Không chép chú thích, không phân phối dữ liệu trang.
+
+## xqdao-th • xqdao.com • sách 胡荣华妙局精萃 • REVIEW
+
+https://www.xqdao.com
+
+Bản chép cùng sách với xiangqiqipu; tính chung là MỘT nguồn. Chỉ đối chiếu chuỗi nước TH07.
+
+## xqdao-ldt • xqdao.com • mục 近代名家对局, 1950年上海寒衣劝募义赛 và sách 弈乘 • REVIEW
+
+https://m.xqdao.com/qipu/show/54471/ (LD01), 54508 (LD02), 31507 (LD03), 54463 (LD04); 弈乘 68151, 68107 (bản sách lược phần sau, chỉ đối chiếu)
+
+Trang ghi chuỗi nước theo định dạng DhtmlXQ của dpxq.com. robots.txt (đọc 18/12/2026) chỉ có phần chú thích về content signal, không đặt chỉ thị cấm hay content-signal. Chỉ đọc tiêu đề, kết quả, chuỗi nước; không chép chú thích, không phân phối dữ liệu trang. Loạt Lâm Dịch Tiên tính xqdao.com là nguồn thứ hai bên cạnh wxf.ca; hai trang trùng từng nước nên chưa loại trừ cùng gốc xa (ghi trong mô tả video). Các ván chỉ có trên xqdao.com: HOLD.
+
+## wukong-ldt • wukong-xiangqi xqdb (dữ liệu wxf.ca) cho loạt Lâm Dịch Tiên • REVIEW
+
+https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb — tệp games_html 26459 (LD01), 26472 (LD02), 28934 (LD03), 26460 (LD04); 28531 chỉ một nguồn, HOLD.
+
+Như mục wukong: mã MIT, không bảo đảm quyền dữ liệu ván; chỉ đối chiếu chuỗi nước, không phân phối kho.
+
+## ctx-ldt • Bối cảnh tiểu sử Lâm Dịch Tiên, Vương Hạo Nhiên • REVIEW
+
+http://m.gdchess.com/Show.asp?id=1962 (tiểu sử danh thủ các thời kỳ) · http://xqmuseum.cn/articledetail/95.html (bảo tàng cờ tướng Kỳ Quốc, Thâm Quyến) · https://www.newton.com.tw/wiki/林弈仙
+
+Chỉ dùng dữ kiện (năm sinh mất, quê, biệt danh, cuộc đấu 50 ván giữa thập niên 1910). Hai nguồn không thống nhất kết quả cuộc đấu 50 ván: lời bình nêu cả hai, không chọn bên, không gán ván nào vào cuộc đấu đó. Không chép văn bản, không dùng ảnh hay lời trích của kỳ thủ.
+
+## jb-th • 季本涵, bài lịch sử cờ tướng (PDF, wxf-xiangqi.org) • REVIEW
+
+Bối cảnh: Lạc Sơn 1980, Cúp Ngũ Dương 1981–1985, chức vô địch 1983 Côn Minh. Chỉ dùng dữ kiện, không chép văn bản.
+
+## og-th • ourgame.com tin cờ tướng • REVIEW
+
+https://www.ourgame.com/news/db/46/45929.html
+
+Đối chiếu thứ hai cho các dữ kiện Cúp Ngũ Dương. Chỉ dùng dữ kiện.
+
+## bili-list-th • bilibili danh mục video BV1Te34zNEcv • REVIEW
+
+https://www.bilibili.com/video/BV1Te34zNEcv/
+
+Tiêu đề danh mục khớp cặp đấu, năm và kết quả TH02, TH04; không có nước đi nên không tính là nguồn chuỗi nước.
+
 ## Sách và tuyển tập
 
 Có 84 thư mục được phát hiện, 8287 tệp XQF theo chỉ mục. Không phải số ván độc lập. Chưa nhập tệp nào. Mọi tác giả là gợi ý thư mục, SHA phiên bản số không xác nhận ấn bản giấy. DRAFT. Chưa có đặc tả 12 nhóm gốc.
@@ -186,3 +256,27 @@ Có 84 thư mục được phát hiện, 8287 tệp XQF theo chỉ mục. Không
 - B082 • Giải đội, liên đoàn • [比赛对局/象甲联赛22轮](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E6%AF%94%E8%B5%9B%E5%AF%B9%E5%B1%80/%E8%B1%A1%E7%94%B2%E8%81%94%E8%B5%9B22%E8%BD%AE) • Chưa xác minh • REVIEW
 - B083 • Tuyển đấu và vô địch • [比赛对局/越南队访华实录](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E6%AF%94%E8%B5%9B%E5%AF%B9%E5%B1%80/%E8%B6%8A%E5%8D%97%E9%98%9F%E8%AE%BF%E5%8D%8E%E5%AE%9E%E5%BD%95) • Chưa xác minh • REVIEW
 - B084 • Tuyển đấu và vô địch • [比赛对局/雷霆最新五大赛棋谱](https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/%E6%AF%94%E8%B5%9B%E5%AF%B9%E5%B1%80/%E9%9B%B7%E9%9C%86%E6%9C%80%E6%96%B0%E4%BA%94%E5%A4%A7%E8%B5%9B%E6%A3%8B%E8%B0%B1) • Chưa xác minh • REVIEW
+
+---
+
+# Bổ sung V6 · Hán Sở Tranh Hùng
+
+Mọi tài sản trong video V6 phải có nguồn và quyền rõ ràng. Không dùng mô hình, ảnh, âm thanh, nhạc hay phông chữ của bên thứ ba ngoài các mục dưới đây.
+
+| Hạng mục | Nguồn | Giấy phép / quyền | Ghi chú |
+|---|---|---|---|
+| three.js 0.187.0 | npm `three` | MIT | Thư viện dựng hình, không kèm mô hình mẫu |
+| Chromium + SwiftShader | Playwright có sẵn trong môi trường | BSD / Apache-2.0 | Dựng WebGL bằng CPU |
+| FFmpeg, PyAV, libx264 | Có sẵn | LGPL / GPL (công cụ, không nhúng vào sản phẩm) | Mã hóa video |
+| Pillow, numpy | pip | HPND / BSD | Ghép khung, tổng hợp âm thanh |
+| Phông Noto Sans, Noto Serif, Noto Serif CJK TC | Có sẵn trong hệ thống | SIL OFL 1.1 | Chữ Việt và chữ Hán trên bảng phải, phụ đề, quân cờ 3D |
+| Fairy-Stockfish NNUE | Bản đã cài từ CP trước (ngoài Git) | GPL-3.0 (công cụ phân tích, không phân phối kèm) | Số liệu đánh giá trên bảng phải |
+| Khung xương, công cụ điêu khắc, hạt FX | Mã covua-clip V3.1 của chủ kênh, chép sang (không sửa repo gốc) | Mã của chủ kênh | `rig.js`, `sculpt.js`, `fx.js` |
+| Mô hình 7 loại quân, chiến trường, động tác | Sinh thủ tục bằng mã, do Claude API viết theo đặc tả `v6/prompts/` | Mã của chủ kênh | Không tải mô hình ngoài |
+| Hiệu ứng âm thanh (trống, vó ngựa, xe, giáp, kiếm, nỏ, máy bắn đá, gió cờ, quân xa, voi, nước) | Tổng hợp bằng numpy trong `v6/sfx.py` | Mã của chủ kênh | Không dùng mẫu thu âm |
+| Nhạc nền phong cách cổ phong | Bản mix V5 (`cache/v5/<mã>.wav`), tổng hợp nguyên bản ở các CP trước | Mã của chủ kênh | Không dùng nhạc ngoài |
+| Giọng MC | Preset VieNeu-TTS nội bộ (CP trước) | Apache-2.0 (mô hình), giọng tổng hợp | Không đọc hay hiện tên MC (cổng namegate) |
+| Kỳ phổ TH01 | Ván lịch sử, đối chiếu 3 nguồn ở CP trước | Dữ kiện ván cờ (sự kiện), không sao chép bình luận của nguồn | Không bịa lời kỳ thủ |
+| Bàn cờ 2D | Mã V5 đã duyệt (`klib.studio.table`) | Mã của chủ kênh | Giữ nguyên, không đổi |
+| Dấu bản quyền XQW1, watermark ẩn | `klib.copyright_guard` | Của chủ kênh | Không tắt cổng |
+| Sử liệu Hán Sở | Sử ký (Tư Mã Thiên), Tả truyện; tham khảo Wikipedia, World History Encyclopedia, historyofwar.org | Dữ kiện lịch sử | Tách sử liệu và hư cấu trong `CHARACTER_BIBLE.md` |

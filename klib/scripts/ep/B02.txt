@@ -1,0 +1,253 @@
+0|A|Đang bị chiếu, Đỏ có nước nào vừa đỡ được, vừa chiếu ngược lại Tướng Đen không?
+0|A|Chào chư vị, chào mừng trở lại Kỳ Đài Phong Vân với một tập cờ thế.
+0|A|Hôm nay là trận AI đấu AI, Xích Long cầm quân Đỏ, Huyền Cơ cầm quân Đen.
+0|A|Cả hai thực chất là cùng một máy Fairy-Stockfish NNUE, tên gọi chỉ là vai diễn trên kỳ đài.
+0|A|Mỗi nước đi, máy được tính 1200000 nút, và tự chọn mọi nước sau thế xuất phát.
+0|A|Xin nói rõ trước, đây là thế tự dựng, không phải một ván đấu diễn ra hoàn toàn tự nhiên.
+0|A|Chúng tôi giữ nguyên 15 lượt đầu của một ván tập AI đấu AI trong kho của kênh.
+0|A|Đến lượt 16, Đen chủ động chiếu bằng Pháo 2 bình 5, thay cho nước máy từng chọn trong ván tập.
+0|A|Vậy là Đỏ đi, và Đỏ đang bị chiếu, mục tiêu là tìm cách thoát chiếu bền nhất.
+0|A|Chư vị hãy nhìn lộ giữa, Pháo Đen đứng trên đó, nhắm thẳng vào Tướng Đỏ.
+0|A|Ngòi duy nhất của nó là Pháo Đỏ đứng ở giữa, còn ô ngay trước Tướng Đỏ thì trống.
+0|B|Đường bắn chỉ có một ngòi, nghĩa là Đỏ có nhiều lối phá thế chiếu này!
+0|A|Phương án A là lên Sĩ vào giữa cung, thêm một quân chắn trên đường bắn, Pháo Đen hết chiếu.
+0|B|Phương án B đẹp mắt hơn, Pháo giữa của Đỏ tiến lên ăn tốt đầu của Đen.
+0|B|Cái ngòi rời khỏi đường chiếu, đồng thời Pháo Đỏ chiếu ngược Tướng Đen qua ngòi là Sĩ Đen!
+0|A|Phương án C là dùng Mã ăn luôn khẩu Pháo đang chiếu, dẹp mối đe dọa tận gốc.
+0|B|Nhưng nếu chọn ăn, chư vị còn phải trả lời thêm, Mã bên nào mới là Mã đúng?
+0|A|Đỡ thụ động, chiếu ngược hay ăn quân, đâu mới là lựa chọn bền nhất cho Đỏ?
+0|A|Giờ xin chư vị tạm dừng video, chọn một phương án và ghi vào phần bình luận.
+0|A|Đáp án sẽ được máy kiểm chứng ngay ở nước kế tiếp, rồi máy đánh tiếp tới hết ván.
+0|A|Sau thế xuất phát, ván còn kéo dài 107 lượt nữa, khép lại ở hiệp 62.
+0|A|Dọc đường sẽ có 21 lần ăn quân, nên chư vị đừng rời mắt khỏi bàn cờ.
+1|A|Đã đến lúc công bố, ở hiệp 9, Đỏ có tất cả 9 nước hợp lệ để thoát chiếu.
+1|A|Máy chấm Sĩ 4 tiến 5 và Sĩ 6 tiến 5 nhích nhẹ về Đen, đỡ được nhưng chẳng giành được gì.
+1|B|Còn Pháo 5 tiến 4, nước vừa ăn tốt vừa chiếu lại, máy lại chấm nghiêng về Đen!
+1|B|Lý do rất đơn giản, chiếu lại chỉ là hình thức, Mã Đen ăn ngay khẩu Pháo Đỏ.
+1|A|Vậy câu trả lời cho tiêu đề là có, nhưng nước ấy kém xa lựa chọn tốt nhất.
+1|A|Đây chính là lý do tập này cần máy kiểm chứng, mắt thường rất dễ bị nước chiếu lại đánh lừa.
+1|B|Giờ đến phương án ăn quân, và đây là chỗ cái bẫy kế tiếp đang giăng sẵn.
+1|A|Cả Mã 3 tiến 5 lẫn Mã 7 tiến 5 đều ăn được khẩu Pháo đang chiếu.
+1|B|Thế nhưng máy chấm Mã 7 tiến 5 nghiêng hẳn về Đen, ngược hoàn toàn với nước kia!
+1|A|Chỉ Mã 3 tiến 5 được chấm nghiêng hẳn về Đỏ, và Xích Long đã chọn đúng nước ấy.
+1|A|Sau nước ăn, Đỏ còn 2 xe, 2 mã, 2 pháo, còn Đen chỉ còn 1 pháo.
+1|A|Bài học của thế cờ là khi bị chiếu, trước hết hãy xem có ăn được quân chiếu không.
+1|A|Chư vị nào chọn phương án C với đúng con Mã ấy, xin tự thưởng cho mình một tràng vỗ tay.
+2|C|Huyền Cơ không chịu lùi, Xe 2 tiến 9 lao thẳng xuống đáy, chém luôn xe Đỏ!
+2|C|Cửu Bậc Đổi Xa, chiếc xe xuyên trọn bàn cờ như tia sét, lấy xe đối phương ở tận hàng cuối!
+2|C|Ván cờ vừa mở đã nổi phong ba, kim quang tóe lửa ngay trên trục dọc!
+2|A|Đỏ giờ còn 1 xe, Đen vẫn đủ 2 xe, vậy mà máy vẫn chấm nghiêng hẳn về Đỏ.
+2|B|Mất một xe mà điểm máy vẫn giữ nguyên chiều, chư vị đoán xem Xích Long sẽ đáp thế nào?
+3|C|Hồi Kỵ Trảm Xa, Mã 7 thoái 8 quay về hàng cuối nhà, ăn trả xe Đen trong chớp mắt!
+3|C|Kiếm vừa rút đã thu về, đôi bên mỗi người mất một xe, bụi trận chưa kịp lắng.
+3|C|Ân oán xe đổi xe vừa dứt, nhưng thế cờ vẫn thuận theo chiều gió của Đỏ.
+3|A|Đỏ có 2 pháo so với 1 pháo của Đen, bù lại Đen có 5 tốt, Đỏ chỉ có 4 tốt.
+4|A|Huyền Cơ bình tĩnh đưa Tượng 7 tiến 5 về giữa, gia cố trung lộ sau loạt đổi xe.
+4|C|Sau cơn giông, Huyền Cơ lặng lẽ thu quân, như kiếm khách lau vết máu trên lưỡi kiếm.
+5|A|Xích Long đi Mã 8 tiến 7, đưa con mã vừa ăn xe trở lại vị trí hoạt động.
+5|C|Mây đen chưa tan, Xích Long đã bày lại trận mã, lặng lẽ chờ thời cơ.
+6|B|Huyền Cơ đi Xe 9 bình 8, chiếc xe còn lại của Đen dạt sang tìm đường mở!
+6|C|Gió lại nổi, chiếc xe Đen vừa đổi lộ, không khí trên kỳ đài bỗng đặc quánh.
+7|C|Giáng Kiếm Bắt Xe, Xe 2 tiến 9 lao xuống đáy, ăn xe Đen và chiếu thẳng vào Tướng!
+7|C|Một nhát kiếm, vừa đoạt quân vừa ép Huyền Cơ phải lo giải chiếu ngay lập tức.
+7|C|Thiên lôi giáng xuống hàng đáy, phong vân cuồn cuộn quanh cung của Huyền Cơ!
+7|A|Lúc này Đen đã hết xe, chỉ còn 2 mã, 1 pháo, 5 tốt cùng đủ sĩ tượng.
+8|B|Nhưng Huyền Cơ có ngay lời đáp, Mã 7 thoái 8 lùi về ăn xe Đỏ, giải chiếu!
+8|B|Mã Đen bẻ gãy mũi kiếm, nhưng cái giá phải trả là cả đôi xe Đen đã rời bàn!
+8|A|Đôi bên hết sạch xe, từ đây là cuộc đấu trí giữa mã, pháo và những con tốt.
+8|A|Đỏ còn 2 mã, 2 pháo, 4 tốt, Đen còn 2 mã, 1 pháo, 5 tốt, máy chấm nghiêng hẳn về Đỏ.
+9|B|Pháo 4 bình 1, Xích Long mượn tốt Đen làm ngòi, bắn ngang ăn thêm một tốt!
+9|B|Một con tốt Đen hóa thành bàn đạp, giúp pháo Đỏ ăn chính đồng đội của nó!
+9|A|Số tốt của Đen giảm còn 4, giờ ngang bằng với 4 tốt của Đỏ.
+10|A|Huyền Cơ đáp Mã 8 tiến 7, đưa con mã vừa ăn xe trở lại tuyến trước.
+11|A|Pháo 1 tiến 3, khẩu pháo vừa ăn tốt tiếp tục tìm chỗ đứng chủ động hơn.
+11|B|Khẩu pháo ấy không chịu đứng yên, tiếp tục rảo bước tìm cơ hội quấy rối!
+12|A|Đen đẩy Tốt 7 tiến 1, chuẩn bị tranh chấp hàng tốt trước mặt.
+12|B|Huyền Cơ muốn phản công bằng tốt, không chịu để Đỏ yên ổn dồn ép!
+13|B|Xích Long đi Tốt 3 tiến 1 ăn tốt Đen, Đen chỉ còn 3 tốt!
+13|A|Đỏ vẫn giữ 4 tốt, cộng thêm 2 pháo so với 1 pháo của Đen, ưu thế ngày càng rõ.
+14|B|Huyền Cơ lập tức đáp Tượng 5 tiến 7, cho tượng ăn lại tốt Đỏ!
+14|A|Đỏ còn 3 tốt, Đen cũng 3 tốt, nhưng Đỏ vẫn có 2 pháo so với 1 pháo.
+15|A|Tốt 1 tiến 1, Xích Long thong thả đẩy tốt biên lên một bước.
+16|A|Đen đi Mã 7 tiến 8, con mã tìm đường vòng sang cánh khác của bàn cờ.
+17|A|Pháo 5 bình 3, khẩu pháo giữa của Đỏ rời trung lộ, tìm hướng hoạt động mới.
+18|A|Huyền Cơ đáp Pháo 6 bình 7, khẩu pháo duy nhất của Đen cũng đổi đường.
+19|A|Pháo 3 bình 2, Đỏ tiếp tục điều pháo, máy vẫn chấm nghiêng hẳn về Đỏ.
+19|B|Xích Long xoay pháo liên tục, như kiếm khách thử từng đường hở trong phòng thủ Đen!
+20|A|Đen đi Sĩ 5 tiến 4, sĩ rời giữa cung bước lên phía trước.
+20|B|Sĩ Đen rời cung, Huyền Cơ chấp nhận để cung tướng trống trải hơn một chút!
+21|A|Xích Long đi Tượng 7 tiến 5, đưa tượng về giữa làm vững phòng tuyến nhà.
+22|A|Đen đi Mã 8 tiến 7, con mã lại tiến thêm một bước.
+22|B|Huyền Cơ kiên nhẫn điều mã, chờ một khe hở để tung đòn phản kích!
+23|A|Tốt 7 tiến 1, Đỏ đẩy tiếp một con tốt khác lên phía trước.
+24|B|Tốt 3 tiến 1, tốt Đen ăn tốt Đỏ, số tốt của Đỏ tụt còn 2!
+24|A|Đen giữ 3 tốt, hơn Đỏ một tốt, nhưng Đỏ vẫn còn 2 pháo so với 1 pháo.
+25|B|Xích Long đáp ngay, Mã 5 tiến 7 ăn tốt Đen, kéo số tốt Đen về 2!
+25|A|Đỏ còn 2 tốt, Đen còn 2 tốt, cuộc săn tốt diễn ra liên tục giữa bàn cờ.
+26|B|Huyền Cơ không chịu thiệt, Mã 7 thoái 9 lùi ra biên ăn tốt Đỏ!
+26|B|Ăn qua ăn lại liên tiếp, đôi bên đều không chịu nhường lấy một con tốt nào!
+26|A|Đỏ chỉ còn 1 tốt, Đen còn 2 tốt, nhưng Đỏ vẫn hơn hẳn nhờ 2 pháo.
+27|B|Pháo 2 tiến 7 chiếu thẳng vào tướng, Đen chỉ còn 1 nước đáp duy nhất!
+27|A|Thế chiếu này buộc Huyền Cơ phải đi đúng nước ấy, không còn đường lựa chọn.
+28|B|Tướng 5 tiến 1, tướng Đen buộc phải rời hàng đáy để thoát chiếu!
+28|A|Tướng lên cao thường kém an toàn, chư vị hãy ghi nhớ chỗ đứng mới này.
+29|A|Mã sau tiến 6, Xích Long đưa con mã phía sau vào cuộc.
+29|B|Mã Đỏ áp sát, một luồng gió lạnh bắt đầu thổi vào cung Đen!
+30|A|Huyền Cơ đi Mã 3 tiến 4, con mã Đen cũng tiến lên tìm việc.
+30|B|Huyền Cơ không chịu thụ động, mã Đen cũng nhảy lên tìm thế phản kích!
+31|A|Mã 6 tiến 4, con mã Đỏ tiếp tục tiến sâu thêm một bước.
+31|B|Mã đối mã giữa bàn, ai nhanh tay hơn sẽ chiếm thế thượng phong!
+32|B|Đen đi Pháo 7 bình 6, khẩu pháo dạt về gần cung để chống đỡ!
+33|A|Mã 4 tiến 3, Đỏ điều mã, máy chấm Đỏ nhích thêm một chút.
+34|A|Huyền Cơ đi Tượng 3 tiến 5, đưa tượng về giữa che chắn cho tướng.
+34|A|Tượng Đen trở về trung lộ, Huyền Cơ chuyển hẳn sang thế phòng thủ.
+35|A|Sĩ 6 tiến 5, Xích Long củng cố cung nhà trước khi tấn công tiếp.
+36|A|Đen đi Mã 9 tiến 8, con mã ở biên quay vào trung tâm.
+36|B|Huyền Cơ gom mã về gần, sẵn sàng đỡ đòn từ đôi pháo của Đỏ!
+37|A|Pháo 1 thoái 1, một bước lùi nhỏ, nhưng máy chấm Đỏ lại nhích thêm.
+38|B|Tướng 5 thoái 1, Huyền Cơ thu tướng về hàng đáy cho an toàn!
+38|A|Tướng về hàng đáy là cách tìm lại sự yên ổn sau đợt chiếu trước.
+39|B|Gõ Thành Từ Góc Bể, Pháo 1 tiến 1 lao vào góc cuối, chiếu tướng!
+39|B|Huyền Cơ lúc này chỉ còn 1 nước đáp duy nhất để thoát chiếu!
+39|A|Đây là bài học đáng nhớ, pháo đứng ở góc vẫn chiếu được tướng nếu có ngòi phù hợp.
+40|B|Tướng 5 tiến 1, tướng Đen lại phải bước lên, đúng nước duy nhất còn lại.
+40|A|Tướng vừa lùi xuống lại phải tiến lên, Huyền Cơ mất trắng một nhịp.
+41|A|Pháo 1 thoái 4, khẩu pháo rút về sau khi hoàn thành nhiệm vụ.
+41|B|Đánh rồi lùi, pháo Đỏ như cơn gió, đến nhanh và đi cũng nhanh!
+42|A|Đen đi Mã 4 tiến 3, con mã Đen tiến thêm một bước.
+43|A|Mã 7 tiến 8, Xích Long tiếp tục điều mã, máy chấm Đỏ nhích thêm.
+43|B|Xích Long gom mã, áp lực lên cung Đen tăng dần sau từng nước!
+44|A|Huyền Cơ đi Tượng 7 thoái 9, máy chấm thế cờ càng nghiêng hẳn về Đỏ.
+45|A|Pháo 2 thoái 2, Đỏ chỉnh lại khẩu pháo còn lại.
+45|B|Đôi pháo Đỏ thay nhau lùi tới, giăng lưới quanh tướng Đen!
+46|B|Tướng 5 bình 6, tướng Đen né sang lộ bên để tránh vùng nguy hiểm!
+46|A|Tướng Đen vẫn đứng ở tầng trên, nay dạt sang lộ bên cạnh.
+47|A|Pháo 2 thoái 1, lại một bước lùi nhỏ, điểm máy tiếp tục tăng cho Đỏ.
+47|A|Những bước lùi tưởng chậm này lại khiến cán cân càng nghiêng về Đỏ.
+48|A|Đen đi Mã 8 thoái 6, rút mã về gần tướng.
+48|B|Huyền Cơ biết nguy, vội rút mã về che chắn cho tướng!
+49|C|Pháo 1 bình 4, sấm sét giáng thẳng xuống cung Đen, chiếu tướng!
+49|C|Huyền Cơ chỉ còn 1 nước đáp, vòng vây đang siết lại từng chút một.
+50|C|Chuyển Giá Vào Trung, Tướng 6 bình 5 là nước duy nhất, tướng Đen buộc phải về lộ giữa!
+50|C|Điểm máy dâng vọt, cán cân nghiêng hẳn về Đỏ, phong vân trên kỳ đài đã đổi sắc.
+50|A|Ta tạm dừng phần đầu tại đây, tướng Đen đã về lộ giữa, còn Xích Long nắm thế chủ động.
+51|A|Bước sang hiệp 34, Xích Long đi Pháo 2 bình 4, khẩu pháo đổi sang lộ mới.
+51|A|Máy vẫn chấm thế cờ nghiêng hẳn về Đỏ, áp lực lên cung Đen chưa hề giảm.
+51|B|Pháo Đỏ như rồng lửa nằm chờ trên mây, chỉ đợi một tiếng sấm để giáng xuống!
+52|B|Nhưng Huyền Cơ phản đòn, Mã 6 tiến 7 nhảy sang bên kia sông chiếu ngược Tướng Đỏ!
+52|C|Kỵ Binh Hai Ngả, mã Đen tung vó giữa trận, Xích Long chỉ còn 2 nước đáp.
+52|B|Bị dồn đến chân tường, Huyền Cơ vẫn tìm được một nước chiếu để giành lại nhịp đi!
+52|A|Điểm máy vẫn nghiêng hẳn về Đỏ, nước chiếu này chủ yếu giúp Đen kéo dài sự kháng cự.
+53|A|Xích Long bình thản đi Tướng 5 bình 6, né sang lộ bên để thoát chiếu.
+53|B|Không hoảng loạn, không vội vã, tướng Đỏ bước một bước là xong chuyện!
+53|A|Đây là cách đáp gọn gàng, giữ nguyên toàn bộ lực lượng tấn công của Đỏ.
+54|A|Huyền Cơ đi Mã 3 thoái 5, rút một con mã về gần trung lộ.
+54|B|Huyền Cơ thu mã về, cố giữ vững vòng phòng thủ quanh tướng!
+55|B|Pháo sau tiến 2, pháo Đỏ bắn qua ngòi là một khẩu pháo, ăn gọn khẩu pháo Đen!
+55|C|Khẩu pháo của Huyền Cơ tan thành tro bụi, sấm sét rền vang khắp kỳ đài!
+55|A|Đen giờ không còn pháo, chỉ còn 2 mã, 2 tốt, 2 sĩ, 2 tượng.
+55|A|Trong khi đó Đỏ vẫn giữ 2 mã, 2 pháo, 1 tốt cùng đủ sĩ tượng.
+56|B|Huyền Cơ lập tức trả đòn, Mã 5 thoái 6 lùi về ăn lại pháo Đỏ!
+56|B|Pháo đổi pháo, máu đổi máu, kỳ đài lại một phen chấn động!
+56|A|Đỏ còn 2 mã, 1 pháo, 1 tốt cùng đủ sĩ tượng, Đen còn 2 mã, 2 tốt.
+56|A|Lúc này chỉ còn 1 pháo trên bàn cờ, và nó thuộc về Xích Long.
+56|A|Dù vậy, máy vẫn chấm thế cờ nghiêng hẳn về Đỏ sau màn đổi pháo này.
+57|B|Pháo 4 bình 1, pháo Đỏ bắn qua ngòi mã, ăn tượng Đen và chiếu tướng!
+57|C|Một phát pháo vừa phá thành vừa gõ cửa cung, Huyền Cơ chỉ còn 3 nước đáp.
+57|A|Đen mất tượng, chỉ còn 1 tượng để giữ phòng tuyến trước cung tướng.
+58|A|Huyền Cơ đi Tướng 5 bình 6, đưa tướng né sang lộ bên.
+58|B|Tướng Đen lại phải bỏ chạy, từng nước chiếu đang bào mòn sức chống đỡ của Huyền Cơ!
+59|A|Xích Long đi Pháo 1 tiến 1, chỉnh lại vị trí khẩu pháo cho thuận đường bắn.
+60|A|Đen đáp Mã 6 thoái 8, rút mã về sâu hơn để che chắn.
+60|B|Huyền Cơ chọn cách cố thủ, kiên nhẫn chờ Đỏ để lộ sơ hở!
+61|B|Mã 8 tiến 6, mã Đỏ lao vào ăn sĩ Đen, phá toang một góc cung!
+61|A|Đen còn 2 mã, 2 tốt, 1 sĩ, 1 tượng, phòng tuyến quanh tướng đã thưa đi rõ rệt.
+61|B|Cung Huyền Cơ như tòa thành vừa bị khoét thủng một mảng tường!
+62|A|Huyền Cơ đi Tướng 6 tiến 1, đưa tướng lên tầng trên.
+62|A|Sau nước này, điểm máy lại nhích thêm về phía Đỏ.
+63|A|Pháo 1 bình 9, Xích Long đưa pháo sang biên, mở hướng tấn công mới.
+63|A|Pháo đứng ở biên vẫn có thể bắn dọc lẫn bắn ngang, rất linh hoạt trong tàn cuộc.
+64|A|Đen đi Sĩ 4 tiến 5, đưa con sĩ còn lại về giữa cung.
+64|B|Huyền Cơ vá víu phòng tuyến, dồn mọi thứ còn có về quanh tướng!
+65|A|Mã 6 tiến 8, Xích Long điều mã sang cánh khác của bàn cờ.
+66|A|Huyền Cơ đáp Mã 8 thoái 7, rút mã về phòng thủ.
+66|B|Mã Đen lùi, mã Đỏ tiến, cuộc rượt đuổi giữa các kỵ binh chưa hồi kết!
+67|B|Mã 8 thoái 9, mã Đỏ lùi ra biên ăn tốt Đen!
+67|A|Đen chỉ còn 2 mã, 1 tốt, 1 sĩ, 1 tượng, trong khi Đỏ vẫn đủ sĩ tượng.
+67|A|Đây là cách chuyển hóa ưu thế kinh điển, từ từ gặm nhấm quân lẻ của đối phương.
+68|A|Huyền Cơ đi Sĩ 5 tiến 4, con sĩ lại rời giữa cung.
+69|A|Mã 9 tiến 8, Xích Long đưa mã từ biên trở lại vùng trung tâm.
+69|B|Mã Đỏ quay đầu, không cho Huyền Cơ lấy một giây thở dốc!
+70|A|Đen đáp Sĩ 4 thoái 5, sĩ lại lùi về giữa cung.
+70|B|Sĩ Đen lên rồi xuống, Huyền Cơ dường như chỉ còn biết chờ đợi!
+71|A|Mã 8 thoái 9, mã Đỏ lại ra biên, dò tìm góc tấn công thích hợp.
+71|A|Những nước mã qua lại này là cách máy chọn đường vào sạch sẽ nhất.
+72|A|Huyền Cơ đi Mã sau tiến 8, đưa con mã phía sau lên trước.
+72|B|Huyền Cơ vẫn muốn giữ mã hoạt động, không chịu chết dần trong thế bị động!
+73|A|Mã 9 tiến 7, sau nước này điểm máy tăng rõ rệt về phía Đỏ.
+73|B|Một bước mã lặng lẽ, nhưng thế vây quanh tướng Đen bỗng chặt thêm một nấc!
+74|A|Đen đi Sĩ 5 tiến 4, máy chấm thế cờ càng nghiêng hẳn về Đỏ.
+75|A|Pháo 9 thoái 1, khẩu pháo lùi một bước để tìm ngòi mới.
+75|B|Pháo Đỏ lùi để lấy đà, điểm máy lại tăng thêm cho Đỏ!
+76|A|Huyền Cơ đáp Mã 7 thoái 8, thu mã về gần cung.
+77|B|Pháo 9 bình 6, pháo Đỏ bắn qua ngòi mã, ăn sĩ Đen và chiếu tướng!
+77|C|Con sĩ cuối cùng gục ngã, cung Đen trống hoác trước cuồng phong!
+77|A|Đen giờ chỉ còn 2 mã, 1 tốt, 1 tượng, không còn sĩ nào giữ cung.
+77|B|Điểm máy đổi chiều mạnh, ưu thế của Đỏ dâng lên một tầm mới!
+78|C|Tượng Giữ Chân Thành, Tượng 5 thoái 7 lùi về hàng đáy cứu tướng trong gang tấc!
+78|A|Huyền Cơ dùng con tượng làm lá chắn để giải chiếu.
+79|B|Mã 7 tiến 6, mã Đỏ lao lên, điểm máy lại vọt mạnh về phía Xích Long!
+79|A|Từ nước này, thế cờ của Đen đã rơi vào tình trạng rất khó giữ.
+80|A|Huyền Cơ đi Mã trước thoái 6, rút con mã phía trước về phòng thủ.
+80|B|Huyền Cơ gom quân về sát tướng, như kẻ cố thủ trong tòa thành sắp vỡ!
+81|A|Pháo 6 bình 8, và từ đây máy đã thấy đường chiếu bí có lợi cho Đỏ.
+81|B|Khi máy đã nhìn ra chiếu bí, mọi nước còn lại chỉ là thực thi cho chính xác!
+82|A|Huyền Cơ đáp Mã 6 thoái 4, cố gắng kéo dài kháng cự.
+82|A|Máy vẫn thấy chiếu bí cho Đỏ, Đen chỉ còn biết trì hoãn.
+83|B|Mã 6 thoái 7, mã Đỏ quay về chiếu tướng, Huyền Cơ chỉ còn 3 nước đáp!
+83|C|Vó ngựa dồn dập như trống trận, vòng vây khép lại quanh tướng Đen!
+84|A|Đen đáp Mã 4 thoái 5, thu mã về giữa, máy vẫn thấy chiếu bí cho Đỏ.
+85|C|Liên Kỵ Thúc Thành, Mã 7 thoái 5 ăn tốt Đen và chiếu tiếp!
+85|C|Cùng một con mã liên tiếp chiếu ở các lượt của mình, như hiệp sĩ không ngừng thúc vào cổng thành!
+85|A|Đen chỉ còn 2 mã và 1 tượng, không còn tốt, không còn sĩ.
+86|A|Tướng 6 thoái 1, tướng Đen bị đẩy lùi về hàng dưới.
+86|A|Máy vẫn thấy đường chiếu bí có lợi cho Đỏ, giờ chỉ còn là chuyện tính từng bước.
+87|A|Pháo 8 thoái 3, Xích Long rút pháo về, chuẩn bị cho đợt tấn công tiếp theo.
+87|B|Không vội chiếu, Xích Long lùi pháo để siết lưới từ xa!
+88|A|Huyền Cơ đi Tượng 7 tiến 9, con tượng lại rời chỗ.
+89|A|Pháo 8 bình 4, pháo Đỏ dịch ngang, áp sát cung Đen.
+90|A|Đen đáp Mã 8 tiến 7, mã Đen tìm đường hỗ trợ tướng.
+90|B|Huyền Cơ vẫn cố tung mã ra, như kẻ vung kiếm cuối cùng trong đêm tối!
+91|B|Mã 3 thoái 4 chiếu tướng, Huyền Cơ chỉ còn 2 nước đáp!
+92|A|Tướng 6 bình 5, tướng Đen lại về lộ giữa.
+92|B|Tướng Đen chạy vòng quanh cung, nhưng mỗi ô đều có bóng kỵ binh Đỏ!
+93|B|Mã 5 tiến 7 chiếu tiếp, lần này Đen chỉ còn 1 nước đáp!
+94|A|Tướng 5 thoái 1, tướng Đen lùi về chính giữa hàng cuối để tránh chiếu.
+94|B|Tướng Đen bị đuổi lên rồi xuống, chẳng còn nơi nào thật sự an toàn!
+95|B|Mã 4 tiến 5 ăn mã Đen, Huyền Cơ mất thêm một quân chủ lực!
+95|A|Đen chỉ còn 1 mã và 1 tượng, đối đầu với 2 mã, 1 pháo, 1 tốt của Đỏ.
+96|A|Huyền Cơ đi Tượng 9 thoái 7, đưa tượng về hàng đáy.
+96|B|Huyền Cơ dựng lại tấm khiên mỏng manh trước tướng!
+97|B|Mã 5 tiến 3 chiếu, Huyền Cơ lại chỉ còn 1 nước đáp!
+98|A|Tướng 5 bình 6, tướng Đen buộc phải dạt sang lộ bên.
+99|A|Pháo 4 thoái 3, Xích Long thong thả điều pháo, không hề vội vàng.
+99|A|Tàn cuộc chỉ cần chính xác, không cần nhanh, và máy đang làm đúng như vậy.
+100|A|Đen đi Tượng 7 tiến 5, con tượng bước lên giữa.
+100|B|Huyền Cơ đẩy tượng lên, nhưng tấm khiên ấy đứng ngay trước mũi mã Đỏ!
+101|B|Mã 3 thoái 5 ăn tượng Đen và chiếu, Huyền Cơ chỉ còn 2 nước đáp!
+101|C|Tấm khiên cuối cùng vỡ nát, giờ Đen chỉ còn trơ trọi 1 mã bên tướng.
+102|A|Tướng 6 bình 5, tướng Đen lại về lộ giữa.
+102|A|Máy vẫn thấy chiếu bí cho Đỏ, Huyền Cơ không còn quân nào đủ sức xoay chuyển.
+103|A|Sĩ 5 tiến 4, Xích Long đưa sĩ lên, một nước điềm tĩnh khép vòng vây.
+104|A|Huyền Cơ đi Mã 7 thoái 5, con mã lùi về sát tướng.
+104|B|Con mã Đen đứng chắn trước tướng, nhưng nó đang nằm ngay trong tầm mã Đỏ!
+105|C|Mã 7 thoái 5 ăn mã Đen, đây là lần ăn quân cuối cùng ở lượt 105!
+105|A|Đen giờ chỉ còn tướng, trong khi Đỏ có 2 mã, 1 pháo, 1 tốt, 2 sĩ, 2 tượng.
+106|A|Huyền Cơ đi Tướng 5 tiến 1, tướng Đen đơn độc bước lên tầng trên.
+107|A|Hiệp 62, Xích Long đi Mã trước tiến 7, và tướng Đen không còn nước đi hợp lệ nào.
+107|A|Theo luật hết nước, Đen thua, Xích Long cầm quân Đỏ giành chiến thắng.
+107|A|Sau 107 lượt và 21 lần ăn quân, ván cờ khép lại đúng như máy đã nhìn thấy.
+107|A|Nhớ lại câu đố đầu tập, có nước vừa đỡ vừa chiếu lại, nhưng nó kém xa nước ăn quân chiếu.
+107|A|Bài học là khi bị chiếu, trước hết hãy xem có ăn được quân đang chiếu không.
+107|A|Chư vị đã chọn phương án nào, hãy để lại bình luận để cùng so với đáp án của máy.
+107|A|Xin chào tạm biệt, hẹn gặp lại chư vị ở thế cờ tiếp theo trên Kỳ Đài Phong Vân.

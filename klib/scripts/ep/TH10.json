@@ -1,0 +1,179 @@
+{
+ "code": "TH10",
+ "source": "history/TH10",
+ "history": "TH10",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Ván có thật năm 1973: nước xe nào khiến thế cờ của Dương Quan Lân đổi chiều?",
+ "opening": "",
+ "seconds": [
+  1020,
+  1500
+ ],
+ "want": 1200,
+ "chapters": {
+  "0": "Khai cuộc trung pháo",
+  "10": "Xe đen xuất biên",
+  "17": "Bước ngoặt cánh xe",
+  "19": "Đổi quân chớp nhoáng",
+  "25": "Đen giữ thế hơn",
+  "29": "Pháo biên săn tốt",
+  "37": "Đổi xe trong cung",
+  "45": "Mã lui, cung hở",
+  "52": "Kỵ binh đen tập kích",
+  "58": "Pháo đen quét tốt",
+  "68": "Xe đen chiếu tướng",
+  "71": "Tướng đỏ rời đáy",
+  "74": "Sĩ đỏ rời bàn",
+  "75": "Tàn cuộc tốt tiến",
+  "89": "Kỳ phổ khép lại"
+ },
+ "windows": [
+  [
+   17,
+   22
+  ],
+  [
+   37,
+   42
+  ],
+  [
+   54,
+   59
+  ],
+  [
+   62,
+   67
+  ],
+  [
+   68,
+   73
+  ],
+  [
+   74,
+   79
+  ]
+ ],
+ "branches": {
+  "10": {
+   "line": [
+    "h7i7",
+    "h6h9"
+   ],
+   "text": [
+    "Nếu thay Xe 1 tiến 1 bằng Pháo 8 bình 9, máy thử cho pháo đen dạt ra biên.",
+    "Đỏ đáp Xe 2 tiến 3, và theo máy thế cờ gần cân bằng hơn ván thật."
+   ],
+   "back": "Quay về ván thật, Hồ Vinh Hoa đã chọn Xe 1 tiến 1."
+  },
+  "15": {
+   "line": [
+    "g6f6",
+    "d8d3"
+   ],
+   "text": [
+    "Nếu thay Pháo 8 bình 9 bằng Xe 3 bình 4, máy thử đưa xe đỏ dạt ngang.",
+    "Đen đáp Xe 4 tiến 5, và theo máy cán cân lại nghiêng về Đen."
+   ],
+   "back": "Vì thế, trong ván thật, Pháo 8 bình 9 được máy chấm là nước hay."
+  },
+  "17": {
+   "line": [
+    "e3e4",
+    "h8g8"
+   ],
+   "text": [
+    "Nếu thay Xe 9 bình 8 bằng Tốt 5 tiến 1, máy giữ trục giữa vững cho Đỏ.",
+    "Dù Đen vẫn đáp Pháo 8 bình 7, theo máy thế cờ vẫn nhích về Đỏ."
+   ],
+   "back": "Nhưng ván thật đi Xe 9 bình 8, và cán cân bắt đầu đổi chiều."
+  },
+  "18": {
+   "line": [
+    "b7a7",
+    "g6h6"
+   ],
+   "text": [
+    "Nếu thay Pháo 8 bình 7 bằng Pháo 2 bình 1, máy cho thấy Đen hụt nhịp.",
+    "Đỏ đáp Xe 3 bình 2, và theo máy thế cờ nghiêng hẳn về Đỏ."
+   ],
+   "back": "Trở lại ván thật, khẩu pháo đen đã bình đúng sang đường 7."
+  },
+  "20": {
+   "line": [
+    "d7d0",
+    "e0d0"
+   ],
+   "text": [
+    "Nếu thay Xe 4 bình 7 bằng Xe 4 tiến 7, máy thử cho xe đen lao xuống đáy.",
+    "Đỏ đáp Tướng 5 bình 6, và theo máy Đỏ lại chiếm ưu thế rõ."
+   ],
+   "back": "Ván thật, xe đen bình ngang ăn xe, giữ trọn phần hơn."
+  },
+  "21": {
+   "line": [
+    "c4c5",
+    "b7a7"
+   ],
+   "text": [
+    "Nếu thay Xe 8 tiến 7 bằng Tốt 7 tiến 1, máy để khẩu pháo đen còn nguyên.",
+    "Đen đáp Pháo 2 bình 1, và theo máy Đỏ tụt lại sâu hơn hẳn."
+   ],
+   "back": "Ván thật, xe đỏ đã kịp lao lên thu khẩu pháo ấy."
+  },
+  "38": {
+   "line": [
+    "f9e9",
+    "f7f6"
+   ],
+   "text": [
+    "Nếu thay Sĩ 5 tiến 6 bằng Tướng 6 bình 5, máy để xe đỏ còn sống.",
+    "Đỏ đáp Xe 4 thoái 1, và theo máy thế cờ lật hẳn sang Đỏ."
+   ],
+   "back": "Ván thật, sĩ đen đã ăn xe, dập tắt hiểm họa đó."
+  },
+  "45": {
+   "line": [
+    "f0e1",
+    "d2d6"
+   ],
+   "text": [
+    "Nếu thay Mã 7 thoái 8 bằng Sĩ 4 tiến 5, máy vá cung tướng cho Đỏ.",
+    "Đen đáp Xe 4 thoái 4, theo máy Đỏ vẫn kém nhưng đỡ hơn ván thật."
+   ],
+   "back": "Ván thật, mã đỏ đã lui về, và cán cân nghiêng thêm về Đen."
+  },
+  "52": {
+   "line": [
+    "g8i8",
+    "e3e4"
+   ],
+   "text": [
+    "Nếu thay Mã 6 tiến 4 bằng Pháo 7 bình 9, máy thử đưa pháo đen ra biên.",
+    "Đỏ đáp Tốt 5 tiến 1, và theo máy Đen vẫn hơn nhưng bớt áp lực."
+   ],
+   "back": "Ván thật, mã đen tiến lên, mở đường cho đòn tập kích."
+  },
+  "55": {
+   "line": [
+    "e0f0",
+    "c1d3"
+   ],
+   "text": [
+    "Nếu thay Mã 9 thoái 7 bằng Tướng 5 bình 4, máy cho tướng đỏ né chiếu.",
+    "Đen đáp Mã 3 thoái 4, mã đen thoát về, theo máy Đỏ còn kém hơn."
+   ],
+   "back": "Ván thật, mã đỏ đã thoái về ăn mã đen."
+  },
+  "77": {
+   "line": [
+    "c0e2",
+    "h8e8"
+   ],
+   "text": [
+    "Nếu thay Tốt 7 tiến 1 bằng Tượng 7 tiến 5, máy che chắn trung lộ cho Đỏ.",
+    "Đen đáp Pháo 8 bình 5, theo máy Đỏ vẫn kém nhưng bớt khó khăn."
+   ],
+   "back": "Ván thật, tốt đỏ lại tiến, và máy chấm đó là sai lầm."
+  }
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "code": "TH20",
+ "source": "history/TH20",
+ "history": "TH20",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Hồ Vinh Hoa gặp Dương Quan Lân năm 1984: ván hòa trước khi Ngũ Dương vắng một tên",
+ "opening": "",
+ "seconds": [
+  900,
+  1350
+ ],
+ "want": 1050,
+ "chapters": {
+  "0": "Ván hòa ở Quảng Châu",
+  "1": "Khai cuộc điềm tĩnh",
+  "5": "Pháo vượt ải",
+  "11": "Mã xe xuất trận",
+  "19": "Đổi xe chớp nhoáng",
+  "22": "Pháo Đen cắm sâu",
+  "27": "Pháo Đỏ quay về",
+  "28": "Cán cân xoay chiều",
+  "32": "Xe cuối rời bàn",
+  "34": "Về thế cân bằng",
+  "39": "Đổi mã trung lộ",
+  "45": "Pháo mã giằng co",
+  "56": "Pháo chiếu trung lộ",
+  "58": "Tốt Đen áp sát",
+  "63": "Đổi pháo cuối cùng",
+  "67": "Mã về thu pháo"
+ },
+ "windows": [
+  [
+   19,
+   24
+  ],
+  [
+   27,
+   32
+  ],
+  [
+   33,
+   38
+  ],
+  [
+   39,
+   44
+  ],
+  [
+   56,
+   61
+  ],
+  [
+   63,
+   67
+  ]
+ ],
+ "branches": {
+  "19": {
+   "line": [
+    "i1h1",
+    "h7h3"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 1 bình 2, máy cho thấy Đỏ tránh được cú trượt dài.",
+    "Đen đáp Pháo 8 tiến 4, thế cờ trở về gần cân bằng."
+   ],
+   "back": "Nhưng trong ván thật, Đỏ đã đi Pháo 8 bình 9."
+  },
+  "20": {
+   "line": [
+    "b9d9",
+    "e3e4"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Xe 2 bình 4, máy cho thấy cơ hội sẽ trôi mất.",
+    "Đỏ đáp Tốt 5 tiến 1, thế cờ lại nhích về phía Đỏ."
+   ],
+   "back": "Trở lại ván thật, Xe 2 tiến 9 đã lao thẳng xuống đáy."
+  },
+  "21": {
+   "line": [
+    "e5e7",
+    "g9e7"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Pháo 5 tiến 2, máy cho thấy tình hình tệ hơn nhiều.",
+    "Đen đáp Tượng 7 tiến 5, thế cờ nghiêng hẳn về Đen."
+   ],
+   "back": "Trong ván thật, Mã 6 thoái 8 đã ăn trả xe Đen."
+  },
+  "22": {
+   "line": [
+    "d8c6",
+    "e3e4"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Mã 4 tiến 3, máy cho thấy một hướng kém sắc hơn.",
+    "Đỏ đáp Tốt 5 tiến 1, Đen vẫn hơn nhưng ưu thế nhỏ lại."
+   ],
+   "back": "Ván thật đi theo Pháo 8 tiến 6, nước máy chấm cao."
+  },
+  "27": {
+   "line": [
+    "a2a1",
+    "h9h5"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Pháo 9 thoái 1, máy cho thấy thế cờ xấu đi rõ.",
+    "Đen đáp Xe 8 tiến 4, cán cân nghiêng nặng về Đen."
+   ],
+   "back": "Trở lại ván thật, Đỏ đã kéo Pháo 9 bình 6."
+  },
+  "28": {
+   "line": [
+    "d4e4",
+    "f4e6"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Tốt 4 bình 5, máy cho thấy Đen giữ được nhiều hơn.",
+    "Đỏ đáp Mã 4 tiến 5, Đen vẫn giữ ưu thế lớn."
+   ],
+   "back": "Nhưng ván thật, Đen đã chọn Pháo 3 tiến 6."
+  },
+  "29": {
+   "line": [
+    "d0e1",
+    "h9h5"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Sĩ 6 tiến 5, máy cho thấy phòng tuyến sẽ lâm nguy.",
+    "Đen đáp Xe 8 tiến 4, thế cờ nghiêng hẳn về Đen."
+   ],
+   "back": "Trong ván thật, Đỏ đã đi Xe 1 tiến 1."
+  },
+  "33": {
+   "line": [
+    "f4e6",
+    "h2h3"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Mã 4 tiến 5, máy cho thấy Đỏ không lấy lại được xe.",
+    "Đen đáp Xe 8 thoái 1, Đỏ thua thiệt rất nặng."
+   ],
+   "back": "Trở lại ván thật, Pháo 6 bình 2 đã ăn xe Đen."
+  },
+  "58": {
+   "line": [
+    "d1d4",
+    "f5d4"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Pháo 4 thoái 3, máy cho thấy Đen tự làm khó mình.",
+    "Đỏ đáp Mã 4 thoái 6, thế cờ nghiêng hẳn về Đỏ."
+   ],
+   "back": "Ván thật, Đen đã đi Tốt 6 bình 5."
+  },
+  "60": {
+   "line": [
+    "d1d4",
+    "f6f3"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Pháo 4 thoái 3, máy cho thấy một bước hụt chân.",
+    "Đỏ đáp Pháo 4 thoái 3, thế cờ nghiêng hẳn về Đỏ."
+   ],
+   "back": "Trở lại ván thật, Đen đã chọn Pháo 4 thoái 2."
+  },
+  "67": {
+   "line": [
+    "a3a4",
+    "e3e4"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Tốt 9 tiến 1, máy cho thấy Đỏ bỏ lỡ quân.",
+    "Đen đáp Pháo 5 thoái 1, thế cờ nghiêng hẳn về Đen."
+   ],
+   "back": "Ván thật kết bằng Mã 4 thoái 5 ăn pháo."
+  }
+ }
+}

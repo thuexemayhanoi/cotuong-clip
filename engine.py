@@ -1,12 +1,21 @@
 """ICCS 0..9 outside, Fairy-Stockfish 1..10 inside."""
 import re, subprocess, json, hashlib, argparse, time
+from functools import lru_cache
 from pathlib import Path
 import pyffish as ff
 V='xiangqi'
 START=ff.start_fen(V)
 def up(m):return m[0]+str(int(m[1])+1)+m[2]+str(int(m[3])+1)
 def down(m):return re.sub(r'\d+',lambda t:str(int(t[0])-1),m)
-def legal(fen):return [down(m) for m in ff.legal_moves(V,fen,[])]
+# Chỉ lưu kết quả thuần của pyffish trên FEN đầy đủ. Không cache quyết
+# định trọng tài, lịch sử lặp/đuổi hoặc đánh giá tìm kiếm trong ván.
+@lru_cache(maxsize=2048)
+def _moves(variant, fen):
+ return tuple(down(m) for m in ff.legal_moves(variant,fen,[]))
+
+def legal(fen):
+ return list(_moves(V,fen))
+
 def board(fen):
  b={}
  for y,line in enumerate(fen.split()[0].split('/')):
@@ -15,9 +24,13 @@ def board(fen):
    if c.isdigit():x+=int(c)
    else:b[chr(x+97)+str(9-y)]=c;x+=1
  return b
+@lru_cache(maxsize=2048)
+def _transition(variant,fen,move):
+ return ff.get_fen(variant,fen,[move])
+
 def step(fen,m):
  if m not in legal(fen): raise ValueError(f'Illegal {m} in {fen}')
- return ff.get_fen(V,fen,[up(m)])
+ return _transition(V,fen,up(m))
 def load(path):
  s=Path(path).read_text().strip()
  tags=dict(re.findall(r'\[(\w+)\s+"([^"]*)"\]',s))

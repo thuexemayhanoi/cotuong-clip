@@ -1,0 +1,137 @@
+{
+ "code": "C01",
+ "source": "c01b",
+ "title": "Pháo đầu gặp Bình Phong Mã",
+ "opening": "Pháo đầu gặp Bình Phong Mã",
+ "prefix": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "b9c7",
+  "i0h0",
+  "i9h9"
+ ],
+ "chapters": {
+  "0": "Pháo đầu gặp Bình Phong",
+  "6": "Pháo mượn ngòi tốt",
+  "9": "Đổi Xe cánh trái",
+  "14": "Cân bằng sau đổi Xe",
+  "23": "Tốt tượng giành giật",
+  "34": "Pháo Mã đổi chác",
+  "40": "Xe chiếm trung lộ",
+  "44": "Kỵ binh đổi kỵ binh",
+  "48": "Pháo biên săn pháo",
+  "56": "Xe tốt đối xe tốt",
+  "62": "Tốt Đen hành quân",
+  "85": "Tốt giữa nhích lên",
+  "103": "Tướng dạo trong cung",
+  "121": "Tượng đi vòng lặp",
+  "140": "Xe Đen tuần tra",
+  "151": "Hòa theo luật đếm"
+ },
+ "windows": [
+  [
+   6,
+   6
+  ],
+  [
+   9,
+   13
+  ],
+  [
+   23,
+   24
+  ],
+  [
+   34,
+   39
+  ],
+  [
+   44,
+   47
+  ],
+  [
+   53,
+   56
+  ]
+ ],
+ "branches": {
+  "9": {
+   "line": [
+    "b2a2",
+    "g9e7"
+   ],
+   "text": [
+    "Thay vì Xe 9 bình 8, Xích Long có thể dạt Pháo 8 bình 9 trước.",
+    "Đen đáp Tượng 7 tiến 5, cán cân nghiêng về Đen rõ hơn hẳn."
+   ],
+   "back": "Vậy đặt Xe lên lộ tranh chấp là lựa chọn tốt hơn, ta trở về ván chính."
+  },
+  "12": {
+   "line": [
+    "h7h5",
+    "b0b5"
+   ],
+   "text": [
+    "Nếu né đổi, Huyền Cơ đi Pháo 8 tiến 2 thay vì Xe 2 tiến 5.",
+    "Xích Long đáp Xe 8 tiến 5, cán cân lập tức nghiêng hẳn về Đỏ."
+   ],
+   "back": "Né đổi là tự rước họa, Huyền Cơ chủ động đổi Xe là đúng, ta trở về ván chính."
+  },
+  "13": {
+   "line": [
+    "h4h3",
+    "b0c0"
+   ],
+   "text": [
+    "Nếu Đỏ không ăn trả mà lùi Xe 2 thoái 1 thì sao?",
+    "Đen đáp Xe 2 bình 3, thế cờ nghiêng hẳn về Đen, Đỏ lâm nguy."
+   ],
+   "back": "Mã phải ăn trả ngay, không được chậm một nhịp, ta trở về ván chính."
+  },
+  "34": {
+   "line": [
+    "g8g4",
+    "a3g3"
+   ],
+   "text": [
+    "Huyền Cơ có thể đi Pháo sau tiến 4 thay vì bắn pháo.",
+    "Đỏ đáp Pháo 9 bình 3, máy chấm nhích về Đỏ."
+   ],
+   "back": "Bắn pháo ngay vẫn tốt hơn hoặc ngang, ta trở về ván chính."
+  },
+  "35": {
+   "line": [
+    "d4c2",
+    "g7f5"
+   ],
+   "text": [
+    "Nếu Xích Long lùi Mã 6 thoái 7 thay vì ăn Mã.",
+    "Đen đáp Mã 7 tiến 6, cán cân nghiêng hẳn về Đen."
+   ],
+   "back": "Ăn trả bằng Xe là bắt buộc, ta trở về ván chính."
+  },
+  "47": {
+   "line": [
+    "e4i4",
+    "i3f3"
+   ],
+   "text": [
+    "Nếu Xích Long tránh ăn, đưa Xe 5 bình 1 ra biên.",
+    "Đen đáp Pháo 9 bình 6, cán cân nghiêng hẳn về Đen."
+   ],
+   "back": "Xe phải chém Mã ngay, ta trở về ván chính."
+  },
+  "56": {
+   "line": [
+    "a6a5",
+    "i3i0"
+   ],
+   "text": [
+    "Nếu Huyền Cơ không ăn pháo mà đẩy Tốt 1 tiến 1.",
+    "Đỏ đáp Pháo 1 thoái 3, cán cân nghiêng hẳn về Đỏ."
+   ],
+   "back": "Xe ăn pháo là nước cần thiết, ta trở về ván chính."
+  }
+ }
+}

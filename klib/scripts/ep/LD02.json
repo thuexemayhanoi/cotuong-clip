@@ -1,0 +1,234 @@
+{
+ "code": "LD02",
+ "source": "history/LD02",
+ "history": "LD02",
+ "brand": "Lâm Dịch Tiên – Vô Địch Trung Pháo",
+ "title": "Ván có thật của Lâm Dịch Tiên: Xe ngang cầm Đen, chiếu sĩ rồi đoạt xe",
+ "opening": "",
+ "seconds": [
+  900,
+  1790
+ ],
+ "want": 1263,
+ "chapters": {
+  "0": "Ván cờ có thật",
+  "1": "Khai cuộc đối xứng",
+  "9": "Mã Đỏ đi sớm",
+  "11": "Pháo đầu bên Đỏ",
+  "14": "Tượng bạt cờ",
+  "17": "Pháo dời lộ",
+  "21": "Pháo ăn Mã",
+  "23": "Đổi quân trung lộ",
+  "26": "Củng cố cung",
+  "31": "Xe Đen áp sát",
+  "36": "Tướng dời cung",
+  "38": "Chiếu sĩ đoạt xe",
+  "41": "Tàn cuộc giằng co",
+  "47": "Kỳ phổ khép lại"
+ },
+ "windows": [
+  [
+   14,
+   15
+  ],
+  [
+   21,
+   25
+  ],
+  [
+   38,
+   42
+  ],
+  [
+   47,
+   49
+  ]
+ ],
+ "branches": {
+  "10": {
+   "line": [
+    "a8f8",
+    "h2h4"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 1 bình 6, máy cho thấy Xe ngang Đen ra trận sớm.",
+    "Đỏ đáp Pháo 2 tiến 2, theo máy thế cờ nghiêng về Đen nhiều hơn."
+   ],
+   "back": "Trở lại ván thật, Đen đã đi Pháo 8 bình 7."
+  },
+  "15": {
+   "line": [
+    "f4e6",
+    "c7e6"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 4 tiến 5, máy cho thấy Mã Đỏ nhảy vào trung lộ.",
+    "Đen đáp Mã 3 tiến 5, theo máy Đen chỉ còn nhích nhẹ."
+   ],
+   "back": "Về ván thật, Tượng Đỏ đã tiến lên ăn tốt Đen."
+  },
+  "17": {
+   "line": [
+    "a0a1",
+    "i9h9"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 9 tiến 1, máy cho thấy Xe biên Đỏ được nâng sớm.",
+    "Đen đáp Xe 9 bình 8, theo máy Đỏ đỡ thiệt hơn khá nhiều."
+   ],
+   "back": "Còn trong ván thật, Đỏ đã đi Pháo 2 bình 4."
+  },
+  "22": {
+   "line": [
+    "g9g4",
+    "f4e6"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 7 tiến 5, máy cho thấy Đen không lấy lại quân.",
+    "Đỏ đáp Mã 4 tiến 5, theo máy thế cờ lật sang nhích về Đỏ."
+   ],
+   "back": "Ván thật, Xe 1 bình 6 ăn pháo, đúng nước máy chọn."
+  },
+  "25": {
+   "line": [
+    "a0a2",
+    "e6d4"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 9 tiến 2, máy cho thấy Đỏ không thu hồi quân.",
+    "Đen đáp Mã 5 tiến 4, theo máy thế cờ nghiêng hẳn về Đen."
+   ],
+   "back": "Ván thật, Pháo 5 tiến 4 ăn mã và chiếu tướng."
+  },
+  "31": {
+   "line": [
+    "b0c2",
+    "b6b3"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 8 tiến 7, máy cho thấy Mã Đỏ ra trận gọn hơn.",
+    "Đen đáp Xe 2 tiến 3, theo máy Đen vẫn hơn nhưng bớt chênh."
+   ],
+   "back": "Về ván thật, Đỏ đã đưa Mã 8 tiến 9."
+  },
+  "34": {
+   "line": [
+    "f3e3",
+    "h1h4"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 6 bình 5, máy cho thấy Xe Đen vào trung lộ.",
+    "Đỏ đáp Xe 2 tiến 3, theo máy Đen mất khá nhiều ưu thế."
+   ],
+   "back": "Ván thật, Xe 2 bình 6 đúng nước máy chọn."
+  },
+  "39": {
+   "line": [
+    "e0e1",
+    "f0h0"
+   ],
+   "text": [
+    "Nếu thay bằng Tướng 5 tiến 1, máy cho thấy Tướng Đỏ né lên trên.",
+    "Đen đáp Xe trước bình 8, máy thấy đó là thế chiếu bí cho Đen."
+   ],
+   "back": "Ván thật, Xe 2 bình 4 ăn xe Đen, đúng nước máy chọn."
+  },
+  "40": {
+   "line": [
+    "f6f7",
+    "f0f7"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 6 thoái 1, máy cho thấy Xe Đen lùi lại.",
+    "Đỏ đáp Xe 4 tiến 7, theo máy thế cờ lật hẳn sang Đỏ."
+   ],
+   "back": "Ván thật, Xe 6 tiến 6 ăn xe và chiếu tướng."
+  },
+  "45": {
+   "line": [
+    "g1h1",
+    "c5c4"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 3 bình 2, máy cho thấy Xe Đỏ chuyển lộ.",
+    "Đen đáp Tốt 3 tiến 1, theo máy Đỏ bớt thiệt hơn ván thật."
+   ],
+   "back": "Ván thật, Đỏ đã đi Xe 3 tiến 3."
+  }
+ },
+ "pauses": {
+  "22": 5,
+  "25": 5,
+  "37": 5,
+  "40": 5
+ },
+ "pace": {
+  "classes": {
+   "1": "opening",
+   "2": "opening",
+   "3": "opening",
+   "4": "opening",
+   "5": "opening",
+   "6": "opening",
+   "7": "opening",
+   "8": "opening",
+   "9": "key",
+   "10": "key",
+   "11": "key",
+   "12": "opening",
+   "13": "middle",
+   "14": "middle",
+   "15": "key",
+   "16": "middle",
+   "17": "key",
+   "18": "middle",
+   "19": "middle",
+   "20": "middle",
+   "21": "key",
+   "22": "key",
+   "23": "middle",
+   "24": "key",
+   "25": "key",
+   "26": "middle",
+   "27": "middle",
+   "28": "middle",
+   "29": "middle",
+   "30": "middle",
+   "31": "key",
+   "32": "middle",
+   "33": "middle",
+   "34": "key",
+   "35": "key",
+   "36": "key",
+   "37": "key",
+   "38": "key",
+   "39": "key",
+   "40": "key",
+   "41": "middle",
+   "42": "key",
+   "43": "middle",
+   "44": "middle",
+   "45": "key",
+   "46": "middle",
+   "47": "key",
+   "48": "middle",
+   "49": "middle",
+   "50": "key"
+  },
+  "seconds": {
+   "opening": [
+    5,
+    8
+   ],
+   "middle": [
+    10,
+    20
+   ],
+   "key": [
+    20,
+    40
+   ]
+  }
+ },
+ "engine_panel": true
+}

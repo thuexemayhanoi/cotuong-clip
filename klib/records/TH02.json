@@ -1,0 +1,110 @@
+{
+ "id": "TH02",
+ "red": {
+  "name": "Vương Gia Lương",
+  "zh": "王嘉良",
+  "team": "Hắc Long Giang"
+ },
+ "black": {
+  "name": "Hồ Vinh Hoa",
+  "zh": "胡荣华",
+  "team": "Thượng Hải"
+ },
+ "event": "Ván giao hữu năm 1962",
+ "event_zh": "Friendly game 1962 (wxf.ca)",
+ "year": 1962,
+ "date": null,
+ "place": null,
+ "round": null,
+ "result": "0-1",
+ "moves": [
+  "h2e2",
+  "h9g7",
+  "g3g4",
+  "c6c5",
+  "h0g2",
+  "b9c7",
+  "b0a2",
+  "g9e7",
+  "b2d2",
+  "h7h8",
+  "i0h0",
+  "h8b8",
+  "e3e4",
+  "a6a5",
+  "a2c1",
+  "a9a6",
+  "c1d3",
+  "b7b3",
+  "d3f4",
+  "c7d5",
+  "e4e5",
+  "d5c3",
+  "d2d7",
+  "e6e5",
+  "d7g7",
+  "e5e4",
+  "e2e1",
+  "c3b1",
+  "f4e2",
+  "a6d6",
+  "e1e4",
+  "b8e8",
+  "e4e8",
+  "b1d2",
+  "e0e1",
+  "f9e8",
+  "a0a1",
+  "b3b4",
+  "h0h3",
+  "i9f9",
+  "a1d1",
+  "b4e4",
+  "e2f4",
+  "e4e5",
+  "d1c1",
+  "d2e4",
+  "c0e2",
+  "e4f2",
+  "e1f1",
+  "f9f4",
+  "c1c3",
+  "f4f7",
+  "c3f3",
+  "d6f6",
+  "f3e3",
+  "f2g4"
+ ],
+ "sources": [
+  {
+   "site": "wxf.ca",
+   "url": "https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb",
+   "note": "Kho 43.878 ván cao thủ lấy từ wxf.ca, bản sao trong wukong-xiangqi (MIT), tệp games_html/24401.html: Friendly game 1962, China-HeilongJiang WANG JiaLiang (L) China-Shanghai HU RongHua, 56 lượt.",
+   "moves": "h2e2h9g7g3g4c6c5h0g2b9c7b0a2g9e7b2d2h7h8i0h0h8b8e3e4a6a5a2c1a9a6c1d3b7b3d3f4c7d5e4e5d5c3d2d7e6e5d7g7e5e4e2e1c3b1f4e2a6d6e1e4b8e8e4e8b1d2e0e1f9e8a0a1b3b4h0h3i9f9a1d1b4e4e2f4e4e5d1c1d2e4c0e2e4f2e1f1f9f4c1c3f4f7c3f3d6f6f3e3f2g4",
+   "ends_at": 56,
+   "result": "0-1"
+  },
+  {
+   "site": "xiangqiqipu.com",
+   "url": "https://www.xiangqiqipu.com/Category/View-12571.html",
+   "note": "Trang xiangqiqipu.com View-12571 (第8局：五六炮进三兵对屏风马进3卒 王嘉良先负胡荣华); DhtmlXQ tải trực tiếp (robots.txt cho phép, crawl-delay 120 giây): ; 56 lượt. Không chép chú thích.",
+   "moves": "h2e2h9g7g3g4c6c5h0g2b9c7b0a2g9e7b2d2h7h8i0h0h8b8e3e4a6a5a2c1a9a6c1d3b7b3d3f4c7d5e4e5d5c3d2d7e6e5d7g7e5e4e2e1c3b1f4e2a6d6e1e4b8e8e4e8b1d2e0e1f9e8a0a1b3b4h0h3i9f9a1d1b4e4e2f4e4e5d1c1d2e4c0e2e4f2e1f1f9f4c1c3f4f7c3f3d6f6f3e3f2g4",
+   "ends_at": 56,
+   "result": "0-1"
+  }
+ ],
+ "context": [
+  {
+   "text": "Giải năm 1962 tổ chức tại Hợp Phì, 26 kỳ thủ đấu vòng tròn một ván; Hồ Vinh Hoa và Dương Quan Lân đồng vô địch.",
+   "url": "https://baike.baidu.com/item/%E5%85%A8%E5%9B%BD%E8%B1%A1%E6%A3%8B%E4%B8%AA%E4%BA%BA%E9%94%A6%E6%A0%87%E8%B5%9B/12757924"
+  },
+  {
+   "text": "Danh mục video các ván của Hồ Vinh Hoa có ván năm 1962, trận giao hữu liên quân Đông Bắc gặp Thượng Hải, Vương Gia Lương cầm Đỏ thua Hồ Vinh Hoa; danh mục không ghi nước đi nên chưa đối chiếu được.",
+   "url": "https://www.bilibili.com/video/BV1Te34zNEcv/"
+  }
+ ],
+ "notes": [
+  "Nguồn thứ hai: wxf 24401: 56 lượt | nguồn đọc được 56 lượt | trùng 56 | lệch đầu tiên None | dừng đọc None. Trang ghi nguồn là sách (trường event/round), không ghi lấy từ wxf.ca hay xqipu.",
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn. Chủ kênh cần duyệt mục nguồn trong LICENSE_REGISTER.md trước phát hành."
+ ]
+}

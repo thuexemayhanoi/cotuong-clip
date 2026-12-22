@@ -1,0 +1,47 @@
+dòng facts lượt 0: Ván đấu có thật, kỳ phổ lịch sử, không phải AI đấu AI. Đỏ: Thẩm Văn Huỳnh (Giang Tô); Đen: Lâm Dịch Tiên (Vĩnh Gia, Chiết Giang). Giải: Đối cục danh gia cận đại (kho kỳ phổ không ghi tên giải, năm hay nơi đấu). Kết quả theo kỳ phổ: Đen thắng. Kỳ phổ có 50 lượt, dừng ở hiệp 25; cách kết thúc chưa đủ 2 nguồn xác nhận. Kỳ phổ đối chiếu 2 nguồn độc lập (wxf.ca, xqdao.com): mỗi nước có ít nhất 2 nguồn trùng khớp, điểm dừng có 2 nguồn, kết quả có 2 nguồn. Máy Fairy-Stockfish NNUE chấm sau ván, 1000000 nút mỗi thế; máy chỉ chấm, không chọn nước. Bối cảnh đã kiểm: Theo tiểu sử danh thủ cờ tướng các thời kỳ, Lâm Dịch Tiên sinh năm 1879, mất năm 1969, người Vĩnh Gia, Chiết Giang; tên gốc là Cấn Quý. Bối cảnh đã kiểm: Cũng theo tiểu sử đó, ông giỏi dùng Pháo đầu, thường ra tay trước và tấn công dữ dội, nên được gọi là Vô Địch Trung Pháo. Bối cảnh đã kiểm: Một bài tiểu sử khác mô tả thế trận quen dùng của ông là Pháo đầu với Xe ngang, Xe thẳng và Mã bàn đầu, liên tục tấn công. Có 11 lần ăn quân, lần cuối ở lượt 49.
+
+lượt 16: thêm khoảng 10 từ
+  câu sẵn có: Đen nhảy Mã 8 tiến 6, con Mã cánh phải xuất trận, góp thêm quân vào trung tâm. / Máy thích Xe 1 bình 8 hơn, nhưng sau nước này Đen vẫn được chấm hơn rõ.
+  facts lượt 16: hiệp 8; Đen (Lâm Dịch Tiên); Mã 8 tiến 6; sau nước này máy chấm [-132] cho Đỏ; máy thích Xe 1 bình 8 hơn (máy chấm [-198] cho Đỏ)
+lượt 18: thêm khoảng 15 từ
+  câu sẵn có: Đen đi Pháo 7 bình 8, đưa khẩu Pháo trở về lộ 8. / Máy thích Xe 9 bình 8 hơn, nhưng theo máy Đen vẫn hơn rõ sau nước này.
+  facts lượt 18: hiệp 9; Đen (Lâm Dịch Tiên); Pháo 7 bình 8; sau nước này máy chấm [-179] cho Đỏ; máy thích Xe 9 bình 8 hơn (máy chấm [-233] cho Đỏ)
+lượt 19: thêm khoảng 12 từ
+  câu sẵn có: Đỏ chuyển Xe 6 bình 2, Xe ngang chạy sang lộ 2, trùng nước máy chọn. / Thanh kiếm đổi hướng sang cánh khác, nhưng máy chấm thế cờ vẫn nghiêng rõ về Đen.
+  facts lượt 19: hiệp 10; Đỏ (Thẩm Văn Huỳnh); Xe 6 bình 2; sau nước này máy chấm [-194] cho Đỏ; trùng nước máy chọn
+lượt 20: thêm khoảng 12 từ
+  câu sẵn có: Đen đáp Xe 9 bình 7, Xe chạy ngang, trùng nước máy chọn. / Cả Đỏ lẫn Đen đều đi đúng nước máy chọn ở hiệp 10, thế cờ vẫn nghiêng rõ về Đen.
+  facts lượt 20: hiệp 10; Đen (Lâm Dịch Tiên); Xe 9 bình 7; sau nước này máy chấm [-172] cho Đỏ; trùng nước máy chọn
+lượt 26: thêm khoảng 10 từ
+  câu sẵn có: Đen lên Sĩ 6 tiến 5, trùng nước máy chọn, thêm một lớp chắn giữa cung. / Theo máy, sau nước này thế cờ vẫn nghiêng rõ về Đen, chờ Xe Đen tìm đường vào trận.
+  facts lượt 26: hiệp 13; Đen (Lâm Dịch Tiên); Sĩ 6 tiến 5; sau nước này máy chấm [-265] cho Đỏ; trùng nước máy chọn
+lượt 28: thêm khoảng 8 từ
+  câu sẵn có: Đen đi Xe 7 tiến 3, trùng nước máy chọn, thanh kiếm nhích lên phía trước. / Xe Đen dâng lên, thế cờ của Đen có thêm một mũi tiến, và máy chấm Đen nhỉnh thêm chút ít.
+  facts lượt 28: hiệp 14; Đen (Lâm Dịch Tiên); Xe 7 tiến 3; sau nước này máy chấm [-291] cho Đỏ; trùng nước máy chọn
+lượt 29: thêm khoảng 9 từ
+  câu sẵn có: Đỏ rút Pháo 5 thoái 2, trùng nước máy chọn, khẩu Pháo đầu lùi về phòng thủ. / Pháo trung lộ của Đỏ lui một bước để giữ nhà, nhưng máy vẫn chấm nghiêng rõ về Đen.
+  facts lượt 29: hiệp 15; Đỏ (Thẩm Văn Huỳnh); Pháo 5 thoái 2; sau nước này máy chấm [-272] cho Đỏ; trùng nước máy chọn
+lượt 30: thêm khoảng 9 từ
+  câu sẵn có: Đen chuyển Xe 7 bình 2, trùng nước máy chọn, Xe chạy ngang sang lộ 2. / Lại một nước Xe ngang, đúng thế được tiểu sử nhắc đến, và máy chấm Đen hơn thêm chút ít.
+  facts lượt 30: hiệp 15; Đen (Lâm Dịch Tiên); Xe 7 bình 2; sau nước này máy chấm [-295] cho Đỏ; trùng nước máy chọn
+lượt 32: thêm khoảng 9 từ
+  câu sẵn có: Đen đi Xe 6 tiến 5, trùng nước máy chọn, thanh kiếm áp sát phía trước. / Cả hai Xe Đen giờ đều đã rời vị trí ban đầu, và máy vẫn chấm nghiêng rõ về Đen.
+  facts lượt 32: hiệp 16; Đen (Lâm Dịch Tiên); Xe 6 tiến 5; sau nước này máy chấm [-315] cho Đỏ; trùng nước máy chọn
+lượt 33: thêm khoảng 10 từ
+  câu sẵn có: Đỏ nâng Xe 9 tiến 1, trùng nước máy chọn, thanh kiếm biên cuối cùng rời góc bàn. / Xe biên Đỏ vào trận khá muộn, và theo máy thế cờ vẫn nghiêng hẳn về Đen.
+  facts lượt 33: hiệp 17; Đỏ (Thẩm Văn Huỳnh); Xe 9 tiến 1; sau nước này máy chấm [-381] cho Đỏ; trùng nước máy chọn
+lượt 43: thêm khoảng 17 từ
+  câu sẵn có: Đỏ chuyển Pháo 5 bình 8, khẩu Pháo rời trung lộ. / Máy thích Xe 3 tiến 2 hơn, nhưng mức chênh không đổi nhiều, Đen vẫn hơn rõ.
+  facts lượt 43: hiệp 22; Đỏ (Thẩm Văn Huỳnh); Pháo 5 bình 8; sau nước này máy chấm [-272] cho Đỏ; máy thích Xe 3 tiến 2 hơn (máy chấm [-251] cho Đỏ)
+lượt 44: thêm khoảng 11 từ
+  câu sẵn có: Đen lui Xe 6 thoái 5, thanh kiếm rút về phía sau để giữ trận địa. / Máy thích Pháo 2 bình 1 hơn; sau nước này Đen vẫn hơn nhưng khoảng cách hẹp lại.
+  facts lượt 44: hiệp 22; Đen (Lâm Dịch Tiên); Xe 6 thoái 5; sau nước này máy chấm [-206] cho Đỏ; máy thích Pháo 2 bình 1 hơn (máy chấm [-272] cho Đỏ)
+lượt 46: thêm khoảng 18 từ
+  câu sẵn có: Đen đáp Xe 6 tiến 2, trùng nước máy chọn, thanh kiếm lại tiến lên. / Theo máy, thế cờ vẫn nghiêng rõ về Đen sau nước này.
+  facts lượt 46: hiệp 23; Đen (Lâm Dịch Tiên); Xe 6 tiến 2; sau nước này máy chấm [-294] cho Đỏ; trùng nước máy chọn
+lượt 47: thêm khoảng 8 từ
+  câu sẵn có: Đỏ đẩy Tốt 5 tiến 1, chú tốt trung lộ bước lên. / Máy đánh giá đây là sai lầm nặng, điểm máy đổi chiều mạnh, nghiêng hẳn về Đen. / Theo máy, nên đi Xe 3 bình 2, giữ mức chênh như trước nước này. / Ở tàn cuộc, một nước tốt chậm có thể trả giá đắt khi quân lớn đối phương còn hoạt động. / Cán cân theo máy lệch hẳn, Đen nắm chặt thế cờ!
+  facts lượt 47: hiệp 24; Đỏ (Thẩm Văn Huỳnh); Tốt 5 tiến 1; sau nước này máy chấm [-595] cho Đỏ; điểm máy đổi chiều mạnh so với lượt trước; máy thích Xe 3 bình 2 hơn (máy chấm [-294] cho Đỏ); máy đánh giá: sai lầm nặng
+lượt 48: thêm khoảng 13 từ
+  câu sẵn có: Đen đẩy Tốt 3 tiến 1, trùng nước máy chọn, tốt Đen tiến thêm một bước. / Theo máy, Đen vẫn nghiêng hẳn, và chú tốt này trở thành một mũi tiến phụ.
+  facts lượt 48: hiệp 24; Đen (Lâm Dịch Tiên); Tốt 3 tiến 1; sau nước này máy chấm [-611] cho Đỏ; trùng nước máy chọn

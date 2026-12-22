@@ -1,0 +1,22 @@
+{
+ "file": "B01_master.mp4",
+ "sha256": "cd3f748bda81222f54a1ff9170604057006892ae8e381bad345a4d2ef85d2817",
+ "names": 1,
+ "layers": {
+  "timeline_strings": 2715,
+  "B01.json": 2715,
+  "srt_lines": 255,
+  "ocr_frames": 423,
+  "asr_segments": 230,
+  "asr_seconds": 1100.8
+ },
+ "hits": [],
+ "asr_text_sha256": "3c33b6fb9e3ce90b8c7110257da98ed88d2d0610163e296d3ff5e98c88b097f7",
+ "status": "PASS",
+ "complete": true,
+ "seconds": 1121.7,
+ "tools": {
+  "ocr": "tesseract vie",
+  "asr": "faster-whisper base/small int8"
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "main": 77,
+  "variation": 22,
+  "returns": 11,
+  "file": "TH19.mp4",
+  "sha256": "b5e041d3cb56d22a196cde38955c325b2d3de7bcfebb20bbd25652f82a3248fa",
+  "game": "history/TH19",
+  "plies_checked": 77,
+  "frames": 35502,
+  "size": "1920x1080",
+  "fps": 30,
+  "video": "H.264 BT.709",
+  "audio": "AAC 48000 Hz",
+  "seconds": 1183.4,
+  "scenes": 282,
+  "board_samples": 480,
+  "subtitles": 282,
+  "max_cell_error": 7.233,
+  "duration_or_start_delta_ms": 0.0,
+  "max_pcm_lag_ms": 0.0,
+  "min_audio_correlation": 0.9983,
+  "manual": [
+    "Nghe từng câu và kiểm phát âm",
+    "Xem trên điện thoại",
+    "Duyệt quyền hình và nội dung",
+    "Trọng tài WXF nếu có lặp"
+  ]
+}

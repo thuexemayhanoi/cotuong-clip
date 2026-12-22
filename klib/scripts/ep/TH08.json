@@ -1,0 +1,169 @@
+{
+ "code": "TH08",
+ "source": "history/TH08",
+ "history": "TH08",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Vì sao ván Hồ Vinh Hoa thắng Dương Quan Lân được bình chọn hay nhất giải 1964?",
+ "opening": "",
+ "seconds": [
+  1020,
+  1500
+ ],
+ "want": 1200,
+ "chapters": {
+  "0": "Ván hay nhất Hàng Châu",
+  "1": "Pháo đầu khai cuộc",
+  "11": "Pháo mượn binh",
+  "16": "Tốt biên lỡ nhịp",
+  "19": "Xe đỏ quét ngang",
+  "23": "Pháo đổi Tượng",
+  "27": "Mã đổi Mã",
+  "29": "Cán cân chao đảo",
+  "37": "Bước ngoặt đổi chiều",
+  "42": "Pháo đỏ vượt ải",
+  "46": "Xe đen hồi mã",
+  "50": "Xe vào cung đáy",
+  "53": "Tướng đen chạy chiếu",
+  "73": "Pháo ăn Pháo",
+  "89": "Xe ép chính môn",
+  "95": "Xé rèm khép ván"
+ },
+ "windows": [
+  [
+   17,
+   22
+  ],
+  [
+   23,
+   28
+  ],
+  [
+   32,
+   37
+  ],
+  [
+   38,
+   43
+  ],
+  [
+   50,
+   55
+  ],
+  [
+   73,
+   78
+  ]
+ ],
+ "branches": {
+  "19": {
+   "line": [
+    "b4b3",
+    "a5a4"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 8 thoái 1, máy cho thấy Xe đỏ rút lui, bỏ qua con Tốt.",
+    "Đen đáp Tốt 1 tiến 1, và theo máy thế cờ lật hẳn sang nghiêng về Đen."
+   ],
+   "back": "Trở lại ván thật, Xe 8 bình 7 ăn Tốt mới là nước máy đánh giá cao."
+  },
+  "21": {
+   "line": [
+    "c4d4",
+    "d5c7"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 7 bình 6, máy cho thấy Xe đỏ dạt ngang ép Mã đen.",
+    "Đen đáp Mã 4 thoái 3, Đỏ giữ ưu thế lớn hơn hẳn so với ván thật."
+   ],
+   "back": "Về ván thật, bên Đỏ đã chọn Mã 7 tiến 6."
+  },
+  "24": {
+   "line": [
+    "f9e8",
+    "g9i9"
+   ],
+   "text": [
+    "Nếu thay bằng Sĩ 6 tiến 5, máy cho thấy Đen dùng Sĩ che cung.",
+    "Đỏ đáp Pháo 3 bình 1, ưu thế Đỏ theo máy phình to rõ rệt."
+   ],
+   "back": "Ván thật, Tượng 5 thoái 7 ăn Pháo, đúng nước hay mà máy chọn."
+  },
+  "30": {
+   "line": [
+    "g2h2",
+    "g4g5"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo 7 bình 8, máy cho thấy Pháo đen dạt sang đường khác.",
+    "Đỏ đáp Tốt 3 tiến 1, thế cờ chỉ còn nhích nhẹ về Đỏ."
+   ],
+   "back": "Nhưng ván thật đi Pháo 7 thoái 1, cán cân nghiêng hẳn về Đỏ."
+  },
+  "35": {
+   "line": [
+    "c0a2",
+    "a3d3"
+   ],
+   "text": [
+    "Nếu thay bằng Tượng 7 tiến 9, máy cho thấy Đỏ chỉnh lại hàng Tượng.",
+    "Đen đáp Pháo 1 bình 4, ưu thế Đỏ theo máy thu hẹp đáng kể."
+   ],
+   "back": "Ván thật, Tốt 3 tiến 1 giữ thế mạnh hơn nhiều."
+  },
+  "37": {
+   "line": [
+    "c0a2",
+    "h1d1"
+   ],
+   "text": [
+    "Nếu thay bằng Tượng 7 tiến 9, máy cho thấy Đỏ ổn định thế phòng thủ.",
+    "Đen đáp Xe 8 bình 4, Đỏ vẫn giữ ưu thế lớn theo máy."
+   ],
+   "back": "Nhưng ván thật đi Mã 6 tiến 4, và cán cân lập tức đổi chiều."
+  },
+  "39": {
+   "line": [
+    "g2f2",
+    "a3a0"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 3 bình 4, máy cho thấy Đỏ không vội ăn Mã.",
+    "Đen đáp Pháo 1 tiến 3, thế cờ vẫn nhích về Đen, chẳng khá hơn."
+   ],
+   "back": "Quay về ván thật, Mã 4 tiến 3 đã ăn Mã đen."
+  },
+  "43": {
+   "line": [
+    "g6f6",
+    "c0c1"
+   ],
+   "text": [
+    "Nếu thay bằng Tốt 3 bình 4, máy cho thấy Đỏ bỏ lỡ nhịp chiếu.",
+    "Đen đáp Xe 3 thoái 1, thế cờ lật sang nghiêng về Đen."
+   ],
+   "back": "Ván thật, Pháo 5 tiến 4 chiếu tướng, giữ trọn ưu thế cho Đỏ."
+  },
+  "53": {
+   "line": [
+    "g6g7",
+    "d9d2"
+   ],
+   "text": [
+    "Nếu thay bằng Tốt 3 tiến 1, máy cho thấy Đỏ bỏ qua Xe đen.",
+    "Đen đáp Xe 4 tiến 7, thế cờ đổ hẳn về phía Đen."
+   ],
+   "back": "Ván thật, Xe 6 tiến 7 bắt Xe chiếu tướng, máy chấm là nước hay."
+  },
+  "56": {
+   "line": [
+    "e8e7",
+    "g6f6"
+   ],
+   "text": [
+    "Nếu thay bằng Tướng 5 tiến 1, máy cho thấy Tướng đen leo cao thêm.",
+    "Đỏ đáp Tốt 3 bình 4, ưu thế Đỏ theo máy trở nên áp đảo."
+   ],
+   "back": "Ván thật, Tướng 5 thoái 1 về đáy, đúng nước hay máy chọn."
+  }
+ }
+}

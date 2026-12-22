@@ -1,0 +1,166 @@
+{
+ "code": "TH06",
+ "source": "history/TH06",
+ "history": "TH06",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Ván thua duy nhất của Hồ Vinh Hoa ở vòng chung kết năm 1960 đến từ đâu?",
+ "opening": "",
+ "seconds": [
+  900,
+  1350
+ ],
+ "want": 1050,
+ "chapters": {
+  "0": "Ván thua duy nhất",
+  "1": "Pháo đầu khai cuộc",
+  "7": "Xe đỏ tiến sâu",
+  "16": "Mã đen lấy tốt",
+  "26": "Mã đạp tượng đỏ",
+  "29": "Cán cân sụp đổ",
+  "32": "Xe đen gõ cổng",
+  "37": "Mã đỏ rơi trận",
+  "42": "Chiếu dồn liên tiếp",
+  "50": "Pháo đen lấy sĩ",
+  "56": "Đổi pháo xé sĩ",
+  "61": "Lối chiếu bí mở",
+  "66": "Kỳ phổ khép lại"
+ },
+ "windows": [
+  [
+   27,
+   32
+  ],
+  [
+   33,
+   38
+  ],
+  [
+   39,
+   44
+  ],
+  [
+   45,
+   50
+  ],
+  [
+   54,
+   59
+  ],
+  [
+   61,
+   66
+  ]
+ ],
+ "branches": {
+  "26": {
+   "line": [
+    "h2h1",
+    "b0b1"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Pháo 8 tiến 1, máy thử biến này để so với cú đạp tượng.",
+    "Đỏ đáp Xe 8 tiến 1, thế cờ quay sang nhích về Đỏ, nên nước thật tốt hơn hẳn."
+   ],
+   "back": "Trở lại ván thật, Mã 7 tiến 5 đã ăn tượng Đỏ."
+  },
+  "30": {
+   "line": [
+    "g5g2",
+    "d2g2"
+   ],
+   "text": [
+    "Nếu thay bằng Pháo 7 tiến 3, máy thử một nhát bắn sớm hơn.",
+    "Đỏ đáp Pháo 6 bình 3, cán cân chỉ nhích nhẹ về Đỏ, ưu thế của Đen tan biến."
+   ],
+   "back": "Trở lại ván thật, Pháo 9 tiến 2 giữ trọn sức ép."
+  },
+  "31": {
+   "line": [
+    "f6f2",
+    "h9h0"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 4 thoái 4, máy cho thấy Đỏ giữ phòng tuyến chặt hơn.",
+    "Đen vẫn đáp Xe 8 tiến 9, nhưng thế cờ chỉ nghiêng về Đen ở mức vừa phải."
+   ],
+   "back": "Quay lại ván thật, Tướng 5 bình 4 đã được đi."
+  },
+  "33": {
+   "line": [
+    "e2g0",
+    "g5g2"
+   ],
+   "text": [
+    "Nếu thay bằng Tượng 5 thoái 3 để đỡ chiếu, máy thử biến này.",
+    "Đen đáp Pháo 7 tiến 3, thế cờ sập hẳn về Đen, tệ hơn nhiều so với nước thật."
+   ],
+   "back": "Trở lại ván thật, tướng Đỏ đã bước lên tránh chiếu."
+  },
+  "34": {
+   "line": [
+    "h0h5",
+    "b0b4"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Xe 8 thoái 5, máy thử một nhát rút xe sâu hơn.",
+    "Đỏ đáp Xe 8 tiến 4, thế cờ trở về gần cân bằng, nên nước thật mạnh hơn hẳn."
+   ],
+   "back": "Quay về ván thật, xe đen chỉ lùi một bước và tiếp tục chiếu."
+  },
+  "37": {
+   "line": [
+    "d4e6",
+    "c7e6"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 6 tiến 5, máy cho thấy Đỏ đổi mã chủ động hơn.",
+    "Đen đáp Mã 3 tiến 5, Đen vẫn ưu thế lớn nhưng Đỏ đỡ thiệt hơn nước thật."
+   ],
+   "back": "Trở lại ván thật, con mã đỏ đã lùi về."
+  },
+  "52": {
+   "line": [
+    "d0d1",
+    "e1d0"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Pháo 4 thoái 1, máy cho thấy sức ép còn mạnh hơn.",
+    "Đỏ đáp Sĩ 5 thoái 6, thế cờ càng nghiêng nặng về Đen."
+   ],
+   "back": "Quay lại ván thật, Pháo 4 bình 6 bị máy chấm là sai lầm."
+  },
+  "58": {
+   "line": [
+    "c6c5",
+    "g5f3"
+   ],
+   "text": [
+    "Nếu thay bằng Tốt 3 tiến 1, máy thử một nước chậm thay cho nhát ăn sĩ.",
+    "Đỏ đáp Mã 3 thoái 4, thế cờ trở về cân bằng, ưu thế của Đen tan hết."
+   ],
+   "back": "Trở lại ván thật, xe đen đã ăn sĩ giữa cung."
+  },
+  "61": {
+   "line": [
+    "g5f3",
+    "e1f1"
+   ],
+   "text": [
+    "Nếu thay bằng Mã 3 thoái 4, máy cho thấy Đỏ bớt thiệt đôi chút.",
+    "Đen đáp Xe 5 bình 6, nhưng thế cờ vẫn nghiêng rất nặng về Đen."
+   ],
+   "back": "Quay về ván thật, Xe 3 bình 4 bị máy chấm là sai lầm."
+  },
+  "63": {
+   "line": [
+    "b7b9",
+    "c7b9"
+   ],
+   "text": [
+    "Nếu thay bằng Xe 8 tiến 2, máy vẫn thử tìm đường cứu tướng Đỏ.",
+    "Đen đáp Mã 3 thoái 2, và máy vẫn thấy chiếu bí, có lợi cho Đen."
+   ],
+   "back": "Trở lại ván thật, tướng Đỏ đã bình về trục giữa."
+  }
+ }
+}

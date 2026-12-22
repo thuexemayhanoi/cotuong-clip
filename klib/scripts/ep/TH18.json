@@ -1,0 +1,179 @@
+{
+ "code": "TH18",
+ "source": "history/TH18",
+ "history": "TH18",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Năm vô địch thứ 10 liên tiếp: Hồ Vinh Hoa xoay ván cờ 172 lượt thế nào?",
+ "opening": "",
+ "seconds": [
+  1140,
+  1620
+ ],
+ "want": 1320,
+ "chapters": {
+  "0": "Hồ sơ ván cờ",
+  "13": "Đổi xe sớm",
+  "23": "Pháo mã giằng co",
+  "37": "Chiếu giữa cung",
+  "51": "Mã biên nhặt tốt",
+  "67": "Xe gõ cổng thành",
+  "73": "Đổi nốt cặp xe",
+  "88": "Pháo xuyên tượng",
+  "98": "Chiếu tướng qua lại",
+  "109": "Đổi pháo vào tàn",
+  "141": "Bước ngoặt tốt giữa",
+  "150": "Tốt lấn cung",
+  "153": "Chuỗi nước hụt cuối",
+  "160": "Lưới chiếu siết dần",
+  "168": "Kết thúc kỳ phổ"
+ },
+ "windows": [
+  [
+   23,
+   28
+  ],
+  [
+   38,
+   43
+  ],
+  [
+   73,
+   78
+  ],
+  [
+   149,
+   154
+  ],
+  [
+   155,
+   160
+  ],
+  [
+   168,
+   172
+  ]
+ ],
+ "branches": {
+  "26": {
+   "line": [
+    "c7d5",
+    "c4c5"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Mã 3 tiến 4, máy thử biến này để so sánh.",
+    "Đỏ đáp Tốt 7 tiến 1, thế cờ nghiêng hẳn về Đỏ."
+   ],
+   "back": "Trở lại ván thật, Pháo 9 tiến 4 ăn mã và giữ thế cân bằng."
+  },
+  "30": {
+   "line": [
+    "d5f4",
+    "b2a2"
+   ],
+   "text": [
+    "Nếu Đen thay Xe 1 bình 3 bằng Mã 4 tiến 6, máy cho thấy một hướng khác.",
+    "Đỏ đáp Pháo 8 bình 9, thế cờ chỉ nhích nhẹ về Đỏ."
+   ],
+   "back": "Trở lại ván thật, xe Đen đã bình sang lộ 3."
+  },
+  "31": {
+   "line": [
+    "c4c5",
+    "e7c5"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Tốt 7 tiến 1, máy thấy cơ hội lớn hơn.",
+    "Đen đáp Tượng 5 tiến 3, Đỏ vẫn giữ ưu thế rõ."
+   ],
+   "back": "Trở lại ván thật, Pháo 8 bình 7 đưa thế cờ về gần cân bằng."
+  },
+  "43": {
+   "line": [
+    "b0b5",
+    "f5e3"
+   ],
+   "text": [
+    "Nếu Đỏ không bắt mã mà đi Xe 8 tiến 5, máy thử tiếp.",
+    "Đen đáp Mã 6 tiến 5, thế cờ nghiêng hẳn về Đen."
+   ],
+   "back": "Trở lại ván thật, Tượng 3 tiến 5 bắt lại mã đúng lúc."
+  },
+  "73": {
+   "line": [
+    "a9b9",
+    "d6h6"
+   ],
+   "text": [
+    "Nếu Đỏ đi Xe 9 bình 8, máy cho thấy cái giá phải trả.",
+    "Đen đáp Xe 4 bình 8, thế cờ nghiêng hẳn về Đen."
+   ],
+   "back": "Trở lại ván thật, Xe 9 thoái 3 giữ thế cân bằng."
+  },
+  "141": {
+   "line": [
+    "c2d4",
+    "c5a7"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Mã 7 tiến 6, máy thấy thế cờ vẫn giữ được.",
+    "Đen đáp Tượng 3 thoái 1, đôi bên trở về cân bằng."
+   ],
+   "back": "Trở lại ván thật, Tốt 5 bình 6 đã được đi."
+  },
+  "153": {
+   "line": [
+    "d4e2",
+    "c1e2"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Mã 6 thoái 5, máy cho thấy thiệt hại nhỏ hơn.",
+    "Đen đáp Mã 3 thoái 5, Đỏ vẫn kém nhưng còn chống đỡ."
+   ],
+   "back": "Trở lại ván thật, Tướng 6 tiến 1 đưa tướng lên cao."
+  },
+  "155": {
+   "line": [
+    "d6d7",
+    "e8d7"
+   ],
+   "text": [
+    "Nếu Đỏ đi Tốt 6 tiến 1, máy cũng không tìm ra lối thoát.",
+    "Đen đáp Sĩ 5 tiến 4, thế cờ vẫn nghiêng hẳn về Đen."
+   ],
+   "back": "Trở lại ván thật, kỳ phổ ghi nước Tốt 6 bình 5."
+  },
+  "156": {
+   "line": [
+    "f1f0",
+    "f6f7"
+   ],
+   "text": [
+    "Nếu Đen thay bằng Tốt 6 tiến 1, máy thấy cách siết mạnh hơn.",
+    "Đỏ đáp Tốt 4 tiến 1, Đen giữ ưu thế áp đảo."
+   ],
+   "back": "Trở lại ván thật, Mã 4 tiến 2 chiếu tướng."
+  },
+  "157": {
+   "line": [
+    "d1d0",
+    "b2d3"
+   ],
+   "text": [
+    "Nếu Đỏ thay bằng Tướng 6 thoái 1, máy thấy thế thủ bền hơn.",
+    "Đen đáp Mã 2 thoái 4, Đỏ vẫn kém nhưng bớt nguy."
+   ],
+   "back": "Trở lại ván thật, Mã 6 thoái 7 rời khỏi tướng."
+  },
+  "159": {
+   "line": [
+    "d1d0",
+    "e2d2"
+   ],
+   "text": [
+    "Nếu Đỏ đi Tướng 6 thoái 1, máy thử thêm một đường lui.",
+    "Đen đáp Tốt 5 bình 4, máy vẫn thấy chiếu bí cho Đen."
+   ],
+   "back": "Trở lại ván thật, Mã 7 thoái 9 được đi."
+  }
+ }
+}

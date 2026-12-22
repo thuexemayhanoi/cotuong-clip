@@ -1,0 +1,128 @@
+{
+  "upstream": "2b69455",
+  "voice": {
+    "seconds": 46.7,
+    "mix": {
+      "A": 0.586,
+      "B": 0.3133,
+      "C": 0.1006
+    },
+    "logic": {
+      "main": 6,
+      "variation": 2,
+      "returns": 1
+    },
+    "source_sha256": "7d9754eb081ee150ac30b64c667ee81ea5b55879799eaa20be212ca6ca2168c9",
+    "script_sha256": "b2a12c93860244138fc1c748cdc01b2ac4caa05b9b556c2e40603d9e94915ef8",
+    "audio_sha256": "8ac5577f63c5d9aecf1b589af5d9c7cbd3b9ad594a10ade622dcbcc1340ee4d2",
+    "master_sha256": "95ba5ed860779e4815001ac75e458ce3282480207fe4408e08fcd7529af0b3f5",
+    "srt_sha256": "38a13f4c84eb4343b659fb12dfbf263b64319b51d66e7fba3d1e3f794ee38632",
+    "lufs": -14.1,
+    "peak_dbfs": -1.9,
+    "samples": 2241600,
+    "hz": 48000,
+    "asr_segments": 9,
+    "name_hits": 0,
+    "asr_text_sha256": "670e205353664a9d4f6c0d24763384dae51067eb9a68470759a11e5aed61759d"
+  },
+  "integrated": {
+    "case": "15",
+    "fixture": true,
+    "timeline": "7d9754eb081ee150ac30b64c667ee81ea5b55879799eaa20be212ca6ca2168c9",
+    "wav": "8e996ea6f499687ee084bf183ac7eb1631ec1bad23c41efd5597ca8ab5456108",
+    "studio": "b2c3e89781d85bf44adc5f034b4cb7b9843f3454c03d6c29e40b32b9126cc009",
+    "cores": 5,
+    "logic": {
+      "main": 276,
+      "variation": 24,
+      "returns": 12
+    },
+    "lines": 12,
+    "frames": 450,
+    "size": [
+      1920,
+      1080
+    ],
+    "proof_s": 7.5984,
+    "segments": {
+      "jobs": 4,
+      "parts": 4,
+      "rendered": 4,
+      "reused": 0,
+      "worker_s": 15.658
+    },
+    "encode_s": 5.4883,
+    "aac_cached": false,
+    "mux_s": 0.1966,
+    "sha256": "bab9871a817721cd593a385c3b5cfed8c501ad93c2106c4306892d11caef08f7",
+    "dhash_count": 12,
+    "xqw1": "XQW1",
+    "seal_s": 1.3277,
+    "total_s": 14.6114,
+    "parent": {
+      "cpu_s": 9.465,
+      "max_rss_kib": 274328,
+      "in_blocks": 219016,
+      "out_blocks": 15656
+    },
+    "children": {
+      "cpu_s": 30.342,
+      "max_rss_kib": 443448,
+      "in_blocks": 8,
+      "out_blocks": 26120
+    },
+    "qa": {
+      "board_samples": 6,
+      "max_cell_error": 6.321,
+      "subtitles": 4,
+      "duration_or_start_delta_ms": 0.0,
+      "max_pcm_lag_ms": 0.0,
+      "min_audio_correlation": 0.9995,
+      "plies_checked": 276
+    },
+    "namegate": {
+      "status": "PASS",
+      "layers": {
+        "timeline_strings": 31,
+        "srt_lines": 4,
+        "ocr_frames": 19,
+        "asr_segments": 5,
+        "asr_seconds": 15.6
+      },
+      "seconds": 11.5
+    }
+  },
+  "quality": {
+    "frames": 450,
+    "ssim": 0.994198,
+    "scan_s": 2.731,
+    "aac_sha256": "76ddeacca781e8ce5feb8852431dd1d8240dbc514816bb0b64e6e211f5047be8"
+  },
+  "resume": {
+    "jobs": 0,
+    "parts": 4,
+    "rendered": 0,
+    "reused": 4,
+    "worker_s": 0,
+    "wall_s": 0.2582,
+    "sha256": "b3e28b2b8c5e0287893211db8b4b1d597ab033b65214565819a4f6715b2cfae5"
+  },
+  "measurements": [
+    {
+      "case": "15 giây",
+      "stage": "Sau tích hợp LĐT",
+      "frames": 450,
+      "after_s": 14.6114,
+      "resume_s": 0.2582,
+      "sha256": "bab9871a817721cd593a385c3b5cfed8c501ad93c2106c4306892d11caef08f7",
+      "qa": "Thay giao diện so với CP13, 450 khung, XQW1 thử, MC và 6 mẫu bàn"
+    },
+    {
+      "case": "PV01 lượt 12–17",
+      "stage": "Nghe thử Chiến Quốc",
+      "frames": 1401,
+      "sha256": "95ba5ed860779e4815001ac75e458ce3282480207fe4408e08fcd7529af0b3f5",
+      "qa": "WAV 46,7 s, −14,1 LUFS, đỉnh −1,9 dBFS, 9 đoạn ASR, chờ duyệt giọng"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "stt": 3,
+  "code": "C02",
+  "series": "Kỳ Đài Phong Vân",
+  "youtube": {
+    "snippet": {
+      "title": "Pháo đầu Mã đội: Mã Đỏ sát cung, Đen đỡ thế nào? | Cờ tướng AI vs AI",
+      "description": "Cờ tướng AI đấu AI: Xích Long (Đỏ) gặp Huyền Cơ (Đen), hòa sau 234 lượt.\nMã Đỏ đã đứng sát cung Đen, chỉ còn một bước nhảy: Đen nên đổi Pháo, đẩy Tốt hay lên Tượng? Máy chấm từng phương án.\n\nVán cờ tướng AI đấu AI tại Kỳ Đài Phong Vân. Xích Long cầm quân Đỏ, Huyền Cơ cầm quân Đen; cả hai là tên vai của máy cờ, không phải người thật. Kết quả: hòa sau 234 lượt (117 hiệp).\n\nMục lục:\n0:00 Mã sắp vào cung\n2:32 Đen đổi Pháo\n4:07 Mã vào cung\n5:02 Xe Đen lấn sân\n6:15 Điểm máy chao đảo\n6:56 Đổi Xe giữa trận\n7:29 Pháo Mã đổi nhau\n8:27 Xe Đỏ đòi Tốt\n9:02 Tốt Đen hành quân\n9:50 Tốt Đen ăn Sĩ\n10:25 Mã Đỏ chiếu dồn\n11:13 Tượng Tốt đổi nhau\n12:09 Mã rời bàn cờ\n13:11 Xe đơn đấu Xe\n13:54 Chiếu giữa chính môn\n14:41 Đổi nốt Xe\n15:25 Tàn cuộc trống trải\n18:20 Hòa đếm tự nhiên\n\nNguồn và cách làm:\n- Mọi nước sau thế xuất phát do máy tự chọn, kênh không sửa nước đi; biên bản ván được niêm phong để kiểm lại.\n- Nhánh viền xanh là biến minh họa tính riêng bằng Fairy-Stockfish NNUE.\n- Lời bình do kênh tự viết, giọng đọc tổng hợp (TTS).\n\nBạn chọn cách đỡ nào cho Đen: đổi Pháo, đẩy Tốt hay lên Tượng?\nĐăng ký kênh Kỳ Đài Phong Vân để xem thêm ván AI đấu AI, khai cuộc và cờ thế.\n\n#CờTướng #PháoĐầuMãĐội #AIĐấuAI",
+      "tags": [
+        "pháo đầu mã đội",
+        "pháo đầu mã đội hay nhất",
+        "khai cuộc cờ tướng pháo đầu",
+        "khai cuộc cờ tướng",
+        "cờ tướng ai vs ai",
+        "cờ tướng máy tính",
+        "phân tích ván cờ tướng",
+        "bình luận cờ tướng",
+        "kỳ đài phong vân",
+        "fairy-stockfish",
+        "xiangqi ai",
+        "co tuong"
+      ],
+      "categoryId": "20",
+      "defaultLanguage": "vi",
+      "defaultAudioLanguage": "vi"
+    },
+    "status": {
+      "privacyStatus": "private",
+      "madeForKids": false,
+      "selfDeclaredMadeForKids": false,
+      "license": "youtube",
+      "embeddable": true,
+      "containsSyntheticMedia": false
+    }
+  },
+  "seo": {
+    "primary_keyword": "pháo đầu mã đội",
+    "secondary_keywords": [
+      "pháo đầu mã đội hay nhất",
+      "khai cuộc cờ tướng pháo đầu",
+      "khai cuộc cờ tướng",
+      "cờ tướng ai vs ai",
+      "cờ tướng máy tính",
+      "phân tích ván cờ tướng",
+      "bình luận cờ tướng"
+    ],
+    "search_intent": "Học cờ: khai cuộc, cờ thế và cách máy chấm từng phương án.",
+    "hashtags": [
+      "#CờTướng",
+      "#PháoĐầuMãĐội",
+      "#AIĐấuAI"
+    ],
+    "chapters": [
+      {
+        "seconds": 0,
+        "time": "0:00",
+        "title": "Mã sắp vào cung"
+      },
+      {
+        "seconds": 152,
+        "time": "2:32",
+        "title": "Đen đổi Pháo"
+      },
+      {
+        "seconds": 247,
+        "time": "4:07",
+        "title": "Mã vào cung"
+      },
+      {
+        "seconds": 302,
+        "time": "5:02",
+        "title": "Xe Đen lấn sân"
+      },
+      {
+        "seconds": 375,
+        "time": "6:15",
+        "title": "Điểm máy chao đảo"
+      },
+      {
+        "seconds": 416,
+        "time": "6:56",
+        "title": "Đổi Xe giữa trận"
+      },
+      {
+        "seconds": 449,
+        "time": "7:29",
+        "title": "Pháo Mã đổi nhau"
+      },
+      {
+        "seconds": 507,
+        "time": "8:27",
+        "title": "Xe Đỏ đòi Tốt"
+      },
+      {
+        "seconds": 542,
+        "time": "9:02",
+        "title": "Tốt Đen hành quân"
+      },
+      {
+        "seconds": 590,
+        "time": "9:50",
+        "title": "Tốt Đen ăn Sĩ"
+      },
+      {
+        "seconds": 625,
+        "time": "10:25",
+        "title": "Mã Đỏ chiếu dồn"
+      },
+      {
+        "seconds": 673,
+        "time": "11:13",
+        "title": "Tượng Tốt đổi nhau"
+      },
+      {
+        "seconds": 729,
+        "time": "12:09",
+        "title": "Mã rời bàn cờ"
+      },
+      {
+        "seconds": 791,
+        "time": "13:11",
+        "title": "Xe đơn đấu Xe"
+      },
+      {
+        "seconds": 834,
+        "time": "13:54",
+        "title": "Chiếu giữa chính môn"
+      },
+      {
+        "seconds": 881,
+        "time": "14:41",
+        "title": "Đổi nốt Xe"
+      },
+      {
+        "seconds": 925,
+        "time": "15:25",
+        "title": "Tàn cuộc trống trải"
+      },
+      {
+        "seconds": 1100,
+        "time": "18:20",
+        "title": "Hòa đếm tự nhiên"
+      }
+    ],
+    "playlist": "Kỳ Đài Phong Vân · Cờ tướng AI đấu AI",
+    "thumbnail_text": "ĐEN ĐỠ THẾ NÀO?",
+    "pinned_comment": "Bạn chọn cách đỡ nào cho Đen: đổi Pháo, đẩy Tốt hay lên Tượng?",
+    "cta": "Đăng ký kênh Kỳ Đài Phong Vân để xem thêm ván AI đấu AI, khai cuộc và cờ thế.",
+    "keyword_research": {
+      "source": "YouTube Autocomplete (vi, VN)",
+      "date": "2026-12-17",
+      "note": "Gợi ý tìm kiếm thật, không có lượng tìm kiếm."
+    }
+  },
+  "facts": {
+    "red": "Xích Long",
+    "black": "Huyền Cơ",
+    "players_are": "tên vai của máy cờ (AI đấu AI)",
+    "result": "1/2-1/2",
+    "plies": 234
+  },
+  "file": {
+    "video": "C02_master.mp4",
+    "sha256": "8fb10c97b4e6bf79cb66e44f92fc3d0a02ec2243324d1d74f054066a765b11d7",
+    "seconds": 1131.2,
+    "duration": "18:51",
+    "resolution": "1920x1080",
+    "subtitles": "03_C02.srt",
+    "subtitles_sha256": "24c60a68a1c9a0c4a7e5200bfe3bfd04d7a68e37f9be8aaf3c0f7743318ae102",
+    "thumbnail": "03_C02.jpg",
+    "thumbnail_sha256": "188e3a403594c994ac77d303ff2348e73fce40c9179a837279d9caa463f6a2e0",
+    "cover_ply": 78
+  },
+  "qa": {
+    "name_gate": "PASS",
+    "plies_checked": 234,
+    "min_audio_correlation": 0.9885,
+    "srt": {
+      "cues": 319,
+      "max_line": 42,
+      "max_lines": 2,
+      "min_seconds": 0.89,
+      "max_cps": 27.7,
+      "overlaps": 0,
+      "last_end": 1131.11,
+      "within_video": true
+    },
+    "package_name_gate": "PASS",
+    "title_chars": 68,
+    "description_chars": 1199,
+    "tags_chars": 240,
+    "thumbnail_ocr": "Huyền Cơ 2 £6-¬= S-< À SN Xích Long ĐEN ĐỠ THẾ NÀO? KỲ ĐÀI PHONG VÂN - AIĐẤU AI"
+  },
+  "notes": {
+    "category": "Đề xuất 20 (Gaming); có thể chọn 27 (Education). CHỜ DUYỆT.",
+    "made_for_kids": "Đề xuất: không dành cho trẻ em. CHỜ DUYỆT.",
+    "synthetic_media": "Giọng đọc tổng hợp nhưng không mô phỏng người thật; đề xuất không bật nhãn nội dung chỉnh sửa/tổng hợp. CHỜ DUYỆT.",
+    "privacy": "Tải lên ở chế độ riêng tư; không tự đăng."
+  },
+  "blockers": [
+    "Tên khai cuộc và thứ tự 13 lượt dựng sẵn cần chủ kênh xác nhận trước khi phát hành (CP16)."
+  ],
+  "post_publish": [
+    "Ghim bình luận: Bạn chọn cách đỡ nào cho Đen: đổi Pháo, đẩy Tốt hay lên Tượng?",
+    "Thêm vào playlist: Kỳ Đài Phong Vân · Cờ tướng AI đấu AI",
+    "End screen và cards trỏ tới tập kế tiếp đã công khai",
+    "Kiểm tra hiển thị, phụ đề và số liệu sau 24–72 giờ"
+  ],
+  "release": "REVIEW, chưa đăng",
+  "release_order": null
+}

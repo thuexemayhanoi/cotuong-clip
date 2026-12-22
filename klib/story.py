@@ -67,8 +67,14 @@ def deep(g, ply, line):
     return record
 
 
-def episode():
-    g = game_for("rapid/first")
+def episode(style=None, game=None, proof=None):
+    """Tập dài PV01. style="M" dùng lời phối 60/30/10 đã duyệt, cùng ván và cùng mốc.
+
+    game và proof chỉ dùng cho bản xem trước (klib.preview) khi chưa có gói duyệt.
+    """
+    require(style in (None, "M"), "Phong cách tập dài")
+    g = game or game_for("rapid/first")
+    prove = proof or deep
     rows = g["rows"]
     require([r["ply"] for r in rows if r["move"] == "g5g0"] == [68, 74, 78, 88], "Bốn lần chiếu")
     for n, count in [
@@ -100,9 +106,15 @@ def episode():
         [r["ply"] for r in rows if r["capture"]][-2:] == [91, 176] and len(rows) == 276, "Luật 8"
     )
     narration = defaultdict(list)
-    for l in script("first") + script("end"):
-        i, t = l.split("|")
-        narration[int(i)].append(t)
+    windows = ()
+    if style == "M":
+        from .mix import narration as mixed, tag
+
+        narration, windows = mixed()
+    else:
+        for l in script("first") + script("end"):
+            i, t = l.split("|")
+            narration[int(i)].append((t, None, None))
     branches = {int(l.split("|")[0]): l.split("|")[1:] for l in script("lines")}
     marks = {
         20: "g3 h3",
@@ -153,26 +165,37 @@ def episode():
         if n in branches:
             path, l1, l2, back = branches[n]
             line = path.split()
-            proof = deep(g, n, line)
+            proof = prove(g, n, line)
             f = r["before"]
             for m, t in zip(line, [l1, l2], strict=True):
                 c = cue(f, m, n - 1, "Nếu đổi nước", screen(f, m), t, "variation")
                 c.update(root=r["before"], proof=proof["cache_key"])
+                if style:
+                    tag(c, n, "A", windows)
                 scenes.append(c)
                 f = c["after"]
             c = cue(r["before"], "", n - 1, "Trở về ván chính", r["move"][:2], back, "return")
-            c.update(
-                root=c["before"],
-                comparison=[
-                    (p["line"][0], p["value"] * (1 if r["side"] == "w" else -1))
-                    for p in proof["pv"]
-                    if not p["bound"] and p["kind"] == "cp"
-                ],
-            )
+            scores = [
+                (p["line"][0], p["value"] * (1 if r["side"] == "w" else -1))
+                for p in proof["pv"]
+                if not p["bound"] and p["kind"] == "cp"
+            ]
+            if style:
+                # Như bản CP14: chỉ so nước đã đi (Gốc) với nước biến (Biến), bỏ dòng máy không chấm.
+                got = dict(scores)
+                pairs = [(k, m) for k, m in (("Gốc", r["move"]), ("Biến", line[0])) if m in got]
+                c.update(root=c["before"], comparison=[(m, got[m]) for _, m in pairs], labels=[k for k, _ in pairs])
+            else:
+                c.update(root=c["before"], comparison=scores)
+            if style:
+                tag(c, n, "A", windows)
             scenes.append(c)
-        for j, t in enumerate(narration[n] or [""]):
-            scenes.append(segment(r, title, t, n and not j, marks.get(n, "")))
-    return dict(
+        for j, (t, tone, art) in enumerate(narration[n] or [("", None, None)]):
+            c = segment(r, title, t, n and not j, marks.get(n, ""))
+            if style:
+                tag(c, n, tone or "A", windows, art)
+            scenes.append(c)
+    plan = dict(
         source="rapid/first",
         players=g["players"],
         title="Bốn lần chiếu",
@@ -181,6 +204,9 @@ def episode():
         brand="Kỳ Đài Phong Vân",
         format="long",
     )
+    if style:
+        plan["style"] = style
+    return plan
 
 
 def short(i):
@@ -225,6 +251,12 @@ def short(i):
 
 
 if __name__ == "__main__":
+    import sys
+
+    if sys.argv[1:] == ["M"]:
+        # Bản phối 60/30/10 dùng tên riêng, không đè PV01 đã nghiệm thu.
+        save(OUT / "PV01M.json", episode("M"))
+        sys.exit()
     save(OUT / "PV01.json", episode())
     for i in (1, 2, 3, 4):
         save(OUT / f"S0{i}.json", short(i))

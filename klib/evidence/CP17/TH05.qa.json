@@ -1,0 +1,28 @@
+{
+  "main": 103,
+  "variation": 20,
+  "returns": 10,
+  "file": "TH05.mp4",
+  "sha256": "72afcb6b6262a79775afb50ceec201bc64dcc788925bd7fd3402fda84ad1f8d7",
+  "game": "history/TH05",
+  "plies_checked": 103,
+  "frames": 39927,
+  "size": "1920x1080",
+  "fps": 30,
+  "video": "H.264 BT.709",
+  "audio": "AAC 48000 Hz",
+  "seconds": 1330.9,
+  "scenes": 320,
+  "board_samples": 566,
+  "subtitles": 320,
+  "max_cell_error": 6.997,
+  "duration_or_start_delta_ms": 0.0,
+  "max_pcm_lag_ms": 0.0,
+  "min_audio_correlation": 0.9983,
+  "manual": [
+    "Nghe từng câu và kiểm phát âm",
+    "Xem trên điện thoại",
+    "Duyệt quyền hình và nội dung",
+    "Trọng tài WXF nếu có lặp"
+  ]
+}

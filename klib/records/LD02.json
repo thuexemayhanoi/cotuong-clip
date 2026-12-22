@@ -1,0 +1,118 @@
+{
+ "id": "LD02",
+ "red": {
+  "name": "Thẩm Văn Huỳnh",
+  "zh": "沈文荧",
+  "team": "Giang Tô"
+ },
+ "black": {
+  "name": "Lâm Dịch Tiên",
+  "zh": "林弈仙",
+  "team": "Vĩnh Gia, Chiết Giang"
+ },
+ "event": "Đối cục danh gia cận đại (kho kỳ phổ không ghi tên giải, năm hay nơi đấu)",
+ "event_zh": "近代名家对局",
+ "year": null,
+ "date": null,
+ "place": null,
+ "round": null,
+ "result": "0-1",
+ "moves": [
+  "g3g4",
+  "c6c5",
+  "h0g2",
+  "b9c7",
+  "i0i1",
+  "a9a8",
+  "i1d1",
+  "g9e7",
+  "g2f4",
+  "h7g7",
+  "b2e2",
+  "g6g5",
+  "g0i2",
+  "g5g4",
+  "i2g4",
+  "h9f8",
+  "h2f2",
+  "g7h7",
+  "d1h1",
+  "i9g9",
+  "f2f8",
+  "a8f8",
+  "f4e6",
+  "c7e6",
+  "e2e6",
+  "f9e8",
+  "g4e2",
+  "g9g6",
+  "e6e4",
+  "g6b6",
+  "b0a2",
+  "f8f3",
+  "a0a1",
+  "b6f6",
+  "h1h0",
+  "e9f9",
+  "a1g1",
+  "f3f0",
+  "h0f0",
+  "f6f0",
+  "e0e1",
+  "a6a5",
+  "e4b4",
+  "f0f5",
+  "g1g4",
+  "f5f3",
+  "e3e4",
+  "c5c4",
+  "c3c4",
+  "f3b3"
+ ],
+ "sources": [
+  {
+   "site": "wxf.ca",
+   "url": "https://github.com/maksimKorzh/wukong-xiangqi/tree/main/xqdb",
+   "note": "Kho ván cao thủ lấy từ wxf.ca, bản sao trong wukong-xiangqi (MIT), tệp games_html/26472.html: China-Jiangsu SHEN WenYing (L) China LIN YiXian. Kho không ghi tên giải (NA).",
+   "moves": "g3g4c6c5h0g2b9c7i0i1a9a8i1d1g9e7g2f4h7g7b2e2g6g5g0i2g5g4i2g4h9f8h2f2g7h7d1h1i9g9f2f8a8f8f4e6c7e6e2e6f9e8g4e2g9g6e6e4g6b6b0a2f8f3a0a1b6f6h1h0e9f9a1g1f3f0h0f0f6f0e0e1a6a5e4b4f0f5g1g4f5f3e3e4c5c4c3c4f3b3",
+   "ends_at": 50,
+   "result": "0-1"
+  },
+  {
+   "site": "xqdao.com",
+   "url": "https://m.xqdao.com/qipu/show/54508/",
+   "note": "Trang kỳ phổ xqdao.com số 54508: 江苏 沈文荧 负 永嘉 林弈仙, mục 近代名家对局. Dữ liệu ghi định dạng DhtmlXQ của dpxq.com.",
+   "moves": "g3g4c6c5h0g2b9c7i0i1a9a8i1d1g9e7g2f4h7g7b2e2g6g5g0i2g5g4i2g4h9f8h2f2g7h7d1h1i9g9f2f8a8f8f4e6c7e6e2e6f9e8g4e2g9g6e6e4g6b6b0a2f8f3a0a1b6f6h1h0e9f9a1g1f3f0h0f0f6f0e0e1a6a5e4b4f0f5g1g4f5f3e3e4c5c4c3c4f3b3",
+   "ends_at": 50,
+   "result": "0-1"
+  },
+  {
+   "site": "xqdao.com",
+   "url": "https://m.xqdao.com/qipu/show/68107/",
+   "note": "Trang kỳ phổ xqdao.com số 68107: 第4局 沈文荧(先) 林奕仙(胜), mục 奕乘. Dữ liệu ghi định dạng DhtmlXQ của dpxq.com. Bản trong sách 弈乘 (ván 4, Thẩm cầm tiên, Lâm thắng): trùng đủ 50 lượt.",
+   "moves": "g3g4c6c5h0g2b9c7i0i1a9a8i1d1g9e7g2f4h7g7b2e2g6g5g0i2g5g4i2g4h9f8h2f2g7h7d1h1i9g9f2f8a8f8f4e6c7e6e2e6f9e8g4e2g9g6e6e4g6b6b0a2f8f3a0a1b6f6h1h0e9f9a1g1f3f0h0f0f6f0e0e1a6a5e4b4f0f5g1g4f5f3e3e4c5c4c3c4f3b3",
+   "ends_at": 50,
+   "result": "0-1"
+  }
+ ],
+ "context": [
+  {
+   "text": "Theo tiểu sử danh thủ cờ tướng các thời kỳ, Lâm Dịch Tiên sinh năm 1879, mất năm 1969, người Vĩnh Gia, Chiết Giang; tên gốc là Cấn Quý.",
+   "url": "http://m.gdchess.com/Show.asp?id=1962"
+  },
+  {
+   "text": "Cũng theo tiểu sử đó, ông giỏi dùng Pháo đầu, thường ra tay trước và tấn công dữ dội, nên được gọi là Vô Địch Trung Pháo.",
+   "url": "http://m.gdchess.com/Show.asp?id=1962"
+  },
+  {
+   "text": "Một bài tiểu sử khác mô tả thế trận quen dùng của ông là Pháo đầu với Xe ngang, Xe thẳng và Mã bàn đầu, liên tục tấn công.",
+   "url": "https://www.newton.com.tw/wiki/%E6%9E%97%E5%BC%88%E4%BB%99"
+  }
+ ],
+ "notes": [
+  "wxf.ca viết tên Đỏ là SHEN WenYing; xqdao.com và sách 弈乘 viết 沈文荧 (Shen Wenying), cùng cách đọc.",
+  "Độc lập nguồn: xqdao.com ghi dữ liệu theo định dạng của dpxq.com; kho wxf.ca không ghi nguồn gốc. Hai trang cho chuỗi nước trùng từng ký tự, nên không loại trừ được khả năng cùng gốc xa. Theo luật loạt (như TH07), hai trang khác nhau được tính là hai nguồn.",
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn. Chủ kênh duyệt mục nguồn trong LICENSE_REGISTER.md trước phát hành."
+ ],
+ "era": "cận đại"
+}

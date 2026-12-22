@@ -1,0 +1,210 @@
+0|A|Có 11 lần ăn quân, lần cuối ở lượt 49, vậy ván cờ này được định đoạt bằng những đường kiếm nào?
+0|A|Chào mừng quý vị đến với kênh Kỳ Đài Phong Vân, loạt tập Lâm Dịch Tiên – Vô Địch Trung Pháo.
+0|A|Đây là một ván đấu có thật, kỳ phổ lịch sử, không phải ván do máy tự đánh với nhau.
+0|A|Cầm quân Đỏ là Thẩm Văn Huỳnh, quê Giang Tô.
+0|A|Cầm quân Đen là Lâm Dịch Tiên, người Vĩnh Gia, Chiết Giang.
+0|A|Ván này nằm trong mục Đối cục danh gia cận đại, và kho kỳ phổ không ghi tên giải, năm hay nơi đấu.
+0|A|Vì vậy tập này không gán ván cờ vào bất kỳ giải đấu, năm tháng hay địa điểm nào.
+0|A|Kỳ phổ có 50 lượt, dừng ở hiệp 25, và kết quả ghi nhận theo kỳ phổ là Đen thắng.
+0|A|Riêng cách ván kết thúc thì chưa đủ 2 nguồn xác nhận, nên chúng ta chỉ nói đến nước cuối cùng được ghi.
+0|A|Kỳ phổ được đối chiếu với 2 nguồn độc lập là wxf.ca và xqdao.com.
+0|A|Mỗi nước đi có ít nhất 2 nguồn trùng khớp, điểm dừng có 2 nguồn, kết quả cũng có 2 nguồn.
+0|A|Quý vị lưu ý cách ghi: mỗi lượt là một nước, mỗi hiệp gồm nước của Đỏ và nước đáp của Đen.
+0|A|Phần chấm điểm thuộc về máy Fairy-Stockfish NNUE, chạy sau ván, với 1000000 nút cho mỗi thế cờ.
+0|A|Máy chỉ chấm, không chọn nước; mọi nước trên bàn đều là nước được ghi trong kỳ phổ lịch sử.
+0|A|Mọi lời khen chê về nước đi trong tập đều là cách máy tính ngày nay nhìn lại, không phán xét con người.
+0|A|Khi tôi nêu một phương án khác, đó là phương án máy thử, hoàn toàn không có trong ván thật.
+0|A|Về bối cảnh, theo tiểu sử danh thủ cờ tướng các thời kỳ, Lâm Dịch Tiên sinh năm 1879, mất năm 1969.
+0|A|Cũng theo tiểu sử đó, ông là người Vĩnh Gia, Chiết Giang, tên gốc là Cấn Quý.
+0|A|Tiểu sử ấy ghi ông giỏi dùng Pháo đầu, thường ra tay trước và tấn công dữ dội, nên được gọi là Vô Địch Trung Pháo.
+0|A|Một bài tiểu sử khác mô tả thế trận quen dùng của ông là Pháo đầu với Xe ngang, Xe thẳng và Mã bàn đầu, liên tục tấn công.
+0|A|Các nguồn nhấn mạnh khác nhau: một bài chỉ nói Pháo đầu, bài kia kể thêm Xe ngang, Xe thẳng và Mã bàn đầu.
+0|B|Ở ván này ông cầm quân Đen, nên chúng ta sẽ đối chiếu những sở trường ấy với đúng những gì kỳ phổ ghi trên bàn.
+0|A|Màu kiếm hiệp chỉ là điểm xuyết: Xe như kiếm, Mã như khinh công, còn Pháo như ám khí.
+0|A|Giờ thì mời quý vị cùng bước vào ván cờ.
+1|A|Thẩm Văn Huỳnh mở màn bằng Tốt 3 tiến 1, máy chấm nhích nhẹ về Đỏ nhưng thích Pháo 8 bình 5 hơn.
+2|A|Lâm Dịch Tiên đáp đối xứng Tốt 3 tiến 1; theo máy, Pháo 8 bình 7 nhỉnh hơn, thế cờ vẫn nhích nhẹ về Đỏ.
+3|A|Đỏ lên Mã 2 tiến 3, trùng nước máy chọn, con Mã bước qua con đường mà Tốt vừa mở.
+4|A|Đen cũng đáp Mã 2 tiến 3, trùng nước máy chọn, thế trận giữ đối xứng và máy vẫn nhích nhẹ về Đỏ.
+5|A|Đỏ nâng Xe 1 tiến 1, trùng nước máy chọn, thanh kiếm góc bàn rời vỏ để sẵn sàng chạy ngang.
+6|A|Đen cũng đi Xe 1 tiến 1; máy thích Tượng 7 tiến 5 hơn, nhưng thế cờ vẫn chỉ nhích nhẹ về Đỏ.
+7|A|Đỏ đưa Xe 1 bình 6 thành Xe ngang, nhưng máy thích Tốt 7 tiến 1 hơn, và điểm máy chuyển sang nhích nhẹ về Đen.
+8|A|Đen lên Tượng 7 tiến 5 củng cố trung lộ; máy thích Xe 1 bình 7 hơn, thế cờ trở về gần cân bằng.
+9|A|Đỏ nhảy Mã 3 tiến 4, con Mã vận khinh công tiến sớm về phía trước.
+9|A|Máy đánh giá đây là nước kém chính xác, điểm máy đổi chiều mạnh, nghiêng rõ về Đen.
+9|B|Theo máy, nước Xe 6 tiến 3 mới là lựa chọn hay hơn, tiếp tục dùng Xe ngang vừa ra và giữ thế cờ gần cân bằng.
+9|B|So sánh hai hướng, một bên là Mã đi lẻ, một bên là Xe dẫn đường, máy chọn rõ ràng hướng thứ hai.
+9|B|Câu hỏi bây giờ là Đen có tận dụng được nhịp tiên mà máy vừa ghi nhận hay không.
+10|A|Đen đáp Pháo 8 bình 7, khẩu ám khí dời sang lộ 7.
+10|A|Máy đánh giá đây là nước kém chính xác, điểm máy đổi chiều mạnh, chỉ còn nhích nhẹ về Đen.
+10|B|Nước máy thích hơn là Xe 1 bình 6, tức một nước Xe ngang, thế mà tiểu sử ghi là sở trường của Lâm Dịch Tiên.
+10|B|Nước Xe ngang ấy không có trong ván thật; nhánh máy thử sẽ cho quý vị thấy Đỏ có thể đáp ra sao.
+10|A|Ở ván thật, Đen vẫn giữ chút lợi thế theo máy, chỉ là mỏng hơn trước.
+11|A|Đỏ bày Pháo 8 bình 5, Pháo đầu đặt thẳng vào trung lộ.
+11|A|Điều thú vị là ở ván này chính bên Đỏ dựng Pháo đầu, thế được tiểu sử gắn với Lâm Dịch Tiên.
+11|A|Nhưng máy đánh giá đây là nước kém chính xác, điểm máy lại đổi chiều mạnh, nghiêng rõ về Đen.
+11|B|Theo máy, Tượng 3 tiến 5 vững hơn, củng cố trung lộ trước và giữ thế cờ chỉ nhích nhẹ về Đen.
+11|B|Ở ván thật, Pháo đầu ra sớm khi trung lộ chưa được che, nên Đen có nhịp để phản tiên.
+12|A|Đen đẩy Tốt 7 tiến 1 lên mặt trận; máy thích Xe 1 bình 6 hơn, nhưng Đen vẫn được chấm nhỉnh hơn.
+13|A|Đỏ đi Tượng 3 tiến 1, một nước phòng thủ, trong khi máy thích Mã 4 tiến 5 hơn.
+13|B|Máy thích Mã 4 tiến 5 hơn, tức dùng con Mã đã tiến để gây sức ép ở trung lộ.
+13|A|Sau nước này, máy vẫn chấm Đen nhỉnh hơn.
+14|C|Tốt Đen tiến thêm, Tốt 7 tiến 1 ăn tốt Đỏ, mũi giáo cánh này đã đâm qua.
+14|A|Đen ăn tốt, Đỏ còn 4 tốt so với 5 tốt của Đen, các quân lớn của mỗi bên vẫn đủ.
+14|B|Máy thích Xe 1 bình 8 hơn, và theo máy lợi thế của Đen sau nước này chỉ còn nhích nhẹ.
+15|C|Tượng Tiến Bạt Cờ, Tượng Đỏ bay chéo về lộ 3 ăn tốt Đen, không có nước ăn trả ngay trên ô ấy!
+15|A|Quân số trở lại cân bằng, mỗi bên còn 2 xe, 2 mã, 2 pháo và 4 tốt.
+15|A|Thế nhưng máy đánh giá đây là sai lầm, điểm máy đổi chiều mạnh, nghiêng hẳn về Đen.
+15|B|Theo máy, Mã 4 tiến 5 tốt hơn nhiều, giữ thế cờ chỉ nhích nhẹ về Đen.
+15|B|Lấy lại tốt nhưng để mất nhịp phát triển, đó là cái giá máy chỉ ra ở nước này.
+16|A|Đen nhảy Mã 8 tiến 6, con Mã cánh phải xuất trận, góp thêm quân vào trung tâm.
+16|B|Máy thích Xe 1 bình 8 hơn, nhưng sau nước này Đen vẫn được chấm hơn rõ.
+16|A|Đến đây cả hai con Mã Đen đều đã rời hàng cuối, thế triển khai của Đen khá đầy đủ.
+17|A|Đỏ đi Pháo 2 bình 4, khẩu ám khí cánh trái dời sang lộ 4.
+17|A|Máy đánh giá đây là nước kém chính xác, điểm máy đổi chiều mạnh, nghiêng hẳn về Đen.
+17|B|Theo máy, Mã 8 tiến 7 hợp lý hơn, đưa con Mã còn ở nhà ra trận.
+17|B|Máy còn thử hướng Xe 9 tiến 1, nâng Xe biên lên; nhánh ấy sẽ hiện trên màn hình.
+17|A|Ở ván thật, Mã 8 và Xe 9 của Đỏ vẫn chưa rời vị trí ban đầu.
+18|A|Đen đi Pháo 7 bình 8, đưa khẩu Pháo trở về lộ 8.
+18|B|Máy thích Xe 9 bình 8 hơn, nhưng theo máy Đen vẫn hơn rõ sau nước này.
+18|A|Khẩu Pháo lui về giữ cánh, chờ phối hợp với Xe khi trung cuộc chuyển sang giai đoạn giằng co về quân lực.
+19|A|Đỏ chuyển Xe 6 bình 2, Xe ngang chạy sang lộ 2, trùng nước máy chọn.
+19|B|Thanh kiếm đổi hướng sang cánh khác, nhưng máy chấm thế cờ vẫn nghiêng rõ về Đen.
+19|B|Xe chạy ngang là cách nhanh nhất để chuyển hỏa lực sang cánh đang cần tiếp viện.
+20|A|Đen đáp Xe 9 bình 7, Xe chạy ngang, trùng nước máy chọn.
+20|B|Cả Đỏ lẫn Đen đều đi đúng nước máy chọn ở hiệp 10, thế cờ vẫn nghiêng rõ về Đen.
+20|A|Hai bên cùng dùng Xe ngang để điều quân, cho thấy trung cuộc đang xoay quanh việc giành các đường mở.
+21|C|Ám khí bay ra! Pháo 4 tiến 6 bắn qua ngòi mã, ăn gọn con Mã Đen!
+21|A|Đen chỉ còn 1 mã, Đỏ vẫn đủ 2 mã, 2 pháo, nhìn qua tưởng Đỏ vừa hơn quân.
+21|A|Nhưng máy đánh giá đây là sai lầm nặng, điểm máy đổi chiều mạnh, nghiêng hẳn về Đen.
+21|B|Theo máy, Tượng 3 thoái 1 điềm tĩnh hơn nhiều, giữ mức chênh như trước.
+21|C|Quý vị thử tìm xem, quân Đen nào sẽ đáp trả nước ăn Mã này?
+22|C|Xe 1 bình 6, thanh kiếm Đen chém ngang, ăn ngay khẩu Pháo Đỏ!
+22|A|Máy đánh giá đây là nước hay, trùng nước máy chọn và hơn hẳn mọi phương án còn lại.
+22|A|Quân số lúc này: Đỏ còn 2 xe, 2 mã, 1 pháo; Đen còn 2 xe, 1 mã, 2 pháo.
+22|B|Nếu Đen không lấy lại quân, chẳng hạn Xe 7 tiến 5, máy cho thấy Đỏ đáp Mã 4 tiến 5 và thế cờ lật sang Đỏ.
+22|C|Đây đúng là Xe ngang phát huy: Xe Đen từ lộ 1 chạy ngang sang lộ 6 để thu hồi quân.
+22|A|Theo máy, Đen vẫn nghiêng hẳn sau cuộc đổi quân này.
+23|C|Thiết Kỵ Xuyên Hà! Mã 4 tiến 5 vượt sông, bắt tốt ở lộ giữa của Đen!
+23|A|Đây là nước trùng nước máy chọn, Đen còn 3 tốt, và máy vẫn chấm nghiêng hẳn về Đen.
+23|C|Con Mã Đỏ giờ đứng ngay trung lộ, Đen phải tính cách xử lý nó.
+24|C|Truy Phong Đổi Kỵ, Mã 3 tiến 5 nhảy vào giữa, bắt lại con Mã Đỏ!
+24|A|Đỏ còn 1 mã, 1 pháo; Đen còn 1 mã, 2 pháo, mỗi bên vẫn đủ 2 xe.
+24|A|Thế nhưng máy đánh giá đây là sai lầm, điểm máy đổi chiều mạnh, Đen vẫn hơn nhưng mỏng đi nhiều.
+24|B|Theo máy, Mã 3 tiến 4 mạnh hơn hẳn, giữ thế cờ nghiêng hẳn về Đen.
+24|B|Vì sao bắt Mã ngay lại bị máy chê, câu trả lời nằm ở nước kế tiếp.
+24|C|Quý vị hãy thử tìm nước đáp mạnh nhất của Đỏ lúc này?
+25|C|Cờ Hồng Vượt Ải! Pháo 5 tiến 4 bắn qua ngòi tốt, ăn con Mã Đen và chiếu thẳng vào tướng!
+25|A|Máy đánh giá đây là nước hay, trùng nước máy chọn và hơn hẳn các phương án khác.
+25|A|Đen không còn mã, chỉ còn 2 xe, 2 pháo, 3 tốt; Đỏ còn 2 xe, 1 mã, 1 pháo, 4 tốt.
+25|B|Nếu Đỏ không ăn lại, chẳng hạn Xe 9 tiến 2, máy cho thấy Đen đáp Mã 5 tiến 4 và thế cờ nghiêng hẳn về Đen.
+25|B|Quân số gần tương đương, Đỏ còn 4 tốt so với 3 tốt của Đen, vậy mà máy vẫn chấm nghiêng rõ về Đen.
+26|A|Đen lên Sĩ 6 tiến 5, trùng nước máy chọn, thêm một lớp chắn giữa cung.
+26|B|Theo máy, sau nước này thế cờ vẫn nghiêng rõ về Đen, chờ Xe Đen tìm đường vào trận.
+26|A|Lúc này Đen đã không còn con Mã nào, sức tấn công của Đen dồn cả vào Xe và Pháo.
+27|A|Đỏ đi Tượng 3 thoái 5, đưa Tượng lùi về giữa, trùng nước máy chọn.
+27|A|Tượng về trung lộ để vá lại khoảng trống sau loạt đổi quân, thêm một lớp che chắn cho cung Tướng.
+27|B|Dù vậy, máy vẫn chấm thế cờ nghiêng rõ về Đen sau nước phòng thủ này.
+28|A|Đen đi Xe 7 tiến 3, trùng nước máy chọn, thanh kiếm nhích lên phía trước.
+28|B|Xe Đen dâng lên, thế cờ của Đen có thêm một mũi tiến, và máy chấm Đen nhỉnh thêm chút ít.
+28|A|Nước đi lặng lẽ này giữ nguyên lợi thế mà máy ghi nhận cho Đen.
+29|A|Đỏ rút Pháo 5 thoái 2, trùng nước máy chọn, khẩu Pháo đầu lùi về phòng thủ.
+29|B|Pháo trung lộ của Đỏ lui một bước để giữ nhà, nhưng máy vẫn chấm nghiêng rõ về Đen.
+29|A|Khi phải lui Pháo về giữ nhà, Đỏ tạm thời nhường thế chủ động cho Đen.
+30|A|Đen chuyển Xe 7 bình 2, trùng nước máy chọn, Xe chạy ngang sang lộ 2.
+30|B|Lại một nước Xe ngang, đúng thế được tiểu sử nhắc đến, và máy chấm Đen hơn thêm chút ít.
+30|A|Xe ngang giúp Đen dồn quân sang cánh khác mà không mất nhịp.
+31|A|Đỏ đưa Mã 8 tiến 9, con Mã cuối cùng còn ở nhà nhảy ra biên.
+31|A|Máy đánh giá đây là nước kém chính xác, điểm máy đổi chiều mạnh, nghiêng hẳn về Đen.
+31|B|Theo máy, Mã 8 tiến 7 hợp lý hơn, con Mã ra phía trong, gần trung tâm hơn.
+31|B|Mã đứng ở biên thường có ít ô nhảy, khó góp sức vào cuộc tranh chấp ở trung lộ.
+31|B|Nhánh máy thử trên màn hình cho thấy Đen vẫn hơn, nhưng mức chênh nhỏ hơn ván thật.
+32|A|Đen đi Xe 6 tiến 5, trùng nước máy chọn, thanh kiếm áp sát phía trước.
+32|B|Cả hai Xe Đen giờ đều đã rời vị trí ban đầu, và máy vẫn chấm nghiêng rõ về Đen.
+32|B|Hai Xe Đen hoạt động mạnh là điểm nổi bật nhất của thế cờ ở giai đoạn này.
+33|A|Đỏ nâng Xe 9 tiến 1, trùng nước máy chọn, thanh kiếm biên cuối cùng rời góc bàn.
+33|B|Xe biên Đỏ vào trận khá muộn, và theo máy thế cờ vẫn nghiêng hẳn về Đen.
+33|A|Tuy vậy, với Xe biên đã vào trận, Đỏ có thêm quân lớn để tổ chức phòng thủ.
+34|A|Đen chuyển Xe 2 bình 6, Xe ngang chạy về lộ 6, hai Xe Đen cùng đứng trên một lộ.
+34|A|Máy đánh giá đây là nước hay, trùng nước máy chọn và hơn hẳn mọi phương án còn lại.
+34|B|Nếu thay bằng Xe 6 bình 5 vào trung lộ, máy cho thấy Đỏ đáp Xe 2 tiến 3 và Đen mất khá nhiều ưu thế.
+34|B|Hai Xe chồng trên cùng một lộ như hai thanh kiếm xếp hàng, sức ép dồn thẳng về phía cung Đỏ.
+34|A|Sau nước này, máy chấm thế cờ nghiêng hẳn về Đen.
+35|A|Đỏ lui Xe 2 thoái 1, trùng nước máy chọn, thanh kiếm lùi về giữ hàng phòng thủ.
+35|A|Máy đánh giá đây là nước hay, trùng nước máy chọn và hơn hẳn mọi phương án còn lại.
+35|B|Theo máy, nếu Đỏ đi ngay Xe 9 bình 3, Đen đáp Xe trước tiến 3 và thế cờ nghiêng hẳn hơn nữa về Đen.
+35|B|Nước lui Xe vì thế là cách phòng ngự chính xác trước Xe trước của Đen đang chực đâm xuống.
+35|A|Máy vẫn chấm Đen hơn rõ, nhưng mức chênh gần như giữ nguyên.
+36|A|Đen đi Tướng 5 bình 6, Tướng Đen rời trung lộ, trong khi máy thích Pháo 8 tiến 4 hơn.
+36|A|Máy đánh giá đây là nước kém chính xác, điểm máy đổi chiều mạnh, Đen vẫn hơn nhưng mỏng đi.
+36|B|Theo máy, Pháo 8 tiến 4 mạnh hơn, khẩu ám khí tiến lên góp sức tấn công thay vì dời Tướng.
+36|B|Nước dời Tướng cho Đỏ thêm một nhịp, và theo máy đây là lúc Đỏ có cơ hội phản kích.
+36|B|Quý vị thử tìm xem, Đỏ nên đưa quân nào ra để tận dụng nhịp này?
+37|A|Đỏ chuyển Xe 9 bình 3, trùng nước máy chọn, thanh kiếm biên chạy ngang về lộ 3.
+37|A|Máy đánh giá đây là nước hay, trùng nước máy chọn và hơn hẳn mọi phương án còn lại.
+37|B|Nếu thay bằng Xe 9 bình 1, máy cho thấy Đen đáp Pháo 8 tiến 4 và thế cờ nghiêng hẳn về Đen.
+37|B|Xe ngang của Đỏ về lộ 3 là cách giữ thế tốt nhất mà máy tìm được trong tình huống này.
+37|A|Dù vậy, theo máy Đen vẫn hơn rõ sau nước này.
+37|B|Câu hỏi còn lại là hai Xe Đen sẽ ra đòn thế nào ở nước tiếp theo.
+38|C|Lưỡng Lộ Thoát Kiếm! Xe trước tiến 3 đâm thẳng vào cung, ăn sĩ Đỏ và chiếu tướng!
+38|A|Đây là nước trùng nước máy chọn, và sau nước chiếu này Đỏ chỉ còn 2 nước đáp.
+38|A|Đỏ còn 1 sĩ, Đen vẫn đủ 2 sĩ, 2 tượng; theo máy, thế cờ lại nghiêng hẳn về Đen.
+38|C|Hai Xe cùng lộ lúc này phát huy tác dụng: Xe trước lao xuống, Xe phía sau đứng làm hậu thuẫn.
+38|C|Đỏ phải chọn một trong hai cách giải chiếu, và mỗi cách dẫn tới một thế cờ rất khác.
+39|C|Xe 2 bình 4, thanh kiếm Đỏ chém ngang, ăn ngay chiếc Xe Đen vừa vào cung!
+39|A|Máy đánh giá đây là nước hay, trùng nước máy chọn và hơn hẳn mọi phương án còn lại.
+39|B|Nếu Đỏ né bằng Tướng 5 tiến 1, máy cho thấy Đen đáp Xe trước bình 8 và đó là thế chiếu bí.
+39|A|Đỏ vẫn còn 2 xe, Đen chỉ còn 1 xe, 2 pháo, nhìn qua tưởng Đỏ vừa đoạt lại thế cờ.
+39|B|Thế nhưng máy vẫn chấm nghiêng rõ về Đen sau cuộc chém ngang này.
+39|B|Quý vị thử tìm xem, Đen đáp lại thế nào để giữ ưu thế?
+40|C|Giáng Kiếm Bắt Xe! Xe 6 tiến 6 lao xuống đáy, ăn Xe Đỏ và chiếu tướng!
+40|A|Máy đánh giá đây là nước hay, trùng nước máy chọn và hơn hẳn mọi phương án còn lại.
+40|A|Sau nước chiếu này, Đỏ chỉ còn 1 nước đáp; mỗi bên còn 1 xe, Đỏ có 1 mã, 1 pháo, Đen có 2 pháo.
+40|B|Nếu Đen lùi Xe 6 thoái 1, máy cho thấy Đỏ đáp Xe 4 tiến 7 và thế cờ lật hẳn sang Đỏ.
+40|B|Một nước vừa ăn xe vừa chiếu giúp Đen giữ nhịp chủ động, và máy chấm nghiêng rõ về Đen.
+41|C|Vua Rời Trướng Cũ, Tướng 5 tiến 1, Tướng Đỏ rời hàng đáy bước lên tránh chiếu!
+41|A|Đây là nước đáp trùng nước máy chọn, và theo máy Đen vẫn hơn rõ.
+41|B|Tướng Đỏ đứng cao lên, cung Đỏ trở nên trống trải hơn trước các quân Đen.
+42|A|Đen đẩy Tốt 1 tiến 1, chú tốt biên lặng lẽ bước lên.
+42|A|Máy đánh giá đây là nước kém chính xác, điểm máy đổi chiều mạnh, Đen vẫn hơn nhưng mỏng đi.
+42|B|Theo máy, Xe 6 thoái 3 tốt hơn, đưa thanh kiếm lui về một vị trí linh hoạt hơn.
+42|B|Máy thử tiếp: nếu Đen đi Xe 6 thoái 3, Đỏ đáp Pháo 5 bình 2, Đen giữ mức hơn rõ hơn ván thật.
+42|B|Chọn nước tốt chậm thay vì nước Xe, Đen nhường cho Đỏ một nhịp để củng cố.
+42|A|Tuy vậy, theo máy thế cờ vẫn nghiêng về Đen.
+43|A|Đỏ chuyển Pháo 5 bình 8, khẩu Pháo rời trung lộ.
+43|B|Máy thích Xe 3 tiến 2 hơn, nhưng mức chênh không đổi nhiều, Đen vẫn hơn rõ.
+43|A|Sau loạt trao đổi, quân lớn trên bàn đã thưa đi nhiều, nên mỗi nước Xe đều có sức nặng rất lớn.
+44|A|Đen lui Xe 6 thoái 5, thanh kiếm rút về phía sau để giữ trận địa.
+44|B|Máy thích Pháo 2 bình 1 hơn; sau nước này Đen vẫn hơn nhưng khoảng cách hẹp lại.
+44|B|Rút Xe về phòng thủ giúp Đen an toàn hơn, nhưng cũng làm chậm đà tấn công.
+45|A|Đỏ đẩy Xe 3 tiến 3, thanh kiếm Đỏ dâng lên phía trước.
+45|A|Máy đánh giá đây là nước kém chính xác, điểm máy đổi chiều mạnh, thế cờ nghiêng rõ hơn về Đen.
+45|B|Nước máy thích nhất là Pháo 8 thoái 3, lui Pháo về phòng ngự trước.
+45|B|Máy còn thử Xe 3 bình 2; nếu vậy, Đen đáp Tốt 3 tiến 1 và Đỏ bớt thiệt hơn ván thật.
+45|B|Ở ván thật, tiến Xe tấn công thay vì củng cố khiến mức chênh nghiêng thêm về Đen.
+46|A|Đen đáp Xe 6 tiến 2, trùng nước máy chọn, thanh kiếm lại tiến lên.
+46|B|Theo máy, thế cờ vẫn nghiêng rõ về Đen sau nước này.
+46|A|Xe Đen trở lại tuyến trên, tiếp tục gây sức ép lên cung Đỏ vốn đã thưa quân phòng thủ.
+47|A|Đỏ đẩy Tốt 5 tiến 1, chú tốt trung lộ bước lên.
+47|A|Máy đánh giá đây là sai lầm nặng, điểm máy đổi chiều mạnh, nghiêng hẳn về Đen.
+47|B|Theo máy, nên đi Xe 3 bình 2, giữ mức chênh như trước nước này.
+47|B|Ở tàn cuộc, một nước tốt chậm có thể trả giá đắt khi quân lớn đối phương còn hoạt động.
+47|A|Chú tốt giữa tiến lên nhưng chưa qua sông, nên chưa tạo ra đe dọa trực tiếp nào cho Đen.
+47|C|Cán cân theo máy lệch hẳn, Đen nắm chặt thế cờ!
+48|A|Đen đẩy Tốt 3 tiến 1, trùng nước máy chọn, tốt Đen tiến thêm một bước.
+48|B|Theo máy, Đen vẫn nghiêng hẳn, và chú tốt này trở thành một mũi tiến phụ.
+48|B|Với lợi thế lớn, Đen có thể tiến từng bước chắc chắn thay vì vội vàng.
+49|C|Tốt 7 tiến 1, tốt Đỏ ăn tốt Đen, lần ăn quân cuối cùng của ván!
+49|A|Đỏ còn 1 xe, 1 mã, 1 pháo, 4 tốt; Đen còn 1 xe, 2 pháo, 2 tốt.
+49|B|Đây là nước trùng nước máy chọn, nhưng theo máy thế cờ vẫn nghiêng hẳn về Đen.
+50|A|Đen chuyển Xe 6 bình 2, thanh kiếm chạy ngang sang lộ 2.
+50|B|Máy thích Xe 6 tiến 2 hơn một chút, nhưng sau nước này thế cờ vẫn nghiêng hẳn về Đen.
+50|A|Kỳ phổ dừng ở nước này, sau 50 lượt, tức hiệp 25, và kết quả ghi nhận là Đen thắng.
+50|A|Cách ván kết thúc chưa đủ 2 nguồn xác nhận, nên chúng ta chỉ dừng lại ở nước cuối cùng được ghi.
+50|A|Bài học đầu tiên: ở ván này chính bên Đỏ dựng Pháo đầu, nhưng trung lộ chưa được che chắn vững vàng.
+50|B|Bài học tiếp theo: Xe ngang và những đòn chiếu nhắm vào cung Tướng là nơi Đen tạo ra khác biệt.
+50|A|Pháo đầu chỉ mạnh khi trung lộ có quân hỗ trợ, còn Xe ngang mở ra những đường kiếm bất ngờ.
+50|A|Xin nhắc lại, mọi nhãn sai lầm hay nước hay đều là cái nhìn của máy ngày nay, không phán xét con người.
+50|B|Quý vị thấy nước nào đáng nhớ nhất trong ván này, hãy để lại bình luận cho kênh nhé.
+50|A|Cảm ơn quý vị đã theo dõi loạt Lâm Dịch Tiên – Vô Địch Trung Pháo trên kênh Kỳ Đài Phong Vân.
+50|A|Hẹn gặp lại quý vị ở tập sau, với một ván cờ có thật khác.

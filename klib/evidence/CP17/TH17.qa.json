@@ -1,0 +1,28 @@
+{
+  "main": 98,
+  "variation": 22,
+  "returns": 11,
+  "file": "TH17.mp4",
+  "sha256": "de106d90e98ea4e57f3b2c6c2248e3b2e0f97080c80095b6b2b1a08b2a242628",
+  "game": "history/TH17",
+  "plies_checked": 98,
+  "frames": 41564,
+  "size": "1920x1080",
+  "fps": 30,
+  "video": "H.264 BT.709",
+  "audio": "AAC 48000 Hz",
+  "seconds": 1385.4666666666667,
+  "scenes": 334,
+  "board_samples": 574,
+  "subtitles": 334,
+  "max_cell_error": 7.034,
+  "duration_or_start_delta_ms": 0.667,
+  "max_pcm_lag_ms": 0.0,
+  "min_audio_correlation": 0.9984,
+  "manual": [
+    "Nghe từng câu và kiểm phát âm",
+    "Xem trên điện thoại",
+    "Duyệt quyền hình và nội dung",
+    "Trọng tài WXF nếu có lặp"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "main": 59,
+  "variation": 20,
+  "returns": 10,
+  "file": "TH14.mp4",
+  "sha256": "2636f7331c9218b57932133d16a9db81187f0005e4993d47fe1e23de5001a13c",
+  "game": "history/TH14",
+  "plies_checked": 59,
+  "frames": 34180,
+  "size": "1920x1080",
+  "fps": 30,
+  "video": "H.264 BT.709",
+  "audio": "AAC 48000 Hz",
+  "seconds": 1139.3333333333333,
+  "scenes": 282,
+  "board_samples": 440,
+  "subtitles": 282,
+  "max_cell_error": 7.296,
+  "duration_or_start_delta_ms": 0.333,
+  "max_pcm_lag_ms": 0.0,
+  "min_audio_correlation": 0.9979,
+  "manual": [
+    "Nghe từng câu và kiểm phát âm",
+    "Xem trên điện thoại",
+    "Duyệt quyền hình và nội dung",
+    "Trọng tài WXF nếu có lặp"
+  ]
+}

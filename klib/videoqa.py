@@ -54,9 +54,10 @@ def sequence(plan, g):
                 stats["returns"] += 1
             else:
                 require(
-                    c["kind"] == "main" and root is None and (not position or f == position),
+                    c["kind"] in ("main", "pause") and root is None and (not position or f == position),
                     "Nhảy thế",
                 )
+                require(c["kind"] == "main" or (not m and not c["text"] and c["slot"] == c["pause"] * 30), "Cảnh dừng")
                 require(last is None or n == last + bool(m), "Thiếu lượt")
                 if m:
                     require(
@@ -69,20 +70,40 @@ def sequence(plan, g):
     require(root is None and frame == plan["frames"], "Nhánh hở hoặc sai thời lượng")
     if plan.get("format") == "long":
         require(stats["main"] == len(rows) and last == len(rows), "Thiếu nước trong bản dài")
+    if plan.get("format") == "sample":
+        from .duel import validate
+
+        validate(plan, g)
+        require(stats == dict(main=8, variation=4, returns=2) and frame == 2400, "Đoạn đối chiếu")
+    elif plan.get("style") == "M":
+        from .mix import validate
+
+        validate(plan, g)
+    elif plan.get("style"):
+        from .narrator import validate
+
+        validate(plan, g)
     return stats
 
 
 def verify(src):
     plan = json.loads(src.with_suffix(".timeline.json").read_text())
-    g = audit(OUT / plan["source"])
+    from .preview import source
+
+    g = source(plan)
     if plan.get("format") == "long":
         require(
-            900 * 30 <= plan["frames"] <= 1200 * 30 and plan["scenes"][-1]["ply"] == len(g["rows"]),
+            900 * 30 <= plan["frames"] <= (1800 if plan.get("history") else 1200) * 30
+            and plan["scenes"][-1]["ply"] == len(g["rows"]),
             "Thời lượng / lượt cuối",
         )
     if plan.get("format") == "short":
         require(40 * 30 <= plan["frames"] <= 60 * 30, "Shorts")
     report = sequence(plan, g)
+    _media(src, plan, g, report, CACHE / (src.stem + ".wav"))
+
+
+def _media(src, plan, g, report, wav):
     scenes = plan["scenes"]
     require(src.with_suffix(".srt").read_text() == subtitles(scenes), "Sai SRT")
     streams = json.loads(
@@ -134,7 +155,7 @@ def verify(src):
                 mae.append(float(tiles.max()))
             count += 1
     require(count == plan["frames"] and len(mae) == len(probes), "Giải mã thiếu")
-    hz, ref = wavfile.read(CACHE / (src.stem + ".wav"), mmap=True)
+    hz, ref = wavfile.read(wav, mmap=True)
     require(hz == RATE and len(ref) == count * BLOCK, "Độ dài WAV")
     data = subprocess.check_output(
         ["ffmpeg", "-v", "error", "-xerror", "-i", str(src), "-map", "0:a", "-f", "s16le", "-"]

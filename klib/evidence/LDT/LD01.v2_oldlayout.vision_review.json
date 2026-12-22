@@ -1,0 +1,44 @@
+{
+ "sha256": "a6c61d79bce24a8ff8a6f363cb737aa0852ca3be6640b63e5ee796631f3a4dd4",
+ "frames": [
+  "cache/ldt/LD01_vision/f0.jpg",
+  "cache/ldt/LD01_vision/f1.jpg",
+  "cache/ldt/LD01_vision/f2.jpg",
+  "cache/ldt/LD01_vision/f3.jpg",
+  "cache/ldt/LD01_vision/short.jpg"
+ ],
+ "reviewer": "Claude trong phiên làm việc (Vision API bị khóa do hạn mức tài khoản)",
+ "method": "Xem đúng 5 ảnh đã hạ cỡ điện thoại mà ldqa trích, chấm theo đúng thang và tiêu chí của SYSTEM/VISION",
+ "scores": {
+  "ban_co": {
+   "diem": 8,
+   "loi": "Ảnh 1–4: quân và chữ Hán to, rõ; ô đích nước vừa đi chỉ là chấm vàng nhỏ (ảnh 1), mũi tên nét đứt mảnh (ảnh 4).",
+   "sua": "Tăng cỡ chấm đích và độ dày mũi tên nước vừa đi."
+  },
+  "phu_de": {
+   "diem": 8,
+   "loi": "Ảnh 1–4: phụ đề 2 dòng trắng trên nền tối, đọc được; dòng dài gần sát mép khung.",
+   "sua": "Thu hẹp bề rộng tối đa của dòng phụ đề vài phần trăm."
+  },
+  "thong_tin": {
+   "diem": 7,
+   "loi": "Tên hai kỳ thủ, hiệp/lượt, nước đi và điểm máy lớn rõ; chữ nhỏ trong bảng máy (Lượt…•…, nhãn trục Đỏ+/Đen+, dòng Fairy-Stockfish) rất nhỏ ở cỡ điện thoại; đường lợi thế mảnh.",
+   "sua": "Tăng cỡ chữ phụ trong bảng máy lên ~26 px và làm đường đồ thị dày hơn."
+  },
+  "hoat_canh_3d": {
+   "diem": 6,
+   "loi": "Ảnh 4: khung 3D gọn ở cột phải, có nhãn, không che bàn cờ; nhưng cảnh 3D tối, cận nhân vật nên khó hiểu đang minh họa nước nào; nhãn nhỏ; trong lúc chiếu 3D bảng máy bị ẩn.",
+   "sua": "Sáng thêm cảnh 3D, góc máy rộng hơn để thấy quân di chuyển; giữ dải điểm máy nhỏ dưới khung 3D."
+  },
+  "diem_dung": {
+   "diem": 8,
+   "loi": "Ảnh 2: dải DỪNG LẠI SUY NGHĨ ở đáy to, đếm ngược trong vòng tròn và câu hỏi rõ; thẻ nhỏ bên trái lặp lại cùng nội dung.",
+   "sua": "Bỏ thẻ nhỏ bên trái khi đã có dải lớn ở đáy."
+  },
+  "shorts": {
+   "diem": 8,
+   "loi": "Ảnh 5: tên kỳ thủ, câu hỏi ĐỎ ĐI NƯỚC NÀO?, bàn cờ và phụ đề 3 dòng đọc tốt; dòng đầu KỲ PHỔ THẬT · DANH GIA CẬN ĐẠI và chữ QUÂN ĐỎ/QUÂN ĐEN nhỏ.",
+   "sua": "Tăng cỡ dòng đầu và nhãn quân lên ~34 px."
+  }
+ }
+}

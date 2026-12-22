@@ -1,0 +1,209 @@
+{
+  "stt": 4,
+  "code": "B01",
+  "series": "Kỳ Đài Phong Vân",
+  "youtube": {
+    "snippet": {
+      "title": "Cờ thế: Xe đỏ bỏ ngỏ, Đen có dám ăn? | Cờ tướng AI vs AI",
+      "description": "Cờ tướng AI đấu AI: Xích Long (Đỏ) gặp Huyền Cơ (Đen), hòa sau 152 lượt.\nXe Đỏ đứng ngay trong tầm Mã Đen, ăn được ngay. Thử tìm đáp án trước khi máy giải: ăn Xe hay né?\n\nVán cờ tướng AI đấu AI tại Kỳ Đài Phong Vân. Xích Long cầm quân Đỏ, Huyền Cơ cầm quân Đen; cả hai là tên vai của máy cờ, không phải người thật. Kết quả: hòa sau 152 lượt (76 hiệp).\n\nMục lục:\n0:00 Câu đố Xe bỏ ngỏ\n1:55 Lời giải của máy\n3:16 Đổi mã mở màn\n4:23 Pháo đen săn tốt\n5:43 Đỏ mất dần tốt\n7:09 Pháo đỏ phá cung\n8:31 Quét tượng qua sông\n8:59 Tướng về trung lộ\n9:50 Xe vờn nhau\n10:26 Đổi xe cuối cùng\n11:07 Mã đen đơn độc\n11:58 Tướng đỏ dạo cung\n13:29 Mã đen vờn quanh\n14:02 Kỵ binh chiếu tướng\n14:50 Tốt đen áp sát\n16:23 Nước chiếu cuối\n17:08 Tốt đỏ đi ngang\n17:50 Hòa theo luật đếm\n\nNguồn và cách làm:\n- Mọi nước sau thế xuất phát do máy tự chọn, kênh không sửa nước đi; biên bản ván được niêm phong để kiểm lại.\n- Nhánh viền xanh là biến minh họa tính riêng bằng Fairy-Stockfish NNUE.\n- Lời bình do kênh tự viết, giọng đọc tổng hợp (TTS).\n\nBạn chọn ăn Xe hay né? Để lại đáp án trước khi xem lời giải.\nĐăng ký kênh Kỳ Đài Phong Vân để xem thêm ván AI đấu AI, khai cuộc và cờ thế.\n\n#CờTướng #CờThế #AIĐấuAI",
+      "tags": [
+        "cờ thế cờ tướng",
+        "các thế chiếu bí trong cờ tướng",
+        "chiếu bí cờ tướng",
+        "cờ thế hay",
+        "cờ tướng ai vs ai",
+        "cờ tướng máy tính",
+        "phân tích ván cờ tướng",
+        "bình luận cờ tướng",
+        "kỳ đài phong vân",
+        "fairy-stockfish",
+        "xiangqi ai",
+        "co tuong"
+      ],
+      "categoryId": "20",
+      "defaultLanguage": "vi",
+      "defaultAudioLanguage": "vi"
+    },
+    "status": {
+      "privacyStatus": "private",
+      "madeForKids": false,
+      "selfDeclaredMadeForKids": false,
+      "license": "youtube",
+      "embeddable": true,
+      "containsSyntheticMedia": false
+    }
+  },
+  "seo": {
+    "primary_keyword": "cờ thế cờ tướng",
+    "secondary_keywords": [
+      "các thế chiếu bí trong cờ tướng",
+      "chiếu bí cờ tướng",
+      "cờ thế hay",
+      "cờ tướng ai vs ai",
+      "cờ tướng máy tính",
+      "phân tích ván cờ tướng",
+      "bình luận cờ tướng"
+    ],
+    "search_intent": "Học cờ: khai cuộc, cờ thế và cách máy chấm từng phương án.",
+    "hashtags": [
+      "#CờTướng",
+      "#CờThế",
+      "#AIĐấuAI"
+    ],
+    "chapters": [
+      {
+        "seconds": 0,
+        "time": "0:00",
+        "title": "Câu đố Xe bỏ ngỏ"
+      },
+      {
+        "seconds": 115,
+        "time": "1:55",
+        "title": "Lời giải của máy"
+      },
+      {
+        "seconds": 196,
+        "time": "3:16",
+        "title": "Đổi mã mở màn"
+      },
+      {
+        "seconds": 263,
+        "time": "4:23",
+        "title": "Pháo đen săn tốt"
+      },
+      {
+        "seconds": 343,
+        "time": "5:43",
+        "title": "Đỏ mất dần tốt"
+      },
+      {
+        "seconds": 429,
+        "time": "7:09",
+        "title": "Pháo đỏ phá cung"
+      },
+      {
+        "seconds": 511,
+        "time": "8:31",
+        "title": "Quét tượng qua sông"
+      },
+      {
+        "seconds": 539,
+        "time": "8:59",
+        "title": "Tướng về trung lộ"
+      },
+      {
+        "seconds": 590,
+        "time": "9:50",
+        "title": "Xe vờn nhau"
+      },
+      {
+        "seconds": 626,
+        "time": "10:26",
+        "title": "Đổi xe cuối cùng"
+      },
+      {
+        "seconds": 667,
+        "time": "11:07",
+        "title": "Mã đen đơn độc"
+      },
+      {
+        "seconds": 718,
+        "time": "11:58",
+        "title": "Tướng đỏ dạo cung"
+      },
+      {
+        "seconds": 809,
+        "time": "13:29",
+        "title": "Mã đen vờn quanh"
+      },
+      {
+        "seconds": 842,
+        "time": "14:02",
+        "title": "Kỵ binh chiếu tướng"
+      },
+      {
+        "seconds": 890,
+        "time": "14:50",
+        "title": "Tốt đen áp sát"
+      },
+      {
+        "seconds": 983,
+        "time": "16:23",
+        "title": "Nước chiếu cuối"
+      },
+      {
+        "seconds": 1028,
+        "time": "17:08",
+        "title": "Tốt đỏ đi ngang"
+      },
+      {
+        "seconds": 1070,
+        "time": "17:50",
+        "title": "Hòa theo luật đếm"
+      }
+    ],
+    "playlist": "Kỳ Đài Phong Vân · Cờ tướng AI đấu AI",
+    "thumbnail_text": "CÓ DÁM ĂN XE?",
+    "pinned_comment": "Bạn chọn ăn Xe hay né? Để lại đáp án trước khi xem lời giải.",
+    "cta": "Đăng ký kênh Kỳ Đài Phong Vân để xem thêm ván AI đấu AI, khai cuộc và cờ thế.",
+    "keyword_research": {
+      "source": "YouTube Autocomplete (vi, VN)",
+      "date": "2026-12-17",
+      "note": "Gợi ý tìm kiếm thật, không có lượng tìm kiếm."
+    }
+  },
+  "facts": {
+    "red": "Xích Long",
+    "black": "Huyền Cơ",
+    "players_are": "tên vai của máy cờ (AI đấu AI)",
+    "result": "1/2-1/2",
+    "plies": 152
+  },
+  "file": {
+    "video": "B01_master.mp4",
+    "sha256": "cd3f748bda81222f54a1ff9170604057006892ae8e381bad345a4d2ef85d2817",
+    "seconds": 1101.0,
+    "duration": "18:21",
+    "resolution": "1920x1080",
+    "subtitles": "04_B01.srt",
+    "subtitles_sha256": "a407be58b5bc159d35980981325f45084d9f8b3f79d606796bde433084d20c31",
+    "thumbnail": "04_B01.jpg",
+    "thumbnail_sha256": "91547143cc381826352d6e48aaa9fe3ea39a8301b492998669eaa7534788dc9e",
+    "cover_ply": 44
+  },
+  "qa": {
+    "name_gate": "PASS",
+    "plies_checked": 152,
+    "min_audio_correlation": 0.9923,
+    "srt": {
+      "cues": 331,
+      "max_line": 42,
+      "max_lines": 2,
+      "min_seconds": 0.97,
+      "max_cps": 26.4,
+      "overlaps": 0,
+      "last_end": 1100.94,
+      "within_video": true
+    },
+    "package_name_gate": "PASS",
+    "title_chars": 56,
+    "description_chars": 1183,
+    "tags_chars": 229,
+    "thumbnail_ocr": "ền Cơ 2 £ ¬> / à=€3j _ CÓ DÁM ĂN XE? KỲ ĐÀI PHONG VÂN - AIĐẤU AI Huy"
+  },
+  "notes": {
+    "category": "Đề xuất 20 (Gaming); có thể chọn 27 (Education). CHỜ DUYỆT.",
+    "made_for_kids": "Đề xuất: không dành cho trẻ em. CHỜ DUYỆT.",
+    "synthetic_media": "Giọng đọc tổng hợp nhưng không mô phỏng người thật; đề xuất không bật nhãn nội dung chỉnh sửa/tổng hợp. CHỜ DUYỆT.",
+    "privacy": "Tải lên ở chế độ riêng tư; không tự đăng."
+  },
+  "blockers": [],
+  "post_publish": [
+    "Ghim bình luận: Bạn chọn ăn Xe hay né? Để lại đáp án trước khi xem lời giải.",
+    "Thêm vào playlist: Kỳ Đài Phong Vân · Cờ tướng AI đấu AI",
+    "End screen và cards trỏ tới tập kế tiếp đã công khai",
+    "Kiểm tra hiển thị, phụ đề và số liệu sau 24–72 giờ"
+  ],
+  "release": "REVIEW, chưa đăng",
+  "release_order": null
+}

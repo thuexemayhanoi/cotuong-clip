@@ -1,0 +1,22 @@
+{
+ "file": "TH10_master.mp4",
+ "sha256": "801b681089af10e3a3efdab37a1134c562d53bd85c6d3e16026b01c4119a84ce",
+ "names": 1,
+ "layers": {
+  "timeline_strings": 3302,
+  "TH10.json": 3302,
+  "srt_lines": 347,
+  "ocr_frames": 514,
+  "asr_segments": 317,
+  "asr_seconds": 1373.7
+ },
+ "hits": [],
+ "asr_text_sha256": "7844a24ced94f191ab703013a5f647ba611ec659d0fcc1a2fd0b890ecd7bd01e",
+ "status": "PASS",
+ "complete": true,
+ "seconds": 1143.2,
+ "tools": {
+  "ocr": "tesseract vie",
+  "asr": "faster-whisper base/small int8"
+ }
+}
