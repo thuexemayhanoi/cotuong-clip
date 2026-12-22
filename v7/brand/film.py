@@ -19,7 +19,8 @@ from v7.brand import theme
 
 FPS, W, H, FRAMES, CUT2D, BAR = 30, 1920, 1080, 300, 270, 66
 START = "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1"
-LEFT, TOP = (W - jade.width) // 2, (H - jade.height) // 2
+LEFT = (W - jade.width) // 2
+BASE, SMALL, MID = 968, .87, 430        # hàng chữ tên kênh; bàn thu nhỏ và tâm dọc của bàn ở khung kết
 LABEL = "MINH HỌA 3D"
 FLASH = (.92, .66, .42, .24, .12, .05)
 
@@ -69,8 +70,15 @@ def backdrop():
     return cv2.multiply(cv2.convertScaleAbs(im, alpha=.62), vignette(), scale=1 / 255)
 
 
+@lru_cache(None)
+def ground():
+    """Nền có dải tối phía dưới để tên kênh nổi rõ."""
+    v = np.interp(np.arange(H), [780, 900, H], [1, .42, .3])[:, None, None]
+    return np.uint8(backdrop() * v)
+
+
 def word(text, size):
-    """Chữ vàng kim có viền sẫm, trả về (màu BGR, độ phủ)."""
+    """Chữ vàng kim có viền sẫm, trả về (màu BGR, độ phủ, tâm ảnh cao hơn chân chữ bao nhiêu)."""
     f, pad = font(size, 1), 40
     x0, y0, x1, y1 = f.getbbox(text, stroke_width=6)
     w, h = x1 - x0 + 2 * pad, y1 - y0 + 2 * pad
@@ -79,12 +87,13 @@ def word(text, size):
     ImageDraw.Draw(face).text(at, text, font=f, fill=255)
     ImageDraw.Draw(edge).text(at, text, font=f, fill=255, stroke_width=6)
     glow = edge.filter(ImageFilter.GaussianBlur(16))
-    v = np.linspace(0, 1, h)[:, None]
-    ramp = np.stack([np.interp(v, [.2, .48, .52, .85], c) for c in ((168, 96, 60, 130), (236, 196, 152, 214), (255, 246, 214, 250))], -1)
+    foot = at[1] + f.getmetrics()[0]
+    v = ((np.arange(h) - foot) / (.72 * size) + 1)[:, None]      # 0 ở đỉnh chữ hoa, 1 ở chân chữ
+    ramp = np.stack([np.interp(v, [-.05, .47, .53, 1], c) for c in ((168, 96, 60, 130), (236, 196, 152, 214), (255, 246, 214, 250))], -1)
     a = np.array(face)[..., None] / 255
     e = np.array(edge)[..., None] / 255
     color = ramp * a + np.array([12, 20, 44]) * (1 - a)
-    return np.float32(color), np.float32(np.maximum(e, .75 * np.array(glow)[..., None] / 255))
+    return np.float32(color), np.float32(np.maximum(e, .75 * np.array(glow)[..., None] / 255)), foot - h / 2
 
 
 def rule(w=330, h=60):
@@ -101,11 +110,20 @@ def rule(w=330, h=60):
 
 @lru_cache(None)
 def title():
-    """(giây hiện, tâm x, tâm y, chữ): hai vế nằm hai bên bàn cờ, đóng xuống đúng ba nốt hiệu."""
-    x1, x2 = LEFT // 2, W - LEFT // 2
-    return [(9.25, x1, 700, word("KỲ", 122)), (9.25, x1, 852, word("ĐÀI", 122)),
-            (9.375, x2, 700, word("PHONG", 122)), (9.375, x2, 852, word("VÂN", 122)),
-            (9.5, x1, 962, rule()), (9.5, x2, 962, rule())]
+    """(giây hiện, tâm x, tâm y, chữ): tên kênh liền một dòng dưới bàn cờ, đóng xuống đúng ba nốt hiệu."""
+    size = 128
+    f, words = font(size, 1), ("KỲ ĐÀI", "PHONG", "VÂN")
+    gap = f.getlength(" ") + 8
+    wide = [f.getlength(w) for w in words]
+    x = (W - sum(wide) - gap * 2) / 2
+    end, out = W - x, []
+    for at, w, k in zip((9.25, 9.375, 9.5), words, wide):
+        color, alpha, foot = word(w, size)
+        out.append((at, x + k / 2, BASE + .36 * size - foot, (color, alpha)))
+        x += k + gap
+    for cx in ((W - end) / 2 + 6, (W + end) / 2 - 6):
+        out.append((9.5, cx, BASE, rule(int(W - end) - 70)))
+    return out
 
 
 @lru_cache(None)
@@ -149,8 +167,8 @@ def stamp(im, item, t):
     x, y = int(cx - w / 2), int(cy - h / 2)
     if t > 9.5:                                      # vệt sáng quét qua chữ vàng, trái sang phải
         yy, xx = np.mgrid[y:y + h, x:x + w].astype(np.float32)
-        band = np.exp(-((xx + .45 * (yy - 780) - (-150 + (t - 9.5) / .5 * (W + 200))) / 70) ** 2)[..., None]
-        c = np.minimum(255, c + band * (c > 90).all(-1, keepdims=True) * np.array([150, 120, 70]))
+        band = np.exp(-((xx + .45 * (yy - BASE) - (-150 + (t - 9.5) / .5 * (W + 200))) / 70) ** 2)[..., None]
+        c = np.minimum(255, c + band * np.clip((c[..., 2:] - 60) / 150, 0, 1) * np.array([105, 85, 50]))
     sx, sy = max(0, -x), max(0, -y)
     ex, ey = min(w, W - x), min(h, H - y)
     part = im[y + sy:y + ey, x + sx:x + ex]
@@ -168,12 +186,13 @@ def table(n):
         u = min(1, max(0, (k - wait + 2.5) / 3.5))
         if u > 0:
             drop(plate, (x, y), p, round(90 * (1 - u * u)))
-    im = backdrop().copy()
-    part = im[TOP:TOP + plate.height, LEFT:LEFT + plate.width]
-    part[:] = np.uint8(np.array(plate.convert("RGB"))[:, :, ::-1] * corners() + part * (1 - corners()))
-    z = 1 + .34 * (1 - ease(k / 11)) + .025 * k / 29
-    if z > 1.0005:
-        im = cv2.warpAffine(im, np.float32([[z, 0, W / 2 * (1 - z)], [0, z, H / 2 * (1 - z)]]), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    push = 1 + .025 * k / 29
+    z = SMALL * (push + .5 * (1 - ease(k / 11)))
+    im = cv2.warpAffine(ground(), np.float32([[push, 0, W / 2 * (1 - push)], [0, push, H / 2 * (1 - push)]]), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    m = np.float32([[z, 0, W / 2 - z * plate.width / 2], [0, z, MID - z * plate.height / 2]])
+    top = cv2.warpAffine(np.array(plate.convert("RGB"))[:, :, ::-1], m, (W, H), flags=cv2.INTER_LINEAR)
+    a = cv2.warpAffine(corners(), m, (W, H), flags=cv2.INTER_LINEAR)[..., None]
+    im = np.uint8(top * a + im * (1 - a))
     im = spark(im, t)
     for item in title():
         stamp(im, item, t)
