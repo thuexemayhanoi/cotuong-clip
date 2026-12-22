@@ -10,7 +10,7 @@
 5|A|Xe 1 bình 2, hai chiếc xe đứng đối diện nhau qua khẩu pháo Đen, mỗi bên giữ một đầu của lộ dọc.
 6|A|Mã 2 tiến 3, Đen dựng đủ thế bình phong với đôi mã đứng hai bên tốt đầu, một hàng rào rất khó phá.
 7|A|Tốt 3 tiến 1, Đỏ đẩy tốt bên phải, mở đường cho mã mình và chặn lối con mã Đen ở phía đối diện.
-8|A|Tốt 3 tiến 1, Đen đáp lại đúng kiểu ấy ở cánh bên kia, mở đường cho con mã bên trái của mình.
+8|A|Tốt 3 tiến 1, Đen đáp lại đúng kiểu ấy ở cánh bên kia, mở đường cho con mã đứng ngay sau lưng nó.
 9|A|Pháo 8 bình 7, khẩu pháo thứ hai của Đỏ dịch sang lộ tượng, nấp sau con tốt nhà mà ngắm con tốt Đen vừa lên.
 10|A|Sĩ 4 tiến 5, Đen khép cung tướng, để ngỏ con tốt đang bị ngắm và làm chắc trung lộ trước.
 11|A|Mã 8 tiến 9, mã trái của Đỏ ra biên nhường đường cho xe; máy thì thích Xe 9 tiến 1 đi trước hơn.
