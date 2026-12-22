@@ -273,7 +273,7 @@ Mọi tài sản trong video V6 phải có nguồn và quyền rõ ràng. Không
 | Fairy-Stockfish NNUE | Bản đã cài từ CP trước (ngoài Git) | GPL-3.0 (công cụ phân tích, không phân phối kèm) | Số liệu đánh giá trên bảng phải |
 | Khung xương, công cụ điêu khắc, hạt FX | Mã covua-clip V3.1 của chủ kênh, chép sang (không sửa repo gốc) | Mã của chủ kênh | `rig.js`, `sculpt.js`, `fx.js` |
 | Mô hình 7 loại quân, chiến trường, động tác | Sinh thủ tục bằng mã, do Claude API viết theo đặc tả `v6/prompts/` | Mã của chủ kênh | Không tải mô hình ngoài |
-| Hiệu ứng âm thanh (trống, vó ngựa, xe, giáp, kiếm, nỏ, máy bắn đá, gió cờ, quân xa, voi, nước) | Tổng hợp bằng numpy trong `v6/sfx.py` | Mã của chủ kênh | Không dùng mẫu thu âm |
+| Hiệu ứng âm thanh (trống, vó ngựa, xe, giáp, kiếm, nỏ, máy bắn đá, gió cờ, quân xa, voi, nước) | Tổng hợp bằng numpy trong `v6/sfx.py`; ngựa hí, lính hò, xe lăn trong `v7/battle_sound.py` | Mã của chủ kênh | Không dùng mẫu thu âm |
 | Nhạc nền phong cách cổ phong | Bản mix V5 (`cache/v5/<mã>.wav`), tổng hợp nguyên bản ở các CP trước | Mã của chủ kênh | Không dùng nhạc ngoài |
 | Giọng MC | Preset VieNeu-TTS nội bộ (CP trước) | Apache-2.0 (mô hình), giọng tổng hợp | Không đọc hay hiện tên MC (cổng namegate) |
 | Kỳ phổ TH01 | Ván lịch sử, đối chiếu 3 nguồn ở CP trước | Dữ kiện ván cờ (sự kiện), không sao chép bình luận của nguồn | Không bịa lời kỳ thủ |

@@ -15,3 +15,9 @@ Ngày 21/12/2026. Nền CP07 `87a1d3f0acf0ba0ff818f8241ae874e4eb2dd2bc`. Không 
 
 ## Hướng dẫn
 Dựng từ plan mới bằng tuyến sản xuất hiện tại, để mixer tạo `sound_profile=CP08` và ghi timeline trước khi dựng trái. Không ghép mây vào timeline không có profile. Cổng XQW1 phải dùng registry/chủ sở hữu gốc; máy QA không có cấu hình gốc, chỉ tạo bản REVIEW nội bộ; không tải MP4/WAV lên Git, không xuất bản. Cần duyệt nghe trên điện thoại và QA toàn tập trước phát hành.
+
+## Cập nhật 22/12/2026 · tiếng trận cho nước ăn quân
+- Chủ kênh nghe bản thử và chọn, yêu cầu giảm 40% âm lượng. Mã: `v7/battle_sound.py` (`VOLUME = 0.6`), `match_effects` gọi cho mọi nước ăn quân của ván thật. Nước không ăn quân, nhánh biến và Shorts giữ như cũ.
+- Mã: vó phi, ngựa hí, gươm. Tượng: voi rống, giậm đất. Tốt, Sĩ, Tướng: lính hò, gươm, khiên. Xe: bánh lăn, vó, ngựa hí. Pháo: bật cần, đá nổ dội, lính hò. Tất cả có trống ở điểm chạm khung 16 và gió, quân xa làm nền tối đa 5 giây.
+- Lớp này nhường lời khoảng 4 dB khi MC nói (`UNDER_VOICE`), không phải còn 27% như Foley CP08. Đo trên 5 câu đọc thật qua `klib.score.mix`: tiếng trận thấp hơn lời 8,5–11,5 dB trong 2 giây đầu (trước đây 17–28 dB).
+- Chỉnh to nhỏ: đổi `VOLUME` rồi phối lại tập (WAV và timeline tạo cùng lúc).
