@@ -49,7 +49,8 @@ def visual_key(raw, extra=()):
     from film import font
 
     files = ["klib/parallel.py", "klib/studio.py", "klib/stage.py", "klib/copyright_guard.py",
-             "klib/render_cache.py", "film.py", "engine.py", "jade.py", "assets/rig.webp", "assets/hall.jpg"]
+             "klib/move_cue.py", "klib/render_cache.py", "film.py", "engine.py", "jade.py",
+             "assets/rig.webp", "assets/hall.jpg"]
     return key({f: digest(ROOT / f) for f in [*files, *extra]},
                [digest(font(24, i).path) for i in range(3)], PIL.__version__, np.__version__,
                av.__version__, av.library_versions, hashlib.sha256(raw).hexdigest() if raw else None)

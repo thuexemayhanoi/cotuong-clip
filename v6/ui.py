@@ -11,7 +11,8 @@ from PIL import Image, ImageDraw
 
 from engine import legal
 from film import font, label, gold, cream
-from klib.studio import table, caption, note, HIT, COL, BRANCH
+from klib.move_cue import move_landed, split_at_landing
+from klib.studio import table, draw_landscape_subtitle, note, HIT, COL, BRANCH
 
 W, H = 1920, 1080
 HOLE = (8, 10, 568, 922)            # 3D battle panel: 560 x 912 at (8, 10)
@@ -263,6 +264,8 @@ class UI:
         alert = None
         if var and s.get("move") and landed:
             move_text = note(s["before"], s["move"])
+            if s.get("check"):
+                alert = ("CHIẾU TƯỚNG", "#a3201a") if legal(s["after"]) else ("CHIẾU BÍ", "#7d0d0d")
         elif row:
             move_text = note(row["before"], row["move"])
             if row["check"]:
@@ -302,10 +305,9 @@ class UI:
             ctx = self.panel_ctx(idx, s, landed)
             draw_panel(d, ctx)
             battle_caption(d, ctx)
-            # subtitles (same line breaking as V5)
-            lines, z = caption(s["text"])
-            for i, line in enumerate(lines):
-                label(d, 960, 1003 + int((i - (len(lines) - 1) / 2) * z * 1.23), line, z, cream)
+            # Share the master landing-frame gate with the move label (V5 line wrapping).
+            if landed:
+                draw_landscape_subtitle(d, s["text"])
             self._panel_cache = {key: im}      # one scene at a time is enough
         return self._panel_cache[key]
 
@@ -318,7 +320,7 @@ class UI:
         while f < f1:
             idx, s = self.scene_at(f)
             h = f - s["from_frame"]
-            landed = (not s.get("move")) or h >= HIT
+            landed = move_landed(s, f, HIT)
             if idx not in boards:
                 boards = {idx: (table(s), None)}
             at, end = boards[idx]
@@ -331,6 +333,7 @@ class UI:
             else:
                 board_im = at(h)
                 n = 1
+            n = split_at_landing(s, f, n, HIT)
             im = self.panel_image(idx, s, landed).copy()
             im.paste(board_im, BOARD_XY)
             yield im, n
