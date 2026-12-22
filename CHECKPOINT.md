@@ -1,3 +1,9 @@
+# GỘP NHÁNH • 22/12/2026 • `main` gồm đủ V6, V7 CP08, Shorts khai cuộc và phụ đề theo nước • Chủ kênh yêu cầu gộp
+- Đã gộp `pilot-portrait-move-cue`, `codex/v7-han-so-cinema` (CP07–CP08) và `codex/opening-shorts-20261221` (lô 01–03) vào `main`. Hai chỗ trùng ở `klib/studio.py` và `klib/parallel.py`: giữ cả hai phần. Từ nay làm việc trên `main`.
+- **Thay đổi khi dựng mới phim dài:** có 2 giây giông mở trận, tiếng đánh trận theo quân, và phụ đề của câu gắn với nước đi chỉ hiện khi quân đã đáp (`hit_frame`, trễ 16 khung) để không lộ kết quả. Dựng lại LD01–LD03 sẽ mang cả ba thay đổi, không chỉ ô 3D.
+- Đã kiểm: 156 kiểm thử Python, 8 kiểm thử Node; dựng thử 150 khung LD03 lượt 73 đủ ba khung và tiếng; khung 60 của cảnh mở sạch mây; nhãn "ĐANG ĐI QUÂN" đổi đúng khi quân đáp ở bản dọc.
+- **Chưa làm:** chưa dựng trọn tập nào bằng bản gộp; chủ kênh chưa nghe duyệt tiếng CP08; 48/57 Shorts Matrix chưa dựng. Không đăng.
+
 # LDT-CP11 • 22/12/2026 • Ô 3D cột trái đổi sang góc "bàn cờ vua" • Chủ kênh duyệt mẫu tĩnh và yêu cầu hợp nhất
 - Lý do: chủ kênh thấy ô 3D khó theo dõi. Nay máy đặt cao, đứng yên, thấy trọn bàn ô kem và nâu; vệt vàng chỉ đường đi, đế đỏ/xanh phân phe, vòng đỏ khi chiếu; ăn quân thì tiến nhẹ rồi lùi về. Bàn 2D V5, bảng máy chấm, quân 3D, đòn đánh, tiếng và nhịp không đổi.
 - Mã: `v6/web/battle/js/boardView.js`, sân `hanso_ban`, `klib.ldt.left_episode` (hậu tố `_ban1`). Trở lại mẫu B: `XQ_LEFT3D=can`.
