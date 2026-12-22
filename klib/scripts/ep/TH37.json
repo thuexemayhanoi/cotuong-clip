@@ -1,0 +1,268 @@
+{
+ "code": "TH37",
+ "source": "history/TH37",
+ "history": "TH37",
+ "brand": "Tam Hùng Kỳ Đài",
+ "title": "Hồ Tư lệnh Hồ Vinh Hoa và ván hòa đầy sóng gió trước Vương Gia Lương",
+ "opening": "",
+ "seconds": [
+  900,
+  1790
+ ],
+ "want": 1506,
+ "chapters": {
+  "0": "Ván hòa, đội vô địch",
+  "7": "Hai bên dàn trận",
+  "13": "Mã đổi mã giữa bàn",
+  "20": "Tốt Đen mở lối",
+  "26": "Cuộc đua trên cột trống",
+  "31": "Đổi cặp xe",
+  "38": "Xe Đen vào cột sĩ",
+  "44": "Hai sai lầm liền nhau",
+  "52": "Dọn sạch mã và pháo",
+  "60": "Pháo góc bàn",
+  "69": "Xe đuổi pháo",
+  "80": "Tốt Đen vào cung",
+  "89": "Pháo đổi sĩ"
+ },
+ "windows": [
+  [
+   13,
+   15
+  ],
+  [
+   35,
+   37
+  ],
+  [
+   45,
+   47
+  ],
+  [
+   52,
+   57
+  ],
+  [
+   82,
+   86
+  ],
+  [
+   90,
+   92
+  ]
+ ],
+ "branches": {
+  "13": {
+   "line": [
+    "g4g5",
+    "h5h4"
+   ],
+   "text": [
+    "Máy thích Tốt 3 tiến 1 hơn, quân tốt sang sông và húc thẳng vào sườn xe Đen.",
+    "Đen đáp Xe 8 tiến 1 né xuống, còn Đỏ giữ được phần hơn khá rõ."
+   ],
+   "back": "Ván thật chọn con đường gay gắt hơn, cho mã xông vào giữa."
+  },
+  "21": {
+   "line": [
+    "g4g5",
+    "e7g5"
+   ],
+   "text": [
+    "Phương án của máy là Tốt 3 tiến 1, ăn luôn quân tốt vừa đưa tới tận miệng.",
+    "Đen đáp Tượng 5 tiến 7 bắt lại, trung lộ của Đen vắng đi một quân canh."
+   ],
+   "back": "Trở lại ván thật, xe Đỏ nhấc lên trước, nhường Đen quyền ăn tốt."
+  },
+  "26": {
+   "line": [
+    "h5g5",
+    "g0e2"
+   ],
+   "text": [
+    "Máy muốn Xe 8 bình 7, đưa xe ra đứng sau lưng quân tốt để cùng giữ một cột.",
+    "Đỏ đáp Tượng 3 tiến 5 vá trung lộ, và khoảng cách giữa hai bên vẫn rất nhỏ."
+   ],
+   "back": "Còn trên bàn cờ thật, quân tốt đã bước ngang ra che cho xe."
+  },
+  "28": {
+   "line": [
+    "g9e7",
+    "g1g6"
+   ],
+   "text": [
+    "Nếu lên bằng con tượng đang bị ngắm, tức Tượng 7 tiến 5, thì chưa gỡ hết mối lo.",
+    "Đỏ đáp Xe 3 tiến 5, và máy chấm phần hơn cho Đỏ tăng lên gấp mấy lần."
+   ],
+   "back": "Ván thật chọn đúng con tượng, nên cửa nhà Đen vẫn vững."
+  },
+  "37": {
+   "line": [
+    "b4b1",
+    "a9d9"
+   ],
+   "text": [
+    "Thử hình dung Đỏ không bắt lại xe mà lui Pháo 8 thoái 3.",
+    "Đen đáp Xe 1 bình 4, còn nguyên cả đôi xe, và ván cờ coi như ngã ngũ."
+   ],
+   "back": "Tất nhiên ván thật không có chuyện ấy, xe đổi xe sòng phẳng."
+  },
+  "44": {
+   "line": [
+    "i6i5",
+    "h4h7"
+   ],
+   "text": [
+    "Một nước chờ như Tốt 9 tiến 1 cũng đủ để Đen giữ thế cờ trong tầm tay.",
+    "Đỏ đáp Pháo 2 tiến 3 phản công, và máy vẫn chấm Đen nhỉnh hơn một chút."
+   ],
+   "back": "Ván thật thì con tượng đã rời khỏi chỗ canh cung."
+  },
+  "45": {
+   "line": [
+    "g6g9",
+    "i7e7"
+   ],
+   "text": [
+    "Cơ hội nằm ở Xe 3 tiến 3, xe chạy thẳng xuống đáy ăn con tượng không ai giữ.",
+    "Đen đáp Pháo 9 bình 5 phản đòn ở trung lộ, song Đỏ vẫn hơn rõ."
+   ],
+   "back": "Trên bàn cờ thật, chiếc xe chỉ tiến có một ô."
+  },
+  "47": {
+   "line": [
+    "g7c7",
+    "g5e7"
+   ],
+   "text": [
+    "Nếu tham con mã mà đi Xe 3 bình 7, Đỏ sẽ sập một cái bẫy rất đẹp.",
+    "Đen đáp Tượng trước thoái 5, tượng thành ngòi cho pháo biên bắn xe, Đỏ thua thiệt nặng."
+   ],
+   "back": "Vì thế nước đúng là ăn pháo trước, còn mã tính sau."
+  }
+ },
+ "pauses": {
+  "15": 5,
+  "28": 5,
+  "37": 5,
+  "47": 5
+ },
+ "engine_panel": true,
+ "pace": {
+  "classes": {
+   "1": "opening",
+   "2": "opening",
+   "3": "opening",
+   "4": "opening",
+   "5": "opening",
+   "6": "opening",
+   "7": "opening",
+   "8": "opening",
+   "9": "opening",
+   "10": "opening",
+   "11": "opening",
+   "12": "opening",
+   "13": "key",
+   "14": "middle",
+   "15": "key",
+   "16": "middle",
+   "17": "middle",
+   "18": "middle",
+   "19": "middle",
+   "20": "middle",
+   "21": "key",
+   "22": "middle",
+   "23": "middle",
+   "24": "key",
+   "25": "middle",
+   "26": "key",
+   "27": "key",
+   "28": "key",
+   "29": "middle",
+   "30": "middle",
+   "31": "middle",
+   "32": "middle",
+   "33": "middle",
+   "34": "middle",
+   "35": "middle",
+   "36": "middle",
+   "37": "key",
+   "38": "middle",
+   "39": "middle",
+   "40": "middle",
+   "41": "middle",
+   "42": "middle",
+   "43": "middle",
+   "44": "key",
+   "45": "key",
+   "46": "middle",
+   "47": "key",
+   "48": "middle",
+   "49": "middle",
+   "50": "middle",
+   "51": "middle",
+   "52": "key",
+   "53": "middle",
+   "54": "middle",
+   "55": "middle",
+   "56": "middle",
+   "57": "middle",
+   "58": "middle",
+   "59": "middle",
+   "60": "key",
+   "61": "middle",
+   "62": "middle",
+   "63": "middle",
+   "64": "middle",
+   "65": "middle",
+   "66": "middle",
+   "67": "middle",
+   "68": "middle",
+   "69": "middle",
+   "70": "middle",
+   "71": "middle",
+   "72": "middle",
+   "73": "middle",
+   "74": "middle",
+   "75": "middle",
+   "76": "middle",
+   "77": "middle",
+   "78": "middle",
+   "79": "middle",
+   "80": "middle",
+   "81": "middle",
+   "82": "key",
+   "83": "middle",
+   "84": "middle",
+   "85": "middle",
+   "86": "middle",
+   "87": "middle",
+   "88": "middle",
+   "89": "middle",
+   "90": "middle",
+   "91": "middle",
+   "92": "middle",
+   "93": "key"
+  },
+  "seconds": {
+   "opening": [
+    5,
+    8
+   ],
+   "middle": [
+    10,
+    20
+   ],
+   "key": [
+    20,
+    40
+   ]
+  },
+  "mode": "standard",
+  "words": {
+   "opening": 22,
+   "middle": 55,
+   "key": 115
+  }
+ }
+}
