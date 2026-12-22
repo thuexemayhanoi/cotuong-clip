@@ -229,7 +229,7 @@
 68|B|Hai quân tốt lướt qua nhau giữa dòng, ai đi đường nấy.
 69|A|Xe 9 bình 1, xe Đỏ chạy ngang cả bàn, trở lại cột biên để nhìn xuống khẩu pháo trong góc.
 69|B|Máy thích Tốt 9 tiến 1 hơn, vì quân tốt biên của Đỏ vừa mất người trông.
-69|A|Khẩu pháo ấy ngồi ở đáy đã lâu, Đỏ muốn một lần cho xong chuyện với nó.
+69|A|Khẩu pháo ấy ngồi ở đáy đã lâu, đây là lần đầu nó bị hỏi thăm.
 70|A|Pháo 9 bình 8, khẩu pháo nhích sang một ô, đứng sát bên pháo Đỏ.
 70|A|Nó không rời hàng đáy, vì sức ép lên tướng Đỏ nằm cả ở hàng ấy.
 70|B|Một bước rất ngắn, mà nhiệm vụ của nó vẫn giữ nguyên.
