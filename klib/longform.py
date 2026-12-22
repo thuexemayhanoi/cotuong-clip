@@ -27,6 +27,7 @@ from .excerpt import cue
 from .story import screen, segment
 from .mix import TONES, SHARE, tag, words
 from .vo import MC
+from .ldseries import TH, teaser
 
 EP = Path(__file__).parent / "scripts" / "ep"
 NAMES = {"K": "Tướng", "A": "Sĩ", "B": "Tượng", "N": "Mã", "R": "Xe", "C": "Pháo", "P": "Tốt"}
@@ -37,6 +38,8 @@ DEEP_NODES = 3_000_000
 LIMITS = dict(chapters=18, windows=6, width=5, branches=12, arts=8)
 # Nhịp bình luận (giây mỗi lượt) cho loạt Lâm Dịch Tiên: khai cuộc 5–8, trung cuộc 10–20, nước then chốt 20–40.
 PACE = {"opening": (5, 8), "middle": (10, 20), "key": (20, 40)}
+# Nhịp gọn cho ván quá dài (TH21–TH38, xem ldt.budget): giữ nguyên khai cuộc, rút trung cuộc và then chốt để cả ván vừa 30 phút.
+PACE_COMPACT = {"opening": (5, 8), "middle": (5, 12), "key": (10, 24)}
 WPS = 4.37  # tốc độ đọc Hải Đăng đo trên PV01M
 SECONDS = (930, 1170)  # ước lượng phải nằm trong khoảng này trước khi tổng hợp giọng
 HISTORY_SECONDS = (900, 1800)  # Tam Hùng Kỳ Đài: tập 15–30 phút, hồ sơ tập chọn khoảng hẹp hơn
@@ -184,6 +187,13 @@ def history_mode(g):
     return g.get("mode") == "history"
 
 
+def pace_range(data):
+    """Khoảng giây từng loại nước của một tập. Chỉ có hai bộ số ở trên; hồ sơ tập chọn bộ, không tự đặt số."""
+    mode = (data.get("pace") or {}).get("mode", "standard")
+    require(mode in ("standard", "compact"), ("Chế độ nhịp", mode))
+    return PACE_COMPACT if mode == "compact" else PACE
+
+
 def seconds_range(data):
     low, high = data.get("seconds") or (HISTORY_SECONDS if data.get("history") else SECONDS)
     bound = HISTORY_SECONDS if data.get("history") else (min(SECONDS[0], low), max(SECONDS[1], high))
@@ -292,6 +302,8 @@ def history_facts(data, g):
             parts.append(f"chiêu có thể gọi tên: {arts[k][0]} ({arts[k][1]})")
         if k == n:
             parts.append(f"hết kỳ phổ: {result}")
+            if h["id"] in TH.codes and teaser(h["id"]):
+                parts.append(f"ván của tập sau (chỉ dùng ở câu dẫn cuối, không nói kết quả): {teaser(h['id'])}")
         out[k] = "; ".join(parts)
     if deep_folder(data).exists():
         for k, text in survey_facts(data, g).items():
@@ -696,6 +708,7 @@ def build(code):
     branches = {int(k): v for k, v in data["branches"].items()}
     pauses = {int(k): int(v) for k, v in data.get("pauses", {}).items()}
     pace = {int(k): v for k, v in (data.get("pace") or {}).get("classes", {}).items()}
+    limits = pace_range(data)
     scenes = []
     for r in [dict(ply=0, after=g["start"])] + rows:
         n = r["ply"]
@@ -732,7 +745,7 @@ def build(code):
             scenes.append(c)
         if n in pace:
             # Nhịp tối thiểu theo loại nước (khai cuộc / trung cuộc / then chốt); score.mix đệm tối đa 2,5 giây.
-            scenes[-1].update(pace_min=PACE[pace[n]][0] * 30, pace_from=first, pace_class=pace[n])
+            scenes[-1].update(pace_min=limits[pace[n]][0] * 30, pace_from=first, pace_class=pace[n])
     plan = dict(
         source=data["source"],
         players=g["players"],

@@ -31,6 +31,7 @@ CACHE_DIR = ROOT / "cache" / "v6" / "claude"
 
 # USD / 1 triệu token (bảng giá API trực tiếp, bản cache 2026-11). cache_write = ghi 5 phút (1,25× giá vào).
 PRICING = {
+    "claude-opus-5-6": {"input": 4.00, "output": 20.00, "cache_write": 5.00, "cache_read": 0.20},
     "claude-opus-5-5": {"input": 4.00, "output": 20.00, "cache_write": 5.00, "cache_read": 0.20},
     "claude-sonnet-5-5": {"input": 2.00, "output": 10.00, "cache_write": 2.50, "cache_read": 0.10},
     "claude-haiku-5-5": {"input": 0.10, "output": 0.50, "cache_write": 0.125, "cache_read": 0.01},
@@ -42,6 +43,11 @@ MODEL_FOR = {
     "review": "claude-sonnet-5-5",
     "simple": "claude-haiku-5-5",
 }
+# Model có dự phòng phía máy chủ khi bộ lọc an toàn từ chối (fallbacks="default").
+FALLBACK = ("claude-opus-5-6", "claude-opus-5-5", "claude-sonnet-5-5")
+# HTTP 200 nhưng không có kết quả dùng được: từ chối, hoặc đầu ra không khớp schema.
+BAD_STOP = {"refusal": "yêu cầu bị từ chối (refusal)",
+            "schema_enforcement_failed": "đầu ra không khớp schema (schema_enforcement_failed)"}
 MAX_IMAGE_TOKENS = 4784  # trần token ảnh mỗi ảnh (tầng độ phân giải cao)
 
 
@@ -200,7 +206,7 @@ def ask(task: str, system: str, content, *, max_tokens: int = 16000, effort: str
         anthropic, client = _client()
         t0 = time.time()
         try:
-            if model in ("claude-opus-5-5", "claude-sonnet-5-5"):
+            if model in FALLBACK:  # các model này tự suy nghĩ: không gửi thinking hay budget_tokens
                 with client.beta.messages.stream(betas=["server-side-fallback-2026-07-01"], fallbacks="default", **request) as s:
                     msg = s.get_final_message()
             else:
@@ -226,8 +232,8 @@ def ask(task: str, system: str, content, *, max_tokens: int = 16000, effort: str
             res = _reservations()
             res.pop(rid, None)
             RESERVE.write_text(json.dumps(res))
-    if stop == "refusal":
-        raise ApiUnavailable("yêu cầu bị từ chối (refusal)")
+    if stop in BAD_STOP:
+        raise ApiUnavailable(BAD_STOP[stop])
     if use_cache and stop in ("end_turn", "stop_sequence"):
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
         cache_file.write_text(json.dumps({"text": text, "model": served, "usage": usage, "stop_reason": stop}, ensure_ascii=False))

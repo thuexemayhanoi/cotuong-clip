@@ -19,6 +19,7 @@ from .audit import require
 from .namegate import hits, strings, ocr
 from .seopack import cues, srt, check_srt, thumbnail, chapters, tags_within, tag_chars, clock, RESULT, voiced_ascii
 from .longform import notation
+from .ldseries import series
 from film import font, label, gold, cream
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -38,8 +39,9 @@ BOARD = (540, 4, 1380, 932)      # vùng bàn cờ trong khung 1920×1080 của 
 W, H = 1080, 1920
 
 
-def editorial():
-    return json.loads((WORK / "seo.json").read_text())
+def editorial(code="LD01"):
+    """Biên tập SEO của loạt chứa mã này."""
+    return json.loads((WORK / series(code).seo).read_text())
 
 
 def record_of(code):
