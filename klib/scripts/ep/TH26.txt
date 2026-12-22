@@ -1,4 +1,4 @@
-0|A|Có một người chưa từng vô địch cá nhân toàn quốc, vậy mà lại thường thắng những nhà vô địch.
+0|A|Có một người chưa từng vô địch cá nhân toàn quốc, vậy mà lại từng thắng không ít nhà vô địch.
 0|A|Người ấy là Vương Gia Lương, hôm nay cầm Đen, gặp Hồ Vinh Hoa cầm Đỏ.
 0|B|Ván đấu có thật, năm 1964, kho kỳ phổ ghi nhãn giải 5 tỉnh thành.
 0|A|Đỏ sẽ hơn trước, Đen sẽ đổi được thế, và chuyện ấy diễn ra trên một con đường rất dài.
@@ -103,7 +103,7 @@
 44|C|Con tốt đầu bây giờ đã có con mã trông giùm, nên chiếc xe mới được tự do.
 45|B|Xe 7 bình 9, xe Đỏ quét ngang ăn thêm con tốt biên, Đen còn 2 tốt.
 45|C|Đỏ còn 4 tốt, gấp đôi phía bên kia!
-45|B|Người kiên nhẫn hơn sẽ chọn Xe 7 bình 8, khóa con mã đáy của Đen trước, tốt thì ăn sau cũng được.
+45|B|Người kiên nhẫn hơn sẽ chọn Xe 7 bình 8, dọa con mã đáy của Đen trước, tốt thì ăn sau cũng được.
 46|B|Xe 6 bình 2, xe Đen trượt ngang sang lộ mã, nhìn xuống khẩu pháo Đỏ đang không ai bảo vệ.
 46|B|Mất tốt thì đòi lại bằng nhịp đi, đó là cách bên kém quân thường dùng để giữ thăng bằng.
 47|B|Pháo 8 tiến 3, pháo Đỏ không chạy ngang mà tiến lên bờ sông, chỗ có con mã nhà đỡ lưng.
@@ -114,7 +114,7 @@
 49|A|Hơn tốt nhưng quân Đỏ vẫn phải chạy theo từng lời dọa, cái lợi chưa kịp biến thành thế trận.
 50|A|Mã 2 tiến 3, con mã đáy của Đen quay lại trận, vừa thoát khỏi tầm pháo vừa đuổi luôn xe Đỏ.
 50|B|Mới vài nhịp trước nó còn nằm bẹp ở góc nhà, giờ đã là quân đi đòi nợ.
-51|A|Xe 9 bình 6, xe Đỏ trượt sang lộ sĩ, áp vào ngay cạnh cung, nhìn được cả hai con sĩ Đen.
+51|A|Xe 9 bình 6, xe Đỏ trượt sang lộ sĩ, đứng hẳn trong cung Đen, nhìn được cả hai con sĩ.
 51|A|Hai con sĩ ấy đỡ nhau nên chưa ăn được, song cung Đen luôn phải để ý tới vị khách này.
 52|A|Mã 7 tiến 6, con mã còn lại của Đen nhảy lên bờ sông, chân đã với tới con tốt đầu của Đỏ.
 52|B|Đen kém đôi tốt, bù lại quân nào cũng đang ra trận, và đó là vốn liếng thật sự của họ.
@@ -283,7 +283,7 @@
 120|B|Bàn cờ có lúc như thế, vị tướng cũng thành một người lính gác.
 121|A|Mã 8 thoái 6, con mã Đỏ quay về giữa bàn, dọa con tượng của Đen, đúng nước máy chọn.
 121|A|Xe ghim khẩu pháo, mã ngắm con tượng, Đỏ vẫn còn đòn nếu Đen sơ sẩy.
-122|A|Mã 3 thoái 5, mã Đen lùi vào trước cung Đỏ, và máy gọi đây là sai lầm.
+122|A|Mã 3 thoái 5, mã Đen lùi vào giữa cung Đỏ, đứng ngay trước con sĩ, và máy gọi đây là sai lầm.
 122|A|Lùi như vậy, con mã rời khỏi ô khống chế tướng, Đỏ có thêm một hơi để thở.
 122|B|Nước máy chờ là Xe 9 tiến 2, xe xuống đáy chiếu ngay khi con mã còn đứng ở chỗ hiểm.
 122|A|May cho Đen, phần hơn đã đủ dày để chịu được một nhịp chậm.
