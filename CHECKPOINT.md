@@ -1,11 +1,11 @@
-# LDT-CP20 • 23/12/2026 • Bàn 3D cột trái bỏ ô xen kẽ kiểu cờ vua • Chờ chủ kênh chọn mẫu
+# LDT-CP20 • 23/12/2026 • Bàn 3D cột trái bỏ ô xen kẽ kiểu cờ vua • Chủ kênh duyệt ngày 23/12/2026, dựng cả 18 tập
 - Yêu cầu của chủ kênh sau khi xem TH21: bàn bên trái nhìn như bàn cờ vua, intro ổn hơn, sửa trong repo.
 - Mặc định mới: sân `hanso_san`, nền đất đá như INTRO KÊNH, đường kẻ đen đậm. Mẫu thứ hai: `XQ_LEFT3D=ngoc`, nền xanh ngọc như bàn 2D. Dáng quân, góc máy, đòn đánh, nhịp và bàn 2D không đổi.
 - Quân 3D cột trái sơn lại theo quân của intro: màu trầm, mặt lì, không phủ bóng (`BAN_LI` trong `boardUnits.js`, đế quân trong `boardView.js`). `BAN` giữ nguyên vì mã dựng intro dùng.
 - Bớt chữ theo yêu cầu của chủ kênh: trên đầu chỉ còn một nhãn tiếng Việt của quân đang đi, bỏ nhãn quân bị ăn. Chữ Hán trên quân 3D đổi từ bảng vuông lớn sang vòng tròn ngà nhỏ, mực đậm, cùng kiểu với bàn 2D. Chữ 楚河 漢界 giữ nguyên.
 - Bàn 2D ở giữa: chủ kênh yêu cầu chữ quân dễ đọc, nét nhỏ hơn. `jade.py` đổi từ Noto Serif Bold tô viền sang Noto Sans CJK Medium, không viền. Màu, quân, đường kẻ, luật giữ nguyên. Áp dụng cho mọi video dựng mới.
 - Mã: `v6/web/battle/js/battlefield.js`, `BOARD3D` trong `klib/ldt.py`; hậu tố bộ nhớ đệm `_ban3`, `_ngoc1`.
-- **Chưa làm:** mới có ảnh tĩnh và clip mẫu 10 giây (lượt 10–11 của TH21, ID XQ-00001002, đã gửi chủ kênh chờ duyệt), chưa dựng tập nào với nền và quân mới. TH21 đã giao vẫn là nền cũ. Không đăng.
+- **Chưa làm:** mới có ảnh tĩnh và clip mẫu 10 giây (lượt 10–11 của TH21, ID XQ-00001002, chủ kênh đã duyệt), chưa dựng tập nào với nền và quân mới. TH21 đã giao vẫn là nền cũ. Không đăng.
 
 # LDT-CP19 • 22/12/2026 • Gộp nốt PR #2, đồng bộ luật nguồn kỳ phổ vào AGENTS.md • Chủ kênh yêu cầu
 - PR #2 (17/12, chặn tên MC) đã được `klib/namegate.py` thay bằng bản mạnh hơn. Gộp nhánh theo bản `main`, không giữ `klib/public_guard.py` để khỏi có hai cổng. Lấy lại một điểm hay: `longform check` bắt tên MC ngay ở kịch bản và hồ sơ tập.
