@@ -3,6 +3,7 @@ import cv2
 from PIL import ImageFilter
 cv2.setNumThreads(2)
 rng=np.random.default_rng(27)
+CHU_QUAN='/usr/share/fonts/opentype/noto/NotoSansCJK-Medium.ttc'
 def texture():
  y,x=np.mgrid[:930,:840]
  a=(.68+.34*np.cos((x-400)/340)*np.cos((y-380)/380))
@@ -36,7 +37,8 @@ def disc(c):
   d.ellipse((90-r,90-r,90+r,90+r),fill=col)
  d.arc((10,10,170,170),185,306,'#fff5ce',5)
  s='車馬炮仕相兵帥車馬砲士象卒將'['RNCABPKrncabpk'.index(c)]
- for y,col in [(87,'#fff8cd'),(84,ink)]:d.text((90,y),s,font=font(97,2),anchor='mm',fill=col,stroke_width=1)
+ # Nét đều, mảnh hơn, không tô viền để chữ không dính nét khi xem trên điện thoại (chủ kênh, 23/12/2026).
+ d.text((90,86),s,font=ImageFont.truetype(CHU_QUAN,92),anchor='mm',fill=ink)
  return im.resize((90,90),Image.Resampling.LANCZOS)
 shadow=Image.new('RGBA',(110,110));ImageDraw.Draw(shadow).ellipse((12,15,99,103),fill='#081016cb');shadow=shadow.filter(ImageFilter.GaussianBlur(4))
 def drop(im,xy,c,lift=0):

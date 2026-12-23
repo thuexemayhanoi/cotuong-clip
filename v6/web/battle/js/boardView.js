@@ -5,7 +5,7 @@ import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { sqToVec, smooth, seg, clamp, FILES } from './util.js';
 import { UNIT_NAMES, SIDES } from './units.js';
-import { XOAY, TU_THE } from './boardUnits.js';
+import { XOAY, TU_THE, anhChu } from './boardUnits.js';
 
 const VANG = 0xffd83a;
 const phang = (color, opacity = 1) => new THREE.MeshBasicMaterial({ color, transparent: true, opacity, depthWrite: false, toneMapped: false, fog: false });
@@ -26,6 +26,17 @@ function deQuan(side, type) {
   const vien = new THREE.Mesh(g.vien, mat(side === 'r' ? 0xb5832c : 0x8390a6, 0.1));
   than.castShadow = true; than.receiveShadow = vien.receiveShadow = true;
   return [than, vien];
+}
+
+// Chữ Hán nhỏ trước đế, luôn ngửa mặt về máy quay kể cả lúc quân đi.
+const CO_CHU = 0.54;
+function chuQuan(side, type) {
+  const c = document.createElement('canvas'); if (!c.getContext) return null;
+  const nhom = new THREE.Group();
+  const chu = new THREE.Mesh(new THREE.CircleGeometry(CO_CHU / 2, 40), new THREE.MeshBasicMaterial({ map: anhChu(type, side), toneMapped: false, fog: false, depthTest: false, transparent: true }));
+  chu.position.set(0, 0.2, 0.44); chu.rotation.x = -0.78; chu.renderOrder = 8;   // vẽ sau cùng: quân đứng sát phía trước không che mất chữ
+  nhom.add(chu); nhom.userData.chu = chu;
+  return nhom;
 }
 
 // 楚河 漢界 nằm trên mặt sông, đọc từ phía người xem
@@ -50,6 +61,7 @@ export class BoardView {
       const ch = units[u.id], do_ = u.side === 'r', x = FILES.indexOf(u.id[3] ?? u.square?.[0]);
       ch.holder.position.y = DE_CAO;
       ch.deBan = deQuan(u.side, u.type); ch.object.add(...ch.deBan);
+      ch.chu = chuQuan(u.side, u.type); if (ch.chu) { ch.object.add(ch.chu); ch.deBan.push(ch.chu.userData.chu); }
      
       // quay nghiêng về phía giữa bàn để lộ dáng ngựa, voi, xe, pháo; tính theo cột xuất phát nên cả ván không đổi bên
       // lính cầm khiên (Sĩ, Tốt) luôn quay cho mặt khiên hướng về người xem
@@ -124,8 +136,9 @@ export class BoardView {
     }
     for (const u of this.ep.units) {
       const ch = this.units[u.id], op = ch.getOpacity(), w = this.dungYen(u.id, t);
-      for (const m of ch.deBan) { m.material.opacity = op; m.material.transparent = op < 1; }
+      for (const m of ch.deBan) { m.material.opacity = op; m.material.transparent = op < 1 || !m.material.depthTest; }
       const y = ch.xoay * w, c = ch.tam || 0;
+      if (ch.chu) ch.chu.rotation.y = -ch.object.rotation.y;
       ch.holder.rotation.y = y; ch.holder.position.set(-Math.sin(y) * c, DE_CAO, -Math.cos(y) * c);
       if (!ch.bones || w <= 0) continue;
       for (const [n, q] of ch.the) ch.bones[n]?.quaternion.multiply(_q.identity().slerp(q, w));
@@ -154,7 +167,7 @@ export class BoardView {
     return tg;
   }
 
-  // Trên bàn chỉ có một nhãn chữ: tên quân đang đi (chủ kênh yêu cầu bớt chữ, LDT-CP20). Quân bị ăn không gắn nhãn.
+  // Trên đầu quân chỉ có một nhãn chữ: tên quân đang đi (chủ kênh yêu cầu bớt chữ, LDT-CP20). Quân bị ăn không gắn nhãn.
   label(source, camera, t) {
     const g = this.canvas.getContext('2d'), { width: w, height: h } = this.canvas; g.drawImage(source, 0, 0);
     const e = this.event; if (!e) return this.canvas;

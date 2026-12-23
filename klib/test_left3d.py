@@ -58,12 +58,22 @@ def test_board_themes_are_not_checkered():
     assert "checker" not in js.split("BATTLEFIELDS.hanso_ngoc = {")[1].split("};")[0]
 
 
-def test_pieces_carry_no_glyph_plate():
-    """Quân 3D cột trái không mang bảng chữ Hán, chỉ có nhãn tiếng Việt của quân đang đi (LDT-CP20)."""
+def test_only_the_moving_piece_has_a_name_tag():
+    """Chữ Hán trên quân 3D là vòng tròn nhỏ; trên đầu chỉ quân đang đi có nhãn tiếng Việt (LDT-CP20)."""
     js = (ROOT / "v6/web/battle/js/boardView.js").read_text()
-    assert "bangChu" not in js and "anhChu" not in js
+    assert "bangChu" not in js and "chuQuan(u.side, u.type)" in js
     label = js.split("  label(source, camera, t) {")[1]
     assert "this.units[e.id]" in label and "e.victim" not in label
+
+
+def test_both_boards_use_the_same_glyphs():
+    """Chữ trên quân 3D trùng chữ trên quân bàn 2D ở giữa."""
+    import re
+    js = (ROOT / "v6/web/battle/js/boardUnits.js").read_text()
+    row = next(x for x in js.splitlines() if x.startswith("const CHU = "))
+    red, black = (dict(re.findall(r"(\w): '(.)'", part)) for part in row.split("}, b: {"))
+    flat = re.search(r"s='(.{14})'\['RNCABPKrncabpk'", (ROOT / "jade.py").read_text())[1]
+    assert [red[k] for k in "rncabpk"] == list(flat[:7]) and [black[k] for k in "rncabpk"] == list(flat[7:])
 
 
 def test_close_view_still_available(monkeypatch):

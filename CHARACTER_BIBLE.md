@@ -48,7 +48,7 @@ Dấu chân: người và ngựa bán kính ≤ 0,42. Voi, xe và pháo dài ≤
 
 Mã: `v6/web/battle/js/boardUnits.js`. Chỉ dùng khi `boardView` bật; cảnh cận và V7 giữ quân ở mục 3. Lý do: nhìn từ trên cao ở ô 504×526, quân cũ gần giống nhau. Hai phe cùng loại thì **cùng dáng**, chỉ khác màu (Đỏ vàng / Xanh bạc). Đế tròn hai bậc theo màu phe, riêng Tướng đế vàng/bạc. Mỗi quân có **một bảng chữ lớn trước đế, luôn ngửa mặt về người xem kể cả lúc đang đi, không bị quân đứng phía trước che**; chữ trùng bàn 2D ở giữa (車 馬 炮, không dùng 俥 傌), đọc được ở đúng cỡ ô 504×526.
 
-**Cập nhật 23/12/2026 (LDT-CP20, theo chủ kênh):** quân sơn lì, màu trầm như intro; bỏ bảng chữ Hán trước đế và nhãn quân bị ăn, chỉ còn nhãn tiếng Việt trên quân đang đi. Mô tả bảng chữ bên dưới, nếu có, là bản cũ.
+**Cập nhật 23/12/2026 (LDT-CP20, theo chủ kênh):** quân sơn lì, màu trầm như intro; chữ Hán trước đế nay là vòng tròn ngà nhỏ, mực đậm, không còn bảng vuông lớn như mô tả ở trên; bỏ nhãn quân bị ăn, chỉ quân đang đi có nhãn tiếng Việt trên đầu.
 
 | Quân | Dấu nhận ra |
 |---|---|
