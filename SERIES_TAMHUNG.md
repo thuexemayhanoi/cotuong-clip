@@ -114,7 +114,7 @@ Mã bản quyền của loạt cấp từ sổ mới, bắt đầu XQ-00001000 (
 | TH21 | 6415 | 70 | xong | sạch | xong | xong hình mới, QA 93,9, XQ-00001003 | 23/12, gói SEO trên Drive |
 | TH22 | 6352 | 66 | xong | sạch | xong | xong, QA 94,2, XQ-00001001 | 23/12, gói SEO trên Drive |
 | TH23 | 6332 | 151 | xong | sạch | xong | xong, QA 89,3 (lượt 13 và 101 hình ghi số cột, lời nói trước/sau), XQ-00001004 | 23/12, gói SEO trên Drive |
-| TH24 | 27617 | 68 | xong | sạch | chưa | chưa | chưa |
+| TH24 | 27617 | 68 | xong | sạch | xong | xong, QA 94,0, XQ-00001005 | gói SEO trên Drive, chờ bản gửi |
 | TH25 | 6236 | 69 | xong | sạch | chưa | chưa | chưa |
 | TH26 | 6244 | 128 | xong | sạch | chưa | chưa | chưa |
 | TH27 | 26602 | 73 | xong | sạch | chưa | chưa | chưa |
