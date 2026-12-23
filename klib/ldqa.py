@@ -78,7 +78,9 @@ def vision(code, timeline, pip):
     shots = [frame(master, t, "640:360", work / f"f{i}.jpg") for i, t in enumerate(at)]
     short = OUT / "shorts" / f"{code}S_master.mp4"
     if series(code).shorts and short.exists():
-        shots.append(frame(short, 6.0, "360:640", work / "short.jpg"))
+        meta = short.with_name(f"{code}S.json")
+        lead = (json.loads(meta.read_text()).get("intro") or {}).get("seconds", 0) if meta.exists() else 0
+        shots.append(frame(short, 6.0 + lead, "360:640", work / "short.jpg"))  # 6 giây sau intro Shorts
     content = []
     names = ["khai cuộc (lượt 9)", "màn dừng suy nghĩ", "nhánh máy (biến minh họa)", "nước then chốt có hoạt cảnh 3D", "khung Shorts dọc"]
     for i, p in enumerate(shots):

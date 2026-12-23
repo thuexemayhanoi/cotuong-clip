@@ -88,8 +88,9 @@ def test_gate_refuses_missing_or_changed_opening(mix):
         B.gate(early)
 
 
-def test_shorts_and_old_timelines_keep_frame_zero():
-    assert not B.applies(dict(format="short", players=["Đỏ", "Đen"]))
+def test_shorts_have_no_storm_and_old_timelines_keep_frame_zero():
+    short = dict(format="short", players=["Đỏ", "Đen"])
+    assert not B.applies(short) and B.applies_short(short)        # Short: chỉ INTRO SHORTS, không giông, không giới thiệu ván
     assert B.offset(dict(format="long")) == 0
 
 

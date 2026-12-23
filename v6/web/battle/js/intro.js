@@ -24,8 +24,27 @@ const QUAN = { ...BAN, key: 'mo-man', detail: 1.0, paint: son, bones: xuong };
 const DOI = [...[-4, -3, -2, -1, 0, 1, 2, 3, 4].map(x => ['p', x, 1.7]), ['n', -3.3, 2.75], ['n', -1.7, 2.75], ['n', 1.7, 2.75], ['n', 3.3, 2.75],
   ['r', -4.6, 3.1], ['r', 4.6, 3.1], ['k', 0, 3.0], ['a', -.85, 3.35], ['a', .85, 3.35], ['b', -2.5, 4.1], ['b', 2.5, 4.1], ['c', -4.2, 4.6], ['c', 4.2, 4.6]];
 let S = null;
+// Khung dọc 9:16 cho Shorts: cùng cảnh, cùng quân, cùng chuyển động; chỉ chỉnh ống kính từng cảnh.
+// fov: góc dọc; lui: lùi máy ra xa điểm nhìn (phần của khoảng cách); cao: nâng máy; nhin: dời điểm nhìn lên/xuống;
+// ngang: dời máy và điểm nhìn sang ngang; nghieng: hệ số độ nghiêng máy; may/dich: đặt hẳn vị trí máy và điểm
+// nhìn [đầu cảnh, cuối cảnh] khi bố cục ngang không đặt vừa khung dọc. Bản ngang không dùng bảng này.
+export const DOC = [
+  { fov: [50, 46] },                                              // sau lưng quân Đỏ: thấy thành, Tướng, quân Đen bên kia sông
+  { fov: 48 }, { fov: 48 },                                       // lia dọc hàng quân Đỏ rồi Đen: từng lính to, rõ mặt
+  { fov: 58, lui: .15 },                                          // xông trận qua sông: thấy cả hai đạo quân
+  { fov: 52, may: [[-1.35, 2.7, -4.0], [-1.15, 2.35, -3.4]], dich: [[.25, .55, .9], [.25, .6, .6]], nghieng: .3 }, // hai Tướng đối mặt: máy sau vai Tướng Đen, Tướng Đỏ đối diện
+  { fov: 52, lui: .25, nhin: -.12 }, { fov: 52, lui: .25, nhin: -.12 }, { fov: 52, lui: .3, nhin: -.12 }, // ba nhát chém
+];
+const doc = (d, pos, tgt, fov, roll, k) => {
+  const e = smooth(k), at = (v) => V(lerp(v[0][0], v[1][0], e), lerp(v[0][1], v[1][1], e), lerp(v[0][2], v[1][2], e));
+  if (d.may) pos = at(d.may);
+  if (d.dich) tgt.copy(at(d.dich));
+  const p = pos.clone().lerp(tgt, -(d.lui || 0)); p.y += d.cao || 0; tgt.y += d.nhin || 0;
+  if (d.ngang) { const n = Array.isArray(d.ngang) ? lerp(d.ngang[0], d.ngang[1], k) : d.ngang; p.x += n; tgt.x += n; }
+  return [p, d.fov ? (Array.isArray(d.fov) ? lerp(d.fov[0], d.fov[1], k) : d.fov) : fov, roll * (d.nghieng ?? 1)];
+};
 
-window.setup = async function ({ width: W = 1920, height: H = 1080 } = {}) {
+window.setup = async function ({ width: W = 1920, height: H = 1080, doc = null } = {}) {
   const canvas = document.createElement('canvas'); canvas.width = W; canvas.height = H;
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
   renderer.setPixelRatio(1); renderer.setSize(W, H, false);
@@ -45,7 +64,7 @@ window.setup = async function ({ width: W = 1920, height: H = 1080 } = {}) {
   const no = (t, p, big = 1) => { fx.add('flash', t, p, 0xfff1c8, 7 + t * 100 | 0); fx.add('sparks', t, p, 0xffc060, 11 + t * 90 | 0); fx.add('sparks', t + .02, p, 0xffe6b0, 5 + t * 70 | 0); if (big) { fx.add('ring', t, p, 0xffe6a8, 3); fx.add('shock', t, p.clone().setY(.05), 0xd8c39a, 9); } };
   no(8.12, V(0, .62, 0)); no(8.42, V(0, .85, 0)); no(8.68, V(.02, 1.0, 0), 0); no(8.86, V(-.05, 1.1, 0), 1);
   for (let k = 0; k < 26; k++) fx.add('shock', 5.02 + k * .055, V(((k * 37) % 90) / 10 - 4.5, .05, (k % 2 ? 1 : -1) * (2.4 - k * .06)), 0xc8a878, 40 + k);
-  S = { W, H, renderer, scene, field, camera, fx, units, get, da };
+  S = { W, H, renderer, scene, field, camera, fx, units, get, da, doc: doc || (H > W ? DOC : null) };
   renderer.compile(scene, camera);
   return units.length;
 };
@@ -89,6 +108,7 @@ window.renderAt = function (t, quality = .93) {
     units.filter(u => u.type === 'p').forEach(u => { put(u, 2.0 + Math.abs(u.x) * .55 + (u.x > 0 ? .3 : 0), u.s * (.5 + .22 * (u.i % 3))); danh(u, (t * 1.2 + u.ph * 1.4) % 1.2, .5, u.i); });
     const g = [[-2.15, .5, .45, .55], [-1.95, .72, -.6, .78], [-2.15, .98, .3, .98]][c - 5]; pos = V(g[0] + .25 * k, g[1], g[2]); tgt = V(0, g[3], 0); fov = 38; roll = [.04, -.05, .03][c - 5];
   }
+  if (S.doc) [pos, fov, roll] = doc(S.doc[c] || {}, pos, tgt, fov, roll, k);
   // rung máy theo trống và theo nhát chém
   let r = 0; for (const b of TRONG) if (t >= b) r = Math.max(r, Math.exp(-(t - b) * 11) * (t < 2 ? .5 : t >= 8 ? 1.25 : .8));
   const a = .022 * r * (c >= 4 ? .8 : 1.3); pos.x += a * Math.sin(t * 97); pos.y += a * Math.cos(t * 83);
