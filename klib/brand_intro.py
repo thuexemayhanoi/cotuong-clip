@@ -37,7 +37,7 @@ SUMMARY_FRAMES = SUMMARY_SECONDS * FPS
 SUMMARY_WORDS = 100                          # kịch bản lượt 0, 5–6 câu
 FIRST_MOVE_FRAMES = FRAMES + STORM_FRAMES + SUMMARY_FRAMES
 SHORT_FILE = FILE.with_name("mo-man-short-10s.mp4")
-SHORT_SHA256 = "ee0d2296eeeec9ae165f6e2d949e06b2b834b925a8f3e860bf598edabb6c84b1"
+SHORT_SHA256 = "3fed781b6775fde1bea898b1b74f7235eccf435afd6e5f9a0a6651b38dc34870"
 SHORT_SIZE = (1080, 1920)
 
 
@@ -251,15 +251,25 @@ def prepend_short(src, dest, watermark=None):
 def verify_short(path):
     """Kiểm một Short đã giao: 10 giây đầu đúng INTRO SHORTS đã duyệt (hình và nhạc hiệu), có nội dung phía sau."""
     marks = {f: x for f, x in enumerate(pictures(dict(format="short"))) if f % 45 == 0 or f == FRAMES - 1}
-    errors, count = [], 0
+    errors, shift, count = [], [], 0
     with av.open(str(path)) as box:
-        cc = box.streams.video[0].codec_context
+        st = box.streams.video[0]
+        cc = st.codec_context
         require((cc.width, cc.height) == SHORT_SIZE, "Short phải 1080×1920")
+        # Thiếu thẻ BT.709 thì điện thoại và YouTube tự đoán ma trận màu: đỏ ngả cam, xanh nhạt đi.
+        require(_tags(path) == dict(color_space="bt709", color_primaries="bt709", color_transfer="bt709"),
+                ("Short phải gắn thẻ màu BT.709", _tags(path)))
         for fr in box.decode(video=0):
             if count in marks:
-                errors.append(verify_picture(count, fr.reformat(format="rgb24", src_colorspace="ITU709").to_ndarray(), marks.pop(count)))
+                got = fr.reformat(format="rgb24", src_colorspace="ITU709").to_ndarray()
+                ref = marks.pop(count)
+                errors.append(verify_picture(count, got, ref))
+                shift.append((got.astype(float) - ref).reshape(-1, 3).mean(0))
             count += 1
     require(not marks and count > FRAMES + FPS, ("Short thiếu intro hoặc thiếu nội dung", count))
+    # Lệch đều cả ba kênh (thủy vân, nén) thì không đổi sắc; lệch giữa các kênh là đổi màu.
+    tint = np.mean(shift, 0)
+    require(float(np.ptp(tint)) < 1.5, ("Màu intro bị ngả", [round(float(x), 2) for x in tint]))
     got = _pcm(path, 1)[:FRAMES * BLOCK, 0].astype(float)
     ref = samples().astype(float).mean(1)[:len(got)]
     # Bước master lấy mẫu lại ở 192 kHz nên tiếng có thể trễ vài mẫu: so tương quan trong khoảng lệch ±100 ms.
@@ -271,7 +281,14 @@ def verify_short(path):
     corr = float(near[k] / (np.linalg.norm(got) * np.linalg.norm(ref) + 1e-9))
     require(corr > .99 and abs(lag) <= RATE // 20, ("Sai nhạc hiệu ở intro Shorts", round(corr, 4), lag))
     return dict(intro_seconds=FRAMES / FPS, intro_sha256=SHORT_SHA256, picture_error=round(max(errors), 2),
-                pictures_checked=len(errors), music_correlation=round(corr, 4), music_lag_ms=round(1000 * lag / RATE, 1), frames=count)
+                pictures_checked=len(errors), color="bt709", tint=round(float(np.ptp(tint)), 2),
+                music_correlation=round(corr, 4), music_lag_ms=round(1000 * lag / RATE, 1), frames=count)
+
+
+def _tags(path):
+    out = subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                                   "stream=color_space,color_primaries,color_transfer", "-of", "json", str(path)])
+    return {k: v for k, v in json.loads(out)["streams"][0].items() if k.startswith("color")}
 
 
 def verify_picture(count, pixels, reference):
