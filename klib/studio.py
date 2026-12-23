@@ -122,12 +122,12 @@ def sound(plan, path):
     from v7.sound_cp08 import match_effects
     cinematic=match(plan)
     from . import brand_intro
-    skip = brand_intro.FRAMES if brand_intro.applies(plan) else 0
-    started = False
+    skip = brand_intro.FRAMES if brand_intro.leads(plan) else 0  # phim dài hai đối thủ và mọi Short có intro
+    started = not brand_intro.applies(plan)  # chỉ phim dài có giông và giới thiệu ván cần đo
     track = []
     frame = skip
     for j, c in enumerate(plan["scenes"]):
-        if skip and not started and c["kind"] == "main" and c["move"]:
+        if not started and c["kind"] == "main" and c["move"]:
             started = True
             brand_intro.check_summary(frame - skip - brand_intro.STORM_FRAMES)
         text = c["text"]
@@ -198,7 +198,7 @@ def sound(plan, path):
         frame += duration
     body = np.concatenate(track)
     if skip:
-        plan["brand_intro"] = brand_intro.record()
+        plan["brand_intro"] = brand_intro.record(plan)
         body = np.concatenate([brand_intro.matched(body), body])
     wavfile.write(path, RATE, body)
     plan["frames"] = frame
@@ -871,10 +871,10 @@ def encode(plan, tmp, watermark=None):
             "x264-params": "colorprim=bt709:transfer=bt709:colormatrix=bt709",
         }
         count = 0
-        if plan.get("_brand"):  # INTRO KÊNH của phim dài, cùng bộ mã hóa và thủy vân với phần ván
+        if plan.get("_brand"):  # INTRO KÊNH (phim dài) hoặc INTRO SHORTS, cùng bộ mã hóa và thủy vân với phần ván
             from . import brand_intro
 
-            for pixels in brand_intro.pictures():
+            for pixels in brand_intro.pictures(plan):
                 im = Image.fromarray(pixels)
                 im = watermark.apply(im) if watermark is not None else im
                 v = av.VideoFrame.from_numpy_buffer(np.ascontiguousarray(im), format="rgb24").reformat(
@@ -946,6 +946,10 @@ def _render(src, preview, jobs, work):
 
         if applies(plan):
             print("Cổng mở đầu", gate(plan), flush=True)
+    if plan.get("format") == "short":
+        from .brand_intro import gate_short
+
+        print("Cổng intro Shorts", gate_short(plan), flush=True)
     save(src.with_suffix(".timeline.json"), plan)
     src.with_suffix(".srt").write_text(subtitles(plan["scenes"]))
     if preview:

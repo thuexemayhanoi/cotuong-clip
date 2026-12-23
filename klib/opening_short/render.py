@@ -1,4 +1,6 @@
-"""Dựng bài khai cuộc dọc trên bàn và quân ngọc V5 của dự án. Bản xem trước riêng tư."""
+"""Dựng bài khai cuộc dọc trên bàn và quân ngọc V5 của dự án. Bản xem trước riêng tư.
+
+Mở bằng INTRO SHORTS 10 giây (klib/brand_intro.py); phụ đề, timeline và mốc giây dời theo."""
 import json, sys, math, re, wave, subprocess, hashlib, tempfile, os, difflib
 from pathlib import Path
 import numpy as np
@@ -9,6 +11,7 @@ from klib.studio import table, music, stamp, note, HIT, FPS, RATE, BLOCK
 from klib.speech import voice_file
 from klib.namegate import pre, require_clean, strings
 from klib import digest
+from klib import brand_intro
 W,H=1080,1920
 GOLD='#F5CF86';CREAM='#FFF2D5';MUTED='#91B9B5'; DARK='#071923';TEAL='#8CF2DA'
 FONTDIR=Path('/usr/share/fonts/truetype/noto')
@@ -202,23 +205,30 @@ def run(id):
         subprocess.run(cmd,check=True)
         video=stem.with_suffix('.mp4')
         if video.exists(): raise FileExistsError(video)
-        subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-safe','0','-f','concat','-i',str(listing),'-i',str(audio),'-vf','fps=30,format=yuv420p','-frames:v',str(target),'-t',str(p['duration']),'-c:v','libx264','-preset','veryfast','-crf','19','-threads','5','-c:a','aac','-b:a','160k','-movflags','+faststart',str(video)],check=True)
+        body=t/'noi-dung.mp4'
+        subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-safe','0','-f','concat','-i',str(listing),'-i',str(audio),'-vf','fps=30,format=yuv420p','-frames:v',str(target),'-t',str(p['duration']),'-c:v','libx264','-preset','veryfast','-crf','19','-threads','5','-c:a','aac','-b:a','160k','-movflags','+faststart',str(body)],check=True)
+        intro=brand_intro.prepend_short(body,video)  # INTRO SHORTS 10 giây trước nội dung
+    I=brand_intro.FRAMES; lead_s=I/FPS
+    srt=[(a+I,b+I,s) for a,b,s in srt]
+    for c in timeline:
+        c.update(from_frame=c['from_frame']+I,to_frame=c['to_frame']+I,voice_start=c['voice_start']+I*BLOCK,hit_frame=c['hit_frame']+I if c['hit_frame'] is not None else None)
     srttext=''.join(f'{i+1}\n{stamp(a)} --> {stamp(b)}\n{s}\n\n' for i,(a,b,s) in enumerate(srt));stem.with_suffix('.srt').write_text(srttext)
     hi=0 if p.get('series') else (5 if id=='KC02' else 4); hero=scenes[hi]; thumbnail=frame(canvas(p,hero,hi,True),table(hero)(HIT+12),'');thumbnail.save(stem.with_suffix('.jpg'),quality=94)
     desc=p['title']+'\n\nMinh họa khai cuộc trên bàn 2D từ thế cờ tự soạn. Xem từng nước, so sánh hai phương án và thử trả lời câu hỏi trước khi xem đáp án.\n\nBạn chọn phương án nào? Bình luận nước đi của bạn. Đăng ký Kỳ Đài Phong Vân để học thêm khai cuộc và giải thế cờ.\n\n#CoTuong #KhaiCuoc #Shorts'
-    seo=dict(title=p['title'],description=desc,tags=p['tags'],keywords=p['tags'],primary_keyword=p['keyword'],hashtags=['#CoTuong','#KhaiCuoc','#Shorts'],categoryId=20,defaultLanguage='vi',defaultAudioLanguage='vi',privacyStatus='private',playlist='Học khai cuộc cờ tướng',duration_seconds=p['duration'],aspect_ratio='9:16',resolution='1080x1920',matrix_id=p['matrix'],episode=id,pinned_comment='Bạn chọn phương án A hay B? Hãy giải thích nước đi của mình.',status='REVIEW',source='Thế minh họa tự soạn, kiểm từng nước bằng pyffish.')
+    seo=dict(title=p['title'],description=desc,tags=p['tags'],keywords=p['tags'],primary_keyword=p['keyword'],hashtags=['#CoTuong','#KhaiCuoc','#Shorts'],categoryId=20,defaultLanguage='vi',defaultAudioLanguage='vi',privacyStatus='private',playlist='Học khai cuộc cờ tướng',duration_seconds=p['duration']+lead_s,aspect_ratio='9:16',resolution='1080x1920',matrix_id=p['matrix'],episode=id,pinned_comment='Bạn chọn phương án A hay B? Hãy giải thích nước đi của mình.',status='REVIEW',source='Thế minh họa tự soạn, kiểm từng nước bằng pyffish.')
     if p.get('series') == 'matrix57':
         seo.update(description=f"{p['description']}\n\n{p['question']}\n\n" + ' '.join(p['hashtags']),
                    hashtags=p['hashtags'], pinned_comment=p['question'], playlist=p['playlist'])
     require_clean(list(strings(seo)),'seo');stem.with_suffix('.json').write_text(json.dumps(seo,ensure_ascii=False,indent=2))
-    stem.with_suffix('.timeline.json').write_text(json.dumps(dict(title=p['title'],fps=FPS,frames=target,scenes=timeline),ensure_ascii=False,indent=2))
+    stem.with_suffix('.timeline.json').write_text(json.dumps(dict(title=p['title'],fps=FPS,frames=target+I,brand_intro=brand_intro.record(dict(format='short')),scenes=timeline),ensure_ascii=False,indent=2))
     meta=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_entries','stream=codec_type,codec_name,width,height,r_frame_rate,nb_frames:format=duration','-of','json',str(video)]))
     dur=float(meta['format']['duration']);v=next(s for s in meta['streams'] if s['codec_type']=='video')
     low, high = (50, 55) if p.get('series') == 'matrix57' else (170, 175)
-    assert low<=dur<=high and v['width']==1080 and v['height']==1920 and v['r_frame_rate']=='30/1' and int(v['nb_frames'])==target
-    assert all(0<=a<b<=target for a,b,s in srt) and all(a>=srt[i-1][1] for i,(a,b,s) in enumerate(srt) if i)
-    qa=dict(status='REVIEW',duration=dur,frames=target,resolution=[W,H],legal_moves=sum(bool(c['move']) for c in scenes),srt_cues=len(srt),audio='VieNeu TTS local; speech cue timing measured from WAV; individual cue boundaries via ASR when available and silence alignment',sha256=digest(video),watermark='XQW1 pending existing private owner config and persistent registry',source_commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),dhash={})
-    for sec in (8,p['duration']//2,p['duration']-10):
+    low, high = low+lead_s, high+lead_s  # cộng 10 giây intro Shorts
+    assert low<=dur<=high and v['width']==1080 and v['height']==1920 and v['r_frame_rate']=='30/1' and int(v['nb_frames'])==target+I
+    assert all(I<=a<b<=target+I for a,b,s in srt) and all(a>=srt[i-1][1] for i,(a,b,s) in enumerate(srt) if i)
+    qa=dict(status='REVIEW',duration=dur,frames=target+I,intro=dict(intro,check=brand_intro.verify_short(video)),resolution=[W,H],legal_moves=sum(bool(c['move']) for c in scenes),srt_cues=len(srt),audio='VieNeu TTS local; speech cue timing measured from WAV; individual cue boundaries via ASR when available and silence alignment',sha256=digest(video),watermark='XQW1 pending existing private owner config and persistent registry',source_commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),dhash={})
+    for sec in (8+lead_s,lead_s+p['duration']//2,lead_s+p['duration']-10):
         img=stem.with_name(f'{id}-{sec}s.jpg');subprocess.run(['ffmpeg','-v','error','-y','-ss',str(sec),'-i',str(video),'-frames:v','1',str(img)],check=True)
         d=np.asarray(Image.open(img).convert('L').resize((9,8)));qa['dhash'][str(sec)]=format(int(''.join(map(str,(d[:,1:]>d[:,:-1]).flatten().astype(int))),2),'016x')
     stem.with_suffix('.qa.json').write_text(json.dumps(qa,ensure_ascii=False,indent=2))
