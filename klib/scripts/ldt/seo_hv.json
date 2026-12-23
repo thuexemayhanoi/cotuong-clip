@@ -47,6 +47,7 @@
  "TH24": {
   "title": "Một nước lùi xe đổi chiều ván cờ: Hồ Vinh Hoa gặp Vương Gia Lương năm 1963",
   "hook": "LÙI XE MẤT THẾ",
+  "cover_ply": 35,
   "keyword": "tư duy cờ tướng",
   "extra_tags": [
    "bình phong mã",
@@ -126,6 +127,7 @@
  "TH29": {
   "title": "Ngắn mà dữ dội: đôi mã Hồ Vinh Hoa tràn sang đất Vương Gia Lương năm 1980",
   "hook": "NGỰA ĐEN VÀO CUNG",
+  "cover_ply": 50,
   "keyword": "tư duy chơi cờ tướng",
   "extra_tags": [
    "cờ tướng đánh nhanh thắng nhanh",
@@ -142,6 +144,7 @@
  "TH30": {
   "title": "Năm Đỏ được đi trước, Hồ Vinh Hoa vẫn cầm Đen hạ Vương Gia Lương",
   "hook": "HIẾN MÃ BẮT XE",
+  "cover_ply": 30,
   "keyword": "học cờ tướng",
   "extra_tags": [
    "phá pháo đầu",
@@ -236,6 +239,7 @@
  "TH36": {
   "title": "Con tượng khép lại ván cờ cạn xe cạn pháo của Vương Gia Lương và Hồ Vinh Hoa",
   "hook": "TƯỢNG KHÉP VÁN CỜ",
+  "cover_ply": 139,
   "keyword": "cờ tàn",
   "extra_tags": [
    "cờ tàn thực chiến",

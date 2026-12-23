@@ -85,7 +85,7 @@ def test_pack_writes_exactly_three_files(monkeypatch, tmp_path):
     monkeypatch.setattr(ldseo, "OUT", tmp_path)
     monkeypatch.setattr(ldseo, "digest", lambda p: "x")
     monkeypatch.setattr(ldseo, "cues", lambda t, s: [[13.0, 16.0, "Mời quý vị vào ván."]])
-    monkeypatch.setattr(ldseo, "thumbnail", lambda p, t, hook, path: Image.new("RGB", (64, 36)).save(path) or 9)
+    monkeypatch.setattr(ldseo, "thumbnail", lambda p, t, hook, path, ply=None: Image.new("RGB", (64, 36)).save(path) or 9)
     monkeypatch.setattr(ldseo, "ocr", lambda p: "")
     for ext, x in ((".json", plan), (".timeline.json", tl), (".qa.json", qa), (".namegate.json", gate)):
         (tmp_path / f"TH21{ext}").write_text(json.dumps(x))

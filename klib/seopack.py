@@ -158,10 +158,12 @@ def fit(text, size, width, bold=1):
     return min(size, int(width * size / font(size, bold).getlength(text)))
 
 
-def thumbnail(plan, timeline, hook, path):
+def thumbnail(plan, timeline, hook, path, ply=None):
+    """`ply`: lượt được chọn tay khi chữ trên bìa nói về một nước cụ thể; để trống thì lấy nước chiếu cuối cùng trong 90 lượt đầu."""
     h = plan.get("history")
     rows = timeline["scenes"]
-    key = key_scene(rows)
+    key = key_scene(rows) if ply is None else next(
+        c for c in rows if c["kind"] == "main" and c.get("move") and c["ply"] == ply)
     im = Image.new("RGB", (1280, 720), DARK)
     for side, x in enumerate([0, 830]):
         pic = character(plan, side, 6 + side * 12, 1).resize((450, 498), Image.Resampling.LANCZOS)

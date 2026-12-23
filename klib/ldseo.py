@@ -172,7 +172,7 @@ def pack(code):
     ed = editorial(code)[code]
     items = cues(timeline, qa["seconds"])
     (folder / f"{name}.srt").write_text(srt(items), encoding="utf-8")
-    cover = thumbnail(plan, timeline, ed["hook"], folder / f"{name}.jpg")
+    cover = thumbnail(plan, timeline, ed["hook"], folder / f"{name}.jpg", ed.get("cover_ply"))
     meta = (metadata_hv if s is TH else metadata)(n, code, plan, timeline, qa, gate, ed, record_of(code))
     meta["file"].update(subtitles=f"{name}.srt", subtitles_sha256=digest(folder / f"{name}.srt"),
                         thumbnail=f"{name}.jpg", thumbnail_sha256=digest(folder / f"{name}.jpg"), cover_ply=cover)
