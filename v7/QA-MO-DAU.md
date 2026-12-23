@@ -62,3 +62,12 @@ Chạy bộ mã hóa thật với INTRO KÊNH, GIÔNG và 10 giây ván mẫu (m
 - Phụ đề đầu tiên hiện đúng 00:00:13,000, không có chữ nào lúc đang giông.
 
 Chưa dựng trọn tập dài nào với phần mở đầu này. Tiếng sét thu thật (CC0) được chủ kênh nghe thử và cho đưa vào kho ngày 22/12/2026.
+
+## INTRO SHORTS dọc 10 giây (bản thử 23/12/2026, chờ chủ kênh duyệt)
+Cùng nhạc, cùng cảnh, cùng quân và bàn cờ với INTRO KÊNH; chỉ đổi khung hình cho màn hình dọc 1080×1920.
+- 0–9 giây: trận 3D dựng lại ở khung dọc, không cắt từ bản ngang. Ống kính dọc của từng cảnh nằm trong bảng `DOC` của `v6/web/battle/js/intro.js`. Cảnh hai Tướng đối mặt đặt máy sau vai Tướng Đen để cả hai Tướng cùng nằm trong khung dọc. Bản ngang không dùng bảng này; đã kiểm ba khung ngang trùng từng byte với trước khi sửa.
+- Tên kênh nhỏ đặt phía trên (bản ngang ở viền dưới), mép trên tối dần thay cho viền đen.
+- 9–10 giây: bàn 2D V5 giữ nguyên màu, quân, chữ và động tác quân rơi. Hai nhân vật của tranh nền nhìn nhau phía trên bàn. Bàn rộng 860 điểm ảnh, mép trên ở 440. Tên kênh một dòng ở y≈1490, trên vùng chữ của Shorts; chừa mép phải cho cột nút.
+- Nhạc: chép nguyên luồng tiếng của `assets/brand/mo-man-10s.mp4` (`-c:a copy`), trùng từng bit với intro video dài.
+- Dựng: `node v7/brand/capture.mjs <thư mục> 1080 1920 0 269 1` rồi `python -m v7.brand.doc <thư mục> <ra.mp4>`. Kiểm thử: `v7/test_brand_doc.py`.
+- Chưa ghép vào bộ dựng Shorts. Khi chủ kênh duyệt, tệp dọc sẽ được khóa SHA-256 như INTRO KÊNH, và thủy vân XQW1 được phủ khi ghép vào từng Short.
