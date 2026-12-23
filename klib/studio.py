@@ -301,9 +301,11 @@ def caption(s):
 
 def note(f, m):
     san = ff.get_san(V, f, up(m), False, ff.NOTATION_XIANGQI_WXF)
-    if not san[1].isdigit():
-        # Hai quân cùng cột (WXF "C-+5", "R++7"): ghi trước/sau như lời bình, không đọc dấu thành tiến/thoái.
-        from .longform import notation
+    from .longform import board, notation
+    g = board(f)
+    if not san[1].isdigit() or sum(q == g[m[:2]] and s[0] == m[0] for s, q in g.items()) > 1:
+        # Hai quân cùng cột: ghi trước/sau như lời bình. WXF vẫn ghi số cột cho sĩ, tượng cùng cột
+        # ("E7-5"), nên phải tự đếm; nếu không, hình ghi "Tượng 7" còn lời đọc nói "Tượng trước".
         return notation(f, m)
     return (
         CHESS[san[0]]

@@ -111,9 +111,9 @@ Mã bản quyền của loạt cấp từ sổ mới, bắt đầu XQ-00001000 (
 
 | Tập | Ván wxf | Lượt | Kịch bản | Soát | Giọng | Dựng | Giao |
 |---|---|---|---|---|---|---|---|
-| TH21 | 6415 | 70 | xong | sạch | xong | xong, QA 94,3, XQ-00001000 (bản nền cũ), đang dựng lại hình mới | bản cũ 22/12 |
-| TH22 | 6352 | 66 | xong | sạch | xong | xong 3D, dừng giữa lúc mã hóa hình (đã cấp XQ-00001001) | chưa |
-| TH23 | 6332 | 151 | xong | sạch | xong | dừng giữa lúc dựng 3D | chưa |
+| TH21 | 6415 | 70 | xong | sạch | xong | xong hình mới, QA 93,9, XQ-00001003 | 23/12, gói SEO trên Drive |
+| TH22 | 6352 | 66 | xong | sạch | xong | xong, QA 94,2, XQ-00001001 | 23/12, gói SEO trên Drive |
+| TH23 | 6332 | 151 | xong | sạch | xong | xong, QA 89,3 (lượt 13 và 101 hình ghi số cột, lời nói trước/sau), XQ-00001004 | gói SEO trên Drive, chờ bản gửi |
 | TH24 | 27617 | 68 | xong | sạch | chưa | chưa | chưa |
 | TH25 | 6236 | 69 | xong | sạch | chưa | chưa | chưa |
 | TH26 | 6244 | 128 | xong | sạch | chưa | chưa | chưa |
