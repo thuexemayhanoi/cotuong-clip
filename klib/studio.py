@@ -17,6 +17,9 @@ from . import CACHE, OUT, save
 ROOT = OUT.parent.parent
 from .audit import require
 from .copyright_guard import load_owner, seal, write_evidence
+from . import text_cache
+
+text_cache.install()  # dùng lại nét chữ đã vẽ; hình giữ nguyên từng điểm ảnh
 
 FPS = 30
 RATE = 48000
