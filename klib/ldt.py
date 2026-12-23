@@ -978,12 +978,8 @@ def final(code):
     after = json.loads((OUT / f"{code}.timeline.json").read_text())
     require([(c["from_frame"], c["to_frame"]) for c in before["scenes"]] == [(c["from_frame"], c["to_frame"]) for c in after["scenes"]],
             "Timeline đổi giữa bản chọn 3D và bản dựng")
-    sh(f"python3 -m klib.videoqa out/v5/{code}.mp4", CACHE / f"qa_{code}.log")
-    sh(f"python3 -m klib.master out/v5/{code}.mp4", CACHE / f"master_{code}.log")
-    sh(f"python3 -m klib.namegate post out/v5/{code}_master.mp4 --threads=2", CACHE / f"namegate_{code}.log")
-    sh(f"ffmpeg -v error -y -i out/v5/{code}_master.mp4 -vf scale=1280:720:flags=lanczos -c:v libx264 -preset veryfast "
-       f"-crf 30 -tune stillimage -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 128k "
-       f"-movflags +faststart out/v5/{code}_preview720.mp4")
+    from .finish import finish
+    finish(code, CACHE)  # videoqa ∥ master, rồi cổng tên MC ∥ bản 720p (klib/finish.py)
     print(code, "dựng xong", (CACHE / f"qa_{code}.log").read_text().strip().splitlines()[-1][:200])
 
 
