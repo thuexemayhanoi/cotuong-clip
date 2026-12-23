@@ -1,7 +1,8 @@
 # LDT-CP20 • 23/12/2026 • Bàn 3D cột trái bỏ ô xen kẽ kiểu cờ vua • Chờ chủ kênh chọn mẫu
 - Yêu cầu của chủ kênh sau khi xem TH21: bàn bên trái nhìn như bàn cờ vua, intro ổn hơn, sửa trong repo.
 - Mặc định mới: sân `hanso_san`, nền đất đá như INTRO KÊNH, đường kẻ đen đậm. Mẫu thứ hai: `XQ_LEFT3D=ngoc`, nền xanh ngọc như bàn 2D. Dáng quân, góc máy, đòn đánh, nhịp và bàn 2D không đổi.
-- Quân 3D cột trái sơn lại theo quân của intro: màu trầm, mặt lì, không phủ bóng (`BAN_LI` trong `boardUnits.js`, đế và bảng chữ trong `boardView.js`). `BAN` giữ nguyên vì mã dựng intro dùng.
+- Quân 3D cột trái sơn lại theo quân của intro: màu trầm, mặt lì, không phủ bóng (`BAN_LI` trong `boardUnits.js`, đế quân trong `boardView.js`). `BAN` giữ nguyên vì mã dựng intro dùng.
+- Bớt chữ theo yêu cầu của chủ kênh: bỏ bảng chữ Hán trên từng quân 3D, bỏ nhãn quân bị ăn. Chỉ còn một nhãn tiếng Việt trên quân đang đi. Chữ 楚河 漢界 dưới sông và bàn 2D giữ nguyên.
 - Mã: `v6/web/battle/js/battlefield.js`, `BOARD3D` trong `klib/ldt.py`; hậu tố bộ nhớ đệm `_ban3`, `_ngoc1`.
 - **Chưa làm:** mới có ảnh tĩnh và 5 giây dựng thử (lượt 30 của TH21), chưa dựng tập nào với nền và quân mới. TH21 đã giao vẫn là nền cũ. Không đăng.
 

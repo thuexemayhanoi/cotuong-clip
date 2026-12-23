@@ -58,6 +58,14 @@ def test_board_themes_are_not_checkered():
     assert "checker" not in js.split("BATTLEFIELDS.hanso_ngoc = {")[1].split("};")[0]
 
 
+def test_pieces_carry_no_glyph_plate():
+    """Quân 3D cột trái không mang bảng chữ Hán, chỉ có nhãn tiếng Việt của quân đang đi (LDT-CP20)."""
+    js = (ROOT / "v6/web/battle/js/boardView.js").read_text()
+    assert "bangChu" not in js and "anhChu" not in js
+    label = js.split("  label(source, camera, t) {")[1]
+    assert "this.units[e.id]" in label and "e.victim" not in label
+
+
 def test_close_view_still_available(monkeypatch):
     tl = timeline("LD01")
     monkeypatch.setenv("XQ_LEFT3D", "can")

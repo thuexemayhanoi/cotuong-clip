@@ -5,7 +5,7 @@ import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { sqToVec, smooth, seg, clamp, FILES } from './util.js';
 import { UNIT_NAMES, SIDES } from './units.js';
-import { XOAY, TU_THE, anhChu } from './boardUnits.js';
+import { XOAY, TU_THE } from './boardUnits.js';
 
 const VANG = 0xffd83a;
 const phang = (color, opacity = 1) => new THREE.MeshBasicMaterial({ color, transparent: true, opacity, depthWrite: false, toneMapped: false, fog: false });
@@ -26,18 +26,6 @@ function deQuan(side, type) {
   const vien = new THREE.Mesh(g.vien, mat(side === 'r' ? 0xb5832c : 0x8390a6, 0.1));
   than.castShadow = true; than.receiveShadow = vien.receiveShadow = true;
   return [than, vien];
-}
-
-// Bảng chữ trước đế, luôn ngửa mặt về máy quay kể cả lúc quân đi.
-function bangChu(side, type) {
-  const c = document.createElement('canvas'); if (!c.getContext) return null;
-  const nhom = new THREE.Group(), dat = new THREE.Group(); nhom.add(dat); dat.position.set(0, 0.2, 0.44); dat.rotation.x = -0.78;
-  const vien = new THREE.Mesh(new THREE.BoxGeometry(0.56, 0.5, 0.05), new THREE.MeshStandardMaterial({ color: side === 'r' ? 0xc4933a : 0x94a1b8, roughness: 0.85, metalness: 0 }));
-  const chu = new THREE.Mesh(new THREE.PlaneGeometry(0.49, 0.43).translate(0, 0, 0.034), new THREE.MeshBasicMaterial({ map: anhChu(type, side), toneMapped: false, fog: false }));
-  vien.castShadow = true; dat.add(vien, chu);
-  for (const m of [vien, chu]) { m.material.depthTest = false; m.material.transparent = true; m.renderOrder = 8; }   // vẽ sau cùng, xa trước gần sau: quân đứng sát phía trước không che mất chữ
-  nhom.userData.mat = [vien, chu];
-  return nhom;
 }
 
 // 楚河 漢界 nằm trên mặt sông, đọc từ phía người xem
@@ -62,7 +50,7 @@ export class BoardView {
       const ch = units[u.id], do_ = u.side === 'r', x = FILES.indexOf(u.id[3] ?? u.square?.[0]);
       ch.holder.position.y = DE_CAO;
       ch.deBan = deQuan(u.side, u.type); ch.object.add(...ch.deBan);
-      ch.bang = bangChu(u.side, u.type); if (ch.bang) { ch.object.add(ch.bang); ch.deBan.push(...ch.bang.userData.mat); }
+     
       // quay nghiêng về phía giữa bàn để lộ dáng ngựa, voi, xe, pháo; tính theo cột xuất phát nên cả ván không đổi bên
       // lính cầm khiên (Sĩ, Tốt) luôn quay cho mặt khiên hướng về người xem
       ch.xoay = (do_ ? -1 : 1) * (x > 4 || 'ap'.includes(u.type) ? -1 : 1) * XOAY[u.side][u.type] * Math.PI / 180;
@@ -136,9 +124,8 @@ export class BoardView {
     }
     for (const u of this.ep.units) {
       const ch = this.units[u.id], op = ch.getOpacity(), w = this.dungYen(u.id, t);
-      for (const m of ch.deBan) { m.material.opacity = op; m.material.transparent = op < 1 || !m.material.depthTest; }
+      for (const m of ch.deBan) { m.material.opacity = op; m.material.transparent = op < 1; }
       const y = ch.xoay * w, c = ch.tam || 0;
-      if (ch.bang) ch.bang.rotation.y = -ch.object.rotation.y;
       ch.holder.rotation.y = y; ch.holder.position.set(-Math.sin(y) * c, DE_CAO, -Math.cos(y) * c);
       if (!ch.bones || w <= 0) continue;
       for (const [n, q] of ch.the) ch.bones[n]?.quaternion.multiply(_q.identity().slerp(q, w));
@@ -167,39 +154,20 @@ export class BoardView {
     return tg;
   }
 
-  // Biển tên nhỏ trên quân vừa đi và quân bị ăn.
+  // Trên bàn chỉ có một nhãn chữ: tên quân đang đi (chủ kênh yêu cầu bớt chữ, LDT-CP20). Quân bị ăn không gắn nhãn.
   label(source, camera, t) {
     const g = this.canvas.getContext('2d'), { width: w, height: h } = this.canvas; g.drawImage(source, 0, 0);
     const e = this.event; if (!e) return this.canvas;
-    const k = w / 504, muc = [];
-    const them = (unit, mat) => {
-      const op = unit.getOpacity() * (mat ? 1 - smooth(seg(t, e.tHit + 0.7, e.tHit + 1.1)) : 1);
-      if (!unit.object.visible || op < 0.02) return;
-      const p = unit.object.position.clone().setY(unit.height + DE_CAO).project(camera);
-      const text = `${UNIT_NAMES[unit.type].vi} ${unit.side === 'r' ? 'Đỏ' : 'Đen'}`;
-      g.font = `bold ${26 * k}px "Noto Sans", sans-serif`; const half = g.measureText(text).width / 2 + 10 * k, x = (1 + p.x) * w / 2;
-      muc.push({ unit, mat, op, text, half, x, cx: clamp(x, half + 4, w - half - 4), y: Math.max(24 * k, (1 - p.y) * h / 2 - 30 * k) });
-    };
-    if (e.victim) them(this.units[e.victim], true);
-    them(this.units[e.id], false);
-    if (muc.length === 2) {
-      const [a, b] = muc, can = a.half + b.half + 8 * k;
-      if (Math.abs(a.cx - b.cx) < can && Math.abs(a.y - b.y) < 42 * k) {
-        const trai = a.x < b.x - 1 || (Math.abs(a.x - b.x) <= 1 && a.x > w / 2) ? a : b, phai = trai === a ? b : a;
-        const giua = clamp((a.x + b.x) / 2, 2 * trai.half + 8 * k, w - 2 * phai.half - 8 * k);
-        trai.cx = giua - trai.half - 4 * k; phai.cx = giua + phai.half + 4 * k; a.y = b.y = Math.min(a.y, b.y);
-      }
-    }
-    for (const q of muc) {
-      const vien = q.mat ? '#d6ecff' : '#ffd83a';
-      g.save(); g.globalAlpha = q.op; g.translate(q.cx, q.y); g.fillStyle = SIDES[q.unit.side].glyph.bg; g.strokeStyle = vien; g.lineWidth = 3 * k;
-      g.beginPath(); g.roundRect(-q.half, -18 * k, q.half * 2, 36 * k, 7 * k); g.fill(); g.stroke();
-      const mx = clamp(q.x - q.cx, -q.half + 10 * k, q.half - 10 * k);
-      g.beginPath(); g.fillStyle = vien; g.moveTo(mx - 8 * k, 18 * k); g.lineTo(mx + 8 * k, 18 * k); g.lineTo(q.x - q.cx, 29 * k); g.fill();
-      g.font = `bold ${26 * k}px "Noto Sans", sans-serif`; g.fillStyle = '#fff6dc'; g.textAlign = 'center'; g.fillText(q.text, 0, 9.5 * k);
-      if (q.mat && t >= e.tHit) { g.strokeStyle = vien; g.lineWidth = 4 * k; g.beginPath(); g.moveTo(-q.half + 3, 15 * k); g.lineTo(q.half - 3, -15 * k); g.stroke(); }
-      g.restore();
-    }
+    const k = w / 504, unit = this.units[e.id], op = unit.getOpacity();
+    if (!unit.object.visible || op < 0.02) return this.canvas;
+    const p = unit.object.position.clone().setY(unit.height + DE_CAO).project(camera), text = `${UNIT_NAMES[unit.type].vi} ${unit.side === 'r' ? 'Đỏ' : 'Đen'}`;
+    g.font = `bold ${26 * k}px "Noto Sans", sans-serif`;
+    const half = g.measureText(text).width / 2 + 10 * k, x = (1 + p.x) * w / 2, cx = clamp(x, half + 4, w - half - 4), y = Math.max(24 * k, (1 - p.y) * h / 2 - 30 * k);
+    g.save(); g.globalAlpha = op; g.translate(cx, y); g.fillStyle = SIDES[unit.side].glyph.bg; g.strokeStyle = '#ffd83a'; g.lineWidth = 3 * k;
+    g.beginPath(); g.roundRect(-half, -18 * k, half * 2, 36 * k, 7 * k); g.fill(); g.stroke();
+    const mx = clamp(x - cx, -half + 10 * k, half - 10 * k);
+    g.beginPath(); g.fillStyle = '#ffd83a'; g.moveTo(mx - 8 * k, 18 * k); g.lineTo(mx + 8 * k, 18 * k); g.lineTo(x - cx, 29 * k); g.fill();
+    g.fillStyle = '#fff6dc'; g.textAlign = 'center'; g.fillText(text, 0, 9.5 * k); g.restore();
     return this.canvas;
   }
 }

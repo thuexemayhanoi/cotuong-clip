@@ -15,16 +15,6 @@ const MAU = {
   r: { primary: 0xe39a2e, secondary: 0xffd873, lacquer: 0xd42518, cloth: 0xe23c26, cape: 0xc0180f, dark: 0x5b2418, hide: 0xf1e3cd, hair: 0x2a1712, wood: 0xa3672f, ele: 0xa59b94 },
   b: { primary: 0x9fb2d2, secondary: 0xf4f8ff, lacquer: 0x1c49cf, cloth: 0x2d66ea, cape: 0x1638b4, dark: 0x1c2136, hide: 0x3b4152, hair: 0x11131c, wood: 0x7f6a58, ele: 0x8d93a3 },
 };
-const CHU = { r: { k: '帥', a: '仕', b: '相', n: '馬', r: '車', c: '炮', p: '兵' }, b: { k: '將', a: '士', b: '象', n: '馬', r: '車', c: '砲', p: '卒' } };   // như bàn 2D ở giữa
-const ANH = {};
-export function anhChu(type, side) {
-  if (ANH[side + type]) return ANH[side + type];
-  const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
-  g.fillStyle = side === 'r' ? '#8f0f08' : '#0c2c96'; g.fillRect(0, 0, 256, 256);
-  g.fillStyle = side === 'r' ? '#fff0b0' : '#ffffff'; g.textAlign = 'center'; g.textBaseline = 'middle';
-  g.font = '900 226px "Noto Sans CJK TC","Noto Serif CJK TC",sans-serif'; g.fillText(CHU[side][type], 128, 138);
-  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return (ANH[side + type] = t);
-}
 function paint(m, side) {
   for (const [k, c] of Object.entries(MAU[side])) m[k].color.set(c);
   for (const k of ['primary', 'secondary']) { m[k].metalness = 0.38; m[k].roughness = 0.42; m[k].bumpScale = 0.3; }
