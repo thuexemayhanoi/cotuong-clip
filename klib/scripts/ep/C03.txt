@@ -7,8 +7,8 @@
 1|A|Đen lên Mã đúng phía ấy, ô bên cạnh Xe trống ra, Xe bước sang một ô là có cột để đứng.
 1|A|Nếu lên con Mã bên kia trước, Xe đỏ giành cột ấy, còn Xe đen góc này vẫn bị Mã nhà chắn lối.
 1|B|Máy xét 45 nước hợp lệ, xếp Mã 8 tiến 7 đứng đầu, Mã 2 tiến 3 đứng ngay phía sau.
-1|A|Khoảng cách giữa hai nước rất nhỏ. Nghĩa là lên Mã nào cũng chưa thua, chỉ khác nhau một nhịp ra Xe.
-1|A|Đỡ bằng Pháo hay bằng tượng cũng đều được, chỉ là máy chấm hai con Mã cao hơn.
+1|A|Khoảng cách nhỏ tới mức đo lại lâu hơn thì hai nước đổi chỗ cho nhau. Cả hai đều chơi được, chỉ khác nhịp ra Xe.
+1|A|Đỡ bằng Pháo hay bằng tượng cũng được, chỉ là máy chấm hai con Mã cao hơn một chút.
 2|B|Mã 2 tiến 3, Đỏ cũng lên Mã cùng phía, dọn đường cho chiếc Xe bên phải.
 2|A|Hai bên đang chạy đua ở cùng một cánh, ai có Xe đứng ở cột thoáng trước thì người đó dễ thở.
 3|B|Xe 9 bình 8, Xe đen bước ra ngay, chiếm cột thoáng trước mắt đối thủ!
@@ -201,6 +201,6 @@
 111|A|Xe đen về đứng giữa hàng, câu trả lời vẫn như cũ, không có đường qua.
 112|A|Ba mươi lượt liền không ăn quân, điểm máy gần như bằng nhau, hai bên thỏa thuận hòa.
 112|A|Trả lời câu hỏi đầu video. Gặp Pháo đầu, lên trước con Mã ở phía khẩu Pháo ấy vừa rời đi.
-112|A|Con Mã bên kia vẫn chơi được, máy chỉ chấm kém một chút, nhưng Xe sẽ ra chậm hơn.
+112|A|Con Mã bên kia cũng chơi tốt, máy chấm hai nước gần như bằng nhau, chỉ là chiếc Xe góc này sẽ ra chậm hơn.
 112|B|Còn chư vị thì sao, cầm Đen gặp Pháo đầu, chư vị hay lên Mã nào?
 112|B|Ghi xuống phần bình luận, ván sau ta sẽ mổ xẻ tiếp chuyện khai cuộc đi hậu!

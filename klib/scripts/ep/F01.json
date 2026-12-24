@@ -11,8 +11,144 @@
   "1": "a7a8"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Tiến hay ngang?",
+  "1": "Tốt cao, tốt thấp",
+  "3": "Tướng ra làm việc",
+  "5": "Đi tìm ngòi",
+  "9": "Pháo về nhà",
+  "13": "Tốt lên nóc cung",
+  "15": "Sĩ châm ngòi",
+  "20": "Cứu Pháo hay Tốt?",
+  "23": "Hai người đấu hai",
+  "27": "Tướng làm ngòi",
+  "31": "Chiếm cột giữa",
+  "35": "Ngòi đổi cột",
+  "41": "Ghim con tượng",
+  "45": "Tướng trơ một mình",
+  "51": "Bài học lặp lại",
+  "55": "Trả lời câu hỏi"
  },
- "windows": [],
- "branches": {}
+ "windows": [
+  [
+   15,
+   19
+  ],
+  [
+   22,
+   25
+  ],
+  [
+   29,
+   29
+  ],
+  [
+   39,
+   43
+  ],
+  [
+   55,
+   55
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "a7a8",
+    "c9e7"
+   ],
+   "text": [
+    "Thử tiến trước xem sao, đi Tốt 9 tiến 1.",
+    "Đen lên tượng, Tượng 3 tiến 5, lợi thế của Đỏ co lại chỉ còn một phần nhỏ."
+   ],
+   "back": "Vậy câu trả lời là đi ngang."
+  },
+  "2": {
+   "line": [
+    "f9e8",
+    "e1e2"
+   ],
+   "text": [
+    "Đen có thể lên con Sĩ bên kia trước, đi Sĩ 6 tiến 5.",
+    "Đỏ đáp Tướng 5 tiến 1, chiếm ngay cột giữa, và máy thấy luôn đường chiếu bí."
+   ],
+   "back": "Nên Đen dùng con Sĩ đang đứng ngoài, gom nó vào cung."
+  },
+  "7": {
+   "line": [
+    "c3c8",
+    "f8e8"
+   ],
+   "text": [
+    "Đỏ còn một đường khác, đi Pháo 7 tiến 5, vào sâu bên cánh.",
+    "Đen đáp Tướng 6 bình 5, và máy cũng thấy đường chiếu bí cho Đỏ."
+   ],
+   "back": "Hai con đường cùng tới đích, Xích Long chọn đường đi theo bài."
+  },
+  "8": {
+   "line": [
+    "f9e8",
+    "f3f1"
+   ],
+   "text": [
+    "Đen mà lên Sĩ luôn, đi Sĩ 6 tiến 5.",
+    "Đỏ đáp Pháo 4 thoái 2, cũng kéo Pháo về gần nhà để tìm ngòi."
+   ],
+   "back": "Huyền Cơ thì chọn đưa tượng về trước."
+  },
+  "15": {
+   "line": [
+    "f0f1",
+    "f8f9"
+   ],
+   "text": [
+    "Đỏ có thể chờ thêm một nhịp, đi Pháo 4 tiến 1.",
+    "Đen đáp Tướng 6 thoái 1, Đỏ vẫn còn nguyên đường thắng."
+   ],
+   "back": "Nhưng ngòi đã sẵn thì cứ châm luôn, không cần đợi."
+  },
+  "22": {
+   "line": [
+    "e8f7",
+    "d7d8"
+   ],
+   "text": [
+    "Đen có thể tha cho Tốt, đi Sĩ 5 tiến 6.",
+    "Đỏ dùng ngay Tốt 6 tiến 1, Tốt áp sát Tướng, máy thấy đường bí."
+   ],
+   "back": "Cho nên đằng nào Đen cũng phải trừ con Tốt trước."
+  },
+  "25": {
+   "line": [
+    "h1h0",
+    "f9f8"
+   ],
+   "text": [
+    "Đỏ mà thong thả thêm một nhịp, đi Pháo 2 thoái 1.",
+    "Đen đáp Tướng 6 tiến 1, và ưu thế của Đỏ gần như biến mất hoàn toàn."
+   ],
+   "back": "Thắng hay hòa trong cờ tàn, có khi chỉ cách nhau đúng một nhịp."
+  },
+  "29": {
+   "line": [
+    "e1f1",
+    "f9e9"
+   ],
+   "text": [
+    "Đỏ mà ham chiếu, đi Pháo 5 bình 4.",
+    "Đen đáp Tướng 6 bình 5, quay lại nấp sau Sĩ, Đỏ phải làm lại từ đầu."
+   ],
+   "back": "Thấy Sĩ đang nằm trong tay thì lấy Sĩ, không cần ham chiếu."
+  },
+  "39": {
+   "line": [
+    "d0e0",
+    "e7c5"
+   ],
+   "text": [
+    "Nếu Đỏ vội đi Pháo 6 bình 5 để bắt tượng.",
+    "Đen đáp Tượng 5 tiến 3, tượng thoát được, vì Tướng đen chưa đứng sau lưng nó."
+   ],
+   "back": "Phải chiếu cho Tướng vào giữa trước, rồi mới ghim được tượng."
+  }
+ }
 }

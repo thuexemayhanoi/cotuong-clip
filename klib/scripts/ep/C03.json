@@ -56,6 +56,17 @@
   ]
  ],
  "branches": {
+  "1": {
+   "line": [
+    "b9c7",
+    "c3c4"
+   ],
+   "text": [
+    "Đen có thể lên con Mã bên kia trước, đi Mã 2 tiến 3.",
+    "Đỏ đáp Tốt 7 tiến 1, chẹn luôn con tốt trước mặt Mã ấy."
+   ],
+   "back": "Huyền Cơ chọn con Mã bên này, để dành đường cho Xe."
+  },
   "17": {
    "line": [
     "g4g3",
