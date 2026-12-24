@@ -1,0 +1,28 @@
+{
+ "code": "C04",
+ "source": "c04",
+ "title": "Thuận Pháo: đưa Xe thẳng hay đi Xe ngang?",
+ "opening": "Thuận Pháo, hai bên cùng vào Pháo đầu cùng một phía, mỗi bên lên một Mã, đến lượt Đỏ chọn cách ra Xe",
+ "prefix": [
+  "h2e2",
+  "h7e7",
+  "h0g2",
+  "h9g7"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": null,
+ "pair": {
+  "1": [
+   "i0h0",
+   "i0i1"
+  ]
+ }
+}

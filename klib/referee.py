@@ -71,3 +71,20 @@ def finish(fen, rows):
         return ("1/2-1/2", "WXF 3.2D / 8 đếm tự nhiên")
     if all(ff.has_insufficient_material(V, fen, [])):
         return ("1/2-1/2", "WXF 3.2A thiếu quân")
+
+
+# Ván AI đấu AI dựng phim dài: dừng sớm khi hai máy đều thấy hòa, để phim không kéo dài bằng những nước chờ.
+QUIET = dict(plies=30, limit=10)
+AGREED = "WXF 3.2 hai bên thỏa thuận hòa (30 lượt liền không ăn quân, điểm máy không quá 10)"
+
+
+def agreed(rows, plies=QUIET["plies"], limit=QUIET["limit"]):
+    """Đúng khi `plies` lượt cuối không ăn quân và mọi điểm máy trong đó nằm trong ±limit."""
+    tail = rows[-plies:]
+    if len(tail) < plies or any(r["capture"] for r in tail):
+        return False
+    for r in tail:
+        best = next(v for v in r["search"]["pv"] if v["line"][0] == r["search"]["bestmove"])
+        if best["kind"] != "cp" or abs(best["value"]) > limit:
+            return False
+    return True

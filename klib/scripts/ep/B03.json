@@ -1,0 +1,159 @@
+{
+ "code": "B03",
+ "source": "b03",
+ "title": "Ba quân vây cung, vì sao Tốt đi trước?",
+ "opening": "Đỏ có Xe, Mã và một Tốt cùng áp sát cung Đen",
+ "fen": "3a1a3/4k4/b2Pb4/N8/2n5r/3R5/9/3A1K2B/9/3A5 w - - 0 1",
+ "survey": [
+  1
+ ],
+ "alternatives": {
+  "1": "d4e4"
+ },
+ "chapters": {
+  "0": "Ai phải đi trước?",
+  "1": "Tốt mở đường",
+  "3": "Tốt ăn Sĩ",
+  "5": "Mã vào sát cung",
+  "7": "Xe thu hoạch",
+  "8": "Đen phản công",
+  "12": "Chiếu mãi có hòa?",
+  "16": "Đen hết lượt chiếu",
+  "19": "Nước chờ của Tướng",
+  "23": "Xe vào trung lộ",
+  "29": "Mã đánh từ đáy",
+  "39": "Tượng đen gục",
+  "49": "Tốt mở đường lần hai",
+  "56": "Lần chiếu cuối cùng",
+  "62": "Một Xe bắt Tướng",
+  "69": "Nước chờ quyết định",
+  "73": "Hết nước là thua"
+ },
+ "windows": [
+  [
+   1,
+   5
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   23,
+   26
+  ],
+  [
+   39,
+   40
+  ],
+  [
+   59,
+   61
+  ],
+  [
+   71,
+   73
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "d4e4",
+    "c5e4"
+   ],
+   "text": [
+    "Thử đánh Xe vào giữa trước, đi Xe 6 bình 5.",
+    "Đen có Mã 3 tiến 5, ăn mất Xe lại chiếu luôn Tướng, Đỏ thua."
+   ],
+   "back": "Vậy Xe chưa phải là quân đi đầu."
+  },
+  "3": {
+   "line": [
+    "a6c5",
+    "e7c5"
+   ],
+   "text": [
+    "Giờ mà quay sang ăn Mã, đi Mã 9 thoái 7.",
+    "Đen đáp Tượng 5 tiến 3, tượng bắt lại Mã, bao nhiêu ưu thế bay sạch."
+   ],
+   "back": "Nên Đỏ mặc kệ miếng mồi ấy, Tốt lại đi tiếp."
+  },
+  "7": {
+   "line": [
+    "d4f4",
+    "e8d8"
+   ],
+   "text": [
+    "Đỏ mà đánh vòng, đi Xe 6 bình 4.",
+    "Đường thoát hiện ra ngay, Tướng 5 bình 4, thế thắng lớn chỉ còn một phần nhỏ."
+   ],
+   "back": "Quân nào tới lượt thì phải đi đúng đường của quân ấy."
+  },
+  "10": {
+   "line": [
+    "e8f8",
+    "d7e7"
+   ],
+   "text": [
+    "Đen mà bỏ chiếu, lo chạy Tướng, đi Tướng 5 bình 6.",
+    "Đỏ có Xe 6 bình 5, bắt luôn con tượng giữa, cung Đen càng trống."
+   ],
+   "back": "Cho nên Đen thà chiếu tiếp để giữ nhịp."
+  },
+  "24": {
+   "line": [
+    "g5e7",
+    "d5c7"
+   ],
+   "text": [
+    "Đen mà gọi tượng về che, đi Tượng 7 thoái 5.",
+    "Đỏ nhảy Mã 6 tiến 7, máy thấy ngay đường chiếu bí."
+   ],
+   "back": "Cho nên Tướng đen phải tự mình chạy."
+  },
+  "26": {
+   "line": [
+    "b5b1",
+    "f1f0"
+   ],
+   "text": [
+    "Đen có thể chiếu từ hàng dưới, đi Xe 2 tiến 4.",
+    "Đỏ lùi Tướng 4 thoái 1 là yên, và máy thấy đường chiếu bí cho Đỏ."
+   ],
+   "back": "Huyền Cơ chọn chiếu ở bờ sông, để Xe còn đường về nhà."
+  },
+  "30": {
+   "line": [
+    "d8d9",
+    "e6e9"
+   ],
+   "text": [
+    "Đen mà tham ăn con Tốt, đi Tướng 4 thoái 1.",
+    "Đỏ có Xe 5 tiến 3, Xe xuống đáy chiếu, máy thấy đường bí."
+   ],
+   "back": "Con Tốt già dưới đáy hóa ra là miếng mồi có độc."
+  },
+  "32": {
+   "line": [
+    "f9e8",
+    "c6c8"
+   ],
+   "text": [
+    "Nếu Đen lên Sĩ che trước, đi Sĩ 6 tiến 5.",
+    "Đỏ có Xe 7 tiến 2, chiếu dồn vào góc, máy thấy đường bí."
+   ],
+   "back": "Đen hiểu điều đó, nên thà chiếu còn hơn đi thủ."
+  },
+  "39": {
+   "line": [
+    "b9c7",
+    "f9e8"
+   ],
+   "text": [
+    "Đỏ có thể cứu Mã trước, đi Mã 8 thoái 7.",
+    "Đen kịp lên Sĩ 6 tiến 5, Đỏ vẫn hơn, nhưng thắng lâu hơn nhiều."
+   ],
+   "back": "Ăn tượng mà vẫn giữ được Mã thì còn gì bằng."
+  }
+ }
+}

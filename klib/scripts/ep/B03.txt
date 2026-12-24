@@ -1,0 +1,169 @@
+0|A|Đỏ có Xe, Mã, Tốt cùng vây cung, nhưng đi sai thứ tự một nước thôi là chính Đỏ thua.
+0|A|Thế cờ do kênh tự soạn, AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen.
+0|B|Ba quân công, ai phải đi trước? Chư vị thử dừng hình mười giây!
+1|C|Tốt 6 tiến 1! Người lính nhỏ nhất bước thẳng lên thềm cung, gươm kề sát bên vai Tướng đen!
+1|A|Đúng vậy, Tốt đi trước. Một con tốt áp sát, chiếu ngang vào Tướng.
+1|A|Vì sao Tướng đen không ăn được nó? Vì phía sau có Xe đỏ nhìn suốt cả cột, đỡ lưng cho Tốt.
+1|A|Vì sao Sĩ cũng không ăn được? Vì Sĩ chỉ đi chéo, mà con tốt lại đứng thẳng ngay trước mặt nó.
+1|A|Máy xét 23 nước hợp lệ của Đỏ, và chỉ đúng một nước này cho ưu thế lớn.
+1|A|Nước đứng thứ hai là lấy Mã ăn Mã, Mã 9 thoái 7, nghe thì ngon, nhưng máy chấm gần như ngang nhau.
+1|A|Chắc nhiều chư vị đã chọn nước ấy. Con Mã đen nằm ngay trước miệng Mã đỏ, nhìn là muốn lấy.
+1|A|Nhưng lấy xong thì Đen được rảnh tay một nhịp, và một nhịp là quá đủ cho Đen phản công.
+1|A|Đen đang có gì? Một chiếc Xe và một con Mã, cả hai đều chỉ còn cách Tướng đỏ một bước.
+1|A|Cho nên Đỏ phải đi toàn nước chiếu, không để Đen có một nhịp nào mà thở.
+1|A|Vậy trong ba quân công, quân nào chiếu được ngay mà không mất gì? Chỉ có Tốt.
+1|A|Nhìn kỹ hơn nữa. Mã muốn nhảy vào sát cung để chiếu thì vướng chính con Tốt nhà đứng cản chân.
+1|A|Xe muốn đánh dọc cột thì cũng vướng đúng con Tốt ấy. Một mình nó đang chặn cả hai đồng đội.
+1|A|Thành ra Tốt đi trước là được ba việc cùng lúc, chiếu Tướng, mở chân cho Mã, mở đường cho Xe.
+1|C|Một người lính nhường đường, cả đạo quân phía sau bừng tỉnh, trống trận nổi lên dồn dập!
+2|B|Thu Vương Về Đáy! Tướng 5 thoái 1, Tướng đen chỉ có đúng một đường, lùi về sát đáy cung!
+2|A|Không có lựa chọn thứ hai. Khi đối thủ chỉ còn một nước, ta tính tiếp được rất xa mà không sợ nhầm.
+2|A|Đó là bí quyết giải cờ thế, đi tìm những nước buộc đối thủ chỉ còn một cách đáp.
+2|A|Chư vị thử tính tiếp xem, giờ tới lượt Tốt, Mã, hay Xe?
+3|C|Tốt 6 tiến 1! Gươm lính mở toang cửa hậu cung, Sĩ đen đổ gục ngay sát bên Tướng!
+3|A|Vẫn là Tốt. Nó vừa ăn một con Sĩ, vừa chiếu tiếp, và vẫn có Xe đỡ từ xa.
+3|A|Người ta hay chê tốt xuống đáy là hết việc. Nhưng con tốt này đứng sát Tướng, lại có Xe đỡ, nên vẫn rất nguy hiểm.
+3|A|Tướng đen muốn ăn nó cũng không được, bước sang là bước vào đúng cột của Xe đỏ.
+4|B|Vua Rời Trướng Cũ! Tướng 5 tiến 1, Tướng đen lại bước lên, vẫn là đường duy nhất!
+4|A|Tướng quay về đúng ô lúc đầu, nhưng cung đã thiếu một Sĩ, và con Tốt đỏ thì đã ra sau lưng.
+4|A|So với thế ban đầu, chân Mã đã thoáng, cột Xe cũng đã thoáng. Tới lượt quân thứ hai vào trận.
+4|A|Hai nước Tốt vừa rồi trông như húc đầu, thật ra là dọn bàn cho hai người đi sau.
+5|C|Mã 9 tiến 7! Ngựa hồng tung vó từ ngoài biên bay thẳng vào sát cung, tiếng chiếu thứ ba nối liền không dứt!
+5|A|Đây chính là lý do Tốt phải đi trước. Nếu Tốt còn ở chỗ cũ, Mã nhảy tới đây cũng không chiếu được.
+5|A|Tướng đen có chạy được không? Bước sang trái thì gặp Xe đỏ, bước sang phải thì hai Tướng nhìn thẳng mặt nhau.
+5|A|Luật cờ tướng không cho hai Tướng đối mặt trên một cột trống, nên Tướng đỏ cũng đang góp sức tấn công.
+5|B|Hóa ra không phải ba quân vây cung, mà là bốn, Tướng đỏ đứng từ xa cũng khóa được một cửa!
+6|B|Mã 3 thoái 4, Đen chỉ còn một cách, đưa Mã về chặn đúng chân con Mã đỏ!
+6|A|Mã đen vừa đứng vào ô cản chân, nước chiếu của Mã đỏ lập tức mất tác dụng.
+6|A|Đỡ kiểu này rất khéo, nhưng ô ấy lại nằm ngay trên cột của Xe đỏ. Tránh được Mã thì vướng Xe.
+6|A|Ba nước liền, Đen đều chỉ có đúng một cách đáp. Tất cả bắt đầu từ việc Tốt đi trước.
+7|C|Xe 6 tiến 3! Chiến xa bấy giờ mới ra tay, một đường chém dọc, ngựa ô tan vào bụi đỏ!
+7|A|Quân thứ ba nhập cuộc, và vừa vào đã ăn được một Mã.
+7|A|Đỏ còn 1 xe, 1 mã, 1 tốt. Đen còn 1 xe, 1 sĩ, 2 tượng. Hơn hẳn một Mã.
+7|A|Thứ tự đúng là Tốt, Mã, rồi mới tới Xe. Quân nhỏ mở đường, quân nhanh ép sát, quân mạnh thu hoạch.
+7|A|Đem so với lúc Xe đi trước mà xem. Vẫn ba quân ấy, một đằng mất Xe, một đằng lãi cả Mã lẫn Sĩ.
+7|A|Tới đây coi như đã giải xong câu đố đầu video. Nhưng thắng thế và thắng ván là hai chuyện khác nhau.
+8|C|Xe 9 bình 6! Chiến xa đen gầm lên phản kích, một nhát quét ngang chĩa thẳng vào mặt Tướng đỏ!
+8|A|Chư vị thấy chưa, chỉ cần một nhịp rảnh là Đen đánh lại ngay. Đó là lý do lúc nãy không được chần chừ.
+8|A|Tướng đỏ đứng cao, hai Sĩ thì dạt cả sang một bên, nên một mình Xe đen cũng đủ quấy rất lâu.
+9|B|Tướng 4 bình 5, Tướng đỏ bước vào giữa, và đây cũng là đường duy nhất!
+9|A|Từ đây ván cờ có hai lớp. Đen chiếu để sống, Đỏ vừa né chiếu vừa tìm cách siết vòng vây.
+9|A|Hơn quân rồi mà nóng vội bỏ mặc Tướng mình, đó là lỗi làm mất nhiều ván thắng nhất.
+10|B|Ngang Kiếm Dồn Cung! Xe 6 bình 5, Xe đen bám theo từng bước, chiếu tiếp ở trung lộ!
+11|A|Tướng đỏ lại sang bên. Đi qua đi lại hai ô, nhìn thì bị động, nhưng không mất quân nào.
+11|A|Bị chiếu mà còn đường đi an toàn thì cứ bình tĩnh đi, đừng vội lấy quân ra chắn.
+12|B|Xe đen chiếu nữa. Nhát kiếm thứ ba, vẫn cùng một kiểu!
+12|A|Có người sẽ hỏi, Đen cứ chiếu mãi như thế thì hòa phải không? Trong cờ tướng thì không.
+13|A|Luật cấm một bên chiếu hoài để ép hòa. Bên chiếu phải tự đổi nước, nếu không sẽ bị xử thua.
+13|A|Chư vị quen cờ vua hay nhầm chỗ này, bên cờ vua chiếu mãi là hòa, bên cờ tướng thì ngược lại.
+14|B|Hoành Xa Ép Chính Môn! Xe 6 bình 5, Huyền Cơ gõ cửa thêm một lần nữa, cầu một phép màu!
+15|A|Tướng 5 bình 4, Tướng đỏ quay lại chỗ cũ, giống hệt mấy nhịp trước. Giờ người khó xử là Đen.
+16|B|Xe 5 bình 3, Đen đành bỏ chiếu, quay sang đuổi con Mã đỏ đứng cạnh cung!
+16|A|Đúng như luật đã báo trước, hết lượt chiếu là hết quyền giữ nhịp.
+17|B|Mã 7 thoái 6, Mã đỏ nhảy về phía sông, vừa tránh Xe đen, vừa có Xe nhà đỡ lưng.
+17|A|Lùi Mã có làm mất sức ép không? Có một chút, nhưng mất Mã thì mất luôn đường thắng nhanh.
+17|A|Đỏ đang hơn một Mã, nên việc đầu tiên là giữ cho được con Mã ấy.
+18|B|Tượng 5 tiến 7, tượng đen bỏ cửa giữa, vì Xe đỏ đang đứng sát bên nó!
+18|A|Tượng đi rồi, trung lộ trống trơn, Tướng đen đứng giữa sân mà phía trước không còn ai che.
+18|A|Chư vị nhớ cái cột trống này nhé, lát nữa nó sẽ là con đường của Xe đỏ.
+19|B|Tướng 4 thoái 1, Tướng đỏ lùi xuống một bậc, một nước yên lặng giữa bão lửa.
+19|A|Sao không đánh luôn? Vì phải cất Tướng vào chỗ khó bị quấy trước, rồi mới dồn toàn lực.
+19|A|Người mới chơi thích nước mạnh, người chơi lâu thích nước chắc. Nước này thuộc loại thứ hai.
+20|A|Xe đen dạt ra biên, đứng cùng cột với con tượng nhà, vừa giữ tượng vừa nhìn ngang bờ sông.
+21|B|Xe 6 thoái 1, Xe đỏ lùi một ô, lùi để lấy đà quét ngang vào trung lộ.
+21|A|Xe đứng ngay trên đầu Mã, hai quân che cho nhau, Đen chưa ăn được con nào.
+22|A|Xe đen nhích sang một ô, vẫn canh con Mã đỏ. Đen chỉ còn biết chờ xem Đỏ đánh hướng nào.
+23|C|Xe 6 bình 5! Chiến xa đỏ lao vào trung lộ, tiếng chiếu dội thẳng lên thềm điện vắng người!
+23|A|Đúng cái cột mà con tượng vừa bỏ lại. Mở cửa ở đâu thì gió lùa vào ở đó.
+24|B|Tướng 5 bình 4, Tướng đen nép sang bên, đứng ngay trước con Tốt đỏ nằm dưới đáy!
+24|A|Con Tốt ấy không chiếu được Tướng ở đây, vì xuống đáy rồi thì nó chỉ còn đi ngang.
+24|A|Nhưng nó khóa mất một ô thoát của Tướng, và ô ấy sẽ đáng giá ở cuối ván.
+25|B|Mã 6 tiến 7, Mã đỏ quay lại sát cung, tránh luôn tầm Xe đen!
+25|A|Lần này Mã vào có Xe đứng ở trung lộ yểm trợ, thế công chặt hơn hẳn lần trước.
+26|C|Xe 2 bình 6! Chiến xa đen lia ngang bờ sông, gươm chỉ thẳng Tướng đỏ, quyết không chịu chết trong im lặng!
+26|A|Đỏ vẫn chỉ có đúng một đường tránh, nên không được lơ là dù đang thắng to.
+27|B|Tướng 4 bình 5, Tướng đỏ đứng vào giữa, cùng một cột với Xe nhà.
+27|A|Tướng đứng sau lưng Xe trên cột giữa còn có một công dụng, nó khóa luôn cột ấy, không cho Tướng đen quay lại.
+28|B|Xe 6 thoái 2, Xe đen lùi về giữ hàng ngang trước cung, mắt nhìn vào con Mã đỏ!
+28|A|Đen đổi từ tấn công sang phòng thủ, một chiếc Xe phải làm cả hai việc.
+28|A|Từ nước này máy bắt đầu nhìn thấy đường thắng trọn vẹn cho Đỏ, chỉ là đường còn khá dài.
+29|B|Mã 7 tiến 8! Mã đỏ nhảy xuống tận đáy, chiếu Tướng từ phía sau lưng!
+29|A|Mã, Tốt, Xe của Đỏ giờ đứng ở ba phía, cung Đen nhìn hướng nào cũng thấy cờ đỏ.
+30|B|Tượng Giữ Chân Thành! Tượng 1 thoái 3, tượng đen nhảy về đúng ô cản chân Mã!
+30|A|Lại là mẹo cản chân Mã, y như con Mã đen đã làm ở đầu ván. Đen phòng thủ rất đúng bài.
+30|A|Nhưng con tượng vừa về đây cũng thành quân bị cột chặt, nó mà rời đi là Tướng bị chiếu ngay.
+31|B|Xe 5 bình 7, Xe đỏ sang cột của con tượng, ngắm thẳng vào người vừa đỡ đòn!
+31|A|Quân nào đang phải giữ một ô quan trọng, hãy đánh vào chính quân đó. Quy tắc này dùng được cả đời.
+32|B|Xe đen chiếu để kéo dài thời gian, vì hễ dừng lại là mất tượng!
+33|A|Tướng đỏ bước sang, mặt không đổi sắc. Đỏ biết Đen không thể chiếu như thế mãi.
+34|A|Lại một nước chiếu. Mỗi nước chiếu là một lần Đen mua thêm một nhịp sống.
+35|A|Bên thắng lúc này cần nhất là kiên nhẫn, đi đúng ô an toàn, đừng tự làm khó mình.
+36|A|Chiếu thêm lần nữa, nhưng tượng vẫn đang bị Xe đỏ ngắm, món nợ ấy chưa ai trả.
+37|A|Tướng đỏ lại nép sang. Chư vị đếm thử xem, Đen đã chiếu bao nhiêu lần rồi?
+38|B|Xe 5 bình 2, Xe đen đổi hướng, lao sang rình con Mã đỏ ở góc!
+38|A|Đen đánh cược, nếu Đỏ mải lo cho Mã thì con tượng kia sống thêm được một lúc.
+39|C|Truy Ngà Tới Đáy! Xe 7 tiến 3, chiến xa đỏ xuống tận đáy vực, voi chiến gãy ngà, bờ thành sạt cả một mảng!
+39|A|Một nước giải quyết hai việc, vừa ăn tượng, vừa đứng sát bên đỡ cho con Mã.
+39|A|Đỏ còn 1 xe, 1 mã, 1 tốt. Đen còn 1 xe, 1 sĩ, 1 tượng. Tường thành của Đen đã mỏng đi thấy rõ.
+40|C|Xe 2 bình 6! Chiến xa đen quay đầu phóng như điên, tiếng chiếu xé toạc màn khói!
+40|A|Tướng đỏ còn đúng một đường. Đen vẫn hy vọng Đỏ tính nhầm một bước.
+41|A|Tướng 4 bình 5, không nhầm. Máy thì hiếm khi run tay, còn người thật thì phải tập cho quen.
+42|A|Mỗi lần bị chiếu, chư vị cứ tự hỏi ba câu. Tướng chạy đi đâu, chắn được không, ăn được quân chiếu không?
+43|A|Ở đây chắn thì không có quân, ăn thì không với tới, vậy chỉ còn cách chạy, mà chạy thì chỉ hai ô này là yên.
+44|A|Xe đen vẫn theo sát, hai bên đi lại như con lắc đồng hồ.
+45|A|Trong lúc chờ, ta nhìn lại quân của Đỏ. Xe ở đáy, Mã ở đáy, Tốt cũng ở đáy, cả ba đứng liền nhau.
+46|A|Ba quân sát nhau trên hàng cuối, Tướng đen ở ngay phía dưới, chỉ thiếu một nước mở khóa.
+47|A|Nước mở khóa ấy là gì? Gợi ý cho chư vị, lại là quân nhỏ nhất.
+48|B|Xe 5 bình 9, Đen hết lượt chiếu, đành dạt Xe ra tận biên để chờ!
+49|B|Tốt 6 bình 5! Vẫn là con Tốt ấy, lại bước ngang nhường đường cho Xe!
+49|A|Ngay từ đầu ván, Tốt đi trước để mở đường. Cuối ván, Tốt lại bước sang để mở đường thêm lần nữa.
+49|A|Cột của Tướng đen vừa trống, Xe đỏ chỉ cần sang một ô là đánh thẳng vào Tướng.
+49|A|Cùng một ý tưởng mà dùng được hai lần, đó là lý do thế cờ này đáng để nhớ.
+50|B|Xe đen giật mình chiếu gấp, không dám cho Đỏ thêm một nhịp nào!
+51|A|Tướng đỏ né. Mối đe dọa của Đỏ vẫn còn nguyên trên bàn, nó chỉ bị hoãn lại.
+52|A|Bên đang thua thường chiếu để hoãn, và mỗi lần hoãn thì lựa chọn lại ít đi.
+53|A|Đỏ không cần sáng tạo gì ở đoạn này, chỉ cần không sai.
+54|A|Thêm một nhát kiếm nữa, lại trượt.
+54|A|Từ đầu ván tới giờ, gần như lần nào Đen chiếu thì Đỏ cũng chỉ có một ô để tránh.
+55|A|Một ô thôi, nhưng là ô an toàn, và một ô an toàn thì cũng đủ để thắng.
+56|A|Đây là lần chiếu thứ mười sáu của Đen, tính từ đầu ván, và cũng là lần cuối cùng.
+57|A|Tướng đỏ sang bên, Đen hết đường chiếu có ích, lệnh cấm chiếu mãi lại hiện ra trước mặt.
+58|B|Tướng 4 bình 5, Tướng đen tự bước ra khỏi cột nguy hiểm, đứng kề bên con Tốt đỏ!
+58|A|Đen muốn ăn con Tốt cho nhẹ nợ. Nhưng rời cột này thì lại rơi vào tầm nhảy của Mã.
+59|C|Mã 8 thoái 7! Ngựa hồng từ đáy vực quay đầu, vó sắt giáng xuống, tiếng chiếu vang như sét đánh!
+59|A|Vẫn là ô mà Mã đã chiếu ở nước thứ ba, chỉ khác là lần này Đen không còn Mã để cản chân.
+60|B|Xe 5 bình 3, Đen dùng luôn chiếc Xe cuối cùng để bắt Mã, không còn cách nào khá hơn!
+61|C|Xe 7 thoái 2! Chiến xa đỏ chém trả tức khắc, thanh kiếm cuối cùng của Huyền Cơ gãy làm đôi!
+61|A|Đổi Mã lấy Xe. Từ giờ Đen không còn quân nào đánh được Tướng đỏ nữa.
+62|B|Tướng 5 thoái 1, Tướng đen ăn được con Tốt, nhưng cái giá đã trả quá đắt.
+62|A|Con Tốt hoàn thành nhiệm vụ. Mở đường hai lần, ăn một Sĩ, và giam Tướng đen gần hết ván.
+62|A|Đỏ còn 1 xe, 2 sĩ, 1 tượng. Đen còn 1 sĩ, 1 tượng. Phần còn lại là bài tập cơ bản, một Xe bắt Tướng.
+63|B|Xe 7 bình 3, Xe đỏ sang thẳng cột con tượng, không cho nó thời gian về nhà!
+63|A|Một Xe gặp một Sĩ một tượng đứng rời nhau thì cứ bắt lẻ từng con.
+64|A|Tượng đen nhảy về giữa cố che Tướng, nhưng nơi đó không có ai đỡ cho nó.
+65|B|Xa Phá Tượng Môn! Xe 3 bình 5, cửa tượng vỡ tung, Tướng đen lại bị chiếu giữa trung lộ!
+65|A|Đen chỉ còn 1 sĩ. Một mình một Sĩ thì không che nổi Tướng trước một chiếc Xe.
+66|A|Tướng đen né sang bên, dạt khỏi cột giữa.
+67|B|Tướng 4 bình 5! Xích Long đưa chính Tướng mình vào giữa, một nước đi rất đẹp!
+67|A|Tướng đỏ đứng ở cột giữa thì Tướng đen không bao giờ được bước vào cột ấy nữa.
+67|A|Còn nhớ lúc Mã chiếu ở đầu ván không? Tướng đỏ khi đó cũng khóa một cửa, y như bây giờ.
+68|A|Tướng đen chỉ còn quanh quẩn trên đúng một cột, lên rồi lại xuống.
+69|B|Tướng 5 thoái 1, một nước chờ. Đỏ không cần đánh, chỉ cần bắt Đen phải đi!
+69|A|Trong cờ có lúc được đi lại là một cái khổ. Đen mà được bỏ lượt thì còn cầm cự thêm.
+69|A|Nhưng luật không cho bỏ lượt, nên Đen buộc phải tự phá thế thủ của chính mình.
+70|B|Sĩ 6 tiến 5, con Sĩ cuối cùng bước vào giữa, vì chẳng còn nước nào tốt hơn.
+70|A|Chư vị thử tìm nước tiếp theo cho Đỏ, dễ thôi, nhưng nhớ xem ai đang đỡ lưng cho Xe.
+71|C|Xé Bức Rèm Son! Xe 5 tiến 1, chiến xa đỏ xông qua bức rèm cuối, Sĩ đen ngã xuống, cung vàng trống hoác!
+71|A|Tướng đen đứng sát ngay Xe mà không ăn được, vì phía sau Xe là Tướng đỏ nhìn thẳng lên.
+71|A|Bước vào ô ấy là hai Tướng đối mặt, mà luật thì không cho phép.
+72|B|Tướng 4 tiến 1, Tướng đen leo lên tầng cao nhất của cung, đơn độc giữa trời!
+73|C|Xe 5 bình 8! Một nước đi ngang nhẹ như lông hồng, mà bốn bề thành lũy khép lại, không còn một khe sáng!
+73|A|Khoan, nước này đâu có chiếu? Đúng là không chiếu, nhưng Đen hết sạch nước đi.
+73|A|Lùi thì gặp Xe đỏ canh hàng ngang, bước vào giữa thì hai Tướng đối mặt, ba phía đều là tường.
+73|A|Trong cờ tướng, tới lượt mà hết nước đi là thua, khác hẳn cờ vua, nơi thế ấy được tính hòa.
+73|A|Quay lại câu hỏi đầu video. Vì sao Tốt phải đi trước?
+73|A|Vì Tốt đang đứng chắn cả Mã lẫn Xe, nó chưa đi thì hai quân kia chưa đánh được.
+73|A|Vì Tốt đi là chiếu, Đen không có nhịp nào để phản công.
+73|A|Và vì đi sai thứ tự, chính chiếc Xe đỏ sẽ thành mồi cho Mã đen.
+73|B|Lần tới gặp thế nhiều quân cùng vây, chư vị hãy tìm xem quân nhà nào đang cản đường quân nhà!
+73|B|Chư vị giải được mấy nước đầu? Ghi xuống bình luận, tập sau ta gặp một thế khó hơn!

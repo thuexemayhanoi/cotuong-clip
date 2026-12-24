@@ -1,0 +1,25 @@
+{
+ "code": "C06",
+ "source": "c06",
+ "title": "Đối thủ đi Quá Cung Pháo, đánh vào đâu?",
+ "opening": "Quá Cung Pháo, Đỏ vừa kéo Pháo từ cánh phải băng qua cung sang lộ 6, đến lượt Đen",
+ "prefix": [
+  "h2d2"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": null,
+ "pair": {
+  "1": [
+   "h7e7",
+   "b7e7"
+  ]
+ }
+}

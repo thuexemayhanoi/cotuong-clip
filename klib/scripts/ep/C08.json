@@ -1,0 +1,25 @@
+{
+ "code": "C08",
+ "source": "c08",
+ "title": "Tiên Nhân Chỉ Lộ, tiến Tốt để thăm dò gì?",
+ "opening": "Tiên Nhân Chỉ Lộ, Đỏ mở màn bằng nước tiến Tốt 3, đến lượt Đen",
+ "prefix": [
+  "g3g4"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": null,
+ "pair": {
+  "1": [
+   "h7g7",
+   "b9c7"
+  ]
+ }
+}

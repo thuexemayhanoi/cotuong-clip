@@ -1,0 +1,25 @@
+{
+ "code": "C07",
+ "source": "c07",
+ "title": "Khởi Mã Cuộc giấu ý đồ gì?",
+ "opening": "Khởi Mã Cuộc, Đỏ mở màn bằng nước nhảy Mã, đến lượt Đen",
+ "prefix": [
+  "h0g2"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": null,
+ "pair": {
+  "1": [
+   "g6g5",
+   "h7e7"
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "code": "C05",
+ "source": "c05",
+ "title": "Nghịch Pháo: bên nào nên tấn công trước?",
+ "opening": "Nghịch Pháo, hai bên vào Pháo đầu từ hai phía khác nhau, mỗi bên đã lên một Mã và ra một Xe",
+ "prefix": [
+  "h2e2",
+  "b7e7",
+  "h0g2",
+  "b9c7",
+  "i0h0",
+  "a9b9"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": null
+}

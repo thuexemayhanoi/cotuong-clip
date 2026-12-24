@@ -1,0 +1,149 @@
+{
+ "code": "C03",
+ "source": "c03",
+ "title": "Gặp Pháo đầu, lên Mã nào trước?",
+ "opening": "Pháo đầu, Đỏ vừa đi Pháo 2 bình 5, đến lượt Đen chọn cách đỡ",
+ "prefix": [
+  "h2e2"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {
+  "1": "b9c7",
+  "3": null,
+  "5": null,
+  "7": null,
+  "9": null,
+  "13": null
+ },
+ "chapters": {
+  "0": "Lên Mã nào trước?",
+  "2": "Đua nhau ra Xe",
+  "7": "Hai Mã đỡ trung lộ",
+  "13": "Mã đen xuất trận",
+  "17": "Mã đổi Pháo đầu",
+  "21": "Xe đen vào trận",
+  "28": "Chạm nhau ở trung lộ",
+  "31": "Chiếc Xe bị quên",
+  "36": "Tướng rời ghế giữa",
+  "42": "Chuỗi đổi quân",
+  "50": "Dọn nốt tốt",
+  "58": "Khép cửa cung",
+  "68": "Ba việc khi đi hậu",
+  "74": "Đổi tốt hai biên",
+  "82": "Một tốt cuối cùng",
+  "90": "Nhìn lại ba khúc",
+  "98": "Câu hỏi tự kiểm tra",
+  "112": "Trả lời câu hỏi"
+ },
+ "windows": [
+  [
+   17,
+   20
+  ],
+  [
+   32,
+   35
+  ],
+  [
+   44,
+   48
+  ],
+  [
+   56,
+   56
+  ]
+ ],
+ "branches": {
+  "17": {
+   "line": [
+    "g4g3",
+    "f6f5"
+   ],
+   "text": [
+    "Đen mà tham ăn bằng tốt, đi Tốt 7 tiến 1.",
+    "Đỏ lùi Xe 4 thoái 1, nhặt luôn con Mã đang đứng chơ vơ."
+   ],
+   "back": "Cho nên chính con Mã phải đi ăn tốt, không phải quân khác."
+  },
+  "20": {
+   "line": [
+    "g0e2",
+    "h7h0"
+   ],
+   "text": [
+    "Nếu Đỏ bắt Mã bằng tượng, đi Tượng 3 tiến 5.",
+    "Đen có ngay Pháo 8 tiến 7, Pháo đen xuống tận đáy, Đỏ nguy to."
+   ],
+   "back": "Vì vậy phải dùng Pháo ăn lại, để tượng ở yên chỗ cũ."
+  },
+  "29": {
+   "line": [
+    "b7b3",
+    "c3c4"
+   ],
+   "text": [
+    "Đen có thể bỏ mặc, nhảy Pháo 2 tiến 4 sang gây sự.",
+    "Đỏ đáp Tốt 7 tiến 1, và máy chấm Đỏ hơn hẳn."
+   ],
+   "back": "Tốt vào tận cửa thì phải bắt, Huyền Cơ không để lỡ."
+  },
+  "32": {
+   "line": [
+    "d6c6",
+    "d9d3"
+   ],
+   "text": [
+    "Đỏ mà tránh đổi, đi Xe 6 bình 7.",
+    "Đen có ngay Xe 4 tiến 6, hai Xe đen cùng xuống hàng tốt, Đỏ rất khó thở."
+   ],
+   "back": "Nên Xích Long chọn đổi Xe, cắt bớt sức công của Đen."
+  },
+  "36": {
+   "line": [
+    "f4c4",
+    "g7e7"
+   ],
+   "text": [
+    "Đỏ cũng có thể đuổi tượng trước, đi Xe 4 bình 7.",
+    "Đen đáp Pháo 7 bình 5, hai bên vẫn cân bằng."
+   ],
+   "back": "Xích Long chọn chiếu trước, buộc Sĩ đen rời chỗ."
+  },
+  "42": {
+   "line": [
+    "c2d4",
+    "h3c3"
+   ],
+   "text": [
+    "Đỏ mà lo đưa Mã ra ngoài, đi Mã 7 tiến 6.",
+    "Đen có Xe 8 bình 3, Xe đen áp sát sau lưng Xe đỏ, thế trận nghiêng về Đen."
+   ],
+   "back": "Thấy tượng thì lấy tượng, Xích Long không chần chừ."
+  },
+  "47": {
+   "line": [
+    "g9e7",
+    "b5b7"
+   ],
+   "text": [
+    "Nếu Đen bắt Mã bằng tượng, đi Tượng 7 tiến 5.",
+    "Đỏ có ngay Xe 8 tiến 2, lấy nốt khẩu Pháo bên cánh, Đỏ hơn hẳn."
+   ],
+   "back": "Cùng là ăn một con Mã, nhưng ăn bằng quân nào mới là chuyện lớn."
+  },
+  "49": {
+   "line": [
+    "c2i2",
+    "e7h7"
+   ],
+   "text": [
+    "Đen mà tham con tượng ngoài biên, đi Xe 3 bình 9.",
+    "Đỏ rút Pháo 5 bình 2 chạy thoát, Đen thiếu hẳn một quân lớn."
+   ],
+   "back": "Vì thế tượng đen phải bắt Pháo trước đã."
+  }
+ },
+ "pool": null
+}

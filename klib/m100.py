@@ -30,12 +30,47 @@ def play(code):
     if (folder / "seal.json").exists():
         return L.game(data)
     require(not folder.exists(), ("Ván dở dang, xóa thư mục rồi đấu lại", str(folder)))
-    trial(folder, data.get("players", [RED, BLACK]), start=L.start_fen(data), nodes=data.get("nodes", NODES), hash_mb=256)
+    trial(folder, data.get("players", [RED, BLACK]), start=L.start_fen(data), nodes=data.get("nodes", NODES), hash_mb=256, agree=data.get("agree", True))
     return L.game(data)
 
 
+def cut(code):
+    """Ván đã đấu tới hết luật đếm trước khi có quy tắc thỏa thuận hòa: dừng ở đúng lượt mà quy tắc đó sẽ dừng.
+    Máy chạy một luồng, đủ số nút, nên các nước trước điểm dừng không đổi. Ván gốc giữ trong <nguồn>_goc."""
+    from . import digest, save
+    from .referee import AGREED, agreed
+
+    folder = OUT / L.spec(code)["source"]
+    old = folder.with_name(folder.name + "_goc")
+    require(not old.exists(), "Đã cắt rồi")
+    game = json.loads((folder / "game.json").read_text())
+    n = next((i for i in range(1, len(game["rows"]) + 1) if agreed(game["rows"][:i])), None)
+    require(n, "Ván không có đoạn thỏa thuận hòa")
+    folder.rename(old)
+    folder.mkdir()
+    for name in ("red.uci", "black.uci"):
+        (folder / name).write_bytes((old / name).read_bytes())
+    game.update(rows=game["rows"][:n], result="1/2-1/2", reason=AGREED, rankable=True)
+    save(folder / "game.json", game)
+    text = (old / "game.pgn").read_text()
+    head, body = text.rsplit("\n\n", 1)
+    head = "\n".join(f'[Result "1/2-1/2"]' if x.startswith("[Result ") else x for x in head.splitlines())
+    (folder / "game.pgn").write_text(head + "\n\n" + " ".join(body.split()[:n]) + " 1/2-1/2\n")
+    save(folder / "seal.json", {x: digest(folder / x) for x in ("game.json", "game.pgn", "red.uci", "black.uci")})
+    print(code, "dừng ở lượt", n, "ván gốc dài", len(json.loads((old / "game.json").read_text())["rows"]))
+    L.game(L.spec(code))
+
+
 def deep(code):
+    """Khóa "pair" trong hồ sơ: {"lượt": [nước A, nước B]}, hai cách đi mà tập cần so. Nước nào không được chọn trong
+    ván thật thì thành nhánh; nếu ván đi nước thứ ba thì so với nước A."""
     data = L.spec(code)
+    if data.get("pair"):
+        rows = L.game(data)["rows"]
+        for ply, moves in data["pair"].items():
+            played = rows[int(ply) - 1]["move"]
+            data.setdefault("alternatives", {})[ply] = next(m for m in moves if m != played)
+        (L.EP / f"{code}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
     for ply in data.get("survey", []):
         L.survey(code, int(ply))
     L.deep(code)
@@ -51,22 +86,28 @@ def run(cmd, log):
 
 
 def film(code):
-    from .finish import finish
-
+    """Giao bản 1080p đã master; bỏ bản xem trước 720p để đỡ tốn máy. Cổng tên MC chạy trên đúng tệp giao."""
     py = sys.executable
     L.check_opening(code)
     L.check(code)
-    if not (OUT / f"{code}.mp4").exists():
+    src, master = OUT / f"{code}.mp4", OUT / f"{code}_master.mp4"
+    if not src.exists():
         run(f"{py} -m klib.longform build {code}", f"{code}_plan.log")
         run(" & ".join(f"cache/v5/tts/bin/python -m klib.speech out/v5/{code}.json --shard={k}/2" for k in range(2)) + " & wait", f"{code}_tts.log")
         run(f"cache/v5/tts/bin/python -m klib.speech out/v5/{code}.json", f"{code}_tts2.log")
-        run(f"{py} -m klib.studio out/v5/{code}.json", f"{code}_studio.log")
-    if not (OUT / f"{code}.namegate.json").exists() or not (OUT / f"{code}_preview720.mp4").exists():
-        t = time.time()
-        finish(code, LOGS, threads=2)
-        print("kiểm và master", round(time.time() - t), "giây", flush=True)
-    print(code, "xong", (OUT / f"{code}_master.mp4").stat().st_size // 2**20, "MiB", flush=True)
+        run(f"XQ_X264=veryfast:21 {py} -m klib.studio out/v5/{code}.json", f"{code}_studio.log")
+    if not (OUT / f"{code}.qa.json").exists():
+        run(f"{py} -m klib.videoqa out/v5/{code}.mp4", f"qa_{code}.log")
+    if not master.exists():
+        run(f"{py} -m klib.master out/v5/{code}.mp4 out/v5/{code}_master.part.mp4", f"master_{code}.log")
+        (OUT / f"{code}_master.part.mp4").rename(master)
+    require(master.stat().st_size < 395 * 2**20, ("Tệp giao quá 400 MiB", code))
+    gate = OUT / f"{code}.namegate.json"
+    if not gate.exists() or json.loads(gate.read_text()).get("status") != "PASS":
+        run(f"{py} -m klib.namegate post out/v5/{code}_master.mp4 --threads=2", f"namegate_{code}.log")
+    require(json.loads(gate.read_text())["status"] == "PASS", ("Cổng tên MC", code))
+    print(code, "xong", master.stat().st_size // 2**20, "MiB", flush=True)
 
 
 if __name__ == "__main__":
-    {"play": play, "deep": deep, "film": film}[sys.argv[1]](sys.argv[2])
+    {"play": play, "cut": cut, "deep": deep, "film": film}[sys.argv[1]](sys.argv[2])

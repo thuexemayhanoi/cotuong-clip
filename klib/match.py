@@ -4,7 +4,7 @@ from pathlib import Path
 import math, argparse, json
 from engine import V, START, ff, board, step, up
 from . import OUT, save, digest
-from .referee import finish
+from .referee import finish, agreed, AGREED
 from .uci import UCI, CLOCKS
 
 
@@ -27,6 +27,7 @@ def trial(
     engines=("fairy", "fairy"),
     threads=1,
     hash_mb=128,
+    agree=False,
 ):
     folder.mkdir(parents=True, exist_ok=False)
     base, plus = CLOCKS[mode]
@@ -55,7 +56,7 @@ def trial(
         game["scope"] = "research" if "pika" in engines else "internal"
         game["engines"] = [e.info for e in bots]
         for i in range(limit + 1):
-            end = finish(fen, rows)
+            end = finish(fen, rows) or (("1/2-1/2", AGREED) if agree and agreed(rows) else None)
             if end or i == limit:
                 result, reason = end or ("*", "giới hạn kỹ thuật")
                 break

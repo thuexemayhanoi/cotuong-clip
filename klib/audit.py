@@ -3,7 +3,7 @@ import json
 import math
 from engine import load, board, ff, V, up, legal
 from .uci import key, parse, CLOCKS, PIKA_NET, iccs, confirmation
-from .referee import finish
+from .referee import finish, agreed, AGREED
 from . import digest
 
 
@@ -105,6 +105,8 @@ def audit(folder):
     end = finish(fens[-1], rows)
     if end:
         require(end == (game["result"], game["reason"]), "Sai kết quả")
+    elif game["reason"] == AGREED:
+        require(game["result"] == "1/2-1/2" and agreed(rows) and not any(agreed(rows[:i]) for i in range(len(rows))), "Thỏa thuận hòa")
     elif game["result"] != "*":
         j = int(fens[-1].split()[1] == "b")
         require(

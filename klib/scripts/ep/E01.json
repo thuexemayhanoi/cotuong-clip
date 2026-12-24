@@ -42,9 +42,9 @@
   "104": "Gom quân về cánh",
   "124": "Dồn hết vốn",
   "132": "Mã đơn trước thành",
-  "139": "Khi nào thì đáng?",
-  "202": "Tính lại sổ",
-  "230": "Không ai nợ ai"
+  "136": "Khi nào thì đáng?",
+  "153": "Tính lại sổ",
+  "160": "Không ai nợ ai"
  },
  "windows": [
   [
@@ -163,5 +163,6 @@
   }
  },
  "pool": "101-24",
- "nodes": 1300000
+ "nodes": 1300000,
+ "agree": true
 }

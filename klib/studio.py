@@ -866,8 +866,9 @@ def encode(plan, tmp, watermark=None):
         st.codec_context.width, st.codec_context.height = image_size(plan)
         st.codec_context.pix_fmt = "yuv420p"
         st.codec_context.options = {
-            "preset": "superfast",
-            "crf": "19",
+            # XQ_X264="veryfast:21": bản giao nhỏ hơn 400 MiB ngay từ lần dựng đầu, khỏi nén lại (mặc định giữ nguyên).
+            "preset": os.environ.get("XQ_X264", "superfast:19").split(":")[0],
+            "crf": os.environ.get("XQ_X264", "superfast:19").split(":")[1],
             "threads": "3",
             "g": "150",
             "x264-params": "colorprim=bt709:transfer=bt709:colormatrix=bt709",
