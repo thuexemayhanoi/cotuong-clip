@@ -1,3 +1,9 @@
+# TC-CP01 • 24/12/2026 • Loạt 60 Shorts "Thế cờ cổ" TC01–TC60 • Chủ kênh yêu cầu làm và giao thẳng
+- Hướng dẫn và bảng 60 thế: `SERIES_THE_CO_CO.md`. Mã `klib/the_co.py`, nội dung và SEO `klib/scripts/the_co/60.json`, kiểm thử `klib/test_the_co.py`.
+- 60/60 qua QA của loạt: intro đúng tệp, 58,7–62,5 giây, −14 LUFS, true peak ≤ −1, cổng tên MC PASS. TC14 và TC38 từng bị cổng tên MC chặn vì ASR nghe nhầm ở câu kết: đã sửa câu kết và dựng lại, không nới cổng.
+- `jade.py` lấy bản chữ quân rõ nét từ nhánh `claude/awesome-mayer-c0oulb`.
+- **Chưa làm:** chưa đóng XQW1 (thiếu `copyright-owner.local.json`), nên cả loạt ở trạng thái REVIEW; chưa ai nghe duyệt bằng tai; chưa đăng. Khi đóng XQW1, mã clip phải lớn hơn XQ-00001019.
+
 # LDT-CP19 • 22/12/2026 • Gộp nốt PR #2, đồng bộ luật nguồn kỳ phổ vào AGENTS.md • Chủ kênh yêu cầu
 - PR #2 (17/12, chặn tên MC) đã được `klib/namegate.py` thay bằng bản mạnh hơn. Gộp nhánh theo bản `main`, không giữ `klib/public_guard.py` để khỏi có hai cổng. Lấy lại một điểm hay: `longform check` bắt tên MC ngay ở kịch bản và hồ sơ tập.
 - Luật nguồn kỳ phổ, ngoại lệ Hồ – Vương và chống làm lại ván cũ nay có trong `AGENTS.md`, `LICENSE_REGISTER.md`, `SERIES_TAMHUNG.md`.
