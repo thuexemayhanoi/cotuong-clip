@@ -141,12 +141,72 @@ def metadata_hv(n, code, plan, timeline, qa, gate, ed, record):
         more_notes=["Hoạt cảnh 3D chỉ minh họa nước vừa đi trên bàn cờ, đồng bộ từng khung hình với kỳ phổ."],
         research=dict(source="vidIQ, sheet Tu_khoa trong MATRIX_100.xlsx", date="2026-12-16", note="Từ khóa chính có vai trò «Chính»."))
     meta["release_order"] = n
+    meta["seo"]["thumbnail_text"] = ed["title"]
     meta["facts"]["context_sources"] = sorted({site(c["url"]) for c in record.get("context") or []})
     said = [t for _, t in strings({k: meta[k] for k in ("youtube", "seo", "post_publish", "series")})]
     bad = [t[:120] for t in said if FOREIGN.search(t)]
     require(not bad, ("Gói TH nhắc loạt khác, Shorts hoặc mã tập", code, bad[:3]))
     require("theo một nguồn" in meta["youtube"]["snippet"]["description"], ("Mô tả phải ghi kỳ phổ theo một nguồn", code))
     return meta
+
+
+# ---------- Bìa loạt TH21–TH38 ----------
+
+COVER_FRAME = 237               # khung 7,9 giây của intro kênh: hai tướng bắt chéo kiếm
+COVER_BOX = (0, 66, 1920, 1014)  # bỏ hai dải đen trên và dưới của intro
+WHOLE = re.compile(r"Hồ Vinh Hoa|Vương Gia Lương|Hàng Châu|Nam Bắc|Hạ Môn|vô địch|cờ tướng|năm \d{4}", re.I)  # không ngắt dòng giữa cụm
+
+
+def split_title(title, head=None):
+    """Tách tiêu đề thành phần chữ lớn và phần chữ nhỏ; ghép lại vẫn đủ nguyên tiêu đề."""
+    if not head:
+        m = re.search(r"[:?]\s+", title)
+        require(m, ("Tiêu đề không có dấu : hoặc ?, cần cover_head", title))
+        head = title[:m.end()].strip()
+    require(title.startswith(head) and len(head) < len(title), ("cover_head phải là phần đầu của tiêu đề", title, head))
+    return head.rstrip(":,").strip(), title[len(head):].strip()
+
+
+def rows_of(text, size, width, most):
+    """Cỡ chữ lớn nhất (tới `size`) để chữ vừa `width` trong tối đa `most` dòng, chia dòng cho đều."""
+    words = WHOLE.sub(lambda m: m[0].replace(" ", "\u00a0"), text).split(" ")
+    for z in range(size, 23, -1):
+        f = font(z)
+        for k in range(1, most + 1):
+            cuts = [[" ".join(words[:i]), " ".join(words[i:])] for i in range(1, len(words))] if k == 2 else [[text]]
+            best = min(cuts, key=lambda r: max(f.getlength(t) for t in r), default=None)
+            if best and max(f.getlength(t) for t in best) <= width:
+                return z, best
+    raise ValueError(("Chữ trên bìa quá dài", text))
+
+
+def thumbnail_hv(title, path, head=None):
+    """Bìa TH21–TH38 (chủ kênh chọn 24/12/2026): một khung giao chiến trong intro kênh, ghi đủ tiêu đề."""
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(ROOT / "assets/brand/mo-man-10s.mp4"), "-vf",
+                          f"select=eq(n\\,{COVER_FRAME})", "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                         check=True, stdout=subprocess.PIPE).stdout
+    pic = Image.frombytes("RGB", (1920, 1080), raw).crop(COVER_BOX).resize((1280, 632), Image.Resampling.LANCZOS)
+    im = Image.new("RGB", (1280, 720), DARK)
+    im.paste(pic, (0, 0))
+    big, small = split_title(title, head)
+    q, low = rows_of(small, 50, 950, 1)              # hẹp hơn để ô thời lượng YouTube ở góc phải không đè chữ
+    if q < 40:
+        q, low = rows_of(small, 46, 950, 2)
+    wide = len(big) > 24
+    z, top = rows_of(big.upper(), 84 if wide and len(low) == 2 else 104, 1200, 2 if wide else 1)
+    step, gap = z * 1.12, q * 1.25
+    y = 700 - gap * len(low) - step * len(top)
+    shade = np.repeat((np.clip((np.arange(720) - y + 90) / 120, 0, 1) * 235).astype(np.uint8)[:, None], 1280, 1)
+    im.paste(Image.new("RGB", im.size, DARK), (0, 0), Image.fromarray(shade))
+    d = ImageDraw.Draw(im)
+    d.line((390, y - 12, 890, y - 12), fill=gold, width=3)
+    for i, t in enumerate(top):
+        d.text((640, y + step * (i + .5)), t, font=font(z), fill=gold, anchor="mm", stroke_width=5, stroke_fill="#04090e")
+    for i, t in enumerate(low):
+        d.text((640, y + step * len(top) + gap * (i + .5)), t, font=font(q), fill=cream, anchor="mm", stroke_width=3, stroke_fill="#04090e")
+    d.rounded_rectangle((446, 14, 834, 62), 10, fill=DARK)
+    d.text((640, 38), CHANNEL.upper(), font=font(30, 1), fill=gold, anchor="mm")
+    im.save(path, quality=93, optimize=True)
 
 
 def gate_package(meta, items, jpg):
@@ -172,10 +232,14 @@ def pack(code):
     ed = editorial(code)[code]
     items = cues(timeline, qa["seconds"])
     (folder / f"{name}.srt").write_text(srt(items), encoding="utf-8")
-    cover = thumbnail(plan, timeline, ed["hook"], folder / f"{name}.jpg", ed.get("cover_ply"))
+    if s is TH:
+        thumbnail_hv(ed["title"], folder / f"{name}.jpg", ed.get("cover_head"))
+        cover = dict(cover_source="assets/brand/mo-man-10s.mp4", cover_frame=COVER_FRAME)
+    else:
+        cover = dict(cover_ply=thumbnail(plan, timeline, ed["hook"], folder / f"{name}.jpg", ed.get("cover_ply")))
     meta = (metadata_hv if s is TH else metadata)(n, code, plan, timeline, qa, gate, ed, record_of(code))
     meta["file"].update(subtitles=f"{name}.srt", subtitles_sha256=digest(folder / f"{name}.srt"),
-                        thumbnail=f"{name}.jpg", thumbnail_sha256=digest(folder / f"{name}.jpg"), cover_ply=cover)
+                        thumbnail=f"{name}.jpg", thumbnail_sha256=digest(folder / f"{name}.jpg"), **cover)
     sq = check_srt(items, qa["seconds"])
     seen = gate_package(meta, items, folder / f"{name}.jpg")
     sn = meta["youtube"]["snippet"]

@@ -109,6 +109,8 @@ Mã bản quyền của loạt cấp từ sổ mới, bắt đầu XQ-00001000 (
 
 Đọc bảng này khi chủ kênh nói "Tiếp tục". Ngày 23/12/2026 chủ kênh duyệt hình mới (LDT-CP20) và cho dựng cả 18 tập, TH21 dựng lại với ID mới. Giọng và 3D nằm trên máy tạm, phiên mới phải làm lại từ bước voice.
 
+Bìa TH21–TH38 (chủ kênh chọn 24/12/2026): một khung giao chiến trong intro kênh, giây 7,9, ghi đủ tiêu đề. Mẫu ở `klib/ldseo.py` (`thumbnail_hv`); tiêu đề không có dấu hai chấm thì đặt `cover_head` trong `seo_hv.json`.
+
 | Tập | Ván wxf | Lượt | Kịch bản | Soát | Giọng | Dựng | Giao |
 |---|---|---|---|---|---|---|---|
 | TH21 | 6415 | 70 | xong | sạch | xong | xong hình mới, QA 93,9, XQ-00001003 | 23/12, gói SEO trên Drive |

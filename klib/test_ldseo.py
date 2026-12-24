@@ -150,3 +150,22 @@ def test_vision_sends_shorts_only_for_ld(monkeypatch, tmp_path, code, shots):
     data, *_ = ldqa.vision(code, dict(scenes=sc), [{"kind": "main"}])
     assert sum(x["type"] == "image" for x in asked["content"]) == shots
     assert ("shorts" in data) == (code == "LD01") == ("Shorts" in asked["content"][-1]["text"])
+
+
+def test_cover_hv_writes_the_whole_title_and_keeps_names_on_one_line():
+    for code, ed in HV.items():
+        big, small = ldseo.split_title(ed["title"], ed.get("cover_head"))
+        flat = lambda s: "".join(c for c in s if c.isalnum())
+        assert flat(big + small) == flat(ed["title"]), code
+        for text, size, width in ((big.upper(), 104, 1200), (small, 46, 950)):
+            _, lines = ldseo.rows_of(text, size, width, 2)
+            assert " ".join(lines).replace("\u00a0", " ") == text
+            for who in ("hồ vinh hoa", "vương gia lương"):
+                assert text.lower().count(who) == sum(l.replace("\u00a0", " ").lower().count(who) for l in lines), code
+
+
+def test_cover_hv_uses_the_intro_battle_frame(tmp_path):
+    ldseo.thumbnail_hv(HV["TH21"]["title"], tmp_path / "a.jpg")
+    im = Image.open(tmp_path / "a.jpg").convert("RGB")
+    assert im.size == (1280, 720) and (tmp_path / "a.jpg").stat().st_size < 2_000_000
+    red, _, blue = im.getpixel((1050, 200)); assert red > blue + 40      # tướng Đỏ bên phải
