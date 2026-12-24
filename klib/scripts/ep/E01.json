@@ -1,0 +1,167 @@
+{
+ "code": "E01",
+ "source": "e01",
+ "title": "Phế Xe lấy hai quân, tính thế nào mới đáng?",
+ "opening": "thế tự dựng, giữ nguyên 19 lượt đầu của một ván tập AI đấu AI trong kho của kênh; Xe Đỏ vừa sang bắt Xe Đen, Mã Đỏ và Pháo Đỏ đang áp sát trung lộ, đến lượt Đen đi",
+ "prefix": [
+  "b2e2",
+  "b7e7",
+  "b0c2",
+  "b9c7",
+  "a0b0",
+  "h7f7",
+  "i3i4",
+  "h9g7",
+  "h2g2",
+  "g6g5",
+  "h0i2",
+  "c6c5",
+  "b0b4",
+  "g7f5",
+  "i0h0",
+  "f5e3",
+  "c2e3",
+  "a9b9",
+  "e2e6"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Một Xe đổi hai quân",
+  "4": "Săn đôi quân nhẹ",
+  "11": "Bỏ Mã bắt Xe",
+  "14": "Đổi nốt Xe",
+  "18": "Mã Pháo gặp song Pháo",
+  "34": "Tranh từng con tốt",
+  "40": "Hai mũi chiếu",
+  "48": "Con tốt cuối cùng",
+  "72": "Thử cửa trung lộ",
+  "88": "Tốt qua sông",
+  "104": "Gom quân về cánh",
+  "124": "Dồn hết vốn",
+  "132": "Mã đơn trước thành",
+  "139": "Khi nào thì đáng?",
+  "202": "Tính lại sổ",
+  "230": "Không ai nợ ai"
+ },
+ "windows": [
+  [
+   1,
+   3
+  ],
+  [
+   12,
+   17
+  ],
+  [
+   34,
+   37
+  ],
+  [
+   40,
+   42
+  ],
+  [
+   106,
+   106
+  ],
+  [
+   125,
+   130
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "c7e6",
+    "b4b9"
+   ],
+   "text": [
+    "Đen có thể đảo thứ tự, Mã 3 tiến 5 ăn Pháo trước.",
+    "Đỏ cũng đáp Xe 8 tiến 5, thế cờ gần như nhau."
+   ],
+   "back": "Trong ván, Huyền Cơ chọn ăn Mã trước."
+  },
+  "2": {
+   "line": [
+    "b4f4",
+    "c7e6"
+   ],
+   "text": [
+    "Nếu Đỏ không ăn Xe mà đi Xe 8 bình 4.",
+    "Đen đáp Mã 3 tiến 5, ăn thêm Pháo, Đỏ mất trắng hai quân."
+   ],
+   "back": "Vì vậy Xe đỏ phải ăn Xe, không có lựa chọn nào hay hơn."
+  },
+  "3": {
+   "line": [
+    "c7b9",
+    "e6e4"
+   ],
+   "text": [
+    "Đen cũng có thể dùng Mã 3 thoái 2 để ăn lại Xe.",
+    "Nhưng Đỏ đáp Pháo 5 thoái 2, vừa giữ được Pháo vừa để ngỏ trung lộ, Đen nguy ngay."
+   ],
+   "back": "Ăn Pháo giữa mới đúng, vì khẩu Pháo ấy đang nhìn thẳng vào Tướng."
+  },
+  "12": {
+   "line": [
+    "h0h2",
+    "f4e2"
+   ],
+   "text": [
+    "Đỏ có thể tránh trước, đưa Xe 2 tiến 2 rời góc.",
+    "Đen nhảy Mã 6 tiến 5, con Mã thoát thân và chen vào sát cung Đỏ."
+   ],
+   "back": "Xích Long chọn ăn Mã, chấp nhận mất Xe trong góc."
+  },
+  "13": {
+   "line": [
+    "h7e7",
+    "e1f1"
+   ],
+   "text": [
+    "Nếu Đen ham trung lộ, đi Pháo 8 bình 5.",
+    "Đỏ né Tướng 5 bình 4, vậy là Đen mất Mã mà không đòi được gì."
+   ],
+   "back": "Chuỗi đổi quân sai một nhịp là vỡ sổ, nên Pháo phải bắn vào góc."
+  },
+  "17": {
+   "line": [
+    "f9e8",
+    "a3a4"
+   ],
+   "text": [
+    "Đen bắt lại Xe bằng Sĩ 6 tiến 5 cũng được.",
+    "Đỏ đáp Tốt 9 tiến 1, máy chấm Đỏ nhỉnh hơn thêm một chút."
+   ],
+   "back": "Chọn Sĩ nào ăn cũng là một quyết định nhỏ đáng để tâm."
+  },
+  "21": {
+   "line": [
+    "h0h3",
+    "h4f5"
+   ],
+   "text": [
+    "Đen có thể kệ con tốt, rút Pháo 8 thoái 3.",
+    "Đỏ đáp Mã 2 tiến 4, tốt đỏ qua sông thêm Mã yểm trợ, Đen khó chịu hơn nhiều."
+   ],
+   "back": "Nhổ ngay con tốt vừa sang sông là nước chắc nhất."
+  },
+  "37": {
+   "line": [
+    "c9a7",
+    "c5c4"
+   ],
+   "text": [
+    "Giả sử Đen quên ăn tốt, đi Tượng 3 tiến 1.",
+    "Đỏ rút Pháo 7 thoái 1, giữ được hai tốt, cơ hội thắng tăng rõ rệt."
+   ],
+   "back": "Pháo ăn tốt kịp lúc, tàn cuộc vẫn trong tầm giữ hòa."
+  }
+ },
+ "pool": "101-24",
+ "nodes": 1300000
+}

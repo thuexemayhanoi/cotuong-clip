@@ -157,12 +157,21 @@ def game(data):
         return history_audit(data["history"])
     g = audit(OUT / data["source"])
     require(g["engines"] and g.get("nodes"), "Cần ván giới hạn nút có nhật ký máy")
+    require(start_fen(data) == g["start"], "Thế xuất phát khác khai cuộc dựng sẵn")
+    return g
+
+
+def start_fen(data):
+    """Thế xuất phát của tập: thế gốc đi qua các nước dựng sẵn (prefix), hoặc thế tự soạn (fen)."""
+    fen = data.get("fen")
+    if fen:
+        require(not data.get("prefix") and ff.validate_fen(fen, V) == 1 and legal(fen), ("Thế tự soạn", fen))
+        return fen
     fen = START
     for m in data.get("prefix", []):
         require(m in legal(fen), ("Khai cuộc dựng sẵn", m))
         fen = step(fen, m)
-    require(fen == g["start"], "Thế xuất phát khác khai cuộc dựng sẵn")
-    return g
+    return fen
 
 
 def bounds(g):
@@ -330,7 +339,8 @@ def facts(data, g=None):
         + (
             f"Thế xuất phát: {data.get('opening', '')} sau {len(prefix) // 2} hiệp dựng sẵn ({', '.join(prefix)}). "
             if 0 < len(prefix) <= 8
-            else (f"Thế xuất phát dựng sẵn sau {len(prefix)} lượt, {SIDE[fen.split()[1]]} đi trước: {data.get('opening', '')}. " if prefix else "")
+            else (f"Thế xuất phát dựng sẵn sau {len(prefix)} lượt, {SIDE[fen.split()[1]]} đi trước: {data.get('opening', '')}. " if prefix
+                  else (f"Thế xuất phát do kênh tự soạn, {SIDE[data['fen'].split()[1]]} đi trước: {data.get('opening', '')}. " if data.get("fen") else ""))
         )
         + f"Máy đi {n} lượt sau thế xuất phát, ván kết thúc ở hiệp {(len(prefix) + n + 1) // 2}. "
         + f"Kết quả: {result} ({g['reason']})."

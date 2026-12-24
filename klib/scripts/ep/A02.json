@@ -1,0 +1,195 @@
+{
+ "code": "A02",
+ "source": "a02",
+ "title": "Một bên giữ thành, một bên dồn cả hai Xe",
+ "opening": "thế tự dựng, giữ nguyên 45 lượt đầu của một ván tập AI đấu AI trong kho của kênh; hai Xe Đen đã áp sát cung Đỏ ở cùng một cánh, đến lượt Đen đi",
+ "prefix": [
+  "g3g4",
+  "c6c5",
+  "c0e2",
+  "b7d7",
+  "h0g2",
+  "h9g7",
+  "g2f4",
+  "f9e8",
+  "h2f2",
+  "b9c7",
+  "b2c2",
+  "a9b9",
+  "c3c4",
+  "c7a8",
+  "c4c5",
+  "b9b1",
+  "d0e1",
+  "i9h9",
+  "i0h0",
+  "d7b7",
+  "f2f1",
+  "b1b2",
+  "f1f2",
+  "b2b1",
+  "h0h6",
+  "b7b0",
+  "f4d5",
+  "g9e7",
+  "g4g5",
+  "e6e5",
+  "g5f5",
+  "h7i7",
+  "h6g6",
+  "h9h7",
+  "f5e5",
+  "i7i9",
+  "g6a6",
+  "b0f0",
+  "e1f0",
+  "b1f1",
+  "c2c0",
+  "h7h1",
+  "a6g6",
+  "f1f2",
+  "c5c6"
+ ],
+ "survey": [
+  1,
+  2
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Hai Xe trước cửa cung",
+  "2": "Gọi Xe về nhà",
+  "5": "Pháo xuống đáy",
+  "8": "Mời đổi Xe",
+  "13": "Sau cơn đổi quân",
+  "17": "Mất Sĩ cuối cùng",
+  "27": "Dọn sạch tốt đỏ",
+  "40": "Từ chối đổi Xe",
+  "45": "Pháo vào giữa",
+  "51": "Mã dự bị ra trận",
+  "67": "Đánh xuống đáy",
+  "73": "Xe Pháo gặp Xe",
+  "86": "Đỏ phản công",
+  "95": "Khép lại vòng vây",
+  "103": "Con tốt cuối cùng",
+  "113": "Tượng cuối cùng vỡ",
+  "125": "Đường chiếu bí",
+  "133": "Thành vỡ từ đâu?"
+ },
+ "windows": [
+  [
+   1,
+   1
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   45,
+   45
+  ],
+  [
+   71,
+   73
+  ],
+  [
+   113,
+   113
+  ],
+  [
+   128,
+   133
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "f2f1",
+    "g6g7"
+   ],
+   "text": [
+    "Đen có thể đưa Xe 6 tiến 1 xuống trước.",
+    "Đỏ có ngay Xe 3 tiến 1, ăn con Mã đen."
+   ],
+   "back": "Vì thế Đen mang thêm Pháo vào trận đã."
+  },
+  "5": {
+   "line": [
+    "g7f9",
+    "g6i6"
+   ],
+   "text": [
+    "Nếu Đen lo cứu Mã trước bằng Mã 7 thoái 6.",
+    "Đỏ rảnh tay ăn tốt, Xe 3 bình 1, sức ép nhẹ đi thấy rõ."
+   ],
+   "back": "Huyền Cơ để Mã đó, xuống Pháo giữ nhịp công."
+  },
+  "9": {
+   "line": [
+    "i6i5",
+    "a1f1"
+   ],
+   "text": [
+    "Thử xem Đen bỏ qua việc đổi Xe, đi Tốt 9 tiến 1.",
+    "Đỏ ăn luôn Xe 9 bình 4, cả thế trận quay về cân bằng."
+   ],
+   "back": "Hai Xe chạm mặt thì ai chậm tay, người đó mất Xe."
+  },
+  "10": {
+   "line": [
+    "g6i6",
+    "h1i1"
+   ],
+   "text": [
+    "Nếu Đỏ không ăn trả mà lấy tốt, Xe 3 bình 1.",
+    "Đen đáp Xe 8 bình 9, hai Xe đen vẫn còn nguyên, Đỏ thua nhanh hơn nhiều."
+   ],
+   "back": "Ăn trả Xe rồi mất Mã vẫn là lựa chọn ít đau nhất."
+  },
+  "45": {
+   "line": [
+    "g9e7",
+    "a3a4"
+   ],
+   "text": [
+    "Đen cũng có thể đi chậm, Tượng 7 tiến 5.",
+    "Đỏ tranh thủ Tốt 9 tiến 1, con tốt biên bắt đầu lên đường."
+   ],
+   "back": "Chiếu một nhịp trước giúp Pháo đen có chỗ đứng tốt hơn."
+  },
+  "72": {
+   "line": [
+    "e0e1",
+    "e2g1"
+   ],
+   "text": [
+    "Đỏ muốn né, đi Tướng 5 tiến 1.",
+    "Đen đáp Mã 5 tiến 7, và máy thấy ngay đường chiếu bí."
+   ],
+   "back": "Vậy nên Xe đỏ buộc phải bắt con Mã liều mình ấy."
+  },
+  "73": {
+   "line": [
+    "e8f7",
+    "e2c2"
+   ],
+   "text": [
+    "Nếu Đen chần chừ, đi Sĩ 5 tiến 6.",
+    "Đỏ kịp Xe 5 bình 7 nối được với Pháo, thế thua thành gần giữ được."
+   ],
+   "back": "Cơ hội chỉ có một nhịp, Đen ăn Pháo ngay."
+  },
+  "86": {
+   "line": [
+    "a3a4",
+    "d9e8"
+   ],
+   "text": [
+    "Đỏ có thể ngồi yên đẩy Tốt 9 tiến 1.",
+    "Đen vá cung bằng Sĩ 4 tiến 5, Đỏ không còn cửa phản công nào."
+   ],
+   "back": "Xích Long chọn đổi lấy một Sĩ, còn hơn là chờ thua."
+  }
+ },
+ "pool": "101-29"
+}

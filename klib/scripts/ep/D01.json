@@ -1,0 +1,171 @@
+{
+ "code": "D01",
+ "source": "d01",
+ "title": "Ăn được Xe, vì sao phải nhìn lại Tướng?",
+ "opening": "thế tự dựng, giữ nguyên 20 lượt đầu của một ván tập AI đấu AI trong kho của kênh; Đen vừa đưa Xe xuống sát Xe Đỏ, đến lượt Đỏ đi",
+ "prefix": [
+  "c0e2",
+  "g6g5",
+  "c3c4",
+  "h9g7",
+  "d0e1",
+  "b7e7",
+  "b0c2",
+  "b9c7",
+  "h2h4",
+  "g7f5",
+  "h0g2",
+  "h7g7",
+  "h4f4",
+  "g7g3",
+  "i0h0",
+  "g5g4",
+  "e2g4",
+  "i9h9",
+  "a0d0",
+  "h9h2"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {
+  "1": "h0h2"
+ },
+ "chapters": {
+  "0": "Xe đưa tận miệng",
+  "1": "Vì sao không ăn?",
+  "4": "Hai Xe ra trận",
+  "10": "Pháo mở trung lộ",
+  "16": "Hơn Mã vẫn lo",
+  "26": "Xe Pháo vây cung",
+  "31": "Tướng né sang bên",
+  "38": "Một loạt nước chiếu",
+  "52": "Quyền công đổi chủ",
+  "77": "Đôi Mã dàn quân",
+  "103": "Xe lại dâng miệng",
+  "107": "Pháo rời cung",
+  "132": "Đỏ hết tốt",
+  "155": "Cung hai bên rụng dần",
+  "175": "Vòng vây thứ hai",
+  "205": "Cung Đen trống",
+  "225": "Đường chiếu bí",
+  "241": "Ba câu tự hỏi"
+ },
+ "windows": [
+  [
+   10,
+   14
+  ],
+  [
+   26,
+   30
+  ],
+  [
+   38,
+   42
+  ],
+  [
+   104,
+   105
+  ],
+  [
+   219,
+   223
+  ],
+  [
+   237,
+   241
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "h0h2",
+    "g3g0"
+   ],
+   "text": [
+    "Đỏ tham quân, Xe 2 tiến 2, ăn ngay.",
+    "Đen đáp Pháo 7 tiến 3, ăn Tượng, chiếu bí!"
+   ],
+   "back": "Vậy nên Đỏ phải đi nước khác."
+  },
+  "3": {
+   "line": [
+    "d0d5",
+    "h0h5"
+   ],
+   "text": [
+    "Giả sử Đỏ quên đòi nợ, đi Xe 6 tiến 5.",
+    "Đen rút Xe 8 thoái 5, Đỏ mất trắng một chiếc Xe, thế cờ sụp ngay."
+   ],
+   "back": "Vì thế Mã phải ăn trả liền tay."
+  },
+  "14": {
+   "line": [
+    "b4b3",
+    "d5c7"
+   ],
+   "text": [
+    "Nếu Xe đen chỉ nhích Xe 2 tiến 1, không chiếu.",
+    "Đỏ có ngay Mã 6 tiến 7 ăn Mã, và Tướng đỏ chẳng hề hấn gì."
+   ],
+   "back": "Huyền Cơ chọn chiếu trước, buộc Sĩ đỏ phải lùi."
+  },
+  "35": {
+   "line": [
+    "h0g2",
+    "e5f3"
+   ],
+   "text": [
+    "Đỏ có thể nhảy Mã 2 tiến 3 cho quân ra trận.",
+    "Đen đáp Mã 5 tiến 6, Mã đen áp sát cung, Đỏ kém đi thấy rõ."
+   ],
+   "back": "Xích Long đưa Mã về nhặt tốt giữa, chắc hơn nhiều."
+  },
+  "38": {
+   "line": [
+    "h3e3",
+    "f2e2"
+   ],
+   "text": [
+    "Đen có thể thử Pháo 8 bình 5, dồn quân vào giữa.",
+    "Đỏ chỉ cần Pháo 4 bình 5, đem Pháo ra che, thế cờ nghiêng về Đỏ."
+   ],
+   "back": "Huyền Cơ chọn chiếu liên tục để giữ nhịp."
+  },
+  "55": {
+   "line": [
+    "f2e2",
+    "d9e8"
+   ],
+   "text": [
+    "Đỏ có thể đi chậm hơn, Pháo 4 bình 5.",
+    "Đen kịp lên Sĩ 4 tiến 5, thế cờ trở lại gần cân bằng."
+   ],
+   "back": "Mã nhảy trước Sĩ một nhịp, đó là điểm khác nhau."
+  },
+  "105": {
+   "line": [
+    "c7e8",
+    "d6b6"
+   ],
+   "text": [
+    "Thử tưởng tượng Đỏ không ăn trả mà đi Mã 7 tiến 5.",
+    "Đen rút Xe 4 bình 2, vậy là Đỏ mất Xe và thua hẳn."
+   ],
+   "back": "Có người vừa ăn quân mình, hãy xem ăn trả được không trước đã."
+  },
+  "119": {
+   "line": [
+    "e4i4",
+    "i7g5"
+   ],
+   "text": [
+    "Đỏ cũng có thể lấy tốt biên bằng Pháo 5 bình 1.",
+    "Đen đáp Tượng 9 tiến 7, theo máy Đỏ vẫn hơn, nhưng ít hơn một chút."
+   ],
+   "back": "Nước trong ván lấy con tốt đứng gần cung hơn."
+  }
+ },
+ "pauses": {}
+}
