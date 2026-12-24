@@ -9,6 +9,7 @@ Một lượt mã hóa duy nhất: INTRO SHORTS 10 giây (klib/brand_intro.py) n
     python -m klib.the_co dung TC01            # mp4, srt, jpg, json SEO, timeline
     python -m klib.namegate post out/the_co/TC01/TC01.mp4
     python -m klib.the_co tieng TC01           # phối lại riêng phần tiếng khi đổi SOUND, giữ nguyên hình
+    python -m klib.the_co dong TC01            # đóng XQW1 cho clip đã duyệt: dựng lại hình có thủy vân, chép nguyên tiếng
     python -m klib.the_co qa TC01              # kiểm intro, thời lượng, âm lượng, SRT
 """
 import json
@@ -800,6 +801,94 @@ def resound(code):
     return dict(id=code, tieng=SOUND, lufs=lufs)
 
 
+class QuickMark:
+    """Cùng phép nhúng với copyright_guard.Watermark, tính bằng OpenCV để đóng dấu cả loạt nhanh hơn. Bộ giải mã không đổi."""
+
+    def __init__(self, raw):
+        from . import copyright_guard as cg
+        m = cg.Watermark(raw, W, H)
+        self.step, self.target, self.n = cg.STEP, m.target, (m.nx, m.ny)
+        self.tile = np.tile(m.pattern, (m.ny, m.nx)).astype(np.float32)
+        self.k = float(400 / np.sum(m.pattern ** 2))
+
+    def apply(self, im):
+        size = (self.tile.shape[1], self.tile.shape[0])
+        a = cv2.resize(cv2.cvtColor(im, cv2.COLOR_RGB2GRAY), size, interpolation=cv2.INTER_AREA).astype(np.float32)
+        c = cv2.resize(a * self.tile, self.n, interpolation=cv2.INTER_AREA) * self.k
+        delta = self.step * (2 * np.rint((c / self.step - self.target) / 2) + self.target) - c
+        d = cv2.resize(cv2.resize(delta.astype(np.float32), size, interpolation=cv2.INTER_NEAREST) * self.tile, (W, H), interpolation=cv2.INTER_LINEAR)
+        up, down = cv2.convertScaleAbs(cv2.max(d, 0)), cv2.convertScaleAbs(cv2.min(d, 0))
+        return cv2.subtract(cv2.add(im, cv2.merge([up] * 3)), cv2.merge([down] * 3))
+
+
+ROOM = 6_650_000                             # trần byte để cổng tải lên Google Drive còn nhận
+
+
+def audio_md5(path):
+    return subprocess.check_output(["ffmpeg", "-v", "error", "-i", str(path), "-map", "0:a", "-c", "copy", "-f", "md5", "-"], text=True).strip()
+
+
+def seal_clip(code):
+    """Đóng XQW1 cho clip đã duyệt. Hình dựng lại từ gốc, thủy vân vào từng khung (cả intro); tiếng chép nguyên luồng.
+
+    Bản chưa đóng dấu dời vào chua_dong/. Intro mang thủy vân riêng nên mã hóa hai lượt theo số byte còn lại."""
+    from . import copyright_guard as cg
+    e, folder = episode(code), OUT / code
+    video, tl = folder / f"{code}.mp4", json.loads((folder / f"{code}.timeline.json").read_text())
+    require(not video.with_suffix(".copyright.json").exists(), (code, "đã đóng XQW1"))
+    require(passed(video) and tl.get("tieng") == SOUND, (code, "bản gốc chưa qua cổng"))
+    cg.load_owner()
+    S, say, total = layout(e)
+    require(total + I == tl["frames"], (code, "lời đã đổi, phải dựng lại"))
+    raw = cg.register("the_co:" + code)
+    mark = QuickMark(raw)
+
+    def pipe(images, dest, *codec):
+        p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                              "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p", "-c:v", "libx264", *codec, *COLOR, str(dest)],
+                             stdin=subprocess.PIPE)
+        n = 0
+        try:
+            for im in images:
+                p.stdin.write(mark.apply(np.ascontiguousarray(im)).tobytes())
+                n += 1
+        finally:
+            p.stdin.close()
+        require(p.wait() == 0, (code, "mã hóa"))
+        return n
+    with tempfile.TemporaryDirectory(dir=folder) as d:
+        d = Path(d)
+        n = pipe(compose(e, S, total, subtitles(e, S, say)), d / "than.mp4", "-preset", "veryfast", "-crf", "23", "-g", "900", *SAME)
+        require(n == total, (code, "số khung", n))
+        pipe(brand_intro.pictures(dict(format="short")), d / "goc.mp4", "-preset", "ultrafast", "-qp", "4")
+        sound = d / "tieng.m4a"
+        subprocess.run(["ffmpeg", "-v", "error", "-i", str(video), "-map", "0:a", "-c", "copy", str(sound)], check=True)
+        room = ROOM - 60_000 - sound.stat().st_size - (d / "than.mp4").stat().st_size
+        rate = min(4_200_000, int(room * 8 / (I / FPS)))
+        require(rate > 2_300_000, (code, "không đủ chỗ cho intro", rate))
+        for k in "12":
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(d / "goc.mp4"), "-c:v", "libx264", "-preset", "slow", "-b:v", str(rate),
+                            "-maxrate", "9M", "-bufsize", "12M", "-pass", k, "-passlogfile", f"{d}/p", "-pix_fmt", "yuv420p", "-g", "150",
+                            SAME[0], SAME[1] + ":chroma-qp-offset=2", *COLOR, str(d / "intro.mp4")], check=True)
+        parts = [d / "intro.mp4", d / "than.mp4"]
+        require(len({extradata(p) for p in parts}) == 1, "Hai phần khác thông số H.264, không nối luồng được")
+        (d / "l.txt").write_text("".join(f"file '{p.resolve()}'\n" for p in parts))
+        done = d / "xong.mp4"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(d / "l.txt"), "-i", str(video), "-map", "0:v", "-map", "1:a",
+                        "-c", "copy", "-movflags", "+faststart", str(done)], check=True)
+        require(audio_md5(done) == audio_md5(video), (code, "tiếng bị đổi"))
+        proof = cg.seal(done, raw, "the_co:" + code)
+        keep = folder / "chua_dong"
+        keep.mkdir(exist_ok=True)
+        video.replace(keep / video.name)
+        done.replace(video)
+    cg.write_evidence(video, proof)
+    write_seo(e, folder, total, True)
+    for old in (".namegate.json", ".qa.json"):
+        video.with_suffix(old).unlink(missing_ok=True)
+    return dict(id=code, video_id=proof["video_id"], bytes=video.stat().st_size, intro_kbps=rate // 1000)
+
+
 def write_seo(e, folder, total, marked=False):
     seo = e["seo"] | dict(id=e["id"], duration_seconds=round((total + I) / FPS, 2), aspect_ratio="9:16", resolution="1080x1920", categoryId=20,
                           defaultLanguage="vi", defaultAudioLanguage="vi", privacyStatus="private", status="REVIEW",
@@ -863,4 +952,4 @@ if __name__ == "__main__":
             pre(f)
     else:
         for c in codes:
-            print(json.dumps(dict(dung=build, tieng=resound, qa=qa)[what](c), ensure_ascii=False), flush=True)
+            print(json.dumps(dict(dung=build, tieng=resound, dong=seal_clip, qa=qa)[what](c), ensure_ascii=False), flush=True)

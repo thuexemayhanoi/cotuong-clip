@@ -51,6 +51,18 @@ class TheCo(unittest.TestCase):
                 for c in T.chunks(t):
                     self.assertLessEqual(len(T.wrap(c, 46, 830)), 2, c)
 
+    def test_dong_dau_nhanh_giai_ma_dung(self):
+        """Bản OpenCV phải cho cùng dấu XQW1 với bộ nhúng gốc trên hình thật của loạt."""
+        import numpy as np
+        from PIL import Image
+        from klib import copyright_guard as cg
+        raw = cg.packet("Kiểm thử", "0" * 10, 7)
+        im = T.backdrop().copy()
+        T.stones(im, engine.board(self.E[0]["fen"]))
+        fast, slow = T.QuickMark(raw).apply(im), np.asarray(cg.Watermark(raw, T.W, T.H).apply(Image.fromarray(im)))
+        self.assertEqual(cg.decode_scores(cg.scores(Image.fromarray(fast))), cg.parse(raw))
+        self.assertLess(np.abs(fast.astype(int) - slow).mean(), .3)
+
 
 if __name__ == "__main__":
     unittest.main()

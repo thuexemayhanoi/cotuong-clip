@@ -18,7 +18,8 @@ python -m klib.the_co qa TC01
 
 - `tieng TC01`: đổi cách phối tiếng thì tăng `SOUND` rồi chạy lệnh này, không phải dựng lại hình.
 - Tệp giữ dưới 7 MB vì cổng tải lên Google Drive chỉ nhận tới khoảng đó: intro mã hóa kỹ một lần (khoảng 4 MB) rồi chép luồng.
-- Có `copyright-owner.local.json` thì clip tự đóng XQW1; thiếu thì bản dựng ở trạng thái REVIEW và ghi rõ "chưa đóng XQW1". Khi đóng XQW1, intro phải mã hóa lại từng clip nên tệp nặng hơn 7 MB.
+- `dong TC01`: đóng XQW1 cho clip đã qua QA. Cần `copyright-owner.local.json` (không đưa lên Git). Hình dựng lại từ gốc có thủy vân ở mọi khung, kể cả intro; tiếng chép nguyên luồng nên không phải nghe duyệt lại; tệp vẫn dưới 7 MB. Bản chưa đóng dấu dời vào `chua_dong/`. Xong phải chạy lại `namegate post` và `qa`.
+- Số XQW1 của loạt này bắt đầu từ XQ-00002001 vì sổ gốc không có trên máy dựng; các số tới XQ-00001019 đã dùng ở loạt khác. Sổ `out/copyright/registry.sqlite3` phải sao lưu riêng, lần dựng sau dùng lại đúng sổ đó.
 
 ## Cách kiểm thế cờ
 
