@@ -128,7 +128,7 @@ Mã bản quyền của loạt cấp từ sổ mới, bắt đầu XQ-00001000 (
 | TH35 | 1800 | 141 | xong | sạch | xong | xong, QA 93,7, XQ-00001016 | 23/12, gói SEO trên Drive |
 | TH36 | 3269 | 139 | xong | sạch | xong | xong, QA 94,0, XQ-00001017 | 23/12, gói SEO trên Drive |
 | TH37 | 8699 | 93 | xong | sạch | xong | xong, QA 94,1, XQ-00001018 | 23/12, gói SEO trên Drive |
-| TH38 | 29038 | 67 | xong | sạch | chưa | chưa | chưa |
+| TH38 | 29038 | 67 | xong | sạch | xong | xong, QA 93,5, XQ-00001019 | 24/12, gói SEO trên Drive |
 
 ### Thông tin chỉ có một nguồn (phải nói rõ trong lời)
 
