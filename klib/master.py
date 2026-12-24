@@ -3,7 +3,7 @@
 Bản dựng gốc (đã qua videoqa) giữ nguyên; bản giao là <tên>_master.mp4. Tăng mức bằng volume rồi
 alimiter ở 192 kHz để chặn đỉnh liên mẫu, đo lại bằng ebur128 và chỉnh gain tối đa sáu lần.
 
-    python -m klib.master out/v5/C01.mp4
+    python -m klib.master out/v5/C01.mp4 [tệp ra, mặc định out/v5/C01_master.mp4]
 """
 
 from pathlib import Path
@@ -55,4 +55,4 @@ def master(src, dest=None):
 if __name__ == "__main__":
     import json
 
-    print(json.dumps(master(sys.argv[1]), ensure_ascii=False))
+    print(json.dumps(master(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None), ensure_ascii=False))

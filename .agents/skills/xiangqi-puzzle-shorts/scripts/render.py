@@ -4,6 +4,7 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[4]))
 import engine
 from klib.copyright_guard import Watermark, load_owner, register, seal, write_evidence
+from klib import brand_intro
 import os
 
 def validate(spec):
@@ -86,7 +87,10 @@ raw=register('puzzle:'+a.spec.stem)
 marked_still=Path(tmp.name)/'marked.png'
 Watermark(raw,W,H).apply(im).save(marked_still)
 marked_mp4=Path(tmp.name)/'marked.mp4'
-subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-loop','1','-framerate','30','-i',str(marked_still),'-i',str(music),'-t',str(dur),'-af','volume=6dB','-c:v','libx264','-preset','veryfast','-crf','21','-threads','4','-c:a','aac','-b:a','128k','-pix_fmt','yuv420p','-movflags','+faststart',str(marked_mp4)],check=True)
+body_mp4=Path(tmp.name)/'body.mp4'
+subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-loop','1','-framerate','30','-i',str(marked_still),'-i',str(music),'-t',str(dur),'-af','volume=6dB','-c:v','libx264','-preset','veryfast','-crf','21','-threads','4','-c:a','aac','-b:a','128k','-pix_fmt','yuv420p','-movflags','+faststart',str(body_mp4)],check=True)
+# INTRO SHORTS 10 giây (klib/brand_intro.py) trước câu đố; intro mang cùng thủy vân XQW1 với ảnh thế cờ.
+intro=brand_intro.prepend_short(body_mp4,marked_mp4,watermark=Watermark(raw,W,H))
 proof=seal(marked_mp4,raw,'puzzle:'+a.spec.stem)
 # Copy to a temporary name in the destination to allow cross-filesystem promotion.
 with tempfile.TemporaryDirectory(dir=a.out) as destdir:
@@ -95,4 +99,4 @@ with tempfile.TemporaryDirectory(dir=a.out) as destdir:
     shutil.copyfile(marked_mp4,dest)
     os.link(dest,a.out/'short.mp4')
 write_evidence(a.out/'short.mp4',proof)
-(a.out/'qa.json').write_text(json.dumps({'legal_plies':2*red_moves-1,'red_moves_in_book_line':red_moves,'checkmate':True,'forced_or_minimal_proven':False,'source':spec['source_url'],'copyright_video_id':proof['video_id']},ensure_ascii=False,indent=2))
+(a.out/'qa.json').write_text(json.dumps({'legal_plies':2*red_moves-1,'red_moves_in_book_line':red_moves,'checkmate':True,'forced_or_minimal_proven':False,'source':spec['source_url'],'copyright_video_id':proof['video_id'],'intro':dict(intro,check=brand_intro.verify_short(a.out/'short.mp4'))},ensure_ascii=False,indent=2))

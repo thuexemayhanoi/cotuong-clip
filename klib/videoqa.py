@@ -100,10 +100,12 @@ def verify(src):
             "Thời lượng / lượt cuối",
         )
     if plan.get("format") == "short":
-        require(40 * 30 <= plan["frames"] <= 60 * 30, "Shorts")
+        require(40 * 30 <= plan["frames"] - brand_intro.overhead(plan) <= 60 * 30, "Shorts")  # chưa tính 10 giây intro Shorts
     report = sequence(plan, g)
     if brand_intro.applies(plan):
         report["opening"] = brand_intro.gate(plan)  # cổng bắt buộc, số đo ở brand_intro.table()
+    elif brand_intro.offset(plan) and brand_intro.applies_short(plan):
+        report["opening"] = brand_intro.gate_short(plan)  # Short dựng mới: intro Shorts, số đo ở brand_intro.short_table()
     _media(src, plan, g, report, CACHE / (src.stem + ".wav"))
 
 
@@ -134,14 +136,14 @@ def _media(src, plan, g, report, wav):
         if c["move"]:
             for h in (8, HIT):
                 probes[c["from_frame"] + h] = (c, h)
-    if brand_intro.offset(plan):  # giông phải thấy thật trong MP4: tia sét và trời đen phủ bàn
+    if brand_intro.offset(plan) and brand_intro.applies(plan):  # giông phải thấy thật trong MP4: tia sét và trời đen phủ bàn
         for k in (*brand_intro.STRIKES, 30, 62):
             probes[scenes[0]["from_frame"] + k] = (scenes[0], 50)
     vertical = plan.get("format") == "short"
     mae = []
     count = 0
     skip = brand_intro.offset(plan)
-    marks = {f: x for f, x in enumerate(brand_intro.pictures()) if f % 45 == 0 or f == skip - 1} if skip else {}
+    marks = {f: x for f, x in enumerate(brand_intro.pictures(plan)) if f % 45 == 0 or f == skip - 1} if skip else {}
     intro_error = []
     with av.open(str(src)) as reader:
         reader.streams.video[0].codec_context.thread_count = 2

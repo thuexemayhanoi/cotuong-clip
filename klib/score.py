@@ -393,8 +393,8 @@ def mix(plan, path):
     cinematic = match(plan)
     from . import brand_intro
     # Phim dài: INTRO KÊNH nằm trước cảnh đầu, GIÔNG ở đầu cảnh đầu rồi MC mới nói. Mọi mốc của Master Timeline dời theo.
-    skip = brand_intro.FRAMES if brand_intro.applies(plan) else 0
-    started = False
+    skip = brand_intro.FRAMES if brand_intro.leads(plan) else 0  # phim dài hai đối thủ và mọi Short có intro
+    started = not brand_intro.applies(plan)  # chỉ phim dài có giông và giới thiệu ván cần đo
     if battle:
         require(style == "M" and not sample, "Nhịp chiến quốc cần bản phối M không khóa thời gian mẫu")
     rng = np.random.default_rng(118)
@@ -403,7 +403,7 @@ def mix(plan, path):
     durations = []
     previous = None
     for i, c in enumerate(plan["scenes"]):
-        if skip and not started and c["kind"] == "main" and c["move"]:
+        if not started and c["kind"] == "main" and c["move"]:
             started = True
             brand_intro.check_summary(frame - skip - brand_intro.STORM_FRAMES)
         # Tập phối M: giọng theo vai trò câu, nhạc và hiệu ứng theo diễn biến (c["theme"]).
@@ -513,7 +513,7 @@ def mix(plan, path):
     low, high = {"sample": (60, 90), "long": (900, 1800 if plan.get("history") else 1200), "short": (40, 60)}[plan["format"]]
     body = np.concatenate(chunks)
     if skip:
-        plan["brand_intro"] = brand_intro.record()
+        plan["brand_intro"] = brand_intro.record(plan)
     own = frame - brand_intro.overhead(plan)
     require(low * FPS <= own <= high * FPS, ("Thời lượng", own / FPS))
     if skip:

@@ -3,6 +3,7 @@
     python -m klib.ldseo pack LD01    → out/v5/goi_ldt/01_LD01/{01_LD01.srt,.jpg,.json}
     python -m klib.ldseo pack TH21    → out/v5/goi_hv/01_TH21/{01_TH21.srt,.jpg,.json}   (TH21–TH38, không làm Shorts)
     python -m klib.ldseo short LD01   → out/v5/shorts/LD01S_master.mp4 (+ LD01S.srt, LD01S.json, LD01S.namegate.json)
+    Mọi Short mở bằng INTRO SHORTS 10 giây (klib/brand_intro.py), nối trước thủy vân, master và cổng tên MC.
 
 Shorts 1080×1920 cắt từ chính bản master của tập dài: bàn cờ (đã đồng bộ với lời), phụ đề đốt chữ lấy từ
 lời đọc thật, điểm dừng đố khán giả rút còn 3 giây. Thủy vân bản quyền gắn lại cho tệp dọc, rồi master
@@ -22,6 +23,7 @@ from .seopack import cues, srt, check_srt, thumbnail, chapters, tags_within, tag
 from .longform import notation
 from .ldseries import LD, TH, series
 from . import seopack
+from . import brand_intro
 from film import font, label, gold, cream
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -413,7 +415,8 @@ def short(code):
                 red=plan["players"][0], black=plan["players"][1], hook=ed["hook"], after=ed["after"])
     reveal = next(i for i, (f, c, s) in enumerate(pf) if c["kind"] == "main" and c["ply"] == ed["ply"])
     raw = dest / f"{tag}_raw.mp4"
-    for p in (raw, dest / f"{tag}.mp4", dest / f"{tag}_master.mp4"):
+    joined = dest / f"{tag}_intro.mp4"
+    for p in (raw, joined, dest / f"{tag}.mp4", dest / f"{tag}_master.mp4"):
         require(not p.exists(), ("Không ghi đè", p.name))
     lo, hi = pf[0][0], pf[-1][0]
     require(all(b[0] > a[0] for a, b in zip(pf, pf[1:])), "Khung nguồn phải tăng dần")
@@ -440,13 +443,19 @@ def short(code):
     writer.stdin.close()
     require(writer.wait() == 0, "Lỗi mã hóa Shorts")
     wav.unlink()
-    (dest / f"{tag}.srt").write_text(srt(items), encoding="utf-8")
-    sq = check_srt(items, len(pf) / FPS)
-    require(sq["overlaps"] == 0 and sq["within_video"], ("SRT Shorts lỗi", sq))
-    # Thủy vân bản quyền cho tệp dọc (bản dài đã có, nhưng cắt/co làm mất), rồi master tiếng, rồi cổng tên MC.
-    subprocess.run([sys.executable, "-m", "klib.copyright_guard", "mark", str(raw), str(dest / f"{tag}.mp4")],
-                   check=True, cwd=ROOT, stdout=(CACHE / f"{tag}_mark.log").open("w"))
+    # INTRO SHORTS 10 giây (khóa SHA-256 ở klib/brand_intro.py) nối trước nội dung; phụ đề và mốc giây dời theo.
+    lead = brand_intro.FRAMES / FPS
+    intro = dict(file=str(brand_intro.SHORT_FILE.relative_to(ROOT)), sha256=brand_intro.SHORT_SHA256, seconds=lead,
+                 **brand_intro.prepend_short(raw, joined))
     raw.unlink()
+    items = [(a + lead, b + lead, t) for a, b, t in items]
+    (dest / f"{tag}.srt").write_text(srt(items), encoding="utf-8")
+    sq = check_srt(items, lead + len(pf) / FPS)
+    require(sq["overlaps"] == 0 and sq["within_video"], ("SRT Shorts lỗi", sq))
+    # Thủy vân bản quyền cho tệp dọc, phủ cả intro (bản dài đã có, nhưng cắt/co làm mất), rồi master tiếng, rồi cổng tên MC.
+    subprocess.run([sys.executable, "-m", "klib.copyright_guard", "mark", str(joined), str(dest / f"{tag}.mp4")],
+                   check=True, cwd=ROOT, stdout=(CACHE / f"{tag}_mark.log").open("w"))
+    joined.unlink()
     lufs = json.loads(subprocess.run([sys.executable, "-m", "klib.master", str(dest / f"{tag}.mp4")], check=True, cwd=ROOT,
                                      capture_output=True, text=True).stdout.strip().splitlines()[-1])
     meta = dict(code=tag, parent=code, series=SERIES, format="YouTube Shorts 1080x1920 30fps",
@@ -461,14 +470,15 @@ def short(code):
                                           categoryId="20", defaultLanguage="vi", defaultAudioLanguage="vi"),
                              status=dict(privacyStatus="private", madeForKids=False, selfDeclaredMadeForKids=False)),
                 window=dict(plies=[scenes[0]["ply"], scenes[-1]["ply"]], source_frames=[lo, hi + 1], splices=splices,
-                            pause_seconds=3, seconds=round(len(pf) / FPS, 2), reveal_second=round(reveal / FPS, 2)),
-                audio=lufs, srt=sq, related_video=f"{code} (video dài) — gắn sau khi công khai", release="REVIEW, chưa đăng")
+                            pause_seconds=3, seconds=round(len(pf) / FPS, 2), reveal_second=round(lead + reveal / FPS, 2)),
+                intro=intro, seconds=round(lead + len(pf) / FPS, 2), audio=lufs, srt=sq, related_video=f"{code} (video dài) — gắn sau khi công khai", release="REVIEW, chưa đăng")
     (dest / f"{tag}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     gate_package(meta, items, None)
     out = subprocess.run([sys.executable, "-m", "klib.namegate", "post", str(dest / f"{tag}_master.mp4"), "--threads=2"],
                          cwd=ROOT, capture_output=True, text=True)
     require(out.returncode == 0, ("Cổng tên MC Shorts", out.stdout[-300:], out.stderr[-300:]))
     meta["name_gate"] = json.loads((dest / f"{tag}.namegate.json").read_text())["status"]
+    meta["intro"].update(check=brand_intro.verify_short(dest / f"{tag}_master.mp4"))
     meta["file"] = dict(video=f"{tag}_master.mp4", sha256=digest(dest / f"{tag}_master.mp4"))
     (dest / f"{tag}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     print(tag, meta["window"], lufs, meta["name_gate"])

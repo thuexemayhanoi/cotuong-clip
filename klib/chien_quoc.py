@@ -46,7 +46,7 @@ def audition():
     mix(plan, audio)
     # Đoạn nghe thử theo lượt 12–17, không phải tập M dài. Kiểm đủ đường đi,
     # biến, FEN, khung, phụ đề và MultiPV của đoạn vừa phối.
-    segment = {k: plan[k] for k in ("players", "result", "frames", "scenes")}
+    segment = {k: plan[k] for k in ("players", "result", "frames", "scenes", "brand_intro") if k in plan}  # Short mở bằng intro Shorts
     logic = sequence(segment, game)
     proof = line_checks(segment, game, OUT / "first-deep")
     require(logic == dict(main=6, variation=2, returns=1) and len(proof) == 1, "Sai biến")
