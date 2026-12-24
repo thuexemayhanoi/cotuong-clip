@@ -93,7 +93,8 @@ def test_a_short_without_intro_fails_the_check(tmp_path):
     body = tmp_path / "body.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "testsrc2=s=1080x1920:r=30:d=12", "-f", "lavfi", "-i",
                     "sine=frequency=330:duration=12:sample_rate=48000", "-c:v", "libx264", "-preset", "ultrafast",
-                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", str(body)], check=True)
+                    "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+                    "-c:a", "aac", "-shortest", str(body)], check=True)
     with pytest.raises(ValueError, match="intro"):
         B.verify_short(body)
 
@@ -103,3 +104,36 @@ def test_agents_md_prints_the_shorts_table_from_code():
     text = (ldt.ROOT / "AGENTS.md").read_text()
     assert B.short_table() in text
     assert "Shorts không có phần nào trong ba phần này" not in text
+
+
+def _body(path, seconds=2):
+    subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", f"testsrc2=s=1080x1920:r=30:d={seconds}", "-f", "lavfi", "-i",
+                    f"sine=frequency=330:duration={seconds}:sample_rate=48000", "-c:v", "libx264", "-preset", "ultrafast",
+                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", str(path)], check=True)
+
+
+def test_watermark_step_keeps_bt709_so_colors_do_not_shift(tmp_path):
+    """Chủ kênh 23/12: màu Short lệch vì bước đóng XQW1 mã hóa lại theo BT.601 và bỏ thẻ màu."""
+    from unittest.mock import patch
+    from . import copyright_guard as cg
+    _body(tmp_path / "body.mp4")
+    joined, marked = tmp_path / "joined.mp4", tmp_path / "marked.mp4"
+    B.prepend_short(tmp_path / "body.mp4", joined)
+    with patch.object(cg, "load_owner", lambda: ("Test Owner", "0" * 10)), patch.object(cg, "REGISTRY", tmp_path / "r.sqlite3"):
+        cg.mark_file(joined, marked)
+    assert B._tags(marked) == dict(color_space="bt709", color_primaries="bt709", color_transfer="bt709")
+    check = B.verify_short(marked)
+    assert check["color"] == "bt709" and check["tint"] < 1.5
+
+
+@pytest.mark.parametrize("tags, why", [("bỏ", "BT.709"), ("giữ", "ngả")])
+def test_a_short_encoded_with_the_wrong_matrix_fails(tmp_path, tags, why):
+    """Lỗi cũ: mã hóa lại theo BT.601. Bỏ thẻ màu thì máy xem tự đoán; giữ thẻ BT.709 thì màu ngả. Cả hai đều chặn."""
+    _body(tmp_path / "body.mp4")
+    good, bad = tmp_path / "good.mp4", tmp_path / "bad.mp4"
+    B.prepend_short(tmp_path / "body.mp4", good)
+    strip = ["-bsf:v", "h264_metadata=colour_primaries=2:transfer_characteristics=2:matrix_coefficients=2"] if tags == "bỏ" else []
+    subprocess.run(["ffmpeg", "-v", "error", "-i", str(good), "-vf", "scale=in_color_matrix=bt709:out_color_matrix=bt601",
+                    "-c:v", "libx264", "-preset", "ultrafast", "-crf", "16", *strip, "-c:a", "copy", str(bad)], check=True)
+    with pytest.raises(ValueError, match=why):
+        B.verify_short(bad)

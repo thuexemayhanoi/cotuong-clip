@@ -157,6 +157,13 @@ def probe(path):
     return int(stream["width"]), int(stream["height"]), duration, stream["avg_frame_rate"]
 
 
+def matrix(path):
+    """Ma trận màu YUV của luồng hình: bt709 khi tệp gắn thẻ bt709, còn lại bt601 (mặc định cũ của FFmpeg)."""
+    obj = json.loads(command(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                              "stream=color_space", "-of", "json", str(path)]))
+    return "bt709" if obj["streams"][0].get("color_space") == "bt709" else "bt601"
+
+
 def frame_at(path, t, nx, ny):
     w, h = nx * 20, ny * 20
     data = command(["ffmpeg", "-v", "error", "-threads", "1", "-ss", str(t), "-i", str(path), "-frames:v", "1",
@@ -300,12 +307,17 @@ def mark_file(source, target):
     import tempfile
     with tempfile.TemporaryDirectory(dir=target.parent) as dirname:
         tmp = Path(dirname) / "marked.mp4"
+        # Giải mã đúng ma trận màu của tệp nguồn, mã hóa lại theo BT.709 và gắn thẻ: thiếu thẻ thì
+        # điện thoại và YouTube tự đoán ma trận, màu lệch (đỏ ngả cam, xanh nhạt đi).
         reader = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(source), "-map", "0:v:0",
+            "-vf", f"scale=in_color_matrix={matrix(source)}:in_range=tv,format=rgb24",
             "-f", "rawvideo", "-pix_fmt", "rgb24", "-threads", "1", "-"], stdout=subprocess.PIPE)
         writer = subprocess.Popen(["ffmpeg", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
             "-video_size", f"{w}x{h}", "-framerate", rate, "-i", "-", "-i", str(source),
-            "-map", "0:v:0", "-map", "1:a?", "-c:v", "libx264", "-preset", "fast", "-crf", "19",
-            "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(tmp)], stdin=subprocess.PIPE)
+            "-map", "0:v:0", "-map", "1:a?", "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p",
+            "-c:v", "libx264", "-preset", "fast", "-crf", "19", "-pix_fmt", "yuv420p",
+            "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv",
+            "-c:a", "copy", "-movflags", "+faststart", str(tmp)], stdin=subprocess.PIPE)
         try:
             size = w * h * 3
             while True:

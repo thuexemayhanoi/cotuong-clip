@@ -1,3 +1,10 @@
+# TC-CP01 • 24/12/2026 • Loạt 60 Shorts "Thế cờ cổ" TC01–TC60 • Chủ kênh yêu cầu làm và giao thẳng
+- Hướng dẫn và bảng 60 thế: `SERIES_THE_CO_CO.md`. Mã `klib/the_co.py`, nội dung và SEO `klib/scripts/the_co/60.json`, kiểm thử `klib/test_the_co.py`.
+- 60/60 qua QA của loạt: intro đúng tệp, 58,7–62,5 giây, −14 LUFS, true peak ≤ −1, cổng tên MC PASS. TC14 và TC38 từng bị cổng tên MC chặn vì ASR nghe nhầm ở câu kết: đã sửa câu kết và dựng lại, không nới cổng.
+- `jade.py` lấy bản chữ quân rõ nét từ nhánh `claude/awesome-mayer-c0oulb`.
+- Chủ kênh cấp cấu hình ngày 24/12/2026: cả 60 clip đóng XQW1, mã từ XQ-00002001, bằng lệnh `klib.the_co dong`. Giải mã, cổng tên MC và QA chạy lại trên bản đã đóng dấu.
+- **Chưa làm:** chưa ai nghe duyệt bằng tai; chưa đăng nên vẫn ở trạng thái REVIEW.
+
 # LDT-CP20 • 23/12/2026 • Bàn 3D cột trái bỏ ô xen kẽ kiểu cờ vua • Chủ kênh duyệt ngày 23/12/2026, dựng cả 18 tập
 - Yêu cầu của chủ kênh sau khi xem TH21: bàn bên trái nhìn như bàn cờ vua, intro ổn hơn, sửa trong repo.
 - Mặc định mới: sân `hanso_san`, nền đất đá như INTRO KÊNH, đường kẻ đen đậm. Mẫu thứ hai: `XQ_LEFT3D=ngoc`, nền xanh ngọc như bàn 2D. Dáng quân, góc máy, đòn đánh, nhịp và bàn 2D không đổi.

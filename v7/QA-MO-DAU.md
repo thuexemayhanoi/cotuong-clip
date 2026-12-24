@@ -67,7 +67,11 @@ Chưa dựng trọn tập dài nào với phần mở đầu này. Tiếng sét 
 Cùng nhạc, cùng cảnh, cùng quân và bàn cờ với INTRO KÊNH; chỉ đổi khung hình cho màn hình dọc 1080×1920.
 - 0–9 giây: trận 3D dựng lại ở khung dọc, không cắt từ bản ngang. Ống kính dọc của từng cảnh nằm trong bảng `DOC` của `v6/web/battle/js/intro.js`. Cảnh hai Tướng đối mặt đặt máy sau vai Tướng Đen để cả hai Tướng cùng nằm trong khung dọc. Bản ngang không dùng bảng này; đã kiểm ba khung ngang trùng từng byte với trước khi sửa.
 - Tên kênh nhỏ đặt phía trên (bản ngang ở viền dưới), mép trên tối dần thay cho viền đen.
-- 9–10 giây: bàn 2D V5 giữ nguyên màu, quân, chữ và động tác quân rơi. Hai nhân vật của tranh nền nhìn nhau phía trên bàn. Bàn rộng 860 điểm ảnh, mép trên ở 440. Tên kênh một dòng ở y≈1490, trên vùng chữ của Shorts; chừa mép phải cho cột nút.
+- 9–10 giây: bàn 2D V5 giữ nguyên màu, quân, chữ và động tác quân rơi. Hai nhân vật cắt thẳng từ tranh gốc `assets/hall.jpg` ở tỉ lệ 0,86, không phóng to, không làm mờ: đủ đầu, nhìn nhau phía trên bàn, áo đỏ và áo lam lộ hai bên bàn. Bàn rộng 830 điểm ảnh, mép trên ở 470. Tên kênh một dòng ở y≈1500, trên vùng chữ của Shorts; chừa mép phải cho cột nút. Chữ vàng kim sáng, viền đồng sẫm, dựng ở cỡ gấp đôi rồi thu nhỏ nên nét sắc.
 - Nhạc: chép nguyên luồng tiếng của `assets/brand/mo-man-10s.mp4` (`-c:a copy`), trùng từng bit với intro video dài.
 - Dựng: `node v7/brand/capture.mjs <thư mục> 1080 1920 0 269 1` rồi `python -m v7.brand.doc <thư mục> <ra.mp4>`. Kiểm thử: `v7/test_brand_doc.py`.
 - Đã khóa: `assets/brand/mo-man-short-10s.mp4`, SHA-256 trong `klib/brand_intro.py`. Mọi Short dựng mới tự mở bằng tệp này, có thủy vân XQW1. Cách nối của từng luồng: mục "Shorts" trong AGENTS.md. Kiểm thử: `klib/test_brand_short.py`.
+- **Bản 2 (23/12/2026), sửa theo góp ý chủ kênh:**
+  - Màu Short lệch (đỏ ngả cam, xanh nhạt) vì bước đóng XQW1 toàn tệp (`copyright_guard.mark_file`) mã hóa lại theo BT.601 và bỏ thẻ màu. Nay bước này giải mã đúng ma trận của tệp nguồn, mã hóa BT.709 và gắn thẻ. `brand_intro.verify_short` chặn Short thiếu thẻ BT.709 hoặc có màu intro ngả (lệch giữa các kênh từ 1,5 mức).
+  - Khung kết: bản 1 làm mờ và phóng to tranh nên mặt nhân vật nhòe, đầu bị cắt; tên kênh phóng to từ ảnh chữ nên mềm. Bản 2 như mô tả ở trên; kiểm thử đo độ nét mặt và màu chữ.
+  - Thủy vân XQW1 giữ nguyên cường độ; trên nền phẳng tối vẫn có thể thấy hạt rất nhỏ khi phóng to.
