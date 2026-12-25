@@ -64,6 +64,117 @@
    59
   ]
  ],
- "branches": {},
+ "branches": {
+  "3": {
+   "line": [
+    "b3e3",
+    "c2e3"
+   ],
+   "text": [
+    "Đen mà đổi Pháo sớm, đi Pháo 2 bình 5, bắn đổ con Mã đội.",
+    "Đỏ có Mã 7 tiến 5 ăn lại, và thế là một con Mã đội mới lại đứng đúng chỗ cũ."
+   ],
+   "back": "Đổi sớm thì cờ cân bằng, lửa chưa hề tắt."
+  },
+  "7": {
+   "line": [
+    "h7h5",
+    "e5d5"
+   ],
+   "text": [
+    "Đen mà không ăn tốt, né bằng Pháo 8 tiến 2.",
+    "Đỏ lách Tốt 5 bình 6 sang bên, tốt sống mà lộ giữa vẫn mở, Đen mất gần hết phần hơn."
+   ],
+   "back": "Cho nên ăn tốt là đúng, dù biết đó là mồi."
+  },
+  "16": {
+   "line": [
+    "i0h0",
+    "h8f8"
+   ],
+   "text": [
+    "Đỏ mà chưa vội ăn tốt, đi Xe 1 bình 2 ra quân trước.",
+    "Đen có Xe 8 bình 6, hai Xe chồng một lộ, Đen vẫn hơn nhưng Đỏ đỡ khổ hơn đôi chút."
+   ],
+   "back": "Xích Long thì chọn lao tới."
+  },
+  "19": {
+   "line": [
+    "h7f7",
+    "e6a6"
+   ],
+   "text": [
+    "Đen mà quên ăn lại, đi Pháo 8 bình 6.",
+    "Đỏ có Pháo trước bình 9, bắn thêm con tốt biên rồi chạy thoát, phần hơn của Đen vơi một nửa."
+   ],
+   "back": "Có quân để ăn lại thì phải ăn ngay."
+  },
+  "22": {
+   "line": [
+    "h0h3",
+    "c2c3"
+   ],
+   "text": [
+    "Đỏ mà bình tĩnh hơn, chỉ đi Xe 2 tiến 3.",
+    "Đen có Xe 3 thoái 1 giữ khẩu Pháo, Đỏ vẫn kém quân nhưng nhà chưa cháy."
+   ],
+   "back": "Nhưng Đỏ đã chọn đánh tới cùng."
+  },
+  "24": {
+   "line": [
+    "f6e4",
+    "f2f4"
+   ],
+   "text": [
+    "Đỏ mà rút quân về, đi Mã 4 thoái 5.",
+    "Đen có Xe 6 thoái 2 bám theo ngay, con Mã ấy vẫn không được yên."
+   ],
+   "back": "Chạy cũng khổ, nên Đỏ ăn tốt lấy lời trước."
+  },
+  "27": {
+   "line": [
+    "e9e8",
+    "b0b8"
+   ],
+   "text": [
+    "Đen mà nóng mắt ăn Mã, đi Tướng 5 tiến 1.",
+    "Đỏ có Xe 8 tiến 8 chiếu ngay, bắt luôn chiếc Xe đen cùng hàng, Đỏ lật ngược thế cờ!"
+   ],
+   "back": "Con Mã ấy là miếng mồi có độc."
+  },
+  "30": {
+   "line": [
+    "g6g1",
+    "f2e2"
+   ],
+   "text": [
+    "Đỏ mà quay về giữ nhà, đi Xe 3 thoái 5.",
+    "Đen vẫn có Xe 6 bình 5 chiếu thẳng vào mặt, và Đỏ còn thua nhanh hơn."
+   ],
+   "back": "Đã chiếu thì phải chiếu cho tới lúc bắt được quân."
+  },
+  "35": {
+   "line": [
+    "e2g2",
+    "e1d2"
+   ],
+   "text": [
+    "Đen mà dạt nhầm lộ, đi Xe 5 bình 7.",
+    "Đỏ có Sĩ 5 tiến 6 hết chiếu, còn khẩu Pháo ở đáy thiếu ngòi nên không bắn được Xe đỏ."
+   ],
+   "back": "Phải sang đúng lộ của Pháo thì mới ăn được Xe."
+  },
+  "49": {
+   "line": [
+    "h8e8",
+    "h9h4"
+   ],
+   "text": [
+    "Đen mà gọi thêm quân trước, đi Pháo 8 bình 5.",
+    "Đỏ kịp có Xe 2 thoái 5 về giữ nhà, Đen vẫn thắng nhưng chậm hơn."
+   ],
+   "back": "Đang có nước chiếu ăn quân thì cứ ăn."
+  }
+ },
  "pool": null
 }
