@@ -72,7 +72,118 @@
    108
   ]
  ],
- "branches": {},
+ "branches": {
+  "1": {
+   "line": [
+    "f4b4",
+    "b9c7"
+   ],
+   "text": [
+    "Đỏ mà dùng tiếp quân đang bận, đi Pháo 4 bình 8.",
+    "Đen có Mã 2 tiến 3 ra quân yên ổn, phần hơn của Đỏ rơi mất quá nửa."
+   ],
+   "back": "Dồn mãi vào quân mạnh, đội hình vẫn thiếu một người."
+  },
+  "8": {
+   "line": [
+    "g5g4",
+    "g3g4"
+   ],
+   "text": [
+    "Đen mà đẩy tốt bên cánh kia, đi Tốt 7 tiến 1.",
+    "Đỏ có Tốt 3 tiến 1 ăn luôn, con Mã đen bên ấy lại càng khó chịu, Đỏ hơn rõ."
+   ],
+   "back": "Ăn tốt trước mặt vẫn là ít thiệt nhất."
+  },
+  "11": {
+   "line": [
+    "e1f2",
+    "c9e7"
+   ],
+   "text": [
+    "Đỏ mà đi chậm lại, lên Sĩ 5 tiến 4.",
+    "Đen có Tượng 3 tiến 5 vá kín trung lộ, phần hơn của Đỏ tan hết."
+   ],
+   "back": "Quân đã vào chỗ rồi thì phải đánh ngay."
+  },
+  "19": {
+   "line": [
+    "a3a4",
+    "g8h8"
+   ],
+   "text": [
+    "Đỏ mà lấy tốt ăn tốt, đi Tốt 9 tiến 1.",
+    "Đen có Xe 7 bình 8 ra lộ thoáng, Đỏ vẫn hơn nhưng chiếc Xe bờ sông chưa làm thêm được gì."
+   ],
+   "back": "Để Xe ăn thì Xe mới mở được lộ biên."
+  },
+  "30": {
+   "line": [
+    "f7f1",
+    "e4e5"
+   ],
+   "text": [
+    "Đen mà ném Pháo vào, đi Pháo 6 tiến 6.",
+    "Đỏ có Tốt 5 tiến 1 qua sông, đánh thẳng trung lộ, Đỏ hơn rất rõ."
+   ],
+   "back": "Đang bị ép thì phải ăn được quân mới gỡ."
+  },
+  "36": {
+   "line": [
+    "a7c7",
+    "c2e3"
+   ],
+   "text": [
+    "Đen mà quên ăn Mã, đi Xe 1 bình 3.",
+    "Đỏ có Mã 7 tiến 5 nhảy thoát, Đỏ hơn trọn một quân lớn."
+   ],
+   "back": "Bỏ Xe rồi thì phải lấy cho đủ hai Mã."
+  },
+  "40": {
+   "line": [
+    "a3c3",
+    "g8i8"
+   ],
+   "text": [
+    "Đen mà đuổi Tượng, đi Xe 1 bình 3.",
+    "Đỏ vẫn có Xe 3 bình 1 bắt con Mã góc, Đen mất Mã mà chẳng được gì."
+   ],
+   "back": "Mã đã không cứu nổi thì gỡ lại con tốt."
+  },
+  "55": {
+   "line": [
+    "f8f7",
+    "e8f7"
+   ],
+   "text": [
+    "Đỏ mà ăn bằng Xe trước, đi Xe trước thoái 1.",
+    "Đen có Sĩ 5 tiến 6 ăn lại, Đỏ mất Xe đổi Pháo, từ hơn thành kém."
+   ],
+   "back": "Cùng một miếng ăn, dùng nhầm quân là hỏng."
+  },
+  "73": {
+   "line": [
+    "a9a3",
+    "f3f2"
+   ],
+   "text": [
+    "Đỏ mà không ăn Tượng, về Xe 9 thoái 6.",
+    "Đen có Tốt 6 tiến 1 vào hẳn trong cung, lúc ấy người phải lo lại là Đỏ."
+   ],
+   "back": "Bóc được Tượng nào thì bóc ngay."
+  },
+  "124": {
+   "line": [
+    "e3e6",
+    "i6i1"
+   ],
+   "text": [
+    "Đen mà rút Xe sớm, đi Xe 5 thoái 3.",
+    "Đỏ có Pháo 1 thoái 5 về hàng hai, con tốt trong cung bị vây lại."
+   ],
+   "back": "Chiếu rút thêm vài nước cũng không mất gì."
+  }
+ },
  "pool": "101-64",
  "nodes": 1000000
 }
