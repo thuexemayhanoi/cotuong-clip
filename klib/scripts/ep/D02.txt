@@ -26,7 +26,7 @@
 9|B|Xe 5 bình 3, Xe đen sang dọa khẩu Pháo đang đỡ cho Mã.
 9|A|Đánh vào quân đỡ thay vì đánh vào quân được đỡ, đó là một mẹo rất hay dùng.
 9|B|Bẻ cái cột chống, rồi mái nhà sẽ tự đổ!
-10|A|Pháo đỏ lánh sang bên, con Mã phía trên tạm thời không còn ai trông.
+10|B|Pháo đỏ lánh sang bên, con Mã phía trên tạm thời không còn ai trông.
 11|B|Xe 3 bình 9, nhưng Xe đen lại chọn con tốt biên, ăn thêm được một miếng.
 11|A|Đỏ còn 3 tốt, Đen còn 3 tốt, món nợ hai con tốt lúc đầu đã trả xong.
 11|A|Có điều, từ đầu tới giờ Đen toàn đi Xe, các quân khác vẫn ngồi im tại chỗ.
@@ -37,7 +37,7 @@
 14|B|Tốt 7 tiến 1, con tốt đỏ sang sông, đứng ngay dưới chân con Mã nhà!
 14|A|Tốt đỡ được Mã, đó là kiểu tiếp viện rẻ nhất, không tốn một quân lớn nào.
 15|A|Xe đen vòng lại cánh trái của Đỏ, vẫn chỉ một mình nó chạy khắp bàn cờ.
-15|A|Xe đen rất bận rộn, nhưng bận rộn không có nghĩa là đang làm được việc.
+15|B|Xe đen rất bận rộn, nhưng bận rộn không có nghĩa là đang làm được việc.
 16|B|Tốt 7 bình 6, con tốt rẽ vào gần trung lộ, mở toang cột cho chiếc Xe phía sau.
 16|A|Bây giờ Xe đỏ nhìn suốt cột, con Mã phía trên được đỡ từ xa, chắc chắn hơn nhiều.
 17|A|Đen gọi thêm một con Mã nữa ra che trước cung.

@@ -35,7 +35,7 @@
 10|B|Giờ thì tốt, Mã, Pháo của Đỏ xếp thành một hàng dọc, ba lớp cùng nhìn về phía Tướng đen.
 11|C|Tốt 5 tiến 1! Người lính đen không chờ thêm nữa, vung giáo đâm ngã tốt đầu của Đỏ, trận trung lộ bùng nổ!
 12|C|Pháo 5 tiến 3! Trọng pháo đỏ vọt qua lưng ngựa nhà, đáp xuống giữa bàn cờ, tiếng chiếu làm rung cả ngai vàng!
-12|A|Mỗi bên còn 4 tốt. Pháo đỏ bây giờ đứng ngay tại trung tâm, nhìn thẳng vào cung.
+12|B|Mỗi bên còn 4 tốt. Pháo đỏ bây giờ đứng ngay tại trung tâm, nhìn thẳng vào cung.
 13|B|Mã 7 tiến 5, Mã đen nhảy vào giữa chắn đường đạn, lấy thân mình che cho Tướng!
 13|A|Giữa Pháo và Tướng giờ có hai quân, Mã với Sĩ. Thừa một ngòi, hết chiếu.
 13|A|Lên Mã che như thế còn hay hơn chạy Tướng, vì vừa hết chiếu, vừa đưa thêm được một quân vào trung lộ.
@@ -71,7 +71,7 @@
 29|B|Mã 5 tiến 6, Mã đen cũng rời trung lộ, vượt sông sang đất Đỏ!
 30|B|Mã trước tiến 5! Mã đỏ nhảy vào đúng giữa bàn cờ, chỗ đứng đẹp nhất của loài ngựa!
 30|A|Đứng ở đây, nó nhìn được tám hướng, và tốt hai bên không con nào đuổi được nó.
-31|A|Chiếc Xe đen nằm im từ đầu ván bấy giờ mới nhích lên, tìm đường vào giữa.
+31|B|Chiếc Xe đen nằm im từ đầu ván bấy giờ mới nhích lên, tìm đường vào giữa.
 31|A|Ra muộn không có nghĩa là vô dụng. Khi các cột đã thoáng, Xe ra lúc này có rất nhiều đường.
 32|B|Xe 2 tiến 4, Xe đỏ lên bờ sông, chỉ thẳng gươm vào con Mã đen vừa sang!
 33|B|Xe 9 bình 5, Xe đen cũng chỉ gươm vào con Mã đỏ đứng giữa, hai bên cùng nín thở!
@@ -92,7 +92,7 @@
 43|A|Đen bay tượng, khép kín trung lộ, nhà cửa đã ngăn nắp.
 43|A|Từ đầu ván Đen chỉ toàn đáp lại đòn của Đỏ. Nước bay tượng này là lần đầu Đen được đi theo ý mình.
 44|B|Mã 7 tiến 6, Mã đỏ lên bờ sông, đứng cạnh chiếc Xe đen!
-45|A|Xe đen vượt sông, đứng giữa bàn, nhìn ngang cả hai cánh.
+45|B|Xe đen vượt sông, đứng giữa bàn, nhìn ngang cả hai cánh.
 45|A|Xe ở giữa bàn cờ bao được mười mấy ô, muốn sang cánh nào cũng chỉ mất một nước.
 46|B|Mã 6 tiến 7, Mã đỏ vượt sông, nhắm con tượng và con tốt biên!
 47|A|Đen đẩy tốt biên tránh xa tầm Mã, giữ được vốn liếng.
@@ -129,7 +129,7 @@
 66|A|Tượng đỏ lại vào giữa. Một con tượng mà phải làm việc của hai con.
 67|B|Xe 3 tiến 3, Xe đen xuống sâu, tìm đường vòng ra sau lưng Đỏ!
 68|B|Xe đỏ tiến lên bờ sông bên kia, chuẩn bị nhặt con tốt biên.
-69|A|Xe đen áp vào con tốt biên, còn Xe đỏ cũng đang nhìn sang con tốt biên bên kia.
+69|B|Xe đen áp vào con tốt biên, còn Xe đỏ cũng đang nhìn sang con tốt biên bên kia.
 70|B|Kéo Lưới Thu Binh! Xe 5 bình 1, Xe đỏ quét ngang, lấy con tốt biên của Đen!
 71|B|Đao Biên Vọng Thành! Xe 1 tiến 2, Xe đen chiếu từ góc đáy, tiếng gươm vọng dọc chân thành!
 72|A|Đỏ hạ Sĩ che, chỉ cần một nước là yên.

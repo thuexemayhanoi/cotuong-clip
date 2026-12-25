@@ -1,0 +1,24 @@
+{
+ "code": "B09",
+ "source": "b09",
+ "title": "Pháo chỉ thiếu một ngòi, mượn quân nào của Đen?",
+ "opening": "thế do kênh tự soạn từ một ván tập AI đấu AI, Pháo Đỏ đứng thẳng hàng với Tướng Đen mà ở giữa trống trơn, đến lượt Đỏ đi",
+ "prefix": [],
+ "fen": "3a1ab2/1R4c2/C4k3/p3P3p/9/6B2/P3n3P/3C4B/2r1A4/2c1KA3 w - - 0 1",
+ "more": [
+  {
+   "source": "b09b",
+   "fen": "3a1k3/4a4/9/p6R1/6P1p/4p4/1rP5P/5C3/c3K4/1cNA1AB2 w - - 0 1",
+   "opening": "thế thứ hai, lấy từ ván tập khác trong kho, Pháo Đỏ lại thiếu đúng một ngòi"
+  }
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {}
+}

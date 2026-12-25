@@ -1,6 +1,6 @@
 """Tìm đòn phối hợp trong kho ván nháp (giữ nguyên thế hoặc bớt/dời vài quân), kể cả đòn dẫn tới chiếu bí.
 
-    python -m klib.combo E05,E07,B09 <số thế có nước hợp đề tài> [hạt giống] [số kết quả]   # ghi out/pool/<MÃ>.combo.jsonl
+    python -m klib.combo E05,E07,B09 <số thế có nước hợp đề tài> [hạt giống] [số kết quả] [few]   # ghi out/pool/<MÃ>.combo.jsonl
 
 Khác klib.mutate: lọc tĩnh trước để chỉ hỏi máy ở thế CÓ SẴN nước đúng đề tài, và nhận cả thế thắng nhanh.
 Thế ngắn thì ghép nhiều thế trong một tập bằng khóa "more".
@@ -10,8 +10,8 @@ import random
 import sys
 
 from engine import board, legal, step
-from .compose import valid
-from .mutate import FILES, VAL, between, checks, king, pool_fens, source, table, takers
+from .compose import fen_of, valid
+from .mutate import FILES, VAL, between, checks, king, pool_fens, source, squares, table, takers
 from .pool import POOL, Quick
 from .rollout import rollout
 
@@ -164,15 +164,41 @@ def good(code, b, f, T):
     return extra(code, b, f, T)
 
 
-def hunt(code, limit, seed=1, want=12):
+# Ít quân thì tìm nhanh hơn hẳn: bộ quân Đỏ, bộ quân Đen (không kể Tướng); quân công Đỏ đặt bên đất Đen
+FEW = dict(
+    E03=(["RNA", "RCAA", "RRA", "RNPA", "RNCA"], ["AABBR", "AABR", "AARC", "AABBN", "AABRP"]),
+    E05=(["RCAA", "RCNA", "CNPA", "RCPA", "CCPA", "RRCA"], ["AABBR", "AABBN", "ABBR", "AABBC", "AABBP"]),
+    E07=(["RNCA", "NCPA", "RCNAA", "CNPPA"], ["AABBR", "AABBN", "AABR", "AABBC", "AABBRP"]),
+    E08=(["RRA", "RRAA", "RRPA"], ["AABBR", "AABBRC", "AABBRN", "AABBNN", "AABBCC", "AABRC"]),
+    E09=(["RCAA", "RNA", "RRA", "RCPA", "CNPA", "RPPA", "RNPA"], ["AAR", "AANB", "AABB", "AABR", "AAC", "AABBR"]),
+    B06=(["RNA", "NCPA", "RNPA", "RNCA"], ["AABR", "AABBNR", "AABBC", "AABN", "AABBNP"]),
+    B09=(["RCAA", "CNPA", "RCPA", "CCPA", "RCNA"], ["AAR", "AABB", "AABR", "AABN", "AABBR", "ABBR"]),
+    B11=(["RNA", "RCA", "RNPA", "RRA", "RCNA"], ["AABBR", "AABR", "AABBN", "AABBC", "AABBRP"]),
+)
+FAR = [x + str(y) for x in FILES for y in range(4, 10)]
+
+
+def few(rng, code):
+    red, black = (rng.choice(x) for x in FEW[code])
+    b = {}
+    for p in "K" + red + ("K" + black).lower():
+        z = FAR if p in "RN" or (p == "C" and rng.random() < .6) else squares(p)
+        if code == "E07" and p == "C":
+            z = [x + "9" for x in FILES]
+        free = [q for q in z if q not in b]
+        b[rng.choice(free)] = p
+    return fen_of(b, "w")
+
+
+def hunt(code, limit, seed=1, want=12, small=False):
     test = globals()[code.lower()]
-    rng, e, pool = random.Random(seed * 104729 + sum(map(ord, code))), Quick(64), pool_fens()
+    rng, e, pool = random.Random(seed * 104729 + sum(map(ord, code))), Quick(64), None if small else pool_fens()
     seen, tried, found, drawn = set(), 0, 0, 0
     with (POOL / f"{code}.combo.jsonl").open("a") as out:
         while tried < limit and found < want and drawn < limit * 60:
             drawn += 1
             try:
-                f = source(rng, pool)
+                f = few(rng, code) if small else source(rng, pool)
             except (ValueError, IndexError, StopIteration):
                 continue
             if f in seen or not valid(f):
@@ -200,4 +226,4 @@ def hunt(code, limit, seed=1, want=12):
 
 if __name__ == "__main__":
     for c in sys.argv[1].split(","):
-        hunt(c, int(sys.argv[2]), int(sys.argv[3]) if len(sys.argv) > 3 else 1, int(sys.argv[4]) if len(sys.argv) > 4 else 12)
+        hunt(c, int(sys.argv[2]), int(sys.argv[3]) if len(sys.argv) > 3 else 1, int(sys.argv[4]) if len(sys.argv) > 4 else 12, len(sys.argv) > 5)

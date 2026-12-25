@@ -1,0 +1,42 @@
+{
+ "code": "D11",
+ "source": "d11",
+ "title": "Còn ba nước đáng tính, loại nước nào trước?",
+ "opening": "thế tự dựng, lấy từ một ván tập AI đấu AI trong kho của kênh, hai bên cân sức, đến lượt Đỏ đi",
+ "prefix": [
+  "c0e2",
+  "g6g5",
+  "b0d1",
+  "b9c7",
+  "h2g2",
+  "h9i7",
+  "c3c4",
+  "i6i5",
+  "i3i4",
+  "c9e7",
+  "d1f2",
+  "i7h5",
+  "i4i5",
+  "b7b4",
+  "d0e1",
+  "d9e8",
+  "a0d0",
+  "h5g3",
+  "i0i3",
+  "g3h5",
+  "i3i0",
+  "h5g3",
+  "i0i3",
+  "g3h5"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": "101-8"
+}

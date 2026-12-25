@@ -5,7 +5,7 @@
 1|A|Ai đi nước làm hai Tướng lộ mặt thì nước ấy phạm luật, không được đi.
 1|A|Nghĩa là khẩu Pháo đen đang chắn giữa kia không được bước ngang, chỉ lên xuống dọc lộ giữa.
 1|B|Một quân còn nguyên trên bàn, mà chân thì đã bị xích!
-1|A|Xe 2 thoái 1, Xích Long đưa Xe xuống ngang hàng khẩu Pháo ấy, định bắt đúng quân đang bị xích.
+1|B|Xe 2 thoái 1, Xích Long đưa Xe xuống ngang hàng khẩu Pháo ấy, định bắt đúng quân đang bị xích.
 2|B|Pháo 5 thoái 1, Pháo đen lùi một bước, tránh được mũi Xe.
 2|A|Chư vị thấy không, nó chỉ dám đi dọc, vì ngang một bước là hai Tướng nhìn thấy nhau.
 2|A|Nhưng ô nó vừa lùi về lại nằm ngay trước mặt Tướng đen, bịt luôn đường đi lên của Tướng nhà.
@@ -32,7 +32,7 @@
 9|B|Lưỡi đao giấu sau tấm khiên, chỉ chờ một cái chớp mắt!
 10|B|Tướng 5 bình 4, Tướng đen sang đứng cùng lộ với con Sĩ, mong che chở cho nó.
 10|A|Rời lộ giữa cũng là cởi xích cho khẩu Pháo, một công đôi việc.
-11|A|Tướng 5 tiến 1, Tướng đỏ nhích lên, vẫn giữ lộ giữa trong tầm mắt.
+11|B|Tướng 5 tiến 1, Tướng đỏ nhích lên, vẫn giữ lộ giữa trong tầm mắt.
 11|A|Tướng đen giờ không về lộ giữa được nữa, trừ khi có quân đứng che ở đó.
 12|B|Pháo 5 tiến 5, được cởi xích, khẩu Pháo đen phóng sang tận đất Đỏ.
 12|A|Nó đứng ngay trước Tướng đỏ, nhưng thiếu ngòi nên chưa làm gì được.
@@ -46,7 +46,7 @@
 15|B|Một ông vua đứng giữa trời, ngang nhiên nhìn sang thành địch!
 16|B|Tướng 4 bình 5, Tướng đen về giữa, nhờ khẩu Pháo của mình đứng che.
 16|A|Vậy là lần thứ ba, khẩu Pháo đen lại thành tấm bình phong bị xích.
-17|A|Pháo 6 bình 8, khẩu Pháo đỏ vừa ăn Sĩ rút ra ngoài, chuẩn bị vòng về nhà.
+17|B|Pháo 6 bình 8, khẩu Pháo đỏ vừa ăn Sĩ rút ra ngoài, chuẩn bị vòng về nhà.
 18|B|Tướng 5 bình 4, Tướng đen lại né sang, cứ đứng giữa là quân mình không cử động được.
 18|A|Đen lâm vào cảnh khó xử, Tướng đứng giữa thì Pháo bị xích, Tướng né đi thì thiếu người che.
 19|A|Pháo 8 thoái 6, Pháo về sâu bên phần đất nhà, cờ tàn thì Pháo cần ngòi ở nhà mình.

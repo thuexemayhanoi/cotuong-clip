@@ -1,0 +1,34 @@
+{
+ "code": "E09",
+ "source": "e09",
+ "title": "Dùng quân đối phương khóa cửa cung của họ",
+ "opening": "thế do kênh tự soạn từ một ván tập AI đấu AI, hai Sĩ Đen đang đứng quanh Tướng nhà, đến lượt Đỏ đi",
+ "prefix": [],
+ "fen": "3a5/4ak3/9/9/4R4/8p/4P4/1r2N4/2C1A4/3AK1B2 w - - 0 1",
+ "more": [
+  {
+   "source": "e09b",
+   "fen": "9/5k3/b2R1aN2/p1p6/4C3p/P7P/2P3P2/N8/9/3K5 w - - 0 1",
+   "opening": "thế thứ hai, lấy từ ván tập khác trong kho"
+  },
+  {
+   "source": "e09c",
+   "fen": "3aka3/7R1/4b1r2/4R2N1/P7p/4C4/4P4/4B4/9/r2AKc3 w - - 0 1",
+   "opening": "thế thứ ba, lấy từ ván tập khác trong kho"
+  },
+  {
+   "source": "e09d",
+   "fen": "2baka3/9/6R2/p7p/4C1b2/9/P1P1c1P2/4C4/1r2A4/2BAK1B2 w - - 0 1",
+   "opening": "thế thứ tư, lấy từ ván tập khác trong kho"
+  }
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {}
+}

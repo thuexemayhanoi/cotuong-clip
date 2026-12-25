@@ -3,7 +3,7 @@
 0|B|Pháo ấy là mũi tiên phong, hay chỉ là món mồi đi lạc, mời chư vị cùng xem!
 1|A|Khẩu Pháo đứng ngay bờ sông bên Đen, mượn con tốt đen làm ngòi, dọa con Mã ở tận đầu kia.
 1|B|Mã 8 tiến 7, con Mã bị dọa nhảy luôn xuống đất Đỏ, trả miếng bằng một lời dọa khác!
-1|A|Từ ô mới, nó nhắm khẩu Pháo đỏ còn lại ở biên, rồi nhắm cả con tượng giữa.
+1|B|Từ ô mới, nó nhắm khẩu Pháo đỏ còn lại ở biên, rồi nhắm cả con tượng giữa.
 1|A|Đỏ mở ván bằng một nước lên Tượng rất hiền, vậy mà tới nước thứ năm, Pháo đã sang sông.
 2|B|Pháo 1 thoái 1, Đỏ lùi khẩu Pháo biên xuống một ô, tránh vó ngựa.
 2|A|Lùi về đó, khẩu Pháo biên vẫn có chiếc Xe trong góc đứng đỡ ngay bên dưới.
@@ -24,7 +24,7 @@
 6|A|Chỗ đứng mới còn nhìn thẳng lên con tượng đen ở đáy, chỉ thiếu mỗi một cái ngòi.
 6|B|Chỉ một nước thôi, từ con mồi nó đã thành thợ săn!
 7|B|Mã 7 tiến 9, Mã đen nhảy ra biên, bám sát khẩu Pháo đỏ còn ở nhà.
-7|A|Một Mã, một Pháo đen chen vào góc phải, làm chiếc Xe đỏ trong góc rất khó chịu.
+7|B|Một Mã, một Pháo đen chen vào góc phải, làm chiếc Xe đỏ trong góc rất khó chịu.
 7|A|Đen cũng đang chơi đúng trò của Đỏ, đem quân lẻ vào sâu để cản trở đối phương.
 8|B|Xe 9 tiến 1, Đỏ mặc kệ góc ấy, cho chiếc Xe bên kia ra bằng hàng ngang.
 8|A|Lấy được lợi rồi thì phải lo ra quân ngay, nếu không con tốt vừa ăn sẽ thành gánh nặng.
@@ -51,7 +51,7 @@
 15|B|Mã 2 tiến 3, con Mã đen ngủ quên ở nhà giờ mới chịu ra quân.
 15|A|Từ đầu ván Đen chỉ lo cho một góc, nên cánh bên kia ra quân rất chậm.
 16|B|Xe 1 bình 2, chiếc Xe đỏ trong góc cũng thoát ra, đứng thẳng cột với Pháo và Xe đen.
-16|A|Khẩu Pháo đen ở giữa bị kẹp, nó mà bước đi thì hai chiếc Xe nhìn thẳng mặt nhau.
+16|B|Khẩu Pháo đen ở giữa bị kẹp, nó mà bước đi thì hai chiếc Xe nhìn thẳng mặt nhau.
 16|A|Chiếc Xe góc từng bị coi như nhốt trong nhà, nay lại thành quân đe dọa nhiều nhất.
 17|B|Mã 3 tiến 4, Mã đen nhảy ra giữa bàn, nhắm con tốt đỏ bên cánh trái.
 17|A|Mã đứng giữa bàn thì vừa dòm được tốt, vừa chờ dịp nhảy sâu xuống cung Đỏ.

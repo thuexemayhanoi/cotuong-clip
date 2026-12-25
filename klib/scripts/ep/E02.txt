@@ -25,7 +25,7 @@
 4|B|Tướng 5 bình 6, Tướng đen né khỏi lộ giữa, bỏ lại chiếc Xe vừa mất.
 4|A|Vậy câu hỏi đầu tiên đã có đáp án, Trùng Pháo chiếu khi có đúng một ngòi, không hơn, không kém.
 4|A|Nhưng còn một câu khó hơn, hai Pháo với hai Sĩ, không Xe không Mã, thì làm sao chiếu hết?
-5|A|Pháo sau bình 8, Đỏ rút Pháo sau đi trước, vì con tốt đen đứng sát đó, chỉ chực ăn.
+5|B|Pháo sau bình 8, Đỏ rút Pháo sau đi trước, vì con tốt đen đứng sát đó, chỉ chực ăn.
 5|A|Pháo đứng sát tốt địch là chỗ kém nhất, sát nhau thì không có ngòi để bắn lại.
 5|B|Hai Pháo tay không, phải đi tìm giá súng cho riêng mình!
 6|B|Tốt 9 tiến 1, con tốt biên lên đường, Đen đặt hết hy vọng vào hai con tốt.
@@ -35,12 +35,12 @@
 7|B|Tiếng trống thu quân vang lên, hai khẩu Pháo lần lượt lui về!
 8|B|Tượng 3 tiến 5, Tượng đen về giữa, cản bớt lộ trung tâm.
 8|A|Con Tượng ấy là quân phòng thủ cuối cùng của Đen, còn nó thì Tướng đen còn chỗ dựa.
-9|A|Pháo 5 bình 9, Đỏ đưa Pháo ra biên, nhường lộ giữa lại cho Tướng và Sĩ làm việc.
+9|B|Pháo 5 bình 9, Đỏ đưa Pháo ra biên, nhường lộ giữa lại cho Tướng và Sĩ làm việc.
 10|B|Tốt 5 bình 4, con tốt đen dạt sang cạnh, mắt vẫn dòm vào cung đỏ.
 11|A|Sĩ 5 tiến 4, Đỏ đưa Sĩ lên góc trên của cung, chư vị nhớ con Sĩ này, về sau nó là nhân vật chính.
 11|A|Sĩ đứng ở góc thì Pháo ở phía dưới có thể mượn nó làm ngòi để bắn dọc lộ bên.
 12|B|Tướng 6 thoái 1, Tướng đen lùi lại, tìm một chỗ kín gió hơn.
-13|A|Pháo 8 tiến 1, Pháo đỏ nhích lên ngang hàng với con tốt đen, nhưng giữa hai bên thiếu ngòi nên chưa ăn được.
+13|B|Pháo 8 tiến 1, Pháo đỏ nhích lên ngang hàng với con tốt đen, nhưng giữa hai bên thiếu ngòi nên chưa ăn được.
 14|B|Tốt 4 bình 3, con tốt không chạy mà xông thẳng tới, áp sát khẩu Pháo!
 14|A|Chư vị thấy chưa, áp sát Pháo là mẹo rất hay của con tốt, vì lại gần thì Pháo hết võ.
 15|A|Pháo 8 thoái 3, Đỏ lùi thẳng về hàng đáy, đúng lời dặn cũ, Pháo về nhà.

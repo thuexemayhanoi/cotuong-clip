@@ -77,11 +77,161 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "d6d2",
+  "10": "e0d0",
+  "19": "e9d9",
+  "27": "f9f8",
+  "33": "a7e7",
+  "63": "f9e9",
+  "79": "b7e7",
+  "49": "d6f6"
  },
- "windows": [],
- "branches": {},
+ "chapters": {
+  "0": "Ba cách đỡ chiếu",
+  "2": "Đỏ hơn một Pháo",
+  "9": "Mã chiếu thì sao?",
+  "18": "Xe chiếu thì chắn",
+  "20": "Mã đỏ lên đường",
+  "26": "Rút ngòi của Pháo",
+  "32": "Bảy cách để đỡ",
+  "38": "Chiếu để ăn quân",
+  "46": "Pháo quay lại",
+  "54": "Tốt biên sang sông",
+  "62": "Chạy, ăn, hay chắn?",
+  "66": "Phá con Sĩ giữa",
+  "72": "Chỉ còn cách chạy",
+  "78": "Lá chắn vừa rời",
+  "84": "Ép vào hông Tướng",
+  "88": "Chắn vào chân Mã",
+  "92": "Ba câu hỏi"
+ },
+ "windows": [
+  [
+   9,
+   10
+  ],
+  [
+   18,
+   18
+  ],
+  [
+   26,
+   26
+  ],
+  [
+   66,
+   67
+  ],
+  [
+   72,
+   72
+  ],
+  [
+   84,
+   88
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "d6d2",
+    "b2d2"
+   ],
+   "text": [
+    "Đen mà ăn luôn quân chiếu, đi Xe 4 tiến 4.",
+    "Đỏ ăn lại bằng Xe 8 bình 6, Đen mất Xe chỉ đổi được khẩu Pháo."
+   ],
+   "back": "Ăn được chưa chắc đã nên ăn."
+  },
+  "10": {
+   "line": [
+    "e1d2",
+    "d3e3"
+   ],
+   "text": [
+    "Đỏ mà ăn Mã bằng Sĩ, đi Sĩ 5 tiến 6.",
+    "Đen có Xe 4 bình 5, lại chiếu tiếp ngay vì giữa cung vừa bỏ trống."
+   ],
+   "back": "Ăn bằng Mã thì cung nhà vẫn kín."
+  },
+  "19": {
+   "line": [
+    "e9d9",
+    "c7c1"
+   ],
+   "text": [
+    "Đen mà chạy, đi Tướng 5 bình 4.",
+    "Đỏ đáp Pháo 7 thoái 6, chuẩn bị đưa Pháo sang đúng lộ Tướng vừa tới, Đen khổ hơn nhiều."
+   ],
+   "back": "Có quân rẻ để chắn thì nên chắn."
+  },
+  "27": {
+   "line": [
+    "f9f8",
+    "b5i5"
+   ],
+   "text": [
+    "Đen mà chạy lên, đi Tướng 6 tiến 1.",
+    "Đỏ rảnh tay Xe 8 bình 1, ăn không con tốt, Tướng đen thì đứng chơi vơi."
+   ],
+   "back": "Rút ngòi gọn hơn, Tướng vẫn ở nhà."
+  },
+  "33": {
+   "line": [
+    "a7e7",
+    "b5b9"
+   ],
+   "text": [
+    "Đen mà kéo Pháo về chắn, đi Pháo 1 bình 5.",
+    "Đỏ có Xe 8 tiến 4, xuống đáy đánh thẳng vào chỗ khẩu Pháo vừa bỏ đi."
+   ],
+   "back": "Chắn mà bỏ trống chỗ khác thì cũng hỏng."
+  },
+  "49": {
+   "line": [
+    "d6f6",
+    "c5d7"
+   ],
+   "text": [
+    "Đen mà tham khẩu Pháo, đi Xe 4 bình 6.",
+    "Đỏ có Mã 7 tiến 6, vừa chiếu Tướng vừa bắt luôn chiếc Xe."
+   ],
+   "back": "Quân cho không thì phải nghi ngờ trước."
+  },
+  "63": {
+   "line": [
+    "f9e9",
+    "g5f7"
+   ],
+   "text": [
+    "Đen mà chạy, đi Tướng 6 bình 5.",
+    "Đỏ có Mã 3 tiến 4, ăn Sĩ kèm chiếu, máy thấy Đen bị chiếu bí ngay sau đó."
+   ],
+   "back": "Lần này chạy là thua, phải chắn."
+  },
+  "72": {
+   "line": [
+    "g5h7",
+    "f8e8"
+   ],
+   "text": [
+    "Đỏ mà đi Mã trước, đi Mã 3 tiến 2.",
+    "Đen có Tướng 6 bình 5, Đỏ vẫn hơn rất nhiều, nhưng con Sĩ kia còn sống."
+   ],
+   "back": "Ăn luôn Sĩ cho dứt khoát."
+  },
+  "79": {
+   "line": [
+    "b7e7",
+    "e0d0"
+   ],
+   "text": [
+    "Đen mà kéo Xe về chắn, đi Xe 2 bình 5.",
+    "Đỏ đáp Tướng 5 bình 6, thong thả bước, chiếc Xe đen bị ghim ngay trước mặt Tướng."
+   ],
+   "back": "Chắn kiểu ấy còn thua nhanh hơn."
+  }
+ },
  "pool": "101-42"
 }

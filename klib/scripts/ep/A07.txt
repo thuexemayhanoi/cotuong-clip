@@ -4,7 +4,7 @@
 1|C|Mã 7 tiến 9! Không ăn, không chiếu, con Mã đen lặng lẽ nhảy ra sát biên, và bàn cờ đổi chủ!
 1|A|Máy xét 38 nước hợp lệ, chỉ riêng nước nhảy Mã này là Đen thắng thế.
 1|A|Mọi nước khác đều để Đỏ giữ phần hơn, kể cả nước ăn không một con tốt.
-1|A|Vậy Mã ra biên để làm gì? Chư vị nhìn xuống góc phải, Xe đen đã nằm sẵn ở hàng đáy.
+1|B|Vậy Mã ra biên để làm gì? Chư vị nhìn xuống góc phải, Xe đen đã nằm sẵn ở hàng đáy.
 1|A|Từ ô mới, Mã chỉ còn cách ô chiếu Tướng đúng một bước chân.
 1|A|Khi Tướng đỏ bị đuổi đi, khẩu Pháo đứng cạnh sẽ mất người đỡ, và Xe đen chờ đúng lúc đó.
 1|B|Một nước im lặng mà nặng hơn mười nước chiếu!
