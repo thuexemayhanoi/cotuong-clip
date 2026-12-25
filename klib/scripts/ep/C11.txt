@@ -1,0 +1,210 @@
+0|A|Xe đỏ đã qua sông, đứng ngay trước mũi con Mã đen. Đen lùi Pháo để đuổi, vậy Xe có phải chạy về không?
+0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, khai cuộc Pháo đầu tiến Tốt 7.
+0|B|Đi xa thì oai, nhưng đi xa một mình thì dễ bị vây!
+1|B|Mã 8 tiến 7, Đỏ chưa vội lo cho Xe, đưa thêm một con Mã ra trước đã.
+1|A|Thế này rất nhiều người chơi, Đỏ có Pháo đầu, tốt lộ bảy đã tiến, và chiếc Xe đứng ở hàng tốt của Đen.
+1|A|Đứng đó, Xe chèn ngay trước con Mã đen, làm cả cánh bên ấy khó nhúc nhích.
+1|A|Từ giờ ta đếm hai thứ, mấy lần Xe đỏ đuổi được quân, và mấy lần nó bị đuổi lại.
+1|B|Chiến xa đỏ đậu ngay trước cổng thành, cả đội quân Đen nín thở nhìn ra!
+2|A|Sĩ 4 tiến 5, Đen lên Sĩ, củng cố cung nhà trước khi ra tay.
+2|A|Đuổi Xe thì phải có thời gian, mà cung nhà còn hở thì chưa dám dùng tới thời gian ấy.
+2|A|Đổi lại, Sĩ vào giữa thì con Mã bên trái của Đen có chỗ dựa hơn.
+3|B|Mã 7 tiến 6, con Mã đỏ nhảy lên bờ sông, sẵn sàng hỗ trợ cho chiếc Xe.
+3|A|Xe qua sông mà có Mã theo sau thì không còn là đi một mình nữa.
+3|B|Ngựa hồng tới bến, chiến xa bên kia sông đã có bạn!
+4|B|Pháo 9 bình 7, Đen bắt đầu đuổi! Pháo mượn con Mã nhà làm ngòi, ngắm thẳng chiếc Xe đỏ!
+4|A|Cách đuổi này rất khéo, vì Đen không phải đưa quân nào ra xa, chỉ dịch Pháo ngay ở nhà.
+4|A|Nếu Đỏ không để ý, nước sau Pháo ăn Xe ngay, vì từ Pháo lên Xe có đúng một ngòi.
+4|B|Tiếng chiêng nổi lên, đuổi khách ra khỏi sân!
+5|A|Xe 3 bình 4, lần bị đuổi thứ nhất. Xe đỏ dạt sang bên một lộ, nhưng vẫn ở bên kia sông.
+5|A|Đó là điểm mấu chốt, bị đuổi mà không phải quay về nhà thì chưa gọi là thua thiệt.
+5|A|Xe đỏ còn vài chỗ đứng khác, nhưng chỗ này vẫn giữ được hàng ngang của Đen.
+6|B|Xe 8 tiến 5, Xe đen thừa dịp ra trận, xuống bờ sông bên Đỏ, nhòm con Mã vừa nhảy lên!
+6|A|Đây cũng là kiểu trả đòn quen thuộc, ngươi vào sân ta thì ta cũng sang sân ngươi.
+6|B|Hai chiến xa, hai bên bờ, mỗi chiếc đứng trong nhà người khác!
+7|B|Pháo 8 tiến 2, Pháo đỏ lên cùng hàng, mượn con tốt làm ngòi để đỡ cho Mã.
+7|A|Từ Pháo tới con Mã có con tốt đứng giữa, ai ăn Mã thì Pháo ăn lại.
+8|A|Tượng 3 tiến 5, Đen lên Tượng, đội hình đã khá kín.
+8|B|Tường thành Đen dựng xong từng lớp, vẫn chưa ai chịu lui!
+9|B|Pháo 5 bình 6, Đỏ rút Pháo khỏi lộ giữa, vì phía trước đã có đủ Tượng Sĩ chắn rồi.
+9|A|Pháo đầu không phải lúc nào cũng phải đứng mãi ở giữa, hết việc thì đổi chỗ.
+9|B|Khẩu Pháo đầu đàn rời lộ giữa, đi tìm con đường bắn mới!
+10|A|Pháo 2 thoái 1, Pháo đen thứ hai cũng lùi, giữ hàng ngang trước cung.
+10|A|Đứng ở hàng ấy, khẩu Pháo có thể sang trái sang phải tùy lúc, không bị quân nào chắn.
+11|B|Tượng 7 tiến 5, Đỏ vá lại trung lộ vừa bỏ trống.
+11|A|Tượng ở giữa vừa giữ tốt vừa làm ngòi, lát nữa chư vị sẽ thấy nó có việc ngay.
+12|A|Xe 8 tiến 1, Xe đen xuống thêm một hàng, đòi ăn con tốt bên phải.
+12|B|Xe đen lượn thấp xuống, bóng nó phủ lên con tốt cánh phải!
+13|B|Pháo 8 thoái 1, Pháo đỏ xuống theo, vẫn cách đỡ cũ, mượn tốt giữa làm ngòi để giữ tốt kia.
+13|A|Chư vị để ý khẩu Pháo này, nó đứng bên trái mà canh được tận bên phải.
+13|B|Một mũi tên từ bờ này, che được cho người ở bờ kia!
+14|B|Mã 7 tiến 8, Mã đen nhảy ra biên, nhường đường cho khẩu Pháo phía sau!
+14|A|Mã rời chỗ thì khẩu Pháo sau lưng nhìn thẳng được cả một lộ, thêm một mối dọa nữa.
+15|A|Sĩ 6 tiến 5, Đỏ cũng khép cung, hai bên coi như xong phần khai cuộc.
+15|A|Từ đầu tới giờ chưa ai mất quân nào, nhưng cánh phải đã chật kín quân của cả hai bên.
+16|B|Xe 8 thoái 1, Xe đen lùi lại, một lần nữa nhìn vào con Mã đỏ.
+16|A|Xe đen lên lên xuống xuống, mỗi lần lại nhắm một quân khác, để xem Đỏ đỡ được mấy lần.
+17|B|Tốt 3 tiến 1, Đỏ thí tốt, chặn ngang tầm nhìn của Xe đen!
+17|A|Con tốt này đi lên là để bị ăn, đổi lại hàng ngang bị bịt, và Xe đỏ có việc mới để làm.
+17|B|Một con tốt bước ra giữa đường, lấy thân che cho cả cánh quân!
+18|B|Tốt 7 tiến 1, tốt đen ăn tốt đỏ, bước hẳn sang sông.
+18|A|Đen được một tốt, nhưng con tốt ấy lại đứng chắn ngay trước mặt chiếc Xe của mình.
+19|C|Xe 4 bình 2! Xe đỏ quét ngang, chiếc Xe từng bị đuổi giờ quay lại đuổi con Mã đen!
+19|A|Đây là lần thứ nhất Xe đỏ đuổi được quân, tỷ số đuổi và bị đuổi đang là một đều.
+19|C|Kẻ bị săn quay đầu lại, lưỡi đao kề ngay cổ con ngựa đen!
+19|A|Con Mã ở biên chỉ có rất ít chỗ nhảy, bị Xe hỏi tới là lúng túng ngay.
+19|C|Bụi mù cánh phải, chiến xa đỏ xé gió quay về hướng con mồi!
+20|C|Pháo 7 tiến 6! Pháo đen không cứu Mã, phóng xuống ăn luôn con Mã đỏ ở cánh phải!
+20|A|Ngòi là con tốt vừa sang sông, thì ra ăn tốt lúc nãy cũng là để chuẩn bị cho phát Pháo này.
+20|A|Cả hai cùng bị dọa Mã, nên bên nào ra tay trước thì bên đó đỡ thiệt.
+20|C|Lửa trút xuống cánh phải, con ngựa hồng gục ngay tại chuồng!
+21|B|Mã 6 tiến 4, con Mã đỏ còn lại nhảy tới, vừa tránh vừa dọa bắt chiếc Xe đen!
+21|A|Con Mã này đứng ở một chỗ rất đẹp, vừa nhìn Xe đen, vừa nhìn con Tượng đen ở giữa.
+22|B|Xe 8 tiến 2, Xe đen lùi về đỡ Pháo, mà vẫn nhìn dọc lên để giữ con Mã ở biên.
+22|A|Một chiếc Xe giữ hai quân, nghe thì hay, nhưng giữ hai việc thường là giữ không xong.
+22|B|Một người gác hai cửa, mắt nhìn bên này, tay giữ bên kia!
+22|B|Một thanh kiếm che hai người, thế nào cũng có người trúng tên!
+23|C|Pháo 6 bình 3! Pháo đỏ nhảy qua Tượng nhà, đập tan khẩu Pháo đen!
+23|A|Con Tượng vừa bay lên giữa lúc nãy, giờ chính là ngòi cho phát Pháo này.
+23|C|Pháo gặp Pháo, một tiếng nổ san phẳng cả góc thành!
+24|B|Xe 8 bình 7, Xe đen ăn lại, nhưng vừa rời lộ thì con Mã ngoài biên hết người trông.
+24|A|Đen không ăn lại thì mất trắng khẩu Pháo, mà ăn lại thì bỏ con Mã, đằng nào cũng mất một.
+25|A|Pháo 8 thoái 1, Đỏ chưa ăn vội, dùng Pháo đuổi chiếc Xe đen trước, ngòi là con Tượng ở giữa.
+25|A|Khôn khéo ở chỗ con Mã kia không chạy được, để đó ăn sau vẫn còn.
+26|B|Xe 7 tiến 1, bây giờ tới lượt Xe đen phải chạy!
+26|B|Vai săn và vai mồi lại đổi, chiến xa đen quay đầu bỏ chạy!
+27|B|Pháo 8 thoái 1, Pháo đỏ bám theo từng hàng, lần này con Sĩ làm ngòi!
+27|A|Mỗi lần Xe đen dời một hàng, Pháo đỏ cũng dời một hàng, hai quân như buộc chung một sợi dây.
+28|B|Xe 7 thoái 1, Xe đen quay về chỗ cũ, hai lần bị đuổi mà không đuổi lại được ai.
+28|A|Đỏ dùng hai nhịp ấy đưa Pháo về nơi an toàn, đúng là đuổi mà có lợi.
+29|C|Xe 2 thoái 1! Xe đỏ bây giờ mới ăn con Mã, món nợ được đòi đủ!
+29|A|Tính sổ, mỗi bên mất một Pháo một Mã, còn chiếc Xe qua sông từ đầu tới giờ vẫn chưa phải về nhà.
+29|A|Vậy câu hỏi đầu phim đã có nửa câu trả lời, bị đuổi thì có, bị đuổi về thì chưa.
+29|C|Con ngựa đen hết đường, chiến xa đỏ thu quân trong tiếng hò reo!
+29|B|Cả bàn cờ gật đầu, đuổi như thế mới là đuổi!
+29|C|Ba lần chạy, một lần đánh, và một lần đánh là đủ!
+30|A|Tốt 7 bình 6, con tốt đen qua sông tiến vào phía trong.
+30|B|Con tốt đen lạc sang đất lạ, chung quanh toàn là giáo đỏ!
+31|B|Pháo 8 tiến 3, Pháo đỏ đánh ngang, nhắm con tốt ấy.
+32|A|Tốt 6 tiến 1, tốt chạy thoát, nhưng đi sâu thêm thì càng xa bạn bè.
+32|B|Chạy được một bước, mà bóng Pháo vẫn đè trên lưng!
+33|B|Pháo 8 thoái 1, Pháo đỏ lại xuống theo đúng một hàng, vẫn mượn tốt nhà làm ngòi.
+33|A|Tốt đã đi xuống thì không quay lên được, nên bị Pháo ngắm là chỉ có tiến hoặc đi ngang.
+34|B|Xe 1 bình 4, chiếc Xe thứ hai của Đen cuối cùng cũng rời góc nhà.
+34|A|Chiếc Xe ấy nằm góc nhà đã rất lâu, vào trận muộn nhưng vào đúng lộ thoáng.
+35|B|Pháo 8 bình 4, Pháo đỏ nhảy qua tốt giữa, ăn gọn con tốt đi lạc.
+35|A|Đuổi tới lần thứ ba thì được ăn, đuổi có mục đích là phải như thế.
+35|A|Vậy là số tốt hai bên cũng đã cân, Đen không còn lợi gì từ con tốt ăn lúc trước.
+36|B|Xe 4 tiến 4, Xe đen lên bờ sông, đòi bắt con Mã đỏ đang đứng một mình.
+36|A|Con Mã ấy không một mình đâu, chiếc Xe đỏ ở cùng hàng đang đỡ cho nó.
+36|A|Xe đứng ở sông thì lên xuống đều tiện, đây là chỗ mà người chơi cờ nào cũng thích.
+37|A|Xe 9 bình 6, Đỏ đưa chiếc Xe còn lại ra, mời đổi.
+37|A|Bên có Xe đã qua sông mà đổi bớt một cặp, thì bên kia hết quân để vây nó.
+37|B|Hai chiến xa cuối cùng của Xích Long rời bến, một xa một gần!
+38|C|Đổi Kiếm Trong Cung! Xe 4 tiến 5, hai chiếc Xe lao vào nhau ngay cạnh Tướng đỏ!
+38|C|Bánh xe nghiến lên bánh xe, thềm điện Đỏ rung chuyển!
+39|B|Long Hành Mé Điện! Tướng 5 bình 6, Tướng đỏ tự tay ăn lại.
+39|A|Đếm lại, mỗi bên còn 1 xe, 1 mã, 1 pháo, 4 tốt, bằng nhau từng quân.
+39|C|Khói tan, nhà vua đỏ vẫn đứng vững trên thềm!
+40|B|Pháo 2 bình 4, Pháo đen sang đứng cùng lộ với Tướng đỏ, chờ ngòi.
+40|B|Pháo đen áp má vào cửa sổ, nhìn thẳng vào phòng ngủ nhà vua!
+41|A|Tướng 6 bình 5, Tướng đỏ về giữa, tránh trước cho lành.
+41|B|Nhà vua đỏ bước tránh một bước, tên bay qua chỗ trống!
+42|B|Tốt 5 tiến 1, Đen đẩy tốt giữa lên bờ sông.
+42|A|Đẩy tốt giữa lên cũng là dựng sẵn một cái ngòi cho Pháo đánh ngang hàng sông.
+43|A|Pháo 4 bình 3, Pháo đỏ dịch sang đứng cùng lộ với Xe đen.
+43|B|Hai bên bớt quân mà mùi thuốc súng vẫn chưa tan!
+44|B|Pháo 4 tiến 3, Pháo đen đánh ngang, mượn tốt giữa làm ngòi, nhắm con Mã đỏ!
+44|A|Con Mã đỏ được Xe đỡ, nên đây là lời mời đổi quân hơn là lời dọa.
+45|B|Pháo 3 tiến 1, Đỏ không chạy Mã, vì đổi Mã lấy Pháo thì cũng ngang nhau.
+45|B|Pháo đỏ nhích lên bờ sông, mắt vẫn không rời chiến xa đen!
+46|A|Sĩ 5 tiến 6, Đen nhấc Sĩ lên, chuẩn bị cho lần đổi quân.
+46|B|Con Sĩ đen đứng dậy, nhường chỗ cho Tướng nhìn ra ngoài!
+47|B|Tốt 5 tiến 1, tốt giữa hai bên chạm mặt nhau.
+47|B|Hai con tốt đầu đàn chạm giáo nhau giữa sông!
+48|C|Pháo Ngang Gài Yên! Pháo 4 bình 6, Pháo đen nhảy qua tốt, ăn con Mã đỏ!
+48|C|Phát Pháo ngang mặt sông, yên ngựa hồng trống không!
+48|B|Con tốt giữa sông cúi đầu, viên đạn bay sát trên lưng nó!
+49|C|Xe 2 bình 4! Chiếc Xe qua sông ăn lại ngay khẩu Pháo ấy!
+49|A|Đổi thêm một cặp, bàn cờ thưa dần, và chiếc Xe đỏ vẫn đứng bên đất Đen.
+49|A|Từ lúc sang sông, chiếc Xe này đã ăn một Mã một Pháo mà chưa lần nào phải quay về.
+50|B|Bạt Chốt Giữa Dòng! Tốt 5 tiến 1, tốt đen ăn tốt giữa của Đỏ, bước sang sông.
+51|B|Xe 4 tiến 2, Xe đỏ cũng không chịu thua, ăn luôn con Sĩ vừa nhấc lên.
+51|A|Ăn Sĩ ở đây được, vì con Sĩ kia đứng ở góc nên không ăn lại được.
+52|A|Tốt 5 tiến 1, con tốt đen lao thẳng về phía cung Đỏ.
+52|B|Một con tốt trên lưng ngựa gió, xộc thẳng vào thành Đỏ!
+53|A|Xe 4 thoái 1, Xe đỏ lùi về hàng tốt, nhòm mấy con tốt đen còn lại.
+53|A|Con tốt đen kia nguy hiểm thật, nhưng một mình nó không chiếu hết được ai.
+54|B|Tiểu Binh Phá Tượng! Tốt 5 tiến 1, con tốt ăn con Tượng, đứng ngay trước mặt Sĩ đỏ!
+54|A|Đứng ở đó, con tốt bịt luôn đường của Pháo và Tướng, nhưng cũng là hết đường tiến.
+55|B|Hỏa Ấn Trung Tâm! Pháo 3 bình 5, Pháo đỏ vào giữa, mượn Tượng đen làm ngòi, chiếu!
+55|A|Con tốt đen đứng ngay trước mặt Tướng đỏ, nên Đỏ phải làm gì cũng phải kèm theo một lời dọa.
+56|A|Sĩ 6 tiến 5, Đen đưa Sĩ vào giữa, thêm một ngòi là hết chiếu.
+56|A|Nhờ nước chiếu, Đỏ giành thêm được một nhịp để đi ăn tốt ở nơi khác.
+57|B|Kéo Lưới Thu Binh! Xe 4 bình 7, Xe đỏ tranh thủ ăn con tốt trước mặt Mã đen.
+57|A|Vừa ăn tốt, Xe lại vừa nhòm con Mã đen ngay phía sau, một nước mà hai việc.
+58|A|Xe 7 thoái 2, Xe đen quay lại bắt Pháo đỏ ở giữa sông.
+58|A|Cả hai bên cùng nhìn thấy quân của nhau đang hở, từ đây là một chuỗi ăn qua ăn lại.
+59|B|Tượng 3 tiến 5, Tượng đỏ ăn con tốt đen vừa làm loạn trong nhà.
+59|A|Đỏ gỡ được mối nguy trong nhà trước, còn khẩu Pháo ngoài sông thì đành để đó.
+60|C|Xe 7 bình 5! Xe đen ăn khẩu Pháo cuối cùng của Đỏ!
+60|C|Phát lửa cuối cùng của Xích Long tắt lịm giữa dòng sông!
+61|C|Xe 7 tiến 1! Xe đỏ cũng ăn luôn con Mã cuối cùng của Đen!
+61|A|Ai cũng ăn được một quân, nên rốt cuộc chẳng ai hơn ai.
+61|C|Hai nhát kiếm cùng lúc, hai kẻ cùng ngã, chiến trường lặng như tờ!
+62|B|Xa Phá Tượng Môn! Xe 5 tiến 2, Xe đen ăn nốt con Tượng đỏ.
+62|A|Đỏ còn 1 xe, 3 tốt, 2 sĩ, Đen còn 1 xe, 2 tốt, 1 sĩ, 2 tượng.
+63|A|Xe 7 thoái 1, Xe đỏ về hàng tốt, quét những con tốt còn lại.
+63|B|Hai chiến xa đi gặt, mỗi chiếc gặt một nửa cánh đồng!
+64|A|Xe 5 thoái 1, Xe đen cũng làm đúng như thế ở nửa bàn bên kia.
+65|B|Xe 7 bình 1, Xe đỏ ăn con tốt biên.
+65|A|Từ đây là đua xem ai còn giữ được con tốt tốt hơn.
+66|B|Xe 5 bình 1, Xe đen ăn con tốt biên bên này, ăn miếng trả miếng!
+66|A|Mỗi chiếc Xe tự do trên nửa bàn, ăn tốt thì nhanh, mà giữ tốt thì khó.
+67|A|Tốt 1 tiến 1, Đỏ còn hai con tốt, và cố giữ con ngoài biên.
+67|A|Hai con tốt đứng xa nhau quá, một chiếc Xe không thể đỡ được cả hai.
+68|A|Xe 1 bình 9, Xe đen chạy sang, bám theo con tốt ấy.
+69|A|Xe 1 bình 6, Xe đỏ bỏ tốt biên, ra chỗ thoáng hơn.
+69|A|Giữ con tốt lộ bảy thì hơn, vì nó gần qua sông và gần cung Đen hơn.
+70|B|Xe 9 thoái 1, Xe đen ăn nốt con tốt biên.
+70|A|Mỗi bên giờ còn đúng một Xe một tốt, đây là lúc xem tốt ai đi được xa hơn.
+71|A|Tốt 7 tiến 1, tốt đỏ sang sông trước.
+71|B|Con tốt đỏ bước qua cầu trước, bóng nó ngả dài trên đất Đen!
+72|A|Tốt 1 tiến 1, tốt đen cũng rời nhà, chậm hơn một nhịp.
+72|B|Con tốt đen thức giấc sau cả ván ngủ quên ngoài biên!
+73|A|Tốt 7 tiến 1, tốt đỏ đi tiếp, có Xe ở cùng hàng đỡ cho.
+73|B|Con tốt đỏ đã đặt chân lên đất Đen, từng bước chắc như đóng cọc!
+74|B|Bên này một bước, bên kia một bước, hai con tốt soi bóng nhau!
+75|A|Tốt 7 tiến 1, đi thêm bước nữa, nhưng Đen còn đủ hai Tượng nên chưa thấm vào đâu.
+76|A|Xe 9 bình 3, Xe đen đứng sau lưng con tốt đỏ, bám như hình với bóng.
+76|A|Xe đứng sau tốt địch là cách canh rất chắc, tốt tiến một bước thì Xe theo một bước.
+77|A|Tốt 7 bình 8, con tốt né sang bên.
+78|A|Con tốt đen rẽ ngang, cùng một ý, tránh xa tầm Xe đỏ.
+79|A|Xe 6 bình 8, Xe đỏ đứng ngay phía sau tốt nhà, vừa đỡ vừa đẩy.
+80|A|Tốt 2 bình 1, con tốt đen cũng phải tránh Xe đỏ.
+81|A|Xe đỏ không ép nữa, quay ra tìm một hàng ngang trống.
+82|A|Tốt 1 tiến 1, tốt đen đi xuống, hai con tốt hai đầu bàn cờ, mỗi con lo một việc.
+83|B|Chiến xa đỏ về giữ sân nhà, chuyến đi xa đã kết thúc trong yên ổn!
+84|A|Xe 3 bình 2, Xe đen dọc theo lộ có con tốt đỏ, không cho nó thảnh thơi.
+85|B|Con tốt đỏ bước qua bước lại, tránh bóng chiến xa đen!
+86|A|Xe 2 tiến 1, vừa canh tốt đỏ vừa đỡ tốt nhà, chiếc Xe này cũng giữ hai việc.
+87|A|Đỏ cũng dùng Xe canh hai việc, giữ Sĩ nhà và dọa tốt đen, không bên nào hở.
+88|A|Hai bên chỉ còn đi những nước giữ miếng, máy chấm đúng bằng không.
+89|A|Tốt đỏ bước ngang, chờ Xe đen đi sai một nhịp để xuống tiếp.
+90|A|Tốt 1 bình 2, tốt đen áp vào phía cung, nhưng cung Đỏ còn hai Sĩ đứng gác.
+91|A|Xe đỏ đứng ngay lộ sườn, dòm chừng cả con tốt đen lẫn cung Đen.
+92|A|Tốt đen xuống thêm một hàng, đứng sát cung nhưng chưa có ai phối hợp.
+93|B|Tốt 8 tiến 1, tốt đỏ xuống sát đáy, thử sức lần cuối!
+94|A|Xe đen lùi một chút, chỉ để xem Đỏ có đổi ý không.
+95|A|Sĩ 5 thoái 6, Đỏ xếp lại Sĩ, không để Xe đen có chỗ chiếu.
+96|A|Xe đen quay về chỗ cũ, nghĩa là Đen cũng không tìm ra cách nào hay hơn.
+97|A|Hai bên đều hiểu, một Xe một tốt không phá nổi hàng phòng thủ này.
+98|B|Hai đội quân mỏi mệt, chỉ còn tiếng gió thổi qua cờ!
+99|A|Tướng 5 bình 4, Tướng đỏ dạt sang bên cho thoáng.
+100|B|Xe 3 bình 6, chiếu một nước cuối, rồi hai bên bắt tay hòa!
+100|A|Máy của cả hai đều chấm gần bằng không suốt ba chục lượt liền, không ai ăn thêm quân nào, nên thỏa thuận hòa.
+100|A|Trả lời câu hỏi đầu phim. Xe qua sông có bị đuổi, nhưng không bị đuổi về.
+100|A|Vì nó luôn có một chỗ mới để đứng, và mỗi lần dời chỗ lại nhắm được một quân.
+100|A|Vậy trước khi đưa Xe qua sông, hãy tìm sẵn hai chỗ đứng, một chỗ để đánh, một chỗ để né.
+100|A|Còn bên bị Xe vào nhà, đừng chỉ lo đuổi, đuổi mà không được gì thì chính mình mất nhịp.
+100|B|Chư vị thích cho Xe qua sông sớm hay để nhà giữ sông? Kể cho kênh nghe nhé!

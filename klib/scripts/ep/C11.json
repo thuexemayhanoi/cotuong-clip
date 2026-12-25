@@ -20,11 +20,153 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "5": "g6g5"
  },
- "windows": [],
- "branches": {},
+ "chapters": {
+  "0": "Xe qua sông",
+  "4": "Lần bị đuổi đầu",
+  "6": "Xe đen ra trận",
+  "12": "Pháo giữ hai bên",
+  "17": "Thí tốt chặn đường",
+  "19": "Xe quay lại đuổi",
+  "25": "Tới lượt Xe đen",
+  "30": "Đuổi con tốt lạc",
+  "36": "Mời đổi Xe",
+  "44": "Pháo nhắm con Mã",
+  "50": "Tốt đen làm loạn",
+  "55": "Ăn miếng trả miếng",
+  "63": "Hai Xe quét tốt",
+  "71": "Đua hai con tốt",
+  "84": "Giữ miếng",
+  "100": "Đuổi có về không?"
+ },
+ "windows": [
+  [
+   19,
+   20
+  ],
+  [
+   23,
+   24
+  ],
+  [
+   29,
+   29
+  ],
+  [
+   38,
+   39
+  ],
+  [
+   48,
+   49
+  ],
+  [
+   60,
+   61
+  ]
+ ],
+ "branches": {
+  "5": {
+   "line": [
+    "g6g5",
+    "g8g5"
+   ],
+   "text": [
+    "Đỏ mà tham con tốt trước mặt, đi Xe 3 thoái 1.",
+    "Khẩu Pháo kia ăn luôn chiếc Xe, Pháo 7 tiến 3, Đỏ mất đứt quân mạnh nhất!"
+   ],
+   "back": "Bị Pháo ngắm thì phải ra khỏi lộ, không tham tốt."
+  },
+  "18": {
+   "line": [
+    "h4h2",
+    "g4g5"
+   ],
+   "text": [
+    "Đen mà không ăn tốt, đi Xe 8 tiến 2.",
+    "Đỏ có Tốt 3 tiến 1, tốt qua sông áp sát, cánh phải của Đen rối tung."
+   ],
+   "back": "Con tốt ấy không ăn thì cũng thành họa."
+  },
+  "20": {
+   "line": [
+    "h4h1",
+    "d4f5"
+   ],
+   "text": [
+    "Đen mà chưa bắn vội, đi Xe 8 tiến 3.",
+    "Đỏ có Mã 6 tiến 4, Mã nhảy vào cuộc trước, Đỏ hơn hẳn."
+   ],
+   "back": "Thời cơ của Pháo chỉ có đúng một nhịp."
+  },
+  "24": {
+   "line": [
+    "a9d9",
+    "b3b2"
+   ],
+   "text": [
+    "Đen mà quên ăn lại, đi Xe 1 bình 4.",
+    "Đỏ đáp Pháo 8 thoái 1, khẩu Pháo kia coi như lời không."
+   ],
+   "back": "Món nợ này phải đòi liền tay."
+  },
+  "38": {
+   "line": [
+    "g2g5",
+    "h5g5"
+   ],
+   "text": [
+    "Đen mà đổi kiểu khác, đi Xe 7 thoái 3.",
+    "Đỏ ăn luôn, Xe 2 bình 3, và Đỏ nhỉnh hơn trước."
+   ],
+   "back": "Đổi Xe ở cánh trái mới giữ được thế cân."
+  },
+  "49": {
+   "line": [
+    "e4e5",
+    "f5f3"
+   ],
+   "text": [
+    "Đỏ mà ham ăn tốt giữa, đi Tốt 5 tiến 1.",
+    "Đen có Pháo 6 tiến 2, khẩu Pháo chạy thoát, Đen hơn cả một quân."
+   ],
+   "back": "Mất Mã thì phải lấy lại Pháo."
+  },
+  "50": {
+   "line": [
+    "g2g3",
+    "e4e5"
+   ],
+   "text": [
+    "Đen mà lo đuổi Pháo, đi Xe 7 thoái 1.",
+    "Đỏ có Tốt 5 tiến 1, ăn trước con tốt giữa, phần hơn nghiêng hẳn về Đỏ."
+   ],
+   "back": "Hai con tốt chạm nhau thì ai ăn trước người ấy lợi."
+  },
+  "54": {
+   "line": [
+    "f9e8",
+    "f6c6"
+   ],
+   "text": [
+    "Đen mà lo phòng thủ, đi Sĩ 6 tiến 5.",
+    "Đỏ có Xe 4 bình 7, thong thả ăn tốt, Đỏ hơn dần lên."
+   ],
+   "back": "Con tốt đổi lấy Tượng thì xứng đáng."
+  },
+  "55": {
+   "line": [
+    "g0e2",
+    "g2e2"
+   ],
+   "text": [
+    "Đỏ mà ăn con tốt ngay, đi Tượng 3 tiến 5.",
+    "Đen có Xe 7 bình 5, Xe ăn lại Tượng, lại còn đứng ngay trước cung."
+   ],
+   "back": "Chiếu trước một nước rồi mới ăn thì gọn hơn."
+  }
+ },
  "pool": null
 }
