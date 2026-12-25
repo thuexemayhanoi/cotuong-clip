@@ -61,6 +61,7 @@
 25|B|Sóng Kiếm Cuối Thành! Xe 3 tiến 1, một mình một Xe đuổi Tướng chạy vòng quanh.
 26|A|Chiếu bằng một mình Xe thì chưa hạ được Tướng, nhưng cho Đen thời gian để tính.
 27|B|Xe 3 thoái 1, vẫn điệu cũ, chiếu trên rồi chiếu dưới.
+28|A|Tướng đỏ cứ lên rồi xuống, không có lấy một quân nào ra che giúp.
 29|B|Xe 3 tiến 1, thêm một vòng nữa, Huyền Cơ mượn nước chiếu để dò đường.
 30|A|Mỗi lần chiếu là một lần Đen hỏi lại, chỗ nào trên bàn còn đáng ăn nhất.
 31|B|Xe 3 thoái 6, rồi bất ngờ quay ngược lên, nhổ con tốt đỏ vừa qua sông.
