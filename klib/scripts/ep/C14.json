@@ -15,11 +15,55 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "h7e7",
+  "27": "e9e8"
  },
- "windows": [],
+ "chapters": {
+  "0": "Mã nấp sau tốt",
+  "1": "Bắn vào cái gốc",
+  "6": "Thí tốt mở đường",
+  "9": "Xe đen nhập cuộc",
+  "12": "Mỗi bên một ngả",
+  "16": "Đổi quân lộ giữa",
+  "21": "Con Mã bị quên",
+  "25": "Ba mũi giáp công",
+  "28": "Hai Xe liều mạng",
+  "33": "Chiếu rút lần đầu",
+  "38": "Vớt vát hàng đáy",
+  "45": "Chiếu rút lần hai",
+  "51": "Đen có Trùng Pháo",
+  "60": "Tướng đỏ trốn chạy",
+  "73": "Dọn sạch bàn cờ",
+  "83": "Mã làm nốt việc",
+  "93": "Đổi Pháo hay giữ?"
+ },
+ "windows": [
+  [
+   11,
+   15
+  ],
+  [
+   18,
+   21
+  ],
+  [
+   26,
+   29
+  ],
+  [
+   32,
+   37
+  ],
+  [
+   49,
+   49
+  ],
+  [
+   57,
+   59
+  ]
+ ],
  "branches": {},
  "pool": null
 }
