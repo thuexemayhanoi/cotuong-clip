@@ -60,11 +60,54 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "d0d1"
  },
- "windows": [],
+ "chapters": {
+  "0": "Ngựa lạ vào vườn",
+  "1": "Tám ô, bốn chân",
+  "2": "Khóa hai, hở sáu",
+  "7": "Đáp lễ sang vườn",
+  "11": "Buộc chân rồi bắn",
+  "21": "Tay súng trên mái",
+  "25": "Mã đỏ ra đòn",
+  "33": "Bia đỡ đạn",
+  "39": "Hạ con Sĩ đầu",
+  "47": "Phát súng thứ hai",
+  "57": "Cung không còn Sĩ",
+  "76": "Về lại chỗ cũ",
+  "95": "Bốn vó liên hoàn",
+  "113": "Lại thêm một bia",
+  "131": "Máy đếm ngược",
+  "155": "Trơ một ông Tướng",
+  "163": "Chặn một chân Mã"
+ },
+ "windows": [
+  [
+   25,
+   28
+  ],
+  [
+   33,
+   35
+  ],
+  [
+   39,
+   39
+  ],
+  [
+   115,
+   119
+  ],
+  [
+   155,
+   155
+  ],
+  [
+   161,
+   163
+  ]
+ ],
  "branches": {},
  "pool": "202-31"
 }
