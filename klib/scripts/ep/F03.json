@@ -8,7 +8,12 @@
  "survey": [
   1
  ],
- "alternatives": {},
+ "alternatives": {
+  "1": "c5c6",
+  "33": "i3g2",
+  "59": "b7c7",
+  "117": "i9g8"
+ },
  "chapters": {
   "0": "Mã Tốt trước cửa cung",
   "1": "Mã mượn nhịp chiếu",
@@ -34,27 +39,127 @@
    3
   ],
   [
-   23,
-   27
+   27,
+   31
   ],
   [
-   45,
-   45
+   53,
+   57
   ],
   [
    79,
    79
   ],
   [
-   93,
-   93
+   109,
+   109
   ],
   [
    131,
    135
   ]
  ],
- "branches": {},
+ "branches": {
+  "1": {
+   "line": [
+    "c5c6",
+    "g5i7"
+   ],
+   "text": [
+    "Thử cho Tốt đi trước xem, Tốt 7 tiến 1.",
+    "Đen có Tượng 7 thoái 9 thong thả sắp quân, máy chấm hai bên ngang nhau, chẳng còn gì để thắng."
+   ],
+   "back": "Vì vậy thế này Mã phải mở đường."
+  },
+  "23": {
+   "line": [
+    "e2f2",
+    "e7g5"
+   ],
+   "text": [
+    "Đỏ mà chưa ăn Sĩ, đi Tướng 5 bình 4.",
+    "Đen có Tượng 5 tiến 7, con Sĩ sống thêm được mấy nhịp, Đỏ vẫn thắng nhưng phải đi vòng."
+   ],
+   "back": "Quân thủ cuối cùng thì bắt ngay cho gọn."
+  },
+  "33": {
+   "line": [
+    "i3g2",
+    "f9f8"
+   ],
+   "text": [
+    "Thử kéo Mã lên trước, Mã 1 thoái 3.",
+    "Đen có Tướng 6 tiến 1 trụ vững, con Sĩ giữa không hề hấn, máy không còn thấy đường thắng."
+   ],
+   "back": "Cho nên thế này Tốt phải đi trước."
+  },
+  "59": {
+   "line": [
+    "b7c7",
+    "f8f9"
+   ],
+   "text": [
+    "Đỏ mà đẩy Tốt trước, đi Tốt 8 bình 7.",
+    "Đen có Tướng 6 thoái 1 lui về kịp, phần hơn của Đỏ co lại chỉ còn một chút."
+   ],
+   "back": "Tường dày thì ngựa phải đi trước dò đường."
+  },
+  "79": {
+   "line": [
+    "g6h8",
+    "f7f8"
+   ],
+   "text": [
+    "Đỏ mà chiếu bằng Mã, đi Mã 3 tiến 2.",
+    "Đen có Tướng 6 thoái 1, Đỏ vẫn thắng, nhưng con Sĩ kia còn sống."
+   ],
+   "back": "Ăn được Sĩ thì đường thắng dễ nhìn hơn nhiều."
+  },
+  "89": {
+   "line": [
+    "g6h8",
+    "f7f8"
+   ],
+   "text": [
+    "Đỏ mà chiếu ở hướng ngoài, đi Mã 3 tiến 2.",
+    "Đen cũng Tướng 6 thoái 1, nhưng Mã đỏ đứng góc xa thì lại phải đi vòng về."
+   ],
+   "back": "Cùng là chiếu, chọn chỗ gần trung tâm vẫn hơn."
+  },
+  "109": {
+   "line": [
+    "g9f9",
+    "e8f8"
+   ],
+   "text": [
+    "Đỏ mà nhích Tốt trước, đi Tốt 3 bình 4.",
+    "Đen có Tướng 5 bình 6 né sang, con Tượng sống thêm vài nhịp nữa."
+   ],
+   "back": "Mồi đã trong tầm thì đừng để nó thở."
+  },
+  "117": {
+   "line": [
+    "i9g8",
+    "e8d8"
+   ],
+   "text": [
+    "Thử cứu Mã trước, đi Mã 1 thoái 3.",
+    "Đen có Tướng 5 bình 4 sắp lại đội hình, con Sĩ vẫn sống, máy không còn thấy đường thắng."
+   ],
+   "back": "Con Mã cứ để đó, nó không chạy đi đâu cả."
+  },
+  "127": {
+   "line": [
+    "f2e2",
+    "e8d8"
+   ],
+   "text": [
+    "Đỏ mà chậm lại, đi Tướng 4 bình 5.",
+    "Đen tự Tướng 5 bình 4 chạy trước, Đỏ vẫn thắng nhưng mất đi nước chiếu có nhịp."
+   ],
+   "back": "Chiếu lúc này là để chọn hướng chạy cho Tướng đen."
+  }
+ },
  "more": [
   {
    "source": "f03b",
