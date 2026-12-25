@@ -10,11 +10,54 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "e2e6"
  },
- "windows": [],
+ "chapters": {
+  "0": "Miếng mồi trước cửa",
+  "1": "Mã canh tốt giữa",
+  "11": "Pháo lùi chờ thời",
+  "16": "Hai Xe thăm dò",
+  "20": "Tượng đi lạc",
+  "28": "Pháo núp sau Mã",
+  "31": "Bốn quân bốn nước",
+  "37": "Tìm lại trận địa",
+  "42": "Tốt giữa rời chỗ",
+  "47": "Hết sạch chiến xa",
+  "53": "Pháo trở lại giữa",
+  "61": "Mượn nhịp chiếu",
+  "63": "Cản đúng chân Mã",
+  "73": "Tốt đỏ sang sông",
+  "87": "Đổi khẩu Pháo cuối",
+  "97": "Mỗi bên một tốt",
+  "118": "Khi nào được ăn?"
+ },
+ "windows": [
+  [
+   20,
+   23
+  ],
+  [
+   31,
+   34
+  ],
+  [
+   43,
+   43
+  ],
+  [
+   47,
+   52
+  ],
+  [
+   61,
+   65
+  ],
+  [
+   87,
+   88
+  ]
+ ],
  "branches": {},
  "pool": null,
  "pair": {
