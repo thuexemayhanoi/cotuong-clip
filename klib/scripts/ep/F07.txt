@@ -1,0 +1,243 @@
+0|A|Một chiếc Xe, đấu với đủ đôi Sĩ, đôi Tượng. Ai cũng bảo khó thắng. Vậy vì sao thế này lại sập?
+0|A|Đây là AI đấu AI, các thế cờ do kênh tự soạn, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, Đỏ đi trước.
+0|B|Thành cao đến mấy, chỉ cần một viên gạch lệch là đủ!
+1|A|Đi một vòng quanh thành trước đã. Hai Sĩ đứng nối nhau, một Tượng ở giữa, một Tượng nằm sát Tướng.
+1|A|Nhìn thì kín. Nhưng nhìn xuống hàng cuối xem. Từ góc trái chạy tới Tướng đen, không có ai đứng.
+1|A|Xe là quân ăn dọc ăn ngang. Hàng nào trống là hàng ấy thành đường cái của Xe.
+1|C|Trường Xa Gõ Cổng! Xe 9 tiến 9, Xe đỏ phóng suốt lộ biên, quẹo vào hàng cuối, chiếu!
+1|C|Lưỡi đao rít dọc chân tường, thẳng tới gót vua đen!
+1|A|Vậy phá từ góc nào? Từ góc bàn, vì phía ấy không có Tượng canh.
+2|B|Vua Rời Trướng Cũ! Tướng 6 tiến 1, vua đen nhảy khỏi ghế, leo lên bậc trên!
+2|A|Tướng vừa đi thì con Tượng nằm cạnh mất người đỡ. Nó đang đứng ngay trên đường Xe.
+2|A|Đen có ba cách đỡ, máy thử hết, cách nào cũng thua. Lỗi nằm ở thế đứng, không nằm ở nước đỡ.
+3|C|Quét Ngà Qua Sông! Xe 9 bình 3, Xe đỏ lướt ngang, hạ con Tượng thứ nhất!
+3|A|Một nước chiếu, một nước ăn. Thành mất một góc, mà Đỏ chưa phải trả gì.
+3|B|Con voi gác cổng ngã xuống, bụi mù cả hàng cuối!
+3|C|Voi gác cổng đổ nghiêng, cổng thành bật tung một cánh!
+3|A|Chư vị chú ý thứ tự. Ăn Tượng ngay thì không ăn được, vì có Tướng che. Phải chiếu cho Tướng đi trước đã.
+4|B|Tượng 5 tiến 3, Tượng còn lại chạy khỏi giữa cung.
+4|B|Voi đen giật mình, chạy thẳng ra bờ sông!
+4|A|Tượng rời giữa, thì hai Sĩ cũng bớt một người bạn.
+5|B|Xe 3 thoái 4, Xe đỏ lùi về hàng ấy, dòm ngay con Tượng.
+5|A|Mẹo đơn giản mà hay dùng. Quân nào đứng lẻ thì đuổi quân ấy trước.
+5|B|Đao đỏ quay đầu, bám theo dấu chân voi!
+5|A|Còn một Tượng thì con Tượng ấy không có bạn. Đi đâu cũng là đứng lẻ.
+6|B|Tượng 3 thoái 1, Tượng đen rút ra biên.
+6|B|Voi nép sát mép bàn, thở không ra hơi!
+6|A|Chạy ra biên thì tạm yên, mà Tượng ở biên chỉ còn hai hướng để đi.
+7|B|Xe 3 bình 4, Xe đỏ sang ngang, chiếu từ phía trước mặt.
+7|A|Đen chỉ có 1 nước đỡ, và nước ấy làm Sĩ phải rời nhau.
+7|B|Đao đỏ dựng đứng trước cổng, bóng đổ dài vào tận ghế!
+8|B|Sĩ 5 tiến 6, Sĩ đen bịt đường.
+8|B|Người hầu đen nhào ra, giơ khiên trước mặt chủ!
+8|A|Một nước chiếu, mà hai con Sĩ đang nối nhau bỗng phải tách ra.
+9|B|Tướng 5 bình 4, Tướng đỏ bước sang, đứng cùng lộ với Tướng đen.
+9|A|Để làm gì? Để con Sĩ vừa ra đỡ bị đóng đinh. Nó mà đi, hai Tướng thấy mặt nhau.
+9|B|Vua đỏ đứng tít đằng xa, đưa mắt nhìn thẳng vào tấm khiên!
+9|A|Đỏ chỉ có Xe với Tướng, nên Tướng cũng phải đi làm. Đừng để nó ngồi nhà.
+10|B|Sĩ 4 thoái 5, Đen kéo con Sĩ kia vào đỡ lưng.
+10|B|Người hầu thứ hai chạy tới, vịn lấy vai bạn!
+10|A|Hai Sĩ lại nối được với nhau, nhưng một con đã bị ghim. Dựa vào người bị trói thì cũng như không.
+11|A|Xe 4 bình 2, Xe đỏ dạt ra, tìm góc khác.
+11|A|Đánh thành thì đừng đâm mãi một chỗ. Đâm chỗ này, rồi vòng qua chỗ kia, thành tự rối.
+11|B|Đao đỏ lùi hai bước, đi vòng ra hông nhà!
+12|B|Sĩ 5 tiến 4, Sĩ đen lại lên.
+12|B|Người hầu đen chạy tới chạy lui, chưa kịp ngồi!
+12|A|Đen hết nước hay từ lâu. Đi quân nào cũng thấy hở chỗ khác.
+13|B|Xe 2 tiến 2, Xe đỏ dòm con Sĩ bị ghim từ bên hông.
+13|B|Đao đỏ kề sát sườn, tấm khiên bắt đầu run!
+13|A|Đánh chính diện không vỡ, thì đánh từ hông. Con Sĩ bị ghim không quay mặt đi đâu được.
+14|B|Tướng 6 bình 5, Tướng đen bước ra giữa để tránh đòn.
+14|A|Ở lại thì Xe ăn Sĩ, chiếu luôn. Con Sĩ bị ghim thì đằng nào cũng mất.
+14|B|Vua đen bỏ người hầu, nhảy sang phòng giữa!
+15|C|Tàn Đăng Bạt Sĩ! Xe 2 bình 4, Xe đỏ hạ Sĩ, đứng chễm chệ trong cung!
+15|A|Từ nãy Tướng đen đứng ngay cạnh con Sĩ ấy mà không giữ nổi. Lộ ấy bị mặt Tướng đỏ nhìn suốt, bước vào là trái luật.
+15|C|Đao đỏ cắm giữa phòng, vua đen chỉ dám đứng nhìn!
+15|C|Tấm khiên vỡ làm đôi, mảnh gỗ bắn lên tận xà nhà!
+16|B|Tướng 5 bình 4, Tướng đen né sang bên kia, đứng sau con Sĩ cuối cùng.
+16|B|Vua đen núp dưới bóng người hầu còn lại!
+16|A|Nhìn hai bên xem. Đỏ có Xe với Tướng cùng làm việc. Đen có Tướng, Sĩ, Tượng, mà mỗi quân một ngả.
+17|B|Tướng 4 bình 5, Tướng đỏ cũng sang theo.
+17|B|Vua đỏ bước ngang một bước, không rời mắt khỏi bên kia!
+18|B|Tượng 1 tiến 3, Đen đi Tượng.
+18|B|Voi đen ló đầu ra, thấy nhà cháy, đứng khựng lại!
+18|A|Tượng đi đâu bây giờ cũng không giúp gì được cho Tướng.
+19|B|Tướng 5 bình 6, Tướng đỏ lại đứng cùng lộ với Tướng đen, và con Sĩ cuối cùng bị ghim nốt.
+19|A|Chư vị để ý, Tướng đỏ chưa ra khỏi cung mà đã ghim được hai con Sĩ.
+19|B|Vua đỏ đi theo từng bước, như cái bóng ở đầu kia hành lang!
+19|B|Người hầu cuối cùng thấy ánh mắt ấy, chân mềm nhũn!
+20|A|Tướng 4 thoái 1, Tướng đen lùi xuống.
+20|B|Vua đen thụt lùi, tay vẫn nắm áo người hầu!
+21|C|Dứt Sĩ Ép Vua! Xe 4 bình 6, Xe đỏ hạ nốt con Sĩ thứ hai, chiếu!
+21|C|Hai người hầu đều đã ngã, ghế vua trơ trọi!
+22|B|Tướng 4 bình 5, Tướng đen chạy ra giữa.
+22|B|Vua đen văng sang phòng giữa, mũ rơi lại phía sau!
+23|B|Xe 6 bình 7, Xe đỏ quay ra dòm con Tượng ngoài bờ sông.
+23|B|Trong nhà xong rồi, đao đỏ ra vườn tìm voi!
+24|B|Tượng 3 thoái 1, Tượng chạy về biên.
+24|A|Tượng quay về, mà nhà thì đã trống. Không ai che cho nó nữa.
+25|C|Xe 7 bình 9! Xe đỏ đuổi tới nơi, hạ con Tượng cuối!
+25|A|Bốn quân giữ thành, mất từng quân một. Không có miếng nào khó, chỉ có thứ tự là đúng.
+25|B|Con voi cuối cùng ngã bên bờ ruộng!
+25|C|Đao đỏ đuổi tới cuối bờ ruộng, không còn đường nào để trốn!
+26|B|Tướng 5 tiến 1, Tướng đen còn một mình.
+26|B|Một ông vua, một tòa thành rỗng!
+26|A|Phần còn lại là bài vỡ lòng. Xe khóa một lộ, Tướng khóa một lộ, Tướng đen hết chỗ.
+27|B|Xe 9 bình 4, Xe đỏ khóa lộ bên phải.
+27|B|Đao đỏ thong thả quay về, khép từng cánh cửa!
+28|A|Tướng 5 thoái 1, Đen lùi.
+28|B|Vua đen lùi về ghế cũ, ghế lạnh như đá!
+28|A|Tướng đơn chỉ còn đi lên đi xuống trong lộ giữa.
+29|B|Xe 4 tiến 1! Tướng đen hết nước đi.
+29|A|Bên trái có mặt Tướng đỏ, bên phải và phía trên có Xe. Thành sập từ một cái góc trống.
+29|B|Cánh cửa cuối cùng khép lại, không còn ai để mà gõ!
+30|A|Bày lại. Vẫn chiếc Xe ấy, vẫn đủ Sĩ Tượng. Kỳ Đài chỉ nhấc một con Tượng đen, đặt sang góc bên kia.
+30|A|Nhìn hàng cuối lần nữa nhé. Đường từ góc trái vào Tướng đen, giờ có con Tượng ấy nằm chắn.
+30|B|Vẫn từng ấy viên gạch, chỉ xếp lại một viên!
+30|A|Tính theo quân số, hai thế bằng nhau từng quân một. Máy thì chấm khác hẳn, bên kia thắng to, bên này gần như hòa.
+31|B|Xe 9 bình 4, Đỏ không vào từ góc nữa, mà chiếu thẳng từ dưới lên.
+31|A|Góc kia đóng rồi. Xe có xuống đấy cũng chỉ nhìn thấy con Tượng, không nhìn thấy Tướng.
+31|B|Đao đỏ gõ cửa trước, vì cửa sau đã có voi nằm!
+31|A|Chư vị để ý nước chiếu này. Không có gì để ăn sau đó, nên nó chỉ là chiếu cho biết.
+32|B|Tướng 6 bình 5, Tướng đen chỉ bước sang một bước.
+32|B|Vua đen dịch ghế sang bên, bụng không hề lo!
+32|A|Đen không cần dùng tới Sĩ hay Tượng để đỡ. Thành kín là khi Tướng tự lo được.
+33|A|Xe 4 bình 6, Xe đỏ đổi lộ, nhìn con Sĩ bên trái.
+33|B|Đao đỏ lướt sang bên trái, soi từng viên gạch!
+34|B|Tướng 5 bình 6, Tướng đen lại bước về.
+34|B|Vua đen lại dịch ghế về, chẳng buồn ngẩng đầu!
+35|B|Xe 6 tiến 6, Xe đỏ áp sát dưới chân thành.
+35|A|Xe dòm Sĩ, mà Sĩ này có Sĩ kia đỡ, Tượng thì có Tượng kia đỡ. Ăn con nào cũng mất Xe.
+35|B|Đao đỏ đưa dọc chân tường, tìm mãi không ra kẽ hở!
+36|B|Tướng 6 bình 5, Đen cứ đi Tướng qua lại.
+36|B|Bước chân đều đều, như người gác đêm quen việc!
+37|A|Xe 6 bình 7, Xe đỏ sang lộ bên cạnh.
+37|A|Chỗ này trống đấy, mà vào thì được gì? Không có quân nào đứng lẻ để bắt.
+37|B|Đao đỏ đứng ngoài hàng rào, nhìn vào mà nuốt nước bọt!
+38|B|Tướng 5 bình 6. Đen có hẳn một nước chờ không bao giờ hết, đó là đi Tướng.
+38|B|Bước sang trái, bước sang phải, vua đen nhẩm một bài hát!
+39|B|Xe 7 bình 1, Xe đỏ chạy sang tận cánh phải.
+39|B|Đao đỏ vòng cả mặt sông, thử cánh cửa bên kia!
+39|A|Đây là phép thử hay nhất của người đánh thành. Đổi cánh thật nhanh, xem bên kia có theo kịp không.
+40|A|Tượng 5 thoái 7, Đen lập tức cho Tượng về bên ấy.
+40|A|Xe ở bên nào, Tượng có ở bên ấy. Thành kín là thành biết xoay theo người đánh.
+40|B|Voi đen đứng dậy, đủng đỉnh sang gác cửa kia!
+41|B|Xe 1 bình 7, Xe đỏ quay về bên trái.
+41|B|Đao đỏ vừa quay lưng, voi cũng quay lưng!
+42|A|Tượng 7 tiến 5, Tượng đen cũng quay về giữa.
+42|B|Như hai người soi gương, bên này nghiêng, bên kia nghiêng!
+42|A|Chư vị thấy hai nước ấy ăn khớp chưa? Đỏ mất một nhịp, Đen cũng mất một nhịp, chẳng ai lời.
+43|A|Xe 7 tiến 1, Xe đỏ lên thêm một bậc.
+43|B|Lưỡi đao kề sát hông thành, gạch vẫn không rung!
+44|A|Tướng 6 tiến 1, Tướng đen lên theo.
+44|B|Vua đen leo lên bậc trên, đổi gió một chút!
+44|A|Tướng đen đi lên cũng được, đi sang cũng được. Bốn quân kia chẳng phải nhúc nhích.
+45|A|Tượng 3 tiến 5, Đỏ hết cách, bèn đi Tượng nhà để chờ.
+45|A|Dùng nước chờ được không? Không. Đen cũng chờ được, mà chờ tới sáng mai cũng được.
+46|B|Vua đen lùi xuống một bậc, ngáp dài một cái!
+46|A|Hai ô này là chỗ nghỉ của Tướng đen. Không có quân đỏ nào với tới.
+47|A|Tướng đỏ cũng lùi về, vì đứng đâu bây giờ cũng vậy.
+47|B|Vua đỏ ngồi xuống, chống cằm nhìn tòa thành!
+48|A|Kỳ Đài đếm giúp chư vị. Thành này có bốn quân, và quân nào cũng có ít nhất một bạn che.
+49|B|Voi đỏ đi tới, voi đỏ đi lui, giết thì giờ!
+49|A|Đi Tượng tới, đi Tượng lui, là để hỏi Đen một câu, ông có chịu đi nhầm không?
+50|B|Đao đỏ dừng trước cổng, vỏ đao gõ nhè nhẹ lên đá!
+51|A|Thế thứ nhất thì khác. Con Tượng nằm cạnh Tướng chỉ có mỗi Tướng che, Tướng bị chiếu đi là nó mất.
+52|B|Vua đen lại lên, vua đen lại xuống, cầu thang bóng loáng!
+52|A|Chỗ khó của người đánh là đây. Không có gì để làm, mà vẫn phải giữ cho mình khỏi đi bậy.
+53|A|Cho nên đừng nói một Xe luôn thắng, cũng đừng nói luôn hòa. Phải nhìn từng quân đứng ở đâu.
+53|B|Đao đỏ ngồi bệt trước cổng, đếm từng viên đá!
+54|B|Bốn người gác, bốn góc, không ai rời mắt khỏi ai!
+55|B|Hai bên nhìn nhau, trời đã ngả về chiều!
+56|A|Người thủ cũng đừng buồn tay. Lỡ nhấc nhầm một con Sĩ, là quay về đúng ván thứ nhất.
+57|A|Xe 7 thoái 1, Xe đỏ lùi xuống, dò lại hàng dưới.
+58|B|Vua đen đi hết một vòng, lại ngồi vào chỗ cũ!
+58|A|Mấy chục nước rồi, mà hình thành đen vẫn y như lúc bày ra.
+59|A|Xe 7 bình 6, vẫn nhìn vào con Sĩ, vẫn không ăn được.
+60|B|Vua đen dịch ghế, đao đỏ dịch theo, rồi thôi!
+60|A|Xe đơn thì có sức mạnh, mà không có bạn. Phá thành thường cần hai quân cùng dòm một chỗ.
+61|A|Người ngồi trước bàn cờ thật dễ sốt ruột ở đoạn này, rồi thí liều. Thí liều là từ hòa thành thua.
+61|B|Voi đỏ đi sang trái, rồi lại quay sang phải!
+62|B|Gió thổi qua sân, cờ hai bên đều đứng im!
+63|B|Voi đỏ ra tận biên hóng mát!
+64|A|Tượng 3 tiến 1, Đen đổi chỗ Tượng cho đỡ mỏi, vẫn không hở.
+65|A|Có thêm một con tốt thôi, thế này đã khác. Tốt gõ cửa, Xe chờ sẵn, là thành khó giữ.
+66|A|Tượng 1 thoái 3, rồi lại về đúng góc. Đen biết rõ góc ấy phải có người.
+66|B|Voi đen về lại đúng góc nhà, nằm xuống, khép mắt!
+66|A|Chư vị thử che bàn cờ lại, rồi đọc tên bốn ô ấy ra. Nhớ được hình thành kín là cầm hòa được nhiều ván.
+67|A|Xe 6 thoái 4, Xe đỏ lùi hẳn về nhà.
+67|B|Đao đỏ tra vào vỏ, quay lưng bỏ đi!
+68|B|Vua đen về phòng giữa, tắt bớt một ngọn đèn!
+69|A|Xe 6 bình 7, thử lần cuối.
+69|B|Đao đỏ rút ra khỏi vỏ nửa chừng, rồi lại tra vào!
+70|A|Hai bên thỏa thuận hòa, vì đã lâu không ai ăn được quân nào.
+70|A|Dời đúng một con Tượng, từ thắng thành hòa. Đó là giá của một viên gạch.
+70|B|Thành còn nguyên, đao còn nguyên, chỉ có người là mệt!
+71|A|Thế thứ ba, Đen cũng còn đủ Sĩ Tượng. Hàng cuối bên trái không có Tượng, nhưng Xe đỏ đứng ở lộ khác.
+71|A|Kỳ Đài hỏi chư vị, lần này gõ vào góc nào? Tìm con nào đang đứng một mình nhé.
+71|B|Lại một tòa thành mới, đao đỏ đi vòng quanh, lắng tai nghe!
+72|A|Xe 7 tiến 3, Xe đỏ lên hàng ngang nóc cung, dòm con Tượng ngoài biên.
+72|A|Con Tượng này đứng xa, mà bạn nó cũng ở xa. Vào từ phía ngang, không phải từ hàng cuối.
+72|B|Đao đỏ vung ngang, nhắm con voi đứng lạc ngoài bờ ruộng!
+72|A|Từ hàng ngang này, Xe vừa dòm Tượng, vừa ngó được sang hai bên nóc cung.
+73|A|Tượng 1 tiến 3, Tượng đen chạy xuống bờ sông.
+73|B|Voi đen hoảng quá, chạy đúng vào tầm đao!
+74|C|Xe 7 thoái 2! Chạy cũng không thoát, Xe đỏ lùi xuống, hạ Tượng!
+74|A|Tượng chỉ có hai chỗ để chạy, mà Xe nhìn được cả hai. Đỏ chọn đứng ở đúng ngã ba ấy.
+74|C|Con voi lạc ngã xuống nước, sóng đánh vào chân thành!
+75|A|Tượng 7 tiến 5, con Tượng kia vội vào giữa.
+75|A|Đến lúc này mới lo gom quân thì đã muộn. Con Tượng còn lại không có bạn để dựa.
+76|A|Xe 7 bình 6, Xe đỏ sang chiếu.
+76|B|Đao đỏ gõ thẳng cửa bên, không cần đi vòng!
+76|C|Một nhát thọc thẳng vào sườn, không cho kịp gom quân!
+77|A|Tướng 4 bình 5, Tướng đen về giữa.
+77|B|Vua đen lùi vào phòng trong, kéo rèm!
+77|A|Tướng về giữa thì đứng sau con Tượng. Nhưng con Tượng ấy giờ cũng chẳng còn ai che.
+78|A|Xe 6 bình 5, Xe đỏ theo vào lộ giữa, dòm con Tượng chắn trước mặt.
+78|B|Lưỡi đao dí sát mặt voi, voi không dám chớp mắt!
+79|A|Sĩ 5 tiến 4, Sĩ đen tránh ra, bỏ luôn Tượng.
+79|A|Giữ Tượng thì mất cả Sĩ, nên Đen bỏ bớt.
+80|C|Xa Phá Tượng Môn! Xe 5 tiến 2, đao đỏ húc đổ con voi giữa cửa, chiếu!
+80|B|Hai con voi mất cả hai, thành thủng từ mặt trước!
+80|A|Hạ con này xong, Đỏ có cả lộ giữa lẫn hàng cuối. Bốn quân thủ còn có hai.
+81|A|Sĩ 6 tiến 5, Sĩ đen vào che.
+81|B|Người hầu đen nhào vào chỗ trống, dang hai tay!
+82|A|Xe 5 bình 3, Xe đỏ dạt ra, chuẩn bị vòng xuống hàng cuối.
+82|A|Đường xuống hàng cuối vừa mở. Phải đi vòng một chút, vì vào thẳng đã có Sĩ chắn.
+82|B|Đao đỏ rút ra, đi vòng về phía cửa sau!
+83|A|Tướng 5 bình 4, Đen né sang trái.
+83|B|Vua đen lách sang bên, tránh cửa giữa đang cháy!
+84|C|Xe 3 tiến 2! Hàng cuối trống rồi, Xe đỏ chiếu ngang!
+84|A|Tượng còn thì hàng ấy có người gác. Tượng mất thì góc nào cũng thành cửa vào.
+84|C|Lưỡi đao lại rít dọc chân tường, y như ở ván đầu!
+85|A|Tướng 4 tiến 1, Tướng đen bước lên.
+85|B|Nghe tiếng đao dưới chân, vua đen nhảy lên bậc thang!
+86|A|Tướng 4 bình 5, Tướng đỏ bắt đầu đi giúp.
+86|A|Một Xe thì vẫn phải có Tướng phụ. Người mới hay quên quân này nhất.
+87|A|Sĩ 5 tiến 6, Sĩ đen lên cao.
+87|B|Người hầu đen chạy lên mái, tìm chỗ nấp!
+88|A|Tướng 5 bình 6, Tướng đỏ ghim con Sĩ bên trái. Bài cũ, mà vẫn hiệu nghiệm.
+88|B|Lại ánh mắt ấy ở cuối hành lang, người hầu đứng cứng đờ!
+88|A|Ba lần ghim Sĩ trong một tập, đều là nhờ Tướng nhà. Chư vị nhớ giùm quân này.
+89|A|Tướng 4 bình 5, Tướng đen bước ra giữa.
+89|A|Tướng bước ra là để cho con Sĩ khỏi bị ghim, mà lại hở lưng nó.
+90|A|Xe 3 bình 6, Xe đỏ vòng ra sau lưng con Sĩ bị ghim.
+90|B|Đao đỏ đi dọc chân tường, tới đúng sau lưng người hầu!
+90|A|Con Sĩ bị ghim thì không chạy được. Đánh từ sau hay từ trước, nó cũng đứng yên chịu trận.
+91|A|Tướng 5 tiến 1, Tướng đen lên nóc cung để giữ Sĩ.
+91|B|Vua đen leo lên tận nóc, ôm lấy hai người hầu!
+92|C|Hồi Xa Ép Độc Lộ! Xe 6 thoái 2, Xe đỏ hạ Sĩ, chiếu ngay sát sườn!
+92|B|Người hầu bị trói từ lâu, giờ ngã xuống không kịp kêu!
+93|B|Lùi Một Bước Độc Đạo! Tướng 5 thoái 1, vua đen chỉ còn một lối!
+93|A|Tướng muốn ăn lại chiếc Xe cũng không được, vì lộ ấy có Tướng đỏ đứng cuối đường.
+94|C|Xe 6 bình 4! Xe đỏ quét ngang nóc cung, hạ con Sĩ cuối cùng!
+94|B|Người gác cuối cùng ngã xuống, thành không còn ai!
+94|C|Một đường đao quét ngang mái nhà, ngói rơi như mưa!
+95|A|Tướng 5 thoái 1, Tướng đen về đáy.
+95|B|Vua đen lùi về ghế, xung quanh chỉ còn tường!
+95|A|Bốn quân giữ thành lại mất sạch, lần này bắt đầu từ con Tượng đứng xa nhà.
+96|A|Xe 4 tiến 1! Vẫn đúng cái hình cuối của ván đầu. Tướng đen hết nước.
+96|A|Nhớ giùm Kỳ Đài ba việc. Một, tìm hàng nào trống. Hai, tìm quân nào đứng lẻ. Ba, cho Tướng nhà đi ghim Sĩ.
+96|A|Còn nếu mình là người thủ, thì để hai Tượng nhìn thấy nhau, hai Sĩ dựa vào nhau, và Tướng đi qua đi lại.
+96|B|Thành không đổ vì đao sắc, thành đổ vì gạch lệch!
+96|A|Chư vị thủ thành kiểu nào, và đã bao giờ giữ hòa được một chiếc Xe chưa? Kể cho Kỳ Đài nghe với.

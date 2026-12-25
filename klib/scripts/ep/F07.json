@@ -28,8 +28,160 @@
   "72": "c4c8"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Viên gạch lệch",
+  "2": "Hạ Tượng thứ nhất",
+  "5": "Đuổi quân đứng lẻ",
+  "9": "Đóng đinh con Sĩ",
+  "13": "Đâm bên hông",
+  "19": "Ghim nốt Sĩ kia",
+  "23": "Dọn nốt con Tượng",
+  "30": "Xếp lại một viên",
+  "35": "Ai cũng có bạn",
+  "39": "Thử cánh bên kia",
+  "45": "Chờ tới sáng mai",
+  "57": "Dò lại lần nữa",
+  "71": "Tòa thành thứ ba",
+  "76": "Phá cửa trước",
+  "84": "Hàng cuối đã trống",
+  "88": "Bài cũ hiệu nghiệm",
+  "96": "Ba việc cần nhớ"
  },
- "windows": [],
- "branches": {}
+ "windows": [
+  [
+   1,
+   3
+  ],
+  [
+   15,
+   15
+  ],
+  [
+   21,
+   25
+  ],
+  [
+   74,
+   76
+  ],
+  [
+   80,
+   84
+  ],
+  [
+   92,
+   94
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "a0d0",
+    "f9e9"
+   ],
+   "text": [
+    "Đỏ không vào góc, đi Xe 9 bình 6.",
+    "Tướng đen vào giữa, Tướng 6 bình 5, và máy chấm gần như hòa."
+   ],
+   "back": "Cái góc trống ấy chỉ mở ra đúng một nhịp."
+  },
+  "7": {
+   "line": [
+    "g5a5",
+    "a7c9"
+   ],
+   "text": [
+    "Đỏ cứ đuổi theo con Tượng, Xe 3 bình 9.",
+    "Nó chạy về đáy, Tượng 1 thoái 3, lại có chỗ dựa."
+   ],
+   "back": "Đuổi mãi một con thì nó chạy, phải gõ thêm cửa khác."
+  },
+  "15": {
+   "line": [
+    "h7i7",
+    "e8d8"
+   ],
+   "text": [
+    "Đỏ chần chừ, Xe 2 bình 1.",
+    "Tướng đen kịp sang đỡ con Sĩ kia, Tướng 5 bình 4."
+   ],
+   "back": "Đã ghim được rồi thì ăn, đừng để nguội."
+  },
+  "21": {
+   "line": [
+    "f7h7",
+    "d9d8"
+   ],
+   "text": [
+    "Đỏ dạt Xe ra ngoài, Xe 4 bình 2.",
+    "Tướng đen bước lên giữ Sĩ, Tướng 4 tiến 1."
+   ],
+   "back": "Con Sĩ bị ghim thì phải lấy ngay."
+  },
+  "25": {
+   "line": [
+    "c7e7",
+    "e9f9"
+   ],
+   "text": [
+    "Đỏ vào giữa chiếu trước, Xe 7 bình 5.",
+    "Tướng đen chạy sang bên, Tướng 5 bình 6, con Tượng còn sống thêm."
+   ],
+   "back": "Ăn sạch rồi hãy chiếu, vẫn chưa muộn."
+  },
+  "31": {
+   "line": [
+    "a0a9",
+    "f9e9"
+   ],
+   "text": [
+    "Thử vào từ góc như ván trước, Xe 9 tiến 9.",
+    "Con Tượng nằm chắn ngang, Tướng đen bước vào giữa, Tướng 6 bình 5, chẳng việc gì."
+   ],
+   "back": "Cùng một góc, lần trước là cửa, lần này là tường."
+  },
+  "72": {
+   "line": [
+    "c4c8",
+    "g9e7"
+   ],
+   "text": [
+    "Đỏ đi quá một ô, Xe 7 tiến 4.",
+    "Con Tượng kia vào giữa kịp, Tượng 7 tiến 5, cung lại kín, máy chấm hòa."
+   ],
+   "back": "Đúng góc rồi, còn phải đúng cả hàng."
+  },
+  "74": {
+   "line": [
+    "c7c9",
+    "d9d8"
+   ],
+   "text": [
+    "Đỏ xuống chiếu trước, Xe 7 tiến 2.",
+    "Tướng đen bước lên, Tướng 4 tiến 1, con Tượng ngoài sông còn nguyên."
+   ],
+   "back": "Quân lẻ đang ở trước mặt, ăn đã."
+  },
+  "80": {
+   "line": [
+    "f0e0",
+    "f9e8"
+   ],
+   "text": [
+    "Đỏ đưa Tướng vào trước, Tướng 4 bình 5.",
+    "Sĩ đen vào che kịp, Sĩ 6 tiến 5."
+   ],
+   "back": "Chậm một nhịp là thành lại có người vá."
+  },
+  "92": {
+   "line": [
+    "d9f9",
+    "e7e8"
+   ],
+   "text": [
+    "Đỏ nhắm con Sĩ bên kia, Xe 6 bình 4.",
+    "Tướng đen lùi về, Tướng 5 thoái 1, giữ thêm được một nhịp."
+   ],
+   "back": "Ăn con bị ghim trước, con kia không chạy đi đâu cả."
+  }
+ }
 }
