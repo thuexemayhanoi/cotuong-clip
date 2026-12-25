@@ -24,5 +24,6 @@
    "fen": "2b1ka3/4a4/1c6b/p1p1R3p/2nP2p2/2r6/P7P/4BNC2/4A4/3AK4 w - - 0 1",
    "opening": "thế thứ hai, lấy từ một ván tập AI đấu AI trong kho của kênh, lại có một chiếc Xe Đen trong tầm ăn, đến lượt Đỏ đi"
   }
- ]
+ ],
+ "nodes": 1000000
 }
