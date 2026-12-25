@@ -9,11 +9,45 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "b9c7"
  },
- "windows": [],
+ "chapters": {
+  "0": "Ngã ba đầu ván",
+  "2": "Chỗ Đỏ rẽ được",
+  "7": "Hai đường gặp lại",
+  "8": "Bão nổi lên",
+  "16": "Mã đổi lấy Pháo",
+  "25": "Hai Xe soi nhau",
+  "31": "Đổi Xe trong cung",
+  "38": "Bỏ Tượng câu Mã",
+  "42": "Tám nước đẫm máu",
+  "50": "Cờ tàn Xe tốt",
+  "56": "Chiếu từ góc xa",
+  "65": "Xe rình sau tốt",
+  "74": "Mỗi bên một tốt",
+  "82": "Một tốt đủ không?",
+  "89": "Canh đúng một hàng",
+  "112": "Về được cùng chỗ?"
+ },
+ "windows": [
+  [
+   17,
+   20
+  ],
+  [
+   32,
+   36
+  ],
+  [
+   42,
+   46
+  ],
+  [
+   47,
+   50
+  ]
+ ],
  "branches": {},
  "pool": null,
  "pair": {
