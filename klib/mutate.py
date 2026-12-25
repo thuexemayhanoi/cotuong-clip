@@ -1,6 +1,6 @@
 """Soạn thế từ ván nháp: lấy một thế trong kho, bớt hoặc dời vài quân, rồi lọc theo đề tài bằng máy.
 
-    python -m klib.mutate E03 <giây> [hạt giống]     # ghi out/pool/E03.compose.jsonl
+    python -m klib.mutate E03 <số thế thử> [hạt giống]     # ghi out/pool/E03.compose.jsonl
 
 Thế luôn được chuẩn hóa thành Đỏ đi trước. Thế tìm được là "thế do kênh tự soạn": ghi vào khóa "fen" của hồ sơ tập,
 đấu lại bằng klib.m100 play. Mỗi dòng có điểm 4 nước đầu ở 150 nghìn nút, số lượt và kết cục của một ván thử nhanh.
@@ -8,7 +8,6 @@ Thế luôn được chuẩn hóa thành Đỏ đi trước. Thế tìm được
 import json
 import random
 import sys
-import time
 
 from engine import START, board, legal, step
 from .compose import PALACE, fen_of, flip_sq, valid
@@ -236,12 +235,12 @@ def table(e, fen, nodes, multi):
     return [(x[0], scale(*x[1:3]), x[3]) for x in e.search(fen, nodes, multi)]
 
 
-def hunt(code, seconds, seed=1, want=12):
+def hunt(code, limit, seed=1, want=8):
     test, pre = globals()[code], QUICKLY.get(code, lambda b: True)
     rng, e, pool = random.Random(seed * 7919 + sum(map(ord, code))), Quick(64), pool_fens()
-    end, found, seen, tried = time.time() + seconds, 0, set(), 0
+    found, seen, tried = 0, set(), 0
     with (POOL / f"{code}.compose.jsonl").open("a") as out:
-        while time.time() < end and found < want:
+        while tried < limit and found < want:
             try:
                 fen = source(rng, pool)
             except (ValueError, IndexError, StopIteration):
@@ -269,4 +268,4 @@ def hunt(code, seconds, seed=1, want=12):
 
 if __name__ == "__main__":
     for c in sys.argv[1].split(","):
-        hunt(c, float(sys.argv[2]), int(sys.argv[3]) if len(sys.argv) > 3 else 1)
+        hunt(c, int(sys.argv[2]), int(sys.argv[3]) if len(sys.argv) > 3 else 1)
