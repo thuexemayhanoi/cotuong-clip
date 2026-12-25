@@ -36,10 +36,162 @@
  ],
  "alternatives": {},
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Bốn Xe một lộ",
+  "1": "Ai nhìn lộ giữa",
+  "9": "Xe đỏ giữ ngã tư",
+  "13": "Đổi đôi thứ nhất",
+  "18": "Mỗi bên một Xe",
+  "23": "Lộ giữa đông nhất",
+  "28": "Pháo chồng Pháo",
+  "35": "Bốn Pháo thẳng hàng",
+  "41": "Ngã tư vắng tanh",
+  "48": "Đếm trước khi đổi",
+  "51": "Đếm sau khi đổi",
+  "60": "Tượng ra trung lộ",
+  "68": "Mã đen vào giữa",
+  "76": "Tốt đen đi vòng",
+  "88": "Săn con tốt cuối",
+  "101": "Voi ngồi giữa",
+  "129": "Ai giữ trung lộ"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   14,
+   17
+  ],
+  [
+   37,
+   40
+  ],
+  [
+   50,
+   51
+  ],
+  [
+   56,
+   59
+  ],
+  [
+   88,
+   92
+  ],
+  [
+   99,
+   99
+  ]
+ ],
+ "branches": {
+  "9": {
+   "line": [
+    "a0b0",
+    "b2b0"
+   ],
+   "text": [
+    "Đỏ mà mời đổi Xe sớm hơn, đi Xe 9 bình 8.",
+    "Đen có Xe 2 tiến 2 ăn trước, Mã ở nhà kẹt nên Đỏ kém thêm một chút."
+   ],
+   "back": "Ăn tốt giữa để đứng vào ngã tư đã."
+  },
+  "14": {
+   "line": [
+    "c7e6",
+    "c1c3"
+   ],
+   "text": [
+    "Đen mà không nhận đổi, đi Mã 3 tiến 5.",
+    "Đỏ có Pháo 7 tiến 2 tránh ra, vừa hết bị nhìn, vừa chuyển sang hơn một chút."
+   ],
+   "back": "Vậy Đen nhận đổi là hợp lý."
+  },
+  "17": {
+   "line": [
+    "h4g6",
+    "e3e5"
+   ],
+   "text": [
+    "Đỏ mà đi ăn chỗ khác, đi Mã 2 tiến 3.",
+    "Đen có Xe 5 thoái 2 ăn luôn chiếc Xe đỏ giữa bàn, ván cờ coi như vỡ."
+   ],
+   "back": "Nợ Xe thì phải đòi ngay."
+  },
+  "24": {
+   "line": [
+    "a6a5",
+    "c4c5"
+   ],
+   "text": [
+    "Đen mà đẩy tốt biên, đi Tốt 1 tiến 1.",
+    "Đỏ có Tốt 7 tiến 1 sang sông trước, hai bên trở lại bằng nhau."
+   ],
+   "back": "Tốt ăn được tốt thì vẫn đáng hơn."
+  },
+  "37": {
+   "line": [
+    "a2c1",
+    "d3c3"
+   ],
+   "text": [
+    "Đỏ mà chưa bắn vội, đi Mã 9 thoái 7.",
+    "Đen có Xe 4 bình 3 lánh sang nhìn con tốt đỏ, Đen hơn thêm chút nữa."
+   ],
+   "back": "Bốn khẩu thẳng hàng thì ai bắn trước người ấy dễ chịu."
+  },
+  "38": {
+   "line": [
+    "c7e6",
+    "e3e7"
+   ],
+   "text": [
+    "Đen mà ăn trả bằng Mã trước, đi Mã 3 tiến 5.",
+    "Đỏ có Pháo 5 tiến 4 đổi nốt, và máy chấm hai đường gần như nhau."
+   ],
+   "back": "Đường nào thì bốn khẩu Pháo cũng cạn."
+  },
+  "40": {
+   "line": [
+    "d3e3",
+    "e6i6"
+   ],
+   "text": [
+    "Đen mà ăn con Mã đỏ bằng Xe, đi Xe 4 bình 5.",
+    "Đỏ có Pháo 5 bình 1 chạy thoát, còn giữ được một khẩu Pháo, hai bên bằng nhau."
+   ],
+   "back": "Dập nốt khẩu Pháo thì chắc hơn."
+  },
+  "44": {
+   "line": [
+    "d3i3",
+    "a3a4"
+   ],
+   "text": [
+    "Đen mà ăn con tốt biên bên kia, đi Xe 4 bình 9.",
+    "Đỏ có Tốt 9 tiến 1, hai đường này máy chấm ngang nhau."
+   ],
+   "back": "Ăn bên nào thì bên ấy có đường cho tốt."
+  },
+  "50": {
+   "line": [
+    "a3a5",
+    "f5e3"
+   ],
+   "text": [
+    "Đen mà từ chối đổi Xe, đi Xe 1 thoái 2.",
+    "Đỏ có Mã 4 thoái 5 về đứng ngay lộ giữa, và Đỏ giữ được cả Xe lẫn ngã tư."
+   ],
+   "back": "Đổi thì con Mã đen mới được thả chân."
+  },
+  "88": {
+   "line": [
+    "e7c9",
+    "c0e2"
+   ],
+   "text": [
+    "Đen mà không ăn Tượng, đi Tượng 5 thoái 3.",
+    "Đỏ có Tượng 7 tiến 5 chạy thoát, Đỏ giữ đủ đôi Tượng, càng dễ hòa."
+   ],
+   "back": "Ăn được thứ gì thì ăn thứ ấy."
+  }
+ },
  "pool": "202-11",
  "nodes": 1000000
 }
