@@ -52,11 +52,53 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "e0d0"
  },
- "windows": [],
+ "chapters": {
+  "0": "Xe đỏ bị trói",
+  "1": "Đếm ngòi cho đúng",
+  "2": "Đen giữ người ghim",
+  "3": "Bắn đứt sợi dây",
+  "7": "Nhặt thêm con tốt",
+  "9": "Tốt làm mồi",
+  "13": "Sân rộng thênh thang",
+  "17": "Hai bờ cùng nổ",
+  "20": "Pháo ngồi đầu Mã",
+  "29": "Mã đỏ nằm phục",
+  "32": "Mã chiếu Pháo chắn",
+  "38": "Tượng làm ngòi",
+  "45": "Đỏ chép lại bài",
+  "50": "Hết sạch tốt",
+  "63": "Mã phục lao ra",
+  "79": "Ba cách gỡ ghim"
+ },
+ "windows": [
+  [
+   3,
+   6
+  ],
+  [
+   10,
+   12
+  ],
+  [
+   17,
+   18
+  ],
+  [
+   40,
+   40
+  ],
+  [
+   49,
+   49
+  ],
+  [
+   75,
+   79
+  ]
+ ],
  "branches": {},
  "pool": "101-6"
 }
