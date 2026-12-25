@@ -89,6 +89,117 @@
    52
   ]
  ],
- "branches": {},
+ "branches": {
+  "1": {
+   "line": [
+    "c9e7",
+    "e3e4"
+   ],
+   "text": [
+    "Đen mà lên con Tượng sáng mắt trước, đi Tượng 3 tiến 5.",
+    "Đỏ có Tốt 5 tiến 1 lấp trung lộ, hai bên ngang nhau, Đen mất phần hơn."
+   ],
+   "back": "Ăn được tốt mở màn thì vẫn nên ăn."
+  },
+  "6": {
+   "line": [
+    "e3e4",
+    "e5h5"
+   ],
+   "text": [
+    "Đỏ mà để yên con tốt cản chân Mã, đi Tốt 5 tiến 1.",
+    "Đen có Xe 5 bình 8 đòi đổi Xe, con Mã đỏ vẫn bị khóa mặt, Đen hơn thêm."
+   ],
+   "back": "Vướng chân thì gỡ sớm."
+  },
+  "13": {
+   "line": [
+    "g9i7",
+    "g4h4"
+   ],
+   "text": [
+    "Đen mà lo Tượng trước, đi Tượng 7 tiến 9.",
+    "Đỏ có Pháo 3 bình 2 đổi lộ, con tốt đỏ bên bờ sông vẫn sống."
+   ],
+   "back": "Ăn tốt trước rồi lên Tượng sau cũng kịp."
+  },
+  "20": {
+   "line": [
+    "i5b5",
+    "h6g8"
+   ],
+   "text": [
+    "Đỏ mà bắn chiếc Xe đen bên kia, đi Pháo sau bình 8.",
+    "Đen có Mã 8 thoái 7 ăn lại Xe đỏ, mà con Mã ấy cũng thoát luôn, Đen hơn hẳn."
+   ],
+   "back": "Ăn Mã lúc này mới là đúng miếng."
+  },
+  "21": {
+   "line": [
+    "b5b2",
+    "i5g5"
+   ],
+   "text": [
+    "Đen mà không ăn trả, đi Xe 2 tiến 3.",
+    "Đỏ có Pháo sau bình 3 rút ra an toàn, Đỏ giữ đủ quân và thành bên hơn."
+   ],
+   "back": "Mất Mã thì phải lấy lại ngay một Pháo."
+  },
+  "27": {
+   "line": [
+    "i5i3",
+    "g2i3"
+   ],
+   "text": [
+    "Đen mà bỏ qua chiếc Xe đỏ, đi Xe 9 tiến 2.",
+    "Đỏ có Mã 3 tiến 1 ăn luôn, thế là Đen mất sạch cả hai Xe!"
+   ],
+   "back": "Tượng không ăn được thì Xe phải ăn thay."
+  },
+  "42": {
+   "line": [
+    "f0f7",
+    "e8f7"
+   ],
+   "text": [
+    "Đỏ mà đổi Pháo trước, đi Pháo 4 tiến 7.",
+    "Đen có Sĩ 5 tiến 6 ăn lại, còn con tốt vẫn đứng đó khóa cả Mã lẫn Tượng."
+   ],
+   "back": "Gỡ trói cho hai quân trước đã."
+  },
+  "45": {
+   "line": [
+    "g3i3",
+    "f5e7"
+   ],
+   "text": [
+    "Đen mà ăn con tốt biên, đi Xe 7 bình 9.",
+    "Đỏ có Mã 4 tiến 5 giẫm lên khẩu Pháo giữa, phần hơn của Đen bay mất."
+   ],
+   "back": "Có Mã thì ăn Mã, đừng ăn tốt."
+  },
+  "47": {
+   "line": [
+    "e7e5",
+    "f7g7"
+   ],
+   "text": [
+    "Đen mà cứu khẩu Pháo kia, đi Pháo 5 tiến 2.",
+    "Đỏ có Pháo 4 bình 3 rút ra, Đen mất Pháo mà không đòi lại được."
+   ],
+   "back": "Quân địch vào nhà thì phải bắt."
+  },
+  "48": {
+   "line": [
+    "h6c6",
+    "e7e5"
+   ],
+   "text": [
+    "Đỏ mà quay sang đánh Mã, đi Xe 2 bình 7.",
+    "Đen có Pháo 5 tiến 2 chạy thoát, Đỏ mất trắng một dịp ăn quân."
+   ],
+   "back": "Mã đang sát bên Pháo thì cứ giẫm."
+  }
+ },
  "pool": "101-55"
 }
