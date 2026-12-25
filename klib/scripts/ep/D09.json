@@ -67,13 +67,54 @@
   1
  ],
  "alternatives": {
-  "1": "g2e3",
-  "3": "h4f4"
+  "1": "g2e3"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Một Xe hai việc",
+  "1": "Gõ cửa thứ ba",
+  "2": "Cửa tự bật ra",
+  "5": "Tướng đứng sau Xe",
+  "8": "Người lính già",
+  "13": "Mã đỏ áp cung",
+  "21": "Con Sĩ cuối cùng",
+  "25": "Mã vòng Mã xoáy",
+  "32": "Đen cắn trả",
+  "43": "Pháo bị đóng đinh",
+  "56": "Voi đen ham cỏ",
+  "67": "Cung không còn Sĩ",
+  "74": "Mã đen liều mạng",
+  "91": "Đen hết cửa thắng",
+  "102": "Dốc hết quân ra",
+  "115": "Trên một, dưới một",
+  "131": "Chỉ còn khẩu Pháo",
+  "145": "Quá tải thì vỡ"
  },
- "windows": [],
+ "windows": [
+  [
+   2,
+   4
+  ],
+  [
+   23,
+   27
+  ],
+  [
+   57,
+   59
+  ],
+  [
+   117,
+   121
+  ],
+  [
+   131,
+   131
+  ],
+  [
+   145,
+   145
+  ]
+ ],
  "branches": {},
  "pool": "101-65"
 }
