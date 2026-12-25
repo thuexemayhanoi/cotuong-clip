@@ -41,9 +41,160 @@
   "1": "a5a4"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Mất liền hai tốt",
+  "1": "Mất tốt, mất thế",
+  "3": "Pháo vào phòng khách",
+  "5": "Đổi trong nhà địch",
+  "13": "Xe ngủ thức dậy",
+  "16": "Hết sạch Pháo",
+  "21": "Dồn quân một hàng",
+  "29": "Kém tốt vẫn đổi",
+  "35": "Mời đổi Xe",
+  "43": "Mời thêm lần nữa",
+  "56": "Đỏ thôi không né",
+  "61": "Bốn Mã một góc",
+  "64": "Đen hết tốt",
+  "72": "Canh một con tốt",
+  "81": "Mã đen ngồi cung Đỏ",
+  "97": "Lấy gì để gỡ"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   3,
+   6
+  ],
+  [
+   16,
+   17
+  ],
+  [
+   30,
+   31
+  ],
+  [
+   41,
+   42
+  ],
+  [
+   57,
+   58
+  ],
+  [
+   62,
+   63
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "a5a4",
+    "a3a4"
+   ],
+   "text": [
+    "Đen mà đẩy tốt để giành lại cánh, đi Tốt 1 tiến 1.",
+    "Đỏ có Tốt 9 tiến 1 ăn luôn, Đen mất thêm một con mà chẳng nhanh hơn chút nào."
+   ],
+   "back": "Đang kém tốt thì đừng đem tốt ra đánh."
+  },
+  "2": {
+   "line": [
+    "f2f6",
+    "a9d9"
+   ],
+   "text": [
+    "Đỏ mà lên Pháo thay vì ăn tốt, đi Pháo 4 tiến 4.",
+    "Đen có Xe 1 bình 4 ra quân ngay, phần hơn của Đỏ vơi đi quá nửa."
+   ],
+   "back": "Tốt giữa vẫn đáng ăn."
+  },
+  "5": {
+   "line": [
+    "e3e6",
+    "e4e6"
+   ],
+   "text": [
+    "Đen mà bắn con Mã đỏ trên cao, đi Pháo 5 thoái 3.",
+    "Đỏ có Xe 5 tiến 2 ăn lại Pháo, Đỏ còn hơn nhiều hơn trước."
+   ],
+   "back": "Ăn khẩu Pháo ngay cạnh mới là đúng món."
+  },
+  "16": {
+   "line": [
+    "d4f3",
+    "g5d5"
+   ],
+   "text": [
+    "Đỏ mà đuổi Xe chứ không bắn, đi Mã 6 thoái 4.",
+    "Đen có Xe 7 bình 4 quay về đứng che, Đen giữ được cả Pháo."
+   ],
+   "back": "Súng đã lên nòng thì bắn đi."
+  },
+  "17": {
+   "line": [
+    "g7h5",
+    "d7d6"
+   ],
+   "text": [
+    "Đen mà không ăn khẩu Pháo ấy, đi Mã 7 tiến 8.",
+    "Đỏ có Pháo 6 thoái 1 rút êm, Đen mất trắng một Pháo, coi như xong ván."
+   ],
+   "back": "Đang gỡ thì không được bỏ sót nhịp nào."
+  },
+  "30": {
+   "line": [
+    "c0d2",
+    "c5c4"
+   ],
+   "text": [
+    "Đỏ mà lờ con tốt đi, đi Mã 7 tiến 6.",
+    "Đen có Tốt 3 tiến 1 ăn tốt trước, máy chấm hai cách gần như bằng nhau."
+   ],
+   "back": "Thế mới biết đổi tốt lúc này Đen không thiệt."
+  },
+  "41": {
+   "line": [
+    "f4d4",
+    "g4f6"
+   ],
+   "text": [
+    "Đen mà không nhận đổi Xe, đi Xe 6 bình 4.",
+    "Đỏ có Mã 3 tiến 4 nhảy lên đánh vào sườn, Đỏ hơn thêm được một ít."
+   ],
+   "back": "Kém tốt thì cứ gặp Xe là đổi."
+  },
+  "42": {
+   "line": [
+    "b3b9",
+    "c5c9"
+   ],
+   "text": [
+    "Đỏ mà chiếu trước khi ăn, đi Xe 8 tiến 6.",
+    "Đen có Xe 3 thoái 4 về che, phần hơn cuối cùng của Đỏ cũng hết."
+   ],
+   "back": "Ăn trả trước, chiếu để sau."
+  },
+  "57": {
+   "line": [
+    "e9d9",
+    "e0f0"
+   ],
+   "text": [
+    "Đen mà chờ thêm một nhịp, đi Tướng 5 bình 4.",
+    "Đỏ có Tướng 5 bình 4 cũng chờ, hai bên vẫn y như cũ."
+   ],
+   "back": "Đổi được thì đổi luôn cho nhẹ đầu."
+  },
+  "63": {
+   "line": [
+    "b5a3",
+    "b3a5"
+   ],
+   "text": [
+    "Đen mà ham ăn tốt trước, đi Mã 2 tiến 1.",
+    "Đỏ có Mã 8 tiến 9 ăn tốt trả lại, Đỏ hơn hẳn một con Mã."
+   ],
+   "back": "Mã đổi Mã xong rồi mới tính chuyện tốt."
+  }
+ },
  "pool": "101-1"
 }
