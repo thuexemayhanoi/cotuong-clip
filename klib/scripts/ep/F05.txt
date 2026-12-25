@@ -1,0 +1,247 @@
+0|A|Con tốt đỏ chỉ còn một bước là chạm đáy. Bước xuống hay đứng lại? Chỗ này quyết định thắng hay hòa.
+0|A|Đây là AI đấu AI, thế cờ do kênh tự soạn, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, Đỏ đi trước ở cả hai bàn.
+0|B|Đi tới tận cùng rồi mới biết, phía trước chẳng còn đường!
+1|A|Xem kỹ con tốt đã. Đứng ở hàng áp đáy, nó còn ba hướng, đi xuống, sang trái, sang phải.
+1|A|Xuống tới hàng cuối thì chỉ còn hai hướng, trái với phải. Tốt không lùi được, nên mất hướng nào là mất luôn.
+1|A|Dân cờ gọi con tốt xuống đáy là tốt lụt. Nó vẫn đi được, mà gần như không dọa được ai.
+1|B|Vậy nước đúng là nước nào? Đỏ không đụng tới tốt. Pháo 6 thoái 4, Pháo lùi về nhà trước.
+1|B|Người lính đứng im trước cửa, chờ khẩu súng vào vị trí!
+1|A|Pháo đứng sát cung địch thì không có ngòi. Lùi ra xa thì Sĩ nhà, Tướng nhà, quân nào cũng làm ngòi được.
+2|B|Tướng 6 bình 5, Tướng đen bước vào giữa để canh con tốt.
+2|B|Vua đen bước ra giữa sân, mắt dán vào tên lính nhỏ!
+2|A|Tướng đen biết con tốt ấy nguy hiểm, nên đích thân ra đứng gần.
+3|B|Tốt 8 bình 7, tốt đỏ bước ngang, không bước xuống. Nhích gần cung thêm một ô.
+3|B|Chân lính bước ngang, sát mép tường, êm như mèo!
+3|A|Người nóng tay sẽ đẩy nó xuống đáy cho gần Tướng hơn. Gần thì có gần, mà hết đường xoay.
+4|B|Tượng 3 thoái 1, Tượng đen lùi lại, giữ khoảng giữa.
+4|A|Đen còn một Sĩ, đôi Tượng. Muốn thắng, Đỏ phải tháo từng món che ấy ra.
+4|B|Voi đen lùi một bước, bậc thềm kêu răng rắc!
+5|B|Pháo 6 bình 5, Pháo đỏ vào lộ giữa.
+5|B|Nòng súng quay vào giữa, ngắm dọc hành lang!
+5|A|Lộ giữa là lộ của Tướng. Pháo đứng đó, chỉ cần có ngòi là chiếu được liền.
+6|B|Tượng 7 thoái 9, Đen đi một nước chờ.
+6|B|Voi đen lùi ra tận mép bàn, nhìn ngang nhìn dọc!
+6|A|Đen không có nước nào hay hơn. Thủ thì chỉ biết chờ xem Đỏ làm gì.
+7|B|Pháo 5 thoái 3, Pháo lui hẳn xuống đáy nhà. Đứng đây thì phía trước còn đủ chỗ cho Sĩ bước vào.
+7|B|Khẩu súng lùi tới tận chân tường nhà, nòng vẫn chỉ một hướng!
+8|B|Tượng 1 tiến 3, Đen lại chờ.
+8|B|Voi đen đi ra lại đi vào, chẳng biết đứng đâu cho phải!
+9|C|Sĩ sau tiến 5! Sĩ đỏ bước vào trước nòng Pháo, thành ngòi, chiếu!
+9|A|Sĩ đi một bước mà Pháo chiếu. Đây là cách chiếu rẻ nhất trong cờ tàn.
+9|C|Người hầu đỏ quẹt một que diêm, súng nổ rầm giữa nhà!
+9|A|Chư vị nhớ cặp này nhé, Pháo ở dưới, Sĩ ở trên. Lát nữa còn gặp lại nhiều lần.
+10|B|Tượng Lùi Khép Trướng! Tượng 3 thoái 5, voi đen lao về chắn giữa!
+10|A|Tượng bịt vào là thêm một quân ở giữa, nên Pháo hết chiếu.
+11|B|Pháo 5 bình 4, Pháo sang lộ của Tướng nhà.
+11|A|Nhìn dọc lên. Tướng đỏ là ngòi, sau ngòi là con Sĩ đen cuối cùng. Đen không kịp cứu cả hai chỗ.
+11|C|Súng vừa đổi hướng, vua đỏ đứng thẳng làm cọc ngắm!
+11|A|Đứng ở lộ này, Pháo có hai việc cùng lúc. Một là dọa Sĩ, hai là khóa luôn đường Tướng đen bước ra.
+12|B|Tượng 5 tiến 3, Tượng đen ra ngoài lại.
+12|B|Voi đen bước tránh, bỏ người hầu đứng một mình!
+12|A|Đằng nào con Sĩ cũng mất, nên Đen lo chỗ đứng cho Tượng trước.
+13|C|Thám Hải Bằng Hỏa Tiễn! Pháo 4 tiến 7, nhảy qua đầu Tướng nhà, hạ Sĩ!
+13|A|Đen hết Sĩ. Giờ chỉ còn đôi Tượng đứng chắn trước Tướng.
+13|B|Người hầu cuối cùng ngã, vua đen còn trơ với hai con voi!
+13|C|Viên đạn bay sát mũ vua đỏ, rơi đúng góc cung đen!
+14|B|Tượng 3 thoái 1, Đen co về.
+14|B|Voi đen rụt vòi, đứng nép sát vách!
+14|A|Hai con Tượng mà đứng rời nhau thì không con nào che được con nào.
+15|B|Pháo 4 bình 8, xong việc là Pháo rút ngay.
+15|A|Pháo nằm trong cung địch lâu thì Tướng đen bước tới ăn mất. Đánh xong phải về.
+15|B|Khẩu súng rút khỏi khói lửa, không ở lại lâu thêm một nhịp!
+16|B|Tượng 9 tiến 7, Tượng đen bước ra bờ sông.
+16|B|Voi đen ra bờ sông, nghiêng tai nghe ngóng!
+16|A|Đen đi Tượng ra xa để có thêm chỗ đi. Cờ tàn, hết nước để đi cũng là một kiểu thua.
+17|B|Pháo 8 thoái 7, Pháo lại về đáy.
+17|B|Khẩu súng trượt về cuối sân, lên đạn lần nữa!
+17|A|Đi rồi về, về rồi đi. Pháo cờ tàn giống người thợ săn, bắn một phát là đổi chỗ.
+18|B|Tượng 1 thoái 3, Tượng đen về đáy.
+18|B|Voi đen chạy về góc nhà, đứng nép bên cột!
+19|A|Pháo 8 bình 6, Pháo sang đứng dưới con Sĩ nhà, thẳng lộ với ô mà con tốt sắp bước vào.
+19|A|Tốt mà bước vào ô sát Tướng đen, thì phải có người che. Pháo đứng đây, Sĩ làm ngòi, là che được từ rất xa.
+19|B|Người lính ngoái lại, thấy súng nhà đã chĩa qua vai mình!
+20|B|Tượng 3 tiến 5, Tượng đen về giữa cung.
+20|B|Voi đen chắn ngay trước ngực vua, thở phì phò!
+21|C|Tốt 7 bình 6! Tốt đỏ bước vào cung, chiếu sát sườn!
+21|A|Đen chỉ có 1 nước. Tướng muốn ăn tốt thì khẩu Pháo dưới đáy không cho.
+21|C|Mũi giáo dí ngay mạng sườn vua đen!
+21|B|Cánh cửa bên hông bật tung!
+21|C|Người lính nhỏ nhất bàn cờ, dồn vua đen vào chân tường!
+22|B|Thu Vương Về Đáy! Tướng 5 thoái 1, vua đen lùi sát tường!
+22|A|Bây giờ nhìn con tốt mới thấy cái hay. Nó còn đứng ở hàng áp đáy, nên canh cả ô dưới lẫn ô bên.
+22|A|Nếu lúc đầu nó đã xuống đáy, thì cái ô trước mặt Tướng không có ai canh. Khác nhau đúng một hàng.
+23|B|Pháo 6 bình 5, Pháo về lộ giữa.
+23|A|Tướng đen đứng chết hẳn. Hai ô bị tốt canh, ô còn lại thì bị mặt Tướng đỏ khóa.
+23|B|Ba cánh cửa, cửa nào cũng có người đứng!
+23|B|Khẩu súng về lại giữa sân, lần này không còn ai đứng cản đường!
+24|B|Tượng 7 thoái 9, Đen chỉ còn Tượng để đi.
+24|B|Voi đen lùi dần, lùi dần, tới sát mép bàn!
+25|C|Pháo 5 tiến 7! Pháo đỏ nhảy qua Sĩ nhà, hạ con Tượng giữa!
+25|B|Voi đổ xuống trước ghế vua, sàn nhà rung lên!
+25|A|Vì sao ăn được? Sĩ nhà làm ngòi, Tượng đen đứng ngay sau ngòi. Mà Tướng thì không ăn lại nổi.
+25|C|Khói tan ra, giữa sân chỉ còn khoảng trống!
+26|B|Tượng 9 tiến 7, con Tượng còn lại chạy đi đâu cũng được, mà Tướng thì không.
+26|B|Con voi còn lại chạy quanh, bụi cuốn mù trời!
+27|B|Pháo 5 bình 2, Pháo rút ra bên cạnh.
+27|A|Lại đúng bài lúc nãy. Ăn xong, rút ra, rồi về đáy lấy lại tầm.
+27|B|Súng thu về, nòng còn đỏ rực!
+28|B|Tượng 7 thoái 5, Tượng đen che giữa.
+28|B|Con voi cuối cùng, một mình đứng che cho vua!
+28|A|Chỗ giữa ấy, voi trước vừa ngã, voi sau lại bước vào.
+29|B|Pháo 2 thoái 7, Pháo về đáy.
+29|B|Khẩu súng trượt về vạch cuối, đếm từng nhịp!
+30|B|Tượng 5 tiến 3, Tượng phải đi, vì Đen không còn quân nào khác.
+30|A|Muốn đứng yên cũng không được. Cờ tướng không có quyền bỏ lượt.
+30|B|Voi đen bị ép phải nhấc chân, cửa giữa lại hở!
+31|C|Hỏa Ấn Trung Tâm! Pháo 2 bình 5, Pháo đỏ vào giữa, chiếu!
+31|A|Vẫn Pháo ở dưới, Sĩ ở trên. Chư vị thấy quen chưa?
+32|B|Song Bình Tắt Lửa! Tượng 3 thoái 5, voi đen lao về bịt lần cuối!
+32|A|Nước đỡ duy nhất, mà đỡ xong thì chính nó thành mồi.
+33|C|Pháo 5 tiến 7! Pháo đỏ hạ nốt con voi ấy!
+33|A|Tướng đen còn một mình, không ô nào bước được, và cũng hết quân để đi. Hết nước là thua.
+33|A|Cả ván, con tốt đi đúng hai bước, toàn bước ngang. Không bước xuống lần nào.
+33|B|Trong cung chỉ còn một cái bóng, với bốn bức tường im lìm!
+33|A|Tính ra Đỏ thắng bằng cách khóa trước, bắt quân sau. Và người khóa cửa chính là con tốt bé nhỏ.
+33|C|Viên đạn cuối cùng, và không còn ai để che!
+34|A|Bàn thứ hai y hệt bàn đầu, chỉ khác một chỗ. Con tốt đã đứng sẵn ở hàng cuối.
+34|A|Thêm được một bước tiến, nghe như lời. Để máy đánh thử xem lời hay lỗ.
+34|B|Người lính đã đi hết đường, trước mặt chỉ còn mép bàn!
+35|B|Pháo 6 bình 8, Pháo đỏ sang đứng cùng lộ với tốt.
+35|A|Máy chấm Đỏ chỉ nhỉnh hơn một chút xíu. Bàn trước, cũng chừng ấy quân, máy chấm hơn rất nhiều.
+35|A|Con tốt ấy giờ chỉ còn bước sang trái, bước sang phải. Trên bàn cờ, nó đã đi hết đời mình.
+36|B|Tướng 6 thoái 1, Tướng đen lùi về đáy, đứng cùng hàng với tốt.
+36|B|Vua đen bước xuống, đứng cùng hàng với tên lính, chẳng sợ gì!
+37|A|Pháo 8 thoái 7, Pháo đỏ cũng về nhà lấy tầm.
+37|B|Vẫn khẩu súng ấy, vẫn người lính ấy, mà không khí khác hẳn!
+37|A|Bàn trước, tới đoạn này con tốt đã nhích vào gần cung. Bàn này nó đứng im, vì có nhích cũng chẳng để làm gì.
+38|B|Tướng 6 bình 5, Tướng đen vào giữa.
+38|B|Vua đen ngồi vào ghế giữa, duỗi chân thoải mái!
+39|A|Sĩ sau tiến 5, Đỏ chuẩn bị ngòi, đúng bài bàn trước.
+39|B|Người hầu đỏ cầm sẵn que diêm, đứng trước nòng súng!
+40|B|Tượng 3 thoái 5, Tượng đen che giữa.
+40|B|Voi đen bước vào chỗ cũ, chậm rãi, chẳng có gì phải vội!
+40|A|Đen thủ rất đơn giản. Thấy Pháo vào giữa thì bịt, thấy Pháo ra thì mở.
+41|A|Pháo 8 bình 6, Pháo sang lộ bên.
+41|A|Không có mục tiêu rõ ràng thì Pháo cứ phải đi dò.
+42|A|Sĩ 6 thoái 5, Sĩ đen về giữa, cung khép kín.
+42|A|Bàn trước, Đen không có nhịp nào để khép thế này. Giờ thì con tốt ở tận đáy, không với tới.
+43|A|Sĩ 5 thoái 4, Đỏ lùi Sĩ, thử đổi ngòi.
+43|B|Que diêm quẹt mãi, chưa thấy lửa!
+44|A|Sĩ 5 tiến 6, Sĩ đen lại lên.
+44|B|Bên kia cũng bước theo, như soi gương!
+45|C|Pháo 6 bình 5! Pháo đỏ vào giữa, chiếu!
+45|A|Chiếu thì có chiếu. Nhưng Đen có tới mấy cách đỡ, chọn cách nào cũng được.
+45|B|Tiếng nổ vang dội, mà bên kia chẳng ai giật mình!
+46|A|Tướng 5 bình 4, Tướng đen thong thả bước sang.
+46|B|Vua đen né sang bên, tay còn cầm chén trà!
+46|A|Tướng đen sang đúng phía con tốt, mà không sợ. Tốt lụt chỉ dọa được đúng một ô sát bên nó.
+47|A|Pháo 5 tiến 1, Pháo nhích lên.
+47|B|Khẩu súng nhích lên nửa bước, ngắm lại từ đầu!
+48|A|Tượng 5 tiến 3, Tượng đen ra ngoài.
+48|B|Voi đen ra vườn hóng gió, cửa vẫn kín như thường!
+49|C|Tốt 8 bình 7! Tốt đỏ bước ngang dưới đáy, chiếu!
+49|A|Đây là nước chiếu duy nhất mà tốt lụt làm được. Dọc theo hàng cuối, sát bên Tướng.
+49|C|Mũi giáo quét ngang chân tường, vua đen nhấc gót!
+49|A|Thử so với bàn trước. Tốt đứng cao hơn một hàng thì vừa chiếu vừa khóa ô trên. Ở đây chỉ chiếu được một cái rồi thôi.
+49|C|Gạch vụn dưới chân tường bắn lên tung tóe!
+50|A|Tướng 4 bình 5, Tướng đen lại bước vào giữa, thế là hết chiếu.
+50|B|Một bước là thoát, chẳng đổ giọt mồ hôi nào!
+51|A|Pháo 5 thoái 1, Pháo về đáy, thử lại từ đầu.
+51|B|Súng lùi về vạch cũ, người lính đứng chơ vơ một mình!
+52|A|Tướng 5 tiến 1, Tướng đen bước lên bậc trên.
+52|A|Ở bàn trước, Tướng đen không bước lên nổi, vì tốt canh. Tốt lụt thì để cho nó đi thoải mái.
+52|B|Vua đen leo lên bậc cao, nhìn xuống đầu tên lính!
+53|C|Sĩ 4 tiến 5! Sĩ đỏ lại quẹt lửa, chiếu!
+53|B|Que diêm lại lóe lên trước nòng súng!
+54|A|Tượng 7 thoái 5, Tượng đen bịt vào là xong.
+54|B|Voi đen giậm chân một cái, que diêm tắt ngấm!
+54|A|Đếm lại quân thì hai bên y như lúc bắt đầu. Chưa ai mất gì cả.
+55|A|Tốt 7 bình 8, tốt đỏ bước ngang trở ra.
+55|A|Đi vào rồi lại đi ra. Tốt lụt chỉ còn đúng một đường ray, chạy qua chạy lại trên đó.
+55|B|Người lính đi dọc chân tường, tìm mãi không thấy cửa!
+56|A|Tướng 5 thoái 1, Tướng đen về đáy.
+56|B|Vua đen bước xuống lại, ngồi vào đúng ghế cũ!
+57|C|Sĩ 5 thoái 6! Rút ngòi này, lộ ngòi kia, lại chiếu!
+57|B|Lửa vừa tắt chỗ này đã bén chỗ khác!
+57|A|Kỹ thuật thì đẹp thật. Sĩ đi vào là chiếu, Sĩ đi ra cũng chiếu. Chỉ tiếc là phía trên không có ai phụ.
+58|A|Tướng 5 bình 4, Đen né sang.
+58|B|Vua đen nghiêng người, viên đạn bay vèo qua cửa sổ!
+59|A|Pháo 5 tiến 1, Đỏ nhích Pháo.
+59|A|Đỏ đổi tầm Pháo mấy lần rồi, mà vẫn thiếu một quân khóa ô trên.
+60|A|Tượng 5 tiến 7, Đen chờ.
+60|B|Voi đen nhấc chân, bước nhởn nhơ quanh sân!
+61|B|Tốt 8 bình 7, mũi giáo lại quét ngang chân tường!
+61|A|Tốt chiếu lần nữa, vẫn đúng ô cũ. Tốt lụt chỉ biết có mỗi bài ấy.
+62|A|Tướng 4 bình 5, vẫn một bước ấy, vẫn thoát.
+62|A|Đỏ đã chiếu năm lần mà chưa ăn được quân nào. Chiếu nhiều không có nghĩa là gần thắng.
+63|A|Pháo 5 thoái 1, Pháo về đáy.
+63|B|Khẩu súng lại trượt về cuối sân, mòn cả đường ray!
+64|A|Tượng 7 thoái 9, Tượng đen dạt ra biên.
+64|A|Đen có rất nhiều nước để chờ. Đỏ có chờ cùng cũng chẳng ép được ai.
+65|A|Sĩ sau tiến 5, Đỏ chiếu tiếp.
+65|B|Người hầu đỏ quẹt que diêm cuối cùng trong hộp!
+66|A|Sĩ 6 thoái 5, Sĩ đen về đỡ.
+66|B|Người hầu đen bước vào đúng lúc, che kín cửa!
+66|A|Ván này đi tới đâu cũng thấy Đen có sẵn nước đỡ. Đó là dấu hiệu Đỏ đang thiếu quân, chứ không phải thiếu mẹo.
+67|A|Sĩ 5 thoái 6, chiếu bằng cách rút Sĩ.
+67|B|Rút diêm ra, lửa lại bùng từ phía khác!
+68|A|Sĩ 5 tiến 4, Sĩ đen lại tránh.
+68|A|Đen đỡ mỗi lần một kiểu, mà lần nào cung cũng còn đủ ba lớp che.
+69|A|Sĩ sau tiến 5, chiếu nữa. Đỏ vét hết các cách mình có.
+69|C|Súng nổ liên hồi, khói mù cả gian giữa!
+69|B|Người hầu đỏ chạy ra chạy vào, áo ướt đẫm!
+70|A|Sĩ 4 thoái 5, Đen đỡ đúng chỗ. Đi nhầm sang Tượng là mất Tượng ngay.
+70|B|Người hầu đen trở về vị trí, chắn đứng giữa cửa!
+71|C|Tốt 7 bình 6! Con tốt lao vào sát Tướng, thí thân!
+71|A|Hết cách rồi nên Đỏ đổi cách. Đổi con tốt lụt lấy con Sĩ đen, chư vị thấy có lời không?
+71|A|Trong cờ tàn, quân nào không còn ích thì đem đổi. Đổi được một con Sĩ là tốt lắm rồi.
+72|C|Tướng 5 bình 4! Vua đen bước sang, hạ người lính!
+72|B|Người lính đi hết cả bàn cờ, ngã ngay dưới chân tường địch!
+72|C|Tiếng giáo gãy khô khốc dưới bậc thềm!
+73|C|Hộ Phù Xuyên Trướng! Pháo 5 tiến 8, Pháo đỏ xuyên qua, hạ con Sĩ cuối cùng!
+73|A|Đỏ còn Pháo với đôi Sĩ, Đen còn đôi Tượng. Hết tốt thì Pháo không đủ sức bắt Tướng nữa.
+73|B|Cung đen thủng một lỗ, mà bên này cũng chẳng còn lính để vào!
+74|A|Tượng 3 thoái 5, đôi Tượng đứng vào che cho nhau.
+74|B|Hai con voi sáp lại, vai kề vai!
+75|A|Pháo 5 bình 2, Đỏ còn thử thêm một hồi.
+75|B|Khẩu súng lùi ra xa, tìm một khe hở nữa!
+76|A|Tướng 4 bình 5, Tướng đen về giữa, ngồi yên.
+76|B|Hai con voi kê vào nhau, thành một bức tường!
+77|A|Giờ mới thấy tiếc con tốt. Chỉ cần một con tốt đứng đúng hàng, là đôi Tượng kia không trụ nổi.
+78|A|Chư vị để ý, từ lúc mất tốt, Pháo đỏ chỉ dọa được chứ không khóa được ô nào.
+78|B|Vua đen ra vào thong dong, như đi trong vườn nhà mình!
+79|A|Pháo vào giữa lần nữa, mà giờ trước mặt là đôi Tượng dựa lưng nhau.
+80|A|Tượng 9 thoái 7, Tượng nọ giữ Tượng kia. Pháo bắn con này thì con kia ăn lại.
+81|B|Khẩu súng lăn từ trái sang phải, từ phải sang trái!
+82|B|Voi bước một bước, lại quay về, đều như con lắc!
+83|A|Tướng đỏ ra giữa phụ khóa lộ. Vẫn thiếu một quân đứng sát cung.
+84|A|Đen giờ chỉ đi qua đi lại, mà Đỏ thì không có quân thứ hai để ép.
+84|B|Một khẩu súng, không còn ai xông vào nhà!
+85|B|Nòng súng quay về giữa, ngắm đúng bức tường cũ!
+86|A|Pháo cần hai thứ, một cái ngòi, và một quân đứng khóa cửa. Ngòi thì còn, người khóa cửa thì hết rồi.
+87|A|Người mới hay hỏi, sao không để tốt ở xa hơn nữa? Ở xa quá thì chưa vào được cung. Áp đáy một hàng là vừa đẹp.
+88|B|Súng ngắm bên trái, vua đen bước sang bên phải!
+90|A|Giá còn con tốt ở hàng áp đáy, thì giờ này câu chuyện đã khác.
+91|B|Hai bức tường voi, một khẩu súng, không ai chịu nhường!
+92|A|Sách cờ xưa đặt tên cho tốt theo độ cao. Còn xa đáy thì gọi là tốt cao, chạm đáy rồi thì gọi là tốt lụt.
+94|B|Nắng tắt trên sân, súng vẫn quay qua quay lại!
+95|A|Luật nhớ nhanh. Tốt xuống đáy khi nước ấy chiếu bí được ngay. Còn không thì cứ đứng yên ở hàng trên.
+96|A|Máy vẫn đi đủ kiểu, điểm chấm cứ sát mức hòa, không nhúc nhích.
+98|A|Cùng là một con tốt, tốt cao đáng giá hơn tốt lụt rất nhiều. Đếm quân thì bằng nhau, mà đánh thì khác.
+100|B|Vua đen lùi về bậc cuối, ngáp một cái dài!
+101|A|Chư vị thử nghĩ, nếu được trả lại một nước, Đỏ sẽ xin lại nước nào? Chắc chắn là cái bước xuống đáy ấy.
+102|B|Súng đi một vòng quanh sân, rồi lại về chỗ cũ!
+104|A|Cho nên khi tính đổi quân, đừng chỉ đếm số tốt. Hãy nhìn xem tốt đang đứng ở hàng nào.
+105|A|Kỳ Đài tua nhanh đoạn này nhé, vì hai bên chỉ còn đi vòng quanh.
+106|B|Tiếng súng thưa dần, sân cung vắng lặng!
+107|B|Voi đen đứng im như tượng đá, rêu sắp mọc dưới chân!
+108|A|Tướng đen bước sang, bước về, không ô nào bị khóa cả.
+110|A|Đỏ có đi thêm trăm nước nữa thì đôi Tượng ấy vẫn đứng đấy.
+111|B|Khẩu súng dừng lại giữa sân, thở ra một hơi khói!
+112|B|Hai ông vua nhìn nhau qua cả bàn cờ, cùng gật đầu!
+113|A|Hai bên thỏa thuận hòa, vì đã lâu không ai ăn được quân nào.
+113|A|Cùng một thế, khác đúng một hàng của con tốt. Bàn trên thắng, bàn dưới hòa.
+113|A|Nhớ giùm Kỳ Đài. Trước khi đẩy tốt xuống, đếm xem nó còn mấy hướng, và còn canh được ô nào trước mặt Tướng.
+113|A|Tốt đứng ở hàng áp đáy mà bước ngang vào cung, thì mạnh hơn nhiều so với tốt chạm đáy.
+113|B|Đừng vội đi hết đường, khi chưa ai chờ mình ở cuối đường!
+113|A|Chư vị đã bao giờ lỡ tay đẩy tốt xuống đáy rồi tiếc chưa? Kể cho Kỳ Đài nghe với.

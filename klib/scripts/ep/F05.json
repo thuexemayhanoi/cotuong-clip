@@ -13,14 +13,156 @@
   }
  ],
  "survey": [
-  1
+  1,
+  35
  ],
  "alternatives": {
-  "1": "b8b9"
+  "1": "b8b9",
+  "35": "d7d3"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Còn một bước nữa",
+  "1": "Ba hướng, hai hướng",
+  "5": "Pháo về đáy nhà",
+  "11": "Tướng nhà làm ngòi",
+  "19": "Che cho tốt từ xa",
+  "21": "Tốt vào sát sườn",
+  "25": "Tháo từng con voi",
+  "31": "Hết nước là thua",
+  "34": "Tốt đã chạm đáy",
+  "42": "Cung khép lại được",
+  "45": "Chiếu mà không đau",
+  "52": "Tướng đen đi thoải mái",
+  "61": "Chiếu mãi không xong",
+  "71": "Thí con tốt lụt",
+  "76": "Một Pháo, hai Sĩ",
+  "113": "Khác nhau một hàng"
  },
- "windows": [],
- "branches": {}
+ "windows": [
+  [
+   9,
+   13
+  ],
+  [
+   21,
+   25
+  ],
+  [
+   31,
+   33
+  ],
+  [
+   45,
+   49
+  ],
+  [
+   53,
+   57
+  ],
+  [
+   69,
+   73
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "b8b9",
+    "f8e8"
+   ],
+   "text": [
+    "Thử đẩy tốt xuống đáy luôn, Tốt 8 tiến 1.",
+    "Tướng đen ra giữa, Tướng 6 bình 5, và phần hơn của Đỏ tan gần hết."
+   ],
+   "back": "Một bước xuống, đi luôn cả ván thắng."
+  },
+  "9": {
+   "line": [
+    "e0f0",
+    "c5e7"
+   ],
+   "text": [
+    "Đỏ nhắm Sĩ luôn, Pháo 5 bình 4.",
+    "Tượng đen vào giữa trước, Tượng 3 thoái 5, máy vẫn thấy chiếu bí."
+   ],
+   "back": "Chiếu trước một nước thì gọn hơn."
+  },
+  "13": {
+   "line": [
+    "f0f1",
+    "i7g9"
+   ],
+   "text": [
+    "Đỏ chần chừ, Pháo 4 tiến 1.",
+    "Đen có thêm một nhịp, Tượng 9 thoái 7, mà cũng không cứu nổi."
+   ],
+   "back": "Món đã chín thì ăn cho nóng."
+  },
+  "21": {
+   "line": [
+    "f2e2",
+    "e8e9"
+   ],
+   "text": [
+    "Đỏ chờ một nước, Tướng 4 bình 5.",
+    "Tướng đen lùi xuống trước, Tướng 5 thoái 1, đỡ bị dí sát."
+   ],
+   "back": "Tốt vào ngay lúc này là đẹp nhất."
+  },
+  "35": {
+   "line": [
+    "d7d3",
+    "f8e8"
+   ],
+   "text": [
+    "Đi y hệt bàn trước, Pháo 6 thoái 4.",
+    "Tướng đen cũng ra giữa, Tướng 6 bình 5, mà máy chấm vẫn sát mức hòa."
+   ],
+   "back": "Cùng một nước Pháo, tốt khác chỗ thì kết quả cũng khác."
+  },
+  "45": {
+   "line": [
+    "d0d1",
+    "e7c5"
+   ],
+   "text": [
+    "Đỏ nhích Pháo, Pháo 6 tiến 1.",
+    "Đen đi Tượng thoải mái, Tượng 5 tiến 3."
+   ],
+   "back": "Không ép được ai, thì nước nào cũng vậy."
+  },
+  "53": {
+   "line": [
+    "c9d9",
+    "e8d8"
+   ],
+   "text": [
+    "Đỏ cho tốt đi tiếp vào, Tốt 7 bình 6.",
+    "Tướng đen bước tới dòm ngay, Tướng 5 bình 4, con tốt thành mồi."
+   ],
+   "back": "Tốt lụt đứng đâu cũng dễ bị bắt."
+  },
+  "61": {
+   "line": [
+    "f2e2",
+    "c5e7"
+   ],
+   "text": [
+    "Đỏ đưa Tướng vào giữa, Tướng 4 bình 5.",
+    "Đen che lại, Tượng 3 thoái 5, vẫn kín như cũ."
+   ],
+   "back": "Thiếu một quân khóa ô trên, thử gì cũng thế."
+  },
+  "71": {
+   "line": [
+    "f2f1",
+    "i7g5"
+   ],
+   "text": [
+    "Đỏ cố giữ con tốt, Tướng 4 thoái 1.",
+    "Đen cứ đi Tượng, Tượng 9 tiến 7, chẳng ngán gì con tốt ấy."
+   ],
+   "back": "Giữ mà không dùng được, thì đem đổi."
+  }
+ }
 }

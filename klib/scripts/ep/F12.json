@@ -6,14 +6,72 @@
  "prefix": [],
  "fen": "4k4/3Pa4/9/3c5/9/9/9/5A3/9/3K1A1C1 w - - 0 1",
  "survey": [
-  1
+  1,
+  37,
+  77
  ],
  "alternatives": {
-  "1": "d0d1"
+  "1": "d0d1",
+  "37": "e5g6",
+  "77": "a0e0"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Nhường lượt",
+  "1": "Tới lượt là cái họa",
+  "5": "Khóa nốt lối thoát",
+  "8": "Đen tự mở cửa",
+  "11": "Chỉ còn khẩu Pháo",
+  "19": "Kéo cưa",
+  "33": "Mời ăn Pháo",
+  "36": "Mã và một Sĩ",
+  "39": "Ô ấy của Mã",
+  "47": "Vừa đánh vừa chờ",
+  "59": "Dừng tay giữa chừng",
+  "69": "Tướng đen một mình",
+  "75": "Thắng bằng nước chờ",
+  "76": "Pháo và đôi Sĩ",
+  "81": "Tướng làm ngòi",
+  "91": "Khóa lộ giữa",
+  "98": "Tướng đơn phải đi",
+  "107": "Hai câu tự hỏi"
  },
- "windows": [],
- "branches": {}
+ "windows": [
+  [
+   9,
+   9
+  ],
+  [
+   33,
+   35
+  ],
+  [
+   39,
+   43
+  ],
+  [
+   53,
+   57
+  ],
+  [
+   79,
+   83
+  ],
+  [
+   107,
+   107
+  ]
+ ],
+ "branches": {},
+ "more": [
+  {
+   "source": "f12b",
+   "fen": "3ak4/4a4/9/9/4N4/9/9/9/4K4/3A5 w - - 0 1",
+   "opening": "thế thứ hai do kênh tự soạn, Đỏ còn Mã và một Sĩ, Đen còn đôi Sĩ, đến lượt Đỏ đi"
+  },
+  {
+   "source": "f12c",
+   "fen": "2b2a3/4k4/9/9/9/9/9/3A5/4A4/C4K3 w - - 0 1",
+   "opening": "thế thứ ba do kênh tự soạn, Đỏ còn Pháo và đôi Sĩ, Đen còn một Sĩ một Tượng, đến lượt Đỏ đi"
+  }
+ ]
 }
