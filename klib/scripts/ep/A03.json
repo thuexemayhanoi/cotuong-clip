@@ -113,6 +113,117 @@
    173
   ]
  ],
- "branches": {},
+ "branches": {
+  "1": {
+   "line": [
+    "g1f1",
+    "h6h0"
+   ],
+   "text": [
+    "Đen mà ham đường ngắn, đẩy Tốt 7 bình 6 ngay.",
+    "Đỏ có Xe 2 thoái 6 về thẳng đáy đỡ đòn, còn đường chiếu bí của Đỏ vẫn nguyên, Đỏ hơn xa."
+   ],
+   "back": "Nước hay mà đi sai lúc thì thành nước thua."
+  },
+  "5": {
+   "line": [
+    "d7b7",
+    "f8f4"
+   ],
+   "text": [
+    "Đen mà ăn Xe trước, đi Xe 4 bình 2.",
+    "Đỏ có Pháo 4 thoái 4 quay về đánh, dù vừa mất Xe mà Đỏ vẫn hơn rất nhiều."
+   ],
+   "back": "Giữ nước chiếu trong tay quý hơn ăn một chiếc Xe."
+  },
+  "11": {
+   "line": [
+    "g8g1",
+    "f1e1"
+   ],
+   "text": [
+    "Đen mà chưa ăn lại, lao Xe 7 tiến 7.",
+    "Đỏ có Pháo 4 bình 5 vào giữa, Xe với Pháo cùng ép, Đen vỡ trận."
+   ],
+   "back": "Địch vừa vào tận cung thì phải bắt ngay."
+  },
+  "24": {
+   "line": [
+    "c4e2",
+    "g8g2"
+   ],
+   "text": [
+    "Đỏ mà lo thủ trước, đi Tượng 7 thoái 5.",
+    "Đen có Xe 7 tiến 6 xuống sát cung Đỏ, mà con Tượng đen vẫn còn sống."
+   ],
+   "back": "Ăn được thì ăn, đỡ sau cũng kịp."
+  },
+  "38": {
+   "line": [
+    "c6h6",
+    "h0g0"
+   ],
+   "text": [
+    "Đỏ mà không quay lại đáy, đi Xe 7 bình 2.",
+    "Đen có Pháo 8 bình 7 né đi, khẩu Pháo đỏ ở góc đứng một mình không có việc."
+   ],
+   "back": "Xe về đáy thì Pháo mới có ngòi."
+  },
+  "53": {
+   "line": [
+    "d3d4",
+    "c8c9"
+   ],
+   "text": [
+    "Đen mà thu quân về thủ, đi Xe 4 thoái 1.",
+    "Đỏ lại Xe 7 tiến 1 chiếu từ đáy, quyền đi trước vẫn nằm trong tay Đỏ."
+   ],
+   "back": "Muốn giành lại nhịp thì phải chiếu trả."
+  },
+  "88": {
+   "line": [
+    "g2h2",
+    "g5g1"
+   ],
+   "text": [
+    "Đỏ mà chạy Pháo ngay, đi Pháo 3 bình 2.",
+    "Đen có Xe 7 tiến 4 chiếu xuống tận sườn, cung Đỏ lại rối lên."
+   ],
+   "back": "Chiếu trước một nước thì mới rảnh tay về đỡ."
+  },
+  "100": {
+   "line": [
+    "h7i7",
+    "b4f4"
+   ],
+   "text": [
+    "Đỏ mà bỏ qua con Sĩ, dạt Xe 2 bình 1.",
+    "Đen có Pháo 2 bình 6 ngắm đúng lộ Tướng đỏ, Đen thành bên hơn."
+   ],
+   "back": "Mất Pháo rồi thì phải lấy lại bằng được con Sĩ."
+  },
+  "114": {
+   "line": [
+    "f3h3",
+    "i0i7"
+   ],
+   "text": [
+    "Đỏ mà ăn tốt luôn, đi Xe 4 bình 2.",
+    "Đen có Pháo 9 thoái 7 về nhà ngay, sớm hơn trong ván thật mấy nhịp."
+   ],
+   "back": "Chiếu trước rồi ăn sau, tốt vẫn không chạy đi đâu."
+  },
+  "121": {
+   "line": [
+    "g1g7",
+    "b6c6"
+   ],
+   "text": [
+    "Đen mà thôi chiếu sớm, rút Xe 7 thoái 6.",
+    "Đỏ có Tốt 8 bình 7 đi vào, thế cờ cũng không khác bao nhiêu."
+   ],
+   "back": "Chiếu thêm mấy nước chỉ để thử lòng nhau."
+  }
+ },
  "pool": "101-63"
 }
