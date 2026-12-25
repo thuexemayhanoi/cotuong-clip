@@ -60,6 +60,117 @@
    192
   ]
  ],
- "branches": {},
+ "branches": {
+  "12": {
+   "line": [
+    "a6a5",
+    "h2f2"
+   ],
+   "text": [
+    "Đen mà chưa vội ăn, đi Tốt 1 tiến 1.",
+    "Đỏ có Pháo 2 bình 4 kịp thêm một nhịp ra quân, Đen vẫn hơn nhưng bớt đi một chút."
+   ],
+   "back": "Đối phương thiếu người canh thì phải lấy ngay."
+  },
+  "19": {
+   "line": [
+    "h4h2",
+    "a8d8"
+   ],
+   "text": [
+    "Đỏ mà không ăn Mã, lùi Xe 2 thoái 2.",
+    "Đen có Xe 1 bình 4, lại thêm một quân ra trận, khoảng cách càng lúc càng xa."
+   ],
+   "back": "Đang chậm nhịp thì càng không được bỏ quân."
+  },
+  "31": {
+   "line": [
+    "c6b6",
+    "g5g4"
+   ],
+   "text": [
+    "Đỏ mà đi Xe 7 bình 8, nhìn vào cánh trái của Đen.",
+    "Đen có Tốt 7 tiến 1 qua sông, hai bên cùng đánh, Đỏ đỡ kém hơn đôi chút."
+   ],
+   "back": "Xích Long thì chọn ăn tốt cho chắc tay."
+  },
+  "39": {
+   "line": [
+    "g0i2",
+    "d2b3"
+   ],
+   "text": [
+    "Đỏ mà quên ăn lại, đi Tượng 3 tiến 1.",
+    "Đen có Mã 4 thoái 2 nhảy ra ngon lành, Đỏ mất trắng một khẩu Pháo!"
+   ],
+   "back": "Quân địch vào tận cung thì phải bắt ngay."
+  },
+  "49": {
+   "line": [
+    "g0i2",
+    "g4g2"
+   ],
+   "text": [
+    "Đỏ mà nhầm tay, đi Tượng 3 tiến 1.",
+    "Đen có Xe 7 tiến 2 chạy thoát, Đỏ kém hẳn một chiếc Xe, coi như xong ván."
+   ],
+   "back": "Đổi Xe thì phải đổi cho trọn."
+  },
+  "69": {
+   "line": [
+    "e2b2",
+    "b3b2"
+   ],
+   "text": [
+    "Đỏ mà ăn Pháo ngay, đi Pháo 5 bình 8.",
+    "Đen có Xe 2 tiến 1 ăn lại, hai bên cũng gần như thế này, nhưng Đỏ chưa bắt được con Sĩ nào."
+   ],
+   "back": "Chiếu trước để lấy thêm chút lời, rồi mới đổi."
+  },
+  "79": {
+   "line": [
+    "f9f6",
+    "b2b0"
+   ],
+   "text": [
+    "Đỏ mà thôi chiếu, về luôn Xe 4 thoái 3.",
+    "Đen có Xe 2 tiến 2 chiếu ở đáy, thế cờ vẫn y như trong ván thật."
+   ],
+   "back": "Chiếu thêm một nước chỉ để chắc ăn."
+  },
+  "106": {
+   "line": [
+    "a8a7",
+    "c8c5"
+   ],
+   "text": [
+    "Đen mà giữ nhà, đi Pháo 1 tiến 1.",
+    "Đỏ có Xe 7 thoái 3 ăn con Tượng đứng lẻ ngoài bờ sông, ván cờ gần hòa ngay."
+   ],
+   "back": "Cho nên Đen phải chiếu để giữ thế chủ động."
+  },
+  "158": {
+   "line": [
+    "f9e9",
+    "d2e1"
+   ],
+   "text": [
+    "Đen mà ngừng chiếu, đưa Tướng 6 bình 5.",
+    "Đỏ có Sĩ 6 thoái 5 khép kín cung, Đen lại càng khó tìm đường vào."
+   ],
+   "back": "Chiếu hay không chiếu, bức tường vẫn đứng."
+  },
+  "191": {
+   "line": [
+    "d2c2",
+    "e8d7"
+   ],
+   "text": [
+    "Đỏ mà tiếc Xe, né sang Xe 6 bình 7.",
+    "Đen có Sĩ 5 tiến 4 làm ngòi mới, Pháo lại chiếu, Xe Pháo phối hợp thì Đỏ nguy to."
+   ],
+   "back": "Bỏ Xe lấy Pháo mới là đường sống."
+  }
+ },
  "pool": null
 }
