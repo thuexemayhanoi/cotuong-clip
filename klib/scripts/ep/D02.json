@@ -36,19 +36,194 @@
   1
  ],
  "alternatives": {
-  "1": "f3e3"
+  "1": "f7f2",
+  "3": "",
+  "5": "",
+  "59": "",
+  "117": "",
+  "81": "",
+  "92": "",
+  "104": ""
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Hai cách đổi quân",
+  "3": "Đuổi quân thứ hai",
+  "7": "Gỡ lại số tốt",
+  "12": "Đỏ gom quân",
+  "24": "Đếm quân làm việc",
+  "28": "Con Mã sót lại",
+  "36": "Vật che hóa ngòi",
+  "41": "Mã liều mạng",
+  "50": "Đỏ lại muốn đổi",
+  "56": "Đổi thêm lần nữa",
+  "62": "Đường cũ đi lại",
+  "68": "Pháo lùi để bắn",
+  "81": "Đen chống đỡ dẻo",
+  "92": "Đen hết tốt",
+  "104": "Mã vào góc cung",
+  "112": "Hai Pháo một cánh",
+  "118": "Ba câu trả lời"
  },
- "windows": [],
- "branches": {},
- "pool": "101-36",
- "pair": {
-  "1": [
-   "f3h3",
-   "f3e3"
+ "windows": [
+  [
+   1,
+   2
+  ],
+  [
+   28,
+   32
+  ],
+  [
+   36,
+   41
+  ],
+  [
+   51,
+   52
+  ],
+  [
+   72,
+   74
+  ],
+  [
+   114,
+   118
   ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "f7f2",
+    "h3f3"
+   ],
+   "text": [
+    "Đổi Pháo lấy Mã trước, đi Pháo 6 tiến 5.",
+    "Đỏ đáp Xe 2 bình 4, ăn luôn chiếc Xe, Đen sụp hẳn."
+   ],
+   "back": "Thứ tự sai một nhịp là mất cả Xe."
+  },
+  "3": {
+   "line": [
+    "i7g8",
+    "a0d0"
+   ],
+   "text": [
+    "Đen mà lo dàn quân, đi Mã 9 thoái 7.",
+    "Đỏ có Xe 9 bình 6, ra Xe ngay, Đỏ hơn rõ rệt."
+   ],
+   "back": "Huyền Cơ chọn đuổi Mã trước."
+  },
+  "5": {
+   "line": [
+    "e8e3",
+    "a0d0"
+   ],
+   "text": [
+    "Đen có thể bắn tốt giữa, Pháo 5 tiến 5.",
+    "Đỏ đáp Xe 9 bình 6, được Xe ra trận, Đen lại khó thêm."
+   ],
+   "back": "Vì thế Đen dùng Xe đi gặt tốt."
+  },
+  "28": {
+   "line": [
+    "a7c6",
+    "f7f1"
+   ],
+   "text": [
+    "Đỏ mà rút Mã về, đi Mã 9 thoái 7.",
+    "Đen có Pháo 6 tiến 6, xộc sâu vào nhà Đỏ, thế cờ nghiêng sang Đen."
+   ],
+   "back": "Cơ hội tới tay thì phải nhảy."
+  },
+  "32": {
+   "line": [
+    "h4h7",
+    "e5e6"
+   ],
+   "text": [
+    "Đỏ mà vội dùng Pháo kia, đi Pháo 2 tiến 3.",
+    "Đen kịp Pháo 5 thoái 1, phần hơn của Đỏ hụt đi quá nửa."
+   ],
+   "back": "Chiếu đúng cột mới giữ được nhịp."
+  },
+  "41": {
+   "line": [
+    "e3h3",
+    "h5d5"
+   ],
+   "text": [
+    "Đen mà chạy Xe, đi Xe 5 bình 8.",
+    "Đỏ có Pháo 2 bình 6, Mã đen vẫn mất, Đen còn khổ hơn."
+   ],
+   "back": "Đằng nào cũng mất, thì phải đổi lấy chút gì."
+  },
+  "51": {
+   "line": [
+    "e2c2",
+    "e4e6"
+   ],
+   "text": [
+    "Đen mà né đổi, đi Xe 5 bình 3.",
+    "Đỏ có Xe 5 tiến 2, ăn luôn khẩu Pháo giữa, Đen càng nguy."
+   ],
+   "back": "Không muốn đổi cũng phải đổi."
+  },
+  "52": {
+   "line": [
+    "c5d7",
+    "f7d7"
+   ],
+   "text": [
+    "Đỏ mà quên đòi Xe, đi Mã 7 tiến 6, ăn Mã.",
+    "Đen có Pháo 6 bình 4, ăn lại, phần hơn của Đỏ chỉ còn một nửa."
+   ],
+   "back": "Đòi Xe trước đã, việc khác tính sau."
+  },
+  "59": {
+   "line": [
+    "i4h4",
+    "f6f4"
+   ],
+   "text": [
+    "Đen mà đẩy tốt trước, đi Tốt 9 bình 8.",
+    "Đỏ kịp Pháo 4 thoái 2, rút ngòi, con Mã thoát thân."
+   ],
+   "back": "Cho nên Đen phải ăn liền."
+  },
+  "81": {
+   "line": [
+    "f6i6",
+    "f4d4"
+   ],
+   "text": [
+    "Đen mà đưa Pháo ra biên, đi Pháo 6 bình 9.",
+    "Đỏ đáp Pháo trước bình 6, hai Pháo chia hai lộ, Đen nguy hơn hẳn."
+   ],
+   "back": "Bắn con Sĩ thì ít ra còn được chút vốn."
+  },
+  "103": {
+   "line": [
+    "h7h5",
+    "g5e6"
+   ],
+   "text": [
+    "Đen mà dòm Mã, đi Pháo 8 tiến 2.",
+    "Đỏ có Mã 3 tiến 5, nhảy thẳng vào giữa, Đỏ hơn thêm nữa."
+   ],
+   "back": "Huyền Cơ chọn về che trung lộ."
+  },
+  "117": {
+   "line": [
+    "c9a7",
+    "h2h8"
+   ],
+   "text": [
+    "Đen mà cố chờ, đi Tượng 3 tiến 1.",
+    "Đỏ vẫn Pháo 2 tiến 6, chiếu hết như thường."
+   ],
+   "back": "Lưới đã khép, chạy đâu cũng vậy."
+  }
  },
+ "pool": "101-36",
  "nodes": 1000000
 }

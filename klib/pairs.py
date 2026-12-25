@@ -91,6 +91,7 @@ def judge(code, A, B, x, y):
     if code == "b07":
         same = next((v[1] for v in y if v[0] == x[0][0]), -999)
         ok = x[0][1] >= 300 and x[1][1] <= x[0][1] - 200 and y[0][0] != x[0][0] and y[0][1] >= 250 and same <= y[0][1] - 250
+        ok = ok and not any(board(f).get(v[0][0][2:], "p") in "rnc" for f, v in ((A, x), (B, y)))  # nước giải không phải ăn quân lớn treo sẵn
     elif code == "b15":
         ok = x[0][1] >= 350 and y[0][1] >= 350 and not board(A).get(x[0][0][2:]) and not board(B).get(y[0][0][2:])
     else:
