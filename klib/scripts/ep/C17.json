@@ -16,9 +16,50 @@
  ],
  "alternatives": {},
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Một Xe đi ba nước",
+  "5": "Món nợ sinh lời",
+  "12": "Tốt không người canh",
+  "20": "Xe đen vào sân",
+  "31": "Hai bên châm lửa",
+  "43": "Đỏ tìm đường gỡ",
+  "47": "Đổi bớt Xe",
+  "64": "Pháo đen ngắm Mã",
+  "69": "Chiếu để câu giờ",
+  "85": "Đen hết tốt",
+  "98": "Chiếu từ góc bể",
+  "120": "Rượt nhau dọc thành",
+  "144": "Hết sạch tốt",
+  "167": "Tướng nép sau Xe",
+  "190": "Bỏ Xe lấy Pháo",
+  "218": "Một Xe trước tường",
+  "271": "Ba nước đắt giá"
  },
- "windows": [],
+ "windows": [
+  [
+   16,
+   19
+  ],
+  [
+   31,
+   33
+  ],
+  [
+   47,
+   49
+  ],
+  [
+   68,
+   73
+  ],
+  [
+   77,
+   80
+  ],
+  [
+   190,
+   192
+  ]
+ ],
  "branches": {},
  "pool": null
 }
