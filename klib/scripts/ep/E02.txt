@@ -1,0 +1,197 @@
+0|A|Hai khẩu Pháo đỏ trên lộ giữa, và đúng một câu hỏi, Trùng Pháo cần mấy ngòi để chiếu?
+0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, thế cờ do kênh tự soạn.
+0|B|Đen có Xe, Đỏ chỉ có hai Pháo, vậy mà đi đúng một nước là chiếc Xe ấy bay màu!
+1|C|Hỏa Ấn Trung Tâm! Pháo 4 bình 5, hai khẩu Pháo đỏ thẳng hàng, chiếu Tướng ngay nước đầu!
+1|A|Nhắc lại luật một câu, Pháo muốn ăn quân hay chiếu Tướng thì giữa đường phải có đúng một quân làm ngòi.
+1|A|Khẩu Pháo trước nhìn thẳng vào Tướng, giữa hai bên trống trơn, nên nó chưa hề chiếu.
+1|A|Khẩu Pháo sau mới là khẩu đang bắn, và ngòi của nó chính là khẩu Pháo trước.
+1|A|Đếm trên lộ giữa nhé, từ Pháo sau lên tới Tướng có đúng một quân, vậy là chiếu.
+1|B|Không ngòi thì câm, một ngòi thì nổ, vậy hai ngòi thì sao?
+1|A|Đen chỉ có 3 nước để đỡ, hai nước chạy Tướng sang hai bên, và một nước đưa tốt vào giữa.
+2|B|Tốt 4 bình 5, Huyền Cơ đẩy con tốt vào đúng khe giữa hai khẩu Pháo đỏ!
+2|A|Bây giờ đếm lại, từ Pháo sau lên Tướng có hai quân, con tốt đen và khẩu Pháo trước.
+2|A|Hai ngòi là quá nhiều, Pháo chỉ nhảy qua được một quân, nên nước chiếu lập tức tắt.
+2|A|Đó là cách chống Trùng Pháo hay dùng nhất, nhét thêm một quân vào khe giữa hai khẩu.
+2|A|Khe ấy có được là vì hai khẩu Pháo đứng xa nhau, ở giữa còn thừa hai ô trống.
+2|B|Cửa tưởng đã đóng, nhưng Xích Long còn cầm một chìa khóa nữa!
+2|C|Hai quân chắn ngang nòng súng, tiếng nổ tắt ngấm trên lộ giữa!
+3|C|Long Giá Dẫn Pháo! Pháo trước tiến 3, nhảy qua đầu Tướng, ăn tươi chiếc Xe đen!
+3|A|Lần này khẩu Pháo trước lấy chính Tướng đen làm ngòi, nhảy qua đúng một quân để ăn Xe.
+3|A|Và cùng lúc, nó vừa rời chỗ cũ, nên trên lộ giữa bớt đi một ngòi.
+3|A|Từ Pháo sau tới Tướng chỉ còn con tốt đen, hai ngòi rút xuống một, nước chiếu lại bật sáng.
+3|C|Chính con tốt vào đỡ đòn, giờ lại thành ngòi nổ cho Pháo đỏ!
+3|A|Tướng đen cũng không ăn lại được, vì bước vào ô ấy vẫn nằm trong đường bắn của Pháo sau.
+3|A|Đỏ còn 2 pháo, 2 sĩ, Đen còn 1 tượng, 2 tốt, một nước mà đổi hẳn cán cân.
+4|B|Tướng 5 bình 6, Tướng đen né khỏi lộ giữa, bỏ lại chiếc Xe vừa mất.
+4|A|Vậy câu hỏi đầu tiên đã có đáp án, Trùng Pháo chiếu khi có đúng một ngòi, không hơn, không kém.
+4|A|Nhưng còn một câu khó hơn, hai Pháo với hai Sĩ, không Xe không Mã, thì làm sao chiếu hết?
+5|A|Pháo sau bình 8, Đỏ rút Pháo sau đi trước, vì con tốt đen đứng sát đó, chỉ chực ăn.
+5|A|Pháo đứng sát tốt địch là chỗ kém nhất, sát nhau thì không có ngòi để bắn lại.
+5|B|Hai Pháo tay không, phải đi tìm giá súng cho riêng mình!
+6|B|Tốt 9 tiến 1, con tốt biên lên đường, Đen đặt hết hy vọng vào hai con tốt.
+6|A|Đen không còn quân mạnh để công, nhưng hai con tốt qua sông vẫn có thể quấy cung đỏ.
+7|A|Pháo 5 thoái 4, khẩu Pháo kia cũng rút về, ở sâu trong đất địch mà thiếu ngòi thì không bắn được ai.
+7|A|Càng ít quân thì càng hiếm ngòi, nên người chơi cờ hay dặn nhau, cờ tàn thì Pháo nên về nhà.
+7|B|Tiếng trống thu quân vang lên, hai khẩu Pháo lần lượt lui về!
+8|B|Tượng 3 tiến 5, Tượng đen về giữa, cản bớt lộ trung tâm.
+8|A|Con Tượng ấy là quân phòng thủ cuối cùng của Đen, còn nó thì Tướng đen còn chỗ dựa.
+9|A|Pháo 5 bình 9, Đỏ đưa Pháo ra biên, nhường lộ giữa lại cho Tướng và Sĩ làm việc.
+10|B|Tốt 5 bình 4, con tốt đen dạt sang cạnh, mắt vẫn dòm vào cung đỏ.
+11|A|Sĩ 5 tiến 4, Đỏ đưa Sĩ lên góc trên của cung, chư vị nhớ con Sĩ này, về sau nó là nhân vật chính.
+11|A|Sĩ đứng ở góc thì Pháo ở phía dưới có thể mượn nó làm ngòi để bắn dọc lộ bên.
+12|B|Tướng 6 thoái 1, Tướng đen lùi lại, tìm một chỗ kín gió hơn.
+13|A|Pháo 8 tiến 1, Pháo đỏ nhích lên ngang hàng với con tốt đen, nhưng giữa hai bên thiếu ngòi nên chưa ăn được.
+14|B|Tốt 4 bình 3, con tốt không chạy mà xông thẳng tới, áp sát khẩu Pháo!
+14|A|Chư vị thấy chưa, áp sát Pháo là mẹo rất hay của con tốt, vì lại gần thì Pháo hết võ.
+15|A|Pháo 8 thoái 3, Đỏ lùi thẳng về hàng đáy, đúng lời dặn cũ, Pháo về nhà.
+15|B|Một con tốt nhỏ, đuổi cả khẩu Pháo chạy thục mạng!
+16|B|Tốt 9 tiến 1, con tốt biên đã sang tới bờ sông bên kia.
+17|A|Tướng 5 tiến 1, Đỏ đưa cả Tướng ra làm việc, và đây là chỗ hay nhất của tàn cuộc Pháo.
+17|A|Khi hết Xe hết Mã, Tướng và Sĩ không chỉ để phòng thủ, mà còn là ngòi cho Pháo.
+17|B|Vua mà cũng phải ra trận, vì trong tay đã hết tướng tài!
+18|B|Tốt 9 bình 8, qua sông rồi thì con tốt được đi ngang, nó rẽ ngay vào trong.
+19|A|Pháo 8 bình 5, Pháo đỏ vào giữa, nấp ngay sau lưng Tướng mình.
+19|A|Đếm ngòi nào, từ Pháo lên con Tượng đen ở giữa có đúng một quân, chính là Tướng đỏ.
+19|B|Tướng đứng trước, Pháo nằm sau, ngai vàng hóa thành bệ phóng!
+20|B|Tượng 5 tiến 3, Tượng đen thấy động, vội nhảy khỏi lộ giữa.
+21|A|Tướng 5 tiến 1, Tướng đỏ lên tận nóc cung, chỗ cao nhất mà Tướng được phép đứng.
+21|A|Đứng đó còn thêm một cái lợi, hai Tướng không được nhìn thẳng mặt nhau, nên Tướng đen khó về giữa.
+21|B|Ánh mắt nhà vua quét dọc bàn cờ, bên kia không ai dám ngẩng đầu!
+22|B|Tốt 8 bình 7, con tốt kia nhích thêm một ô, lầm lũi áp sát.
+23|A|Pháo 5 tiến 1, Pháo nhích lên sát lưng Tướng, vẫn giữ nguyên đúng một ngòi.
+24|B|Tượng 3 thoái 5, Tượng đen quay về đúng chỗ cũ, cứ như tự đi vào lưới.
+24|A|Đen đâu có muốn thế, nhưng những nước khác máy thấy còn tệ hơn, đó là cái khổ của bên kém quân.
+25|C|Pháo 5 tiến 6! Pháo đỏ nhảy qua đầu Tướng mình, nuốt gọn con Tượng đen!
+25|A|Ngòi là Tướng đỏ, đích là Tượng đen, từ đầu tới giờ vẫn chỉ là chuyện đếm cho đủ một.
+25|A|Đỏ còn 2 pháo, 2 sĩ, Đen chỉ còn 2 tốt, không còn một quân nào để che Tướng.
+25|C|Tấm khiên cuối cùng của Huyền Cơ vỡ vụn ngay giữa cung!
+25|C|Nhà vua đứng yên, đạn bay qua đầu, trúng đích không lệch một ly!
+26|B|Tốt 7 bình 6, hai con tốt đen khép dần về hai bên Tướng đỏ.
+27|A|Tướng 5 bình 6, Tướng đỏ dời sang bên, chủ động ra gặp con tốt.
+28|C|Tốt 3 bình 4! Con tốt liều mạng áp sát, chiếu thẳng vào Tướng đỏ!
+28|A|Con tốt đứng ngay trước mặt, nhưng ở ngoài cung, nên Tướng đỏ không bước ra ăn được.
+28|C|Không còn gì để mất, con tốt thí mạng gõ cửa hoàng cung!
+29|A|Tướng 6 thoái 1, Tướng đỏ lùi một bước là thoát, con tốt mà theo vào cung thì sẽ bị ăn ngay.
+30|B|Tốt 6 bình 5, con tốt còn lại vào giữa, hai con đứng chéo nhau canh trước cửa cung.
+31|A|Pháo 5 bình 2, Pháo đỏ rời đất địch, đi đường vòng để về nhà.
+32|B|Tốt 5 bình 6, con tốt lại quay ra, Đen hết nước hay nên đành đi tới đi lui.
+33|A|Sĩ sau tiến 5, con Sĩ thứ hai lên giữa cung, bộ ngòi của Đỏ bắt đầu vào vị trí.
+33|A|Một Sĩ ở giữa lo cho lộ giữa, một Sĩ ở góc lo cho lộ bên, chư vị nhớ hình này nhé.
+34|B|Tướng 6 bình 5, Tướng đen về giữa, nhìn quanh không thấy ai bên cạnh.
+35|A|Pháo 2 thoái 7, khẩu Pháo thứ nhất về tới hàng đáy bên mình.
+35|A|Tới đây máy báo đã nhìn thấy chiếu bí, phần còn lại chỉ là đi cho đúng thứ tự.
+35|B|Sợi dây thòng lọng bắt đầu siết, chậm mà chắc!
+36|B|Tướng 5 bình 4, Tướng đen lách sang lộ bên, tránh khẩu Pháo sắp vào giữa.
+37|A|Pháo 9 thoái 4, khẩu Pháo thứ hai cũng về đáy, cả hai đã ở nhà đúng như lời dặn.
+38|B|Tướng 4 thoái 1, Tướng đen lùi sát đáy cung của mình.
+39|A|Pháo 9 bình 6, Pháo chui xuống dưới chân Tướng, lại mượn Tướng đỏ làm ngòi.
+39|A|Trên lộ này, ngay sau Tướng đỏ là con tốt đen, nghĩa là con tốt đã nằm trong đường bắn.
+40|B|Tốt 6 bình 5, con tốt kia chạy vòng quanh, nhưng không cứu được bạn.
+41|A|Pháo 2 bình 5, khẩu thứ hai chiếm lộ giữa, nằm dưới con Sĩ giữa, họng súng chĩa vào con tốt vừa chạy tới.
+42|B|Tốt 5 bình 6, vừa thấy họng Pháo, con tốt giữa vội tránh ra.
+43|B|Pháo 6 tiến 3, Pháo đỏ nhảy qua Tướng, nhổ luôn con tốt gan lì vừa chiếu lúc nãy!
+43|A|Đen chỉ còn 1 tốt, và con tốt ấy cũng chẳng còn ai đỡ lưng.
+44|B|Tốt 6 tiến 1, con tốt cuối cùng lao xuống, dòm vào con Sĩ góc.
+44|A|Con Sĩ góc đang được con Sĩ giữa đỡ, nên lời dọa ấy chưa có trọng lượng.
+45|A|Sĩ 5 tiến 6, con Sĩ giữa lại bước sang bên, nhìn qua tưởng như Đỏ tự phá thế trận của mình.
+45|A|Thật ra nó tạm nhường chỗ, để lát nữa quay về đúng lúc, và lúc quay về mới là lúc nổ.
+46|B|Tướng 4 bình 5, Tướng đen bước vào giữa, chưa biết mình đang bước vào đâu.
+47|A|Pháo 6 bình 9, Pháo rời lộ ấy ra biên, trên lộ chỉ còn con Sĩ che trước mặt Tướng đỏ.
+47|A|Nhớ lấy con Sĩ đang che mặt này, vì nước sau nữa nó sẽ làm hai việc cùng một lúc.
+47|B|Cái bẫy đã giăng, chỉ còn chờ con mồi đứng yên!
+48|B|Tốt 6 bình 7, con tốt lảng ra, còn máy thì đã thấy chiếu bí rất gần.
+49|C|Sĩ 6 thoái 5! Con Sĩ lùi về giữa, và chính bước chân ấy châm lửa cho khẩu Pháo dưới đáy!
+49|A|Trước đó trên lộ giữa không có ngòi nào, Pháo đáy câm lặng, Sĩ vừa vào là đủ một.
+49|A|Cùng lúc Sĩ rời lộ bên, mặt Tướng đỏ lộ ra, nên Tướng đen không được chạy sang phía đó.
+49|C|Một bước chân, hai cánh cửa cùng sập xuống, Tướng đen chỉ còn 1 nước!
+50|B|Tướng 5 bình 6, Tướng đen chạy sang cánh cửa duy nhất còn mở.
+51|C|Pháo 5 bình 4! Pháo đổi lộ, mượn ngay con Sĩ góc làm ngòi, chiếu tiếp!
+51|A|Con Sĩ ấy lên góc từ lượt thứ sáu, tới giờ mới dùng, đó là lý do Đỏ để nó ở yên đấy.
+51|C|Vừa thoát lửa giữa thành, lại đâm đầu vào lửa bên hông!
+52|B|Tướng 6 bình 5, Tướng đen quay lại giữa, vì khẩu Pháo vừa rời khỏi đó.
+53|A|Pháo 9 thoái 3, khẩu Pháo kia về đáy, chuẩn bị lấp vào lộ giữa vừa bỏ trống.
+53|A|Một khẩu giữ lộ giữa, một khẩu giữ lộ bên, mỗi khẩu có một con Sĩ của riêng mình.
+54|B|Tốt 7 bình 6, con tốt cuối cùng lao vào lộ bên, đứng chắn ngay trước con Sĩ góc.
+54|A|Ý Đen là thêm một ngòi cho rối, nếu Tướng ra lộ ấy thì giữa Pháo và Tướng sẽ có tới hai quân.
+55|B|Pháo 4 tiến 3, Pháo nhảy qua Sĩ, ăn nốt con tốt cuối cùng!
+55|A|Đen giờ chỉ còn một mình Tướng, không Sĩ, không Tượng, không cả tốt.
+55|B|Bàn cờ đen giờ chỉ còn một ngai vàng trơ trọi!
+56|B|Tướng 5 tiến 1, vị Tướng cô đơn bước lên, nhìn đâu cũng thấy họng Pháo.
+57|B|Pháo 9 bình 5, chiếu! Ngòi vẫn là con Sĩ giữa, Tướng đen chỉ còn 1 nước tránh.
+57|A|Phía bên kia thì mặt Tướng đỏ đã chặn sẵn, nên Tướng đen chỉ chạy được về một phía.
+58|B|Tướng 5 bình 6, Tướng đen sang đúng lộ có khẩu Pháo kia đang đợi.
+59|A|Pháo 4 bình 3, Đỏ không vội, vì khẩu Pháo ấy đang đứng phía trên con Sĩ, trước mặt không có ngòi.
+59|A|Muốn mượn ngòi thì Pháo phải đứng phía sau ngòi, đứng phía trước là hỏng việc.
+60|B|Tướng 6 tiến 1, Đen chỉ còn biết đi lên đi xuống trên một lộ chật hẹp.
+61|A|Pháo 3 thoái 2, Pháo lùi xuống thấp hơn con Sĩ góc đúng một hàng.
+62|B|Tướng 6 thoái 1, Tướng đen lùi về, chờ một phép màu không tới.
+63|C|Pháo 3 bình 4! Pháo chui xuống dưới con Sĩ, một ngòi, một đích, chiếu hết!
+63|A|Lộ giữa có Pháo với Sĩ giữa, lộ bên có Pháo với Sĩ góc, Tướng đen không còn ô nào đứng được.
+63|A|Hai Pháo, hai Sĩ, mỗi cặp một ngòi, và ván đầu khép lại ở đó.
+63|C|Hai cột lửa dựng đứng hai bên, ngai vàng đen sụp xuống!
+64|A|Giờ sang thế thứ hai, cũng do kênh tự soạn, vẫn AI đấu AI, vẫn Đỏ đi trước.
+64|A|Khác ở chỗ lần này hai khẩu Pháo đỏ sẽ đứng sát nhau, không còn khe nào ở giữa.
+64|A|Chư vị thử nghĩ trước xem, không còn khe để chen quân vào, thì Đen đỡ bằng gì?
+64|A|Để ý thêm, Xe đen ngoài biên đang nằm ngay trước miệng Pháo, có con Sĩ làm ngòi sẵn.
+64|A|Nhưng Pháo chưa được ăn, vì nó đứng giữa hai Tướng, bỏ đi là hai Tướng nhìn thẳng mặt nhau, phạm luật.
+64|B|Miếng ngon trước mắt mà tay bị trói, Xích Long tháo dây bằng cách nào?
+65|C|Pháo 4 bình 5! Khẩu sau áp sát lưng khẩu trước, hai họng Pháo chồng lên nhau, chiếu!
+65|A|Ngòi vẫn là khẩu Pháo trước, vẫn đúng một quân ở giữa, nhưng lần này không có khe để chen.
+65|A|Nếu Đen chen quân vào giữa Pháo trước và Tướng thì sao, khi đó chính Pháo trước lại có ngòi, và vẫn là chiếu.
+65|A|Vậy chỉ còn cách chạy Tướng, đó là sức mạnh thật sự của Trùng Pháo đứng sát nhau.
+65|A|Đỏ còn được thêm một món, có Pháo sau đứng che, Pháo trước không còn bị trói nữa.
+66|B|Tướng 5 bình 4, Tướng đen buộc phải né, và chiếc Xe ngoài biên bị bỏ rơi.
+67|C|Pháo trước bình 1! Dây trói vừa đứt, Pháo đỏ nhảy qua con Sĩ, ăn luôn chiếc Xe!
+67|A|So hai thế mà xem, một bên ăn Xe trên lộ giữa, một bên ăn Xe ngoài biên, ý tưởng giống hệt nhau.
+67|A|Chiếu trước để ép Tướng, rồi mới lấy Xe, đối phương không có lấy một nhịp để cứu.
+67|C|Một tiếng nổ lệch sang biên, chiếc Xe không kịp quay đầu!
+68|B|Tướng 4 bình 5, Tướng đen quay về giữa, hy vọng dựa được vào con Tượng.
+69|A|Tướng 5 bình 6, Tướng đỏ sang lộ bên, đứng sau con Sĩ, lại chuẩn bị cái bẫy cũ.
+70|B|Tướng 5 thoái 1, Tướng đen lùi một bước, càng xa hai khẩu Pháo càng tốt.
+71|A|Pháo 5 thoái 1, Pháo xuống đáy, nhường ô giữa cung cho con Sĩ.
+71|A|Chư vị thấy quen chưa, Pháo ở đáy, Sĩ sắp vào giữa, y như đoạn cuối ván trước.
+72|B|Tốt 9 tiến 1, con tốt đen cắm đầu chạy, mong kịp sang sông gây rối.
+73|B|Sĩ 6 thoái 5, chiếu! Sĩ vừa vào giữa là Pháo đáy có ngòi, mặt Tướng đỏ cũng vừa lộ ra!
+73|A|Đúng một nước đi mà được hai việc, vừa cho Pháo ngòi, vừa khóa hẳn một bên cung.
+74|B|Tượng Bay Nghênh Kiếm! Tượng 3 tiến 5, Tượng đen bay vào giữa che cho Tướng.
+74|A|Thêm con Tượng là thành hai ngòi, nước chiếu tắt, Đen đỡ đúng bài.
+74|A|Nhưng đỡ xong thì chính nó nằm trong đường bắn, vì từ Pháo tới Tượng lại vừa đúng một ngòi.
+75|A|Tướng 6 tiến 1, Đỏ chưa ăn vội, đưa Tướng lên trước một bước.
+75|A|Con Tượng không chạy được đâu, nó rời giữa là Tướng đen lại bị chiếu, người chơi cờ gọi là bị ghim.
+75|B|Con mồi đã vào lưới, thợ săn chẳng việc gì phải vội!
+76|B|Tốt 9 tiến 1, con tốt tranh thủ lúc ấy sang sông.
+77|A|Tướng 6 tiến 1, Tướng đỏ lên nóc cung, nhường khoảng dưới cho hai khẩu Pháo đi lại.
+78|B|Tốt 9 bình 8, con tốt rẽ vào trong, tránh xa khẩu Pháo ngoài biên.
+79|C|Thám Hải Bằng Hỏa Tiễn! Pháo 5 tiến 7, từ tận đáy vút lên, nuốt con Tượng đang bị ghim!
+79|A|Đường bay ấy dài gần hết bàn cờ, mà ngòi thì vẫn chỉ là một con Sĩ nhỏ bé.
+79|A|Khẩu Pháo đang đứng sát Tướng đen, trông như dâng không, vậy Đen có nên ăn không?
+80|B|Tướng 5 thoái 1, Huyền Cơ không ăn, lùi sát đáy cung.
+80|A|Đen hiểu rằng chỉ một khẩu Pháo với hai con Sĩ cũng đủ hạ một vị Tướng không ai che.
+81|A|Pháo 1 thoái 2, lại bài quen thuộc, Pháo về đáy trước rồi mới nói chuyện chiếu.
+82|B|Tốt 8 bình 7, con tốt áp dần vào cung đỏ, hy vọng cuối cùng của Đen.
+83|A|Pháo 5 bình 3, khẩu Pháo trên rời lộ giữa, nhường lộ ấy cho khẩu Pháo dưới.
+84|B|Tốt 7 bình 6, con tốt đứng cùng lộ với con Sĩ góc, lại định làm ngòi thừa.
+85|B|Pháo 1 bình 5, chiếu! Pháo đáy vào giữa, con Sĩ giữa châm lửa thêm lần nữa.
+85|A|Từ đầu phim tới giờ, chư vị đếm xem con Sĩ giữa đã làm ngòi bao nhiêu lần rồi.
+86|B|Tướng 5 bình 6, Tướng đen lại phải chạy sang lộ bên.
+87|A|Pháo 3 thoái 6, khẩu kia xuống dưới, đúng như ván trước, phải ở sau ngòi mới bắn được.
+87|B|Hai khẩu Pháo đổi chỗ cho nhau nhịp nhàng như múa kiếm!
+88|B|Tốt 6 tiến 1, con tốt chen vào sát con Sĩ, che cho Tướng được thêm một nhịp.
+89|A|Pháo 3 bình 4, Pháo chui vào dưới con Sĩ góc, nhắm thẳng con tốt trước mặt.
+90|B|Tướng 6 tiến 1, Tướng đen bước lên, con tốt thì hết đường cứu.
+91|B|Pháo 4 tiến 2, Pháo nhảy qua Sĩ, ăn con tốt cuối cùng, Đen lại trơ trọi!
+92|B|Tướng 6 tiến 1, Tướng đen lên tới nóc cung, không còn chỗ lên nữa.
+93|A|Tướng 6 bình 5, Tướng đỏ về giữa, chặn lộ giữa bằng luật hai Tướng không được nhìn mặt.
+93|A|Có Tướng canh rồi, khẩu Pháo giữa được rảnh tay sang giúp bên cạnh.
+94|B|Tướng 6 thoái 1, Đen chỉ còn đi lên đi xuống trên đúng một lộ.
+95|A|Pháo 5 bình 4, khẩu Pháo thứ hai cũng vào lộ bên, hai Pháo cùng lộ, lại là Trùng Pháo.
+95|A|Đếm ngòi, giữa Pháo sau và Tướng đen có con Sĩ và khẩu Pháo trước, hai ngòi, nên chưa chiếu.
+95|A|Vậy muốn chiếu thì phải thêm một quân hay bớt một quân, chư vị đoán thử?
+96|B|Tướng 6 tiến 1, Huyền Cơ đi nước cuối cùng của mình.
+97|C|Pháo trước bình 7! Pháo trước bước sang bên, hai ngòi còn một, Pháo sau nổ, chiếu hết!
+97|A|Bớt một quân là chiếu, đúng bài học từ nước ăn Xe đầu phim.
+97|A|Tướng đen không sang giữa được vì mặt Tướng đỏ, lùi lại thì vẫn trong đường bắn, thế là hết cờ.
+97|A|Trả lời gọn câu hỏi, Trùng Pháo chiếu khi từ khẩu đang bắn tới Tướng có đúng một ngòi.
+97|A|Thiếu ngòi thì đưa quân vào, thừa ngòi thì rút bớt ra, và hai Pháo đứng sát nhau thì hết đường chen.
+97|B|Chư vị từng thắng ai bằng Trùng Pháo chưa, kể cho kênh nghe ở phần bình luận nhé!
+97|C|Một bước sang ngang mà long trời lở đất, thành đen đổ sập!

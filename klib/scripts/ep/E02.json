@@ -15,10 +15,188 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "2": "e7d7",
+  "4": "e3e2",
+  "80": "e8e7"
  },
- "windows": [],
- "branches": {}
+ "chapters": {
+  "0": "Trùng Pháo cần mấy ngòi?",
+  "2": "Nhét thêm một ngòi",
+  "3": "Bớt đi một ngòi",
+  "5": "Cờ tàn Pháo về nhà",
+  "11": "Con Sĩ lên góc",
+  "17": "Tướng làm bệ phóng",
+  "25": "Ăn Tượng giữa cung",
+  "33": "Bộ ngòi vào chỗ",
+  "43": "Nhổ con tốt gan lì",
+  "49": "Con Sĩ châm lửa",
+  "57": "Vây vị Tướng cô đơn",
+  "64": "Thế thứ hai",
+  "65": "Hai Pháo đứng sát",
+  "73": "Con Tượng bị ghim",
+  "79": "Pháo dâng tận miệng",
+  "85": "Chạy sang lộ bên",
+  "95": "Trùng Pháo lần cuối"
+ },
+ "windows": [
+  [
+   1,
+   3
+  ],
+  [
+   25,
+   28
+  ],
+  [
+   49,
+   51
+  ],
+  [
+   63,
+   67
+  ],
+  [
+   79,
+   79
+  ],
+  [
+   97,
+   97
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "e5e8",
+    "e7e8"
+   ],
+   "text": [
+    "Đỏ mà ham ăn Xe ngay, đi Pháo 5 tiến 3.",
+    "Tướng đen lùi lại ăn luôn khẩu Pháo, thế cờ về cân bằng."
+   ],
+   "back": "Phải mượn thêm khẩu Pháo sau đã."
+  },
+  "2": {
+   "line": [
+    "e7d7",
+    "e2e8"
+   ],
+   "text": [
+    "Đen mà né Tướng sang bên, đi Tướng 5 bình 4.",
+    "Pháo sau nhảy qua chính Pháo trước, ăn đứt chiếc Xe, Đen còn kém hơn."
+   ],
+   "back": "Nên Đen chọn cách chen quân vào."
+  },
+  "3": {
+   "line": [
+    "e2i2",
+    "e8a8"
+   ],
+   "text": [
+    "Đỏ mà đưa nhầm khẩu Pháo sau sang biên, Pháo sau bình 1.",
+    "Đen kịp Xe 5 bình 1 chạy thoát, và lập tức Đen hơn hẳn!"
+   ],
+   "back": "Phải đi đúng khẩu Pháo trước."
+  },
+  "4": {
+   "line": [
+    "e3e2",
+    "e8e2"
+   ],
+   "text": [
+    "Đen có thể đổi quân, Tốt 5 tiến 1, ăn luôn khẩu Pháo sau.",
+    "Pháo trước quay đầu nhảy qua Tướng, ăn lại con tốt, Đỏ vẫn hơn nhưng hơn ít đi."
+   ],
+   "back": "Máy đo kỹ thì thấy cách này dễ thở hơn cho Đen."
+  },
+  "12": {
+   "line": [
+    "d3e3",
+    "b2b3"
+   ],
+   "text": [
+    "Đen mà đưa tốt về giữa, đi Tốt 4 bình 5.",
+    "Đỏ có Pháo 8 tiến 1, máy chấm Đỏ còn hơn nhiều hơn nữa."
+   ],
+   "back": "Tướng lùi vẫn là nước lì nhất."
+  },
+  "25": {
+   "line": [
+    "a4e4",
+    "g4g3"
+   ],
+   "text": [
+    "Đỏ mà chưa ăn Tượng, đi Pháo 9 bình 5.",
+    "Đen tranh thủ Tốt 7 tiến 1, thêm một con tốt áp sát cung."
+   ],
+   "back": "Có ngòi, có đích thì cứ bắn thôi."
+  },
+  "29": {
+   "line": [
+    "d2e2",
+    "f4f3"
+   ],
+   "text": [
+    "Đỏ mà tránh ngang, đi Tướng 6 bình 5.",
+    "Đen có Tốt 6 tiến 1, hai con tốt cùng kề cửa cung, phần hơn của Đỏ tụt hẳn."
+   ],
+   "back": "Lùi xuống mới là chỗ an toàn."
+  },
+  "43": {
+   "line": [
+    "e0f0",
+    "f4e4"
+   ],
+   "text": [
+    "Đỏ mà quên con tốt, đi Pháo 5 bình 4.",
+    "Đen chạy Tốt 6 bình 5, còn đủ hai con tốt, đường thắng của Đỏ dài thêm."
+   ],
+   "back": "Quân nằm trong đường bắn thì ăn cho gọn."
+  },
+  "49": {
+   "line": [
+    "a3a0",
+    "g3f3"
+   ],
+   "text": [
+    "Đỏ mà đưa Pháo về trước, đi Pháo 9 thoái 3.",
+    "Đen có Tốt 7 bình 6, vẫn thua, nhưng lại được thêm một nhịp."
+   ],
+   "back": "Sĩ vào giữa lúc này là đẹp nhất."
+  },
+  "65": {
+   "line": [
+    "d2e1",
+    "i2i3"
+   ],
+   "text": [
+    "Đỏ mà vá Sĩ trước, đi Sĩ 6 thoái 5.",
+    "Đen có Xe 9 thoái 1, Xe thoát khỏi miệng Pháo, thế cờ quay sang phía Đen."
+   ],
+   "back": "Phải chiếu ngay, không cho Xe kịp thở."
+  },
+  "79": {
+   "line": [
+    "i2i0",
+    "h4g4"
+   ],
+   "text": [
+    "Đỏ mà để dành con Tượng, đi Pháo 1 thoái 2.",
+    "Đen có Tốt 8 bình 7, Đỏ vẫn thắng, chỉ là lâu hơn một chút."
+   ],
+   "back": "Con Tượng đã ghim rồi thì ăn cho nhanh."
+  },
+  "80": {
+   "line": [
+    "e8e7",
+    "i2i0"
+   ],
+   "text": [
+    "Đen mà ăn khẩu Pháo ấy, đi Tướng 5 tiến 1.",
+    "Đỏ đáp Pháo 1 thoái 2, còn một Pháo hai Sĩ, máy vẫn thấy chiếu bí."
+   ],
+   "back": "Nên dâng Pháo ở đây không hề liều."
+  }
+ }
 }
