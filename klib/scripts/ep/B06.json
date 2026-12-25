@@ -1,0 +1,24 @@
+{
+ "code": "B06",
+ "source": "b06",
+ "title": "Con Mã bị cản chân lại là quân cần giữ nhất?",
+ "opening": "thế do kênh tự soạn, con Mã Đỏ nằm sâu trong cung Đen và bị cản chân hai phía, đến lượt Đỏ đi",
+ "prefix": [],
+ "fen": "3k2b2/4a4/4Na3/9/P2n2b2/2R6/9/1r7/9/4KA3 w - - 0 1",
+ "more": [
+  {
+   "source": "b06b",
+   "fen": "c3Ck3/9/PN1aba3/9/6b2/9/9/5A3/4K4/9 w - - 0 1",
+   "opening": "thế thứ hai do kênh tự soạn, con Mã Đỏ lại có thể đổi lấy khẩu Pháo Đen"
+  }
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {}
+}

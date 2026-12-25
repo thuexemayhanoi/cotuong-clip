@@ -39,12 +39,155 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "g5g4"
  },
- "windows": [],
- "branches": {},
+ "chapters": {
+  "0": "Dương Đông Kích Tây",
+  "2": "Đổi cánh lấy cánh",
+  "7": "Giữ hàng ngang trống",
+  "14": "Đỏ phá hai Tượng",
+  "23": "Quét ra cánh phải",
+  "29": "Lại sang trái",
+  "39": "Đổi bớt quân mạnh",
+  "46": "Con tốt vào cung",
+  "51": "Pháo cũng đổi cánh",
+  "64": "Ra vào mấy nhịp",
+  "79": "Hết sạch tốt đỏ",
+  "85": "Một Xe giữ hai đầu",
+  "100": "Ép đổi Xe",
+  "109": "Hai tốt lên đường",
+  "121": "Pháo tìm ngòi",
+  "133": "Bay suốt bàn cờ",
+  "155": "Ba điều để nhớ"
+ },
+ "windows": [
+  [
+   1,
+   5
+  ],
+  [
+   10,
+   13
+  ],
+  [
+   39,
+   40
+  ],
+  [
+   105,
+   105
+  ],
+  [
+   143,
+   143
+  ],
+  [
+   155,
+   155
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "g5g4",
+    "b4g4"
+   ],
+   "text": [
+    "Đen mà cứ đánh tiếp cánh phải, đi Tốt 7 tiến 1.",
+    "Đỏ đáp Pháo 8 bình 3, khẩu Pháo vừa thoát vừa ăn tốt, thế cờ về cân bằng."
+   ],
+   "back": "Phải bỏ cánh phải mà sang cánh trái."
+  },
+  "4": {
+   "line": [
+    "a3a4",
+    "b4b0"
+   ],
+   "text": [
+    "Đỏ mà đi chậm, đi Tốt 9 tiến 1.",
+    "Đen có Xe 2 tiến 4, ăn không con Mã, Đỏ chẳng lấy lại được gì."
+   ],
+   "back": "Bị đánh một cánh thì phải trả đòn ngay ở cánh kia."
+  },
+  "5": {
+   "line": [
+    "g7g2",
+    "c2g2"
+   ],
+   "text": [
+    "Đen mà ăn con Mã bên phải, đi Pháo 7 tiến 5.",
+    "Đỏ ăn lại ngay bằng Pháo 7 bình 3, Đen chỉ đổi được ngang quân."
+   ],
+   "back": "Con Mã không ai coi mới là món hời."
+  },
+  "9": {
+   "line": [
+    "d9e8",
+    "h5h9"
+   ],
+   "text": [
+    "Đen mà lo phòng thủ trước, đi Sĩ 4 tiến 5.",
+    "Đỏ có Xe 2 tiến 4, xuống sát Tượng, Đen vẫn hơn nhưng bớt đi."
+   ],
+   "back": "Đen chọn cách ăn tốt giữa để giữ thế chủ động."
+  },
+  "13": {
+   "line": [
+    "g7d7",
+    "e3d5"
+   ],
+   "text": [
+    "Đen mà quên ăn con Mã, đi Pháo 7 bình 4.",
+    "Mã đỏ chạy ngay, Mã 5 tiến 6, bao nhiêu phần hơn của Đen tan sạch."
+   ],
+   "back": "Quân đã lọt vào hàng Xe thì phải ăn liền."
+  },
+  "23": {
+   "line": [
+    "d5f4",
+    "c5h5"
+   ],
+   "text": [
+    "Đen mà nhảy Mã trước, đi Mã 4 tiến 6.",
+    "Đỏ có Pháo 7 bình 2, giữ được cánh phải, con tốt biên còn nguyên."
+   ],
+   "back": "Đổi cánh phải đúng lúc bên ấy vắng người."
+  },
+  "40": {
+   "line": [
+    "a7a9",
+    "e8d9"
+   ],
+   "text": [
+    "Đỏ mà ham chiếu trước, đi Xe 9 tiến 2.",
+    "Đen đáp Sĩ 5 thoái 4, con Mã đen vẫn sống, Đỏ mất không khẩu Pháo."
+   ],
+   "back": "Phải ăn lại ngay, chiếu để sau."
+  },
+  "41": {
+   "line": [
+    "b3h3",
+    "a3a4"
+   ],
+   "text": [
+    "Đen mà đổi cánh lúc này, đi Xe 2 bình 8.",
+    "Đỏ có Tốt 9 tiến 1, đổi luôn tốt biên, phần hơn của Đen vơi đi một mảng."
+   ],
+   "back": "Đổi cánh cũng phải biết lúc nào nên dừng."
+  },
+  "80": {
+   "line": [
+    "g2f2",
+    "a5a4"
+   ],
+   "text": [
+    "Đỏ mà giữ con tốt lại, đi Xe 3 bình 4.",
+    "Đen có Tốt 1 tiến 1, con tốt kia trước sau cũng bị Xe đen ăn mất."
+   ],
+   "back": "Thà đổi lấy con Sĩ còn hơn."
+  }
+ },
  "pool": "101-43",
  "pair": {
   "1": [

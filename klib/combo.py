@@ -187,7 +187,26 @@ def few(rng, code):
             z = [x + "9" for x in FILES]
         free = [q for q in z if q not in b]
         b[rng.choice(free)] = p
+    aim(rng, code, b)
     return fen_of(b, "w")
+
+
+def aim(rng, code, b):
+    """Dời quân chủ đề vào đúng tầm để đỡ phải thử hàng nghìn thế vô ích."""
+    if code == "E03":
+        r = next(q for q, p in b.items() if p == "R")
+        a = rng.choice([q for q, p in b.items() if p == "a"])
+        b.pop(r)
+        free = [x + str(y) for x in FILES for y in range(10) if x + str(y) not in b and between(x + str(y), a) is not None and not any(z in b for z in between(x + str(y), a))]
+        if free:
+            b[rng.choice(free)] = "R"
+    if code == "B06":
+        n = next(q for q, p in b.items() if p == "N")
+        foe = [q for q, p in b.items() if p in "nc"]
+        b.pop(n)
+        free = [x + str(y) for x in FILES for y in range(5, 10) if x + str(y) not in b]
+        good = [q for q in free if any(att({**b, q: "N"}, q, z) for z in foe) and any((chr(ord(q[0]) + dx) + str(int(q[1]) + dy)) in b for dx, dy in ((0, 1), (0, -1), (1, 0), (-1, 0)))]
+        b[rng.choice(good or free)] = "N"
 
 
 def hunt(code, limit, seed=1, want=12, small=False):
@@ -195,7 +214,7 @@ def hunt(code, limit, seed=1, want=12, small=False):
     rng, e, pool = random.Random(seed * 104729 + sum(map(ord, code))), Quick(64), None if small else pool_fens()
     seen, tried, found, drawn = set(), 0, 0, 0
     with (POOL / f"{code}.combo.jsonl").open("a") as out:
-        while tried < limit and found < want and drawn < limit * 60:
+        while tried < limit and found < want and drawn < limit * 400:
             drawn += 1
             try:
                 f = few(rng, code) if small else source(rng, pool)
@@ -204,9 +223,15 @@ def hunt(code, limit, seed=1, want=12, small=False):
             if f in seen or not valid(f):
                 continue
             seen.add(f)
-            b, L = board(f), legal(f)
-            if not pre(code, b, f, L) or not any(test(b, f, m) for m in L):
-                continue
+            b = board(f)
+            if small:  # ít quân: hỏi máy trước, rồi mới xét nước hay nhất có đúng đề tài không
+                T = table(e, f, 2500, 4)
+                if len(T) < 2 or not good(code, b, f, T) or not pre(code, b, f, legal(f)):
+                    continue
+            else:
+                L = legal(f)
+                if not pre(code, b, f, L) or not any(test(b, f, m) for m in L):
+                    continue
             tried += 1
             T = table(e, f, 8000, 4)
             if len(T) < 2 or not good(code, b, f, T):
