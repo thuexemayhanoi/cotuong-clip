@@ -1,0 +1,161 @@
+0|A|Một Mã, một Tốt, và cái cửa cung ở ngay trước mặt. Đưa quân nào tới trước thì thắng?
+0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, bốn thế cờ tàn do kênh tự soạn.
+0|B|Một ngựa một lính, đêm nay phải phá xong tòa thành này!
+1|C|Mã 1 tiến 3! Mã đỏ nhảy vào hông cung, chiếu ngay nước đầu!
+1|A|Nhìn con tốt đỏ bên trái, nó đang nằm đúng tầm ăn của con Tượng đen ngoài biên.
+1|A|Nếu cho Tốt chạy trước thì Đen rảnh một nhịp để dựng lại nhà, máy chấm thế ấy là hòa.
+1|A|Còn Mã chiếu trước thì Đen bắt buộc phải lo cho Tướng, không còn nhịp nào mà ăn tốt.
+1|B|Tiếng vó ngựa vang lên, voi đen quên cả con mồi ngay trước vòi!
+2|A|Tướng 5 bình 6, Tướng đen dạt sang bên phải.
+3|A|Tốt 7 bình 6, giờ Tốt mới chạy, vừa thoát thân vừa tiến gần tới cung.
+3|A|Chư vị nhớ thứ tự này, Mã mở đường, Tốt theo sau, đó là thế thứ nhất.
+4|A|Sĩ 4 thoái 5, Đen kéo Sĩ về che trước mặt.
+5|B|Mã 3 thoái 4, ngựa đỏ lùi về đứng giữa đường, chắn lối của vua đen!
+5|A|Ở ô này Mã nhìn được cả vào cung lẫn ra ngoài, lại che cho Tốt nhà đi lên.
+6|A|Sĩ 5 tiến 6, Đen đổi chỗ Sĩ, nhưng cung vẫn hở phía bên kia.
+7|B|Tốt 6 tiến 1, người lính đỏ bước tới trước cổng!
+7|A|Máy báo đã nhìn thấy đường chiếu bí, chỉ còn là chuyện đi cho đúng.
+8|A|Tướng 6 bình 5, Tướng đen vội về giữa để cản Tốt.
+9|B|Tốt 6 tiến 1, một chân đã đặt lên bậc cửa!
+10|A|Tượng 1 thoái 3, Đen gọi Tượng về giữ nhà.
+11|B|Tốt 6 tiến 1, tốt đỏ vào sâu trong cung, nhìn sang ngang được cả ghế của Tướng!
+11|A|Tốt đứng ở hàng này là đẹp nhất, xuống thêm một bước nữa thì thành tốt già, chỉ còn đi ngang.
+12|A|Tượng 7 thoái 9, Đen không còn nước nào hay, đành đi quanh.
+13|A|Mã 4 thoái 2, và Mã đỏ quay lui, nghe lạ nhưng có lý do cả.
+13|A|Muốn bắt Tướng thì Mã phải tới từ bên phải, nên nó đi một vòng lớn ra ngoài rồi mới vào lại.
+14|A|Tượng 9 tiến 7, Đen chờ.
+15|B|Mã 2 thoái 3, ngựa đỏ chạy ngược về bờ sông, lấy đà!
+16|A|Sĩ 6 thoái 5, Sĩ đen về giữa.
+17|A|Tướng 6 bình 5, Tướng đỏ đứng vào lộ giữa, từ xa mà khóa luôn cột ấy.
+17|A|Cờ tàn thì Tướng cũng là quân đánh, hai Tướng không được nhìn mặt nhau, nên lộ giữa thành đất cấm của Đen.
+18|A|Tượng 7 thoái 5, Đen lấy Tượng che giữa hai Tướng.
+19|B|Mã 3 tiến 4, ngựa đỏ quay lại, lần này đi thẳng vào tim!
+20|A|Sĩ 5 tiến 6, Đen né Sĩ sang phải.
+21|A|Mã 4 tiến 6, Mã đỏ đứng sát sau lưng Tốt, và nhìn thẳng vào con Sĩ vừa né.
+22|A|Tướng 5 bình 6, Tướng đen đành bỏ ghế, vì ngồi lại cũng sắp hết nước đi.
+23|C|Mã 6 tiến 4! Mã đỏ đá văng con Sĩ cuối cùng!
+24|A|Tướng 6 tiến 1, Tướng đen bước lên, dọa bắt lại Mã.
+25|A|Mã 4 tiến 2, Mã nhảy ra ngoài, giữ khoảng cách.
+26|A|Tượng 3 tiến 1, Đen chỉ còn những nước chờ.
+27|C|Kỵ Binh Hai Ngả! Mã 2 thoái 3, Mã đỏ quay vào, chiếu!
+28|A|Tướng 6 thoái 1, Tướng đen lùi về đáy.
+29|B|Tốt 6 bình 5, tốt đỏ bước ngang, chiếm luôn ghế trống trước mặt!
+29|A|Tốt đứng đây nhìn cả sang bên phải lẫn lên phía trên, Tướng đen chỉ còn đúng ô đang đứng.
+30|A|Tượng 1 tiến 3, một nước đi cho có.
+31|C|Mã 3 tiến 2! Mã đỏ nhảy ra góc, chiếu bí!
+31|A|Tốt giữ hai ô, Mã đánh ô còn lại, đó là cách Mã với Tốt chia việc cho nhau.
+31|B|Thành thứ nhất đã hạ, ngựa còn chưa kịp thở!
+32|A|Sang thế thứ hai. Tốt đỏ đã ở sát cung, Mã thì ở tận góc dưới bên phải.
+32|A|Mã xa như thế, vậy có phải cứ kéo Mã lên cho gần rồi mới tính không?
+33|B|Tốt 7 bình 6, không, lần này người lính đi trước!
+33|A|Tốt đỏ bước vào hông cung, chạm ngay con Sĩ ở giữa, nên Đen phải trả lời liền.
+33|A|Máy so thử, Tốt đi trước thì thắng, còn đi Mã, đi Sĩ hay đi Tướng trước đều chỉ hòa.
+33|A|Lý do là nhịp này mà bỏ qua thì con Sĩ đứng yên chỗ đẹp, cửa cung đóng lại mất.
+34|A|Sĩ 5 thoái 4, Sĩ đen phải lùi xuống góc, và từ đó nó bị nhốt luôn.
+35|A|Mã 1 thoái 3, bây giờ Mã mới thong thả lên đường.
+36|A|Tượng sau tiến 5, Đen gom Tượng về giữa.
+37|A|Mã 3 tiến 4, Mã đỏ tới bờ sông.
+37|B|Ngựa đi đường dài, vó gõ đều đều trong sương!
+38|A|Tướng 6 tiến 1, Tướng đen bước lên đứng cạnh Tốt đỏ, nhưng không ăn được vì cách một ô.
+39|A|Tướng 5 tiến 1, Đỏ đi một nước chờ, giữ lộ giữa.
+40|A|Tượng 5 tiến 3, Đen dời Tượng.
+41|B|Mã 4 tiến 6, ngựa đỏ sang sông, hướng thẳng tới con Sĩ bị nhốt!
+42|A|Tướng 6 tiến 1, Tướng đen lên tầng trên cùng.
+43|A|Mã 6 tiến 7, thêm một bước nữa là chạm tới mồi.
+44|A|Tượng 3 thoái 5, Đen che lộ giữa.
+45|C|Mã 7 tiến 6! Mã đỏ xuống góc cung, ăn con Sĩ bị nhốt từ đầu!
+45|A|Con Sĩ ấy mất không phải vì nước này, mà vì nước Tốt đi ngang ở đầu thế.
+46|A|Tượng 7 thoái 9, Đen hết quân thủ gần Tướng.
+47|A|Tốt 6 bình 5, Tốt vào đúng ghế giữa, giống hệt thế thứ nhất.
+48|A|Tượng 5 thoái 7, Đen đi quanh.
+49|A|Mã 6 thoái 7, Mã đỏ bắt đầu vòng lại.
+50|A|Tượng 7 tiến 5, Đen lại che.
+51|B|Mã 7 thoái 6, ngựa đỏ rời thành, vòng ra phía bên kia!
+52|A|Tượng 5 tiến 3, Đen không cản được đường của Mã.
+53|A|Mã 6 thoái 4, một vòng cung lớn từ trái sang phải.
+54|A|Tượng 3 thoái 1, chỉ còn biết chờ.
+55|B|Mã 4 tiến 3, và ngựa đã tới đúng phía cần tới!
+56|A|Tượng 1 tiến 3, nước đi cuối cùng của Đen.
+57|C|Mã 3 tiến 2! Mã đỏ nhảy lên góc, chiếu bí!
+57|A|Tướng đen ở tầng trên, bên trái là lộ giữa có Tướng đỏ khóa, phía dưới có Tốt canh.
+57|A|Hai thế, hai thứ tự ngược nhau, mà hình chiếu bí cuối cùng thì y như một.
+57|B|Thành thứ hai cũng hạ, lần này nhờ người lính đi trước!
+58|A|Thế thứ ba. Mã và Tốt cùng ở cánh trái, Đen có đủ hai Sĩ và một Tượng.
+58|A|Tốt đi trước thì Đen kịp dàn đội hình, máy chỉ thấy hơn một chút, chưa đủ để thắng.
+59|A|Mã 9 thoái 8, Mã đỏ lùi về để đi vòng ra giữa, tới lượt Mã làm quân tiên phong.
+60|A|Sĩ 5 thoái 6, Đen sắp lại Sĩ.
+61|A|Mã 8 tiến 7, từ đây Mã nhìn được vào trung tâm.
+62|A|Tượng 7 tiến 9, Tượng đen ra biên.
+63|B|Mã 7 thoái 5, ngựa đỏ đứng giữa bàn cờ, bốn phương tám hướng đều đi được!
+64|A|Tượng 9 tiến 7, Đen vẫn chờ.
+65|B|Mã 5 tiến 3, chiếu! Ngựa đỏ đánh từ hông phải!
+66|A|Tướng 6 tiến 1, chỉ có 1 nước, Tướng đen phải lên tầng trên cùng.
+67|B|Liên Kỵ Thúc Thành! Mã 3 thoái 5, quay đầu là một nhát chiếu nữa!
+68|A|Tướng 6 thoái 1, Tướng đen lại xuống.
+69|A|Tốt 8 bình 7, Mã đã giữ chân Tướng xong thì Tốt mới bắt đầu đi.
+69|A|Mã ở xa thì Tốt đi một mình rất dễ bị chặn, Mã ở gần thì mỗi bước của Tốt đều có người yểm trợ.
+70|A|Sĩ 6 tiến 5, Đen dựng Sĩ lên lại.
+71|B|Mã 5 tiến 3, lại chiếu, không cho Đen thở!
+72|A|Tướng 6 tiến 1, vẫn đường ấy.
+73|A|Tướng 5 thoái 1, Đỏ nhường một nhịp để Đen phải tự đi.
+75|A|Tốt 7 tiến 1, Tốt đỏ xuống sát hàng cung.
+77|B|Tốt 7 bình 6, người lính bước ngang vào hông thành!
+78|A|Sĩ 5 thoái 4, Đen lấy Sĩ chặn đường.
+79|C|Tốt 6 tiến 1! Tốt đỏ ăn luôn con Sĩ, xuống tận đáy cung!
+79|A|Tốt xuống đáy rồi thì chỉ còn đi ngang, người ta gọi là tốt già, nhưng già mà vẫn có việc.
+80|A|Sĩ 6 tiến 5, Đen còn một Sĩ một Tượng.
+81|A|Tốt 6 bình 5, Tốt già ngồi luôn vào ghế của Tướng đen.
+82|A|Sĩ 5 tiến 4, Sĩ đen chạy.
+83|A|Tướng 5 tiến 1, Đỏ kéo Tướng lên từng bước, chuẩn bị khóa lộ giữa.
+85|A|Tướng 5 tiến 1, hai bên đều đang đi chờ, nhưng Đỏ chờ có mục đích.
+87|A|Sĩ 6 thoái 5, con Sĩ đỏ cũng dọn chỗ cho Tướng.
+89|B|Mã 3 thoái 5, chiếu! Ngựa đỏ kéo vua đen xuống một tầng!
+91|A|Sĩ 5 tiến 6, Đỏ mở lại lộ giữa.
+92|A|Sĩ 5 tiến 4, và con Sĩ đen đi vào đúng tầm Mã.
+93|C|Mã 5 tiến 6! Mã đỏ ăn Sĩ, lại còn chiếu!
+94|A|Tượng 7 thoái 5, Tượng đen lao về che, đây là quân thủ cuối cùng.
+95|A|Sĩ 6 thoái 5, Đỏ vẫn bình tĩnh.
+96|A|Tướng 6 bình 5, Tướng đen núp sau con Tượng.
+97|A|Mã 6 thoái 5, Mã lùi ra, chuẩn bị đánh từ hướng khác.
+99|A|Tốt 5 bình 4, Tốt già nhích sang phải, giữ đáy bên ấy.
+101|B|Mã 5 tiến 6, chiếu, ngựa đỏ quần thảo quanh cung!
+103|A|Tốt 4 bình 3, Tốt lùi ra một ô, để dành đúng chỗ cho nước cuối.
+105|A|Mã 6 tiến 8, Mã vòng ra sau lưng Tượng.
+107|A|Mã 8 thoái 7, và ngắm vào nó.
+109|C|Mã 7 tiến 5! Mã đỏ giẫm bẹp con Tượng cuối cùng, cung Đen trơ trọi!
+110|A|Tướng 5 thoái 1, Tướng đen không ăn được Mã, vì Tướng đỏ đang nhìn dọc lộ giữa.
+111|A|Tướng 5 bình 6, Tướng đỏ sang giữ lộ bên trái.
+112|A|Tướng 5 tiến 1, Tướng đen lên.
+113|A|Mã 5 thoái 4, Mã lùi một bước.
+114|A|Tướng 5 thoái 1, Tướng đen xuống.
+115|B|Mã 4 tiến 3, một nước lặng im, không chiếu, mà Đen hết đường!
+115|A|Bên trái có Tướng đỏ khóa, bên phải có Tốt già giữ, phía trước có Mã canh.
+115|A|Không bị chiếu nhưng tới lượt mà không còn nước đi, theo luật cờ tướng là thua.
+116|A|Thế cuối cùng. Mã đỏ bị kẹt tận góc xa, Tốt thì đứng cách Sĩ đen đúng một ô.
+116|A|Nhìn quen chưa? Lần này ai đi trước, chư vị thử đoán trong ba giây.
+117|B|Tốt 2 bình 3, người lính lại lên trước!
+117|A|Tốt chạm vào Sĩ, mà Sĩ ấy đang phải đứng đó, chạy thì cung càng vỡ.
+117|A|Còn nếu cứu Mã ra khỏi góc trước, Đen kịp dời Sĩ về giữa, và ván cờ sẽ hòa.
+118|A|Tượng 3 thoái 5, Đen bỏ Sĩ, lo giữ lộ giữa.
+119|C|Tốt 3 bình 4! Tốt đỏ ăn đứt con Sĩ, đứng ngay trên tường thành!
+120|A|Tượng 5 thoái 7, Tượng đen chạy về đáy.
+121|B|Mã 1 thoái 2, giờ con ngựa trong góc mới đứng dậy!
+122|A|Tượng sau tiến 9, Đen chờ.
+123|A|Mã 2 thoái 4, Mã về đứng ngay dưới chân Tốt, hai quân thành một cặp.
+124|A|Tượng 9 thoái 7, Đen vẫn chờ.
+125|A|Mã 4 thoái 6, Mã vòng sang bên trái, vì lần này Tướng đen sẽ bị dồn về phía đó.
+126|A|Tượng trước thoái 5, Đen che giữa.
+127|B|Tốt 4 tiến 1, chiếu! Người lính gõ thẳng vào vai nhà vua!
+128|A|Tướng 5 bình 4, Tướng đen dạt sang trái, đúng như Đỏ muốn.
+129|A|Mã 6 tiến 4, Mã khóa đường quay lại.
+130|A|Tượng 5 tiến 3, Đen hết quân để che.
+131|B|Tốt 4 bình 5, tốt đỏ ngồi vào ghế giữa, chiếu!
+132|A|Lùi Một Bước Độc Đạo! Tướng 4 thoái 1, Tướng đen chỉ có 1 nước.
+133|A|Mã 4 tiến 6, Mã áp sát, chuẩn bị cho nhịp cuối.
+134|A|Tượng 3 thoái 5, nước chờ cuối cùng.
+135|C|Mã 6 tiến 8! Mã đỏ nhảy ra hông trái, chiếu bí!
+135|A|Bốn thế, hai lần Mã đi trước, hai lần Tốt đi trước, vậy dựa vào đâu mà chọn?
+135|A|Quân nào đi một nước mà bắt Đen phải trả lời ngay thì quân đó đi trước.
+135|A|Mã chiếu được thì Mã đi. Tốt chạm được vào Sĩ thì Tốt đi. Quân kia cứ từ từ theo sau.
+135|A|Và nhớ hình cuối cùng, Tốt ngồi ghế giữa, Mã đánh từ hông, Tướng mình khóa một lộ.
+135|B|Chư vị đoán đúng mấy thế trong bốn thế? Ghi xuống bình luận nhé!
