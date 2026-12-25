@@ -16,10 +16,162 @@
  ],
  "alternatives": {},
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Pháo giữa hai Mã",
+  "7": "Xe đỏ vào ép",
+  "12": "Một chân kiềng gãy",
+  "20": "Pháo sang thế chỗ",
+  "28": "Đổi quân cánh phải",
+  "35": "Pháo đáy nổ súng",
+  "41": "Lộ giữa bốc lửa",
+  "48": "Tượng làm ngòi",
+  "53": "Trung lộ trống trơn",
+  "67": "Bắt Mã ngoài biên",
+  "80": "Mã đen đơn độc",
+  "101": "Bỏ Xe bắt Xe",
+  "111": "Cờ tàn thừa quân",
+  "133": "Tốt đỏ sang sông",
+  "153": "Phá hàng rào cuối",
+  "169": "Vòng vây khép lại",
+  "175": "Giữ bằng ba quân"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   28,
+   30
+  ],
+  [
+   36,
+   41
+  ],
+  [
+   46,
+   51
+  ],
+  [
+   105,
+   109
+  ],
+  [
+   153,
+   157
+  ],
+  [
+   171,
+   175
+  ]
+ ],
+ "branches": {
+  "14": {
+   "line": [
+    "b7b6",
+    "a0b0"
+   ],
+   "text": [
+    "Đen mà chưa chịu ăn tốt, đi Pháo 2 tiến 1.",
+    "Đỏ ra Xe 9 bình 8 nhìn thẳng khẩu Pháo ấy, tốt giữa vẫn còn ép, Đỏ hơn rõ."
+   ],
+   "back": "Vậy nên ăn tốt giữa ngay mới là nước đúng."
+  },
+  "19": {
+   "line": [
+    "a0b0",
+    "f7g7"
+   ],
+   "text": [
+    "Đỏ mà tha con tốt, ra Xe 9 bình 8 trước.",
+    "Đen có Pháo 6 bình 7, Pháo vào chỗ mà tốt vẫn sống, Đen thành bên nhỉnh hơn."
+   ],
+   "back": "Tốt địch đứng trong nhà mình thì phải ăn."
+  },
+  "30": {
+   "line": [
+    "b9b3",
+    "e3c2"
+   ],
+   "text": [
+    "Đen mà không ăn Tượng, đi Xe 2 tiến 6.",
+    "Đỏ có Mã 5 thoái 7, vừa che Tượng vừa đá vào khẩu Pháo ở đáy, Đỏ hơn rõ."
+   ],
+   "back": "Cơ hội ở hàng đáy chỉ mở đúng một nhịp."
+  },
+  "41": {
+   "line": [
+    "g0i2",
+    "b0b8"
+   ],
+   "text": [
+    "Đỏ mà lo giữ Tượng, đi Tượng 3 tiến 1.",
+    "Đen rút Xe 2 thoái 8 về giữ nhà, Đỏ hết đường tấn công, Đen hơn."
+   ],
+   "back": "Vì vậy Đỏ buộc phải đánh ngay lúc này."
+  },
+  "48": {
+   "line": [
+    "b0b2",
+    "e7e4"
+   ],
+   "text": [
+    "Đen mà kìm được lòng tham, đi Xe 2 thoái 2, bắt khẩu Pháo giữa trước.",
+    "Đỏ phải rút Pháo trước thoái 3, ván cờ còn giằng co rất lâu."
+   ],
+   "back": "Ăn khẩu Pháo kia chính là tự mang ngòi tới cho địch."
+  },
+  "52": {
+   "line": [
+    "b0b3",
+    "g0g6"
+   ],
+   "text": [
+    "Đen mà đưa Xe 2 thoái 3 để giữ hàng tốt.",
+    "Đỏ có Xe 3 tiến 6 vọt sang sông, cùng Mã Pháo đánh thẳng vào cung, Đen nguy ngay."
+   ],
+   "back": "Thiếu quân thì phải giữ gần nhà."
+  },
+  "55": {
+   "line": [
+    "e7c8",
+    "e9d9"
+   ],
+   "text": [
+    "Đỏ mà nóng vội, nhảy Mã 5 tiến 7 ngay.",
+    "Đen chỉ cần Tướng 5 bình 4 né ra, phần hơn của Đỏ vơi đi khá nhiều."
+   ],
+   "back": "Yên nhà mình trước rồi hãy đuổi địch."
+  },
+  "107": {
+   "line": [
+    "e1d2",
+    "c5c0"
+   ],
+   "text": [
+    "Đỏ mà tính sai, đi Sĩ 5 tiến 6.",
+    "Đen có Xe 3 tiến 5, chiếu ngay ở hàng đáy, Đỏ từ thắng hóa thua!"
+   ],
+   "back": "Đã thí Xe thì nước sau phải chính xác tuyệt đối."
+  },
+  "133": {
+   "line": [
+    "h6g8",
+    "e9e8"
+   ],
+   "text": [
+    "Đỏ mà bỏ qua con tốt, lao Mã 2 tiến 3.",
+    "Đen có Tướng 5 tiến 1 đứng chặn, con tốt đen vẫn còn nguyên mạng."
+   ],
+   "back": "Ăn hết tốt của địch thì mới ngủ yên."
+  },
+  "153": {
+   "line": [
+    "h0d0",
+    "d3f2"
+   ],
+   "text": [
+    "Đỏ mà kéo Pháo vào trước, Pháo 2 bình 6.",
+    "Đen ăn Sĩ bằng Mã 4 tiến 6, máy vẫn báo Đỏ chiếu bí được, chỉ khác đường đi."
+   ],
+   "back": "Xích Long chọn cách phá Sĩ trước cho gọn."
+  }
+ },
  "pool": null,
  "nodes": 1400000
 }
