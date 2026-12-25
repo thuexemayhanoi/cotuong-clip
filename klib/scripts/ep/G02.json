@@ -45,9 +45,50 @@
  ],
  "alternatives": {},
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Vướng chân, mù mắt",
+  "1": "Chân thẳng, mắt chéo",
+  "3": "Tốt đứng chân Mã",
+  "6": "Quân nhà cũng cản",
+  "11": "Mã nhảy vào chỗ kẹt",
+  "19": "Tự bịt mắt Tượng",
+  "22": "Mã không ăn được Pháo",
+  "26": "Tượng không ăn được Xe",
+  "34": "Mã đứng trên Tượng",
+  "39": "Một tốt khóa hai quân",
+  "45": "Dọn sạch Mã Pháo",
+  "50": "Xe đứng chân Mã",
+  "59": "Xe đen bắt tốt",
+  "80": "Cản chân có chủ ý",
+  "89": "Mã thoát một nhịp",
+  "103": "Xe Mã đấu Xe",
+  "143": "Nhớ cho chắc"
  },
- "windows": [],
+ "windows": [
+  [
+   1,
+   1
+  ],
+  [
+   13,
+   16
+  ],
+  [
+   20,
+   22
+  ],
+  [
+   26,
+   27
+  ],
+  [
+   42,
+   47
+  ],
+  [
+   48,
+   52
+  ]
+ ],
  "branches": {},
  "pool": "101-55"
 }
