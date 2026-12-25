@@ -9,12 +9,155 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "h7f7"
  },
- "windows": [],
- "branches": {},
+ "chapters": {
+  "0": "Bay Tượng có chậm?",
+  "2": "Pháo hỏi chuyện sớm",
+  "7": "Đen ra Xe trước",
+  "12": "Xe đỏ nhập cuộc",
+  "17": "Phát súng đầu tiên",
+  "20": "Tốt chạm mặt tốt",
+  "25": "Khóa chân con Mã",
+  "28": "Bốn Xe ra trận",
+  "38": "Đổi cặp Pháo",
+  "42": "Tốt đỏ cắm sâu",
+  "47": "Tượng ăn Xe",
+  "51": "Mã đen thoát ra",
+  "57": "Chuỗi đổi quân lớn",
+  "66": "Pháo tìm ngòi",
+  "77": "Mỗi bên một tốt",
+  "94": "Thử thêm lần nữa",
+  "116": "Có mất tiên không?"
+ },
+ "windows": [
+  [
+   17,
+   18
+  ],
+  [
+   22,
+   24
+  ],
+  [
+   40,
+   41
+  ],
+  [
+   47,
+   48
+  ],
+  [
+   58,
+   61
+  ],
+  [
+   76,
+   76
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "h7f7",
+    "c3c4"
+   ],
+   "text": [
+    "Đen có thể đáp bằng Pháo, đi Pháo 8 bình 6.",
+    "Đỏ liền tiến tốt, Tốt 7 tiến 1, ván cờ cũng gần như cân bằng."
+   ],
+   "back": "Đáp bằng tốt hay bằng Pháo thì Đỏ vẫn không bị ép."
+  },
+  "24": {
+   "line": [
+    "c5c6",
+    "i4h4"
+   ],
+   "text": [
+    "Đỏ mà bỏ con tốt biên, đi Tốt 7 tiến 1.",
+    "Đen rẽ Tốt 9 bình 8, áp sát con Mã đỏ, Đỏ hết phần nhỉnh hơn."
+   ],
+   "back": "Tốt địch vừa sang sông thì phải ăn ngay."
+  },
+  "27": {
+   "line": [
+    "a5g5",
+    "h2h5"
+   ],
+   "text": [
+    "Đen mà ăn tốt bằng Pháo, đi Pháo 1 bình 7.",
+    "Đỏ có Pháo 2 tiến 3, ăn đứt con Mã đang kẹt chân, Đỏ hơn hẳn một quân!"
+   ],
+   "back": "Phải ăn bằng tốt mới giữ được Mã."
+  },
+  "41": {
+   "line": [
+    "i4i0",
+    "e1f0"
+   ],
+   "text": [
+    "Đen mà chiếu trước, đi Xe 9 tiến 4.",
+    "Đỏ chỉ cần Sĩ 5 thoái 4 là yên, còn Đen thì lỡ mất nhịp ăn lại Pháo."
+   ],
+   "back": "Chiếu mà không được gì thì đừng chiếu."
+  },
+  "44": {
+   "line": [
+    "e2g4",
+    "i4h4"
+   ],
+   "text": [
+    "Đỏ mà ăn tốt bằng Tượng, đi Tượng 5 tiến 3.",
+    "Đen có Xe 9 bình 8, bắt luôn con Mã đỏ, thế cờ đảo chiều."
+   ],
+   "back": "Ăn bằng Xe thì Mã mới còn người trông."
+  },
+  "48": {
+   "line": [
+    "c4g4",
+    "b1c1"
+   ],
+   "text": [
+    "Đỏ mà ăn lại bằng Xe, đi Xe 7 bình 3.",
+    "Đen có Xe 2 bình 3, ăn không con Mã vừa mất người đỡ."
+   ],
+   "back": "Để Tượng ăn là đúng nhất, Xe vẫn giữ được chỗ."
+  },
+  "58": {
+   "line": [
+    "d3b4",
+    "b6b4"
+   ],
+   "text": [
+    "Đỏ mà đưa Mã ra chắn, đi Mã 6 tiến 8.",
+    "Đen ăn luôn con Mã ấy, Xe 2 tiến 2, Đỏ mất đứt một quân."
+   ],
+   "back": "Đã đứng sát Xe thì đổi cho xong."
+  },
+  "61": {
+   "line": [
+    "b6c4",
+    "e2c4"
+   ],
+   "text": [
+    "Đen mà không ăn lại Mã, đi Mã 2 tiến 3.",
+    "Đỏ có Tượng 5 tiến 7, con Tượng ấy lại ăn thêm một quân nữa!"
+   ],
+   "back": "Phải lấy lại con Mã trước."
+  },
+  "76": {
+   "line": [
+    "i5e5",
+    "h4f3"
+   ],
+   "text": [
+    "Đỏ mà ăn tốt bằng Pháo, đi Pháo 1 bình 5.",
+    "Đen có Mã 8 tiến 6, dọa cùng lúc Pháo và Sĩ, Đỏ hết phần hơn."
+   ],
+   "back": "Ăn bằng tốt thì tốt lại được đứng giữa sông."
+  }
+ },
  "pool": null,
  "pair": {
   "1": [

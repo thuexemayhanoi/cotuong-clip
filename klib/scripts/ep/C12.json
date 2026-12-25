@@ -20,5 +20,6 @@
  },
  "windows": [],
  "branches": {},
- "pool": null
+ "pool": null,
+ "nodes": 1000000
 }
