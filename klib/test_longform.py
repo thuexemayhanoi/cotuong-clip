@@ -54,3 +54,19 @@ class Episodes(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_join_two_positions():
+    """Tập nhiều thế: lượt bày bàn mới không ai đi, đo sâu mỗi ván từ thế và lịch sử của chính ván đó."""
+    from klib.longform import after_search, join, root
+
+    def part(start, moves, name):
+        return dict(start=start, result="1-0", reason=name, final=name, players=["a", "b"],
+                    rows=[dict(ply=i + 1, move=m, side="w", before=start, after=start, search=name + str(i)) for i, m in enumerate(moves)])
+
+    a, b, c = part("A w", ["m1", "m2"], "x"), part("B w", ["n1", "n2", "n3"], "y"), part("C b", ["k1"], "z")
+    g = join(a, [b, c])
+    assert [r["move"] for r in g["rows"]] == ["m1", "m2", "", "n1", "n2", "n3", "", "k1"]
+    assert [r["ply"] for r in g["rows"]] == list(range(1, 9))
+    assert root(g, 2) == ("A w", ["m1"]) and root(g, 4) == ("B w", []) and root(g, 6) == ("B w", ["n1", "n2"]) and root(g, 8) == ("C b", [])
+    assert after_search(g, 2)[0] == "x" and after_search(g, 3)[0] == "y0" and after_search(g, 6)[0] == "y" and after_search(g, 8)[0] == "z"

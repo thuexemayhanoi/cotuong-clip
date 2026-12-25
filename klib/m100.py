@@ -27,11 +27,12 @@ def play(code):
     from .match import trial
 
     data = L.spec(code)
-    folder = OUT / data["source"]
-    if (folder / "seal.json").exists():
-        return L.game(data)
-    require(not folder.exists(), ("Ván dở dang, xóa thư mục rồi đấu lại", str(folder)))
-    trial(folder, data.get("players", [RED, BLACK]), start=L.start_fen(data), nodes=data.get("nodes", NODES), hash_mb=256, agree=data.get("agree", True))
+    for part in [data] + data.get("more", []):  # tập so nhiều thế: mỗi thế một ván riêng
+        folder = OUT / part["source"]
+        if (folder / "seal.json").exists():
+            continue
+        require(not folder.exists(), ("Ván dở dang, xóa thư mục rồi đấu lại", str(folder)))
+        trial(folder, data.get("players", [RED, BLACK]), start=L.start_fen(part), nodes=data.get("nodes", NODES), hash_mb=256, agree=data.get("agree", True))
     return L.game(data)
 
 

@@ -55,12 +55,14 @@ def sequence(plan, g):
                 root = None
                 stats["returns"] += 1
             else:
+                # tập hai thế: đúng một lượt "bày bàn mới" được đổi bàn, bàn mới phải là thế xuất phát của ván hai
+                new = bool(n and rows[n - 1].get("bridge") and last == n - 1 and not m)
                 require(
-                    c["kind"] in ("main", "pause") and root is None and (not position or f == position),
+                    c["kind"] in ("main", "pause") and root is None and (not position or f == position or new),
                     "Nhảy thế",
                 )
                 require(c["kind"] == "main" or (not m and not c["text"] and c["slot"] == c["pause"] * 30), "Cảnh dừng")
-                require(last is None or n == last + bool(m), "Thiếu lượt")
+                require(last is None or n == last + bool(m or new), "Thiếu lượt")
                 if m:
                     require(
                         n and m == rows[n - 1]["move"] and f == rows[n - 1]["before"],
@@ -71,7 +73,7 @@ def sequence(plan, g):
         position = curr
     require(root is None and frame == plan["frames"], "Nhánh hở hoặc sai thời lượng")
     if plan.get("format") == "long":
-        require(stats["main"] == len(rows) and last == len(rows), "Thiếu nước trong bản dài")
+        require(stats["main"] == sum(not r.get("bridge") for r in rows) and last == len(rows), "Thiếu nước trong bản dài")
     if plan.get("format") == "sample":
         from .duel import validate
 

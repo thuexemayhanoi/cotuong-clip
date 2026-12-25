@@ -158,7 +158,34 @@ def game(data):
     g = audit(OUT / data["source"])
     require(g["engines"] and g.get("nodes"), "Cần ván giới hạn nút có nhật ký máy")
     require(start_fen(data) == g["start"], "Thế xuất phát khác khai cuộc dựng sẵn")
-    return g
+    more = []
+    for part in data.get("more", []):
+        h = audit(OUT / part["source"])
+        require(h["engines"] and h.get("nodes") == g["nodes"] and h["players"] == g["players"], "Các ván phải cùng cấu hình")
+        require(start_fen(part) == h["start"], ("Thế thêm khác hồ sơ", part["source"]))
+        more.append(h)
+    return join(g, more) if more else g
+
+
+def join(g, more):
+    """Tập so nhiều thế (khóa "more"): nối các ván sau vào ván thứ nhất. Trước mỗi ván sau có một lượt "bày bàn mới"
+    không ai đi; mỗi ván vẫn là một biên bản riêng, kiểm và đo sâu riêng."""
+    rows, parts = list(g["rows"]), [(0, g)]
+    for h in more:
+        n, fen = len(rows) + 1, h["start"]
+        rows.append(dict(ply=n, side=fen.split()[1], before=fen, after=fen, move="", capture=None, check=False, bridge=True))
+        rows += [dict(r, ply=r["ply"] + n) for r in h["rows"]]
+        parts.append((n, h))
+    return dict(more[-1], start=g["start"], rows=rows, parts=parts)
+
+
+def root(g, n):
+    """Thế xuất phát và các nước trước lượt n, trong đúng ván chứa lượt đó."""
+    skip, start = 0, g["start"]
+    for offset, part in g.get("parts", []):
+        if n > offset:
+            skip, start = offset, part["start"]
+    return start, [r["move"] for r in g["rows"][skip : n - 1]]
 
 
 def start_fen(data):
@@ -184,11 +211,12 @@ def found_arts(g):
     from .arts import match, library
 
     used, out = [], {}
-    for i in range(len(g["rows"])):
-        name = match(g["rows"], i, used)
-        if name:
-            used.append(name)
-            out[i + 1] = (name, library()[name][1])
+    for offset, rows in [(o, p["rows"]) for o, p in g["parts"]] if g.get("parts") else [(0, g["rows"])]:
+        for i in range(len(rows)):
+            name = match(rows, i, used)
+            if name:
+                used.append(name)
+                out[offset + i + 1] = (name, library()[name][1])
     return out
 
 
@@ -213,6 +241,9 @@ def seconds_range(data):
 def after_search(g, k):
     """Lần chấm thế sau lượt k (thế trước lượt k+1, hoặc thế cuối)."""
     rows = g["rows"]
+    if k < len(rows) and rows[k].get("bridge"):  # thế cuối của ván vừa xong
+        offset, part = [(o, p) for o, p in g["parts"] if o < k][-1]
+        return after_search(part, k - offset)
     return (rows[k]["search"], rows[k]["side"]) if k < len(rows) else (g["final"], rows[-1]["after"].split()[1])
 
 
@@ -320,6 +351,10 @@ def history_facts(data, g):
     return out
 
 
+def result_name(x):
+    return {"1-0": "Đỏ thắng", "0-1": "Đen thắng", "1/2-1/2": "hòa"}.get(x, x)
+
+
 def facts(data, g=None):
     """Bảng sự kiện theo lượt {lượt: câu}. Lượt 0 là thông tin chung của ván."""
     g = g or game(data)
@@ -352,8 +387,19 @@ def facts(data, g=None):
         out[0] += " Luật đếm tự nhiên: 100 lượt liên tiếp không ăn quân thì xử hòa."
     arts = found_arts(g)
     previous = None
+    order = ["một", "hai", "ba", "bốn"]
+    done = {o: (i, p) for i, (o, p) in enumerate(g.get("parts", []))}
+    if done:
+        out[0] += f" Tập có {order[len(done) - 1]} thế độc lập: " + "; ".join(
+            f"thế {order[i]} đi {len(p['rows'])} lượt, {result_name(p['result'])} ({p['reason']})" for i, p in done.values()) + "."
     for r in rows:
         k = r["ply"]
+        if r.get("bridge"):
+            i = done[k][0]
+            out[k] = (f"BÀY THẾ {order[i].upper()} (thế trước đã hết: {result_name(g['parts'][i - 1][1]['result'])}): "
+                      f"{data['more'][i - 1].get('opening', '')}, {SIDE[r['side']]} đi trước; {material(r['after'])}")
+            previous = None
+            continue
         parts = [f"hiệp {(len(prefix) + k + 1) // 2}", f"{SIDE[r['side']]} ({g['players'][r['side'] == 'b']})", notation(r["before"], r["move"])]
         if r["capture"]:
             parts.append(f"ăn {NAMES[r['capture'].upper()].lower()} {SIDE['b' if r['side'] == 'w' else 'w']}")
@@ -394,6 +440,9 @@ def candidates(g, limit=36):
         return sorted(marks)
     marks, previous = [], None
     for r in rows:
+        if r.get("bridge"):
+            previous = None
+            continue
         kind, value = evaluation(r["search"], r["side"])
         swing = previous is not None and kind == "cp" and abs(value - previous) >= 80
         previous = value if kind == "cp" else None
@@ -412,7 +461,6 @@ def deep(code, plies=None, threads=2):
     data = spec(code)
     g = game(data)
     rows = g["rows"]
-    moves = [r["move"] for r in rows]
     folder = deep_folder(data)
     folder.mkdir(parents=True, exist_ok=True)
     run = folder / f"deep{len(list(folder.glob('*.uci')))}.uci"
@@ -423,16 +471,17 @@ def deep(code, plies=None, threads=2):
             if path.exists():
                 continue
             r = rows[n - 1]
+            start, before = root(g, n)
             engine.new()
             alt = data.get("alternatives", {}).get(str(n))
             if not alt:
-                first = engine.search(moves[: n - 1], start=g["start"], nodes=DEEP_NODES, multi=2)
+                first = engine.search(before, start=start, nodes=DEEP_NODES, multi=2)
                 alt = next((v["line"][0] for v in first["pv"] if v["line"][0] != r["move"]), None)
             if not alt:
                 continue
             engine.new()
             rec = engine.search(
-                moves[: n - 1], start=g["start"], nodes=DEEP_NODES, multi=2, restrict=[r["move"], alt]
+                before, start=start, nodes=DEEP_NODES, multi=2, restrict=[r["move"], alt]
             )
             save(path, rec)
             print(n, r["move"], alt, [(v["line"][:2], v["kind"], v["value"]) for v in rec["pv"]], flush=True)
@@ -449,9 +498,9 @@ def survey(code, ply, threads=2, multi=5):
     path = folder / f"{ply:03}_survey.json"
     if path.exists():
         return
-    moves = [r["move"] for r in g["rows"][: ply - 1]]
+    start, before = root(g, ply)
     with UCI(folder / f"survey{ply:03}.uci", threads=threads, hash_mb=256) as engine:
-        save(path, engine.search(moves, start=g["start"], nodes=DEEP_NODES, multi=multi))
+        save(path, engine.search(before, start=start, nodes=DEEP_NODES, multi=multi))
 
 
 def survey_facts(data, g):
@@ -461,7 +510,7 @@ def survey_facts(data, g):
         n = int(path.stem[:3])
         record = json.loads(path.read_text())
         r = g["rows"][n - 1]
-        search_proof(record, g["start"], [x["move"] for x in g["rows"][: n - 1]], r["before"], folder)
+        search_proof(record, *root(g, n), r["before"], folder)
         sign = 1 if r["side"] == "w" else -1
         items = [
             f"{notation(r['before'], v['line'][0])}"
@@ -479,7 +528,7 @@ def proof(data, g, n, line=None):
     folder = deep_folder(data)
     record = json.loads((folder / f"{n:03}.json").read_text())
     r = g["rows"][n - 1]
-    search_proof(record, g["start"], [x["move"] for x in g["rows"][: n - 1]], r["before"], folder)
+    search_proof(record, *root(g, n), r["before"], folder)
     require(
         record["nodes"] > r["search"]["nodes"] and record["pid"] != r["search"]["pid"],
         ("Tìm kiếm sâu", n),

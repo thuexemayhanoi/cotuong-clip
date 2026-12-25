@@ -74,6 +74,11 @@ def source(plan):
         from .history import audit as history_audit
 
         return history_audit(plan["history"]["id"])
+    if plan.get("episode"):
+        from . import longform
+
+        if (longform.EP / f"{plan['episode']}.json").exists() and longform.spec(plan["episode"]).get("more"):
+            return longform.game(longform.spec(plan["episode"]))
     from .audit import audit
 
     return audit(OUT / plan["source"])
