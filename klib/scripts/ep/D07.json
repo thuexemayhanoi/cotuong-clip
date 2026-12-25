@@ -62,10 +62,162 @@
  ],
  "alternatives": {},
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Hơn hai con tốt",
+  "1": "Bàn còn đủ Xe",
+  "5": "Xe nuốt Tượng",
+  "12": "Đổi Mã lấy Pháo",
+  "16": "Tốt rơi con đầu",
+  "23": "Tướng đen lên nóc",
+  "32": "Xe đen cũng dọa",
+  "41": "Đen lại đòi đổi",
+  "50": "Mã đen hết chỗ",
+  "63": "Pháo tìm ngòi",
+  "76": "Bàn không có Xe",
+  "87": "Hết cửa thua",
+  "97": "Tốt qua sông êm",
+  "115": "Một Mã hai cửa",
+  "155": "Hai tốt áp cung",
+  "191": "Vua đen một mình",
+  "217": "Nên đổi hay không"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   13,
+   17
+  ],
+  [
+   23,
+   27
+  ],
+  [
+   53,
+   53
+  ],
+  [
+   67,
+   69
+  ],
+  [
+   114,
+   115
+  ],
+  [
+   213,
+   217
+  ]
+ ],
+ "branches": {
+  "5": {
+   "line": [
+    "c3c4",
+    "e6f6"
+   ],
+   "text": [
+    "Đỏ mà đi từ tốn, đi Xe 7 tiến 1.",
+    "Đen có Xe 5 bình 6 dòm khẩu Pháo đỏ, phần hơn của Đỏ hao mất một mảng."
+   ],
+   "back": "Còn Xe thì phải dùng Xe cho đáng."
+  },
+  "14": {
+   "line": [
+    "g2g6",
+    "h2f2"
+   ],
+   "text": [
+    "Đen mà cứu Pháo trước, đi Pháo 7 thoái 4.",
+    "Đỏ có Pháo 2 bình 4 đỡ cho Mã, không mất quân nào, Đỏ vẫn hơn hai tốt."
+   ],
+   "back": "Đổi Mã lấy Pháo thì ít ra Đen còn có đường quậy."
+  },
+  "21": {
+   "line": [
+    "g9f9",
+    "f4e2"
+   ],
+   "text": [
+    "Đỏ mà ham ăn Sĩ, đi Xe 3 bình 4.",
+    "Đen có Mã 6 tiến 5 ăn Tượng trả đũa, phần hơn của Đỏ rớt đi một nửa."
+   ],
+   "back": "Chiếu cho Tướng lên cao đã, Sĩ để sau."
+  },
+  "24": {
+   "line": [
+    "e3e2",
+    "g8g3"
+   ],
+   "text": [
+    "Đen mà ăn Tượng chứ không ăn tốt, đi Xe 5 tiến 1.",
+    "Đỏ có Xe 3 thoái 5 về giữ được con tốt biên, Đỏ hơn thêm."
+   ],
+   "back": "Đen ăn tốt để dành đường hòa là đúng."
+  },
+  "27": {
+   "line": [
+    "g4g6",
+    "e7e8"
+   ],
+   "text": [
+    "Đỏ mà lên cao hơn, đi Xe 3 tiến 2.",
+    "Đen có Tướng 5 thoái 1 lùi vào trong, Đỏ vẫn hơn mà đòn không gắt bằng."
+   ],
+   "back": "Vào giữa chiếu thì Tướng mới phải chạy."
+  },
+  "39": {
+   "line": [
+    "d9d0",
+    "b2d3"
+   ],
+   "text": [
+    "Đỏ mà lấy Pháo về che, đi Pháo 6 thoái 9.",
+    "Đen có Mã 2 thoái 4 đánh dồn, hai bên thành ngang nhau, mất hết công sức."
+   ],
+   "back": "Dùng Sĩ che thì Pháo còn rảnh để làm việc lớn."
+  },
+  "43": {
+   "line": [
+    "e4e6",
+    "d3f2"
+   ],
+   "text": [
+    "Đỏ mà lên Xe cao quá, đi Xe 5 tiến 2.",
+    "Đen có Mã 4 tiến 6 chiếu trước, phần hơn của Đỏ tụt xuống còn chưa tới một nửa."
+   ],
+   "back": "Một ô khác nhau mà đáng giá cả ván."
+  },
+  "92": {
+   "line": [
+    "e9f9",
+    "b8c6"
+   ],
+   "text": [
+    "Đen mà không ăn tốt giữa, đi Tướng 5 bình 6.",
+    "Đỏ có Mã 8 thoái 7 quay ra, còn đủ ba con tốt, máy chấm vẫn hơn như vậy."
+   ],
+   "back": "Thôi thì ăn được con nào hay con ấy."
+  },
+  "165": {
+   "line": [
+    "a2c4",
+    "e8f7"
+   ],
+   "text": [
+    "Đỏ mà chưa chiếu vội, đi Tượng 9 tiến 7.",
+    "Đen có Sĩ 5 tiến 6 mở cung ra, và máy thấy cách này của Đỏ còn nhỉnh hơn."
+   ],
+   "back": "Hơn nhiều rồi thì đường nào cũng tới."
+  },
+  "185": {
+   "line": [
+    "a2c4",
+    "f9e9"
+   ],
+   "text": [
+    "Đỏ mà đi một nước chờ, đi Tượng 9 tiến 7.",
+    "Đen có Tướng 6 bình 5 về giữa, hai cách gần như bằng nhau."
+   ],
+   "back": "Bàn không có Xe thì vội hay chậm cũng không sao."
+  }
+ },
  "pool": "101-31",
  "more": [
   {
