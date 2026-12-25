@@ -15,5 +15,22 @@
   "0": "Mở đầu"
  },
  "windows": [],
- "branches": {}
+ "branches": {},
+ "more": [
+  {
+   "source": "b14b",
+   "fen": "4k4/9/3aP4/9/9/9/9/9/9/4KA3 w - - 0 1",
+   "opening": "một thế tàn do kênh tự soạn, Đỏ còn đúng một con Tốt và một Sĩ, đến lượt Đỏ đi"
+  },
+  {
+   "source": "b14c",
+   "fen": "9/3k1P3/3a5/9/9/9/9/3A5/9/4K4 w - - 0 1",
+   "opening": "một thế tàn khác do kênh tự soạn, Tốt đỏ đã xuống sát đáy, đến lượt Đỏ đi"
+  },
+  {
+   "source": "b14d",
+   "fen": "9/4k4/3a1P3/9/9/9/9/9/9/3K5 w - - 0 1",
+   "opening": "thế cuối, Đỏ chỉ còn Tướng và Tốt, đến lượt Đỏ đi"
+  }
+ ]
 }

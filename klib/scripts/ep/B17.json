@@ -12,8 +12,148 @@
   "1": "i9h9"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Pháo góc nhắm vào ai",
+  "2": "Ngòi là Tướng đen",
+  "4": "Đổi một chiếc Xe",
+  "9": "Mã đỏ qua sông",
+  "15": "Đứng trước mũi đao",
+  "21": "Pháo vào giữa",
+  "26": "Voi đen đi lạc",
+  "34": "Cứu Tướng, mất Tượng",
+  "37": "Trở lại hàng cuối",
+  "39": "Pháo đen bị ghim",
+  "47": "Dọn lộ biên",
+  "51": "Góc bàn bên kia",
+  "57": "Thêm một quân vào",
+  "65": "Mã chặn cầu thang",
+  "72": "Pháo góc lại nổ",
+  "82": "Nước cuối của Đen"
  },
- "windows": [],
- "branches": {}
+ "windows": [
+  [
+   1,
+   5
+  ],
+  [
+   25,
+   25
+  ],
+  [
+   35,
+   37
+  ],
+  [
+   52,
+   54
+  ],
+  [
+   72,
+   74
+  ],
+  [
+   82,
+   85
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "i9h9",
+    "i5f5"
+   ],
+   "text": [
+    "Thử kéo Pháo lại gần xem, Pháo 1 bình 2.",
+    "Xe đen có đủ một nhịp về canh, Xe 9 bình 6, phần hơn của Đỏ tụt đi quá nửa."
+   ],
+   "back": "Gần hơn một ô, mà chậm hơn một nhịp."
+  },
+  "5": {
+   "line": [
+    "d9g9",
+    "g3g9"
+   ],
+   "text": [
+    "Đỏ tham con Tượng, Pháo 6 bình 3.",
+    "Pháo đen nhảy qua Xe nhà ăn lại ngay, Pháo 7 thoái 6."
+   ],
+   "back": "Đổi Xe vẫn gọn hơn."
+  },
+  "25": {
+   "line": [
+    "b6c4",
+    "f8f4"
+   ],
+   "text": [
+    "Đỏ rút Mã về trước, Mã 8 thoái 7.",
+    "Pháo đen cũng có nhịp mà thoát, Pháo 6 tiến 4."
+   ],
+   "back": "Chiếu trước thì Đen không có nhịp ấy."
+  },
+  "41": {
+   "line": [
+    "e0d0",
+    "f3g3"
+   ],
+   "text": [
+    "Đỏ lo đi Tướng trước, Tướng 5 bình 6.",
+    "Xe đen đi qua một lộ, còn hai con tốt biên vẫn đứng đối mặt nhau."
+   ],
+   "back": "Hai tốt đối mặt, ai tới lượt thì người ấy ăn."
+  },
+  "52": {
+   "line": [
+    "b3b4",
+    "a9e9"
+   ],
+   "text": [
+    "Đen bỏ nước chiếu, Xe 2 thoái 1 dòm Mã đỏ.",
+    "Đỏ ăn Pháo ngay, Pháo 9 bình 5, máy thấy đường chiếu bí."
+   ],
+   "back": "Nên Đen phải chiếu, chiếu để thở."
+  },
+  "55": {
+   "line": [
+    "e2c0",
+    "b0a0"
+   ],
+   "text": [
+    "Đỏ lấy Tượng về che, Tượng 5 thoái 7.",
+    "Xe đen quay sang dòm khẩu Pháo ở góc, Xe 2 bình 1."
+   ],
+   "back": "Tướng tự né thì không quân nào phải rời chỗ."
+  },
+  "58": {
+   "line": [
+    "i7g5",
+    "e5g6"
+   ],
+   "text": [
+    "Đen không chiếu mà đi Tượng, Tượng 9 tiến 7.",
+    "Mã đỏ tới ngay chỗ cần tới, Mã 5 tiến 3, lưới khép lại."
+   ],
+   "back": "Đằng nào cũng vậy, chiếu thêm được mấy nhịp."
+  },
+  "70": {
+   "line": [
+    "b1b5",
+    "a9e9"
+   ],
+   "text": [
+    "Đen ăn tốt sớm hơn, Xe 2 thoái 4.",
+    "Pháo đỏ cũng hạ Pháo đen, Pháo 9 bình 5, chẳng khác gì."
+   ],
+   "back": "Trước sau rồi cũng tới cảnh ấy."
+  },
+  "73": {
+   "line": [
+    "d9d5",
+    "e9e7"
+   ],
+   "text": [
+    "Đỏ mà ham chiếc Xe, đi Xe 6 thoái 4.",
+    "Pháo đen hết bị ghim, chạy thoát liền, Pháo 5 tiến 2."
+   ],
+   "back": "Quân đang ghim người ta thì đừng dời đi."
+  }
+ }
 }
