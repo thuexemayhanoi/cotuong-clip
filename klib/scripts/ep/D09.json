@@ -115,6 +115,117 @@
    145
   ]
  ],
- "branches": {},
+ "branches": {
+  "1": {
+   "line": [
+    "g2e3",
+    "b4c2"
+   ],
+   "text": [
+    "Đỏ mà ăn ngay khẩu Pháo, đi Mã 3 tiến 5.",
+    "Đen có Mã 2 tiến 3 ăn đứt chiếc Xe đỏ, Đỏ từ hơn thành thua to."
+   ],
+   "back": "Thấy nhà người hở, nhớ nhìn nhà mình trước."
+  },
+  "2": {
+   "line": [
+    "e4c4",
+    "g2e3"
+   ],
+   "text": [
+    "Đen mà cho Xe chạy đi ăn Tượng, đi Xe 5 bình 3.",
+    "Đỏ có Mã 3 tiến 5 ăn ngay khẩu Pháo hết người giữ, Đỏ hơn thêm nhiều."
+   ],
+   "back": "Người gác bỏ cửa nào thì cửa ấy sập."
+  },
+  "10": {
+   "line": [
+    "g2h0",
+    "i2g0"
+   ],
+   "text": [
+    "Đen mà đưa Mã xuống đáy, đi Mã 7 tiến 8.",
+    "Đỏ có Tượng 1 thoái 3 thu quân gọn gàng, con Mã đen lạc đường, Đỏ hơn thêm."
+   ],
+   "back": "Ăn con tốt biên thì còn có chút lãi."
+  },
+  "26": {
+   "line": [
+    "e9d9",
+    "f7f6"
+   ],
+   "text": [
+    "Đen mà né sang ngang, đi Tướng 5 bình 4.",
+    "Đỏ có Xe 4 thoái 1 dòm luôn khẩu Pháo đen, Đen vỡ nhanh hơn nhiều."
+   ],
+   "back": "Bước lên thì đỡ được lâu hơn."
+  },
+  "31": {
+   "line": [
+    "e1f2",
+    "d5c3"
+   ],
+   "text": [
+    "Đỏ mà quay về sửa cung, đi Sĩ 5 tiến 4.",
+    "Đen có Mã 4 tiến 3 nhập cuộc trước, phần hơn của Đỏ hụt đi một ít."
+   ],
+   "back": "Xe đang đánh hay thì cứ để nó đánh."
+  },
+  "57": {
+   "line": [
+    "b6d5",
+    "c3d5"
+   ],
+   "text": [
+    "Đỏ mà đem Mã ra đổi, đi Mã 8 thoái 6.",
+    "Đen có Mã 3 thoái 4 đổi luôn, Đen bớt quân để lo mà cũng bớt khổ."
+   ],
+   "back": "Voi vừa bỏ chỗ thì vào chiếu ngay."
+  },
+  "74": {
+   "line": [
+    "c3e4",
+    "f0e1"
+   ],
+   "text": [
+    "Đen mà lùi Mã về giữa, đi Mã 3 thoái 5.",
+    "Đỏ có Sĩ 4 tiến 5 khép cung, Đỏ vẫn hơn hẳn như cũ."
+   ],
+   "back": "Kém quân thì thà đánh cho đối thủ bận."
+  },
+  "91": {
+   "line": [
+    "e1f2",
+    "a4a3"
+   ],
+   "text": [
+    "Đỏ mà quên con tốt, đi Sĩ 5 tiến 4.",
+    "Đen có Tốt 1 tiến 1 chạy thoát xuống sâu, sau này lại phải mất công đuổi."
+   ],
+   "back": "Tốt cuối cùng thì ăn cho sạch."
+  },
+  "100": {
+   "line": [
+    "e6e4",
+    "e1f2"
+   ],
+   "text": [
+    "Đen mà cho Pháo lên trước, đi Pháo 5 tiến 2.",
+    "Đỏ có Sĩ 5 tiến 4 né sẵn, Đen mất nhịp chiếu, Đỏ hơn thêm."
+   ],
+   "back": "Chiếu được thì cứ chiếu, để đối thủ không rảnh tay."
+  },
+  "121": {
+   "line": [
+    "e2e1",
+    "d6f5"
+   ],
+   "text": [
+    "Đỏ mà lùi Tướng cho chắc, đi Tướng 5 thoái 1.",
+    "Đen có Mã 4 tiến 6 nhảy thoát cả hai, và Đen còn nhỉnh hơn một chút."
+   ],
+   "back": "Một nhịp chậm mà suýt đổ cả ván."
+  }
+ },
  "pool": "101-65"
 }
