@@ -10,7 +10,7 @@
 2|B|Tốt 7 tiến 1, Đỏ mở chân cho con Mã ở cánh còn lại, hai bên mỗi người được một bên.
 2|B|Bên này khóa cửa đông, bên kia mở cửa tây, chưa ai chịu thiệt!
 2|A|Đổi lại, con Mã kia của Đen sẽ khó ra hơn, vì tốt đỏ ở bờ sông đang chặn đầu Tốt 3.
-3|A|Tượng 3 tiến 5, Đen lên Tượng, trung lộ dày thêm.
+3|B|Tượng 3 tiến 5, Đen lên Tượng, trung lộ dày thêm.
 3|B|Nhà Đen lợp thêm mái, gió trung lộ thổi không lọt!
 4|B|Pháo 8 bình 6, Đỏ dời Pháo sang lộ sườn, nhường chỗ cho con Mã đi ra.
 4|B|Khẩu Pháo đỏ lặng lẽ đổi chỗ nằm, nòng vẫn chưa nóng!
@@ -27,7 +27,7 @@
 9|A|Mã đen phải lùi về tận đáy để ăn, chư vị nhớ con Mã này, nó sẽ đi rất xa.
 9|B|Hai chiến xa cùng ngã, sân trước bỗng rộng thênh thang!
 9|C|Ngựa đen chồm lên từ đáy trận, chiến xa đỏ tan thành trăm mảnh!
-10|A|Xe 9 bình 8, chiếc Xe còn lại của Đỏ ra lộ trống.
+10|B|Xe 9 bình 8, chiếc Xe còn lại của Đỏ ra lộ trống.
 10|B|Chiến xa cuối cùng của Xích Long rời bến, buồm căng gió!
 11|B|Xe 1 bình 4, Xe đen cũng ra, nhưng chọn lộ sườn để nhìn khẩu Pháo đỏ.
 11|B|Bên kia, chiến xa của Huyền Cơ cũng tháo dây cương!
@@ -40,7 +40,7 @@
 14|B|Nòng pháo đỏ nhô lên bờ nước, soi bóng xuống sông!
 15|B|Mã 8 tiến 7, con Mã đen trở lại chỗ cũ, sẵn sàng bước ra cánh cửa đã mở!
 15|A|Từ đáy lên lại chỗ cũ là mất một nhịp, đó là cái giá của lần đổi Xe.
-16|A|Pháo 5 bình 6, Đỏ xếp hai Pháo cùng một lộ, trước mặt là Xe đen.
+16|B|Pháo 5 bình 6, Đỏ xếp hai Pháo cùng một lộ, trước mặt là Xe đen.
 16|B|Hai khẩu Pháo đỏ nối đuôi nhau, như hai mắt của một con thú!
 17|B|Xe 4 bình 3, Xe đen né sang, đứng sau lưng con Mã kia.
 17|A|Nhờ vậy Tốt 3 cũng có người đỡ, khi nào cần đẩy thì đã sẵn sàng.
@@ -55,7 +55,7 @@
 21|A|Con tốt ấy bị chắn từ nước đầu tiên, đứng yên một chỗ nên thành mồi.
 21|A|Vậy là Tốt 7 làm được hai việc, vừa mở đường cho Mã nhà, vừa giữ chân mồi cho Mã ăn.
 21|B|Một miếng ăn nhỏ, nhưng là miếng đầu tiên của cả trận!
-22|A|Pháo 2 tiến 2, Pháo đỏ lên cạnh khẩu Pháo đen ngoài biên, mượn thế mà ép.
+22|B|Pháo 2 tiến 2, Pháo đỏ lên cạnh khẩu Pháo đen ngoài biên, mượn thế mà ép.
 22|A|Đỏ kém một tốt, nên cần tạo việc cho Đen lo, không để Đen rảnh tay củng cố.
 23|B|Pháo 2 bình 1, khẩu Pháo đen ở đáy dời ra góc, trả lộ cho Xe.
 23|B|Con mèo đen đổi góc nằm, đuôi vẫn ve vẩy!
@@ -79,7 +79,7 @@
 31|C|Pháo 9 bình 1! Pháo đen bay đúng con đường ấy, ăn trả ngay lập tức!
 31|B|Hai phát đạn cùng một quỹ đạo, khói vẽ thành một đường thẳng!
 31|A|Cả hai lần đều mượn con Tượng giữa làm ngòi, một ngòi mà hai bên cùng dùng.
-32|A|Pháo 6 bình 9, khẩu Pháo đỏ còn lại ra biên, đối mặt với Pháo đen.
+32|B|Pháo 6 bình 9, khẩu Pháo đỏ còn lại ra biên, đối mặt với Pháo đen.
 32|B|Hai khẩu Pháo cuối cùng nhìn nhau qua suốt chiều dài lộ biên!
 33|C|Khai Hỏa Đôi Bờ! Pháo 1 tiến 4, Pháo đen nhảy qua tốt nhà, ăn tốt biên của Đỏ!
 33|C|Đạn nổ bên này sông, khói bốc lên bờ bên kia!
@@ -92,12 +92,13 @@
 36|B|Hai họng súng cùng soi vào hai con tốt nhỏ, ai cũng tính toán từng hạt gạo!
 37|B|Pháo 1 bình 2, Đen bám theo cùng lộ, không cho khẩu Pháo ấy đi lại dễ dàng.
 37|B|Pháo đen dính lấy Pháo đỏ như bóng với hình!
-38|A|Tượng 3 tiến 5, Đỏ lên Tượng, đỡ cho con tốt đang bị nhìn.
+38|B|Tượng 3 tiến 5, Đỏ lên Tượng, đỡ cho con tốt đang bị nhìn.
 38|A|Tượng ở giữa đỡ được hai bên, nhưng nó sẽ là mục tiêu về sau.
 39|B|Mã 2 tiến 4, con Mã đen thứ hai bắt đầu đi vòng để tìm đường ra.
 39|A|So với con Mã bên kia, nó mất nhiều nhịp hơn hẳn, chỉ vì cửa trước mặt chưa mở.
 39|B|Ngựa đen lần theo tường mà đi, từng bước một!
 40|B|Mã 5 tiến 7, Mã đỏ nhảy ngay vào ô nó vừa bỏ lại!
+40|B|Ngựa hồng chiếm lấy chỗ nằm của ngựa đen, rơm còn ấm!
 41|B|Pháo 2 tiến 4, Pháo đen lặn xuống tận đáy nhà Đỏ!
 41|A|Pháo ở đáy thì cần ngòi mới bắn được, nên lúc này nó mới chỉ là lời đe dọa.
 42|A|Mã 3 thoái 4, Mã đỏ lùi về sát Tướng để canh, không cho Pháo ấy làm loạn.
@@ -106,7 +107,7 @@
 43|A|Mở Sĩ thì cung hở hơn, nhưng Đỏ không còn Xe nên Đen dám làm.
 44|B|Mã 7 tiến 9, Mã đỏ chui vào góc sâu, tìm con mồi ngoài rìa!
 44|A|Ở góc ấy Mã rất ít đường, đi vào thì dễ mà đi ra thì khó.
-45|A|Mã 4 thoái 2, Mã đen về giữ góc ấy, hai con Mã rình nhau từng ô.
+45|B|Mã 4 thoái 2, Mã đen về giữ góc ấy, hai con Mã rình nhau từng ô.
 45|B|Hai con ngựa vờn nhau quanh chuồng, bụi bay mù góc trận!
 46|B|Dẫn Binh Phá Binh! Pháo 8 bình 1, Pháo đỏ nhảy qua Tốt 3, ăn con tốt biên bên kia!
 46|A|Tốt 3 của Đen đứng yên tới tận bây giờ, và lại bị Đỏ mượn làm ngòi.
@@ -114,12 +115,13 @@
 47|B|Mã 2 tiến 1, Mã đen đứng ra biên, vẫn chỉ quanh quẩn một góc.
 47|B|Ngựa đen thò đầu ra khỏi bờ rào, ngó trước ngó sau!
 48|A|Sĩ 5 tiến 4, Đỏ mở Sĩ, nhường ô giữa cho Tướng khi cần.
-49|A|Pháo 2 bình 1, Pháo đen dạt vào góc, chờ một cái ngòi tốt hơn.
+48|B|Cửa cung hé một khe, gió đêm luồn vào lạnh gáy!
+49|B|Pháo 2 bình 1, Pháo đen dạt vào góc, chờ một cái ngòi tốt hơn.
 49|B|Khẩu Pháo đen thu mình vào góc tối, nín thở!
 50|A|Mã 9 thoái 7, Mã đỏ ra khỏi góc, nhìn lại con Mã đen vừa ra biên.
 51|B|Mã 1 tiến 2, cuối cùng con Mã đen thứ hai cũng thoát ra được bên sông!
 51|A|Tính cả lúc quay về ăn Xe, nó mất năm lần nhảy mới ra tới bờ sông, con Mã bên kia chỉ cần một lần.
-52|A|Mã 7 thoái 9, Mã đỏ lùi theo, chặn không cho nó đi ngang.
+52|B|Mã 7 thoái 9, Mã đỏ lùi theo, chặn không cho nó đi ngang.
 52|A|Đi qua đi lại như thế là chuyện thường ở cờ tàn, giành từng ô chứ không giành từng quân.
 53|B|Mã 2 tiến 4, Mã đen đã sang đất Đỏ, đứng cạnh con tốt bờ sông!
 53|A|Ngay cạnh nó là con tốt đỏ duy nhất đã lên tới bờ sông.
@@ -127,11 +129,11 @@
 54|B|Ngựa hồng phi về vừa kịp, vó còn bốc khói!
 55|B|Tốt 3 tiến 1, giờ này Tốt 3 mới được đi, đâm thẳng vào tốt đỏ!
 55|A|Vậy là ván này có đủ cả hai con tốt, một con đi nước đầu, một con đi khi trận đã tàn nửa.
-56|A|Tốt 7 tiến 1, Đỏ ăn, mở một lối cho tốt qua sông.
+56|B|Tốt 7 tiến 1, Đỏ ăn, mở một lối cho tốt qua sông.
 56|B|Con tốt đỏ bước qua dòng nước, một mình giữa đất người!
 57|A|Mã 4 tiến 2, Mã đen không ăn lại ngay, mà lách sâu về phía cung Đỏ.
 57|A|Máy thấy nước này hay hơn ăn tốt, vì cung Đỏ lúc này chỉ có một con Mã canh.
-58|A|Pháo 1 bình 3, Pháo đỏ về sau lưng con tốt đen, nhìn dọc xuống Mã đen.
+58|B|Pháo 1 bình 3, Pháo đỏ về sau lưng con tốt đen, nhìn dọc xuống Mã đen.
 58|B|Pháo đỏ quét mắt qua cả một dải sông!
 59|A|Mã 7 thoái 6, con Mã tiên phong rút về bờ sông, vừa né Pháo vừa canh con tốt đỏ mới qua.
 59|B|Kỵ binh đen thu quân, nhưng mắt vẫn không rời con mồi!
@@ -166,6 +168,7 @@
 74|A|Pháo 3 bình 8, Pháo đỏ rời lộ, sang cánh kia lo cho con tốt biên.
 74|A|Đỏ còn hai tốt, Đen còn một, nhưng con tốt đen lại đi trước mấy bước.
 75|A|Sĩ 6 tiến 5, Đen dựng lại hai con Sĩ, cung chắc như cũ.
+75|B|Hai cánh cửa cung khép lại, tiếng then cài đánh cạch!
 76|A|Pháo 8 thoái 2, Pháo đỏ về hàng sông, vừa thủ vừa nhìn con Mã đen.
 76|B|Pháo đỏ về án ngữ bờ sông, nòng quay bốn hướng!
 77|A|Pháo 1 thoái 5, Pháo đen rời góc, về lại bờ sông bên mình.
@@ -191,6 +194,7 @@
 92|A|Mã 6 tiến 8, hai con Mã cứ thay nhau bước vào bước ra.
 92|B|Như hai người gác đêm đổi ca, đèn vẫn sáng mà chẳng có trộm!
 94|A|Mã 8 thoái 6, Đỏ không tìm ra đường nào tốt hơn.
+94|A|Đổi thêm quân thì hòa nhanh hơn, mà phá thế thì sợ hở nhà, nên không ai động trước.
 96|A|Mã 6 thoái 8, Đỏ thử lùi Mã, tìm một con đường khác.
 96|B|Ngựa hồng lui về, mời đối thủ vào bẫy mà đối thủ chỉ đứng cười!
 97|A|Pháo 1 bình 2, Đen đưa Pháo vào đứng cùng lộ để đỡ.

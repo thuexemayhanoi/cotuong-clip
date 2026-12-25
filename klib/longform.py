@@ -479,10 +479,14 @@ def deep(code, plies=None, threads=2):
                 alt = next((v["line"][0] for v in first["pv"] if v["line"][0] != r["move"]), None)
             if not alt:
                 continue
-            engine.new()
-            rec = engine.search(
-                before, start=start, nodes=DEEP_NODES, multi=2, restrict=[r["move"], alt]
-            )
+            for scale in (1.0, 1.2, 1.5):
+                engine.new()
+                rec = engine.search(
+                    before, start=start, nodes=int(DEEP_NODES * scale), multi=2, restrict=[r["move"], alt]
+                )
+                # Biến cụt một nhịp (cắt ở bảng băm) thì không dựng nhánh được, đo lại với nhiều nút hơn.
+                if all(len(v["line"]) >= 2 or v["kind"] != "cp" for v in rec["pv"]):
+                    break
             save(path, rec)
             print(n, r["move"], alt, [(v["line"][:2], v["kind"], v["value"]) for v in rec["pv"]], flush=True)
 

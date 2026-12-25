@@ -58,7 +58,129 @@
    70
   ]
  ],
- "branches": {},
+ "branches": {
+  "1": {
+   "line": [
+    "c6c5",
+    "c3c4"
+   ],
+   "text": [
+    "Đen mà đẩy bên kia, đi Tốt 3 tiến 1.",
+    "Đỏ có Tốt 7 tiến 1 đón ngay, vì chiếc Xe bờ sông đỡ sẵn phía sau, Đỏ được phần nhỉnh hơn."
+   ],
+   "back": "Bên này thì Đỏ đỡ được, bên kia thì không dễ."
+  },
+  "8": {
+   "line": [
+    "h4f4",
+    "a9b9"
+   ],
+   "text": [
+    "Đỏ mà không nhận đổi, né sang Xe 2 bình 4.",
+    "Đen có Xe 1 bình 2 ra lộ trống, ván cờ vẫn ngang ngửa, Đỏ giữ được Xe."
+   ],
+   "back": "Đổi hay né đều chơi được, Đỏ chọn cho gọn."
+  },
+  "9": {
+   "line": [
+    "a9d9",
+    "h9h7"
+   ],
+   "text": [
+    "Đen mà mải ra quân, đi Xe 1 bình 4.",
+    "Đỏ có Xe 2 thoái 2 rút ra bình yên, Đen mất trắng một chiếc Xe!"
+   ],
+   "back": "Đổi quân thì phải ăn lại, không có ngoại lệ."
+  },
+  "21": {
+   "line": [
+    "f5g7",
+    "h5h7"
+   ],
+   "text": [
+    "Đen mà rụt rè, lùi Mã 6 thoái 7.",
+    "Đỏ vẫn có Pháo 2 tiến 2 ép vào cánh ấy, Đỏ lại thành bên nhỉnh hơn."
+   ],
+   "back": "Cửa đã mở thì ngựa phải chạy."
+  },
+  "26": {
+   "line": [
+    "b0a0",
+    "g5g4"
+   ],
+   "text": [
+    "Đỏ mà né đổi, đi Xe 8 bình 9.",
+    "Đen có Tốt 7 tiến 1 sang sông đỡ cho con Mã, lại chiếm luôn lộ trống, Đen hơn rõ."
+   ],
+   "back": "Vì vậy Đỏ phải đổi nốt chiếc Xe này."
+  },
+  "27": {
+   "line": [
+    "c7d9",
+    "b9a9"
+   ],
+   "text": [
+    "Đen mà che Tướng bằng Mã 3 thoái 4.",
+    "Đỏ có Xe 8 bình 9, ăn thêm khẩu Pháo ở góc rồi ung dung đi ra, Đen sụp ngay."
+   ],
+   "back": "Mã phải về ăn Xe, dù chỗ đứng có xấu."
+  },
+  "28": {
+   "line": [
+    "d2d3",
+    "a9a3"
+   ],
+   "text": [
+    "Đỏ mà chưa ăn tốt, đi Pháo 6 tiến 1.",
+    "Đen có Pháo 1 tiến 6, nhảy qua tốt nhà ăn luôn con tốt biên của Đỏ."
+   ],
+   "back": "Hai bên đều có mồi, ai tới trước thì được."
+  },
+  "30": {
+   "line": [
+    "h7h9",
+    "c6c5"
+   ],
+   "text": [
+    "Đỏ mà không đổi Pháo, lao xuống đáy bằng Pháo 2 tiến 2.",
+    "Đen lúc ấy mới Tốt 3 tiến 1, mở lối cho con Mã đang kẹt, hai bên vẫn cân bằng."
+   ],
+   "back": "Con Tốt 3 vẫn luôn là chuyện còn bỏ ngỏ."
+  },
+  "34": {
+   "line": [
+    "g0e2",
+    "a3b3"
+   ],
+   "text": [
+    "Đỏ mà chưa ăn trả, lên Tượng 3 tiến 5.",
+    "Đen dời Pháo 1 bình 2, giữ lại được con tốt biên, Đen nhỉnh hơn."
+   ],
+   "back": "Ăn trả ngay thì mới cân."
+  },
+  "56": {
+   "line": [
+    "i6i4",
+    "c5c4"
+   ],
+   "text": [
+    "Đỏ mà bỏ qua con tốt vừa tới, đi Pháo 1 thoái 2.",
+    "Đen có Tốt 3 tiến 1, ăn con tốt đỏ rồi qua sông luôn, Đen nhỉnh hơn."
+   ],
+   "back": "Hai con tốt chạm đầu, ai ăn trước là lợi."
+  },
+  "69": {
+   "line": [
+    "c1b3",
+    "d3c5"
+   ],
+   "text": [
+    "Đen mà né đổi, chạy Mã 3 thoái 2.",
+    "Đỏ có Mã 6 tiến 7, ăn đứt con Tượng ngoài bờ sông, Đỏ hơn ngay."
+   ],
+   "back": "Cho nên Đen đổi Mã là đúng."
+  }
+ },
  "pool": null,
  "pair": {
   "1": [
