@@ -6,16 +6,159 @@
  "prefix": [],
  "fen": "4k4/P3an3/b3Na2b/pr6p/9/7NP/9/4B4/4A4/4KAB2 w - - 0 1",
  "survey": [
-  1
+  1,
+  45
  ],
  "alternatives": {
-  "1": "h4f5"
+  "1": "h4f5",
+  "45": "h6h9"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Ô dưới chân Tượng",
+  "4": "Đổi bớt quân",
+  "9": "Mã đi vòng",
+  "15": "Hai tốt, hai đường",
+  "21": "Tốt thay chỗ Mã",
+  "27": "Hạ Sĩ góc cung",
+  "33": "Tốt trèo cửa sổ",
+  "37": "Kẹp giữa cung",
+  "44": "Bàn thứ hai",
+  "47": "Dọa Tượng hai lần",
+  "55": "Tìm khe hở khác",
+  "63": "Mã rời máng cỏ",
+  "71": "Bỏ tốt, lấy Mã",
+  "79": "Mã đi đường vòng",
+  "87": "Máng cỏ bên kia",
+  "93": "Tới phiên Xe",
+  "102": "Chân Mã được cởi"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   1,
+   3
+  ],
+  [
+   37,
+   41
+  ],
+  [
+   43,
+   45
+  ],
+  [
+   87,
+   89
+  ],
+  [
+   97,
+   101
+  ],
+  [
+   105,
+   107
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "h4f5",
+    "e8d7"
+   ],
+   "text": [
+    "Đỏ lo đưa con Mã kia vào trước, Mã 2 tiến 4.",
+    "Đen có nhịp vá cung, Sĩ 5 tiến 4, và Đen hơn hẳn vì còn nguyên chiếc Xe."
+   ],
+   "back": "Ô đẹp đang trống mà không vào, thì phí cả ván cờ."
+  },
+  "3": {
+   "line": [
+    "e1d0",
+    "b6b4"
+   ],
+   "text": [
+    "Đỏ quên ăn Xe, đi Sĩ 5 thoái 6.",
+    "Xe đen chạy thoát, Xe 2 tiến 2, quay ra dòm luôn Mã đỏ."
+   ],
+   "back": "Đã bắt được hai món thì phải nhặt cho đủ."
+  },
+  "7": {
+   "line": [
+    "i6h4",
+    "g5i4"
+   ],
+   "text": [
+    "Đỏ không chịu đổi, Mã 1 thoái 2.",
+    "Mã đen ăn mất con tốt biên, Mã 7 tiến 9."
+   ],
+   "back": "Mất tốt là mất nửa hy vọng thắng."
+  },
+  "8": {
+   "line": [
+    "a7c9",
+    "g5e6"
+   ],
+   "text": [
+    "Đen không ăn lại, lo chạy Tượng 1 thoái 3.",
+    "Mã đỏ thoát luôn, Mã 3 tiến 5, Đỏ còn nguyên đôi Mã."
+   ],
+   "back": "Nên Đen phải ăn cho bớt một con."
+  },
+  "41": {
+   "line": [
+    "e0e1",
+    "a7c9"
+   ],
+   "text": [
+    "Đỏ lấy Tướng ăn tốt cũng được, Tướng 5 tiến 1.",
+    "Tượng đen về chỗ cũ, mà máy vẫn thấy chiếu bí."
+   ],
+   "back": "Để Sĩ ăn thì Tướng khỏi phải ra gió."
+  },
+  "45": {
+   "line": [
+    "h6h9",
+    "b9h9"
+   ],
+   "text": [
+    "Thử đưa Xe xuống chiếu trước, Xe 2 tiến 3.",
+    "Pháo đen nhảy qua đầu Tướng nhà ăn mất Xe, Pháo 2 bình 8."
+   ],
+   "back": "Xe chiếu trước là biếu Xe, Mã chiếu trước thì khác hẳn."
+  },
+  "72": {
+   "line": [
+    "b8c8",
+    "g6a6"
+   ],
+   "text": [
+    "Đen tha con tốt, Pháo 2 bình 3.",
+    "Xe đỏ sang thẳng biên, Xe 3 bình 9, Mã đen vẫn bị bắt."
+   ],
+   "back": "Đằng nào cũng mất Mã, nên Đen nhặt con tốt cho đỡ lỗ."
+  },
+  "83": {
+   "line": [
+    "a5a8",
+    "d8d7"
+   ],
+   "text": [
+    "Đỏ cho Xe vào trước, Xe 9 tiến 3.",
+    "Pháo đen nhích ra tránh, Pháo 4 tiến 1, cung vẫn chưa vỡ."
+   ],
+   "back": "Xe chưa vội, Mã phải tới chỗ đã."
+  },
+  "97": {
+   "line": [
+    "e2g0",
+    "c9a7"
+   ],
+   "text": [
+    "Đỏ không ăn, đi Tượng 5 thoái 3.",
+    "Con Tượng đen chạy mất, Tượng 3 tiến 1."
+   ],
+   "back": "Miếng ngay trước mặt thì cứ ăn thôi."
+  }
+ },
  "more": [
   {
    "source": "e06b",

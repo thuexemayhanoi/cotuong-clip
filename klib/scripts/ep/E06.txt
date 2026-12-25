@@ -1,0 +1,257 @@
+0|A|Có một ô mà Mã nhảy vào là cả cung địch đứng im. Ô ấy nằm ngay dưới chân Tượng. Vì sao vậy?
+0|A|Đây là AI đấu AI, thế cờ do kênh tự soạn, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, Đỏ đi trước.
+0|B|Ngựa không cần húc cửa, ngựa chỉ cần nằm đúng cái góc ấy!
+1|A|Tìm chỗ Tượng đen ngồi lúc mới bày cờ, rồi lùi về phía mình một ô. Đó là ô Kỳ Đài đang nói.
+1|A|Dân cờ gọi Mã đứng ở đấy là Mã ngọa tào, tức là con ngựa nằm bên máng cỏ.
+1|C|Kỵ Binh Hai Ngả! Mã 5 tiến 7, Mã đỏ nhảy vào chân Tượng, chiếu!
+1|A|Một nước mà hai việc. Bên này chiếu Tướng, bên kia dòm luôn chiếc Xe đen.
+1|C|Ngựa hồng đáp xuống góc nhà, hai vó chỉ về hai phía!
+2|B|Tướng 5 bình 4, Tướng đen đành bước sang, bỏ Xe.
+2|A|Nhìn kỹ chỗ nguy hiểm. Mã ở góc này canh hai ô trên lộ giữa, một ô sát đáy, một ô trên nóc. Tướng về giữa là lại dính.
+2|B|Vua đen lách sang buồng bên, mà nghe tiếng ngựa thở ngay sau vách!
+2|A|Bị chiếu thì phải lo Tướng trước. Xe đen đứng đó, thấy mình sắp mất mà không được quyền chạy.
+3|C|Mã 7 thoái 8! Ngựa hồng quay đầu, đá gãy chiến xa đen!
+3|A|Đen mất Xe, tức là mất quân mạnh nhất. Đỏ còn đôi Mã, Đen chỉ còn một.
+3|B|Chưa đầy hai bước nhảy, một chiến xa nằm lật bánh!
+3|C|Bánh xe lăn lóc giữa sân, vó ngựa đã đi xa!
+4|B|Mã 6 tiến 8, Mã đen nhảy ra cánh, tính bắt con Mã đỏ còn lại.
+4|B|Ngựa đen vọt ra khỏi cửa, mắt đỏ ngầu!
+4|A|Đỏ còn con Mã ở cánh phải, chưa ai để mắt tới. Đen định bắt nó để gỡ lại.
+5|B|Kỵ Binh Bắt Chốt Trống! Mã 2 tiến 1, ngựa hồng nuốt gọn con tốt biên!
+5|A|Bị dòm thì đi, mà đi thì phải ăn được gì đó. Nước này lời một con tốt.
+5|B|Vó ngựa đạp lên bao thóc ngoài biên, gạo văng tung tóe!
+6|B|Mã 8 tiến 7, Mã đen đuổi tiếp vào trong.
+6|B|Ngựa đen vòng lại, hai con mắt bám theo nhau!
+7|A|Mã 1 thoái 3, Đỏ ăn luôn Mã đen, chấp nhận đổi.
+7|B|Hai con ngựa va vào nhau giữa đồng, bụi tung mù mịt!
+8|B|Tượng 9 tiến 7, Tượng đen ăn lại.
+8|A|Dọn bàn xong. Đỏ còn một Mã, hai tốt. Đen còn một tốt, với đủ đôi Sĩ, đôi Tượng.
+8|A|Hơn như vậy có thắng nổi không? Một Mã thì không phá được cung kín. Phải nhờ tới hai con tốt.
+8|B|Voi đen lấy vòi hất văng con ngựa cuối cùng ở cánh ấy!
+9|B|Mã 8 tiến 7, Mã lại vào chân Tượng, lần này để dòm con Tượng biên.
+9|B|Ngựa hồng về lại máng cỏ quen thuộc!
+10|B|Tượng 1 thoái 3, Tượng đen về đúng chỗ ngồi lúc đầu ván.
+10|B|Voi đen lùi vào chuồng, đứng sát tường!
+11|A|Mã 7 thoái 6, Mã đỏ bước ra trước cung, nhìn vào cả hai con Sĩ.
+11|A|Chư vị thấy Mã này đi vòng không? Vào góc để đuổi Tượng, rồi ra giữa để dọa Sĩ. Mỗi lần đứng là một việc.
+11|B|Ngựa hồng đứng trước cổng thành, phì phò khói trắng!
+12|B|Tốt 1 tiến 1, tốt đen đi xuống, mong đổi vận.
+12|B|Người lính đen một mình ra trận, không ai tiễn!
+12|A|Đen biết ngồi thủ mãi cũng khó, nên cho tốt đi tìm việc.
+13|B|Tốt 1 tiến 1, tốt biên của Đỏ qua sông.
+13|B|Giày cỏ lội qua dòng nước lạnh, không quay đầu lại!
+14|B|Tốt 1 tiến 1, tốt đen cũng qua sông.
+14|B|Hai người lính đi ngược chiều nhau, mỗi người một bờ!
+15|A|Tốt 1 bình 2, tốt đỏ rẽ vào trong.
+15|B|Người lính rẽ vào lối mòn, đi về phía ánh đèn trong cung!
+16|B|Tượng 7 thoái 5, Tượng đen về giữa, che cho Sĩ.
+16|A|Đen đã khép cung. Mã đơn nhảy vào chỗ nào cũng có quân nhìn. Phải đợi tốt tới.
+16|B|Bốn người đứng quanh ghế vua, tay nắm chặt tay!
+17|B|Tốt 9 bình 8, con tốt đỏ bên trái cũng nhích vào.
+17|A|Con này đã xuống rất thấp, chỉ còn bước ngang là có ích. Mà nó đang đi đúng về phía cung.
+17|B|Người lính men theo chân tường thành, từng bước một!
+18|B|Tốt 1 tiến 1, tốt đen cứ lao đi.
+18|B|Lính đen cắm đầu chạy, bỏ lại cả đồng đội phía sau!
+19|A|Tốt 2 tiến 1, tốt đỏ bên phải tiến thêm.
+19|A|Hai con tốt, hai đường. Một con đi dưới chân tường, một con đi thẳng vào hông cung.
+19|B|Bên này một người, bên kia một người, cung đen nằm giữa!
+20|B|Tốt 1 bình 2, tốt đen rẽ vào.
+20|B|Lính đen chạy nhanh hơn, nhưng chạy một mình!
+21|B|Tốt 8 bình 7, tốt đỏ vào tới đúng cái ô ngọa tào lúc nãy.
+21|A|Mã đi rồi thì tốt vào thay. Chỗ tốt cho Mã, hóa ra cũng tốt cho tốt.
+21|B|Máng cỏ còn hơi ấm, người lính ngồi xuống thay ngựa!
+22|B|Tượng 3 tiến 1, Tượng đen phải tránh con tốt.
+22|B|Voi đen bật dậy khỏi chuồng, chạy ra tận biên!
+22|A|Tượng vừa chạy thì chỗ ngồi cũ trống. Cung đen bớt đi một người giữ cửa.
+23|A|Tốt 2 bình 3, tốt kia cũng áp vào.
+23|B|Hai người lính, hai cánh cửa, chỉ còn chờ hiệu lệnh!
+23|A|Đỏ không đi nước nào thừa. Cứ một nhịp lại thêm một quân tới gần.
+24|B|Tốt 2 bình 3, tốt đen vẫn đi đường của nó. Đen thủ mãi không xong nên đua tốc độ.
+24|B|Bên ngoài, lính đen cũng đang chạy, tim đập thình thịch!
+25|B|Tốt 3 tiến 1, tốt đỏ húc thẳng vào hông con Sĩ đen.
+25|A|Đen bị dòm Sĩ từ hai phía, một phía là tốt, một phía là Mã. Đỡ được bên này thì hở bên kia.
+25|B|Mũi giáo gõ cộc cộc vào vách phòng!
+26|B|Tượng 5 thoái 7, Tượng đen né về đáy.
+26|B|Voi đen lùi lại, để người hầu ngoài hiên một mình!
+27|B|Mã 6 tiến 4, ngựa hồng nhảy lên hiên, hạ người hầu thứ nhất!
+27|A|Từ đây máy đã nhìn ra đường chiếu bí. Cung đen thủng một góc rồi.
+28|A|Tượng 7 tiến 5, Tượng đen lại vào giữa.
+28|B|Voi đen quay lại, đứng chắn giữa đống đổ nát!
+28|A|Vá được chỗ này thì chỗ khác lại rách. Sĩ mất một con là cung không khép nổi nữa.
+29|A|Mã 4 thoái 5, Mã đỏ lùi ra giữa bàn, chuẩn bị cú nhảy cuối.
+29|B|Ngựa hồng lùi lấy đà, vó cào xuống đất!
+30|A|Tốt 3 tiến 1, tốt đen đã gần cung Đỏ.
+30|B|Lính đen đã thấy cổng thành đỏ trước mặt!
+31|A|Tốt 3 tiến 1, tốt đỏ xuống ngang hàng với tốt bên kia.
+31|B|Hai người lính đỏ cùng đứng dưới mái hiên, nhìn nhau gật đầu!
+32|A|Tướng 4 bình 5, Tướng đen ra giữa, nép sau Sĩ.
+32|B|Vua đen vội ngồi lại ghế giữa, kéo người hầu sát vào!
+33|A|Tốt 7 bình 6, tốt đỏ bước vào cung.
+33|B|Người lính dưới chân tường đã trèo qua cửa sổ!
+34|A|Tốt 3 tiến 1, tốt đen cũng áp sát.
+34|A|Hai bên đua nhau. Nhưng Đỏ có hai con tốt với một Mã, Đen chỉ có một con tốt.
+35|A|Tốt 3 bình 4, tốt còn lại vào cung nốt. Con Sĩ đen bị kẹp chặt ở giữa.
+35|B|Hai mũi giáo hai bên, người hầu đen không quay nổi đầu!
+36|A|Tốt 3 bình 4, Đen dòm Sĩ đỏ, đánh cược một nhịp.
+36|B|Lính đen đặt tay lên cổng, chỉ còn thiếu một bước!
+37|C|Tốt Lấn Giữa Cung! Tốt 6 bình 5, tốt đỏ ăn Sĩ, đứng ngay trước mặt vua, chiếu!
+37|A|Tướng đen không ăn tốt được, vì con tốt bên cạnh đang che. Đen chỉ có 1 nước.
+38|A|Tướng 5 bình 4, Tướng đen chạy sang bên.
+38|C|Vua đen văng khỏi ghế, hai mũi giáo cùng xoay theo!
+39|A|Mã 5 tiến 7, Mã đỏ áp vào. Mã chưa chiếu, mà nước sau thì chiếu bí.
+39|B|Ngựa hồng đã ở ngay ngoài cửa sổ, vua đen không còn chỗ nép!
+40|C|Tốt 4 bình 5! Tốt đen ăn Sĩ, chiếu lại một phát cuối!
+41|C|Hộ Giá Đoạt Kỳ! Sĩ 4 tiến 5, Sĩ đỏ ăn tốt, xong chuyện!
+41|A|Để ý nhé, dù sắp thắng cũng phải đỡ chiếu trước. Quên là ăn chiếu ngược như chơi.
+41|C|Người hầu đỏ quét một gậy, lính đen ngã ngay ngưỡng cửa!
+42|A|Tượng 1 tiến 3, nước cuối cùng của Đen trong ván này.
+42|B|Voi đen ngửa cổ nhìn trời, chẳng cứu được ai!
+43|C|Mã 7 tiến 8! Mã đỏ nhảy tới, chiếu bí!
+43|A|Hai con tốt khóa hết các ô quanh Tướng, Mã là quân ra đòn. Vai này đổi được cho nhau đấy.
+43|C|Vó ngựa cuối cùng giáng xuống, cả cung lặng ngắt!
+44|A|Sang bàn thứ hai, lần này Đỏ có thêm chiếc Xe. Vậy Mã và Xe, ai khóa, ai đánh?
+44|A|Đen có Pháo, có Mã, đủ đôi Sĩ, đôi Tượng. Chư vị nhìn xem Mã đỏ nên nhảy vào ô nào.
+44|B|Vẫn cái máng cỏ ấy, vẫn đang để trống!
+45|C|Mã 8 tiến 7! Lại nhảy vào chân Tượng, chiếu!
+45|A|Đưa Xe xuống chiếu trước thì sao? Ở hàng cuối có khẩu Pháo đen, Xe xuống đấy là dễ mất.
+45|A|Mã chiếu thì khác. Nó đẩy Tướng đen sang bên, rồi nằm lại đó giữ nhà của người ta.
+46|A|Tướng 5 bình 4, Tướng đen chạy đúng về phía con Mã.
+46|A|Đứng cạnh Mã mà lại an toàn. Mã nhảy hình chữ nhật, nên ô sát sườn nó là chỗ mù.
+46|B|Trốn ngay sát bụng ngựa, chỗ ấy vó không đá tới!
+47|A|Xe 2 thoái 2, Xe đỏ không đuổi, lùi về nhắm con tốt đen.
+47|B|Đao đỏ lùi lại hai bước, liếc sang người lính lẻ loi!
+47|A|Có lúc phải biết không chiếu. Dọn con tốt kia đi thì phần sau mới đánh thong thả được.
+48|A|Tượng 5 tiến 3, Tượng đen bước ra tận bờ sông.
+48|B|Voi đen thò chân xuống nước, dò xem nông hay sâu!
+49|A|Xe 2 bình 3, Xe đỏ dòm con Tượng ngoài sông.
+49|B|Lưỡi đao kề sát tai voi, voi đứng im thin thít!
+50|A|Tượng 3 thoái 5, Tượng quay về đỡ cho nhau.
+50|B|Hai con voi đứng nhìn nhau, con nọ giữ con kia!
+51|B|Xe 3 bình 9, đao đỏ quét ngang mặt sông, hạ người lính cuối cùng của Đen!
+51|A|Đen hết tốt thì hết cách thắng. Từ giờ chỉ còn thủ. Đỏ đánh kiểu gì cũng không lo thua.
+52|A|Tượng 5 tiến 3, Đen lại chạy Tượng.
+52|B|Voi lại ra bờ sông, voi lại nhìn quanh!
+53|A|Xe 9 bình 3, Xe đỏ quay về dọa tiếp.
+53|B|Đao đỏ quay về chỗ cũ, gõ nhẹ xuống mặt nước!
+54|A|Tượng 3 thoái 5, lại quay về đỡ.
+54|A|Đỏ thử hai lần, Đen đỡ hai lần. Chỗ này kín rồi thì phải tìm chỗ khác.
+55|A|Xe 3 bình 8, Xe đỏ sang cánh trái, dòm khẩu Pháo.
+55|A|Để ý Mã đỏ vẫn chưa nhúc nhích. Nó giữ cửa, còn Xe đi tìm việc.
+56|A|Pháo 2 bình 3, Pháo đen nép vào sát Tướng.
+56|B|Khẩu súng đen thu mình bên ghế vua, nòng chúc xuống đất!
+57|A|Xe 8 bình 1, Xe đỏ chạy hẳn sang biên phải.
+57|B|Đao đỏ đi từ cánh này sang cánh kia, tìm một khe hở!
+57|A|Xe đi được khắp bàn, đó là cái lợi khi Đen phải ngồi yên giữ nhà.
+58|A|Mã 4 tiến 3, Mã đen nhảy ra, dọn chỗ cho Sĩ.
+58|B|Ngựa đen lách qua khe cửa, chạy ra ngoài hít thở!
+59|A|Xe 1 tiến 4, Xe đỏ xuống hàng áp đáy, đứng cùng hàng với con tốt đỏ.
+59|A|Tốt mở đường trước, Xe theo sau. Con Sĩ giữa bắt đầu thấy khó thở.
+59|B|Đao đỏ cắm phập xuống sàn, ngang ngay bậc cửa!
+60|A|Sĩ 5 tiến 4, Sĩ đen né lên.
+60|B|Người hầu đen nhảy tránh, để cửa trước trống không!
+61|A|Tướng 4 bình 5, Tướng đỏ về ngồi giữa, sau lưng Sĩ Tượng nhà.
+61|A|Tướng đen thì muốn ra giữa cũng không được. Con Mã dưới chân Tượng vẫn nhìn chằm chằm vào đó.
+62|A|Tướng 4 tiến 1, Tướng đen bước lên cho khỏi ngột.
+62|B|Vua đen trèo lên bậc trên, nhìn quanh tìm lối!
+63|A|Mã 7 thoái 6, giờ Mã đỏ mới rời chân Tượng.
+63|A|Nó nằm đó gần hai chục lượt, chưa ăn quân nào, mà Đen phải đi vòng quanh nó suốt.
+63|B|Ngựa hồng đứng dậy, máng cỏ còn ấm!
+64|A|Pháo 3 tiến 1, Pháo đen lên sát Tướng để che.
+64|B|Khẩu súng đen lăn theo chủ, như cái bóng!
+65|B|Mã 6 tiến 4, ngựa hồng lại đạp ngã một người hầu!
+65|A|Vẫn là con Sĩ ở góc cung, y như ván trước. Sĩ lên góc cao thì hay dính Mã.
+66|A|Mã 3 thoái 2, Mã đen lùi về cánh trái.
+66|A|Mã đen về đó định dòm lại, nhưng đứng sát biên thì chỉ còn vài ô để nhảy.
+67|A|Mã 4 thoái 5, Mã đỏ ra giữa bàn, đứng chỗ thoáng nhất.
+67|B|Ngựa hồng đứng giữa sân, gió thổi tung bờm!
+68|A|Mã 2 tiến 1, Mã đen lại nhảy ra biên.
+68|B|Ngựa đen bị dồn ra mép bàn, trước mặt là vực!
+69|A|Xe 1 bình 3, Xe đỏ áp vào, che cho con tốt.
+69|B|Đao đỏ đến đứng cạnh người lính, sống lưng thẳng tắp!
+70|A|Pháo 3 bình 2, Pháo đen dạt ra, nhắm con tốt đỏ.
+70|A|Pháo đen lấy chính Tướng nhà làm ngòi, nhắm sang con tốt đỏ bên kia.
+71|A|Xe 3 thoái 2, Đỏ bỏ con tốt, rút Xe ra ngoài.
+71|A|Lại là chuyện bỏ cái nhỏ để lấy cái to. Con Mã đen ngoài biên mới là món chính.
+71|B|Đao đỏ buông tay người lính, quay đi tìm mồi lớn hơn!
+72|A|Pháo 2 bình 6, Pháo đen ăn tốt.
+72|B|Khẩu súng đen nổ một phát, mà quên con ngựa nhà ngoài biên!
+73|A|Xe 3 bình 8, Xe đỏ cắt ngang, chặn đường về của Mã đen.
+73|B|Đường về nhà của ngựa đen vừa bị cắt ngang!
+74|A|Sĩ 4 thoái 5, Sĩ đen lùi vào giữa.
+74|B|Người hầu đen lùi về giữa nhà, đóng vội cánh cửa!
+75|A|Xe 8 thoái 1, Xe đỏ dòm thẳng vào Mã.
+75|B|Đao đỏ chặn ngay đầu cầu, ngựa đen hết lối!
+76|A|Sĩ 5 thoái 4, Đen bỏ Mã, lo cho Tướng.
+76|A|Đen biết cứu không kịp. Đổi một nhịp lấy chỗ đứng yên cho Tướng.
+77|B|Khóa Kỵ Ngoài Biên! Xe 8 bình 9, đao đỏ hạ con ngựa cuối cùng của Đen!
+77|A|Đỏ còn 1 xe, 1 mã. Đen còn 1 pháo.
+78|A|Tướng 4 bình 5, Tướng đen về giữa.
+78|B|Ngoài vua đen, trong nhà chỉ còn khẩu súng với mấy người già!
+79|A|Mã 5 thoái 7, Mã đỏ lùi ra, tìm đường vòng.
+79|A|Đường nào? Nó muốn sang phía bên kia. Bên kia cũng có một ô dưới chân Tượng.
+80|A|Tướng 5 thoái 1, Tướng đen lùi về đáy.
+80|B|Vua đen lùi vào góc tối, lắng nghe tiếng vó đi vòng!
+81|A|Mã 7 tiến 6, Mã đỏ nhảy lên một nhịp.
+81|B|Ngựa hồng đi vòng quanh thành, dò từng khe đá!
+82|A|Pháo 6 bình 4, Pháo đen canh ngay trước mặt.
+83|A|Mã 6 thoái 5, bị canh thì Mã đi đường khác.
+83|B|Cửa này có súng canh, ngựa hồng quay sang cửa khác!
+84|A|Tượng 7 thoái 9, Tượng đen ra biên phải.
+84|A|Tượng ra đó là đứng một mình rồi. Chư vị nhớ chỗ nó đứng nhé.
+85|A|Mã 5 tiến 4, Mã đỏ đã sang được cánh phải.
+85|B|Một vòng cung thật dài, chỉ để tới đúng một ô!
+86|A|Pháo 4 bình 3, Pháo đen né.
+86|B|Khẩu súng đen nhìn trái, ngựa đã ở bên phải!
+87|C|Mã 4 tiến 3! Mã đỏ vào chân Tượng bên kia, chiếu!
+87|A|Trên bàn có hai ô ngọa tào, mỗi bên cung một ô. Mã đỏ hôm nay nằm đủ cả hai chỗ.
+87|C|Tiếng hí vang ngay sau lưng vua đen!
+88|A|Pháo 3 bình 6, Pháo đen lao về đứng sát Mã, cản chân nó lại.
+88|A|Mã muốn nhảy vào cung phải qua ô bên cạnh. Có quân đứng ô ấy là Mã hết nhảy. Đen đỡ rất khéo.
+88|B|Khẩu súng đen chèn ngang vó ngựa, giữ được cửa!
+89|C|Mã 3 thoái 1! Mã đỏ tiện vó hạ luôn con voi ngoài biên!
+89|A|Bị cản chân bên này thì nhảy bên kia. Mã có tám hướng, chặn một hướng chưa phải là xong.
+89|C|Một vó đá ngược ra sau, voi đen đổ sầm!
+90|A|Tướng 5 bình 6, Tướng đen nép sau lưng Pháo.
+90|B|Vua đen núp sau lưng khẩu súng, thò mỗi cái mũ ra!
+91|A|Mã 1 tiến 3, Mã đỏ quay lại đúng ô cũ.
+91|A|Khẩu Pháo giờ mắc kẹt. Nó đứng đó thì cản được Mã, mà nhấc đi một bước là Mã mở mắt ngay.
+92|A|Tướng 6 bình 5, Tướng đen lại về giữa.
+92|B|Vua đen đi qua đi lại, sát bên tai là tiếng ngựa nhai cỏ!
+93|A|Xe 9 tiến 2, Mã khóa xong rồi, giờ tới phiên Xe.
+93|B|Đao đỏ lướt qua sân, đi thẳng tới chỗ voi đứng!
+94|A|Tượng 5 thoái 3, con Tượng cuối cùng né Xe.
+94|B|Voi đen lùi về chuồng cũ, mà chuồng cũng chẳng còn cửa!
+95|A|Xe 9 bình 7, Xe đỏ đuổi theo.
+95|B|Lưỡi đao bám sát chân voi, không rời nửa bước!
+96|A|Sĩ 4 tiến 5, Sĩ đen lên che.
+96|B|Người hầu cuối cùng dang tay, run như lá!
+97|C|Truy Ngà Tới Đáy! Xe 7 tiến 2, Xe đỏ hạ Tượng, chiếu dưới đáy!
+98|A|Sĩ 5 thoái 4, Sĩ đen về đỡ.
+98|A|Đen chỉ có 1 nước, và chính con Sĩ ấy cũng sắp mất.
+99|A|Tướng 5 bình 4, Tướng đỏ bước sang, canh nốt lộ bên phải.
+99|B|Vua đỏ cũng xuống sân, đứng chặn một cửa!
+100|A|Tướng 5 tiến 1, Tướng đen nhích lên.
+100|B|Vua đen bước ra giữa phòng, bốn vách đều có tiếng chân!
+100|C|Hai lưỡi đao, một vó ngựa, vây lấy một cái bóng!
+101|C|Tàn Đăng Bạt Sĩ! Xe 7 bình 6, Xe đỏ hạ con Sĩ cuối cùng!
+101|A|Quanh Tướng đen giờ chỉ còn khẩu Pháo đang chèn chân Mã.
+102|A|Pháo 6 tiến 1, Pháo phải nhấc lên, và chân Mã được cởi trói.
+102|A|Đen đâu muốn đi nước ấy. Chỉ là hết nước khác để đi.
+102|B|Khẩu súng vừa nhấc lên, ngựa hồng duỗi vó một cái thật dài!
+103|A|Xe 6 bình 4, Xe đỏ dòm Pháo từ sau lưng.
+103|B|Đao đỏ vòng ra sau, chỉ thẳng vào lưng khẩu súng!
+104|A|Pháo 6 tiến 4, Pháo chạy xa ra.
+104|B|Khẩu súng đen chạy thục mạng qua sông!
+105|C|Xe 4 thoái 6! Xe đỏ đuổi theo, hạ nốt khẩu Pháo!
+106|A|Tướng 5 bình 4, Tướng đen một mình, dạt sang trái.
+106|B|Trong cung chỉ còn một người, với bốn bức tường!
+107|C|Xuyên Thành Lưỡng Lộ! Xe 4 tiến 5, Xe đỏ lao thẳng lên, chiếu!
+107|C|Đao đỏ rạch một đường sáng, xuyên suốt cả tòa thành!
+108|A|Tướng 4 tiến 1, chỉ còn đường lên nóc.
+108|B|Vua đen leo tới bậc cuối cùng, trên đầu là trời!
+109|A|Xe 4 bình 5! Xe đỏ bước vào giữa cung, và Tướng đen hết nước đi.
+109|A|Lần này Xe là quân kết thúc. Còn Mã thì vẫn nằm im dưới chân Tượng, khóa cửa từ đầu tới cuối.
+109|A|Vậy Mã nằm đó nguy hiểm ở chỗ nào? Nó canh cùng lúc hai ô mà Tướng cần nhất để chạy.
+109|A|Muốn dùng được, phải có quân thứ hai. Ván một là tốt, ván hai là Xe. Mã nằm một mình thì chỉ dọa cho vui.
+109|B|Ngựa giữ cửa, bạn vào nhà, thế là xong trận!
+109|A|Chư vị hay dùng Mã với quân nào nhất? Kể cho Kỳ Đài nghe với.
