@@ -1,0 +1,24 @@
+{
+ "code": "E02",
+ "source": "e02",
+ "title": "Trùng Pháo cần mấy ngòi để chiếu?",
+ "opening": "thế do kênh tự soạn, một khẩu Pháo Đỏ đã ở trung lộ, đến lượt Đỏ đi",
+ "prefix": [],
+ "fen": "2b6/4r4/4k4/8p/4C4/9/3p5/5C3/4A4/4KA3 w - - 0 1",
+ "more": [
+  {
+   "source": "e02b",
+   "fen": "2b6/9/4k4/8p/9/9/9/3ACA2r/5C3/4K4 w - - 0 1",
+   "opening": "một thế khác do kênh tự soạn, hai Pháo Đỏ sắp chồng nhau trên trung lộ"
+  }
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {}
+}
