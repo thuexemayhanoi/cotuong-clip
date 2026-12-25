@@ -28,11 +28,164 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "a2c1"
  },
- "windows": [],
- "branches": {},
+ "chapters": {
+  "0": "Lính gác ở biên",
+  "1": "Một ô, một lộ",
+  "2": "Đổi Xe đầu tiên",
+  "9": "Lộ 7 nổ súng",
+  "13": "Mã vào giữa",
+  "23": "Gặt tốt biên",
+  "30": "Sạch bóng Xe",
+  "42": "Bẫy của Pháo đen",
+  "46": "Đen cũng Mã biên",
+  "58": "Mã đen đi săn",
+  "79": "Bỏ tốt đổi đòn",
+  "91": "Còn một con tốt",
+  "114": "Pháo đen giành nhịp",
+  "142": "Đen gỡ dần lớp che",
+  "161": "Đỏ thử lần cuối",
+  "184": "Mã biên giữ gì"
+ },
+ "windows": [
+  [
+   2,
+   4
+  ],
+  [
+   9,
+   12
+  ],
+  [
+   29,
+   30
+  ],
+  [
+   36,
+   39
+  ],
+  [
+   48,
+   50
+  ],
+  [
+   80,
+   85
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "a2c1",
+    "a9b9"
+   ],
+   "text": [
+    "Đỏ mà kéo Mã vào giữa ngay, đi Mã 9 thoái 7.",
+    "Đen có Xe 1 bình 2 xông ra, cánh trái Đỏ hết người gác, phần hơn bay sạch."
+   ],
+   "back": "Vậy Mã cứ đứng yên ở biên đã."
+  },
+  "3": {
+   "line": [
+    "e2d2",
+    "b9b0"
+   ],
+   "text": [
+    "Đỏ mà không ăn Xe trước, đi Pháo 5 bình 6.",
+    "Đen có Xe 2 tiến 9 ăn ngược, Mã biên ăn lại được, nhưng Đỏ mất hết phần hơn."
+   ],
+   "back": "Mã biên còn đỡ cả chiếc Xe ở đáy nữa."
+  },
+  "9": {
+   "line": [
+    "g3g4",
+    "g5g4"
+   ],
+   "text": [
+    "Đỏ mà mở lộ bên phải, đi Tốt 3 tiến 1.",
+    "Đen có Tốt 7 tiến 1 ăn luôn, Đỏ vẫn hơn, nhưng con Mã biên không có việc làm."
+   ],
+   "back": "Mở đúng lộ có người gác thì đáng hơn."
+  },
+  "11": {
+   "line": [
+    "g3g4",
+    "c3c2"
+   ],
+   "text": [
+    "Đỏ mà quên con Mã biên, đi Tốt 3 tiến 1.",
+    "Đen có Pháo 3 tiến 1 chạy thoát, Đỏ mất trắng một khẩu Pháo."
+   ],
+   "back": "Người gác phải ra tay đúng lúc."
+  },
+  "29": {
+   "line": [
+    "a4a5",
+    "e6a6"
+   ],
+   "text": [
+    "Đỏ mà đẩy tốt biên, đi Tốt 9 tiến 1.",
+    "Đen có Xe 5 bình 1 ăn Xe trước, tốt đỏ ăn lại, phần hơn hao đi một ít."
+   ],
+   "back": "Đổi Xe thì mình ăn trước vẫn hơn."
+  },
+  "39": {
+   "line": [
+    "d2c2",
+    "e5e4"
+   ],
+   "text": [
+    "Đỏ mà đi chậm, đi Pháo 6 bình 7.",
+    "Đen có Tốt 5 tiến 1 thoát khỏi miệng Mã, hai bên gần như ngang nhau."
+   ],
+   "back": "Thấy tốt chìa ra thì ăn luôn."
+  },
+  "49": {
+   "line": [
+    "e5f7",
+    "e9e8"
+   ],
+   "text": [
+    "Đỏ mà chiếu trước đã, đi Mã 5 tiến 4.",
+    "Đen có Tướng 5 tiến 1 bước ra khỏi tầm, Đỏ kém đi một chút."
+   ],
+   "back": "Ăn Mã trước cho chắc phần."
+  },
+  "58": {
+   "line": [
+    "b4a6",
+    "e4h4"
+   ],
+   "text": [
+    "Đen mà rút Mã về biên lại, đi Mã 2 thoái 1.",
+    "Đỏ có Pháo 5 bình 2, con Mã đen lại đứng ngoài cuộc, Đỏ hơn thêm."
+   ],
+   "back": "Mã đã vào trong thì phải đi tiếp."
+  },
+  "80": {
+   "line": [
+    "b5d6",
+    "g6h8"
+   ],
+   "text": [
+    "Đen mà ăn tốt bằng Mã, đi Mã 2 thoái 4.",
+    "Đỏ có Mã 3 tiến 2 đổi đòn như cũ, Đỏ hơn thêm một chút."
+   ],
+   "back": "Dùng Pháo ăn thì Mã đen vẫn tự do."
+  },
+  "146": {
+   "line": [
+    "d8e8",
+    "e1f1"
+   ],
+   "text": [
+    "Đen mà bỏ qua nước chiếu, đi Pháo 4 bình 5.",
+    "Đỏ có Tướng 5 bình 4 đích thân ra bắt Mã, Đỏ thành hơn rõ."
+   ],
+   "back": "Mã đang ở nhà người ta thì phải chiếu mà chạy."
+  }
+ },
  "pool": "101-25"
 }
