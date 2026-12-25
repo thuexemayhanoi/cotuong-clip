@@ -173,6 +173,7 @@
 106|B|Tốt 9 tiến 1, lúc này Đỏ mới thong thả đẩy con tốt cuối cùng của mình.
 106|A|Đen không còn nước nào hay, cứ phải đi, mà đi nước nào cũng làm nhà mình yếu thêm.
 108|A|Con tốt cứ bước, hai Tượng đen cứ chạy ra rồi chạy vào, không biết đứng đâu cho phải.
+108|B|Đen đang chờ, mà chờ thì chỉ có thua thêm!
 110|A|Tốt sang sông rồi rẽ ngang, nó không cần tới nơi, chỉ cần làm Đen hết nước chờ.
 110|B|Con tốt bé nhỏ thong dong như đi dạo, mà cả triều đình Đen toát mồ hôi!
 112|B|Pháo 4 bình 3, Pháo đỏ sang cánh phải, tìm đường leo lên cao.
