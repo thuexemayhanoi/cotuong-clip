@@ -136,6 +136,7 @@
 63|A|Chắn bằng quân mạnh là cách bất đắc dĩ, vì từ giờ nó phải đứng gác thay vì đi đánh.
 63|B|Chiếc Xe phiêu bạt vừa ra khỏi cổng đã bị gọi về gác cửa!
 64|A|Tốt 1 bình 2, con tốt đỏ bước ngang, tiến dần vào phía trong.
+64|A|Xe đen đang gác cửa nên không ai ra cản con tốt ấy được.
 65|B|Pháo 4 bình 3, Pháo đen rời lộ, hàng phòng thủ trước cung mỏng hẳn đi.
 66|C|Xé Bức Rèm Son! Xe 5 tiến 3, Xe đỏ chém đứt con Sĩ giữa cung!
 66|A|Đỏ chấp nhận để khẩu Pháo của mình bị ăn, vì cái được là cung Đen thủng một lỗ lớn.
@@ -186,6 +187,7 @@
 88|C|Mã 3 tiến 5! Con Mã đỏ đi vòng nửa bàn cờ, giờ nhảy vào chiếu đúng lúc!
 88|A|Chạy thì hết ô, ăn Mã thì không với tới, vậy chỉ còn một cách cuối cùng là chắn.
 88|C|Tiếng vó cuối cùng dội vào điện, ngai vàng nghiêng hẳn!
+88|A|Ăn, chắn, chạy, ba cánh cửa, mà lần này hai cánh đã đóng kín.
 89|B|Xe 4 bình 5, Đen đưa Xe vào ngay chân con Mã, cản cho nó không nhảy tới Tướng được.
 89|A|Đúng như lúc đầu đã nói, chắn Mã là đặt quân vào chân nó, và ở đây chính là chiếc Xe đen.
 90|A|Xe 5 thoái 2, nhưng Xe đỏ từ đáy lùi về ăn luôn quân chắn, Đen mất chiếc Xe cuối.
