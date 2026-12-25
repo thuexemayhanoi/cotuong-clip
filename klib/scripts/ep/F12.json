@@ -61,7 +61,107 @@
    107
   ]
  ],
- "branches": {},
+ "branches": {
+  "1": {
+   "line": [
+    "d0d1",
+    "e8d7"
+   ],
+   "text": [
+    "Cũng là đi Tướng, mà đi thẳng lên, Tướng 6 tiến 1.",
+    "Sĩ đen được tự do, Sĩ 5 tiến 4, và máy chấm gần như hòa."
+   ],
+   "back": "Nước chờ cũng có đúng có sai, sai một ô là mất thắng."
+  },
+  "5": {
+   "line": [
+    "e0e1",
+    "e8f7"
+   ],
+   "text": [
+    "Đỏ đi Tướng chờ ngay, Tướng 5 tiến 1.",
+    "Sĩ đen lên góc trước, Sĩ 5 tiến 6, đỡ bị Pháo dòm hơn."
+   ],
+   "back": "Khóa nốt lối thoát rồi hãy chờ, thứ tự ấy quan trọng."
+  },
+  "9": {
+   "line": [
+    "e1e2",
+    "e9f9"
+   ],
+   "text": [
+    "Đỏ mà chờ tiếp, Tướng 5 tiến 1.",
+    "Tướng đen có nhịp tránh sang góc, Tướng 5 bình 6."
+   ],
+   "back": "Chờ là để đợi sơ hở, có sơ hở rồi thì phải đánh."
+  },
+  "34": {
+   "line": [
+    "f3f8",
+    "e8f8"
+   ],
+   "text": [
+    "Đen không ăn Pháo, rút về Pháo 6 thoái 5.",
+    "Tốt đỏ bước sang ăn luôn, Tốt 5 bình 4, hết sạch quân."
+   ],
+   "back": "Ăn hay không ăn, Đen cũng hết quân để đi."
+  },
+  "35": {
+   "line": [
+    "e8e9",
+    "f9f8"
+   ],
+   "text": [
+    "Đỏ quên ăn lại, đẩy Tốt 5 tiến 1.",
+    "Tướng đen thoát lên, Tướng 6 tiến 1, ván thắng thành ván hòa."
+   ],
+   "back": "Nước cuối cùng cũng phải tỉnh táo."
+  },
+  "37": {
+   "line": [
+    "e5g6",
+    "e9f9"
+   ],
+   "text": [
+    "Thử cho Mã đánh ngay, Mã 5 tiến 3.",
+    "Tướng đen bước sang bên, Tướng 5 bình 6, máy chấm hòa."
+   ],
+   "back": "Lối ấy phải khóa trước, và Tướng đỏ là người đi khóa."
+  },
+  "39": {
+   "line": [
+    "e5c6",
+    "d9e8"
+   ],
+   "text": [
+    "Mã mà vào nhầm cửa, Mã 5 tiến 7.",
+    "Sĩ đen kịp về giữa, Sĩ 4 tiến 5, cung lại kín."
+   ],
+   "back": "Sơ hở chỉ có một chỗ, phải vào đúng chỗ ấy."
+  },
+  "77": {
+   "line": [
+    "a0e0",
+    "e8d8"
+   ],
+   "text": [
+    "Kéo Pháo vào giữa trước, Pháo 9 bình 5.",
+    "Tướng đen né sang bên, Tướng 5 bình 4, và máy chấm hòa."
+   ],
+   "back": "Tướng đi trước, Pháo theo sau, mới là đúng nhịp."
+  },
+  "79": {
+   "line": [
+    "e1f2",
+    "f9e8"
+   ],
+   "text": [
+    "Đỏ chờ thêm một nước, Sĩ 5 tiến 4.",
+    "Sĩ đen về giữa kịp, Sĩ 6 tiến 5, cơ hội trôi mất."
+   ],
+   "back": "Lúc chờ, lúc đánh, nhầm lượt là uổng công."
+  }
+ },
  "more": [
   {
    "source": "f12b",
