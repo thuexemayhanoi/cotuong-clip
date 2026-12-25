@@ -58,7 +58,129 @@
    88
   ]
  ],
- "branches": {},
+ "branches": {
+  "1": {
+   "line": [
+    "e2e6",
+    "g7e6"
+   ],
+   "text": [
+    "Thử ăn luôn xem sao, đi Pháo 5 tiến 4.",
+    "Đen có Mã 7 tiến 5, ăn gọn khẩu Pháo, Đỏ được một tốt mà mất hẳn một quân lớn."
+   ],
+   "back": "Miếng mồi này có lưỡi câu ở bên trong."
+  },
+  "21": {
+   "line": [
+    "b0b4",
+    "c5c4"
+   ],
+   "text": [
+    "Đỏ mà lo giữ hàng sông, đi Xe 8 tiến 4.",
+    "Đen có Tốt 3 tiến 1, ăn luôn con tốt đỏ rồi qua sông, Đen hơn rõ."
+   ],
+   "back": "Hai tốt chạm đầu thì phải ăn trước."
+  },
+  "22": {
+   "line": [
+    "c7d5",
+    "f4f2"
+   ],
+   "text": [
+    "Đen mà không ăn tốt, nhảy Mã 3 tiến 4 đuổi Xe.",
+    "Đỏ có Xe 4 thoái 2 tránh đòn, con tốt đỏ vừa sang sông vẫn sống khỏe, Đỏ nhỉnh hơn."
+   ],
+   "back": "Tốt địch vào nhà thì Tượng phải ra tay."
+  },
+  "31": {
+   "line": [
+    "b2a2",
+    "b8c8"
+   ],
+   "text": [
+    "Đỏ mà sợ mất Xe, chạy Xe 8 bình 9.",
+    "Đen có Pháo 2 bình 3 đứng ra che cho Xe nhà, thế là Đen hơn."
+   ],
+   "back": "Hai bên cùng ngắm nhau thì ai bắn trước người ấy được."
+  },
+  "32": {
+   "line": [
+    "a6a5",
+    "b2b5"
+   ],
+   "text": [
+    "Đen mà không ăn trả, đi Tốt 1 tiến 1.",
+    "Đỏ có Xe 8 tiến 3, ăn thêm cả con Mã đang làm ngòi, Đen sụp luôn."
+   ],
+   "back": "Bị bắn thì phải bắn lại ngay lập tức."
+  },
+  "34": {
+   "line": [
+    "a6a5",
+    "a4a5"
+   ],
+   "text": [
+    "Đen mà bỏ quên khẩu Pháo trên đỉnh, đi Tốt 1 tiến 1.",
+    "Đỏ có Xe 9 tiến 1 ăn tốt, khẩu Pháo kia vẫn sống, Đỏ hơn trọn một quân lớn."
+   ],
+   "back": "Chuỗi đổi quân phải đi cho hết nước cuối."
+  },
+  "43": {
+   "line": [
+    "b2a2",
+    "g7e6"
+   ],
+   "text": [
+    "Đỏ mà chưa ăn tốt biên, đi Pháo 8 bình 9.",
+    "Đen có Mã 7 tiến 5, đứng ngay sau con tốt giữa, nhà Đen lại chặt như cũ."
+   ],
+   "back": "Vậy nên Đỏ ăn tốt trước cho chắc."
+  },
+  "47": {
+   "line": [
+    "a4a5",
+    "h5f4"
+   ],
+   "text": [
+    "Đỏ mà né đổi Xe, đi Tốt 9 tiến 1.",
+    "Đen có Mã 8 tiến 6, Xe Mã tốt cùng áp sát một cánh, Đen nhỉnh hơn."
+   ],
+   "back": "Đổi hết Xe đi thì Đỏ dễ thở hơn."
+  },
+  "49": {
+   "line": [
+    "b4c6",
+    "g4g3"
+   ],
+   "text": [
+    "Đỏ mà mải nhìn trung lộ, đi Mã 8 tiến 7.",
+    "Đen có Xe 7 tiến 1 chạy thoát, Đỏ mất trắng một chiếc Xe!"
+   ],
+   "back": "Tượng ở nhà nhiều khi quý hơn Mã ở xa."
+  },
+  "52": {
+   "line": [
+    "e5e4",
+    "i3g2"
+   ],
+   "text": [
+    "Đen mà thúc tốt giữa trước, đi Tốt 5 tiến 1.",
+    "Đỏ có Mã 1 thoái 3 rút về an toàn, Đỏ hơn hẳn một quân."
+   ],
+   "back": "Ăn trả xong rồi hãy nói chuyện khác."
+  },
+  "65": {
+   "line": [
+    "e0f0",
+    "c6b4"
+   ],
+   "text": [
+    "Đỏ mà bỏ lỡ nhịp này, đi Tướng 5 bình 4.",
+    "Đen có Mã 3 tiến 2 thoát ra, con tốt giữa vẫn còn đó, hai bên vẫn cân bằng."
+   ],
+   "back": "Cơ hội như vậy không đứng chờ ai cả."
+  }
+ },
  "pool": null,
  "pair": {
   "1": [
