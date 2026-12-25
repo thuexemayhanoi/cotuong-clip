@@ -1,0 +1,26 @@
+{
+ "code": "F11",
+ "source": "f11",
+ "title": "Giữ con Tượng cuối hay dùng nó đổi lấy một Tốt?",
+ "opening": "thế do kênh tự soạn, Đen còn đúng một con Tượng và có thể ăn con Tốt Đỏ, đến lượt Đen đi",
+ "prefix": [],
+ "fen": "4ka3/8n/4P3R/9/6b2/9/9/9/9/5K3 b - - 0 1",
+ "more": [
+  {
+   "source": "f11b",
+   "fen": "9/4k4/bP1a5/9/2P6/9/cN7/9/4A4/4K4 b - - 0 1",
+   "opening": "thế thứ hai do kênh tự soạn, lại một con Tượng cuối và một con Tốt Đỏ trong tầm"
+  }
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {
+  "1": "g5e7"
+ },
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {}
+}

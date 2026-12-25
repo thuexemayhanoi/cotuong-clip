@@ -1,0 +1,24 @@
+{
+ "code": "B07",
+ "source": "b07",
+ "title": "Dịch một Tốt sang bên, lời giải còn đúng không?",
+ "opening": "thế do kênh tự soạn từ một ván tập AI đấu AI, con tốt Đen đã vào sát cung Đỏ, đến lượt Đỏ đi",
+ "prefix": [],
+ "fen": "4ka3/4a4/b3b4/p3p3p/3R5/P3c4/1n4r1P/CC1pB1N2/3NA4/4K1B2 w - - 0 1",
+ "more": [
+  {
+   "source": "b07b",
+   "fen": "4ka3/4a4/b3b4/p3p3p/3R5/P3c4/1n4r1P/CCp1B1N2/3NA4/4K1B2 w - - 0 1",
+   "opening": "đề thứ hai, giữ nguyên mọi quân, chỉ dịch con tốt Đen sang bên đúng một ô"
+  }
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {}
+}

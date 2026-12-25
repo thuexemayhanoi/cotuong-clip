@@ -1,0 +1,29 @@
+{
+ "code": "G05",
+ "source": "g05",
+ "title": "Đang chắn giữa hai Tướng, Xe được đi đâu?",
+ "opening": "thế do kênh tự soạn, Xe Đỏ và Xe Đen cùng đứng giữa hai Tướng, đến lượt Đỏ đi",
+ "prefix": [],
+ "fen": "2b2ab2/2C1k4/5a3/4r4/9/9/4Rn3/5A3/9/4KA3 w - - 0 1",
+ "more": [
+  {
+   "source": "g05b",
+   "fen": "9/2P1k4/3ara3/4R1n2/6p2/9/9/2CA4B/9/4KA3 w - - 0 1",
+   "opening": "thế thứ hai do kênh tự soạn, Xe Đen đã có hai Sĩ đỡ hai bên"
+  },
+  {
+   "source": "g05c",
+   "fen": "8N/4k4/3ara3/9/8p/4R1n2/9/5A3/4K4/5A3 w - - 0 1",
+   "opening": "thế thứ ba do kênh tự soạn, con Mã Đen đứng ngay bên cạnh Xe Đỏ"
+  }
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {}
+}

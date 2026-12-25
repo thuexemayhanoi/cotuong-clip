@@ -1,0 +1,29 @@
+{
+ "code": "F09",
+ "source": "f09",
+ "title": "Tướng đứng giữa hay né sang bên để giữ hòa?",
+ "opening": "thế do kênh tự soạn, Đỏ có Mã và một Tốt, Đen chỉ còn Sĩ Tượng, đến lượt Đen đi",
+ "prefix": [],
+ "fen": "2ba5/4a4/1P2k4/9/6b2/9/1N7/4K4/9/9 b - - 0 1",
+ "more": [
+  {
+   "source": "f09b",
+   "fen": "5a3/3Pa4/3k4b/5N3/9/9/9/5K3/9/9 b - - 0 1",
+   "opening": "thế thứ hai do kênh tự soạn, Tướng Đen đã bị đẩy lên cao"
+  },
+  {
+   "source": "f09c",
+   "fen": "4kNb2/9/5a3/9/2b6/9/9/5A3/9/2CK5 b - - 0 1",
+   "opening": "thế thứ ba do kênh tự soạn, Đỏ có Mã Pháo, Đen thiếu Sĩ"
+  }
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {}
+}

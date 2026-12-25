@@ -1,0 +1,36 @@
+{
+ "code": "D10",
+ "source": "d10",
+ "title": "Khi nào nên ngừng đuổi quân để giữ đất?",
+ "opening": "thế tự dựng, giữ nguyên 18 lượt đầu của một ván tập AI đấu AI trong kho của kênh, đến lượt Đỏ đi",
+ "prefix": [
+  "b2e2",
+  "h7e7",
+  "b0c2",
+  "h9g7",
+  "h2f2",
+  "i9i8",
+  "a0b0",
+  "b7c7",
+  "h0g2",
+  "i8f8",
+  "d0e1",
+  "b9a7",
+  "i3i4",
+  "a9b9",
+  "b0b9",
+  "a7b9",
+  "i4i5",
+  "i6i5"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": "101-72"
+}

@@ -1,0 +1,32 @@
+{
+ "code": "G07",
+ "source": "g07",
+ "title": "Xoay bàn cờ, đọc nước đi của Đen thế nào?",
+ "opening": "thế tự dựng, giữ nguyên 14 lượt đầu của một ván tập AI đấu AI trong kho của kênh, đến lượt Đỏ đi",
+ "prefix": [
+  "b2e2",
+  "b7e7",
+  "a0a1",
+  "h9g7",
+  "c3c4",
+  "a9a8",
+  "a1f1",
+  "c6c5",
+  "c4c5",
+  "g6g5",
+  "g3g4",
+  "g5g4",
+  "h2g2",
+  "i9h9"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": "101-59"
+}
