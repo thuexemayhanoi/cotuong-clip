@@ -18,16 +18,159 @@
   "c6c5"
  ],
  "survey": [
-  1
+  1,
+  72
  ],
  "alternatives": {
+  "72": "g4g5",
   "1": "h2g2"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Cái bẫy trong sách",
+  "1": "Máy không tham",
+  "8": "Xe thành ngòi",
+  "11": "Hai Xe một lộ",
+  "15": "Bốn nước, bốn quân",
+  "25": "Đổi Xe giữa cung",
+  "34": "Đòn Pháo Mã Xe",
+  "41": "Hai tốt cùng chạy",
+  "71": "Ngồi vào ghế thua",
+  "72": "Thí tốt tìm đường",
+  "84": "Khép cung kịp",
+  "93": "Thí Mã phá cửa",
+  "99": "Đao rút, súng nổ",
+  "105": "Bốn Xe rời bàn",
+  "124": "Mã đỏ dòm trả",
+  "146": "Đòi lại con tốt",
+  "175": "Hai Pháo già"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   15,
+   19
+  ],
+  [
+   25,
+   28
+  ],
+  [
+   34,
+   36
+  ],
+  [
+   93,
+   97
+  ],
+  [
+   105,
+   110
+  ],
+  [
+   146,
+   149
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "h2g2",
+    "g7f5"
+   ],
+   "text": [
+    "Thử đi như sách, Pháo 2 bình 3.",
+    "Đen nhảy Mã 7 tiến 6, mặc kệ con Tượng, và máy chấm Đỏ kém đi."
+   ],
+   "back": "Nước ngon mắt chưa chắc đã ngon miệng."
+  },
+  "10": {
+   "line": [
+    "b8g8",
+    "h8h9"
+   ],
+   "text": [
+    "Đen không ăn lại, đi Xe 2 bình 7.",
+    "Pháo đỏ xuống thêm, Pháo 2 tiến 1, và Đỏ hơn hẳn."
+   ],
+   "back": "Bị ăn thì ăn trả, thế là gọn nhất."
+  },
+  "16": {
+   "line": [
+    "c9e7",
+    "g0g4"
+   ],
+   "text": [
+    "Đen lo đỡ con Mã kia, Tượng 3 tiến 5.",
+    "Xe đỏ phía sau tiến 4, che kín cho Mã, Đen mất không một quân."
+   ],
+   "back": "Cho nên phải ăn trả ngay lúc cửa còn hở."
+  },
+  "34": {
+   "line": [
+    "i6i5",
+    "c4e4"
+   ],
+   "text": [
+    "Đen lo cứu con tốt biên, Tốt 9 tiến 1.",
+    "Xe đỏ về đứng trước tốt giữa, Xe 7 bình 5, thế là hết đòn."
+   ],
+   "back": "Đòn chỉ có đúng một nhịp, chậm là mất."
+  },
+  "36": {
+   "line": [
+    "d3a3",
+    "e3g4"
+   ],
+   "text": [
+    "Đen ham con tốt, Xe 4 bình 1.",
+    "Mã đỏ chạy mất, Mã 5 tiến 3, Đỏ hơn hẳn một quân."
+   ],
+   "back": "Ăn thì ăn con to trước."
+  },
+  "72": {
+   "line": [
+    "g4g5",
+    "b7b5"
+   ],
+   "text": [
+    "Đi đúng như sách xem, Xe 3 tiến 1.",
+    "Đen có Pháo 2 tiến 2, máy cũng tìm ra đúng nước phạt của người xưa."
+   ],
+   "back": "Mấy trăm năm rồi mà nước ấy vẫn đúng."
+  },
+  "78": {
+   "line": [
+    "c5c6",
+    "i9g9"
+   ],
+   "text": [
+    "Đỏ quên con tốt, Xe 7 tiến 1.",
+    "Đen ra Xe 9 bình 7, con tốt đen qua sông vẫn còn nguyên."
+   ],
+   "back": "Nợ thì đòi ngay, để lâu khó đòi."
+  },
+  "95": {
+   "line": [
+    "h7h3",
+    "e3g2"
+   ],
+   "text": [
+    "Đen chần chừ, Pháo 8 tiến 4.",
+    "Mã đỏ lùi về giữ nhà, Mã 5 thoái 3, Đen thí Mã mà chẳng được gì."
+   ],
+   "back": "Thí quân rồi thì phải đánh cho tới."
+  },
+  "108": {
+   "line": [
+    "c4c2",
+    "i2i3"
+   ],
+   "text": [
+    "Đỏ ăn chiếc Xe bên này, Xe 7 thoái 2.",
+    "Chiếc Xe kia chạy thoát, Xe 9 thoái 1, Đen được lợi."
+   ],
+   "back": "Lấy Pháo mà ăn thì cả hai Xe đen cùng mất."
+  }
+ },
  "manual": {
   "url": "https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/全局/梅花谱/屏风马破当头炮/第1局破巡河车吃卒用炮打象.XQF",
   "line": [

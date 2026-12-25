@@ -67,5 +67,11 @@
   ],
   "note": "theo một nguồn chép trên mạng, chỉ lấy nước đi, không lấy lời bình"
  },
- "fen": "3k5/4R4/4b3C/6RCc/5P3/6B2/9/4p4/3pp2p1/5K3 w - - 0 1"
+ "fen": "3k5/4R4/4b3C/6RCc/5P3/6B2/9/4p4/3pp2p1/5K3 w - - 0 1",
+ "pair": {
+  "1": [
+   "g6g9",
+   "i7f7"
+  ]
+ }
 }
