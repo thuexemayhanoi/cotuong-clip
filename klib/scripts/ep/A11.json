@@ -47,9 +47,160 @@
   "3": "c6e6"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Đuổi Pháo làm gì",
+  "1": "Mã có người giữ",
+  "3": "Lần đuổi thứ hai",
+  "5": "Kéo người gác đi",
+  "8": "Đen vá trung lộ",
+  "13": "Đổi bớt một Xe",
+  "22": "Con mồi thứ hai",
+  "31": "Đuổi để giành chỗ",
+  "39": "Ba mũi vào cung",
+  "49": "Hạ nốt đôi Tượng",
+  "55": "Mã về đội hình",
+  "63": "Cuộc săn thứ ba",
+  "71": "Máy đếm ngược",
+  "77": "Đánh đông vào tây",
+  "83": "Khép vòng vây",
+  "89": "Chiếu bí"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   5,
+   7
+  ],
+  [
+   13,
+   18
+  ],
+  [
+   49,
+   52
+  ],
+  [
+   69,
+   69
+  ],
+  [
+   79,
+   83
+  ],
+  [
+   87,
+   89
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "c6c7",
+    "i7c7"
+   ],
+   "text": [
+    "Đỏ mà nóng ruột ăn Mã ngay, đi Xe 7 tiến 1.",
+    "Đen có Pháo 9 bình 3 từ biên quét về, ăn đứt chiếc Xe, ván cờ lật ngược!"
+   ],
+   "back": "Quân có người giữ thì phải đuổi người giữ trước."
+  },
+  "3": {
+   "line": [
+    "c6e6",
+    "c7e6"
+   ],
+   "text": [
+    "Đỏ mà quay sang ăn tốt giữa, đi Xe 7 bình 5.",
+    "Đen có Mã 3 tiến 5 ăn luôn chiếc Xe, Đỏ từ hơn hẳn thành thua thiệt."
+   ],
+   "back": "Ăn tốt kiểu ấy là đổi Xe lấy tốt."
+  },
+  "5": {
+   "line": [
+    "a2c3",
+    "f9e8"
+   ],
+   "text": [
+    "Đỏ mà đi thong thả, đi Mã 9 tiến 7.",
+    "Đen có Sĩ 6 tiến 5 khép cung, Đỏ vẫn hơn, nhưng con mồi chưa rơi vào túi."
+   ],
+   "back": "Đuổi tới nơi rồi thì phải ra tay."
+  },
+  "6": {
+   "line": [
+    "g9e7",
+    "g5g6"
+   ],
+   "text": [
+    "Đen mà nhịn không ăn trả, đi Tượng 7 tiến 5.",
+    "Đỏ có Xe 3 tiến 1 lên hàng tốt, Đen mất Pháo mà không được gì."
+   ],
+   "back": "Không ăn trả cũng khổ, ăn trả cũng khổ."
+  },
+  "7": {
+   "line": [
+    "g5g4",
+    "g9e7"
+   ],
+   "text": [
+    "Đỏ mà bỏ qua con Mã, đi Xe 3 thoái 1.",
+    "Đen có Tượng 7 tiến 5 chỉnh lại nhà cửa, Đỏ lỡ mất một phần miếng lãi."
+   ],
+   "back": "Cổng mở thì vào ngay."
+  },
+  "17": {
+   "line": [
+    "g6g4",
+    "f6e6"
+   ],
+   "text": [
+    "Đỏ mà tránh đổi Xe, đi Xe 3 thoái 2.",
+    "Đen có Xe sau bình 5 ăn luôn khẩu Pháo đỏ, hai bên thành ngang nhau."
+   ],
+   "back": "Lúc này né là mất cả vốn."
+  },
+  "18": {
+   "line": [
+    "f3d3",
+    "g7g8"
+   ],
+   "text": [
+    "Đen mà không ăn trả Xe, đi Xe 6 bình 4.",
+    "Đỏ có Tốt 3 tiến 1 đi tiếp ung dung, vì đã hơn trọn một chiếc Xe."
+   ],
+   "back": "Ăn trả là việc không thể quên."
+  },
+  "62": {
+   "line": [
+    "g4g3",
+    "f2e2"
+   ],
+   "text": [
+    "Đen mà ở lại dưới này, đi Xe 7 tiến 1.",
+    "Đỏ có Pháo 4 bình 5 chiếu vào trung lộ, Đỏ còn hơn thêm."
+   ],
+   "back": "Xe về giữ nhà là phải."
+  },
+  "69": {
+   "line": [
+    "g0e2",
+    "a6a5"
+   ],
+   "text": [
+    "Đỏ mà lo phòng thủ, đi Tượng 3 tiến 5.",
+    "Đen có Tốt 1 tiến 1 lên tiếp, khẩu Pháo đen vẫn chưa chạy thoát."
+   ],
+   "back": "Mồi trong lưới thì nhấc luôn cho gọn."
+  },
+  "81": {
+   "line": [
+    "b3b9",
+    "d9d8"
+   ],
+   "text": [
+    "Đỏ mà chiếu đáy trước, đi Xe 8 tiến 6.",
+    "Đen có Tướng 4 tiến 1 bước lên, và máy vẫn thấy Đỏ thắng như thường."
+   ],
+   "back": "Ăn Xe trước thì chắc bụng hơn."
+  }
+ },
  "pool": "202-10"
 }
