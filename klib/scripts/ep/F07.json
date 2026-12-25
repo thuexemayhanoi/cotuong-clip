@@ -10,13 +10,22 @@
    "source": "f07b",
    "fen": "2b2k3/4a4/3ab4/9/9/2B6/9/9/4K4/R5B2 w - - 0 1",
    "opening": "cùng thế ấy, chỉ dời một con tượng đen sang góc bên kia"
+  },
+  {
+   "source": "f07c",
+   "fen": "3k1ab2/4a4/b8/9/9/2R6/9/9/9/5K3 w - - 0 1",
+   "opening": "thế thứ ba do kênh tự soạn, Đen cũng còn đủ đôi Sĩ, đôi Tượng, đến lượt Đỏ đi"
   }
  ],
  "survey": [
-  1
+  1,
+  31,
+  72
  ],
  "alternatives": {
-  "1": "a0d0"
+  "1": "a0d0",
+  "31": "a0a9",
+  "72": "c4c8"
  },
  "chapters": {
   "0": "Mở đầu"

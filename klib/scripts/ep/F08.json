@@ -2,30 +2,171 @@
  "code": "F08",
  "source": "f08",
  "title": "Hai Tốt nên đi sát nhau hay tách ra?",
- "opening": "thế do kênh tự soạn, hai Tốt Đỏ đứng sát nhau bên cánh phải, đến lượt Đỏ đi",
+ "opening": "thế do kênh tự soạn, hai Tốt Đỏ đứng sát nhau bên cánh phải, Đen có một Mã, đến lượt Đỏ đi",
  "prefix": [],
- "fen": "2b6/4k4/b8/9/7PP/9/9/9/9/4KA3 w - - 0 1",
+ "fen": "9/4k4/9/4n4/6PP1/9/9/9/9/3K1A3 w - - 0 1",
  "more": [
   {
    "source": "f08b",
-   "fen": "2b6/4k4/b8/9/2P5P/9/9/9/9/4KA3 w - - 0 1",
+   "fen": "9/4k4/9/4n4/2P3P2/9/9/9/9/3K1A3 w - - 0 1",
    "opening": "cùng thế ấy, chỉ dời một con Tốt sang cánh trái"
   },
   {
    "source": "f08c",
    "fen": "6b2/5k3/5a3/P3P4/9/6B2/9/8B/9/5K3 w - - 0 1",
    "opening": "một thế khác, hai Tốt đứng tách nhau, một con đã áp sát cung"
+  },
+  {
+   "source": "f08d",
+   "fen": "5a3/4k4/b2a3P1/3P5/9/9/9/9/9/3K1A3 w - - 0 1",
+   "opening": "thế cuối do kênh tự soạn, hai Tốt đứng hai cánh, Đen còn đôi Sĩ một Tượng, đến lượt Đỏ đi"
   }
  ],
  "survey": [
-  1
+  1,
+  45,
+  80,
+  98
  ],
  "alternatives": {
-  "1": "f0e1"
+  "1": "h5h6",
+  "45": "c5c6",
+  "80": "a6b6",
+  "98": "h7h8"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Đi cặp hay tách ra",
+  "1": "Tốt che cho tốt",
+  "4": "Mã đen quấy nhà",
+  "13": "Hình bậc thang",
+  "19": "Hai mũi giáo",
+  "31": "Cùng vào cung",
+  "44": "Dời một con tốt",
+  "49": "Còn lại một mình",
+  "64": "Một người, hai lối",
+  "79": "Đen hết quân săn",
+  "84": "Kẻ khóa, người tới",
+  "90": "Hẹn nhau trong cung",
+  "97": "Hai cánh, một thành",
+  "101": "Bận bên này",
+  "104": "Mất đồ bên kia",
+  "110": "Kẹp hai bên",
+  "116": "Khép vòng vây"
  },
- "windows": [],
- "branches": {}
+ "windows": [
+  [
+   4,
+   8
+  ],
+  [
+   16,
+   18
+  ],
+  [
+   31,
+   33
+  ],
+  [
+   48,
+   48
+  ],
+  [
+   90,
+   94
+  ],
+  [
+   116,
+   120
+  ]
+ ],
+ "branches": {
+  "4": {
+   "line": [
+    "e8e9",
+    "f5e5"
+   ],
+   "text": [
+    "Đen không chiếu mà lo giữ nhà, Tướng 5 thoái 1.",
+    "Tốt đỏ được thêm một nhịp, Tốt 4 bình 5, và phần hơn còn to hơn nữa."
+   ],
+   "back": "Nên Đen phải quấy, dù biết quấy chẳng tới đâu."
+  },
+  "31": {
+   "line": [
+    "f7e7",
+    "e8e9"
+   ],
+   "text": [
+    "Đỏ mà xếp tốt thành hàng dọc trước, Tốt 4 bình 5.",
+    "Tướng đen lùi trước một bước, Tướng 5 thoái 1, đỡ bị dí sát."
+   ],
+   "back": "Vào thẳng thì mạnh hơn, và vẫn có bạn che."
+  },
+  "40": {
+   "line": [
+    "c1a0",
+    "d7d8"
+   ],
+   "text": [
+    "Mã đen không chiếu, nhảy vào góc, Mã 3 tiến 1.",
+    "Tốt đỏ bước xuống luôn, Tốt 6 tiến 1, hết cờ sớm hơn."
+   ],
+   "back": "Chiếu thêm được nhịp nào hay nhịp ấy."
+  },
+  "45": {
+   "line": [
+    "c5c6",
+    "e6g5"
+   ],
+   "text": [
+    "Đỏ cứu con bên trái ngay, Tốt 7 tiến 1.",
+    "Mã đen ăn con bên phải liền, Mã 5 tiến 7."
+   ],
+   "back": "Cứu kiểu gì cũng chỉ được một con."
+  },
+  "80": {
+   "line": [
+    "a6b6",
+    "f8f9"
+   ],
+   "text": [
+    "Đỏ cho con ở xa đi trước, Tốt 9 bình 8.",
+    "Tướng đen lùi về giữ, Tướng 6 thoái 1, và máy chấm gần như hòa."
+   ],
+   "back": "Kẻ khóa phải khóa xong, rồi người tới mới lên đường."
+  },
+  "98": {
+   "line": [
+    "h7h8",
+    "e8e7"
+   ],
+   "text": [
+    "Bước xuống cho nhanh, Tốt 2 tiến 1.",
+    "Tướng đen bước lên chặn giữa, Tướng 5 tiến 1, ván thắng thành ván hòa."
+   ],
+   "back": "Xuống thấp quá thì hết đường vào giúp bạn."
+  },
+  "102": {
+   "line": [
+    "d6d7",
+    "f9e8"
+   ],
+   "text": [
+    "Đỏ tham con Sĩ trước, Tốt 6 tiến 1.",
+    "Đen đưa Sĩ kia vào giữa, Sĩ 6 tiến 5, lại đỡ được."
+   ],
+   "back": "Gõ cửa bên này trước, rồi mới lấy đồ bên kia."
+  },
+  "116": {
+   "line": [
+    "f8e8",
+    "e9f9"
+   ],
+   "text": [
+    "Lấy con tốt bên phải ăn Sĩ, Tốt 4 bình 5.",
+    "Tướng đen chạy sang chỗ vừa trống, Tướng 5 bình 6, thêm được một nhịp."
+   ],
+   "back": "Ăn bằng con nào cũng thắng, chỉ khác nhanh hay chậm."
+  }
+ }
 }
