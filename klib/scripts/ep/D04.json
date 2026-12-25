@@ -24,11 +24,55 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "f4b4"
  },
- "windows": [],
+ "chapters": {
+  "0": "Ai đang ngồi ngáp?",
+  "1": "Đếm ô, đếm việc",
+  "7": "Xe rảnh vào trận",
+  "14": "Quân bận nhất trận",
+  "24": "Mã đen vào góc",
+  "30": "Xe đen phá Tượng",
+  "38": "Xe đen thức giấc",
+  "41": "Mã góc bị bắt",
+  "47": "Bốn quân một cột",
+  "55": "Dọn sạch Pháo Xe",
+  "61": "Tìm góc đánh",
+  "72": "Ăn miếng trả miếng",
+  "83": "Pháo đang rảnh",
+  "98": "Đuổi nhau dưới đáy",
+  "106": "Tốt đen vào cung",
+  "120": "Tốt chiếu rút",
+  "148": "Quân nào không việc?"
+ },
+ "windows": [
+  [
+   8,
+   13
+  ],
+  [
+   30,
+   35
+  ],
+  [
+   40,
+   44
+  ],
+  [
+   55,
+   57
+  ],
+  [
+   72,
+   74
+  ],
+  [
+   107,
+   108
+  ]
+ ],
  "branches": {},
- "pool": "101-64"
+ "pool": "101-64",
+ "nodes": 1000000
 }
