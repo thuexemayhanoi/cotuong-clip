@@ -1,0 +1,38 @@
+{
+ "code": "A06",
+ "source": "a06",
+ "title": "Mã biên giữ chân cả một cánh",
+ "opening": "thế tự dựng, giữ nguyên 20 lượt đầu của một ván tập AI đấu AI trong kho của kênh, Mã Đỏ đứng ở biên trái, đến lượt Đỏ đi",
+ "prefix": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "c6c5",
+  "i0h0",
+  "g6g5",
+  "b2d2",
+  "b7d7",
+  "d2c2",
+  "h7h5",
+  "b0a2",
+  "c9e7",
+  "h0h4",
+  "i9h9",
+  "c3c4",
+  "b9d8",
+  "a0b0",
+  "d7c7",
+  "c2c3",
+  "d9e8"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": "101-25"
+}

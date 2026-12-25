@@ -1,0 +1,53 @@
+{
+ "code": "G02",
+ "source": "g02",
+ "title": "Mã bị cản chân, Tượng bị bịt mắt",
+ "opening": "thế tự dựng, giữ nguyên 35 lượt đầu của một ván tập AI đấu AI trong kho của kênh, đến lượt Đen đi",
+ "prefix": [
+  "b2e2",
+  "b7e7",
+  "h0g2",
+  "b9c7",
+  "a0a1",
+  "h9g7",
+  "c3c4",
+  "d9e8",
+  "g3g4",
+  "a9b9",
+  "b0c2",
+  "h7h8",
+  "a1f1",
+  "e7f7",
+  "c2d4",
+  "h8f8",
+  "f1c1",
+  "i9h9",
+  "i0h0",
+  "h9h5",
+  "h2i2",
+  "b9b5",
+  "c1h1",
+  "h5d5",
+  "d4c2",
+  "f7d7",
+  "e2f2",
+  "d5f5",
+  "c2d4",
+  "f5d5",
+  "d4c2",
+  "d5e5",
+  "f0e1",
+  "g6g5",
+  "f2f1"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": "101-55"
+}

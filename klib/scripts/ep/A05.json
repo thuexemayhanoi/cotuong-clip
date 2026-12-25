@@ -1,0 +1,36 @@
+{
+ "code": "A05",
+ "source": "a05",
+ "title": "Xích Long cầm Đen, còn tấn công được không?",
+ "opening": "lượt về đổi bên: giữ đúng 15 lượt đầu của ván trong tập mở màn, nay Huyền Cơ cầm Đỏ, Xích Long cầm Đen, đến lượt Đen đi",
+ "players": [
+  "Huyền Cơ",
+  "Xích Long"
+ ],
+ "prefix": [
+  "h0g2",
+  "g6g5",
+  "b2e2",
+  "b9c7",
+  "b0c2",
+  "a9b9",
+  "a0b0",
+  "b7b3",
+  "c3c4",
+  "h9g7",
+  "h2h6",
+  "b3g3",
+  "b0b9",
+  "c7b9",
+  "f0e1"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {}
+}

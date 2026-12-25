@@ -10,7 +10,7 @@ import random
 import sys
 
 from engine import START, board, legal, step
-from .compose import PALACE, fen_of, flip_sq, valid
+from .compose import PALACE, fen_of, flip_sq, place, valid
 from .pool import POOL, Quick, scale
 from .rollout import rollout
 
@@ -93,6 +93,20 @@ def crossed(b, kinds):
 
 
 # Mỗi đề tài: (lọc tĩnh trên bàn cờ, lọc trên bảng điểm). Bảng điểm: [(nước, điểm Đỏ, biến)] từ tốt nhất.
+def E02(b, f, L):
+    """Trùng Pháo: nước hay là Pháo chiếu mà ngòi chính là Pháo nhà."""
+    m, v = L[0][:2]
+    g = board(step(f, m))
+    k = king(b, "k")
+    if v < 300 or L[1][1] > v - 200 or not checks(f, m) or list(b.values()).count("C") != 2:
+        return False
+    for c in [q for q, p in g.items() if p == "C" and (q[0] == k[0] or q[1] == k[1])]:
+        n = [z for z in between(c, k) if z in g]
+        if len(n) == 1 and g[n[0]] == "C":
+            return True
+    return False
+
+
 def E03(b, f, L):
     m, v = L[0][:2]
     return b[m[:2]] == "R" and b.get(m[2:]) == "a" and takers(f, m) and len(legal(step(f, m))) > len(takers(f, m)) and v >= 180 and L[1][1] <= v - 180
@@ -215,7 +229,16 @@ def F12(b, f, L):
     return len([p for p in b.values() if p.upper() in "RNC"]) <= 3 and v >= 250 and not checks(f, m) and not b.get(m[2:]) and L[1][1] <= v - 200 and b[m[:2]] in "KAB"
 
 
+# Tàn cuộc ít quân: đặt quân ngẫu nhiên thay vì lấy từ kho (kho có quá ít thế loại này)
+PLACE = dict(
+    F03=(["NPAA", "NPAABB", "NPA", "NPBB", "NPPAA"], ["AA", "BB", "AAB", "ABB", "AABB", "AB"]),
+    F04=(["CPAA", "CPAABB", "CPPAA", "CPA", "CPPAABB"], ["AA", "BB", "AAB", "ABB", "AABB", "AB"]),
+    F12=(["RP", "NPA", "PP", "RA", "R", "NP", "CPAA", "NA", "CPA", "PPA"], ["AA", "BB", "AAB", "N", "ABB", "AB", "A", "B", "NA", "CA", "P"]),
+)
+
+
 QUICKLY = dict(
+    E02=lambda b: list(b.values()).count("C") == 2 and list(b.values()).count("a") + list(b.values()).count("b") < 4,
     E03=lambda b: "R" in b.values() and "a" in b.values(),
     E04=lambda b: "R" in b.values() and any(b.get(q) == "N" for q in CORNER),
     E05=lambda b: "C" in b.values() and "b" in b.values(),
@@ -242,7 +265,11 @@ def hunt(code, limit, seed=1, want=8):
     with (POOL / f"{code}.compose.jsonl").open("a") as out:
         while tried < limit and found < want:
             try:
-                fen = source(rng, pool)
+                if code in PLACE:
+                    pieces = place(rng, rng.choice(PLACE[code][0]), rng.choice(PLACE[code][1]))
+                    fen = fen_of(pieces, "w") if pieces else source(rng, pool)
+                else:
+                    fen = source(rng, pool)
             except (ValueError, IndexError, StopIteration):
                 continue
             b = board(fen)

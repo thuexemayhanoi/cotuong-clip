@@ -2,7 +2,7 @@
  "code": "D05",
  "source": "d05",
  "title": "Một nước chiếu chen ngang có đổi được kết quả?",
- "opening": "thế tự dựng, lấy từ một ván tập AI đấu AI trong kho của kênh, Đỏ vừa ăn mất một Xe, đến lượt Đen đi",
+ "opening": "thế tự dựng, lấy từ một ván tập AI đấu AI trong kho của kênh, Đỏ vừa ăn mất một khẩu Pháo, đến lượt Đen đi",
  "prefix": [
   "h2e2",
   "h9g7",
@@ -51,12 +51,188 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "d6d0"
  },
- "windows": [],
- "branches": {},
+ "chapters": {
+  "0": "Món nợ dưới đáy",
+  "1": "Khoan bắt lại",
+  "4": "Hai Xe đổi Xe",
+  "10": "Chiếu để cứu Mã",
+  "25": "Mã đánh hai nơi",
+  "31": "Chiếu rồi ăn Tượng",
+  "43": "Một Xe hai Tốt",
+  "46": "Đỏ phản công",
+  "61": "Đuổi Tướng qua lại",
+  "73": "Cái bẫy sau Sĩ",
+  "81": "Công thức lần bốn",
+  "94": "Xe đỏ về giữ nhà",
+  "111": "Pháo đánh hai cánh",
+  "125": "Đỏ hết tốt",
+  "133": "Tượng làm ngòi",
+  "142": "Tướng đỏ một mình",
+  "157": "Ba điều nhớ lấy"
+ },
+ "windows": [
+  [
+   1,
+   5
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   27,
+   31
+  ],
+  [
+   45,
+   48
+  ],
+  [
+   133,
+   135
+  ],
+  [
+   149,
+   153
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "d6d0",
+    "e0d0"
+   ],
+   "text": [
+    "Thử bắt lại ngay, đi Xe 4 tiến 6, ăn Sĩ.",
+    "Đỏ đáp Tướng 5 bình 6, ăn luôn chiếc Xe, Đen thua to!"
+   ],
+   "back": "Vậy phải làm một việc khác trước."
+  },
+  "3": {
+   "line": [
+    "g0d0",
+    "a0a1"
+   ],
+   "text": [
+    "Đen cũng có thể ăn bằng chiếc Xe kia, Xe 7 bình 4.",
+    "Đỏ đáp Xe 9 tiến 1, máy chấm cách này còn tốt cho Đen hơn một chút."
+   ],
+   "back": "Huyền Cơ chọn dùng chiếc Xe trên cột."
+  },
+  "6": {
+   "line": [
+    "a0a1",
+    "g0g2"
+   ],
+   "text": [
+    "Đỏ mà không dám đổi, đi Xe 9 tiến 1.",
+    "Đen có Xe 7 thoái 2, ăn ngược lại chiếc Xe đỏ, Đỏ càng kém."
+   ],
+   "back": "Thế nên Đỏ đành đổi Xe."
+  },
+  "7": {
+   "line": [
+    "d0f0",
+    "g0f0"
+   ],
+   "text": [
+    "Đen mà quên ăn lại, đi Xe 4 bình 6.",
+    "Đỏ có Xe 3 bình 4, ăn luôn chiếc Xe thứ hai, Đen thua to."
+   ],
+   "back": "Đang giữa chừng đổi quân thì đừng dừng tay."
+  },
+  "9": {
+   "line": [
+    "e9f9",
+    "a2c2"
+   ],
+   "text": [
+    "Đen chậm một nhịp, đi Tướng 5 bình 6.",
+    "Đỏ kịp Xe 9 bình 7, đuổi Mã đen, phần hơn của Đen chỉ còn một nửa."
+   ],
+   "back": "Quân đang nằm trong miệng thì phải ăn ngay."
+  },
+  "17": {
+   "line": [
+    "h0h4",
+    "e3e4"
+   ],
+   "text": [
+    "Đen mà đỡ Mã theo hàng ngang, đi Xe 8 thoái 4.",
+    "Đỏ có Tốt 5 tiến 1, chắn giữa Xe và Mã, Đen bớt hơn thấy rõ."
+   ],
+   "back": "Huyền Cơ chọn đường vòng, chiếu trước."
+  },
+  "21": {
+   "line": [
+    "d4e6",
+    "e2e6"
+   ],
+   "text": [
+    "Đen có thể đổi quân, Mã 4 thoái 5, ăn Pháo.",
+    "Đỏ đáp Pháo 5 tiến 4, ăn lại Mã, Đỏ thở được hơn nhiều."
+   ],
+   "back": "Đen không muốn cho Đỏ thở."
+  },
+  "30": {
+   "line": [
+    "f0e0",
+    "d1d0"
+   ],
+   "text": [
+    "Đỏ mà không bắt Mã, chạy Tướng 4 bình 5.",
+    "Đen đáp Xe 4 tiến 1, chiếu tiếp, Đỏ mất Pháo mà không đòi được gì."
+   ],
+   "back": "Nên Pháo phải bắn ngay."
+  },
+  "45": {
+   "line": [
+    "i7f7",
+    "f4e4"
+   ],
+   "text": [
+    "Đen mà lo thủ trước, đi Pháo 9 bình 6.",
+    "Đỏ kịp Xe 4 bình 5, đỡ con tốt giữa, Đen hơn ít đi."
+   ],
+   "back": "Huyền Cơ gặt tốt trước rồi mới lo thủ."
+  },
+  "76": {
+   "line": [
+    "i6i7",
+    "d8h8"
+   ],
+   "text": [
+    "Đỏ mà tham ăn tượng, đi Tốt 1 tiến 1.",
+    "Đen có Pháo 4 bình 8, bắn mất chiếc Xe, máy thấy ngay đường chiếu hết."
+   ],
+   "back": "Tượng treo trước miệng, mà không ăn được."
+  },
+  "120": {
+   "line": [
+    "h9h2",
+    "f6i6"
+   ],
+   "text": [
+    "Đỏ có thể kéo Pháo về giữ nhà, Pháo 2 thoái 7.",
+    "Đen đáp Xe 6 bình 9, ăn tốt, máy chấm cách này bền hơn cho Đỏ một chút."
+   ],
+   "back": "Xích Long chọn đánh cược."
+  },
+  "129": {
+   "line": [
+    "e8e7",
+    "e5h5"
+   ],
+   "text": [
+    "Đen mà đi hờ, Pháo 5 tiến 1.",
+    "Đỏ kịp Xe 5 bình 2, máy chấm Đỏ dễ thở hơn hẳn."
+   ],
+   "back": "Thời cơ bắt Pháo chỉ đến một lần."
+  }
+ },
  "pool": "202-2",
  "pair": {
   "1": [

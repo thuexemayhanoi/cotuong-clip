@@ -1,0 +1,17 @@
+{
+ "code": "E04",
+ "source": "e04",
+ "title": "Mã giữ góc, Xe phải chiếu từ đâu?",
+ "opening": "thế do kênh tự soạn, Mã Đỏ đứng sẵn ở góc cung Đen, đến lượt Đỏ đi",
+ "prefix": [],
+ "fen": "4ka3/3Ra4/2nNb1r2/p3p4/2p3p2/9/1r7/1C2B1C2/4A4/4KAB2 w - - 0 1",
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {}
+}

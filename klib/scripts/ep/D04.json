@@ -1,0 +1,34 @@
+{
+ "code": "D04",
+ "source": "d04",
+ "title": "Tìm quân đứng tệ nhất trước khi tìm nước hay",
+ "opening": "thế tự dựng, giữ nguyên 16 lượt đầu của một ván tập AI đấu AI trong kho của kênh, đến lượt Đỏ đi",
+ "prefix": [
+  "b2e2",
+  "h7e7",
+  "b0c2",
+  "h9g7",
+  "h2f2",
+  "g6g5",
+  "h0g2",
+  "c6c5",
+  "a0b0",
+  "a9a7",
+  "f2f4",
+  "a6a5",
+  "i0h0",
+  "i9i8",
+  "b0b6",
+  "f9e8"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": "101-64"
+}
