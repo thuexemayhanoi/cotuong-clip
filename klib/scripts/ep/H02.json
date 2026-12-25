@@ -1,0 +1,80 @@
+{
+ "code": "H02",
+ "source": "h02",
+ "title": "Quất Trung Bí: không nhận quân thí thì sao?",
+ "opening": "mười hai lượt đầu theo Quất Trung Bí, cục Thuận Pháo hoành xa khí mã, Đen nhận ăn Mã, kỳ phổ cổ chép theo một nguồn; đến lượt Đỏ đi",
+ "prefix": [
+  "h2e2",
+  "h7e7",
+  "h0g2",
+  "h9g7",
+  "i0i1",
+  "i9h9",
+  "i1d1",
+  "h9h3",
+  "d1d8",
+  "b9a7",
+  "a0a1",
+  "b7b0"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "manual": {
+  "url": "https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/全局/橘中秘/得先/顺炮横车破直车弃马001.xqf",
+  "line": [
+   "h2e2",
+   "h7e7",
+   "h0g2",
+   "h9g7",
+   "i0i1",
+   "i9h9",
+   "i1d1",
+   "h9h3",
+   "d1d8",
+   "b9a7",
+   "a0a1",
+   "b7b0",
+   "b2b7",
+   "g7h9",
+   "e2e6",
+   "f9e8",
+   "a1d1",
+   "e9f9",
+   "d8d9",
+   "e8d9",
+   "d1f1",
+   "e7f7",
+   "f1f7",
+   "f9e9",
+   "b7e7"
+  ],
+  "note": "theo một nguồn chép trên mạng, chỉ lấy nước đi, không lấy lời bình"
+ },
+ "more": [
+  {
+   "source": "h02b",
+   "prefix": [
+    "h2e2",
+    "h7e7",
+    "h0g2",
+    "h9g7",
+    "i0i1",
+    "i9h9",
+    "i1d1",
+    "h9h3",
+    "d1d8",
+    "b9a7",
+    "a0a1",
+    "f9e8"
+   ],
+   "opening": "cùng cục ấy, nhưng Đen từ chối ăn Mã, đi Sĩ 6 tiến 5, cũng có trong phổ, kỳ phổ cổ chép theo một nguồn"
+  }
+ ]
+}

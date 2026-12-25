@@ -1,0 +1,79 @@
+{
+ "code": "H01",
+ "source": "h01",
+ "title": "Mai Hoa Phổ: AI thử Bình Phong Mã",
+ "opening": "mười hai lượt đầu theo Mai Hoa Phổ, phần Bình Phong Mã phá Đương Đầu Pháo, cục thứ nhất, kỳ phổ cổ chép theo một nguồn; sau đó máy tự đi, đến lượt Đỏ đi",
+ "prefix": [
+  "b2e2",
+  "b9c7",
+  "b0c2",
+  "g6g5",
+  "a0b0",
+  "a9b9",
+  "b0b4",
+  "h9g7",
+  "g3g4",
+  "g5g4",
+  "b4g4",
+  "c6c5"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "manual": {
+  "url": "https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/全局/梅花谱/屏风马破当头炮/第1局破巡河车吃卒用炮打象.XQF",
+  "line": [
+   "b2e2",
+   "b9c7",
+   "b0c2",
+   "g6g5",
+   "a0b0",
+   "a9b9",
+   "b0b4",
+   "h9g7",
+   "g3g4",
+   "g5g4",
+   "b4g4",
+   "c6c5",
+   "h2g2",
+   "g7h5",
+   "g4g5",
+   "b7b5",
+   "g5c5",
+   "h5f4",
+   "c5c7",
+   "g9e7",
+   "c7c4",
+   "f4h3",
+   "h0i2",
+   "h3f2",
+   "e0e1",
+   "b5f5",
+   "e1d1",
+   "h7h1",
+   "i0h0",
+   "i9i8",
+   "c4d4",
+   "b9b1",
+   "d1d2",
+   "f2e0",
+   "e2e1",
+   "b1d1",
+   "d2e2",
+   "d1d4"
+  ],
+  "note": "theo một nguồn chép trên mạng, chỉ lấy nước đi, không lấy lời bình"
+ },
+ "pair": {
+  "1": [
+   "h2g2",
+   "e3e4"
+  ]
+ }
+}
