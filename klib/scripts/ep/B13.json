@@ -56,5 +56,94 @@
    79
   ]
  ],
- "branches": {}
+ "branches": {
+  "1": {
+   "line": [
+    "c8d6",
+    "f4d5"
+   ],
+   "text": [
+    "Thử chiếu ngay xem, Mã 7 thoái 6.",
+    "Mã đen nhảy về Mã 6 thoái 4, bịt họng Pháo, và Đỏ gần như chẳng được gì thêm."
+   ],
+   "back": "Cửa chưa khóa mà đập, thì người bên trong còn chỗ chạy."
+  },
+  "2": {
+   "line": [
+    "d2d1",
+    "e1d1"
+   ],
+   "text": [
+    "Đen có thể đẩy tốt đi thẳng, Tốt 4 tiến 1.",
+    "Tướng đỏ bước sang ăn luôn, lại được đứng đúng cái lộ cần canh."
+   ],
+   "back": "Đằng nào con tốt ấy cũng mất."
+  },
+  "3": {
+   "line": [
+    "e1e0",
+    "d9e9"
+   ],
+   "text": [
+    "Đỏ lùi Tướng né tốt, Tướng 5 thoái 1.",
+    "Tướng đen vẫn ra giữa, mà con tốt đen thì còn sống."
+   ],
+   "back": "Có quân tới tận nhà cho ăn thì cứ ăn."
+  },
+  "11": {
+   "line": [
+    "e4d4",
+    "d9e9"
+   ],
+   "text": [
+    "Đỏ mà chiếu ngay, Pháo 5 bình 6.",
+    "Tướng đen bước sang giữa là tránh được, con Sĩ thì vẫn còn đó."
+   ],
+   "back": "Ăn Sĩ trước, rồi mới chiếu, vừa được quân vừa có ngòi."
+  },
+  "17": {
+   "line": [
+    "c9d7",
+    "f6d5"
+   ],
+   "text": [
+    "Đỏ quay lại chiếu thêm, Mã 7 thoái 6.",
+    "Mã đen lại nhảy về bịt, khẩu Pháo đen thoát nạn."
+   ],
+   "back": "Miếng đã chín thì ăn, đừng vòng vo."
+  },
+  "37": {
+   "line": [
+    "e2d2",
+    "d5e3"
+   ],
+   "text": [
+    "Tướng đỏ bước sang bên kia cũng mở được Pháo.",
+    "Mã đen vẫn chui vào giữa đỡ, Mã 4 tiến 5."
+   ],
+   "back": "Nhưng đứng bên phải thì lát nữa còn làm ngòi được cho Pháo."
+  },
+  "48": {
+   "line": [
+    "f9f8",
+    "f7f0"
+   ],
+   "text": [
+    "Đen chạy Tướng lên, Tướng 6 tiến 1.",
+    "Pháo đỏ rút về đáy, Pháo 4 thoái 7, lưới vẫn không rách."
+   ],
+   "back": "Nên Đen thà chiếu cho đỡ tức."
+  },
+  "64": {
+   "line": [
+    "d4e6",
+    "f0e0"
+   ],
+   "text": [
+    "Đen không chịu đổi, Mã 4 thoái 5.",
+    "Pháo đỏ sang giữa chiếu liền, lấy chính con Mã ấy làm ngòi."
+   ],
+   "back": "Giữ lại cũng chẳng giữ được lâu."
+  }
+ }
 }
