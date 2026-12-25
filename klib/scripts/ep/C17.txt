@@ -73,6 +73,7 @@
 46|B|Pháo 6 tiến 6, Pháo đen lao xuống nằm ngay trong cung Đỏ!
 47|C|Xe 2 bình 3! Xe đỏ dâng mình ra trước mặt Xe đen, thách đổi!
 48|C|Xe 7 tiến 5! Xe đen nhận lời, xông tới ăn!
+48|C|Hai cỗ xe lao vào nhau, bánh gãy, trục cong, bụi mù trời!
 49|C|Tượng 5 tiến 3! Tượng đỏ giẫm xuống, chiến xa đen tan tành!
 49|A|Chiếc Xe đỏ đi năm lần lúc khai cuộc, cuối cùng cũng đổi được một chiếc Xe đen, coi như gỡ gạc.
 49|A|Kém quân thì đổi bớt Xe là đúng, vì Xe còn nhiều thì bên hơn dễ tấn công.
@@ -166,6 +167,7 @@
 192|A|Trên bàn còn lại một Xe đen, đấu với hai Sĩ hai Tượng đỏ còn nguyên vẹn.
 192|A|Mà cờ tàn có một điều ai chơi lâu cũng thuộc, một Xe đơn độc không phá nổi đủ bộ Sĩ Tượng.
 192|B|Gươm báu trong tay, mà trước mặt là bức tường không một kẽ gạch!
+192|C|Thanh kiếm cuối cùng của Xích Long gãy đôi, nhưng khẩu Pháo đen cũng câm vĩnh viễn!
 193|A|Việc của Đỏ từ giờ rất đơn giản, đưa Tượng đi ra đi vào và đừng để mất quân nào.
 196|A|Xe 1 thoái 1, Đen chiếu thử.
 198|B|Đao Biên Vọng Thành! Xe 1 tiến 1, chiếu từ góc, vẫn chẳng có gì rơi ra!
