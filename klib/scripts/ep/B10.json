@@ -10,8 +10,159 @@
  ],
  "alternatives": {},
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Xe bị ghim",
+  "1": "Trượt dọc hợp lệ",
+  "3": "Trộm ngồi ghế vua",
+  "5": "Cứu bằng cách đổi",
+  "8": "Khẩu Pháo đen cuối",
+  "12": "Chân Mã, chân Mã",
+  "19": "Ngựa vòng sau lưng",
+  "26": "Dọn từng con tốt",
+  "37": "Hai Mã ra thoáng",
+  "44": "Bị mượn làm ngòi",
+  "51": "Né mà ăn được",
+  "57": "Đổi Mã lấy Pháo",
+  "64": "Pháo chờ đã lâu",
+  "73": "Mã lạc sa lưới",
+  "79": "Khép dần từng cửa",
+  "91": "Hai điều cần nhớ"
  },
- "windows": [],
- "branches": {}
+ "windows": [
+  [
+   1,
+   2
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   22,
+   25
+  ],
+  [
+   55,
+   59
+  ],
+  [
+   83,
+   85
+  ],
+  [
+   89,
+   91
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "e3c4",
+    "d8d4"
+   ],
+   "text": [
+    "Đỏ mà quên dây ghim, đi Mã 5 tiến 7.",
+    "Đen có Xe 4 tiến 4 ăn đứt chiếc Xe bị trói, bao nhiêu phần hơn bay hết."
+   ],
+   "back": "Quân bị ghim mà để yên thì thành mồi."
+  },
+  "6": {
+   "line": [
+    "d8d7",
+    "g7i6"
+   ],
+   "text": [
+    "Đen mà chưa ăn Pháo, đi Pháo 4 tiến 1.",
+    "Đỏ có Mã 3 thoái 1 nhặt luôn con tốt biên, phần hơn của Đỏ vẫn thế."
+   ],
+   "back": "Đổi Pháo thì ít ra bàn cờ bớt rối."
+  },
+  "17": {
+   "line": [
+    "a4b4",
+    "d9e8"
+   ],
+   "text": [
+    "Đỏ mà chuyển Pháo trước, đi Pháo 9 bình 8.",
+    "Đen có Sĩ 4 tiến 5 khép lại góc ấy, Đỏ vẫn hơn mà mất dịp chiếu."
+   ],
+   "back": "Cửa hé thì vào ngay."
+  },
+  "25": {
+   "line": [
+    "b4g4",
+    "d9e8"
+   ],
+   "text": [
+    "Đỏ mà ăn tốt bằng Pháo, đi Pháo 8 bình 3.",
+    "Đen có Sĩ 4 tiến 5 đóng cửa, hai cách ăn này máy chấm gần như nhau."
+   ],
+   "back": "Dùng Tượng ăn thì Pháo còn rảnh."
+  },
+  "44": {
+   "line": [
+    "d7d8",
+    "c4e2"
+   ],
+   "text": [
+    "Đen mà không ăn Sĩ, đi Pháo 4 thoái 1.",
+    "Đỏ có Tượng 7 thoái 5 về giữ giữa nhà, Đen cũng không dễ thở hơn."
+   ],
+   "back": "Đằng nào cũng kém thì cứ ăn đã."
+  },
+  "55": {
+   "line": [
+    "c6b8",
+    "g5e7"
+   ],
+   "text": [
+    "Đỏ mà chiếu chỗ khác trước, đi Mã 7 tiến 8.",
+    "Đen có Tượng 7 thoái 5 chạy thoát, Đỏ vẫn hơn hẳn mà chưa có thêm quân."
+   ],
+   "back": "Quân trước miệng thì ăn cho chắc."
+  },
+  "57": {
+   "line": [
+    "d0e0",
+    "b0d1"
+   ],
+   "text": [
+    "Đỏ mà né Tướng, đi Tướng 6 bình 5.",
+    "Đen có Mã 2 thoái 4 bò được ra khỏi đáy, khẩu Pháo đen cũng còn sống."
+   ],
+   "back": "Đổi Mã lấy Pháo lúc này là dứt điểm."
+  },
+  "59": {
+   "line": [
+    "e2c0",
+    "d8e8"
+   ],
+   "text": [
+    "Đỏ mà lui Tượng trước, đi Tượng 5 thoái 7.",
+    "Đen có Tướng 4 bình 5 về được giữa cung, máy chấm Đỏ vẫn hơn y như vậy."
+   ],
+   "back": "Chiếu trước thì Tướng đen không được nghỉ."
+  },
+  "64": {
+   "line": [
+    "d8e8",
+    "e6d4"
+   ],
+   "text": [
+    "Đen mà cho Tướng vào giữa, đi Tướng 4 bình 5.",
+    "Đỏ có Mã 5 thoái 6 lùi lấy góc, hai cách đỡ này đều muộn như nhau."
+   ],
+   "back": "Nhà trống thì đứng phòng nào cũng lạnh."
+  },
+  "79": {
+   "line": [
+    "d1e1",
+    "g5i7"
+   ],
+   "text": [
+    "Đỏ mà đưa Pháo vào giữa, đi Pháo 6 bình 5.",
+    "Đen có Tượng 7 thoái 9 dạt ra biên, và máy vẫn thấy chiếu bí."
+   ],
+   "back": "Đường nào cũng tới, chọn đường đẹp mà đi."
+  }
+ }
 }
