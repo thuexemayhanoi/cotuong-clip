@@ -99,6 +99,117 @@
    79
   ]
  ],
- "branches": {},
+ "branches": {
+  "1": {
+   "line": [
+    "e0d0",
+    "f5f3"
+   ],
+   "text": [
+    "Đỏ mà gỡ bằng cách dời Tướng, đi Tướng 5 bình 6.",
+    "Đen có Xe trước tiến 2 lao xuống sát bên Xe đỏ, Đỏ kém hẳn ngay lập tức."
+   ],
+   "back": "Dây thì đứt, mà người thì mất."
+  },
+  "3": {
+   "line": [
+    "b4b7",
+    "d7b7"
+   ],
+   "text": [
+    "Đỏ mà đánh sang cánh trái, đi Pháo 8 tiến 3.",
+    "Đen có Pháo 4 bình 2 đổi Pháo bên ấy, sợi dây ở giữa vẫn còn nguyên."
+   ],
+   "back": "Phải bắn đúng khẩu đang ghim."
+  },
+  "4": {
+   "line": [
+    "g7e6",
+    "c7c6"
+   ],
+   "text": [
+    "Đen mà ăn trả bằng Mã, đi Mã 7 tiến 5.",
+    "Đỏ có Xe 7 thoái 1 nhặt con tốt trước, Đỏ hơn được một chút."
+   ],
+   "back": "Lấy Xe ăn trả thì gọn hơn."
+  },
+  "6": {
+   "line": [
+    "a5a4",
+    "e6g6"
+   ],
+   "text": [
+    "Đen mà quên ăn lại, đi Tốt 1 tiến 1.",
+    "Đỏ có Xe 5 bình 3 rút ra êm ru, lời nguyên một chiếc Xe."
+   ],
+   "back": "Đang đổi quân thì phải đổi cho hết."
+  },
+  "7": {
+   "line": [
+    "c7c8",
+    "e6g5"
+   ],
+   "text": [
+    "Đỏ mà xông lên trên, đi Xe 7 tiến 1.",
+    "Đen có Mã 5 tiến 7 thoát ra bờ sông, vừa giữ được tốt, vừa hơn Đỏ."
+   ],
+   "back": "Tốt sát bên thì cứ nhặt đã."
+  },
+  "11": {
+   "line": [
+    "c2d4",
+    "c5d5"
+   ],
+   "text": [
+    "Đỏ mà chưa ăn Xe, đi Mã 7 tiến 6.",
+    "Đen có Xe 3 bình 4 chạy thoát, con tốt làm mồi thành ra mất không."
+   ],
+   "back": "Giăng câu rồi thì phải giật."
+  },
+  "12": {
+   "line": [
+    "a5a4",
+    "b4c4"
+   ],
+   "text": [
+    "Đen mà không ăn trả Xe, đi Tốt 1 tiến 1.",
+    "Đỏ có Pháo 8 bình 7 đứng sang, Đỏ hơn trọn một Xe, coi như xong ván."
+   ],
+   "back": "Ăn trả là nước không cần nghĩ."
+  },
+  "17": {
+   "line": [
+    "c2e3",
+    "i7i3"
+   ],
+   "text": [
+    "Đỏ mà nhảy Mã ra trước, đi Mã 7 tiến 5.",
+    "Đen có Pháo 9 tiến 4 bắn trước một phát, hai bên vẫn xấp xỉ nhau."
+   ],
+   "back": "Hai bên cùng nhắm thì cứ bắn đi."
+  },
+  "32": {
+   "line": [
+    "e9f9",
+    "d6f6"
+   ],
+   "text": [
+    "Đen mà không chiếu, đi Tướng 5 bình 6.",
+    "Đỏ có Pháo 6 bình 4 đuổi theo Tướng, ván cờ vẫn cân bằng."
+   ],
+   "back": "Chiếu thử một nước cũng không mất gì."
+  },
+  "49": {
+   "line": [
+    "i1i0",
+    "d4b3"
+   ],
+   "text": [
+    "Đỏ mà lùi Pháo, đi Pháo 1 thoái 1.",
+    "Đen có Mã 4 tiến 2 đi tiếp, con tốt đen thoát nạn, mà điểm vẫn hòa."
+   ],
+   "back": "Ăn hết tốt thì đỡ phải lo về sau."
+  }
+ },
  "pool": "101-6"
 }
