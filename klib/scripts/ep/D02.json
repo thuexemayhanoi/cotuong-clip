@@ -1,0 +1,51 @@
+{
+ "code": "D02",
+ "source": "d02",
+ "title": "Đang bị ép, nên đổi quân nào trước?",
+ "opening": "thế tự dựng, lấy từ một ván tập AI đấu AI trong kho của kênh, Đen đang bị ép và có hai cách đổi quân, đến lượt Đen đi",
+ "prefix": [
+  "g3g4",
+  "h7g7",
+  "c0e2",
+  "h9i7",
+  "h0g2",
+  "i9h9",
+  "i0h0",
+  "b7a7",
+  "g2f4",
+  "c9e7",
+  "h0h1",
+  "h9h3",
+  "f4e6",
+  "g7h7",
+  "e6d4",
+  "a7a8",
+  "d4c6",
+  "a8e8",
+  "b0d1",
+  "b9c7",
+  "d1f2",
+  "h3f3",
+  "h2i2",
+  "h7f7",
+  "d0e1",
+  "a9b9",
+  "h1h3"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": "101-36",
+ "pair": {
+  "1": [
+   "f3h3",
+   "f3e3"
+  ]
+ }
+}

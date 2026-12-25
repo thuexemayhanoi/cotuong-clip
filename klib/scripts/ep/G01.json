@@ -26,9 +26,151 @@
  ],
  "alternatives": {},
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Pháo đứng sát Xe",
+  "1": "Không ngòi thì sao?",
+  "11": "Đòn mở cột",
+  "12": "Hai ngòi cũng hỏng",
+  "17": "Đổi Mã giữa trận",
+  "22": "Đúng một ngòi",
+  "31": "Con Mã trong góc",
+  "36": "Pháo đổi Pháo",
+  "43": "Pháo biên lên tiếng",
+  "52": "Hai ngòi trước Tướng",
+  "59": "Xe đứng giữa hai Pháo",
+  "62": "Câu trả lời đẹp nhất",
+  "74": "Tàn cuộc bắt đầu",
+  "97": "Ba câu ôn tập",
+  "109": "Tốt đổi Sĩ",
+  "125": "Xe Mã tìm đường",
+  "158": "Hơn quân vẫn khó",
+  "200": "Trả lời câu hỏi"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   12,
+   13
+  ],
+  [
+   18,
+   22
+  ],
+  [
+   37,
+   38
+  ],
+  [
+   43,
+   46
+  ],
+  [
+   57,
+   62
+  ],
+  [
+   109,
+   110
+  ]
+ ],
+ "branches": {
+  "13": {
+   "line": [
+    "e1d0",
+    "b0b3"
+   ],
+   "text": [
+    "Đỏ mà chỉ lo che Tướng, đi Sĩ 5 thoái 6.",
+    "Đen rút Xe 2 thoái 3 ung dung về nhà, Đỏ mất trắng một Xe."
+   ],
+   "back": "Bắt được quân đang chiếu thì vẫn là cách giải chiếu tốt nhất."
+  },
+  "19": {
+   "line": [
+    "h2h8",
+    "e5f3"
+   ],
+   "text": [
+    "Đỏ mà bỏ qua con Mã, phóng Pháo 2 tiến 6 đi tìm mồi khác.",
+    "Đen có Mã 5 tiến 6, Mã đen vào sâu, thế cờ đảo hẳn về phía Đen."
+   ],
+   "back": "Có nợ thì đòi ngay, Xích Long ăn trả lập tức."
+  },
+  "20": {
+   "line": [
+    "d8b8",
+    "e5c6"
+   ],
+   "text": [
+    "Đen mà quên ăn trả, đi Xe 4 bình 2.",
+    "Đỏ nhảy Mã 5 tiến 7 thoát thân, Đen thiếu hẳn một Mã."
+   ],
+   "back": "Nên con tốt đen phải làm việc của nó."
+  },
+  "37": {
+   "line": [
+    "h2h1",
+    "b8b3"
+   ],
+   "text": [
+    "Đỏ có thể né đi, Pháo 2 thoái 1.",
+    "Đen đáp Xe 2 tiến 5, áp sát thêm, sức ép vẫn còn nguyên."
+   ],
+   "back": "Đủ một ngòi mà ăn được thì cứ ăn, đỡ phải né."
+  },
+  "46": {
+   "line": [
+    "e4d4",
+    "g6g7"
+   ],
+   "text": [
+    "Đen mà lo giữ tốt, đi Tốt 5 bình 4.",
+    "Đỏ tranh thủ Tốt 3 tiến 1, Đỏ được nhanh hơn một nhịp."
+   ],
+   "back": "Vì vậy Pháo đen đi kiếm tốt luôn cho kịp."
+  },
+  "57": {
+   "line": [
+    "a5e5",
+    "c4c5"
+   ],
+   "text": [
+    "Đỏ mà ăn bằng cách khác, kéo Pháo 9 bình 5 vào giữa.",
+    "Đen đáp Xe 3 thoái 1, đuổi luôn Pháo, ưu thế của Đỏ tan hết."
+   ],
+   "back": "Lấy con tốt lẻ trước là lựa chọn chắc tay hơn."
+  },
+  "61": {
+   "line": [
+    "e0e1",
+    "a0a5"
+   ],
+   "text": [
+    "Đỏ có thể bắt tốt bằng chính Tướng, đi Tướng 5 tiến 1.",
+    "Đen cũng bắn Pháo 1 thoái 5, mà Tướng đỏ thì phơi mình giữa cung."
+   ],
+   "back": "Dùng Sĩ bắt tốt thì Tướng vẫn được ngồi yên."
+  },
+  "63": {
+   "line": [
+    "i4i5",
+    "a5e5"
+   ],
+   "text": [
+    "Đỏ mà quên bắt lại, đi Tốt 1 tiến 1.",
+    "Đen kéo Pháo 1 bình 5 thoát ra giữa, Đỏ mất không một Pháo."
+   ],
+   "back": "Pháo đen vừa ăn xong đứng ngay trước mũi Xe, phải lấy thôi."
+  },
+  "109": {
+   "line": [
+    "e2f2",
+    "f5f2"
+   ],
+   "text": [
+    "Đỏ có thể mời đổi Xe, đi Xe 5 bình 4.",
+    "Đen nhận luôn, Xe 6 tiến 3, ván cờ còn lại toàn quân nhỏ, rất khó thắng."
+   ],
+   "back": "Đỏ giữ Xe lại, chọn đổi con tốt."
+  }
+ },
  "pool": "101-33"
 }

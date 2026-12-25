@@ -1,0 +1,27 @@
+{
+ "code": "A04",
+ "source": "a04",
+ "title": "Đưa Pháo qua sông quá sớm? Một ván giằng co",
+ "opening": "thế tự dựng, lấy từ một ván tập AI đấu AI trong kho của kênh, Đỏ đưa Pháo qua sông từ nước thứ năm, đến lượt Đen đi",
+ "prefix": [
+  "c0e2",
+  "c6c5",
+  "h0g2",
+  "h9i7",
+  "h2i2",
+  "i6i5",
+  "g3g4",
+  "i7h5",
+  "b2b5"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": "101-32"
+}

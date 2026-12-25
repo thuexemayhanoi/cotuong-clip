@@ -1,0 +1,67 @@
+{
+ "code": "D05",
+ "source": "d05",
+ "title": "Một nước chiếu chen ngang có đổi được kết quả?",
+ "opening": "thế tự dựng, lấy từ một ván tập AI đấu AI trong kho của kênh, Đỏ vừa ăn mất một Xe, đến lượt Đen đi",
+ "prefix": [
+  "h2e2",
+  "h9g7",
+  "g3g4",
+  "i9h9",
+  "c3c4",
+  "c6c5",
+  "c4c5",
+  "h7i7",
+  "c5c6",
+  "c9e7",
+  "c6d6",
+  "h9h1",
+  "b0c2",
+  "h1d1",
+  "e2d2",
+  "b9a7",
+  "i0i2",
+  "a9c9",
+  "c2d4",
+  "c9c4",
+  "d4f5",
+  "g6g5",
+  "g4g5",
+  "c4g4",
+  "i2h2",
+  "g4g0",
+  "b2b6",
+  "g0g5",
+  "f5g7",
+  "b7g7",
+  "b6e6",
+  "f9e8",
+  "d2c2",
+  "g5c5",
+  "h2h7",
+  "d1d6",
+  "c2e2",
+  "g7g0",
+  "f0e1",
+  "c5g5",
+  "h7h2",
+  "g0d0",
+  "e1d0"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": "202-2",
+ "pair": {
+  "1": [
+   "g5g0",
+   "d6d0"
+  ]
+ }
+}
