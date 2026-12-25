@@ -78,6 +78,16 @@ QUIET = dict(plies=30, limit=10)
 AGREED = "WXF 3.2 hai bên thỏa thuận hòa (30 lượt liền không ăn quân, điểm máy không quá 10)"
 
 
+# Hai mức cùng một ý: thế đã nguội thì không kéo ván thêm cả trăm nước. Mỗi mức ghi rõ số lượt và ngưỡng điểm.
+WIDE = "WXF 3.2 hai bên thỏa thuận hòa (40 lượt liền không ăn quân, điểm máy không quá 30)"
+DEALS = {AGREED: (30, 10), WIDE: (40, 30)}
+
+
+def deal(rows):
+    """Lý do thỏa thuận hòa đầu tiên đã đủ điều kiện, hoặc None."""
+    return next((why for why, limits in DEALS.items() if agreed(rows, *limits)), None)
+
+
 def agreed(rows, plies=QUIET["plies"], limit=QUIET["limit"]):
     """Đúng khi `plies` lượt cuối không ăn quân và mọi điểm máy trong đó nằm trong ±limit."""
     tail = rows[-plies:]

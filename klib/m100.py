@@ -38,19 +38,19 @@ def cut(code):
     """Ván đã đấu tới hết luật đếm trước khi có quy tắc thỏa thuận hòa: dừng ở đúng lượt mà quy tắc đó sẽ dừng.
     Máy chạy một luồng, đủ số nút, nên các nước trước điểm dừng không đổi. Ván gốc giữ trong <nguồn>_goc."""
     from . import digest, save
-    from .referee import AGREED, agreed
+    from .referee import deal
 
     folder = OUT / L.spec(code)["source"]
     old = folder.with_name(folder.name + "_goc")
     require(not old.exists(), "Đã cắt rồi")
     game = json.loads((folder / "game.json").read_text())
-    n = next((i for i in range(1, len(game["rows"]) + 1) if agreed(game["rows"][:i])), None)
+    n = next((i for i in range(1, len(game["rows"]) + 1) if deal(game["rows"][:i])), None)
     require(n, "Ván không có đoạn thỏa thuận hòa")
     folder.rename(old)
     folder.mkdir()
     for name in ("red.uci", "black.uci"):
         (folder / name).write_bytes((old / name).read_bytes())
-    game.update(rows=game["rows"][:n], result="1/2-1/2", reason=AGREED, rankable=True)
+    game.update(rows=game["rows"][:n], result="1/2-1/2", reason=deal(game["rows"][:n]), rankable=True)
     save(folder / "game.json", game)
     text = (old / "game.pgn").read_text()
     head, body = text.rsplit("\n\n", 1)

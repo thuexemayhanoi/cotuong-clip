@@ -1,0 +1,55 @@
+{
+ "code": "D03",
+ "source": "d03",
+ "title": "Dương Đông Kích Tây, nghệ thuật đổi cánh",
+ "opening": "thế tự dựng, lấy từ một ván tập AI đấu AI trong kho của kênh, hai chiếc Xe đang đứng lệch cánh, đến lượt Đen đi",
+ "prefix": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "i9h9",
+  "i0i1",
+  "b7e7",
+  "c3c4",
+  "b9c7",
+  "b2b4",
+  "a9b9",
+  "b0c2",
+  "g6g5",
+  "a0b0",
+  "b9b5",
+  "b4a4",
+  "b5b0",
+  "c2b0",
+  "g7h5",
+  "i1f1",
+  "h5g3",
+  "f1f3",
+  "h7g7",
+  "f0e1",
+  "h9h1",
+  "e2c2",
+  "h1h8",
+  "f3f7",
+  "g3h5",
+  "g0e2",
+  "a6a5",
+  "a4b4"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": "101-43",
+ "pair": {
+  "1": [
+   "h8b8",
+   "g5g4"
+  ]
+ }
+}

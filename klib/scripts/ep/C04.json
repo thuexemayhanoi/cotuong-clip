@@ -12,7 +12,9 @@
  "survey": [
   1
  ],
- "alternatives": {},
+ "alternatives": {
+  "1": "i0i1"
+ },
  "chapters": {
   "0": "Mở đầu"
  },
