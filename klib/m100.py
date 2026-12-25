@@ -3,6 +3,7 @@
     python -m klib.m100 play D01     # ván chính từ thế xuất phát trong klib/scripts/ep/D01.json, có nhật ký và niêm phong
     python -m klib.m100 deep D01     # đo sâu các lượt ứng viên nhánh, thêm khảo sát nhiều nước ở lượt trong "survey"
     python -m klib.m100 film D01     # kiểm lời → plan → giọng → dựng (thủy vân XQW1) → videoqa, master → cổng tên MC
+    python -m klib.m100 render D01   # nửa đầu của film; finish D01 là nửa sau, chờ render xong rồi chạy
 
 Không tự đăng. Bước nào có đầu ra hợp lệ thì bỏ qua để chạy tiếp sau khi máy dừng.
 """
@@ -85,29 +86,43 @@ def run(cmd, log):
     require(r.returncode == 0, ("Lỗi, xem", str(LOGS / log)))
 
 
-def film(code):
-    """Giao bản 1080p đã master; bỏ bản xem trước 720p để đỡ tốn máy. Cổng tên MC chạy trên đúng tệp giao."""
+def render(code):
+    """Kiểm lời → plan → giọng → dựng, có thủy vân XQW1. Xong thì để dấu cache/m100/<MÃ>.dung cho làn hoàn thiện."""
     py = sys.executable
     L.check_opening(code)
     L.check(code)
-    src, master = OUT / f"{code}.mp4", OUT / f"{code}_master.mp4"
-    if not src.exists():
+    mark = LOGS / f"{code}.dung"
+    if not mark.exists():
         run(f"{py} -m klib.longform build {code}", f"{code}_plan.log")
         run(" & ".join(f"cache/v5/tts/bin/python -m klib.speech out/v5/{code}.json --shard={k}/2" for k in range(2)) + " & wait", f"{code}_tts.log")
         run(f"cache/v5/tts/bin/python -m klib.speech out/v5/{code}.json", f"{code}_tts2.log")
         run(f"XQ_X264=veryfast:21 {py} -m klib.studio out/v5/{code}.json", f"{code}_studio.log")
+        mark.write_text("")
+
+
+def finish(code):
+    """Đo hậu kỳ, chuẩn âm lượng và cổng tên MC trên đúng tệp giao 1080p (bỏ bản xem trước 720p để đỡ tốn máy).
+    Chạy được song song với việc dựng tập sau: tự chờ tới khi tập này dựng xong."""
+    py = sys.executable
+    while not (LOGS / f"{code}.dung").exists():
+        time.sleep(5)
+    master, gate = OUT / f"{code}_master.mp4", OUT / f"{code}.namegate.json"
     if not (OUT / f"{code}.qa.json").exists():
         run(f"{py} -m klib.videoqa out/v5/{code}.mp4", f"qa_{code}.log")
     if not master.exists():
         run(f"{py} -m klib.master out/v5/{code}.mp4 out/v5/{code}_master.part.mp4", f"master_{code}.log")
         (OUT / f"{code}_master.part.mp4").rename(master)
     require(master.stat().st_size < 395 * 2**20, ("Tệp giao quá 400 MiB", code))
-    gate = OUT / f"{code}.namegate.json"
     if not gate.exists() or json.loads(gate.read_text()).get("status") != "PASS":
         run(f"{py} -m klib.namegate post out/v5/{code}_master.mp4 --threads=2", f"namegate_{code}.log")
     require(json.loads(gate.read_text())["status"] == "PASS", ("Cổng tên MC", code))
     print(code, "xong", master.stat().st_size // 2**20, "MiB", flush=True)
 
 
+def film(code):
+    render(code)
+    finish(code)
+
+
 if __name__ == "__main__":
-    {"play": play, "cut": cut, "deep": deep, "film": film}[sys.argv[1]](sys.argv[2])
+    {"play": play, "cut": cut, "deep": deep, "render": render, "finish": finish, "film": film}[sys.argv[1]](sys.argv[2])

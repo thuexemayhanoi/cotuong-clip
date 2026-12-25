@@ -16,9 +16,45 @@
  ],
  "alternatives": {},
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Ai nên đánh trước?",
+  "2": "Soi gương mà đánh",
+  "5": "Pháo đi đường vòng",
+  "11": "Con tin thứ nhất",
+  "18": "Con tin thứ hai",
+  "22": "Đổi chỗ đứng",
+  "30": "Săn khẩu Pháo lạc",
+  "40": "Xe thành ngòi",
+  "46": "Dọn sạch hàng tốt",
+  "56": "Bỏ Xe đổi Xe",
+  "60": "Xe đuổi Mã",
+  "72": "Chuỗi đổi quân cuối",
+  "78": "Tốt đen sang sông",
+  "86": "Trả lời câu hỏi",
+  "95": "Đua tốt",
+  "107": "Bài học Nghịch Pháo"
  },
- "windows": [],
+ "windows": [
+  [
+   1,
+   2
+  ],
+  [
+   15,
+   18
+  ],
+  [
+   41,
+   44
+  ],
+  [
+   56,
+   58
+  ],
+  [
+   75,
+   76
+  ]
+ ],
  "branches": {},
  "pool": null
 }

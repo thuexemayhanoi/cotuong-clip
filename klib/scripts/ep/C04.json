@@ -16,10 +16,152 @@
   "1": "i0i1"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Xe thẳng hay Xe ngang?",
+  "2": "Hoành Xe là gì?",
+  "9": "Xe thẳng qua sông",
+  "13": "Tranh chấp đầu tiên",
+  "17": "Bốn Xe rời bàn",
+  "20": "Mã biên lên đường",
+  "28": "Pháo đầu nổ trước",
+  "37": "Hai biên cùng cháy",
+  "50": "Mã đổi Mã",
+  "58": "Ba quân vây cung",
+  "70": "Trùng Pháo hai lần",
+  "77": "Đỏ phản công",
+  "91": "Chuỗi đổi quân",
+  "101": "Tàn cuộc Pháo Mã",
+  "124": "So hai kiểu Xe",
+  "147": "Pháo tìm ngòi",
+  "161": "Pháo hai tốt đấu Mã",
+  "201": "Trả lời câu hỏi"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   14,
+   19
+  ],
+  [
+   28,
+   28
+  ],
+  [
+   37,
+   41
+  ],
+  [
+   55,
+   56
+  ],
+  [
+   70,
+   72
+  ],
+  [
+   91,
+   96
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "i0i1",
+    "i9h9"
+   ],
+   "text": [
+    "Đỏ cũng có thể đi Xe ngang, Xe 1 tiến 1.",
+    "Đen đáp Xe 9 bình 8, máy chấm hai bên gần như cũ."
+   ],
+   "back": "Khác nhau rất ít, chọn kiểu nào là chuyện lối chơi."
+  },
+  "15": {
+   "line": [
+    "e2e6",
+    "g7e6"
+   ],
+   "text": [
+    "Đỏ mà ham ăn tốt giữa, bắn Pháo 5 tiến 4 trước.",
+    "Đen đáp Mã 7 tiến 5, bắt luôn Pháo, Đỏ thiếu hẳn một Xe."
+   ],
+   "back": "Có Xe để bắt lại thì phải bắt lại ngay đã."
+  },
+  "19": {
+   "line": [
+    "e2e6",
+    "g7e6"
+   ],
+   "text": [
+    "Lại là cám dỗ cũ, Pháo 5 tiến 4 ăn tốt giữa.",
+    "Đen lại có Mã 7 tiến 5, Đỏ mất Xe mà không đòi được gì."
+   ],
+   "back": "Trả nợ Xe trước, mọi chuyện khác tính sau."
+  },
+  "28": {
+   "line": [
+    "c8c3",
+    "d0e1"
+   ],
+   "text": [
+    "Đen có thể ăn tốt bên cánh trước, đi Pháo 3 tiến 5.",
+    "Đỏ kịp khép Sĩ 6 tiến 5, Đen lỡ mất nhịp chiếu."
+   ],
+   "back": "Chiếu trước rồi ăn sau, Huyền Cơ chọn đúng thứ tự."
+  },
+  "41": {
+   "line": [
+    "b6c4",
+    "a3d3"
+   ],
+   "text": [
+    "Đỏ mà lo cứu Mã, đi Mã 8 thoái 7.",
+    "Đen đáp Pháo 1 bình 4, thế cờ trở về cân bằng hoàn toàn."
+   ],
+   "back": "Có tượng để lấy thì cứ lấy, Mã tính sau."
+  },
+  "55": {
+   "line": [
+    "d3e5",
+    "b5d5"
+   ],
+   "text": [
+    "Đỏ mà bỏ qua con mồi, nhảy Mã sau tiến 5.",
+    "Đen có Pháo 2 bình 4, quét luôn con Mã giữa trận, Đỏ thua to."
+   ],
+   "back": "Cho nên con Mã phải ra tay ngay lúc này."
+  },
+  "56": {
+   "line": [
+    "b5d5",
+    "g6c6"
+   ],
+   "text": [
+    "Đen mà ăn con Mã kia, đi Pháo 2 bình 4.",
+    "Đỏ có Pháo 3 bình 7, lấy lại tốt và giữ chắc ưu thế."
+   ],
+   "back": "Bắt con Mã ngay trước mặt tốt vẫn là gọn nhất."
+  },
+  "63": {
+   "line": [
+    "a6c6",
+    "c5c4"
+   ],
+   "text": [
+    "Đỏ có thể kéo Pháo về trước, đi Pháo 9 bình 7.",
+    "Đen đẩy Tốt 3 tiến 1, con tốt chạy thoát, hai bên cân bằng."
+   ],
+   "back": "Xích Long bắt tốt luôn, không cho nó sang sông."
+  },
+  "70": {
+   "line": [
+    "e8f7",
+    "c5b3"
+   ],
+   "text": [
+    "Đen mà đi một nước chờ, Sĩ 5 tiến 6.",
+    "Đỏ gọi Mã 7 thoái 8 về đỡ, thế công của Đen nguội ngay."
+   ],
+   "back": "Đang đà tấn công thì không được phép ngừng."
+  }
+ },
  "pool": null,
  "pair": {
   "1": [
