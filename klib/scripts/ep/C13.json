@@ -1,0 +1,25 @@
+{
+ "code": "C13",
+ "source": "c13",
+ "title": "Phi Tượng có để mất tiên ngay từ đầu?",
+ "opening": "Phi Tượng Cuộc, Đỏ mở màn bằng nước bay tượng, đến lượt Đen",
+ "prefix": [
+  "g0e2"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": null,
+ "pair": {
+  "1": [
+   "h7f7",
+   "h9g7"
+  ]
+ }
+}

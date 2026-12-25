@@ -9,12 +9,174 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "h7e7"
  },
- "windows": [],
- "branches": {},
+ "chapters": {
+  "0": "Giấu bài từ nước đầu",
+  "2": "Lật bài: Pháo đầu",
+  "6": "Đánh thẳng trung lộ",
+  "11": "Trung lộ bùng nổ",
+  "17": "Pháo đổi Pháo",
+  "22": "Bốn quân một ô",
+  "29": "Mã vào giữa bàn",
+  "34": "Đổi Mã",
+  "39": "Điều quân",
+  "48": "Đổi cánh",
+  "52": "Con tốt bị khóa",
+  "58": "Hai Mã cùng ngã",
+  "67": "Xe dọn tốt",
+  "74": "Ba ý đồ ẩn giấu",
+  "84": "Tốt qua sông",
+  "92": "Đổi nốt Xe",
+  "95": "Tốt một mình",
+  "124": "Trả lời câu hỏi"
+ },
+ "windows": [
+  [
+   11,
+   12
+  ],
+  [
+   17,
+   18
+  ],
+  [
+   22,
+   25
+  ],
+  [
+   34,
+   35
+  ],
+  [
+   58,
+   59
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "h7e7",
+    "b2e2"
+   ],
+   "text": [
+    "Đen mà vào Pháo đầu trước, đi Pháo 8 bình 5.",
+    "Đỏ cũng lật bài, Pháo 8 bình 5, và Mã đã đứng sẵn để giữ tốt giữa."
+   ],
+   "back": "Huyền Cơ chọn cách khác, chẹn ngay con Mã."
+  },
+  "11": {
+   "line": [
+    "h7h5",
+    "g3g4"
+   ],
+   "text": [
+    "Đen có thể nhịn, kéo Pháo 8 tiến 2 ra giữ hàng sông.",
+    "Đỏ đáp Tốt 3 tiến 1, mở thêm một mặt trận, Đỏ nhỉnh hơn."
+   ],
+   "back": "Tốt đã tới tận mũi thì ăn luôn cho gọn."
+  },
+  "12": {
+   "line": [
+    "h2i2",
+    "g7h5"
+   ],
+   "text": [
+    "Đỏ mà né sang biên, đi Pháo 2 bình 1.",
+    "Đen nhảy Mã 7 tiến 8, trung lộ của Đỏ mất đà, Đen quay ra nhỉnh hơn."
+   ],
+   "back": "Dồn quân vào giữa rồi thì phải đánh cho tới."
+  },
+  "22": {
+   "line": [
+    "e5e4",
+    "g9e7"
+   ],
+   "text": [
+    "Đỏ có thể né đi, lùi Pháo 5 thoái 1.",
+    "Đen bay Tượng 7 tiến 5, thế trận cân bằng, quân còn rất đông."
+   ],
+   "back": "Xích Long thì thích ra tay trước hơn là né."
+  },
+  "24": {
+   "line": [
+    "h0h6",
+    "b5b0"
+   ],
+   "text": [
+    "Đỏ mà tham tiến, đi Xe 2 tiến 6 bỏ mặc Xe bên trái.",
+    "Đen ăn luôn chiếc Xe ấy, Xe 2 tiến 5, rồi mới để Đỏ gỡ lại."
+   ],
+   "back": "Xe đen đang ở ngay trong tầm thì phải bắt trước."
+  },
+  "25": {
+   "line": [
+    "c5c4",
+    "b5b3"
+   ],
+   "text": [
+    "Đen mà quên bắt Xe, đi Tốt 3 tiến 1.",
+    "Đỏ rút Xe 8 thoái 2 thoát thân, Đen mất trắng một Xe."
+   ],
+   "back": "Cú ăn cuối cùng ở ô này phải thuộc về con Mã đen."
+  },
+  "28": {
+   "line": [
+    "h0h6",
+    "e6f4"
+   ],
+   "text": [
+    "Đỏ mà chưa lấy tốt, đi Xe 2 tiến 6.",
+    "Đen nhảy Mã 5 tiến 6, giữ luôn được tốt, Đen nhỉnh hơn một chút."
+   ],
+   "back": "Con tốt đã qua sông thì không nên cho nó sống lâu."
+  },
+  "34": {
+   "line": [
+    "f0e1",
+    "e7e5"
+   ],
+   "text": [
+    "Đỏ mà lo giữ nhà, đi Sĩ 4 tiến 5.",
+    "Đen được ăn trước, Xe 5 tiến 2, Đỏ mất luôn thế chủ động."
+   ],
+   "back": "Cùng cầm dao thì người ra tay trước vẫn hơn."
+  },
+  "53": {
+   "line": [
+    "h4h5",
+    "g4g5"
+   ],
+   "text": [
+    "Đen có thể lùi Xe 8 thoái 1 để giữ tốt.",
+    "Đỏ vẫn ăn, Tốt 3 tiến 1, đổi qua đổi lại thế cờ vẫn ngang nhau."
+   ],
+   "back": "Huyền Cơ thích tự tay ăn trước hơn."
+  },
+  "54": {
+   "line": [
+    "c6e5",
+    "g4f4"
+   ],
+   "text": [
+    "Đỏ có thể chưa ăn lại, đi Mã 7 thoái 5.",
+    "Đen đi Tốt 7 bình 6, giữ được con tốt sang sông, Đen nhỉnh hơn."
+   ],
+   "back": "Tốt đã qua sông rất phiền, nên tượng phải ra tay."
+  },
+  "55": {
+   "line": [
+    "i5i4",
+    "i3i4"
+   ],
+   "text": [
+    "Đen có thể đổi tốt biên, đi Tốt 9 tiến 1.",
+    "Đỏ ăn lại, Tốt 1 tiến 1, không bên nào được thêm gì."
+   ],
+   "back": "Có tượng lẻ trước mặt thì bắt tượng vẫn hơn."
+  }
+ },
  "pool": null,
  "pair": {
   "1": [

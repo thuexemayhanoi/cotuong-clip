@@ -1,0 +1,30 @@
+{
+ "code": "C11",
+ "source": "c11",
+ "title": "Pháo đầu tiến Tốt 7: Xe qua sông có bị đuổi về?",
+ "opening": "Pháo đầu tiến Tốt 7, Xe Đỏ đã qua sông và né khỏi cuộc đổi Xe, Đen lùi Pháo chuẩn bị đuổi, đến lượt Đỏ",
+ "prefix": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "i9h9",
+  "i0h0",
+  "g6g5",
+  "h0h6",
+  "b9c7",
+  "c3c4",
+  "h7i7",
+  "h6g6",
+  "i7i8"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": null
+}

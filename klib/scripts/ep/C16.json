@@ -1,0 +1,26 @@
+{
+ "code": "C16",
+ "source": "c16",
+ "title": "Pháo đầu có nên ăn ngay Tốt giữa?",
+ "opening": "Pháo đầu, Đen vừa lên một Mã giữ Tốt giữa, đến lượt Đỏ",
+ "prefix": [
+  "h2e2",
+  "h9g7"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": null,
+ "pair": {
+  "1": [
+   "h0g2",
+   "e2e6"
+  ]
+ }
+}

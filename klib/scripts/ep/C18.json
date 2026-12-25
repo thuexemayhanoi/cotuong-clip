@@ -1,0 +1,25 @@
+{
+ "code": "C18",
+ "source": "c18",
+ "title": "Hai đường đi khác nhau có về cùng một thế?",
+ "opening": "Pháo đầu, Đỏ vừa đi nước thứ nhất, Đen sắp lên hai Mã theo một trong hai thứ tự",
+ "prefix": [
+  "h2e2"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": null,
+ "pair": {
+  "1": [
+   "h9g7",
+   "b9c7"
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "code": "C17",
+ "source": "c17",
+ "title": "Một quân đi ba lần lúc khai cuộc, đối thủ kịp làm gì?",
+ "opening": "Đỏ dùng một chiếc Xe đi liền ba nước, trong lúc đó Đen lên hai Mã và đẩy một Tốt, đến lượt Đỏ",
+ "prefix": [
+  "i0i1",
+  "h9g7",
+  "i1d1",
+  "b9c7",
+  "d1d5",
+  "g6g5"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": null
+}

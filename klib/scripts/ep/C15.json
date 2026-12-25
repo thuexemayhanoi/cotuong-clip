@@ -1,0 +1,31 @@
+{
+ "code": "C15",
+ "source": "c15",
+ "title": "Bình Phong Mã: đẩy Tốt 3 hay Tốt 7?",
+ "opening": "Bình Phong Mã, Xe Đỏ đứng ở bờ sông, đến lượt Đen chọn con Tốt nào để mở chân Mã",
+ "prefix": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "i9h9",
+  "i0h0",
+  "b9c7",
+  "h0h4"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": null,
+ "pair": {
+  "1": [
+   "g6g5",
+   "c6c5"
+  ]
+ }
+}

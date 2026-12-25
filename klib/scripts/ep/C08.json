@@ -9,12 +9,189 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "h7g7"
  },
- "windows": [],
- "branches": {},
+ "chapters": {
+  "0": "Tiên nhân chỉ đường",
+  "2": "Đen vào Pháo đầu",
+  "12": "Ba mũi tên một dây",
+  "18": "Đòn mở cột",
+  "24": "Mã theo đường tốt",
+  "32": "Pháo nhặt tốt",
+  "42": "Con Mã bị bỏ lại",
+  "50": "Đòn chiếu góc đáy",
+  "60": "Tốt biên hành quân",
+  "80": "Tốt mở màn sang sông",
+  "104": "Pháo trở lại trận",
+  "112": "Phá Sĩ",
+  "123": "Đen phản công",
+  "142": "Đỏ siết vòng vây",
+  "172": "Tốt vào cung",
+  "184": "Vỡ thành",
+  "212": "Đổi Xe cuối",
+  "228": "Bài cờ tàn Pháo Sĩ"
+ },
+ "windows": [
+  [
+   27,
+   28
+  ],
+  [
+   32,
+   36
+  ],
+  [
+   49,
+   54
+  ],
+  [
+   110,
+   115
+  ],
+  [
+   184,
+   188
+  ],
+  [
+   212,
+   212
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "h7g7",
+    "b2e2"
+   ],
+   "text": [
+    "Đây là Tốt Để Pháo, đi Pháo 8 bình 7, đứng ngay sau lưng con tốt.",
+    "Đỏ đáp Pháo 8 bình 5, chuyển sang Pháo đầu, máy chấm hai bên gần nhau."
+   ],
+   "back": "Huyền Cơ thì chọn tự mình vào Pháo đầu."
+  },
+  "28": {
+   "line": [
+    "c3c4",
+    "b1b4"
+   ],
+   "text": [
+    "Đỏ mà quên bắt Xe, đi Tốt 7 tiến 1.",
+    "Đen có Xe 2 thoái 3, ăn nốt chiếc Xe còn lại, Đỏ thua to."
+   ],
+   "back": "Nên cỗ xe thứ hai phải ra tay ngay."
+  },
+  "49": {
+   "line": [
+    "e6e5",
+    "b5e5"
+   ],
+   "text": [
+    "Đen mà bỏ qua con Mã, đi Tốt 5 tiến 1.",
+    "Đỏ lấy tốt, Xe 8 bình 5, Mã vẫn còn, Đỏ hơn rõ."
+   ],
+   "back": "Huyền Cơ không bỏ lỡ quân đang bị bỏ rơi."
+  },
+  "50": {
+   "line": [
+    "b5f5",
+    "d1f1"
+   ],
+   "text": [
+    "Đỏ mà bắt Pháo ngay, đi Xe 8 bình 4.",
+    "Đen đáp Xe 4 bình 6, đuổi tiếp con Mã kia, ưu thế của Đỏ gần như hết."
+   ],
+   "back": "Chiếu trước để lấy nhịp, rồi mới tính chuyện bắt Pháo."
+  },
+  "71": {
+   "line": [
+    "e9d9",
+    "e5b5"
+   ],
+   "text": [
+    "Đen mà lo chạy Tướng, đi Tướng 5 bình 4.",
+    "Đỏ có Xe 5 bình 8, cứu được con tốt đáy, Đỏ hơn hẳn."
+   ],
+   "back": "Con tốt đã xuống sâu như vậy thì phải bắt cho xong."
+  },
+  "112": {
+   "line": [
+    "h4g6",
+    "g8g6"
+   ],
+   "text": [
+    "Đỏ mà đổi Mã trước, đi Mã 2 tiến 3.",
+    "Đen bắt lại bằng Xe 7 tiến 2, thế công của Đỏ tan gần hết."
+   ],
+   "back": "Phải chiếu bằng Pháo trước, rồi mới tới lượt Mã."
+  },
+  "115": {
+   "line": [
+    "h8h0",
+    "e1f0"
+   ],
+   "text": [
+    "Đen mà ham chiếu, phóng Pháo 8 tiến 8 xuống đáy.",
+    "Đỏ hạ Sĩ 5 thoái 4 là yên, Mã đỏ vẫn sống, Đỏ hơn hẳn."
+   ],
+   "back": "Mã đỏ đã vào tận hiên nhà thì phải bắt ngay."
+  },
+  "120": {
+   "line": [
+    "e6e8",
+    "i3i0"
+   ],
+   "text": [
+    "Đỏ mà ăn Sĩ bằng Pháo, đi Pháo 5 tiến 2.",
+    "Đen có Pháo 9 tiến 3 chiếu đáy, ván cờ trở về cân bằng."
+   ],
+   "back": "Cùng một con Sĩ, ăn bằng Xe thì Pháo vẫn giữ được trung lộ."
+  },
+  "135": {
+   "line": [
+    "d9e9",
+    "e6e5"
+   ],
+   "text": [
+    "Đen mà ngừng chiếu, đi Tướng 4 bình 5.",
+    "Đỏ có Pháo 5 thoái 1, củng cố trung lộ, Đỏ gần như thắng chắc."
+   ],
+   "back": "Cho nên Đen phải chiếu tiếp, không dám nghỉ tay."
+  },
+  "183": {
+   "line": [
+    "f3f2",
+    "e6e9"
+   ],
+   "text": [
+    "Đen mà đánh liều, đi Xe 6 tiến 1.",
+    "Đỏ có Xe 5 tiến 3, chiếu thẳng giữa điện, Đen vỡ trận."
+   ],
+   "back": "Đen kéo Pháo về đỡ, và nó cũng chỉ đỡ được vài nhịp."
+  },
+  "186": {
+   "line": [
+    "e0a0",
+    "f3g3"
+   ],
+   "text": [
+    "Đỏ mà đổi hướng, đi Pháo 5 bình 9.",
+    "Đen kịp Xe 6 bình 7 đỡ tượng, ưu thế của Đỏ bay gần hết."
+   ],
+   "back": "Con tượng đang đứng ngay trước mũi Xe, phải lấy luôn."
+  },
+  "191": {
+   "line": [
+    "f7f2",
+    "i8i9"
+   ],
+   "text": [
+    "Đen mà xông xuống, đi Xe 6 tiến 5.",
+    "Đỏ có Xe 1 tiến 1, máy thấy ngay đường chiếu bí."
+   ],
+   "back": "Đen đành lấy con tốt trong cung cho đỡ ngặt."
+  }
+ },
  "pool": null,
  "pair": {
   "1": [

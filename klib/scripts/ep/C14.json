@@ -1,0 +1,25 @@
+{
+ "code": "C14",
+ "source": "c14",
+ "title": "Pháo đầu Mã đội: đổi Pháo sớm có dập được thế công?",
+ "opening": "Pháo đầu Mã đội, Đỏ đẩy Tốt giữa và nhảy Mã vào sau Tốt, Đen giữ Bình Phong Mã, đến lượt Đen",
+ "prefix": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "b9c7",
+  "e3e4",
+  "i9h9",
+  "g2e3"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": null
+}
