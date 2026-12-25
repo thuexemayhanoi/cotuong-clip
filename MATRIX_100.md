@@ -100,3 +100,4 @@ Dựng bằng `klib.m100`. QA vẫn `Chưa kiểm`: máy đã kiểm nước đi
 | C11 | c11, 12 lượt đầu dựng sẵn | 100 | hòa | 15:34 | 100/100 nước |
 | C13 | c13, 1 lượt đầu dựng sẵn | 116 | hòa | 15:38 | 116/116 nước |
 | C12 | c12, 6 lượt đầu dựng sẵn | 175 | Đỏ thắng | 15:38 | 175/175 nước |
+| C14 | c14, 7 lượt đầu dựng sẵn | 93 | Đen thắng | 15:29 | 93/93 nước |
