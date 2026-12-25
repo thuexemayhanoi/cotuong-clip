@@ -1,0 +1,190 @@
+0|A|Mỗi bên chỉ còn một chiếc Xe, nhưng bên Đen có thêm hai con tốt.
+0|A|Đây là ván AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, thế dựng từ một ván tập của kênh.
+0|B|Bên giữ nên đuổi theo tốt, hay nên cắt đường Tướng trước, xin chư vị đoán thử!
+1|C|Quét Ngà Qua Sông! Xe 8 bình 7, Xe đen chém rụng con tượng cuối cùng, chiếu thẳng Tướng đỏ!
+1|A|Vì sao phải ăn tượng trước? Ngoài Xe ra, chỉ có Tượng bước được tới bờ sông để chặn tốt.
+1|A|Mất tượng rồi, Đỏ còn 1 xe với 2 sĩ, mà Sĩ thì không bao giờ ra khỏi cung.
+1|A|Máy xét cả 22 nước hợp lệ, chỉ riêng nước ăn tượng cho Đen ưu thế rõ rệt.
+1|A|Tàn cuộc là vậy, ít quân đi thì giá của từng quân lại tăng lên.
+2|B|Tướng 4 tiến 1, Đỏ chỉ có đúng một đường, bước lên khỏi hàng đáy.
+3|C|Hồi Đao Tái Kích! Xe 7 thoái 1, Xe đen bám sát gót, chiếu thêm một nhát nữa!
+4|B|Tướng 4 thoái 1, Tướng đỏ lại lùi về chỗ cũ.
+5|C|Xe 7 tiến 1! Lại chiếu, lưỡi kiếm đen quét ngang chân thành lần thứ hai!
+6|B|Tướng 4 tiến 1, Đỏ vẫn đi đúng nước ấy, vì cũng chẳng còn nước nào khác.
+6|A|Mấy nhát chiếu này chưa hạ được ai, nhưng nó đẩy Tướng đỏ đứng chơi vơi trên bậc hai của cung.
+7|B|Xe 7 thoái 5, Xe đen rút về bờ sông, chấm dứt màn rượt đuổi.
+7|A|Đứng ở đây, Xe giữ trọn hàng ngang, sẵn sàng hộ tống con tốt biên đi lên.
+8|B|Xe 5 bình 6, Xe đỏ sang lộ Tướng đen, nhìn xuyên qua con Sĩ vào tận ngai vàng.
+8|A|Con Sĩ đen lúc này bị ghim, vì nó mà bước đi thì Tướng đen lãnh đủ.
+8|A|Đây là lần cắt đường Tướng đầu tiên trong ván, một chiếc Xe khóa trọn cả một lộ.
+9|B|Tướng 4 bình 5, Huyền Cơ kéo Tướng vào giữa, thà bỏ Sĩ chứ không chịu bị khóa.
+9|A|Tướng đen vào giữa thì hết bị ghim, nhưng con Sĩ ở lại một mình, không ai đỡ.
+10|B|Tàn Đăng Bạt Sĩ! Xe 6 tiến 3, Xe đỏ nhặt luôn con Sĩ cuối cùng của Đen!
+10|A|Kiểm quân, Đỏ còn 1 xe, 2 sĩ, Đen còn 1 xe, 2 tốt và 1 tượng.
+10|A|Cung Đen không còn Sĩ che, nên từ nay Tướng đen rất ngại bị chiếu.
+10|A|Đổi lại, Đen có hai con tốt, và một con đã nằm sâu bên đất Đỏ.
+11|B|Tướng 5 tiến 1, Tướng đen bước lên, đích thân đỡ con tượng đứng ngay trước mặt.
+12|B|Sĩ 5 tiến 4, Đỏ dạt Sĩ sang bên, sửa lại hàng rào trong cung.
+12|A|Hai con Sĩ là tất cả những gì còn lại để che Tướng, đặt sai một ô là hở ngay.
+13|B|Tốt 9 tiến 1, con tốt biên thong thả rời nhà, đã có Xe đứng đỡ ngang hàng.
+13|A|Tốt trong tàn cuộc đi chậm mà chắc, miễn là mỗi bước đều có người trông.
+14|A|Sĩ 6 thoái 5, Đỏ thu Sĩ về giữa, tránh xa con tốt đen đang áp sát.
+14|A|Con tốt ấy đứng ngay mép cung, chỉ chờ một ô trống là chui vào.
+15|B|Tốt 9 tiến 1, vậy là cả hai con tốt đen đều đã qua sông!
+15|A|Tốt qua sông thì đi ngang được, cộng thêm một chiếc Xe, đó đã là một đội quân đáng sợ.
+15|A|Bài toán của Đỏ là, làm sao để ba quân ấy đừng bao giờ tụ về một chỗ?
+16|B|Xe 6 bình 7, Xích Long chọn cách thứ nhất, đuổi theo con tốt phía trước!
+16|A|Xe đỏ đứng sau lưng tốt, cùng một cột trống, dọa ăn ngay ở nước sau.
+17|B|Xe 7 bình 3, Huyền Cơ đem Xe chen vào giữa, vừa đỡ tốt, vừa đòi đổi Xe!
+17|A|Chiếc Xe đen đứng đó có con tượng đỡ, nên đổi Xe xong thì hai con tốt tha hồ tung hoành.
+17|A|Bên ít quân hơn mà lại đang bị tốt dọa thì phải giữ Xe, đó là nguyên tắc.
+18|A|Xe 7 bình 9, Xe đỏ đành tránh sang biên, cuộc đuổi tốt thứ nhất coi như hụt.
+19|B|Xe 3 tiến 1, Xe đen nhích một ô thôi, mà đỡ được cả hai con tốt cùng lúc!
+19|A|Nhìn theo cột thì nó đỡ con tốt phía trước, nhìn theo hàng thì nó đỡ con tốt ngoài biên.
+19|A|Ta gọi chỗ ấy là giao điểm. Xe đứng ở giao điểm thì một quân làm việc của hai quân.
+20|B|Xe 9 tiến 1, Đỏ đổi bài, quay sang chiếu Tướng xem sao.
+20|A|Đây là cách thứ hai, cắt đường Tướng, bắt nó chạy liên tục để đối phương không rảnh tay dồn quân.
+21|B|Tướng 5 thoái 1, Tướng đen lùi sát đáy, nấp sau con tượng của mình.
+22|B|Xe 9 tiến 1, Đỏ đuổi theo, chiếu tiếp từ hàng đáy.
+23|B|Tượng Giữ Chân Thành! Tượng 5 thoái 3, con tượng lùi về chắn ngang, lại có Xe đỡ từ dưới lên!
+23|A|Con tượng có Xe chống lưng, nên Xe đỏ mà ăn là bị ăn lại ngay.
+23|A|Vẫn chiếc Xe đen ở giao điểm ấy, giờ nó đỡ thêm quân thứ ba.
+24|A|Xe 9 thoái 6, Xe đỏ rút về gần nhà, chờ dịp khác.
+24|A|Nhưng con tượng vừa bỏ trung lộ, Tướng đen đang đứng trơ trọi trên cột giữa.
+25|B|Tốt 3 tiến 1, con tốt đen đi sâu thêm một bước, sát ngay cạnh cung Tướng.
+26|C|Cửa giữa bỏ ngỏ! Xe 9 bình 5, Xe đỏ chiếm trung lộ, nện thẳng một nhát chiếu!
+26|A|Con tượng thì ở góc nhà, Sĩ thì không còn, giữa Xe đỏ và Tướng đen chẳng có gì che.
+27|B|Tướng 5 bình 6, Tướng đen dạt sang bên, rời khỏi lộ giữa.
+28|C|Xe 5 bình 4! Đỏ bám theo từng lộ, chiếu nữa, không cho Tướng đen đứng yên phút nào!
+29|B|Tướng 6 bình 5, Tướng đen đành quay lại chỗ cũ.
+30|B|Xe 4 bình 5, lại chiếu, Xe đỏ như người canh cửa, Tướng đi đâu Xe theo đấy!
+30|A|Chiếu thế này không phải để thắng, mà để Đen không có nhịp nào rảnh tay đẩy tốt.
+30|A|Có điều, luật không cho chiếu mãi không nghỉ, nên đến lúc nào đó Đỏ phải dừng.
+31|A|Tướng đen lại bước sang bên, đúng một vòng lặp, và phải có người đổi nước trước.
+32|B|Tướng 4 thoái 1, Xích Long tự ngừng, đưa Tướng xuống đáy cho kín đáo hơn.
+33|A|Tướng đen cũng tranh thủ bước lên một bậc, tìm chỗ đứng dễ xoay xở hơn.
+34|B|Xe 5 bình 4, Đỏ lại chiếu một nhịp, đẩy Tướng đen trở về giữa.
+36|A|Xe 4 bình 9, rồi chiếc Xe ra tận biên, giữ khoảng cách để dễ đánh ngang.
+36|A|Xe đứng xa Tướng thì khó bị xua đuổi, đó là mẹo giữ quyền chiếu trong tàn cuộc.
+37|B|Tốt 3 bình 4, con tốt đen lẻn vào cung, đứng sát ngay bên cạnh Sĩ đỏ!
+37|A|Nó dọa con Sĩ, nhưng cũng vừa bước ra khỏi cột có Xe nhà che chở.
+38|B|Xe 9 bình 5, Xích Long chiếu trước một nhát, chưa vội bắt tốt.
+39|B|Tượng 3 tiến 5, con tượng bay về giữa, che cho Tướng đen.
+39|A|Nhưng tượng về giữa là rơi vào tầm ngắm của Xe đỏ, chuyện này lát nữa sẽ có hậu quả.
+40|B|Xe 5 bình 6, bây giờ Xe mới quay sang bắt con tốt trong cung!
+40|A|Chiếu trước, bắt sau, nhờ vậy Xe tới đích mà đối phương không kịp trở tay.
+41|B|Tốt 4 bình 3, con tốt vội bước ngang trở ra, nép lại dưới bóng chiếc Xe nhà.
+41|A|Đen mất hai nhịp mà tốt vẫn ở chỗ cũ, coi như Đỏ có lời.
+41|A|Chư vị để ý, đuổi tốt chỉ có tác dụng khi con tốt ấy không còn ai đỡ.
+42|A|Xe đỏ lại ra biên, và máy vẫn chấm Đen hơn, nhưng khoảng cách đang hẹp dần.
+43|B|Tốt 9 bình 8, con tốt ngoài biên bắt đầu đi ngang, tìm đường vào trung tâm.
+43|A|Nó vẫn đi trên hàng ngang của Xe đen, nên bước tới đâu cũng có người đỡ tới đó.
+44|C|Xe 9 tiến 5! Xe đỏ phóng một mạch lên sân Đen, chiếu ngang, buộc Tướng đen thụt lại!
+45|B|Tướng 5 thoái 1, Tướng đen lùi xuống đáy, con tượng lại đứng một mình phía trước.
+46|B|Xe 9 thoái 1, Xe đỏ hạ xuống một hàng, nhắm thẳng con tượng cuối cùng!
+46|A|Tướng đen lùi một bậc nên không còn đỡ được tượng, nhát chiếu vừa rồi chính là để làm việc đó.
+47|B|Tướng 5 bình 6, Huyền Cơ bỏ luôn tượng, dồn hết hy vọng vào hai con tốt.
+47|A|Đó là một phép tính lạnh lùng, vì tượng chẳng giúp được gì cho việc tấn công.
+48|C|Xa Phá Tượng Môn! Xe 9 bình 5, lưỡi đao đỏ chém bay con tượng, cung Đen trống trơn!
+48|A|Giờ Đỏ còn 1 xe và 2 sĩ, Đen còn 1 xe và 2 tốt, không ai còn Tượng nữa.
+48|A|Thế cờ gọn lại thành một bài tàn cuộc quen thuộc, Xe hai Tốt đánh Xe hai Sĩ.
+48|A|Tướng đen không còn một người hầu, nên mỗi lần bị chiếu là phải tự mình chạy.
+49|B|Tướng 6 tiến 1, Tướng đen đích thân bước lên, chen chúc cùng Xe đỏ trong cung.
+50|A|Xe 5 thoái 2, Xe đỏ lùi ra giữa bàn, vừa giữ trung lộ, vừa nhìn bao quát.
+50|A|Cột giữa là chỗ đứng then chốt, từ đây Xe bước sang bên nào cũng thành nước chiếu được.
+51|B|Tốt 8 bình 7, con tốt thứ hai đi ngang thêm, mỗi bước lại gần cung Đỏ hơn.
+51|A|Đỏ không thể ngồi nhìn, bởi khi hai tốt cùng áp sát cung thì hai con Sĩ khó mà trụ nổi.
+52|C|Xe 5 bình 4! Đỏ chiếu liền tay, Tướng đen chỉ còn 1 nước để chạy!
+53|B|Tướng 6 bình 5, Tướng đen buộc phải vào giữa.
+54|C|Xe 4 bình 5! Vào giữa thì chiếu ở giữa, lưỡi đao đỏ không rời ngai vàng nửa bước!
+55|A|Tướng đen giống như con lắc, sang bên rồi vào giữa, chẳng lúc nào được nghỉ.
+56|C|Xe 5 bình 4! Thêm một nhát nữa, hai con tốt đen đứng chôn chân tại chỗ!
+56|A|Chư vị thấy sức mạnh của việc cắt đường Tướng chưa? Đen hơn hai tốt mà không đẩy nổi một bước.
+57|A|Lý do rất đơn giản, Tướng đang bị chiếu thì mọi kế hoạch khác đều phải gác lại.
+58|B|Xe 4 bình 6, Đỏ tạm ngừng chiếu, lui sang lộ bên kia.
+59|B|Tốt 7 tiến 1, vừa có một nhịp rảnh, con tốt đen lập tức xuống thêm một hàng!
+59|A|Đó, chỉ hở một nhịp là tốt tiến, nên Đỏ phải chọn rất kỹ lúc nào mới được nghỉ tay.
+60|B|Xe 6 bình 5, Xích Long quay lại điệu cũ, chiếu vào giữa.
+61|A|Tướng đen sang bên, Xe đỏ sang theo, hai bên thuộc bài nhau tới mức chẳng cần nghĩ.
+62|B|Xe 5 bình 4, rồi lại chiếu, Tướng đen lại chỉ còn một đường lui.
+63|A|Con tốt vừa xuống hàng dưới đứng chơ vơ, chưa có ai đỡ, và đó chính là miếng mồi nhử.
+64|B|Xe 4 bình 5, vòng lặp chạy đều như chiếc đồng hồ quả lắc.
+64|A|Chừng nào còn chiếu đúng nhịp, chừng ấy Đen chưa tìm ra cách thắng.
+65|A|Tướng đen vừa đứng sang bên, và đây chính là ngã ba quyết định của cả ván cờ.
+65|B|Chiếu tiếp để cắt đường Tướng, hay quay sang đuổi con tốt vừa xuống? Chư vị chọn đường nào?
+66|B|Xe 5 bình 3, Xích Long đổi hướng, lao ra đuổi con tốt!
+66|A|Riêng nước này chưa phải là thua, máy chỉ trừ điểm Đỏ một chút thôi.
+67|B|Xe 3 tiến 1, đúng như ta đoán, Xe đen lại đứng vào giao điểm, một mình đỡ hai tốt!
+67|A|Cột thì có con tốt sát cung, hàng thì có con tốt vừa xuống, y hệt lần ở bờ sông lúc đầu ván.
+67|A|Đuổi tốt hụt rồi thì phải làm gì? Hãy nhớ lại việc mình đang làm dở, là cắt đường Tướng.
+67|B|Dừng lại ở đây, chư vị hãy tự chọn một nước cho Đỏ trước khi nghe tiếp!
+68|B|Tướng 4 bình 5, Xích Long lo dời Tướng nhà, và bỏ lỡ nhịp chiếu quý nhất ván!
+68|A|Đây là chỗ ván cờ gãy đôi, máy chấm phần thua thiệt của Đỏ tăng gần gấp đôi.
+68|A|Lạ một điều, nước đi trông rất hiền, không mất quân nào, chỉ mất đúng một nhịp.
+69|B|Tốt 3 bình 4, Đen chớp ngay thời cơ, con tốt phía trước chui vào cung, áp sát con Sĩ giữa!
+69|A|Lần trước nó vào cung đã bị Xe đỏ dọa bắt phải chạy ra, lần này Xe đỏ còn bận ở cánh bên kia.
+70|B|Xe 3 bình 4, Đỏ nhớ ra và chiếu lại, nhưng đã chậm mất một nước.
+71|A|Tướng đen vào giữa, vẫn là lối chạy cũ, chẳng có gì phải vội.
+72|B|Xe 4 bình 5, chiếu nữa, Xe đỏ cố kéo Đen trở lại vòng lặp ban đầu.
+73|A|Nhưng con tốt đã đứng được trong cung, cái vòng lặp ấy không còn trói được ai.
+74|B|Sĩ 5 thoái 6, Đỏ kéo Sĩ xuống, chặn ngay trước mặt con tốt trong cung.
+74|A|Nước này còn mở thông cột giữa, Tướng đỏ và Xe đỏ giờ nhìn suốt thấy nhau.
+75|B|Xe 3 bình 6, đến lượt Huyền Cơ cắt đường! Xe đen chiếm lộ bên, khóa luôn lối chạy của Tướng đỏ.
+75|A|Từ ô này, Xe đen vừa dòm con Sĩ, vừa đỡ con tốt, vừa che cho chính Tướng mình khỏi bị chiếu dọc.
+75|A|Một chiếc Xe làm ba việc, trong khi Xe đỏ chỉ còn mỗi việc đi chiếu.
+76|B|Xe 5 tiến 3, Xe đỏ áp sát, dí thẳng mũi đao vào mặt Tướng đen, chiếu!
+76|A|Tướng đen sao không ăn luôn chiếc Xe đứng cạnh? Vì ăn xong thì hai Tướng nhìn thẳng mặt nhau, trái luật.
+76|A|Tướng đỏ đứng ở đầu kia cột giữa, từ xa đỡ cho Xe nhà, đó là cái lợi của một cột trống.
+77|B|Tướng 6 thoái 1, Huyền Cơ lùi một bước xuống đáy, tránh được cái bẫy vừa giăng ra.
+78|B|Xe 5 tiến 1, Đỏ chiếu tiếp từ hàng đáy, vẫn nhờ Tướng nhà đỡ từ xa.
+79|A|Tướng đen lại bước lên, và Đỏ phải quyết định, chiếu nữa hay lo cho cung nhà?
+80|B|Sĩ 4 thoái 5, Xích Long ngừng chiếu, gom Sĩ về che giữa cung.
+80|A|Con Sĩ ấy đang bị Xe đen dòm nên muốn chạy, nhưng chạy vào giữa thì chắn mất cột trống.
+80|A|Từ giờ Tướng đỏ không còn đỡ được cho Xe từ xa nữa, vũ khí cuối cùng đã tự cất đi.
+81|B|Tốt 7 tiến 1, con tốt cánh phải lại có nhịp rảnh, xuống sát ngang mép cung!
+81|A|Một Xe, hai tốt đã tụ về quanh cung Đỏ, đúng điều mà Đỏ sợ từ đầu ván.
+82|B|Xe 5 bình 3, Đỏ lại quay sang đuổi tốt, nhưng máy đã nhìn thấy đường chiếu hết cho Đen.
+83|B|Tốt 7 bình 6, con tốt bước ngang vào cung, nép ngay dưới chân Xe đen!
+83|A|Hai con tốt, mỗi con một bên, khép vào con Sĩ giữa cung như hai gọng kìm.
+84|A|Xe 3 thoái 1, Đỏ chiếu để hoãn, được nhịp nào hay nhịp ấy.
+85|A|Tướng đen không còn Sĩ Tượng, nhưng có Xe che cột nên chạy tới chạy lui rất ung dung.
+86|B|Xe 3 tiến 1, lại chiếu, Tướng đen chỉ việc bước lên rồi bước xuống.
+88|A|Xe 3 thoái 1, thêm một nhát nữa, vẫn chẳng đi đến đâu.
+88|A|Lúc này chiếu không còn cắt được đường, vì Xe đen đã che kín cột mà Tướng đang đứng.
+89|A|Cùng một kiểu chiếu, dùng sớm thì giữ được ván, dùng muộn thì chỉ kéo dài thêm vài nhịp.
+90|A|Xe 3 thoái 8, Đỏ chạy Xe thẳng về hàng đáy, lấy thân mình giữ nhà.
+91|B|Tốt 6 tiến 1, con tốt thứ hai xuống ngang con thứ nhất, hai bên con Sĩ mỗi bên một tốt!
+91|A|Tướng đỏ ở dưới gần như hết chỗ nhúc nhích, trái có Sĩ nhà, phải có tốt đen canh.
+92|B|Xe 3 tiến 9, Đỏ lại lao lên chiếu, chạy suốt chiều dọc bàn cờ.
+94|A|Cứ lên chiếu vài nhịp rồi lại phải về, vì bỏ nhà lâu là bị chiếu hết ngay.
+96|A|Xe 3 tiến 1, chiếu nữa, Xích Long vẫn kiên trì bám víu.
+98|A|Xe 3 thoái 1, nhát chiếu cuối của loạt này, rồi cũng đến lúc phải dừng.
+100|A|Xe 3 thoái 8, lần thứ hai chiếc Xe đỏ quay về canh cửa.
+101|B|Tướng 6 bình 5, đến Tướng đen cũng nhập cuộc, bước vào giữa, đứng cùng cột với con Sĩ đỏ!
+101|A|Con Sĩ ấy từ nay bị chôn chân, nó mà rời cột thì hai Tướng đối mặt, trái luật ngay.
+101|A|Dùng mặt Tướng để khóa một lộ, đó là quân thứ tư mà nhiều người quên mất trong tàn cuộc.
+102|C|Xe 3 tiến 9! Đỏ lên chiếu thêm lần nữa, như người sắp chìm vớ lấy cọng rơm!
+103|B|Xe 6 thoái 6, Xe đen về tận đáy che Tướng, bình tĩnh đến lạnh người.
+103|A|Lấy Xe che chiếu lúc này không phải chịu thiệt, mà là ép Đỏ chọn, đổi Xe hoặc phải quay về.
+104|B|Xe 3 thoái 9, Xe đỏ không dám đổi, lại hối hả chạy về nhà.
+104|A|Đổi Xe lúc này thì Đỏ chỉ còn hai Sĩ chống hai tốt, khó mà giữ nổi.
+105|B|Tướng 5 bình 4, Tướng đen đổi lộ, sang đứng đúng cột của con tốt trong cung.
+105|A|Tướng đứng đó là khóa luôn cột ấy, Tướng đỏ có muốn chạy sang cũng không được nữa.
+106|B|Xe 3 tiến 6, Đỏ đưa Xe lên giữa bàn, chờ cú đánh cuối cùng.
+107|C|Đơn Binh Vào Lưới! Tốt 4 tiến 1, con tốt lao xuống đáy, giật con Sĩ, chiếu Tướng đỏ!
+107|A|Con tốt này hy sinh để kéo con Sĩ giữa rời khỏi chỗ, mở toang cột giữa.
+108|B|Sĩ 5 thoái 6, Đỏ buộc phải ăn tốt, và cánh cửa chính bật ra.
+109|C|Xe 6 bình 5! Xe đen ập vào cột giữa, chiếu thẳng xuống, Đỏ gần như hết đường!
+109|A|Con tốt còn lại đứng cạnh, canh sẵn những ô mà Tướng đỏ định chạy.
+110|B|Xe 3 bình 5, Xích Long lấy Xe ra chắn, nước chống đỡ gần như cuối cùng.
+111|C|Đổi Xe Dưới Sấm! Xe 5 tiến 3, Xe đen chém luôn chiếc Xe chắn đường, chiếu tiếp!
+112|B|Sĩ 6 tiến 5, con Sĩ cuối cùng bước ra giữa, che cho Tướng thêm một nhịp nữa.
+113|C|Xé Bức Rèm Son! Xe 5 tiến 5, Xe đen phá nát tấm chắn cuối, chiếu hết, Huyền Cơ thắng!
+113|A|Nhìn thế cuối mà xem, Xe đen có con tốt đỡ, nên Tướng đỏ không ăn lại được.
+113|A|Bên trái có mặt Tướng đen khóa cột, bên phải có tốt chặn, Tướng đỏ hết sạch ô.
+113|A|Giờ trả lời câu hỏi đầu tập, cắt đường Tướng hay đuổi tốt trước?
+113|A|Thứ nhất, một mình Xe đuổi tốt thường hụt, vì Xe bên kia chỉ cần vào giao điểm là đỡ được cả hai.
+113|A|Thứ hai, chiếu để cắt đường Tướng sẽ giữ tốt đứng yên, miễn là dùng khi tốt chưa vào được cung.
+113|A|Thứ ba, trước khi nghỉ một nhịp, hãy tính xem nhịp ấy đối phương đẩy được con tốt nào.
+113|A|Ván máy này, Đỏ chỉ quên chiếu đúng một nhịp, và thế cờ nghiêng hẳn từ đó.
+113|B|Chư vị có kịp thấy nước chiếu bị bỏ lỡ ấy không, kể cho Kỳ đài nghe với nhé!

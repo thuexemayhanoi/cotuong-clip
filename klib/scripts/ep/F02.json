@@ -172,13 +172,195 @@
   1
  ],
  "alternatives": {
-  "1": "i6i5"
+  "1": "i6i5",
+  "12": "",
+  "16": "",
+  "36": "",
+  "66": "",
+  "67": "",
+  "68": "",
+  "74": "",
+  "80": ""
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Xe hai Tốt đối Xe",
+  "2": "Đuổi Tướng lên bậc",
+  "8": "Ghim Sĩ trên lộ",
+  "16": "Đuổi tốt lần đầu",
+  "20": "Đổi sang chiếu",
+  "26": "Vòng lặp giữ tốt",
+  "37": "Tốt vào rồi ra",
+  "44": "Săn con tượng",
+  "49": "Con lắc trong cung",
+  "58": "Hở một nhịp",
+  "65": "Ngã ba quyết định",
+  "69": "Tốt vào được cung",
+  "75": "Đen cắt đường",
+  "82": "Chiếu muộn mất rồi",
+  "101": "Tướng cũng ra trận",
+  "107": "Hy sinh con tốt",
+  "113": "Ba điều nhớ lấy"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   1,
+   5
+  ],
+  [
+   26,
+   30
+  ],
+  [
+   44,
+   48
+  ],
+  [
+   52,
+   56
+  ],
+  [
+   102,
+   107
+  ],
+  [
+   109,
+   113
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "i6i5",
+    "e4g4"
+   ],
+   "text": [
+    "Đen có thể cứ đẩy tốt, đi Tốt 9 tiến 1.",
+    "Đỏ đáp Xe 5 bình 3, đỡ được con tượng, thế cờ gần như cân bằng."
+   ],
+   "back": "Vậy nên Đen phải ra tay ngay."
+  },
+  "5": {
+   "line": [
+    "g1g5",
+    "e4e7"
+   ],
+   "text": [
+    "Đen mà vội rút, đi Xe 7 thoái 4.",
+    "Đỏ có Xe 5 tiến 3, ăn luôn con tượng, Đen bớt hơn một chút."
+   ],
+   "back": "Huyền Cơ đuổi Tướng đỏ lên bậc hai trước đã."
+  },
+  "38": {
+   "line": [
+    "a3d3",
+    "c4c0"
+   ],
+   "text": [
+    "Đỏ mà bắt tốt ngay, đi Xe 9 bình 6.",
+    "Đen có Xe 3 tiến 4, chiếu thẳng vào Tướng đỏ, con tốt lại kịp thở."
+   ],
+   "back": "Cho nên Đỏ giành quyền chiếu trước."
+  },
+  "44": {
+   "line": [
+    "f0f1",
+    "h4g4"
+   ],
+   "text": [
+    "Đỏ có thể đi chậm, Tướng 4 tiến 1.",
+    "Đen đáp Tốt 8 bình 7, tốt vào gần cung thêm một bước, Đỏ khó hơn."
+   ],
+   "back": "Chiếu thì giành được thêm một nhịp."
+  },
+  "60": {
+   "line": [
+    "d5g5",
+    "c4c3"
+   ],
+   "text": [
+    "Giả sử Đỏ đuổi tốt ngay, đi Xe 6 bình 3.",
+    "Đen đáp Xe 3 tiến 1, Xe đen lại vào giao điểm, đỡ trọn hai con tốt."
+   ],
+   "back": "Nên Đỏ chọn chiếu trước đã."
+  },
+  "66": {
+   "line": [
+    "e5f5",
+    "f8e8"
+   ],
+   "text": [
+    "Máy thích tiếp tục cắt đường, đi Xe 5 bình 4.",
+    "Đen đáp Tướng 6 bình 5, Tướng lại phải chạy, Đỏ giữ được thế cũ."
+   ],
+   "back": "Nhưng Xích Long muốn thử hướng khác."
+  },
+  "68": {
+   "line": [
+    "g5f5",
+    "f8e8"
+   ],
+   "text": [
+    "Nước đúng là chiếu ngay, Xe 3 bình 4.",
+    "Đen đáp Tướng 6 bình 5, Tướng lại bị đuổi vào giữa, Đỏ vẫn cầm cự được."
+   ],
+   "back": "Đáng tiếc, Đỏ lại đi nước khác."
+  },
+  "75": {
+   "line": [
+    "c3c7",
+    "e5e8"
+   ],
+   "text": [
+    "Nếu Đen chỉ lo thủ, đi Xe 3 thoái 4.",
+    "Đỏ đáp Xe 5 tiến 3, chiếu sát mặt, phần hơn của Đen hụt đi nhiều."
+   ],
+   "back": "Huyền Cơ chọn đưa Xe lên tuyến đầu."
+  },
+  "77": {
+   "line": [
+    "f8f7",
+    "e8e9"
+   ],
+   "text": [
+    "Nếu Đen bước lên, đi Tướng 6 tiến 1.",
+    "Đỏ đáp Xe 5 tiến 1, thế cờ lập tức quay về gần cân bằng!"
+   ],
+   "back": "Cho nên Đen phải lùi xuống đáy."
+  },
+  "81": {
+   "line": [
+    "f3f4",
+    "e9e2"
+   ],
+   "text": [
+    "Đen mà rụt rè, đi Xe 6 thoái 1.",
+    "Đỏ kịp Xe 5 thoái 7, rút Xe về giữ cung, Đen mất quá nửa phần hơn."
+   ],
+   "back": "Đẩy tốt ngay mới đúng nhịp."
+  },
+  "107": {
+   "line": [
+    "f1f0",
+    "e1f0"
+   ],
+   "text": [
+    "Đen cũng có thể dùng con tốt kia, Tốt 6 tiến 1.",
+    "Đỏ đáp Sĩ 5 thoái 4, ăn tốt, máy vẫn thấy Đen chiếu hết."
+   ],
+   "back": "Huyền Cơ chọn con tốt bên lộ có Tướng nhà."
+  },
+  "111": {
+   "line": [
+    "f1f0",
+    "e0f0"
+   ],
+   "text": [
+    "Đen còn thử được Tốt 6 tiến 1.",
+    "Đỏ đáp Tướng 5 bình 4, ăn tốt, Đen vẫn thắng nhưng phải đi thêm."
+   ],
+   "back": "Chém Xe là con đường gọn nhất."
+  }
+ },
  "pool": "202-19",
  "pair": {
   "1": [
