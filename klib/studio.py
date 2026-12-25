@@ -869,7 +869,7 @@ def encode(plan, tmp, watermark=None):
             # XQ_X264="veryfast:21": bản giao nhỏ hơn 400 MiB ngay từ lần dựng đầu, khỏi nén lại (mặc định giữ nguyên).
             "preset": os.environ.get("XQ_X264", "superfast:19").split(":")[0],
             "crf": os.environ.get("XQ_X264", "superfast:19").split(":")[1],
-            "threads": "3",
+            "threads": "1" if "XQ_X264" in os.environ else "3",  # hai phần phim dựng song song đã đủ hai lõi
             "g": "150",
             "x264-params": "colorprim=bt709:transfer=bt709:colormatrix=bt709",
         }

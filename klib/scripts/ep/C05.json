@@ -55,6 +55,128 @@
    76
   ]
  ],
- "branches": {},
+ "branches": {
+  "1": {
+   "line": [
+    "b0c2",
+    "h9g7"
+   ],
+   "text": [
+    "Đỏ cũng có thể chưa vội, lên Mã 8 tiến 7 trước.",
+    "Đen đáp Mã 8 tiến 7, cả hai cùng giữ quân, máy chấm vẫn ngang ngửa."
+   ],
+   "back": "Xích Long thì chọn rút gươm ngay."
+  },
+  "2": {
+   "line": [
+    "h9g7",
+    "h7g7"
+   ],
+   "text": [
+    "Đen mà chỉ lo lên Mã, đi Mã 8 tiến 7.",
+    "Đỏ có Xe 2 bình 3, ăn luôn con Mã vừa nhảy ra, Đen thiệt lớn."
+   ],
+   "back": "Cho nên Huyền Cơ không đỡ, mà đánh trả."
+  },
+  "15": {
+   "line": [
+    "a0a2",
+    "c7e8"
+   ],
+   "text": [
+    "Đỏ mà lo cứu Mã nhà trước, đi Xe 9 tiến 2.",
+    "Đen đáp Mã 3 thoái 5, quấy luôn Xe đỏ, lợi thế của Đỏ biến mất."
+   ],
+   "back": "Đã tính tới đây rồi thì phải ăn cho bằng được."
+  },
+  "18": {
+   "line": [
+    "e7b7",
+    "h8h7"
+   ],
+   "text": [
+    "Đen có thể chưa vội bắt Mã, kéo Pháo 5 bình 2.",
+    "Đỏ đáp Xe 2 thoái 1, giữ lại được ưu thế hơn quân."
+   ],
+   "back": "Con tin đã nằm trong tay thì không có lý do gì để tha."
+  },
+  "41": {
+   "line": [
+    "d7a7",
+    "a9c9"
+   ],
+   "text": [
+    "Đỏ mà quay sang đuổi Pháo đen, đi Xe 6 bình 9.",
+    "Đen né Pháo 1 bình 3, còn khẩu Pháo đỏ trong góc thì hết đường sống."
+   ],
+   "back": "Pháo sắp mất thì phải bán cho được giá."
+  },
+  "42": {
+   "line": [
+    "f9e8",
+    "d7e7"
+   ],
+   "text": [
+    "Đen mà chỉ lên Sĩ đỡ chiếu, đi Sĩ 6 tiến 5.",
+    "Đỏ có Xe 6 bình 5, bắt thêm con tượng giữa, Đỏ hơn hẳn."
+   ],
+   "back": "Ăn được quân đang chiếu thì vẫn là gọn nhất."
+  },
+  "53": {
+   "line": [
+    "c4c5",
+    "e3i3"
+   ],
+   "text": [
+    "Đỏ mà ham đẩy tốt, đi Tốt 7 tiến 1.",
+    "Đen lấy ngay tốt biên, Xe 5 bình 9, Đen quay ra nhỉnh hơn."
+   ],
+   "back": "Hàng tốt đang dọn dở thì phải dọn cho xong."
+  },
+  "56": {
+   "line": [
+    "e3c3",
+    "g5g7"
+   ],
+   "text": [
+    "Đen có thể giữ Xe lại, đi Xe 5 bình 3.",
+    "Đỏ đáp Xe 3 tiến 2, hai bên vẫn cân bằng, nhưng quân công còn rất đông."
+   ],
+   "back": "Huyền Cơ muốn bàn cờ gọn hơn, nên chọn cách mạnh tay."
+  },
+  "57": {
+   "line": [
+    "g2f0",
+    "e7g5"
+   ],
+   "text": [
+    "Đỏ mà lấy Mã che Tướng, đi Mã 3 thoái 4.",
+    "Đen có Tượng 5 tiến 7, bắt không một Xe, Đỏ thua to."
+   ],
+   "back": "Nên con Mã phải bắt luôn chiếc Xe đang chiếu."
+  },
+  "58": {
+   "line": [
+    "e3h3",
+    "g5g0"
+   ],
+   "text": [
+    "Đen mà quên con tượng, đi Xe 5 bình 8 bắt Mã.",
+    "Đỏ rút Xe 3 thoái 5 về đỡ, Đen mất Xe mà không đòi được gì."
+   ],
+   "back": "Món nợ này phải để con tượng đi đòi."
+  },
+  "77": {
+   "line": [
+    "e7e5",
+    "i5i4"
+   ],
+   "text": [
+    "Đỏ mà lấy tốt giữa trước, đi Xe 5 thoái 2.",
+    "Đen đẩy Tốt 9 tiến 1, giữ được cả Pháo, Đen thắng thế."
+   ],
+   "back": "Bắt khẩu Pháo trước mới là đúng thứ tự."
+  }
+ },
  "pool": null
 }
