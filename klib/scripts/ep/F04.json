@@ -8,10 +8,184 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "f1d1",
+  "41": "i8h8",
+  "89": "b5b0",
+  "133": "i6i0"
  },
- "windows": [],
- "branches": {}
+ "chapters": {
+  "0": "Pháo thiếu ngòi",
+  "1": "Ngòi là Sĩ nhà",
+  "5": "Ngòi là quân địch",
+  "17": "Ngòi là Tướng nhà",
+  "23": "Ngòi là Tốt nhà",
+  "33": "Về nhà chiếu bí",
+  "40": "Thế thứ hai",
+  "49": "Lùa Tướng vào lộ",
+  "61": "Đổi Tốt lấy Sĩ",
+  "73": "Đặt ngòi thành chiếu",
+  "83": "Vẫn con Sĩ ấy",
+  "88": "Thế thứ ba",
+  "99": "Tốt đi không về",
+  "113": "Rút ngòi đặt ngòi",
+  "132": "Thế cuối cùng",
+  "147": "Hai lộ hai ngòi",
+  "157": "Bốn chỗ tìm ngòi"
+ },
+ "windows": [
+  [
+   1,
+   5
+  ],
+  [
+   19,
+   19
+  ],
+  [
+   59,
+   63
+  ],
+  [
+   99,
+   103
+  ],
+  [
+   131,
+   131
+  ],
+  [
+   149,
+   153
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "f1d1",
+    "d9e9"
+   ],
+   "text": [
+    "Đỏ mà bỏ qua cái ngòi ngay trước mặt, đi Pháo 4 bình 6.",
+    "Đen có Tướng 4 bình 5 thong thả sắp nhà, hai Sĩ còn nguyên, Đỏ mất đi một nửa phần hơn."
+   ],
+   "back": "Ngòi có sẵn thì đừng để phí."
+  },
+  "5": {
+   "line": [
+    "d0e0",
+    "e9f9"
+   ],
+   "text": [
+    "Đỏ mà lấy Tướng khóa giữa trước, đi Tướng 6 bình 5.",
+    "Đen có Tướng 5 bình 6 né sang phải, Đỏ vẫn hơn nhưng không được nhịp chiếu."
+   ],
+   "back": "Chiếu trước để Tướng đen chạy theo ý mình."
+  },
+  "19": {
+   "line": [
+    "f6e6",
+    "e7g9"
+   ],
+   "text": [
+    "Đỏ mà lo đưa Tốt vào, đi Tốt 4 bình 5.",
+    "Đen có Tượng 5 thoái 7 chạy thoát, Pháo mất một miếng ăn không công."
+   ],
+   "back": "Quân địch mất người đỡ thì phải bắn ngay."
+  },
+  "25": {
+   "line": [
+    "e6d6",
+    "c5a7"
+   ],
+   "text": [
+    "Đỏ mà dời Tốt đi, Tốt 5 bình 6, thì Pháo lại mất ngòi.",
+    "Đen có Tượng 3 thoái 1 đi một nước chờ, con Sĩ giữa cung vẫn sống."
+   ],
+   "back": "Vì vậy Tốt đứng yên để làm ngòi mới đúng."
+  },
+  "41": {
+   "line": [
+    "i8h8",
+    "d7e8"
+   ],
+   "text": [
+    "Đỏ mà đẩy Tốt vào trước, đi Tốt 1 bình 2.",
+    "Đen có Sĩ 4 thoái 5 khép kín giữa cung, phần hơn của Đỏ tụt hẳn xuống."
+   ],
+   "back": "Chậm một nước để đặt ngòi, hóa ra lại nhanh hơn."
+  },
+  "61": {
+   "line": [
+    "e0e1",
+    "g5i7"
+   ],
+   "text": [
+    "Đỏ mà tiếc con Tốt, chỉ đi Pháo 5 tiến 1.",
+    "Đen có Tượng 7 thoái 9, hai con Sĩ vẫn đứng đó, trận đánh dài thêm nhiều nhịp."
+   ],
+   "back": "Đổi một lính lấy hai tấm khiên là quá lời."
+  },
+  "89": {
+   "line": [
+    "b5b0",
+    "f7e8"
+   ],
+   "text": [
+    "Đỏ mà kéo Pháo về nhà ngay, đi Pháo 8 thoái 5.",
+    "Đen có Sĩ 6 thoái 5 về giữa kịp thời, cung lại kín, Đỏ gần như hết đường thắng."
+   ],
+   "back": "Trói con Sĩ ấy trước, rồi Pháo về sau vẫn kịp."
+  },
+  "99": {
+   "line": [
+    "e0e3",
+    "c5a7"
+   ],
+   "text": [
+    "Đỏ mà tiếc Tốt, chỉ nhích Pháo 5 tiến 3.",
+    "Đen có Tượng 3 thoái 1 đi chờ, máy vẫn thấy thắng nhưng phải đi thêm mấy nhịp."
+   ],
+   "back": "Tốt ăn được Sĩ thì đừng ngại mất Tốt."
+  },
+  "103": {
+   "line": [
+    "e0d0",
+    "d9e9"
+   ],
+   "text": [
+    "Đỏ mà sang lộ bên, đi Pháo 5 bình 6.",
+    "Đen có Tướng 4 bình 5 vào giữa, con Sĩ cuối cùng thoát nạn thêm một lần."
+   ],
+   "back": "Có ngòi là Tướng nhà rồi thì cứ bắn thẳng."
+  },
+  "133": {
+   "line": [
+    "i6i0",
+    "e7e8"
+   ],
+   "text": [
+    "Đỏ mà đưa Pháo về trước, đi Pháo 1 thoái 6.",
+    "Đen có Tướng 5 thoái 1 lùi về gần Sĩ, Đỏ vẫn thắng nhưng đường dài hơn."
+   ],
+   "back": "Đẩy Tốt trước để Tướng đen phải chạy ngay."
+  }
+ },
+ "more": [
+  {
+   "source": "f04b",
+   "fen": "3k1a3/8P/3a5/9/2b1C4/9/9/3A5/3K5/3A5 w - - 0 1",
+   "opening": "thế thứ hai do kênh tự soạn, Pháo Đỏ đứng giữa bàn mà chưa có ngòi, đến lượt Đỏ đi"
+  },
+  {
+   "source": "f04c",
+   "fen": "3a1k3/1P7/5a3/9/1C4b2/9/9/3A5/4K4/9 w - - 0 1",
+   "opening": "thế thứ ba do kênh tự soạn, Pháo và Tốt Đỏ cùng ở cánh trái, đến lượt Đỏ đi"
+  },
+  {
+   "source": "f04d",
+   "fen": "5ab2/9/4ka3/8C/6P2/9/9/3A1K3/4A4/9 w - - 0 1",
+   "opening": "thế thứ tư do kênh tự soạn, Pháo Đỏ ở tận ngoài biên, đến lượt Đỏ đi"
+  }
+ ]
 }
