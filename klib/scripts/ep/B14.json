@@ -62,7 +62,118 @@
    75
   ]
  ],
- "branches": {},
+ "branches": {
+  "1": {
+   "line": [
+    "f0e1",
+    "a0c1"
+   ],
+   "text": [
+    "Thử để Sĩ ăn tốt, Sĩ 4 tiến 5.",
+    "Mã đen nhảy ra chiếu liền, Mã 1 thoái 3, và phần hơn chạy hết sang Đen."
+   ],
+   "back": "Cùng ăn một con tốt, mà người ăn khác thì ván cờ cũng khác."
+  },
+  "5": {
+   "line": [
+    "a0a5",
+    "d3d0"
+   ],
+   "text": [
+    "Đỏ đỡ tốt luôn, Xe 9 tiến 5.",
+    "Xe đen vẫn ăn Sĩ, Xe 4 tiến 3, mà Tướng đen thì ngồi yên chỗ cũ."
+   ],
+   "back": "Chiếu trước rồi mới đỡ, lời thêm được một nhịp."
+  },
+  "18": {
+   "line": [
+    "d9e9",
+    "a5d5"
+   ],
+   "text": [
+    "Đen thôi chiếu, Tướng 4 bình 5.",
+    "Đỏ mời đổi Xe ngay, Xe 9 bình 6."
+   ],
+   "back": "Chiếu hay không, Xe đen cũng sắp phải chạy."
+  },
+  "23": {
+   "line": [
+    "e5f5",
+    "e8d7"
+   ],
+   "text": [
+    "Đỏ đi tốt trước, Tốt 5 bình 4.",
+    "Đen có nhịp vá cung, Sĩ 5 tiến 4, phần hơn của Đỏ nhỏ đi thấy rõ."
+   ],
+   "back": "Vậy mới biết một bước Tướng đáng giá thế nào."
+  },
+  "25": {
+   "line": [
+    "e5e6",
+    "b0b2"
+   ],
+   "text": [
+    "Đỏ đẩy tốt đi thẳng, Tốt 5 tiến 1.",
+    "Xe đen quay lại sau lưng dòm Pháo, Xe 2 thoái 2."
+   ],
+   "back": "Nên con tốt dạt sang bên thì hơn."
+  },
+  "40": {
+   "line": [
+    "c9a9",
+    "f8e8"
+   ],
+   "text": [
+    "Đen lùi Xe giữ nhà, Xe 3 bình 1.",
+    "Tốt đỏ bước vào hạ Sĩ, Tốt trước bình 5, cung vỡ luôn."
+   ],
+   "back": "Giữ cũng không được, nên Đen mới liều."
+  },
+  "41": {
+   "line": [
+    "d2d1",
+    "c2e2"
+   ],
+   "text": [
+    "Đỏ mà quên Pháo, chỉ lo né, Tướng 6 thoái 1.",
+    "Xe đen ăn luôn khẩu Pháo, Xe 3 bình 5, ván thắng thành ván hòa."
+   ],
+   "back": "Bị chiếu thì nhìn xem ăn được không, rồi hãy chạy."
+  },
+  "49": {
+   "line": [
+    "e7e8",
+    "d7e8"
+   ],
+   "text": [
+    "Vội đẩy tốt xem sao, Tốt 5 tiến 1.",
+    "Sĩ đen lùi về ăn mất, Sĩ 4 thoái 5. Hết tốt, hết hy vọng, hòa."
+   ],
+   "back": "Tốt chỉ đi khi đã có người che."
+  },
+  "57": {
+   "line": [
+    "e0f0",
+    "d7e8"
+   ],
+   "text": [
+    "Tướng bước ngang thử, Tướng 5 bình 4.",
+    "Đen đưa Sĩ về giữa, Sĩ 4 thoái 5, máy chấm hòa."
+   ],
+   "back": "Cũng là đi Tướng, mà sai hướng là mất thắng."
+  },
+  "69": {
+   "line": [
+    "f7f8",
+    "e8f8"
+   ],
+   "text": [
+    "Đẩy tốt vội, Tốt 4 tiến 1.",
+    "Tướng đen bước sang ăn liền, Tướng 5 bình 6, không ai che cho tốt cả."
+   ],
+   "back": "Cho nên Tướng đỏ phải đi trước."
+  }
+ },
  "more": [
   {
    "source": "b14b",
