@@ -66,5 +66,12 @@
  },
  "windows": [],
  "branches": {},
- "pool": "101-31"
+ "pool": "101-31",
+ "more": [
+  {
+   "source": "d07b",
+   "fen": "2bak4/4a4/7cn/p8/9/8P/P3P4/2N2C3/4A4/2B1KA3 w - - 0 1",
+   "opening": "thế giả định, y hệt thế đầu tập nhưng coi như hai bên đã đổi xong đôi Xe, Đỏ vẫn hơn hai Tốt, đến lượt Đỏ đi"
+  }
+ ]
 }
