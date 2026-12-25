@@ -87,5 +87,23 @@ class CopyrightGuardTest(unittest.TestCase):
                     cg.mark_file(a,b)
 
 
+class FastBlend(unittest.TestCase):
+    def test_fast_same_as_pillow(self):
+        """Bản OpenCV phải trùng từng điểm ảnh với công thức Pillow gốc."""
+        from PIL import ImageChops
+
+        w = cg.Watermark(cg.packet("Thử", "0900000000", 7), 1920, 1080)
+        rng = np.random.default_rng(3)
+        for pixels in (rng.integers(0, 256, (1080, 1920, 3), dtype=np.uint8), np.full((1080, 1920, 3), 254, np.uint8)):
+            im = Image.fromarray(pixels)
+            coefficient = cg.project(im.convert("L"), w.nx, w.ny)
+            delta = cg.STEP * (2 * np.rint((coefficient / cg.STEP - w.target) / 2) + w.target) - coefficient
+            mask = (delta[:, :, None, None] * w.pattern[None, None]).transpose(0, 2, 1, 3).reshape(w.ny * 20, w.nx * 20)
+            grown = np.asarray(Image.fromarray(mask).resize(im.size, Image.Resampling.BILINEAR))
+            bias = int(np.ceil(cg.STEP))
+            offset = Image.fromarray((np.rint(grown) + bias).astype(np.uint8)).convert("RGB")
+            self.assertTrue(np.array_equal(np.asarray(ImageChops.add(im, offset, offset=-bias)), np.asarray(w.apply(im))))
+
+
 if __name__ == "__main__":
     unittest.main()

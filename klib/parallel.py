@@ -180,8 +180,11 @@ def render_parts(plan, size):
 
 
 def encode_part(task):
+    import cv2
+
     from .studio import encode, image_size
 
+    cv2.setNumThreads(1)  # mỗi tiến trình một phần phim, không giành lõi của nhau
     plan, raw, path, identity = task
     started = time.monotonic()
     size = image_size(plan)
