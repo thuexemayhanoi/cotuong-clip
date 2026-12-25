@@ -27,10 +27,52 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "4": "i0h0"
  },
- "windows": [],
+ "chapters": {
+  "0": "Đổi góc đài",
+  "2": "Vẫn như trận trước",
+  "4": "Nước rẽ đầu tiên",
+  "9": "Tốt đen chen ngang",
+  "16": "Nổ dây chuyền",
+  "21": "Đổi nốt hai Xe",
+  "27": "Pháo vào trung lộ",
+  "34": "Lùi lại lấy hơi",
+  "46": "Pháo đỏ vượt sông",
+  "56": "Dọn sạch tốt",
+  "61": "Mỗi bên hai quân",
+  "69": "Mã vào đáy cung",
+  "79": "Vẫn đúng ô ấy",
+  "86": "Hai Sĩ so le",
+  "96": "Tốt đỏ vào giữa",
+  "100": "Lượt về vẫn hòa"
+ },
+ "windows": [
+  [
+   16,
+   20
+  ],
+  [
+   23,
+   27
+  ],
+  [
+   50,
+   50
+  ],
+  [
+   56,
+   60
+  ],
+  [
+   69,
+   69
+  ],
+  [
+   79,
+   79
+  ]
+ ],
  "branches": {}
 }
