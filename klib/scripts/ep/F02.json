@@ -171,7 +171,9 @@
  "survey": [
   1
  ],
- "alternatives": {},
+ "alternatives": {
+  "1": "i6i5"
+ },
  "chapters": {
   "0": "Mở đầu"
  },

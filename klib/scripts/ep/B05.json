@@ -72,11 +72,194 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "e2g0",
+  "2": "h0h3",
+  "3": "g0h0",
+  "11": "g0h0",
+  "13": "",
+  "23": "",
+  "29": "",
+  "31": "",
+  "33": ""
  },
- "windows": [],
- "branches": {},
+ "chapters": {
+  "0": "Bốn nước để sống",
+  "1": "Xe bịt miệng Pháo",
+  "3": "Bị ghim vẫn thong thả",
+  "8": "Pháo thứ hai kéo tới",
+  "14": "Xe đổi lấy Pháo",
+  "16": "Đỏ gom quân",
+  "21": "Pháo vào trung lộ",
+  "25": "Dâng Mã bắt Xe",
+  "29": "Con Mã thứ hai",
+  "33": "Tướng khóa một lộ",
+  "38": "Chắn Xe khác chắn Pháo",
+  "41": "Vó ngựa trở lại",
+  "44": "Bốn lần chiếu",
+  "53": "Xe Pháo chung lộ",
+  "59": "Đổi chỗ Xe Pháo",
+  "65": "Ba điều nhớ lấy"
+ },
+ "windows": [
+  [
+   9,
+   10
+  ],
+  [
+   14,
+   15
+  ],
+  [
+   25,
+   27
+  ],
+  [
+   41,
+   46
+  ],
+  [
+   53,
+   55
+  ],
+  [
+   61,
+   65
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "e2g0",
+    "i1g1"
+   ],
+   "text": [
+    "Thử đem Tượng ra chắn, đi Tượng 5 thoái 3.",
+    "Đen có Xe 9 bình 7, ăn trắng chiếc Xe, Đỏ sụp ngay."
+   ],
+   "back": "Vậy vật chắn phải là một quân khác."
+  },
+  "3": {
+   "line": [
+    "g0h0",
+    "h1h0"
+   ],
+   "text": [
+    "Đỏ nóng ruột thì đi Xe 3 bình 2, ăn Pháo.",
+    "Đen đáp Xe 8 tiến 1, lấy lại Xe, phần hơn của Đỏ teo đi quá nửa."
+   ],
+   "back": "Đổi Xe lấy Pháo lúc này là quá sớm."
+  },
+  "11": {
+   "line": [
+    "g0h0",
+    "h1h0"
+   ],
+   "text": [
+    "Đỏ có thể đổi ngay, Xe sau bình 2, ăn khẩu Pháo trong.",
+    "Đen đáp Xe 8 tiến 1, ăn lại Xe, Đỏ vẫn hơn nhưng kém hẳn."
+   ],
+   "back": "Xích Long chọn một cách bất ngờ hơn."
+  },
+  "13": {
+   "line": [
+    "c2c9",
+    "d9e8"
+   ],
+   "text": [
+    "Đỏ có thể bắn trước, Pháo 7 tiến 7, ăn Tượng, chiếu luôn.",
+    "Đen đáp Sĩ 4 tiến 5 là gỡ được, Đỏ vẫn hơn, kém nước trong ván một chút."
+   ],
+   "back": "Xích Long muốn đưa Xe ra chỗ rộng đã."
+  },
+  "14": {
+   "line": [
+    "b6b8",
+    "e3g2"
+   ],
+   "text": [
+    "Đen còn một cách khác, chờ thêm bằng Xe 2 thoái 2.",
+    "Đỏ đáp Mã 5 thoái 3, máy chấm cách này Đen đỡ khổ hơn một chút."
+   ],
+   "back": "Nhưng Huyền Cơ không chờ thêm nữa."
+  },
+  "15": {
+   "line": [
+    "g4g0",
+    "b6b4"
+   ],
+   "text": [
+    "Đỏ mà lấy Xe ăn lại, đi Xe 3 thoái 4.",
+    "Đen liền Xe 2 tiến 2, ăn con Mã hết người đỡ, phần hơn của Đỏ gần như bay sạch."
+   ],
+   "back": "Cho nên phải ăn lại bằng con Tượng."
+  },
+  "21": {
+   "line": [
+    "d5f6",
+    "h5h0"
+   ],
+   "text": [
+    "Đỏ có thể nhảy Mã ngay, đi Mã 6 tiến 4.",
+    "Đen đáp Xe 8 tiến 5, quay lại đáy bàn hợp sức với Pháo, Đỏ bớt hơn."
+   ],
+   "back": "Kéo Pháo vào giữa trước thì chắc tay hơn."
+  },
+  "26": {
+   "line": [
+    "e9d9",
+    "e2d2"
+   ],
+   "text": [
+    "Đen không ăn Mã mà chạy, đi Tướng 5 bình 4.",
+    "Đỏ đáp Pháo 5 bình 6, ngắm theo cột của Tướng, Đen vẫn khổ như thường."
+   ],
+   "back": "Huyền Cơ đành chọn cách ăn Mã."
+  },
+  "27": {
+   "line": [
+    "e6d6",
+    "g8g4"
+   ],
+   "text": [
+    "Giả sử Đỏ lơ đãng, đi Tốt 5 bình 6.",
+    "Đen có Xe 7 tiến 4, ăn ngược lại Xe đỏ, thế cờ về gần cân bằng."
+   ],
+   "back": "Cơ hội chỉ đến một nhịp, phải chém ngay."
+  },
+  "33": {
+   "line": [
+    "g8g4",
+    "e9d9"
+   ],
+   "text": [
+    "Đỏ mà vội bắt Pháo, đi Xe 3 thoái 4.",
+    "Đen lách ngay Tướng 5 bình 4, Đỏ vẫn hơn, nhưng kém nước trong ván."
+   ],
+   "back": "Xích Long thấy chính ô ấy cần khóa trước."
+  },
+  "36": {
+   "line": [
+    "c9e7",
+    "g8g4"
+   ],
+   "text": [
+    "Đen ăn tốt bằng con tượng kia, Tượng sau tiến 5.",
+    "Đỏ đáp Xe 3 thoái 4, vẫn thắng thế, nhưng Đen cầm cự được lâu hơn."
+   ],
+   "back": "Huyền Cơ lại dùng con tượng bên sông."
+  },
+  "44": {
+   "line": [
+    "d9d8",
+    "e4d4"
+   ],
+   "text": [
+    "Đen chạy trước cũng không xong, thử Tướng 4 tiến 1.",
+    "Đỏ chiếu ngay Xe 5 bình 6, máy vẫn thấy Đen bị chiếu hết."
+   ],
+   "back": "Còn một chiếc Xe, Huyền Cơ thử phá vây trước."
+  }
+ },
  "pool": "101-58"
 }
