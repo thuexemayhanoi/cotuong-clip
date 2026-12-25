@@ -132,11 +132,189 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "43": "h8g8",
+  "2": "e7e6",
+  "65": "e1d1"
  },
- "windows": [],
- "branches": {},
- "pool": "101-42"
+ "chapters": {
+  "0": "Mặt Tướng khóa lộ",
+  "3": "Xe lao xuống đáy",
+  "7": "Đuổi Tướng về xích",
+  "13": "Hạ con Sĩ cuối",
+  "15": "Tướng đỏ lên cao",
+  "23": "Mượn ngòi của Đen",
+  "27": "Quân bị xích sa lưới",
+  "33": "Tướng canh lộ giữa",
+  "41": "Người đóng cửa cuối",
+  "42": "Con Mã hóa đá",
+  "43": "Ăn trước mũi Mã",
+  "46": "Tàn cuộc Mã Tốt",
+  "59": "Đòn kết liễu",
+  "64": "Sợi xích phía Đỏ",
+  "70": "Xích quấn trở lại",
+  "79": "Mở khóa con Mã"
+ },
+ "windows": [
+  [
+   3,
+   5
+  ],
+  [
+   13,
+   13
+  ],
+  [
+   25,
+   29
+  ],
+  [
+   41,
+   45
+  ],
+  [
+   59,
+   63
+  ],
+  [
+   91,
+   91
+  ]
+ ],
+ "branches": {
+  "2": {
+   "line": [
+    "e7e6",
+    "h7e7"
+   ],
+   "text": [
+    "Đen mà tiến Pháo lên, đi Pháo 5 tiến 1.",
+    "Đỏ có Xe 2 bình 5, vừa chiếu Tướng vừa bắt Pháo, Đen thua thiệt gấp đôi."
+   ],
+   "back": "Nên Đen chọn lùi về."
+  },
+  "3": {
+   "line": [
+    "f1b1",
+    "f5f4"
+   ],
+   "text": [
+    "Đỏ mà đánh vòng, đi Pháo 4 bình 8.",
+    "Đen đáp Xe 6 tiến 1, đòi bắt lại khẩu Pháo kia, Đỏ vẫn hơn nhưng kém hơn trước."
+   ],
+   "back": "Xuống đáy chiếu ngay mới là gọn nhất."
+  },
+  "5": {
+   "line": [
+    "h9h1",
+    "e8e7"
+   ],
+   "text": [
+    "Đỏ mà không đổi Xe, đi Xe 2 thoái 8.",
+    "Đen có Pháo 5 tiến 1, thở được một hơi."
+   ],
+   "back": "Hơn quân thì cứ đổi Xe cho chắc."
+  },
+  "7": {
+   "line": [
+    "e0e1",
+    "e8e6"
+   ],
+   "text": [
+    "Đỏ mà đi chậm, đi Tướng 5 tiến 1.",
+    "Đen kịp Pháo 5 tiến 2, khẩu Pháo ra được ngoài, phần hơn của Đỏ giảm bớt."
+   ],
+   "back": "Phải chiếu ngay khi Tướng đen vừa rời xích."
+  },
+  "13": {
+   "line": [
+    "f4f0",
+    "d9d8"
+   ],
+   "text": [
+    "Đỏ mà lui Pháo về nhà trước, đi Pháo 4 thoái 4.",
+    "Đen có Tướng 4 tiến 1, đứng sát con Sĩ để giữ nó."
+   ],
+   "back": "Đủ ngòi rồi thì ăn luôn, đừng chờ."
+  },
+  "23": {
+   "line": [
+    "f4d4",
+    "d5e5"
+   ],
+   "text": [
+    "Đỏ mà đưa nhầm khẩu Pháo kia, đi Pháo 4 bình 6.",
+    "Đen đáp Pháo 4 bình 5, Đỏ vẫn thắng, chỉ là đường dài hơn."
+   ],
+   "back": "Đưa khẩu dưới sang mới có thêm con Sĩ hỗ trợ."
+  },
+  "29": {
+   "line": [
+    "f4f1",
+    "i5i4"
+   ],
+   "text": [
+    "Đỏ mà quên ăn, đi Pháo 4 thoái 3.",
+    "Đen đi Tốt 9 tiến 1, khẩu Pháo đen vẫn bị xích, vẫn chờ bị ăn."
+   ],
+   "back": "Quân đã đứng yên chịu trận thì ăn thôi."
+  },
+  "43": {
+   "line": [
+    "h8g8",
+    "g5e7"
+   ],
+   "text": [
+    "Đỏ mà đi tốt trước, đi Tốt trước bình 3.",
+    "Đen kịp Tượng 7 thoái 5, thêm một quân chắn, con Mã được cởi xích, phần hơn gần như tan hết."
+   ],
+   "back": "Cơ hội khóa quân chỉ có đúng một nhịp."
+  },
+  "45": {
+   "line": [
+    "c5b7",
+    "e8e9"
+   ],
+   "text": [
+    "Đỏ mà nhảy Mã đi chỗ khác, đi Mã 7 tiến 8.",
+    "Đen đáp Tướng 5 thoái 1, giữ được con Mã, thế thắng xa hẳn."
+   ],
+   "back": "Phải ăn con Mã ngay trước khi nó chạy."
+  },
+  "65": {
+   "line": [
+    "e1d1",
+    "c5e5"
+   ],
+   "text": [
+    "Đỏ mà lo cởi xích trước, đi Tướng 5 bình 6.",
+    "Đen có Pháo 3 bình 5, khẩu Pháo chạy thoát, phần hơn của Đỏ vơi đi quá nửa."
+   ],
+   "back": "Mã biên ăn được thì ăn ngay."
+  },
+  "73": {
+   "line": [
+    "c5e6",
+    "f7e8"
+   ],
+   "text": [
+    "Đỏ mà nhảy sang hướng khác, đi Mã 7 tiến 5.",
+    "Đen đáp Sĩ 6 thoái 5, che kín trước mặt Tướng."
+   ],
+   "back": "Chiếu trước vẫn mạnh hơn."
+  }
+ },
+ "pool": "101-42",
+ "more": [
+  {
+   "source": "b08b",
+   "fen": "5a3/4k2P1/1N5P1/4n4/2b3b2/9/9/5A3/4K4/9 w - - 0 1",
+   "opening": "một thế khác do kênh tự soạn, con Mã Đen đứng chắn giữa hai Tướng"
+  },
+  {
+   "source": "b08c",
+   "fen": "9/4k4/5a3/9/n1c6/N3N4/6P2/9/4K4/3A5 w - - 0 1",
+   "opening": "thế thứ ba do kênh tự soạn, lần này con Mã Đỏ là quân đứng chắn giữa hai Tướng"
+  }
+ ]
 }

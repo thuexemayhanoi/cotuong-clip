@@ -1,0 +1,192 @@
+0|A|Hai Tướng cùng đứng một lộ, ở giữa chỉ còn đúng một khẩu Pháo đen làm bình phong.
+0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, thế lấy từ một ván tập của kênh.
+0|B|Tướng đỏ không bước một bước, mà cả lộ giữa của Đen như bị khóa. Vì sao vậy?
+1|A|Luật cờ tướng không cho hai Tướng nhìn thẳng mặt nhau mà ở giữa không có quân nào.
+1|A|Ai đi nước làm hai Tướng lộ mặt thì nước ấy phạm luật, không được đi.
+1|A|Nghĩa là khẩu Pháo đen đang chắn giữa kia không được bước ngang, chỉ lên xuống dọc lộ giữa.
+1|B|Một quân còn nguyên trên bàn, mà chân thì đã bị xích!
+1|A|Xe 2 thoái 1, Xích Long đưa Xe xuống ngang hàng khẩu Pháo ấy, định bắt đúng quân đang bị xích.
+2|B|Pháo 5 thoái 1, Pháo đen lùi một bước, tránh được mũi Xe.
+2|A|Chư vị thấy không, nó chỉ dám đi dọc, vì ngang một bước là hai Tướng nhìn thấy nhau.
+2|A|Nhưng ô nó vừa lùi về lại nằm ngay trước mặt Tướng đen, bịt luôn đường đi lên của Tướng nhà.
+2|B|Sợi xích không nhìn thấy, nhưng cả bàn cờ đều nghe tiếng nó kêu!
+3|C|Đáy Thành Nhất Tuyến! Xe 2 tiến 2, Xe đỏ lao xuống đáy, chiếu ngang vào Tướng đen!
+3|A|Tướng đen muốn đi lên thì vướng khẩu Pháo của mình, muốn sang ngang thì vẫn nằm trong tầm Xe.
+3|A|Khẩu Pháo cũng không giúp gì được, bước ngang là phạm luật, nên Đen chỉ còn 1 nước đỡ.
+4|B|Thiết Xa Chặn Lối! Xe 6 thoái 4, chiếc Xe đen phải lùi về lấy thân che cho Tướng.
+4|A|Đó là chiếc Xe duy nhất của Đen, và nó vừa đứng vào chỗ không thể thoát.
+4|C|Hai chiếc Xe chạm mũi giữa hàng đáy, tia lửa bắn tung cung vàng!
+5|C|Đổi Kiếm Trong Cung! Xe 2 bình 4, Xe ăn Xe, vẫn chiếu, hai chiếc Xe cùng rời bàn!
+5|A|Đỏ đang hơn quân, mà hơn quân thì đổi hết quân mạnh là cách thắng chắc tay nhất.
+6|B|Tướng 5 bình 6, Tướng đen tự tay ăn lại chiếc Xe.
+6|A|Đỏ còn 2 pháo, 2 sĩ, 1 tượng, 2 tốt, Đen chỉ còn 1 pháo, 1 sĩ, 1 tốt.
+6|A|Tướng đen vừa rời lộ giữa, khẩu Pháo đen tạm được cởi xích, nhưng chỉ tạm thôi.
+6|B|Khói tan, bàn cờ bỗng vắng hẳn tiếng bánh xe!
+7|B|Pháo 6 bình 4, chiếu! Pháo sang đứng trước khẩu kia, khẩu sau mượn nó làm ngòi mà bắn.
+7|A|Đen chỉ còn 1 nước, bởi Tướng đứng trong đường Pháo, chạy lên cũng vẫn trong đường Pháo.
+8|B|Tướng 6 bình 5, Tướng đen buộc phải quay lại lộ giữa.
+8|A|Và thế là khẩu Pháo đen lại đứng giữa hai Tướng, lại bị xích như lúc đầu ván.
+8|A|Đây là cách dùng mặt Tướng rất khéo, chiếu để đuổi Tướng đen về đúng lộ mình đang canh.
+9|A|Pháo sau bình 6, Đỏ đưa Pháo về sau con Sĩ nhà, nhắm con Sĩ đen cuối cùng.
+9|A|Từ Pháo lên con Sĩ đen có đúng một quân ở giữa, chính là con Sĩ đỏ, vậy là đủ ngòi.
+9|B|Lưỡi đao giấu sau tấm khiên, chỉ chờ một cái chớp mắt!
+10|B|Tướng 5 bình 4, Tướng đen sang đứng cùng lộ với con Sĩ, mong che chở cho nó.
+10|A|Rời lộ giữa cũng là cởi xích cho khẩu Pháo, một công đôi việc.
+11|A|Tướng 5 tiến 1, Tướng đỏ nhích lên, vẫn giữ lộ giữa trong tầm mắt.
+11|A|Tướng đen giờ không về lộ giữa được nữa, trừ khi có quân đứng che ở đó.
+12|B|Pháo 5 tiến 5, được cởi xích, khẩu Pháo đen phóng sang tận đất Đỏ.
+12|A|Nó đứng ngay trước Tướng đỏ, nhưng thiếu ngòi nên chưa làm gì được.
+12|B|Vừa thoát khỏi lồng, chim đã bay tít sang bờ bên kia!
+13|C|Hộ Phù Xuyên Trướng! Pháo 6 tiến 6, Pháo đỏ nhảy qua Sĩ nhà, hạ con Sĩ đen cuối cùng!
+13|A|Cung đen giờ không còn Sĩ, không còn Tượng, chỉ còn Tướng với một khẩu Pháo ở rất xa.
+13|C|Bức tường trong cung sụp xuống, gió lùa thẳng vào ngai vàng!
+14|B|Pháo 5 thoái 3, Pháo đen vội quay về, mong kịp che cho Tướng.
+15|A|Tướng 5 tiến 1, Tướng đỏ lên tận nóc cung, và máy bắt đầu nhìn thấy đường chiếu bí.
+15|A|Nhiều người ngại đưa Tướng lên cao, nhưng khi đối phương hết Xe, Tướng cao lại là quân tấn công.
+15|B|Một ông vua đứng giữa trời, ngang nhiên nhìn sang thành địch!
+16|B|Tướng 4 bình 5, Tướng đen về giữa, nhờ khẩu Pháo của mình đứng che.
+16|A|Vậy là lần thứ ba, khẩu Pháo đen lại thành tấm bình phong bị xích.
+17|A|Pháo 6 bình 8, khẩu Pháo đỏ vừa ăn Sĩ rút ra ngoài, chuẩn bị vòng về nhà.
+18|B|Tướng 5 bình 4, Tướng đen lại né sang, cứ đứng giữa là quân mình không cử động được.
+18|A|Đen lâm vào cảnh khó xử, Tướng đứng giữa thì Pháo bị xích, Tướng né đi thì thiếu người che.
+19|A|Pháo 8 thoái 6, Pháo về sâu bên phần đất nhà, cờ tàn thì Pháo cần ngòi ở nhà mình.
+20|B|Pháo 5 bình 4, Pháo đen sang đứng trước Tướng, lấy thân che dọc lộ bên.
+20|A|Che bằng thân Pháo là cách tạm bợ, vì Pháo cũng là quân đang bị nhắm tới.
+21|A|Sĩ trước thoái 5, con Sĩ rời lộ bên về giữa, nhìn như lùi mà là đang bày trận.
+22|B|Pháo 4 tiến 1, Pháo đen nhích lên một ô, chờ xem Đỏ định làm gì.
+23|B|Pháo 8 bình 6, chiếu! Lần này Pháo đỏ mượn chính khẩu Pháo đen làm ngòi!
+23|A|Đen đứng che cho Tướng, hóa ra lại thành cái ngòi cho đối phương bắn Tướng mình.
+24|B|Pháo 4 bình 5, Pháo đen bước ra khỏi lộ, hết ngòi thì hết chiếu.
+25|C|Sĩ 5 tiến 6! Con Sĩ đỏ bước vào đúng chỗ, thay làm ngòi, chiếu tiếp!
+25|A|Đen có hai cách, kéo Pháo về chắn lại, hoặc đưa Tướng ra giữa, và Đen chọn ra giữa.
+26|B|Tướng 4 bình 5, Tướng đen về lộ giữa, sau lưng khẩu Pháo của mình.
+26|B|Một bước lánh nạn, mà rơi đúng vào cái xích cũ!
+27|A|Pháo 6 bình 5, Pháo đỏ vào nằm ngay dưới chân Tướng mình, nhắm khẩu Pháo đen trước mặt.
+27|A|Ngòi là Tướng đỏ, đích là Pháo đen, còn Pháo đen thì không được bước ngang.
+27|A|Đây chính là điều tựa phim muốn nói, mặt Tướng giữ chân, còn Pháo thì bắn.
+27|B|Tiếng xích khua lên, lần này không có đường nào thoát!
+28|B|Pháo 5 tiến 1, nó chỉ còn cách đi dọc, tiến lên một ô, mà tiến hay lùi thì vẫn trong đường bắn.
+29|C|Pháo 5 tiến 3! Pháo đỏ nhảy qua đầu Tướng nhà, nuốt khẩu Pháo đen bị xích!
+29|A|Một quân mạnh bị ăn không, không phải vì đi sai, mà vì không có quyền đi đâu khác.
+29|C|Xiềng xích vô hình siết lại, quân cuối cùng của Huyền Cơ gục ngã!
+30|B|Tốt 9 tiến 1, Đen còn mỗi con tốt biên để đi cho hết lượt.
+31|B|Tốt 1 tiến 1, tốt đỏ ăn luôn tốt đen, giờ bên kia chỉ còn một mình Tướng.
+32|B|Tướng 5 tiến 1, Tướng đen bước lên một bước, đơn độc giữa cung trống.
+32|A|Tướng một mình không thắng được ai, nhưng Đỏ vẫn phải chiếu hết mới xong ván.
+33|A|Pháo 5 tiến 3, Pháo đỏ áp sát, và chính nó đang đứng chắn giữa hai Tướng.
+33|A|Lần này vai trò đảo lại, quân chắn là quân Đỏ, nó đi ra là lộ mặt, nên phải tính cẩn thận.
+34|B|Tướng 5 thoái 1, Tướng đen lùi về đáy.
+35|A|Pháo 5 tiến 1, Pháo bám theo từng bước, ép Tướng đen phải tự rời lộ giữa.
+36|B|Tướng 5 bình 6, Tướng đen sang lộ bên, và từ giây phút này cửa giữa đóng lại vĩnh viễn.
+37|A|Pháo 5 bình 3, giờ Pháo mới được đi ngang, vì hai Tướng đã đứng khác lộ.
+37|A|Lộ giữa bỏ trống hoàn toàn, nghĩa là Tướng đỏ một mình canh trọn lộ ấy.
+37|A|Nhìn lại mà xem, hai Pháo của Đỏ lo hai việc, còn lộ giữa đã có Tướng canh thay.
+38|B|Tướng 6 tiến 1, Tướng đen chỉ còn lên xuống trên đúng một lộ bên.
+39|A|Pháo 3 thoái 2, Pháo đỏ lùi về, tìm đúng hàng để sang lộ bên.
+39|A|Đỏ có thể đi nhiều cách, nhưng cách nào cũng phải giữ lộ giữa trống, để ông Tướng còn canh được.
+40|B|Tướng 6 thoái 1, lại lùi, Đen không còn nước nào khác để đi.
+41|C|Pháo 3 bình 4! Hai khẩu Pháo chồng lên nhau trên lộ bên, chiếu hết!
+41|A|Tướng đen muốn sang giữa thì gặp ngay mặt Tướng đỏ, phạm luật, nên không đi được.
+41|A|Hai khẩu Pháo ra đòn, nhưng người đóng cửa cuối cùng lại là ông Tướng đứng im từ đầu.
+42|A|Thế thứ hai, do kênh tự soạn, vẫn AI đấu AI, và Đỏ đi trước.
+42|A|Hai Tướng lại đứng cùng lộ giữa, nhưng lần này quân chắn là một con Mã đen.
+42|A|Pháo bị xích thì còn đi dọc được, còn Mã thì sao? Mã bước kiểu gì cũng phải rời khỏi lộ đang đứng.
+42|A|Vậy là con Mã đen chết cứng, không có lấy một nước đi, chừng nào nó còn là quân chắn duy nhất.
+42|B|Một con Mã nằm giữa bàn, bốn vó đủ cả, mà như tượng đá!
+42|A|Đỏ có một Mã, hai tốt, một Sĩ, Đen có một Mã, hai Tượng, một Sĩ. Chư vị thử tìm nước cho Đỏ nhé.
+43|C|Mã 8 thoái 7! Mã đỏ nhảy thẳng vào miệng Mã đen, ăn luôn con Tượng đứng đó!
+43|A|Đúng luật thường thì Mã đen ăn lại được ngay, ô ấy nằm trong tầm nhảy của nó.
+43|A|Nhưng nó mà nhảy đi thì hai Tướng nhìn thẳng mặt nhau, nên nước ăn ấy bị cấm.
+43|A|Ăn quân ngay trước mũi đối phương mà không sợ mất, đó là món quà của mặt Tướng.
+43|A|Không chỉ thế, Mã đỏ đứng ở ô mới còn quay lại dọa bắt chính con Mã bị xích kia.
+43|C|Vào tận hang cọp mà cọp không cắn được, vì sợi xích vô hình giữ chặt!
+44|B|Tượng 7 thoái 5, Đen bay Tượng về giữa, thêm một quân chắn để cởi xích cho con Mã.
+44|A|Ý này rất hay, có hai quân chắn thì con Mã được phép rời đi, vì phía sau vẫn còn con Tượng.
+44|A|Tiếc là cởi xích thì cũng mất một nhịp, mà nhịp này lại đến lượt Đỏ.
+44|C|Vó sắt đỏ đã đứng giữa trại địch, không ai dám động vào!
+45|C|Mã 7 tiến 5! Mã đỏ nhảy tới, ăn luôn con Mã đen trước khi nó kịp chạy!
+45|A|Chỉ trong hai nước, Đen mất một Tượng một Mã, còn Đỏ không mất gì cả.
+45|A|Đen giờ còn 1 sĩ, 1 tượng, Đỏ còn 1 mã, 2 tốt, phần còn lại là tàn cuộc Mã Tốt.
+46|B|Tướng 5 bình 4, Tướng đen né khỏi lộ giữa, thoát khỏi tầm mắt Tướng đỏ.
+46|A|Nhưng né khỏi lộ giữa cũng có nghĩa là nhường luôn lộ ấy, không quay lại dễ dàng được.
+47|A|Tốt trước bình 3, con tốt đi đầu bước sang ngang, tiến dần về phía cung đen.
+47|A|Tốt đã qua sông thì đi ngang được, và hai con tốt này đều ở rất sâu trong đất Đen.
+48|B|Sĩ 6 tiến 5, Sĩ đen lên giữa, bịt lối vào của con tốt.
+49|A|Tốt 2 bình 3, con tốt thứ hai đi theo sau, hai con đứng trên dưới một lộ, nương nhau mà tiến.
+50|B|Tướng 4 tiến 1, Tướng đen lên cao, tránh con Mã đang canh gần đó.
+50|A|Càng bị ép lên cao, Tướng đen càng ít chỗ quay đầu.
+51|A|Tốt trước bình 4, con tốt chạm cửa cung, đứng sát ngay cạnh con Sĩ.
+52|B|Sĩ 5 thoái 4, con Sĩ thấy tốt áp sát, vội lùi về góc.
+53|A|Tốt 3 bình 4, con tốt sau lại bám theo, một trên một dưới, hai tốt đã ở trong cung.
+54|B|Tượng 5 thoái 3, Tượng đen cũng rút về, Đen đang hết nước tốt để đi.
+54|A|Lúc này lộ giữa trống trơn, Tướng đỏ đứng ở đó canh từ xa, Tướng đen không sang giữa được.
+54|B|Ông vua đỏ ngồi yên trên ngai, mà nửa cung thành đen thành đất cấm!
+55|A|Mã 5 thoái 6, Mã đỏ lùi về, nghe thì ngược đời, nhưng nó đang tìm góc nhảy mới.
+55|A|Mã đứng sát quá thì khó chiếu, lùi ra một nhịp thì mới có đà mà nhảy vào.
+55|B|Vó ngựa lui một bước, bụi bay che kín nửa cung!
+56|B|Tướng 4 thoái 1, Tướng đen lùi về, tránh lộ mà con Mã sắp nhòm tới.
+57|A|Tốt sau bình 5, con tốt dưới bước vào chính giữa cung.
+57|A|Đỏ đưa quân vào lộ giữa, vậy Tướng đỏ không còn khóa lộ này, thay vào đó là con tốt làm việc ấy.
+58|B|Sĩ 4 tiến 5, Sĩ đen liều lên giữa, đứng chắn trước con tốt.
+58|A|Đen không còn nước nào hay hơn, đành lấy con Sĩ cuối cùng ra đổi thêm một nhịp.
+59|C|Tốt Lấn Giữa Cung! Tốt 4 bình 5, con tốt trên ăn luôn con Sĩ, chiếu sát vách!
+59|A|Con tốt ấy có con tốt phía dưới đỡ, nên Tướng đen không ăn lại được.
+59|C|Cửa cung bật tung, lưỡi kiếm chạm vào vạt áo nhà vua!
+60|B|Lùi Một Bước Độc Đạo! Tướng 4 thoái 1, Tướng đen lùi xuống đáy, đường duy nhất còn lại.
+61|A|Mã 6 tiến 7, Mã đỏ quay lại, chỉ còn cách nước kết thúc đúng một bước nhảy.
+62|B|Tượng 3 tiến 1, con Tượng cuối cùng nhảy ra biên, không còn che được gì.
+63|C|Mã 7 tiến 8! Vó ngựa đáp xuống cạnh cung, chiếu hết, Tướng đen không còn ô nào để chạy!
+63|A|Hai tốt giữ giữa cung, Mã ra đòn cuối, và tất cả bắt đầu từ một con Mã đen bị mặt Tướng khóa chân.
+63|A|Khi cờ đã ít quân, đừng để ông Tướng ngồi chơi, đưa ông ra một lộ trống là thêm một quân canh cửa.
+64|A|Thế thứ ba, cũng do kênh tự soạn, vẫn AI đấu AI, Đỏ đi trước. Lần này sợi xích nằm ở phía Đỏ.
+64|A|Con Mã đỏ ở giữa bàn là quân duy nhất đứng giữa hai Tướng, nên nó không được nhảy đi đâu cả.
+64|A|Khẩu Pháo đen thì đứng ngay trong tầm nhảy của cả hai con Mã đỏ, Mã giữa và Mã biên.
+64|B|Hai con Mã cùng với tới, nhưng chỉ một con được phép ăn, chư vị chọn con nào?
+65|B|Mã 9 tiến 7! Mã biên xuất trận, ăn luôn khẩu Pháo đen!
+65|A|Nếu đưa Mã giữa ra ăn thì hai Tướng nhìn thẳng mặt nhau, nước đó phạm luật, không được đi.
+65|A|Người mới hay hụt ở chỗ này, nhìn thấy quân ngon mà quên nhìn ông Tướng sau lưng mình.
+65|A|Mẹo nhỏ, trước khi nhấc quân ở lộ giữa, liếc xem hai Tướng có đang cùng đứng trên lộ ấy không.
+66|B|Mã 1 tiến 3, Mã đen cũng từ biên nhảy vào, tìm cách quấy rối.
+66|A|Đen mất Pháo nhưng còn một con Mã, đủ để gây phiền phức nếu Đỏ lơ là.
+67|A|Tốt 3 tiến 1, Mã giữa chưa động được thì Đỏ để con tốt làm việc.
+68|B|Mã 3 thoái 5, Mã đen vào giữa, đứng sát con Mã đỏ trên cùng một lộ.
+68|A|Giờ giữa hai Tướng có tới hai quân, nên con Mã đỏ bỗng được cởi xích, miễn là quân kia còn đứng đó.
+69|A|Tốt 3 tiến 1, Đỏ vẫn bình tĩnh cho tốt qua sông, sang sông rồi con tốt mới có giá.
+70|B|Mã 5 tiến 7, Mã đen vừa rời giữa, sợi xích lập tức quấn lại vào chân con Mã đỏ.
+71|A|Tốt 3 bình 4, con tốt bước ngang một bước, tiến sát lộ có con Sĩ đen.
+72|B|Tướng 5 thoái 1, Tướng đen lùi xuống đáy, tránh trước một nhịp.
+72|A|Rời chỗ cũ nhưng vẫn ở lộ giữa, nên sợi xích trên chân con Mã đỏ vẫn còn nguyên.
+73|B|Mã 7 tiến 6, chiếu! Con Mã tự do nhảy vào sát cung, còn con Mã bị xích vẫn đứng yên giữ lộ.
+74|B|Vua Rời Trướng Cũ! Tướng 5 tiến 1, Tướng đen bước lên tránh chiếu.
+75|A|Tốt 4 tiến 1, con tốt áp sát con Sĩ đen, chỉ chờ lệnh ăn.
+76|B|Mã 7 tiến 6, Mã đen xông vào đất Đỏ, nhắm đúng con Mã đang bị xích!
+76|A|Đánh vào quân bị xích là ý rất hay, vì nó có thấy nguy cũng không chạy được.
+77|B|Tốt 4 tiến 1, Đỏ mặc kệ, cho tốt ăn luôn con Sĩ cuối cùng, vì đòn của mình nhanh hơn.
+77|A|Máy đã thấy đường chiếu bí, mất một con Mã lúc này cũng không đổi được kết cục.
+78|B|Mã 6 tiến 7, chiếu! Đen phản đòn, buộc Tướng đỏ phải đi.
+79|A|Tướng 5 bình 6, Tướng đỏ bước ra khỏi lộ giữa, và đây là khúc quanh hay nhất của ván này.
+79|A|Hai Tướng không còn cùng lộ nữa, con Mã giữa được cởi xích hoàn toàn.
+79|B|Nước chiếu của Đen vô tình mở khóa cho đối phương!
+80|B|Mã 7 thoái 9, Mã đen lùi ra biên, đánh không trúng mà đường về thì xa.
+81|A|Mã 6 tiến 8, Mã đỏ vòng sang cánh trái, canh sẵn mấy ô bên hông Tướng đen.
+81|B|Hai con Mã đỏ, một con khép cửa, một con chuẩn bị xông vào!
+82|B|Mã 9 thoái 7, Mã đen vội tìm đường quay lại.
+83|B|Kỵ Binh Hai Ngả! Mã 5 tiến 6, con Mã bị xích gần suốt ván, vừa được tự do là chiếu ngay!
+84|B|Tướng 5 bình 4, Tướng đen né sang bên, lại rơi đúng vào lộ của Tướng đỏ.
+84|A|Con Mã đỏ giờ nằm giữa hai Tướng trên lộ bên, lại thành quân chắn thêm một lần nữa.
+85|A|Tốt 4 tiến 1, lần này Đỏ không cần con Mã ấy đi đâu, con tốt mới là quân ra đòn cuối.
+85|B|Con tốt nhỏ thong thả bước, cả cung thành nín thở!
+86|B|Mã 7 thoái 5, chiếu! Đen vét những nước chiếu còn lại để kéo dài thời gian.
+87|A|Tướng 6 bình 5, Tướng đỏ về lại lộ giữa, vừa tránh chiếu vừa canh luôn lộ này.
+88|B|Mã 5 tiến 3, Mã đen lại chiếu, và đó là lần chiếu cuối cùng của nó.
+89|A|Tướng 5 thoái 1, Tướng đỏ lùi về đáy, vẫn đứng trên lộ giữa.
+90|B|Mã 3 tiến 2, hết nước chiếu, Đen chỉ còn chờ.
+91|C|Tốt 4 bình 5! Con tốt bước vào giữa cung, chiếu hết!
+91|A|Tướng đen muốn ăn con tốt thì có con Mã đỏ giữ ô ấy, mà ăn xong cũng đụng ngay mặt Tướng đỏ.
+91|A|Ba thế cờ, ba kiểu xích, và lần nào ông Tướng cũng góp công từ xa.
+91|A|Tóm lại, hai điều cần phân biệt. Để hai Tướng nhìn thẳng mặt nhau là phạm luật, không ai được đi.
+91|A|Nhưng để Tướng mình canh sẵn một lộ, khiến quân đối phương không dám rời ra, thì hoàn toàn đúng luật.
+91|A|Quân của họ là vật chắn duy nhất giữa hai Tướng thì đánh vào nó, hoặc ăn quân mà nó đang giữ.
+91|A|Còn nếu quân mình bị xích, hãy đưa Tướng sang lộ khác, một bước là cả đội hình sống lại.
+91|B|Chư vị đã bao giờ thắng nhờ mặt Tướng chưa, kể cho kênh nghe ở phần bình luận nhé!
+91|C|Con tốt gõ cửa ngai vàng, và cả ván cờ dừng lại ở đó!

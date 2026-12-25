@@ -15,7 +15,7 @@ HEAVY = "RNC"
 
 
 def games():
-    for path in sorted(p for p in POOL.glob("*.jsonl") if ".compose" not in p.name):
+    for path in sorted(p for p in POOL.glob("*.jsonl") if p.stem.isdigit()):
         for line in path.read_text().splitlines():
             yield json.loads(line)
 
