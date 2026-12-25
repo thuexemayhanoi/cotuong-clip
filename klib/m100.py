@@ -3,6 +3,7 @@
     python -m klib.m100 play D01     # ván chính từ thế xuất phát trong klib/scripts/ep/D01.json, có nhật ký và niêm phong
     python -m klib.m100 deep D01     # đo sâu các lượt ứng viên nhánh, thêm khảo sát nhiều nước ở lượt trong "survey"
     python -m klib.m100 film D01     # kiểm lời → plan → giọng → dựng (thủy vân XQW1) → videoqa, master → cổng tên MC
+    python -m klib.m100 note D01     # sau khi giao: cất PGN, ghi trạng thái vào MATRIX_100
     python -m klib.m100 render D01   # nửa đầu của film; finish D01 là nửa sau, chờ render xong rồi chạy
 
 Không tự đăng. Bước nào có đầu ra hợp lệ thì bỏ qua để chạy tiếp sau khi máy dừng.
@@ -120,10 +121,57 @@ def finish(code):
     print(code, "xong", master.stat().st_size // 2**20, "MiB", flush=True)
 
 
+def note(code):
+    """Tập đã qua cổng: cất PGN vào klib/evidence/M100, ghi trạng thái vào MATRIX_100.xlsx (sửa thẳng XML để giữ
+    định dạng) và một dòng vào bảng lô 2 của MATRIX_100.md. QA để nguyên "Chưa kiểm": máy không tự duyệt nội dung."""
+    import re
+    import shutil
+    import zipfile
+    from html import escape
+
+    data = L.spec(code)
+    g = L.game(data)
+    gate = json.loads((OUT / f"{code}.namegate.json").read_text())
+    qa = json.loads((OUT / f"{code}.qa.json").read_text())
+    require(gate["status"] == "PASS" and gate["complete"], "Chưa qua cổng")
+    home = ROOT / "klib/evidence/M100"
+    home.mkdir(parents=True, exist_ok=True)
+    for part in [data] + data.get("more", []):
+        shutil.copyfile(OUT / part["source"] / "game.pgn", home / f"{part['source']}.pgn")
+    book = ROOT / "MATRIX_100.xlsx"
+    with zipfile.ZipFile(book) as z:
+        files = [(i, z.read(i)) for i in z.infolist()]
+    texts = dict((i.filename, b) for i, b in files)
+    strings = [re.sub(r"<[^>]+>", "", x) for x in re.findall(r"<si>(.*?)</si>", texts["xl/sharedStrings.xml"].decode(), re.S)]
+    sheet = next(n for n in texts if n.startswith("xl/worksheets/sheet") and b'"Q6:Q105"' in texts[n])
+    xml = texts[sheet].decode()
+    row = next(r for r, v in re.findall(r'<c r="B(\d+)"[^>]*t="s"[^>]*><v>(\d+)</v>', xml) if strings[int(v)] == code)
+    start = data.get("fen") and "thế tự soạn" or (f"{len(data['prefix'])} lượt đầu dựng sẵn" if data.get("prefix") else "thế gốc")
+    more = f" + {len(data['more'])} thế nữa" if data.get("more") else ""
+    for col, value in (("Q", "Đã render"), ("S", f"{data['source']} • {start}{more} • klib/evidence/M100/{data['source']}.pgn")):
+        cell = re.compile(rf'<c r="{col}{row}"((?: s="\d+")?)[^>]*?(?:/>|>.*?</c>)', re.S)
+        require(len(cell.findall(xml)) == 1, ("Ô", col, row))
+        xml = cell.sub(lambda m: f'<c r="{col}{row}"{m.group(1)} t="inlineStr"><is><t>{escape(value)}</t></is></c>', xml)
+    with zipfile.ZipFile(book.with_suffix(".tmp"), "w", zipfile.ZIP_DEFLATED) as z:
+        for i, b in files:
+            z.writestr(i, xml.encode() if i.filename == sheet else b)
+    book.with_suffix(".tmp").replace(book)
+    page = ROOT / "MATRIX_100.md"
+    text, head = page.read_text(), "## Lô 2 • tập P1 còn lại, P2, P3"
+    if head not in text:
+        text = text.rstrip() + f"\n\n{head}\n\nDựng bằng `klib.m100`. QA vẫn `Chưa kiểm`: máy đã kiểm nước đi, điểm số và cổng tên MC, chưa có người nghe hết.\n\n| Tập | Ván | Số lượt | Kết quả | Dài | Kiểm hình |\n|---|---|---|---|---|---|\n"
+    seconds = round(json.loads((OUT / f"{code}.timeline.json").read_text())["frames"] / 30)
+    moves = sum(bool(r["move"]) for r in g["rows"])
+    line = f"| {code} | {data['source']}, {start}{more} | {moves} | {L.result_name(g['result'])} | {seconds // 60}:{seconds % 60:02} | {qa.get('main', moves)}/{moves} nước |\n"
+    text = "".join(x for x in text.splitlines(True) if not x.startswith(f"| {code} | {data['source']},")).rstrip() + "\n" + line
+    page.write_text(text)
+    print(line.strip())
+
+
 def film(code):
     render(code)
     finish(code)
 
 
 if __name__ == "__main__":
-    {"play": play, "cut": cut, "deep": deep, "render": render, "finish": finish, "film": film}[sys.argv[1]](sys.argv[2])
+    {"play": play, "cut": cut, "deep": deep, "render": render, "finish": finish, "film": film, "note": note}[sys.argv[1]](sys.argv[2])

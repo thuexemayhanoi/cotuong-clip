@@ -341,3 +341,13 @@ PR #4 hợp nhất tại 384bb21, gồm LDT CP06 và PERF P09. Đọc sổ gốc
 ## V7 CP03 · Atlas
 
 Xuất thành công 14 atlas PNG trong 47,85 giây CPU-only (thời gian thực). Mỗi mẫu có 94 tư thế, gồm ba đòn, hai chu kỳ di chuyển và các phản ứng. Ảnh giữ cục bộ, tái tạo bằng node v7/bake.mjs.
+
+## Matrix 100 · Lô 2 (từ 25/12/2026)
+
+Chủ kênh giao làm hết 94 tập còn lại (trừ A16 chờ khán giả bình chọn), duyệt luôn 6 tập kỳ phổ H01–H06, làm xong tập nào gửi tập đó. Nhánh `claude/matrix-100-phan-con-lai`, không đụng main, không đăng YouTube.
+
+- Dây chuyền `klib/m100.py`: play → deep → lời trong `klib/scripts/ep` → render → finish → note. `note` cất PGN vào `klib/evidence/M100` và ghi [MATRIX_100.xlsx](MATRIX_100.xlsx), bảng lô 2 trong [MATRIX_100.md](MATRIX_100.md).
+- Thế xuất phát: đoạn đầu ván nháp trong kho (`klib/scout.py`), thế tự soạn (`klib/mutate.py`, `klib/compose.py`), cặp thế so sánh (`klib/pairs.py`). Lời luôn nói rõ thế do kênh dựng.
+- Luật mới của kênh: hai máy cùng chấm gần 0 trong 30 lượt không ăn quân thì thỏa thuận hòa (`klib/referee.py`).
+- Tập nhiều thế dùng khóa `more` trong hồ sơ; mỗi thế là một ván riêng, có biên bản riêng.
+- Cột QA để `Chưa kiểm`: chưa có người nghe hết từng câu.

@@ -66,3 +66,15 @@ Hiện `story.episode` chỉ dựng được tập dài từ ván rapid/first, v
 1. Trên máy dựng: render PV01M, nghe trọn tập, chạy videoqa. T chỉ ghi `Đạt` sau khi người duyệt đã nghe. Q chỉ ghi `Đã đăng` khi chủ kênh tự đăng.
 2. Tách `story.episode` khỏi rapid/first, rồi viết lời cho A05. Đặt hai bàn cờ cạnh nhau tại nước rẽ ở lượt 16.
 3. Đủ 7 ngày sau khi đăng thì điền sheet Do_luong.
+
+## Lô 2 • tập P1 còn lại, P2, P3
+
+Dựng bằng `klib.m100`. QA vẫn `Chưa kiểm`: máy đã kiểm nước đi, điểm số và cổng tên MC, chưa có người nghe hết.
+
+| Tập | Ván | Số lượt | Kết quả | Dài | Kiểm hình |
+|---|---|---|---|---|---|
+| D01 | d01, 20 lượt đầu dựng sẵn | 241 | Đỏ thắng | 17:03 | 241/241 nước |
+| A02 | a02, 45 lượt đầu dựng sẵn | 133 | Đen thắng | 17:11 | 133/133 nước |
+| E01 | e01, 19 lượt đầu dựng sẵn | 160 | hòa | 15:36 | 160/160 nước |
+| C03 | c03, 1 lượt đầu dựng sẵn | 112 | hòa | 16:58 | 112/112 nước |
+| B03 | b03, thế tự soạn | 73 | Đỏ thắng | 15:35 | 73/73 nước |
