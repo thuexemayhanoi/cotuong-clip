@@ -88,7 +88,118 @@
    76
   ]
  ],
- "branches": {},
+ "branches": {
+  "2": {
+   "line": [
+    "e2h2",
+    "h0f0"
+   ],
+   "text": [
+    "Đỏ mà đi đuổi khẩu Pháo đáy bằng Pháo, đi Pháo 5 bình 2.",
+    "Đen có Pháo 8 bình 6 bắn luôn con Sĩ, Đỏ từ ngang nhau thành kém hẳn."
+   ],
+   "back": "Một nhịp chậm là gọng kìm khép lại."
+  },
+  "3": {
+   "line": [
+    "e9f9",
+    "f5d6"
+   ],
+   "text": [
+    "Đen mà lo dời Tướng, đi Tướng 5 bình 6.",
+    "Đỏ có Mã 4 tiến 6 chạy thoát, Đen lỡ miếng Mã, Đỏ vọt lên hơn hẳn."
+   ],
+   "back": "Thấy quân to trước mặt thì phải ăn."
+  },
+  "4": {
+   "line": [
+    "e6d6",
+    "f7e7"
+   ],
+   "text": [
+    "Đỏ mà cho tốt đi ngang, đi Tốt 5 bình 6.",
+    "Đen có Pháo 6 bình 5 quay về che Tướng, khẩu Pháo đáy vẫn còn đó."
+   ],
+   "back": "Bẻ nòng súng vẫn là việc đầu tiên."
+  },
+  "5": {
+   "line": [
+    "e9f9",
+    "g7h7"
+   ],
+   "text": [
+    "Đen mà dời Tướng lúc này, đi Tướng 5 bình 6.",
+    "Đỏ có Pháo 3 bình 2 rút ra an toàn, Đỏ lời nguyên một quân."
+   ],
+   "back": "Đổi thì phải đổi cho đủ vế."
+  },
+  "53": {
+   "line": [
+    "b4b9",
+    "e3e4"
+   ],
+   "text": [
+    "Đen mà rút Xe về giữ hàng đáy, đi Xe 2 thoái 5.",
+    "Đỏ có Tốt 5 tiến 1 đòi ngay con Mã, Đen kém hẳn."
+   ],
+   "back": "Ăn cái ngòi mới là chìa khóa."
+  },
+  "56": {
+   "line": [
+    "h3g3",
+    "d8b8"
+   ],
+   "text": [
+    "Đỏ mà không ăn trả con Mã, đi Xe 2 bình 3.",
+    "Đen có Xe 4 bình 2 chuyển cánh, Đỏ mất một quân mà không đòi được gì."
+   ],
+   "back": "Tượng ăn thì cửa hở, mà không ăn còn tệ hơn."
+  },
+  "72": {
+   "line": [
+    "a9d9",
+    "d4e4"
+   ],
+   "text": [
+    "Đỏ mà mải đi Pháo, đi Pháo 9 bình 6.",
+    "Đen có Xe 4 bình 5 vào giữa, trong khi Đỏ vừa mất một Xe, coi như vỡ trận."
+   ],
+   "back": "Nợ Xe thì trả bằng Pháo ngay."
+  },
+  "76": {
+   "line": [
+    "a9f9",
+    "d2d5"
+   ],
+   "text": [
+    "Đỏ mà nhớ thù cũ, bắn Sĩ ngay, đi Pháo 9 bình 4.",
+    "Đen có Xe 4 thoái 3 rút êm, lời cả một chiếc Xe, Đỏ thua to."
+   ],
+   "back": "Bắn được Sĩ thì hả dạ, mà không đáng."
+  },
+  "92": {
+   "line": [
+    "d4c6",
+    "g7f5"
+   ],
+   "text": [
+    "Đỏ mà đưa Mã lên trước, đi Mã 6 tiến 7.",
+    "Đen có Mã 7 tiến 6 cũng ra trận, hai bên vẫn cân bằng."
+   ],
+   "back": "Tốt chín thì gặt trước đã."
+  },
+  "103": {
+   "line": [
+    "c9a9",
+    "c6a5"
+   ],
+   "text": [
+    "Đen mà không ăn trả Mã, đi Xe 3 bình 1.",
+    "Đỏ có Mã 7 thoái 9 nhảy thoát, Đỏ hơn trọn một quân."
+   ],
+   "back": "Đổi quân dở chừng là thua."
+  }
+ },
  "pool": "101-27",
  "more": [
   {
