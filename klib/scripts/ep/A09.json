@@ -37,13 +37,64 @@
   "d5d6"
  ],
  "survey": [
-  1
+  1,
+  53
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "53": "b4b9"
  },
- "windows": [],
+ "chapters": {
+  "0": "Hai Pháo một Sĩ",
+  "1": "Đếm đủ hai ngòi",
+  "2": "Đỏ không chạy Sĩ",
+  "4": "Bẻ một nòng súng",
+  "8": "Xe đỏ gặt Tượng",
+  "13": "Đổi mục tiêu",
+  "18": "Hết sạch Pháo",
+  "24": "Gọng kìm đổi chủ",
+  "36": "Kèn cựa từng ô",
+  "52": "Bàn hai, đổi vai",
+  "53": "Ăn luôn cái ngòi",
+  "57": "Đen chiếu trước",
+  "65": "Tướng thôi làm ngòi",
+  "70": "Ba nước ba quân",
+  "78": "Sĩ vẫn đứng yên",
+  "102": "Chỉ còn Xe tốt",
+  "148": "Đừng vội chạy Sĩ"
+ },
+ "windows": [
+  [
+   2,
+   5
+  ],
+  [
+   10,
+   12
+  ],
+  [
+   18,
+   19
+  ],
+  [
+   53,
+   57
+  ],
+  [
+   70,
+   72
+  ],
+  [
+   75,
+   76
+  ]
+ ],
  "branches": {},
- "pool": "101-27"
+ "pool": "101-27",
+ "more": [
+  {
+   "source": "a09b",
+   "fen": "2C1kab2/3ra4/2c1c1n2/p3p1p1p/4n4/1r3NP2/P3P2RP/2N1BC3/4A4/R3KAB2 b - - 0 1",
+   "opening": "thế thứ hai, cũng lấy từ một ván tập AI đấu AI trong kho của kênh, lần này hai Pháo Đỏ cùng nhắm một con Sĩ Đen, đến lượt Đen đi"
+  }
+ ]
 }

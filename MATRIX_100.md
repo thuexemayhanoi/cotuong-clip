@@ -104,3 +104,4 @@ Dựng bằng `klib.m100`. QA vẫn `Chưa kiểm`: máy đã kiểm nước đi
 | C15 | c15, 7 lượt đầu dựng sẵn | 100 | hòa | 15:31 | 100/100 nước |
 | C16 | c16, 2 lượt đầu dựng sẵn | 118 | hòa | 15:45 | 118/118 nước |
 | C17 | c17, 6 lượt đầu dựng sẵn | 271 | hòa | 16:31 | 271/271 nước |
+| C18 | c18, 1 lượt đầu dựng sẵn | 112 | hòa | 15:36 | 112/112 nước |
