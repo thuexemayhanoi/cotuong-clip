@@ -37,9 +37,161 @@
   "3": "i3i4"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Xe kẹt góc nhà",
+  "1": "Lối ra thứ ba",
+  "3": "Pháo cản chân Mã",
+  "9": "Mã đỏ rình góc",
+  "13": "Bỏ Mã lấy thế",
+  "19": "Pháo vào trung lộ",
+  "25": "Chiếu liên hồi",
+  "31": "Tốt ăn Pháo",
+  "37": "Mã đen bị đóng đinh",
+  "41": "Xe kẹt ra trận",
+  "49": "Sĩ làm ngòi",
+  "51": "Tướng đen lên nóc",
+  "55": "Nhát đao đầu tiên",
+  "60": "Đen chạy vòng",
+  "70": "Máy đếm ngược",
+  "77": "Hai Xe kẹp cung",
+  "87": "Hết nước đi"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   19,
+   23
+  ],
+  [
+   25,
+   29
+  ],
+  [
+   51,
+   55
+  ],
+  [
+   56,
+   59
+  ],
+  [
+   81,
+   85
+  ],
+  [
+   87,
+   89
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "h0g2",
+    "f4g2"
+   ],
+   "text": [
+    "Đỏ mà mở cửa bằng Mã, đi Mã 2 tiến 3.",
+    "Đen có Mã 6 tiến 7 ăn luôn con Mã vừa nhảy ra, phần hơn của Đỏ gần như hết sạch."
+   ],
+   "back": "Điều Mã đúng hướng, mà sai lúc."
+  },
+  "3": {
+   "line": [
+    "i3i4",
+    "h3i1"
+   ],
+   "text": [
+    "Đỏ mà mở cửa bằng tốt, đi Tốt 1 tiến 1.",
+    "Đen có Mã 8 tiến 9 ăn đứt chiếc Xe, ván cờ lật ngược ngay lập tức!"
+   ],
+   "back": "Mở cửa mà quên khách đang đứng ngoài thì hỏng."
+  },
+  "13": {
+   "line": [
+    "i1f1",
+    "a9a8"
+   ],
+   "text": [
+    "Đỏ mà lo cho chiếc Xe góc trước, đi Xe 1 bình 4.",
+    "Đen có Xe 1 tiến 1 cũng ra Xe, và máy chấm cách này còn nhỉnh hơn một chút."
+   ],
+   "back": "Vậy cứu con Mã đang bị ngắm cũng là nước hay."
+  },
+  "19": {
+   "line": [
+    "i1f1",
+    "e8f9"
+   ],
+   "text": [
+    "Đỏ mà đưa Xe góc vào cuộc luôn, đi Xe 1 bình 4.",
+    "Đen có Sĩ 5 thoái 6 né sẵn, Đỏ vẫn hơn nhiều, chỉ mất nước chiếu mở màn."
+   ],
+   "back": "Đang có thế chiếu thì cứ chiếu."
+  },
+  "27": {
+   "line": [
+    "e6e5",
+    "g3f3"
+   ],
+   "text": [
+    "Đỏ mà lùi Xe lại, đi Xe 5 thoái 1.",
+    "Đen có Xe 7 bình 6 về đứng trước Tướng, phần hơn của Đỏ hụt đi quá nửa."
+   ],
+   "back": "Đuổi vua thì không được buông tay."
+  },
+  "34": {
+   "line": [
+    "d8e6",
+    "b6a8"
+   ],
+   "text": [
+    "Đen mà nhảy Mã ra ngay, đi Mã 4 tiến 5.",
+    "Đỏ có Mã 8 tiến 9 ăn luôn chiếc Xe đen ở góc, đúng cái góc mà Đỏ từng bị kẹt."
+   ],
+   "back": "Xe nằm góc thì bên nào cũng khổ."
+  },
+  "51": {
+   "line": [
+    "f2e1",
+    "f3d3"
+   ],
+   "text": [
+    "Đỏ mà đi chậm, đi Sĩ 4 thoái 5.",
+    "Đen có Pháo 6 bình 4 quay lại chắn Xe, Đỏ vẫn thắng thế, mà phải gỡ lại từ đầu."
+   ],
+   "back": "Có đường chém thì chém ngay cho gọn."
+  },
+  "59": {
+   "line": [
+    "g8g7",
+    "f7f8"
+   ],
+   "text": [
+    "Đỏ mà mải chiếu, đi Xe 3 thoái 1.",
+    "Đen có Tướng 6 thoái 1 né xuống, khẩu Pháo đen vẫn còn ngồi trong nhà Đỏ."
+   ],
+   "back": "Nhặt khẩu Pháo trước đã rồi tính."
+  },
+  "67": {
+   "line": [
+    "d6a6",
+    "e8d7"
+   ],
+   "text": [
+    "Đỏ mà quay sang nhìn con Tượng biên, đi Xe 6 bình 9.",
+    "Đen có Sĩ 5 tiến 4 kịp nới cung, Đỏ vẫn thắng thế nhưng chậm hơn."
+   ],
+   "back": "Tốt đứng một mình thì ăn trước."
+  },
+  "77": {
+   "line": [
+    "e4f4",
+    "f9e8"
+   ],
+   "text": [
+    "Đỏ mà xếp Pháo trước, đi Pháo 5 bình 4.",
+    "Đen có Sĩ 6 tiến 5 đỡ, và máy vẫn thấy Đỏ thắng, chỉ khác thứ tự."
+   ],
+   "back": "Hai đường cùng tới một đích."
+  }
+ },
  "pool": "101-16"
 }
