@@ -69,9 +69,50 @@
  ],
  "alternatives": {},
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Hai lưỡi gươm giơ",
+  "1": "Đen chiếu chen ngang",
+  "4": "Bảy quân rơi xuống",
+  "12": "Đỏ đổi cánh",
+  "23": "Pháo đen đánh úp",
+  "31": "Lại cùng tấn công",
+  "40": "Pháo ăn Sĩ góc",
+  "52": "Đổi hướng sang phải",
+  "70": "Tốt đỏ lên đường",
+  "78": "Chiếu để lấy nhịp",
+  "92": "Xe đỏ về đỡ",
+  "99": "Pháo đổi lấy Sĩ",
+  "112": "Bắt tốt cuối cùng",
+  "127": "Pháo đen về nhà",
+  "144": "Dò từng khe hở",
+  "169": "Đen thử lần cuối",
+  "174": "Ai kịp ra tay?"
  },
- "windows": [],
+ "windows": [
+  [
+   1,
+   5
+  ],
+  [
+   8,
+   11
+  ],
+  [
+   24,
+   29
+  ],
+  [
+   40,
+   44
+  ],
+  [
+   99,
+   104
+  ],
+  [
+   169,
+   173
+  ]
+ ],
  "branches": {},
  "pool": "101-63"
 }
