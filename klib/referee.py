@@ -44,8 +44,22 @@ def repetition(rows):
         if suspects:
             return ("*", "WXF 20.3–7 cần xét đuổi " + ",".join(sorted(suspects)))
     if len(found) >= 3:
+        # Hai vòng lặp gần nhất không có nước chiếu, cũng không nước nào tạo ra lời dọa bắt mới:
+        # không bên nào chiếu dai hay đuổi dai, nên lặp thế là hòa. Còn chút nghi vấn nào thì vẫn để "*".
+        if calm(rows) and calm(rows[: found[-1]]):
+            return ("1/2-1/2", CALM)
         return ("*", "WXF 3.2B / 19–20 cần xét chuỗi đuổi")
     return None
+
+
+CALM = "WXF 3.2B lặp thế ba lần, không bên nào chiếu hay đuổi quân"
+
+
+def calm(rows):
+    from .rules import explain
+
+    seen = explain(rows)
+    return bool(seen) and not any(e["check"] or e["threats"] for e in seen["events"])
 
 
 def finish(fen, rows):

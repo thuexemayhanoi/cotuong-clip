@@ -64,6 +64,27 @@ def cut(code):
     L.game(L.spec(code))
 
 
+def rejudge(code):
+    """Xử lại ván dừng ở "*" vì lặp thế khi luật mới kết luận được: nước đi giữ nguyên, chỉ đổi kết quả và niêm phong."""
+    from . import digest, save
+    from .referee import finish as verdict
+
+    folder = OUT / L.spec(code)["source"]
+    game = json.loads((folder / "game.json").read_text())
+    require(game["result"] == "*", "Ván đã có kết quả")
+    got = verdict(game["rows"][-1]["after"], game["rows"])
+    require(got and got[0] != "*", ("Vẫn cần trọng tài", got))
+    game.update(result=got[0], reason=got[1], rankable=True)
+    save(folder / "game.json", game)
+    text = (folder / "game.pgn").read_text()
+    require(text.rstrip().endswith("*"), "PGN lạ")
+    text = "\n".join(f'[Result "{got[0]}"]' if x.startswith("[Result ") else x for x in text.rstrip().splitlines())
+    (folder / "game.pgn").write_text(text[:-1] + got[0] + "\n")
+    save(folder / "seal.json", {x: digest(folder / x) for x in ("game.json", "game.pgn", "red.uci", "black.uci")})
+    print(code, *got)
+    L.game(L.spec(code))
+
+
 def deep(code):
     """Khóa "pair" trong hồ sơ: {"lượt": [nước A, nước B]}, hai cách đi mà tập cần so. Nước nào không được chọn trong
     ván thật thì thành nhánh; nếu ván đi nước thứ ba thì so với nước A."""
@@ -174,4 +195,4 @@ def film(code):
 
 
 if __name__ == "__main__":
-    {"play": play, "cut": cut, "deep": deep, "render": render, "finish": finish, "film": film, "note": note}[sys.argv[1]](sys.argv[2])
+    {"play": play, "cut": cut, "rejudge": rejudge, "deep": deep, "render": render, "finish": finish, "film": film, "note": note}[sys.argv[1]](sys.argv[2])

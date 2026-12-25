@@ -71,6 +71,16 @@ class Rules(unittest.TestCase):
         self.assertEqual(explain(rows)["chase_targets"], {"w": ["cb5"]})
         self.assertEqual(finish(f, rows), ("*", "WXF 20.3–7 cần xét đuổi w"))
 
+    def test_quiet_repetition_is_draw(self):
+        # Sĩ Đen và Tượng Đỏ đi qua đi lại, không chiếu, không dọa quân nào
+        f = "4k4/4a4/9/9/9/9/9/9/9/2B1K4 w - - 0 1"
+        rows = []
+        for m in ["c0a2", "e8d9", "a2c0", "d9e8"] * 3:
+            r = dict(ply=len(rows) + 1, before=f, side=f.split()[1], check=False, move=m, after=step(f, m), capture=None)
+            rows.append(r)
+            f = r["after"]
+        self.assertEqual(repetition(rows)[0], "1/2-1/2")
+
     def test_no_moves_3_1(self):
         f = "4k4/3R5/9/9/9/9/9/9/9/5K3 b - - 0 1"
         self.assertFalse(ff.gives_check(V, f, []))
