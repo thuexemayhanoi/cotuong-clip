@@ -7,17 +7,168 @@
  "fen": "1nba1a1C1/4k4/c1c3R2/p6Cp/2P6/5pP2/P3P3P/2N3n2/7r1/2BAKAB2 w - - 0 1",
  "survey": [
   1,
-  31
+  35
  ],
  "alternatives": {
   "1": "h9h1",
-  "31": "e2c4"
+  "35": "e2c4"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Ăn Xe hay cứu Tướng",
+  "1": "Bị dọa, bị chiếu",
+  "3": "Ăn sau một nhịp",
+  "7": "Tốt đỏ leo dốc",
+  "10": "Lần này chiếu thật",
+  "19": "Tốt đỡ đạn",
+  "25": "Tướng trên mái nhà",
+  "34": "Bàn thứ hai",
+  "35": "Voi canh cửa sau",
+  "38": "Cửa sau lung lay",
+  "44": "Đao xuống, súng nổ",
+  "53": "Mã đỏ đuổi khách",
+  "63": "Đổi lấy bình yên",
+  "71": "Cùng đi gặt lúa",
+  "91": "Hết sạch tốt",
+  "126": "Hai câu cần hỏi"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   1,
+   4
+  ],
+  [
+   20,
+   21
+  ],
+  [
+   33,
+   38
+  ],
+  [
+   40,
+   40
+  ],
+  [
+   64,
+   65
+  ],
+  [
+   91,
+   91
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "h9h1",
+    "a7g7"
+   ],
+   "text": [
+    "Thử ăn Xe ngay xem sao, Pháo trước thoái 8.",
+    "Đen đáp Pháo 1 bình 7, nhảy qua đầu Pháo nhà ăn luôn chiếc Xe đỏ, và phần hơn chạy sang Đen."
+   ],
+   "back": "Ăn trước mà chưa chiếu là mất cả chì lẫn chài."
+  },
+  "20": {
+   "line": [
+    "b9c7",
+    "h6g6"
+   ],
+   "text": [
+    "Đen lo ra quân, Mã 2 tiến 3.",
+    "Đỏ bình Pháo trước sang bên, vòng vây khép lại, Tướng đen vẫn phơi giữa trời."
+   ],
+   "back": "Đen ăn tốt để giữ lấy chút vốn."
+  },
+  "25": {
+   "line": [
+    "h1f1",
+    "f4g4"
+   ],
+   "text": [
+    "Đỏ dùng Pháo sau bình 4 cũng có đường tới đích.",
+    "Tốt đen dạt sang bên cũng không cứu nổi, máy vẫn thấy chiếu bí."
+   ],
+   "back": "Hai đường cùng thắng, Đỏ chọn đường đi thẳng bằng Xe."
+  },
+  "35": {
+   "line": [
+    "e2c4",
+    "b7b0"
+   ],
+   "text": [
+    "Đỏ mà nuốt mồi, Tượng 5 tiến 7 ăn Xe.",
+    "Đen xuống Pháo 2 tiến 7 là chiếu bí luôn, vì không còn con Tượng nào về che."
+   ],
+   "back": "Được một chiếc Xe, mất cả ván cờ."
+  },
+  "39": {
+   "line": [
+    "e1f0",
+    "c0c1"
+   ],
+   "text": [
+    "Đỏ lui Sĩ về góc, Sĩ 5 thoái 4.",
+    "Xe đen nhấc lên một bậc, mở đường cho Pháo chiếu, và Đen nhỉnh hơn."
+   ],
+   "back": "Vì vậy Sĩ phải lên góc cao, không được về góc thấp."
+  },
+  "46": {
+   "line": [
+    "g4h4",
+    "f2e4"
+   ],
+   "text": [
+    "Đen cho tốt áp vào Pháo đỏ, Tốt 7 bình 8.",
+    "Đỏ mặc kệ, nhảy Mã ra giữa bàn, thế trận vẫn cân."
+   ],
+   "back": "Đen thích giữ nhịp chiếu hơn là đi rình."
+  },
+  "54": {
+   "line": [
+    "b0b6",
+    "e6e8"
+   ],
+   "text": [
+    "Nếu Đen quên chiếc Xe đang bị dòm, đi Pháo 2 thoái 6.",
+    "Đỏ có đòn Xe 5 tiến 2, phá tung lớp Sĩ, được phần hơn rõ rệt."
+   ],
+   "back": "Quên nhìn một nhịp là trả giá ngay."
+  },
+  "60": {
+   "line": [
+    "c0c1",
+    "d0e1"
+   ],
+   "text": [
+    "Đen lui Xe một bậc để Pháo chiếu tiếp.",
+    "Đỏ lại rút ngòi, Sĩ sau tiến 5, máy chấm vẫn cân."
+   ],
+   "back": "Chiếu mãi không ra gì, nên Đen đổi cách đánh."
+  },
+  "77": {
+   "line": [
+    "c6c9",
+    "d3d9"
+   ],
+   "text": [
+    "Đỏ có thể chiếu trước, Xe 7 tiến 3.",
+    "Đen lùi Xe về đỡ là xong, Đỏ không được thêm quân nào."
+   ],
+   "back": "Thôi thì gặt tốt cho chắc."
+  },
+  "85": {
+   "line": [
+    "e6e2",
+    "i5i4"
+   ],
+   "text": [
+    "Đỏ mà lo lui Pháo về nhà.",
+    "Đen đẩy con tốt sau lên, đôi tốt dắt nhau đi, Đỏ hết hy vọng thắng."
+   ],
+   "back": "Ăn được lúc nào phải ăn lúc ấy."
+  }
+ },
  "more": [
   {
    "source": "b12b",

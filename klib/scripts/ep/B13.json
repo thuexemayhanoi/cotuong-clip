@@ -8,10 +8,53 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "c8d6"
  },
- "windows": [],
+ "chapters": {
+  "0": "Chiếu được mà không chiếu",
+  "2": "Tốt đen câu giờ",
+  "5": "Tướng đỏ cài then",
+  "7": "Cửa khóa bằng mắt",
+  "11": "Hạ Sĩ thứ nhất",
+  "13": "Giờ mới chiếu thật",
+  "19": "Đen còn Mã, Sĩ",
+  "25": "Mở lộ cho Pháo",
+  "31": "Vào ngõ cụt",
+  "35": "Vó ngựa trước bệ",
+  "37": "Tướng né, Pháo nổ",
+  "41": "Sĩ cuối cùng",
+  "48": "Mã đen cắn trộm",
+  "53": "Con Sĩ làm ngòi",
+  "63": "Mời ăn Mã",
+  "66": "Tướng đen một mình",
+  "75": "Khóa lộ cuối cùng"
+ },
+ "windows": [
+  [
+   13,
+   17
+  ],
+  [
+   35,
+   39
+  ],
+  [
+   45,
+   45
+  ],
+  [
+   59,
+   61
+  ],
+  [
+   64,
+   65
+  ],
+  [
+   79,
+   79
+  ]
+ ],
  "branches": {}
 }
