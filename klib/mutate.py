@@ -237,7 +237,18 @@ PLACE = dict(
 )
 
 
+def E08(b, f, L):
+    """Song Xe: nước hay là một Xe chiếu, Xe kia tiếp tục chiếu ở nước sau nữa."""
+    m, v = L[0][:2]
+    pv = L[0][2]
+    if b[m[:2]] != "R" or not checks(f, m) or v < 350 or L[1][1] > v - 200 or len(pv) < 3:
+        return False
+    g = step(step(f, m), pv[1])
+    return board(g).get(pv[2][:2]) == "R" and pv[2][:2] != m[2:] and checks(g, pv[2])
+
+
 QUICKLY = dict(
+    E08=lambda b: list(b.values()).count("R") == 2,
     E02=lambda b: list(b.values()).count("C") == 2 and list(b.values()).count("a") + list(b.values()).count("b") < 4,
     E03=lambda b: "R" in b.values() and "a" in b.values(),
     E04=lambda b: "R" in b.values() and any(b.get(q) == "N" for q in CORNER),

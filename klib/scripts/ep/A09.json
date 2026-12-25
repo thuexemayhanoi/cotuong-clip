@@ -1,0 +1,49 @@
+{
+ "code": "A09",
+ "source": "a09",
+ "title": "Hai Pháo nhắm một Sĩ, giữ cung thế nào?",
+ "opening": "thế tự dựng, lấy từ một ván tập AI đấu AI trong kho của kênh, hai Pháo Đen sắp cùng nhắm vào một con Sĩ Đỏ",
+ "prefix": [
+  "b2e2",
+  "h9g7",
+  "g3g4",
+  "b7e7",
+  "h0g2",
+  "c6c5",
+  "g2f4",
+  "b9c7",
+  "b0c2",
+  "a9a8",
+  "f4g6",
+  "c7d5",
+  "d0e1",
+  "a8b8",
+  "h2g2",
+  "e7d7",
+  "e3e4",
+  "f9e8",
+  "e4e5",
+  "b8b4",
+  "e5d5",
+  "b4g4",
+  "c2e3",
+  "g4g6",
+  "g2g7",
+  "i9h9",
+  "e3f5",
+  "h7h0",
+  "a0a2",
+  "h9h5",
+  "d5d6"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": "101-27"
+}

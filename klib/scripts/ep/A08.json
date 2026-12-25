@@ -1,0 +1,42 @@
+{
+ "code": "A08",
+ "source": "a08",
+ "title": "Xe mắc kẹt trong nhà, gỡ thế bí ra sao?",
+ "opening": "thế tự dựng, lấy từ một ván tập AI đấu AI trong kho của kênh, một chiếc Xe Đỏ còn kẹt trong góc nhà, đến lượt Đỏ đi",
+ "prefix": [
+  "c0e2",
+  "c6c5",
+  "g3g4",
+  "h7f7",
+  "c3c4",
+  "h9i7",
+  "c4c5",
+  "i9h9",
+  "b0a2",
+  "h9h5",
+  "c5c6",
+  "f9e8",
+  "h2i2",
+  "g6g5",
+  "g4g5",
+  "h5g5",
+  "b2c2",
+  "c9a7",
+  "d0e1",
+  "g5g3",
+  "a2c3",
+  "i7g6",
+  "a0d0",
+  "g6f4"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": "101-16"
+}

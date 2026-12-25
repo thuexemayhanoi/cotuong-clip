@@ -1,0 +1,44 @@
+{
+ "code": "A12",
+ "source": "a12",
+ "title": "Đổi hết bốn Xe, ai giữ được trung lộ?",
+ "opening": "thế tự dựng, lấy từ một ván tập AI đấu AI trong kho của kênh, bốn chiếc Xe vẫn còn đủ trên bàn, đến lượt Đỏ đi",
+ "prefix": [
+  "g3g4",
+  "h7g7",
+  "c3c4",
+  "h9i7",
+  "g0e2",
+  "b7e7",
+  "h0g2",
+  "b9c7",
+  "f0e1",
+  "a9b9",
+  "b2c2",
+  "i9h9",
+  "h2h0",
+  "b9b1",
+  "h0g0",
+  "e6e5",
+  "g0g1",
+  "b1b2",
+  "i0f0",
+  "i6i5",
+  "f0f5",
+  "h9h1",
+  "g1f1",
+  "g7h7",
+  "c2c1",
+  "h1h3"
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {},
+ "pool": "202-11"
+}

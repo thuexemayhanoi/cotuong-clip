@@ -1,0 +1,17 @@
+{
+ "code": "B17",
+ "source": "b17",
+ "title": "Pháo góc bàn đang nhắm vào đâu?",
+ "opening": "thế do kênh tự soạn, một khẩu Pháo Đỏ nằm tận góc bàn, đến lượt Đỏ đi",
+ "prefix": [],
+ "fen": "1R1ckab1C/9/4b1r2/p3p4/8r/P8/2N3cR1/4BA3/9/4KA3 w - - 0 1",
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {}
+}
