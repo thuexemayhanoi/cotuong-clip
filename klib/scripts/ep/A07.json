@@ -66,13 +66,192 @@
   1
  ],
  "alternatives": {
-  "1": "e7c5"
+  "1": "e7c5",
+  "71": "c0e2",
+  "75": "c0e2",
+  "77": "",
+  "96": "",
+  "104": "",
+  "95": ""
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Còn đúng một nước",
+  "1": "Nước nhảy im lặng",
+  "6": "Đỏ đòi đổi Xe",
+  "14": "Trả giá con tốt",
+  "20": "Đến lượt Đen đổi",
+  "31": "Dập mũi phản công",
+  "39": "Vẫn là con Mã ấy",
+  "46": "Song Mã vây cung",
+  "59": "Đường chiếu bí",
+  "70": "Lùi lại một nước",
+  "74": "Đòn cũ tịt ngòi",
+  "81": "Vá xong mới ăn",
+  "89": "Giữ nhà là chính",
+  "104": "Mã đổi Pháo",
+  "118": "Không ai phá nổi",
+  "155": "Ba nguồn phản công"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   1,
+   5
+  ],
+  [
+   23,
+   27
+  ],
+  [
+   39,
+   43
+  ],
+  [
+   65,
+   69
+  ],
+  [
+   95,
+   97
+  ],
+  [
+   104,
+   108
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "e7c5",
+    "b5b2"
+   ],
+   "text": [
+    "Đen mà ăn không con tốt, đi Tượng 5 tiến 3.",
+    "Đỏ đáp Pháo 8 thoái 3, giữ kín hàng dưới, Đỏ lại hơn."
+   ],
+   "back": "Con tốt không quan trọng bằng con Mã."
+  },
+  "3": {
+   "line": [
+    "e7c5",
+    "d0e1"
+   ],
+   "text": [
+    "Đen mà chần chừ, đi Tượng 5 tiến 3.",
+    "Đỏ kịp Sĩ 6 tiến 5, vá lại cung, Đen hơn ít đi nhiều."
+   ],
+   "back": "Đã ra đòn thì phải ra tới cùng."
+  },
+  "22": {
+   "line": [
+    "h5h9",
+    "e7g9"
+   ],
+   "text": [
+    "Đỏ mà không ăn lại, bắn Pháo 2 tiến 4.",
+    "Đen đáp Tượng 5 thoái 7 là gỡ xong, Đỏ mất đứt một Xe."
+   ],
+   "back": "Cho nên phải ăn lại Xe."
+  },
+  "43": {
+   "line": [
+    "c1c3",
+    "h0h5"
+   ],
+   "text": [
+    "Đen mà bỏ qua, đi Xe 3 thoái 2.",
+    "Đỏ có Pháo 2 tiến 5, khẩu Pháo chạy thoát, Đen phải đánh lại từ đầu."
+   ],
+   "back": "Quân đã nằm trong miệng thì ăn thôi."
+  },
+  "66": {
+   "line": [
+    "f0e0",
+    "c1c0"
+   ],
+   "text": [
+    "Đỏ mà không ăn Mã, chạy Tướng 4 bình 5.",
+    "Đen đáp Xe 3 tiến 1, vẫn chiếu, máy vẫn thấy Đỏ hết đường."
+   ],
+   "back": "Ăn hay không ăn thì cũng thế thôi."
+  },
+  "71": {
+   "line": [
+    "c0e2",
+    "g3i2"
+   ],
+   "text": [
+    "Đỏ mà ăn như ván trước, đi Tượng 7 tiến 5.",
+    "Đen lại Mã 7 tiến 9, chuyện cũ lặp lại y nguyên."
+   ],
+   "back": "Lần này Đỏ nhìn thấy con Mã trước."
+  },
+  "75": {
+   "line": [
+    "c0e2",
+    "i2g1"
+   ],
+   "text": [
+    "Tới lúc này mới ăn thì càng nguy, đi Tượng 7 tiến 5.",
+    "Đen có Mã 9 tiến 7, chiếu hết ngay lập tức!"
+   ],
+   "back": "Con tốt ấy vẫn là miếng mồi có độc."
+  },
+  "78": {
+   "line": [
+    "i2g1",
+    "f5f1"
+   ],
+   "text": [
+    "Đen thử lại đòn cũ, Mã 9 tiến 7, chiếu.",
+    "Đỏ đáp Xe 4 thoái 4, cản đúng chân Mã, Đỏ hơn hẳn!"
+   ],
+   "back": "Đòn ấy hết thiêng, Đen đành ăn lại Pháo."
+  },
+  "82": {
+   "line": [
+    "i2g3",
+    "f1f2"
+   ],
+   "text": [
+    "Đen mà rút Mã về, đi Mã 9 thoái 7.",
+    "Đỏ đáp Xe 4 tiến 1, giữ được Tượng, Đỏ nhỉnh hơn."
+   ],
+   "back": "Nên Đen ăn trả cho cân."
+  },
+  "96": {
+   "line": [
+    "d9e8",
+    "e4e3"
+   ],
+   "text": [
+    "Đen mà lên Sĩ che, đi Sĩ 4 tiến 5.",
+    "Đỏ có Xe 5 thoái 1, ăn không chiếc Xe đen, Đỏ thắng to."
+   ],
+   "back": "Vậy là phải đổi Xe."
+  },
+  "97": {
+   "line": [
+    "f4f1",
+    "i0h0"
+   ],
+   "text": [
+    "Đỏ mà quên ăn lại, đi Xe 4 thoái 3.",
+    "Đen rảnh tay Xe 9 bình 8, Đỏ mất trắng một Xe."
+   ],
+   "back": "Đổi quân thì phải đổi cho trọn."
+  },
+  "104": {
+   "line": [
+    "i0i1",
+    "f0h0"
+   ],
+   "text": [
+    "Đen mà lùi Xe, đi Xe 9 thoái 1.",
+    "Đỏ đáp Pháo 4 bình 2, Pháo ra được, Đỏ hơn thêm."
+   ],
+   "back": "Đổi Pháo là cách gọn nhất."
+  }
+ },
  "pool": "101-3",
  "pair": {
   "1": [
