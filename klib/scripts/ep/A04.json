@@ -17,11 +17,193 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "4": "b5b2",
+  "6": "b6b3",
+  "8": "g6g5",
+  "24": "g6g5",
+  "71": "",
+  "72": "",
+  "78": ""
  },
- "windows": [],
- "branches": {},
+ "chapters": {
+  "0": "Pháo đi một mình",
+  "3": "Lần một: rút hay tiến?",
+  "6": "Món quà đầu tiên",
+  "9": "Ba quân chen góc",
+  "12": "Pháo đổi Mã",
+  "17": "Hai bên dàn lại",
+  "22": "Lần hai: hết chỗ dựa",
+  "26": "Lần ba: tốt chắn hàng",
+  "31": "Hơn quân đi chắc",
+  "40": "Tốt dắt nhau qua sông",
+  "47": "Bỏ Tượng lấy cung",
+  "53": "Tốt vào sát Tướng",
+  "58": "Hai Pháo, hai số phận",
+  "62": "Song Xe ập xuống",
+  "71": "Tốt mở cửa",
+  "76": "Pháo biên vào giữa",
+  "80": "Ba điều nhớ lấy"
+ },
+ "windows": [
+  [
+   6,
+   6
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   24,
+   24
+  ],
+  [
+   47,
+   52
+  ],
+  [
+   58,
+   61
+  ],
+  [
+   76,
+   80
+  ]
+ ],
+ "branches": {
+  "4": {
+   "line": [
+    "b5b2",
+    "i9h9"
+   ],
+   "text": [
+    "Đỏ mà rút Pháo về nhà, đi Pháo 8 thoái 3.",
+    "Đen đáp Xe 9 bình 8, ra Xe trước, điểm máy nghiêng hẳn về Đen."
+   ],
+   "back": "Rút sớm cũng có cái giá của nó."
+  },
+  "6": {
+   "line": [
+    "b6b3",
+    "h1f1"
+   ],
+   "text": [
+    "Nếu lúc này mới rút, đi Pháo 8 thoái 3.",
+    "Đen đáp Pháo 8 bình 6, Đỏ kém đi trông thấy, vì hai nhịp vừa rồi thành công cốc."
+   ],
+   "back": "Đã đi tới nơi thì phải lấy được gì đó."
+  },
+  "11": {
+   "line": [
+    "b7h7",
+    "e2g4"
+   ],
+   "text": [
+    "Đen có thể kéo Pháo nhà ra sớm, Pháo 2 bình 8.",
+    "Đỏ đáp Tượng 5 tiến 3, giữ kín cánh phải, Đỏ vẫn nhỉnh hơn một chút."
+   ],
+   "back": "Huyền Cơ chọn ra Xe trước."
+  },
+  "13": {
+   "line": [
+    "b7h7",
+    "b1b9"
+   ],
+   "text": [
+    "Pháo mà bỏ chạy, đi Pháo 2 bình 8.",
+    "Đỏ có Xe 8 tiến 8, ăn luôn con Mã đáy, Đen thiệt nặng."
+   ],
+   "back": "Không giữ được thì phải đổi lấy thứ gì đó."
+  },
+  "14": {
+   "line": [
+    "e2c0",
+    "b0d0"
+   ],
+   "text": [
+    "Đỏ mà lùi Tượng ra che, đi Tượng 5 thoái 7.",
+    "Đen có Pháo 2 bình 4, bắn mất con Sĩ, thế cờ đổi chủ ngay."
+   ],
+   "back": "Ăn thẳng khẩu Pháo là gọn nhất."
+  },
+  "24": {
+   "line": [
+    "g6g5",
+    "d5c3"
+   ],
+   "text": [
+    "Đỏ mà lùi Pháo một ô, đi Pháo 3 thoái 1.",
+    "Đen có Mã 4 tiến 3, ăn tốt, phần hơn của Đỏ gần như bay hết."
+   ],
+   "back": "Lùi thì sống, nhưng sống mà không có việc làm."
+  },
+  "26": {
+   "line": [
+    "b1f1",
+    "h6h5"
+   ],
+   "text": [
+    "Đỏ mà chỉ né Xe, đi Xe 8 bình 4.",
+    "Đen kịp Xe sau tiến 1, thế cờ còn dài, Đỏ hơn ít đi nhiều."
+   ],
+   "back": "Phải né vào đúng cột của con Mã."
+  },
+  "27": {
+   "line": [
+    "h6h5",
+    "c1c3"
+   ],
+   "text": [
+    "Đen mà đi Xe sau tiến 1.",
+    "Đỏ có Xe 7 tiến 2, ăn Mã ngay, Đỏ hơn hẳn một quân."
+   ],
+   "back": "Huyền Cơ thử một cách tinh quái hơn."
+  },
+  "28": {
+   "line": [
+    "f5e5",
+    "c5c4"
+   ],
+   "text": [
+    "Đỏ mà tham ăn tốt, đi Tốt 4 bình 5.",
+    "Đen đáp Tốt 3 tiến 1, đỡ được Mã, Đỏ mất quá nửa phần hơn."
+   ],
+   "back": "Đỏ không ăn, mà đem tốt ra chắn."
+  },
+  "47": {
+   "line": [
+    "h4h5",
+    "i1i4"
+   ],
+   "text": [
+    "Đen mà lùi Xe giữ hàng, đi Xe sau thoái 1.",
+    "Đỏ có Pháo 1 tiến 3, ăn tốt biên, Đen còn khổ hơn."
+   ],
+   "back": "Nên Đen tranh thủ ăn tượng."
+  },
+  "57": {
+   "line": [
+    "g3h5",
+    "h0h1"
+   ],
+   "text": [
+    "Đen mà lo cứu Mã, đi Mã 7 thoái 8.",
+    "Đỏ có Xe 2 tiến 1, ăn ngay khẩu Pháo trong góc, Đen càng nguy."
+   ],
+   "back": "Huyền Cơ chọn ăn tốt trước."
+  },
+  "76": {
+   "line": [
+    "h8d8",
+    "f9g9"
+   ],
+   "text": [
+    "Đỏ mà đưa Xe vào sớm, đi Xe 2 bình 6.",
+    "Đen kịp Xe 6 bình 7, đường chiếu hết biến mất."
+   ],
+   "back": "Đúng thứ tự thì phải là Pháo trước."
+  }
+ },
  "pool": "101-32"
 }

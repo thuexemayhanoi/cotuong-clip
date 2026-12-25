@@ -1,0 +1,29 @@
+{
+ "code": "F08",
+ "source": "f08",
+ "title": "Hai Tốt nên đi sát nhau hay tách ra?",
+ "opening": "thế do kênh tự soạn, hai Tốt Đỏ đứng sát nhau bên cánh phải, đến lượt Đỏ đi",
+ "prefix": [],
+ "fen": "2b6/4k4/b8/9/7PP/9/9/9/9/4KA3 w - - 0 1",
+ "more": [
+  {
+   "source": "f08b",
+   "fen": "2b6/4k4/b8/9/2P5P/9/9/9/9/4KA3 w - - 0 1",
+   "opening": "cùng thế ấy, chỉ dời một con Tốt sang cánh trái"
+  },
+  {
+   "source": "f08c",
+   "fen": "6b2/5k3/5a3/P3P4/9/6B2/9/8B/9/5K3 w - - 0 1",
+   "opening": "một thế khác, hai Tốt đứng tách nhau, một con đã áp sát cung"
+  }
+ ],
+ "survey": [
+  1
+ ],
+ "alternatives": {},
+ "chapters": {
+  "0": "Mở đầu"
+ },
+ "windows": [],
+ "branches": {}
+}
