@@ -15,5 +15,12 @@
   "0": "Mở đầu"
  },
  "windows": [],
- "branches": {}
+ "branches": {},
+ "more": [
+  {
+   "source": "e06b",
+   "fen": "1c2k4/4aP3/3nba3/1N5R1/6b2/p8/9/4B4/4A4/2BA1K3 w - - 0 1",
+   "opening": "một thế lấy từ ván nháp của kênh, Đỏ có thêm chiếc Xe đứng phối hợp, đến lượt Đỏ đi"
+  }
+ ]
 }

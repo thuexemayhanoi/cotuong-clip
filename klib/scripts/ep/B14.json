@@ -6,15 +6,62 @@
  "prefix": [],
  "fen": "4ka3/4a4/4b3b/R8/3P5/9/2r5P/4C4/4p4/n2AKA3 w - - 0 1",
  "survey": [
-  1
+  1,
+  49,
+  57,
+  69
  ],
  "alternatives": {
-  "1": "f0e1"
+  "1": "f0e1",
+  "49": "e7e8",
+  "57": "e0f0",
+  "69": "f7f8"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Tốt đen chiếu sát mặt",
+  "2": "Phần thưởng ở góc",
+  "5": "Chiếu rồi mới cứu",
+  "9": "Tốt biên lên đường",
+  "16": "Xe đen bám theo",
+  "21": "Mời đổi Xe",
+  "23": "Mặt Tướng là gì",
+  "29": "Lên nóc cung",
+  "37": "Tốt vào buồng trong",
+  "40": "Tướng làm ngòi",
+  "48": "Một Tướng, một tốt",
+  "53": "Hết nước là thua",
+  "56": "Tốt đã gần đáy",
+  "61": "Dọn chỗ cho Tướng",
+  "65": "Ánh mắt ghim Sĩ",
+  "68": "Không còn cả Sĩ",
+  "73": "Cứu tốt từ xa"
  },
- "windows": [],
+ "windows": [
+  [
+   3,
+   5
+  ],
+  [
+   8,
+   8
+  ],
+  [
+   16,
+   18
+  ],
+  [
+   40,
+   43
+  ],
+  [
+   45,
+   47
+  ],
+  [
+   75,
+   75
+  ]
+ ],
  "branches": {},
  "more": [
   {
