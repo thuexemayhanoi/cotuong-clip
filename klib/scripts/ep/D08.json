@@ -108,6 +108,117 @@
    163
   ]
  ],
- "branches": {},
+ "branches": {
+  "1": {
+   "line": [
+    "d0d1",
+    "f3d4"
+   ],
+   "text": [
+    "Đỏ mà lo né Tướng, đi Tướng 6 tiến 1.",
+    "Đen có Mã 6 thoái 4 dùng ngay cái chân bỏ ngỏ, ăn luôn con Mã đỏ, Đỏ thua thiệt hẳn."
+   ],
+   "back": "Đúng một ô, đúng một nước."
+  },
+  "2": {
+   "line": [
+    "i7g5",
+    "i2g3"
+   ],
+   "text": [
+    "Đen mà ăn tốt bằng Tượng, đi Tượng 9 tiến 7.",
+    "Đỏ có Mã 1 tiến 3 áp sát, con Mã đen hết đường, Đỏ hơn thêm nhiều."
+   ],
+   "back": "Bị buộc chân thì đừng đứng yên một chỗ."
+  },
+  "26": {
+   "line": [
+    "e9f9",
+    "e7f5"
+   ],
+   "text": [
+    "Đen mà né Tướng trước, đi Tướng 5 bình 6.",
+    "Đỏ có Mã 5 thoái 4 rút ra gọn gàng, lời không một con Tượng."
+   ],
+   "back": "Ít ra Đen cũng đòi lại được một con."
+  },
+  "32": {
+   "line": [
+    "e9f9",
+    "e1d2"
+   ],
+   "text": [
+    "Đen mà bỏ qua con Mã đỏ, đi Tướng 5 bình 6.",
+    "Đỏ có Sĩ 5 tiến 6 ăn luôn khẩu Pháo trước, phần thắng coi như nắm chắc."
+   ],
+   "back": "Ăn được Mã thì phải ăn."
+  },
+  "47": {
+   "line": [
+    "f6f7",
+    "f4e6"
+   ],
+   "text": [
+    "Đỏ mà cho tốt vào cung trước, đi Tốt 4 tiến 1.",
+    "Đen có Mã 6 thoái 5 quay về giữ nhà, Đỏ vẫn hơn mà bớt đi một chút."
+   ],
+   "back": "Tay súng nằm chờ mãi thì phải cho bắn."
+  },
+  "54": {
+   "line": [
+    "e3c4",
+    "e0d0"
+   ],
+   "text": [
+    "Đen mà rút Mã sang bên, đi Mã 5 thoái 3.",
+    "Đỏ có Tướng 5 bình 6 tránh lộ giữa, Đỏ hơn thêm được một chút."
+   ],
+   "back": "Chiếu một nước thì đỡ mất nhịp hơn."
+  },
+  "69": {
+   "line": [
+    "a5b5",
+    "d9e9"
+   ],
+   "text": [
+    "Đỏ mà lo đẩy tốt, đi Tốt 9 bình 8.",
+    "Đen có Pháo 4 bình 5 vào giữa, con tốt đen còn sống, Đỏ mất quá nửa phần hơn."
+   ],
+   "back": "Tốt đen phải dọn trước đã."
+  },
+  "103": {
+   "line": [
+    "g1i1",
+    "e7h7"
+   ],
+   "text": [
+    "Đỏ mà dời Pháo trước, đi Pháo 3 bình 1.",
+    "Đen có Pháo 5 bình 8 cũng dời theo, máy chấm cách này của Đỏ còn nhỉnh hơn."
+   ],
+   "back": "Mã đang có đà thì chiếu cũng vui."
+  },
+  "112": {
+   "line": [
+    "d8d9",
+    "g1i1"
+   ],
+   "text": [
+    "Đen mà không ăn tốt, đi Tướng 4 thoái 1.",
+    "Đỏ có Pháo 3 bình 1 lấy đường đánh vòng, và máy thấy ngay chiếu bí."
+   ],
+   "back": "Ăn tốt thì sống thêm được một đoạn."
+  },
+  "151": {
+   "line": [
+    "f1f0",
+    "e8d8"
+   ],
+   "text": [
+    "Đỏ mà lùi Pháo lấy đà, đi Pháo 4 thoái 1.",
+    "Đen có Tướng 5 bình 4 chạy, đường nào thì Đỏ cũng thắng sau chừng ấy nước."
+   ],
+   "back": "Chiếu liền tay cho nó gọn."
+  }
+ },
  "pool": "202-31"
 }
