@@ -74,5 +74,116 @@
    79
   ]
  ],
- "branches": {}
+ "branches": {
+  "2": {
+   "line": [
+    "g0i2",
+    "f9e8"
+   ],
+   "text": [
+    "Đỏ mà bỏ qua con tốt, lên Tượng 3 tiến 1.",
+    "Đen có Sĩ 6 tiến 5 khép cung ngay, hai bên cân bằng, chẳng ai hơn ai."
+   ],
+   "back": "Tốt nằm sẵn trong tầm bắn thì nên lấy."
+  },
+  "4": {
+   "line": [
+    "i0h0",
+    "h7h3"
+   ],
+   "text": [
+    "Đây là nước của trận trước, Xe 1 bình 2.",
+    "Đen có Pháo 8 tiến 4 chặn ngay, và ván ấy kéo dài tới hai trăm bảy mươi sáu lượt mới hòa."
+   ],
+   "back": "Còn Huyền Cơ thì đi con đường của mình."
+  },
+  "18": {
+   "line": [
+    "b5h5",
+    "h9h5"
+   ],
+   "text": [
+    "Đỏ mà ăn con Mã bên kia, đi Pháo 8 bình 2.",
+    "Đen có Xe 8 tiến 4 ăn lại, hai bên bằng nhau chằn chặn."
+   ],
+   "back": "Ăn trả khẩu Pháo thì Đỏ giữ được chút lời."
+  },
+  "20": {
+   "line": [
+    "i0h0",
+    "e7c5"
+   ],
+   "text": [
+    "Đỏ mà ra Xe trước, đi Xe 1 bình 2.",
+    "Đen có Tượng 5 tiến 3 ăn mất con tốt, Mã đen thoát nạn, Đỏ kém hẳn một quân."
+   ],
+   "back": "Chuỗi đổi quân không được dừng giữa chừng."
+  },
+  "23": {
+   "line": [
+    "h9g9",
+    "c0e2"
+   ],
+   "text": [
+    "Đen mà né đổi, đi Xe 8 bình 7.",
+    "Đỏ có Tượng 7 tiến 5, vừa nối hai Tượng vừa giữ lộ trống cho Xe, Đỏ hơn rõ."
+   ],
+   "back": "Cho nên Xích Long đổi luôn."
+  },
+  "24": {
+   "line": [
+    "g2f0",
+    "g3g0"
+   ],
+   "text": [
+    "Đỏ mà đỡ chiếu bằng Mã 3 thoái 4.",
+    "Đen có Pháo 7 tiến 3 đánh tiếp từ đáy, Đỏ mất Xe mà cung cũng vỡ."
+   ],
+   "back": "Phải quay về ăn Xe mới là đúng."
+  },
+  "27": {
+   "line": [
+    "i6i5",
+    "h0f1"
+   ],
+   "text": [
+    "Đen mà đẩy tốt trước, đi Tốt 9 tiến 1.",
+    "Đỏ có Mã 2 tiến 4 thoát khỏi góc, thế là Đen mất luôn dịp chiếu."
+   ],
+   "back": "Có nhịp chiếu thì phải dùng khi quân địch còn kẹt."
+  },
+  "50": {
+   "line": [
+    "b5b6",
+    "e8f7"
+   ],
+   "text": [
+    "Đỏ mà không ăn, đẩy Tốt 8 tiến 1.",
+    "Đen có Sĩ 5 tiến 6 đi chờ, con tốt biên của Đen vẫn sống."
+   ],
+   "back": "Bớt cho đối phương một con tốt là bớt một mối lo."
+  },
+  "57": {
+   "line": [
+    "i9f9",
+    "f4h3"
+   ],
+   "text": [
+    "Đen mà không ăn tốt giữa, đi Pháo 9 bình 6.",
+    "Đỏ có Mã 4 thoái 2 tránh đòn, tốt giữa còn nguyên, Đỏ hơn rõ rệt."
+   ],
+   "back": "Mất tốt thì phải gỡ lại tốt."
+  },
+  "60": {
+   "line": [
+    "e6b6",
+    "i5i4"
+   ],
+   "text": [
+    "Đỏ mà bỏ qua con tốt biên, đi Pháo 5 bình 8.",
+    "Đen có Tốt 9 tiến 1 qua sông, lúc ấy cả hai bên đều có tốt để tính chuyện."
+   ],
+   "back": "Ăn nốt đi thì Đen chỉ còn đường giữ hòa."
+  }
+ }
 }
