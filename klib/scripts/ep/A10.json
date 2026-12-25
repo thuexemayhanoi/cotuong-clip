@@ -51,9 +51,160 @@
  ],
  "alternatives": {},
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Hơn quân mà lo",
+  "1": "Bị chiếu từ đầu",
+  "3": "Lãi Pháo với Mã",
+  "9": "Bỏ Mã đánh trước",
+  "15": "Đỏ chỉ còn Xe",
+  "22": "Đuổi Mã trong góc",
+  "34": "Chiếu mãi không bí",
+  "43": "Tốt đen lên đường",
+  "64": "Đỏ gỡ được Sĩ",
+  "77": "Tốt vào tận cung",
+  "97": "Khe cửa hở",
+  "113": "Hai Pháo trả đòn",
+  "121": "Hạ Xe cuối cùng",
+  "137": "Mã đi nhặt quân",
+  "157": "Tướng làm ngòi",
+  "165": "Hết nước đi"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   1,
+   3
+  ],
+  [
+   7,
+   11
+  ],
+  [
+   13,
+   16
+  ],
+  [
+   121,
+   125
+  ],
+  [
+   153,
+   157
+  ],
+  [
+   161,
+   165
+  ]
+ ],
+ "branches": {
+  "2": {
+   "line": [
+    "b1b8",
+    "f1f2"
+   ],
+   "text": [
+    "Đỏ mà không ăn trả Xe, đi Xe 8 tiến 7.",
+    "Đen có Xe 6 thoái 1 ăn luôn khẩu Pháo còn lại, Đỏ coi như vỡ trận."
+   ],
+   "back": "Xe nhà ăn trả là việc bắt buộc."
+  },
+  "7": {
+   "line": [
+    "f8f5",
+    "f1f3"
+   ],
+   "text": [
+    "Đen mà đưa Pháo lên trước, đi Pháo 6 tiến 3.",
+    "Đỏ có Xe 4 tiến 2 giữ được con tốt giữa, phần hơn của Đen gần như bay sạch."
+   ],
+   "back": "Tốt giữa ăn được thì ăn ngay."
+  },
+  "13": {
+   "line": [
+    "g9e7",
+    "g0e2"
+   ],
+   "text": [
+    "Đen mà lo củng cố, đi Tượng 7 tiến 5.",
+    "Đỏ có Tượng 3 tiến 5 đỡ xong xuôi, và Đỏ vọt lên hơn hẳn vì đã ăn con Mã kia."
+   ],
+   "back": "Bỏ Mã rồi thì không được nghỉ nhịp nào."
+  },
+  "34": {
+   "line": [
+    "e0e1",
+    "e5g5"
+   ],
+   "text": [
+    "Đỏ mà thôi không chiếu, đi Tướng 5 tiến 1.",
+    "Đen có Pháo 5 bình 7 đi tìm góc mới, Đen hơn thêm một chút."
+   ],
+   "back": "Chiếu không thắng, nhưng cũng cầm chân được."
+  },
+  "64": {
+   "line": [
+    "h9e9",
+    "d9e8"
+   ],
+   "text": [
+    "Đỏ mà nhìn cung chứ không ăn Sĩ, đi Xe 2 bình 5.",
+    "Đen có Sĩ sau tiến 5 khép lại ngay, Đỏ lỡ mất một miếng."
+   ],
+   "back": "Sĩ hở thì phải ăn."
+  },
+  "86": {
+   "line": [
+    "e2g0",
+    "d9e9"
+   ],
+   "text": [
+    "Đỏ mà lùi Tượng về, đi Tượng 5 thoái 3.",
+    "Đen có Pháo 4 bình 5 ngồi sẵn ở giữa, Đen giữ được cả con tốt biên."
+   ],
+   "back": "Bớt cho Đen một tốt thì Đỏ dễ thở hơn."
+  },
+  "100": {
+   "line": [
+    "c8c6",
+    "e2f4"
+   ],
+   "text": [
+    "Đỏ mà bỏ qua con Tượng, đi Xe 7 thoái 2.",
+    "Đen có Mã 5 thoái 6 chiếu ngay, vừa lãi Tượng, vừa giành nhịp."
+   ],
+   "back": "Ít quân thì càng phải ăn trả."
+  },
+  "107": {
+   "line": [
+    "e2f4",
+    "f0e0"
+   ],
+   "text": [
+    "Đen mà quay về chiếu kiểu cũ, đi Mã 5 thoái 6.",
+    "Đỏ có Tướng 4 bình 5 bước ra khỏi lộ Pháo, Đỏ gần như gỡ được hòa."
+   ],
+   "back": "Đòn cũ thì đừng đánh lần thứ hai."
+  },
+  "121": {
+   "line": [
+    "d9d8",
+    "f0e0"
+   ],
+   "text": [
+    "Đen mà đi thong thả, đi Tướng 4 tiến 1.",
+    "Đỏ có Tướng 4 bình 5 tránh kịp, và chiếc Xe đỏ vẫn còn sống."
+   ],
+   "back": "Cơ hội hạ Xe chỉ có một nhịp này."
+  },
+  "143": {
+   "line": [
+    "h1f2",
+    "d1d0"
+   ],
+   "text": [
+    "Đen mà không ăn tốt, đi Mã 8 thoái 6.",
+    "Đỏ có Tướng 6 thoái 1, và máy tính đường này Đen thắng còn nhanh hơn mấy nhịp."
+   ],
+   "back": "Ăn tốt thì chậm mà chắc, đích vẫn là một."
+  }
+ },
  "pool": "101-19"
 }
