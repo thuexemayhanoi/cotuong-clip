@@ -48,7 +48,118 @@
    50
   ]
  ],
- "branches": {},
+ "branches": {
+  "1": {
+   "line": [
+    "b9c7",
+    "h0g2"
+   ],
+   "text": [
+    "Đen mà chọn lối kia, lên Mã 2 tiến 3 trước.",
+    "Đỏ vẫn Mã 2 tiến 3, rồi hai bên ra nốt những quân còn lại, là gặp lại đúng bàn cờ này."
+   ],
+   "back": "Khác nhau ở chỗ con Mã nào lộ mặt trước."
+  },
+  "17": {
+   "line": [
+    "g4g3",
+    "f6f5"
+   ],
+   "text": [
+    "Đen mà ăn bằng tốt, đi Tốt 7 tiến 1.",
+    "Đỏ có Xe 4 thoái 1 bắt gọn con Mã, dù tốt đen vào sâu thì Đỏ vẫn hơn rõ."
+   ],
+   "back": "Con Mã đang bị dọa thì phải tự cứu mình trước."
+  },
+  "19": {
+   "line": [
+    "b7b4",
+    "d1d4"
+   ],
+   "text": [
+    "Đen mà chưa đổi, đi Pháo 2 tiến 3.",
+    "Đỏ có Xe 6 tiến 3 đứng giữ hàng sông, con Mã đen kẹt sâu trong đất Đỏ, Đỏ nhỉnh hơn."
+   ],
+   "back": "Vào sâu mà hết đường ra thì đổi là thượng sách."
+  },
+  "20": {
+   "line": [
+    "g0e2",
+    "h7h0"
+   ],
+   "text": [
+    "Đỏ mà ăn lại bằng Tượng, đi Tượng 3 tiến 5.",
+    "Đen có Pháo 8 tiến 7 lao xuống đáy, cánh phải của Đỏ trống hoác, Đen hơn rõ."
+   ],
+   "back": "Ăn bằng quân nào cũng phải nhìn chỗ nó bỏ lại."
+  },
+  "29": {
+   "line": [
+    "b7b3",
+    "e3g4"
+   ],
+   "text": [
+    "Đen mà không ăn tốt, đi Pháo 2 tiến 4.",
+    "Đỏ có Mã 5 tiến 3 nhảy ra, trung lộ và cánh phải cùng bị ép, Đỏ hơn rõ."
+   ],
+   "back": "Tốt đã húc vào mặt thì phải đón."
+  },
+  "32": {
+   "line": [
+    "d6g6",
+    "c5c4"
+   ],
+   "text": [
+    "Đỏ mà né đổi Xe, đi Xe 6 bình 3.",
+    "Đen có Tốt 3 tiến 1 ăn tốt rồi qua sông, Đen lại nhỉnh hơn một chút."
+   ],
+   "back": "Đổi thì cân, né thì thiệt."
+  },
+  "35": {
+   "line": [
+    "c7e6",
+    "c5d5"
+   ],
+   "text": [
+    "Đen mà giữ Tượng ở nhà, đi Mã 3 tiến 5.",
+    "Đỏ có Tốt 7 bình 6 lách sang ngang, con tốt ấy sống khỏe trên đất Đen."
+   ],
+   "back": "Cho nên ăn tốt vẫn là nước nên chọn."
+  },
+  "42": {
+   "line": [
+    "c2d4",
+    "h3c3"
+   ],
+   "text": [
+    "Đỏ mà chưa ăn Tượng, lên Mã 7 tiến 6.",
+    "Đen có Xe 8 bình 3 chặn mặt Xe đỏ, Tượng được cứu mà Đen còn nhỉnh hơn."
+   ],
+   "back": "Mồi tới miệng thì phải ăn cho kịp."
+  },
+  "47": {
+   "line": [
+    "g9e7",
+    "b5b7"
+   ],
+   "text": [
+    "Đen mà ăn Mã bằng Tượng, đi Tượng 7 tiến 5.",
+    "Đỏ có Xe 8 tiến 2, ăn khẩu Pháo đang đứng không ai đỡ, Đỏ hơn hẳn một quân lớn."
+   ],
+   "back": "Phải ăn bằng chính khẩu Pháo ấy mới thoát."
+  },
+  "49": {
+   "line": [
+    "c2i2",
+    "b5b9"
+   ],
+   "text": [
+    "Đen mà mải ăn Tượng, đi Xe 3 bình 9.",
+    "Đỏ có Xe 8 tiến 4 chiếu từ đáy, Xe Pháo phối hợp, Đen nguy ngay."
+   ],
+   "back": "Đang bị Pháo cắm vào nhà thì đừng đi ăn vặt."
+  }
+ },
  "pool": null,
  "pair": {
   "1": [
