@@ -73,7 +73,7 @@ class Rules(unittest.TestCase):
 
     def test_quiet_repetition_is_draw(self):
         # Sĩ Đen và Tượng Đỏ đi qua đi lại, không chiếu, không dọa quân nào
-        f = "4k4/4a4/9/9/9/9/9/9/9/2B1K4 w - - 0 1"
+        f = "4k4/4a4/9/9/9/9/9/9/9/2BK5 w - - 0 1"
         rows = []
         for m in ["c0a2", "e8d9", "a2c0", "d9e8"] * 3:
             r = dict(ply=len(rows) + 1, before=f, side=f.split()[1], check=False, move=m, after=step(f, m), capture=None)

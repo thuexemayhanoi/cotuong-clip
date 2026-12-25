@@ -89,12 +89,167 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "e4c5",
+  "80": "e0f0",
+  "75": "d4e2"
  },
- "windows": [],
- "branches": {},
- "pool": "101-21",
- "agree": false
+ "chapters": {
+  "0": "Nhìn như hết đường",
+  "2": "Quân số bằng nhau",
+  "9": "Ăn tốt, trả giá",
+  "14": "Hai Mã vòng nhau",
+  "25": "Hai Pháo nhìn nhau",
+  "31": "Đen lại có hy vọng",
+  "40": "Đỏ phản công",
+  "49": "Mã đỏ nằm máng",
+  "58": "Rút về giữ nhà",
+  "69": "Đổi quân chóng mặt",
+  "79": "Con tốt cuối cùng",
+  "84": "Mã đơn gặp Pháo",
+  "101": "Vì sao khó thắng",
+  "121": "Mã chui vào góc",
+  "135": "Nước chiếu cuối",
+  "145": "Lặp thế ba lần",
+  "158": "Cửa hòa ở đâu?"
+ },
+ "windows": [
+  [
+   1,
+   1
+  ],
+  [
+   9,
+   12
+  ],
+  [
+   52,
+   53
+  ],
+  [
+   73,
+   75
+  ],
+  [
+   79,
+   81
+  ],
+  [
+   124,
+   127
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "e4c5",
+    "e5d7"
+   ],
+   "text": [
+    "Đen mà đi nước khác, chẳng hạn Mã 5 thoái 3.",
+    "Mã đỏ nhảy vào cung, Mã 5 tiến 6, mượn thân mình làm ngòi, chiếu hết tức khắc!"
+   ],
+   "back": "Cho nên phải ăn đúng con Mã ấy."
+  },
+  "4": {
+   "line": [
+    "d5d3",
+    "e4c5"
+   ],
+   "text": [
+    "Đỏ mà không ăn tốt, đi Pháo 6 thoái 2.",
+    "Đen đáp Mã 5 thoái 3, con tốt biên còn nguyên, hai bên vẫn ngang nhau."
+   ],
+   "back": "Ăn được tốt mà không mất gì thì cứ ăn."
+  },
+  "10": {
+   "line": [
+    "e1f2",
+    "i7g5"
+   ],
+   "text": [
+    "Đỏ mà đi chậm, đi Sĩ 5 tiến 4.",
+    "Đen có Tượng 9 tiến 7, vá lại hàng phòng thủ, đòn chiếu kia mất hẳn sức."
+   ],
+   "back": "Đỏ chọn đánh ngay lúc Pháo đen đi vắng."
+  },
+  "12": {
+   "line": [
+    "d7b6",
+    "d6f5"
+   ],
+   "text": [
+    "Đỏ mà rút Mã về, đi Mã 6 thoái 8.",
+    "Đen có Mã 4 tiến 6, con Tượng còn nguyên, Đen lại thảnh thơi."
+   ],
+   "back": "Đã chiếu được kèm ăn quân thì không bỏ lỡ."
+  },
+  "42": {
+   "line": [
+    "e1f2",
+    "e7e8"
+   ],
+   "text": [
+    "Đỏ mà chưa chiếu, đi Sĩ 5 tiến 4.",
+    "Đen đáp Pháo 5 thoái 1, tránh trước mọi lời dọa."
+   ],
+   "back": "Chiếu trước để Tướng đen rời chỗ, rồi mới nhảy Mã."
+  },
+  "69": {
+   "line": [
+    "e4e6",
+    "e1f1"
+   ],
+   "text": [
+    "Đen mà chỉ rút Pháo, đi Pháo 5 thoái 2.",
+    "Đỏ có Pháo 5 bình 4, nhắm sang lộ có Tướng đen, Đen lại phải lo đỡ."
+   ],
+   "back": "Né đòn bằng nước chiếu thì được thêm một nhịp."
+  },
+  "74": {
+   "line": [
+    "e1a1",
+    "f3g3"
+   ],
+   "text": [
+    "Đỏ mà không ăn lại, đi Pháo 5 bình 9.",
+    "Đen chạy Tốt 6 bình 7, Đỏ mất không một con Sĩ."
+   ],
+   "back": "Phải ăn lại Pháo ngay."
+  },
+  "79": {
+   "line": [
+    "d4c2",
+    "d1f1"
+   ],
+   "text": [
+    "Đen mà chưa ăn Sĩ, đi Mã 4 tiến 3.",
+    "Đỏ có Pháo 6 bình 4, bắt luôn con tốt trong cung."
+   ],
+   "back": "Con tốt sớm muộn cũng mất, đổi được Sĩ là lời."
+  },
+  "80": {
+   "line": [
+    "e0f0",
+    "e1d1"
+   ],
+   "text": [
+    "Đỏ mà tránh sai, đi Tướng 5 bình 4.",
+    "Con tốt quay sang ăn luôn khẩu Pháo, Tốt 5 bình 4, và máy thấy Đỏ bị chiếu bí!"
+   ],
+   "back": "Một ô sai là đang hòa thành thua."
+  },
+  "124": {
+   "line": [
+    "f1e1",
+    "i0g1"
+   ],
+   "text": [
+    "Đỏ mà bỏ qua con Sĩ, đi Tướng 4 bình 5.",
+    "Đen có Mã 9 thoái 7, con Mã thoát khỏi góc, ván cờ vẫn ngang."
+   ],
+   "back": "Ăn thêm một con Sĩ cũng không đổi được kết cục."
+  }
+ },
+ "pool": "101-21"
 }

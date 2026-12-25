@@ -466,7 +466,7 @@ def deep(code, plies=None, threads=2):
     run = folder / f"deep{len(list(folder.glob('*.uci')))}.uci"
     with UCI(run, threads=threads, hash_mb=256) as engine:
         extra = [int(k) for k in data.get("alternatives", {})]
-        for n in plies or sorted(set(candidates(g, 36 if history_mode(g) else 24)) | set(extra)):
+        for n in plies or sorted(set(candidates(g, 36 if history_mode(g) else 15)) | set(extra)):
             path = folder / f"{n:03}.json"
             if path.exists():
                 continue
