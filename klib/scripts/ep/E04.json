@@ -8,10 +8,172 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "d8d9",
+  "141": "a3a9"
  },
- "windows": [],
- "branches": {}
+ "chapters": {
+  "0": "Mã ngồi góc cung",
+  "1": "Xe tránh, Mã chiếu",
+  "5": "Hơn quân ra đòn",
+  "11": "Chiếu ngang chưa đủ",
+  "17": "Pháo bay lên đáy",
+  "28": "Đổi Pháo lấy Mã",
+  "39": "Phá Tượng phá Sĩ",
+  "50": "Tốt đen sang sông",
+  "65": "Dọn sạch tốt",
+  "75": "Pháo vào trung lộ",
+  "87": "Tướng đen trơ trọi",
+  "95": "Tướng đỏ ra trận",
+  "111": "Tập hợp cả đội",
+  "119": "Nước nhẹ như không",
+  "131": "Đặt sẵn cái ngòi",
+  "138": "Thế thứ hai",
+  "141": "Chiếu dọc hay ngang?"
+ },
+ "windows": [
+  [
+   1,
+   3
+  ],
+  [
+   28,
+   31
+  ],
+  [
+   57,
+   57
+  ],
+  [
+   87,
+   87
+  ],
+  [
+   133,
+   137
+  ],
+  [
+   139,
+   141
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "d8d9",
+    "e9d9"
+   ],
+   "text": [
+    "Đỏ mà lao thẳng vào, đi Xe 6 tiến 1.",
+    "Đen có Tướng 5 bình 4 ăn luôn chiếc Xe, Mã giữ góc mà chẳng giữ được gì, Đỏ thua to."
+   ],
+   "back": "Xe phải tránh ra để nhường đường cho Mã."
+  },
+  "3": {
+   "line": [
+    "b8c8",
+    "g7i7"
+   ],
+   "text": [
+    "Đỏ mà quên bắt Xe, đi Xe 8 bình 7.",
+    "Đen có Xe 7 bình 9 thoát thân, hai Xe đen cùng sống, Đỏ từ hơn thành kém."
+   ],
+   "back": "Chiếu rút xong thì phải thu hoạch ngay."
+  },
+  "29": {
+   "line": [
+    "c8c7",
+    "i9d9"
+   ],
+   "text": [
+    "Đỏ mà chưa ăn Mã, đi Xe 7 thoái 1.",
+    "Đen có Xe 9 bình 4 nuốt khẩu Pháo trước, Đỏ vẫn hơn nhưng mất thêm công."
+   ],
+   "back": "Hai bên cùng có mồi thì ăn trước là lợi."
+  },
+  "43": {
+   "line": [
+    "c4a2",
+    "a4a3"
+   ],
+   "text": [
+    "Đỏ mà lo rút Tượng, đi Tượng 7 thoái 9.",
+    "Đen có Tốt 1 tiến 1 lao luôn qua sông, tốt biên bắt đầu đáng ngại."
+   ],
+   "back": "Đang có nước chiếu ép thì đừng nhường nhịp."
+  },
+  "57": {
+   "line": [
+    "a6a7",
+    "g5g4"
+   ],
+   "text": [
+    "Đỏ mà bỏ qua con Sĩ, đi Pháo 9 tiến 1.",
+    "Đen có Tốt 7 tiến 1 qua sông, có thêm một con tốt để gây rối."
+   ],
+   "back": "Bóc Sĩ lúc nào được thì bóc ngay."
+  },
+  "69": {
+   "line": [
+    "g4g5",
+    "c3d3"
+   ],
+   "text": [
+    "Đỏ mà chỉ nhích Xe 3 tiến 1.",
+    "Đen có Xe 3 bình 4 giữ ngay lộ sườn, cung đen lại kín thêm một mặt."
+   ],
+   "back": "Chiếu trước để Đen không kịp xếp nhà."
+  },
+  "106": {
+   "line": [
+    "g3d3",
+    "d2d3"
+   ],
+   "text": [
+    "Đen mà lấy Xe che, đi Xe 7 bình 4.",
+    "Đỏ có Xe 6 tiến 1 ăn luôn, máy thấy ngay đường chiếu bí."
+   ],
+   "back": "Cho nên Tướng đen phải tự chạy."
+  },
+  "116": {
+   "line": [
+    "c1c0",
+    "f1f0"
+   ],
+   "text": [
+    "Đen mà cố đẩy tốt, đi Tốt 3 tiến 1.",
+    "Đỏ có Pháo 4 thoái 1 về đáy, con tốt ấy hết đường, máy thấy chiếu bí."
+   ],
+   "back": "Tốt xuống đáy rồi thì chỉ còn đi ngang."
+  },
+  "126": {
+   "line": [
+    "d1d0",
+    "e0d0"
+   ],
+   "text": [
+    "Đen mà xông xuống tận đáy, đi Xe 4 tiến 1.",
+    "Đỏ có Tướng 5 bình 6, Tướng tự tay ăn Xe, Đen thua còn nhanh hơn."
+   ],
+   "back": "Đằng nào cũng hết, chỉ là sớm hay muộn."
+  },
+  "141": {
+   "line": [
+    "a3a9",
+    "e8c9"
+   ],
+   "text": [
+    "Giờ thử chiếu ngang xem, Xe 9 tiến 6.",
+    "Đen có Mã 5 thoái 3 nhảy về che, hết chiếu, và Đỏ quay ra kém hẳn!"
+   ],
+   "back": "Cùng một chiếc Xe, chiếu dọc thì thắng, chiếu ngang thì thua."
+  }
+ },
+ "more": [
+  {
+   "source": "e04b",
+   "fen": "4ka3/4n4/4b4/8p/2p3N2/9/R7P/4B2c1/4A2r1/3AK4 w - - 0 1",
+   "opening": "một thế khác do kênh tự soạn, Mã Đỏ sắp nhảy vào góc cung, đến lượt Đỏ đi"
+  }
+ ]
 }
