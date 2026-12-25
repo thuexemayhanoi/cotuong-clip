@@ -1,11 +1,11 @@
 0|A|Pháo đỏ ở giữa, tốt đi trước, Mã nấp ngay phía sau. Đen có nên đổi Pháo sớm để dập ngọn lửa này không?
 0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, khai cuộc Pháo đầu Mã đội.
 0|B|Mã nấp sau tốt như mũi giáo giấu trong tay áo!
-1|B|Pháo 2 tiến 4, Huyền Cơ không đổi Pháo, mà phóng thẳng khẩu Pháo sang đất Đỏ!
+1|B|Pháo 2 tiến 4, Huyền Cơ phóng thẳng một khẩu Pháo sang đất Đỏ!
 1|A|Mã đội là thế này, tốt giữa tiến lên, Mã đứng ngay dưới tốt, Pháo nằm dưới Mã, ba quân dồn một lộ.
-1|A|Cách dập lửa mà nhiều người nghĩ tới đầu tiên là đưa Pháo vào giữa, mời đổi cho nguội.
-1|A|Nhưng đổi Pháo rồi thì con Mã đỏ vẫn còn nguyên ở chỗ đẹp, lửa bớt chứ chưa tắt.
-1|A|Huyền Cơ chọn cách khác, bắn vào cái gốc, mượn con tốt đỏ làm ngòi để nhắm chính con Mã đội.
+1|A|Khẩu Pháo ấy mượn con tốt đỏ làm ngòi, nhắm thẳng vào Mã đội, tức là Đen muốn đổi Pháo lấy Mã lúc nào cũng được.
+1|A|Đổi ngay thì Đỏ bớt một quân tấn công, nhưng có dập được lửa thật không, lát nữa máy sẽ trả lời.
+1|A|Điều chắc chắn là Đen đã tìm đúng gốc, vì cả thế trận của Đỏ đứng được là nhờ con Mã ấy.
 1|B|Muốn dập lửa thì tát nước vào củi, đừng tát vào khói!
 2|A|Mã 8 tiến 7, Đỏ lên con Mã kia để đỡ, hai Mã dựa lưng vào nhau.
 2|A|Đỡ như vậy là đúng, nhưng con Mã ấy giờ bị cột chân, bỏ đi là con Mã giữa hết người trông.
@@ -196,7 +196,7 @@
 92|B|Cánh cửa cuối cùng khép lại rất khẽ!
 93|B|Mã 5 tiến 4, Mã đen canh nốt hai ô còn lại, Tướng đỏ không còn nước nào hợp lệ, hết cờ!
 93|A|Trong cờ tướng, tới lượt mình mà không còn nước đi hợp lệ thì cũng là thua, không cần phải đang bị chiếu.
-93|A|Trả lời câu hỏi đầu phim. Đổi Pháo sớm thì lửa bớt nóng, nhưng con Mã đội vẫn còn đường đi.
+93|A|Trả lời câu hỏi đầu phim. Đổi Pháo lấy Mã đội ngay thì con Mã kia nhảy lên thế chỗ, lửa vẫn còn đó.
 93|A|Cách của Huyền Cơ là trói con Mã trước, để Đỏ tự lao lên trong khi nhà còn trống.
 93|A|Rồi tới lúc hơn quân, đổi Pháo mới thật sự là gáo nước cuối cùng.
 93|A|Còn nếu chư vị thích chơi Mã đội, hãy nhớ đưa đủ hai Xe ra trước khi thí tốt giữa.

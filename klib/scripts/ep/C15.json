@@ -15,11 +15,49 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "c6c5"
  },
- "windows": [],
+ "chapters": {
+  "0": "Một chìa hai chuồng",
+  "1": "Vì sao Tốt 7",
+  "7": "Mời đổi Xe",
+  "13": "Pháo rình đáy",
+  "19": "Mã ra bờ sông",
+  "25": "Hết sạch chiến xa",
+  "30": "Bốn khẩu Pháo đấu",
+  "39": "Con Mã đi vòng",
+  "46": "Tốt 3 làm ngòi",
+  "51": "Mã thứ hai thoát",
+  "55": "Tốt 3 lên tiếng",
+  "61": "Mã vào hông cung",
+  "69": "Đổi Mã giữa trận",
+  "73": "Tốt 7 sang sông",
+  "84": "Hai Mã dò nhau",
+  "100": "Tốt 3 hay Tốt 7?"
+ },
+ "windows": [
+  [
+   8,
+   9
+  ],
+  [
+   26,
+   31
+  ],
+  [
+   33,
+   34
+  ],
+  [
+   61,
+   65
+  ],
+  [
+   69,
+   70
+  ]
+ ],
  "branches": {},
  "pool": null,
  "pair": {
