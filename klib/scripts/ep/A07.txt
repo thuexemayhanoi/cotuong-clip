@@ -90,6 +90,7 @@
 48|A|Xe đỏ lên đứng ở hàng giữa, mong chặn được con Mã nào định nhảy xuống.
 49|B|Xe 3 tiến 1, chiếu, đuổi Tướng đỏ lên bậc hai cho dễ đánh.
 50|A|Từ đây, máy đã nhìn thấy đường chiếu hết cho Đen.
+50|B|Ngai vàng chông chênh trên bậc hai, gió bốn bề đều là gươm giáo!
 51|B|Mã 6 thoái 8, Mã đen lùi một bước, đứng rình bên sườn cung.
 52|A|Nhưng một Xe chỉ canh được một cột một hàng, còn Mã thì nhảy chéo, canh kiểu gì cũng hở.
 53|B|Mã 3 tiến 4, con Mã thứ hai cũng phi xuống, song Mã cùng khép vòng vây!
@@ -152,6 +153,7 @@
 97|B|Xe 4 bình 5, Đỏ ăn lại, lại kèm thêm một nhát chiếu.
 97|A|Mỗi bên còn 1 xe, Đỏ có thêm 1 pháo, Đen có thêm 1 mã, thế cờ lắng hẳn xuống.
 97|C|Hai chiếc Xe cùng ngã xuống, chiến trường bỗng rộng thênh thang!
+98|A|Đen khép Sĩ, giữ nhà, chờ dịp gỡ nốt khẩu Pháo còn lại của Đỏ.
 99|A|Xe đỏ sang cánh trái rồi lại vào giữa, dò xem cung Đen có kẽ hở nào không.
 101|A|Đỏ chiếu, Đen lên Sĩ, Đỏ đi chỗ khác, Đen hạ Sĩ, cứ thế qua lại.
 103|B|Xe 5 bình 2, Đỏ quay sang bắt con Mã đen đang nấp ở góc.
@@ -163,6 +165,7 @@
 110|B|Đen tranh thủ thúc con tốt biên tiến lên một bước.
 111|B|Xe 9 tiến 2, Đỏ gỡ lại đúng một con tốt.
 111|A|Đỏ còn 2 tốt, Đen còn 1 tốt, nhưng hai Sĩ mỗi bên vẫn đứng vững.
+113|A|Con tốt đỏ bên trái cũng nhích lên, hai bên đua nhau từng bước nhỏ.
 114|A|Con tốt đen đi tới sát hàng dưới, con tốt đỏ đứng gần cung bên kia, bên nào cũng có một mối lo.
 116|A|Đen cũng dòm con tốt đỏ bên trái, còn Đỏ thì giữ nó từ xa.
 118|B|Xe 1 bình 5, Đen chiếu vào giữa, Sĩ đỏ bước lên che, chuyện nhỏ như không.
