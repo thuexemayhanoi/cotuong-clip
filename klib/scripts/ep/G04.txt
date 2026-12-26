@@ -24,6 +24,7 @@
 5|A|Mã đổi Pháo. Mỗi bên một món không ai giữ, mỗi bên lấy món của mình.
 5|B|Hai bên cùng thò tay vào chạn, mỗi đứa ôm một con cá!
 5|A|Giờ thì trên bàn không còn khẩu Pháo nào của Đỏ. Cái bẫy đầu phim chính thức dẹp tiệm.
+5|C|Nòng súng đỏ gãy gập, khói xám bốc lên từng cuộn!
 6|A|Xe 6 bình 8, Xe đỏ sang ngang dọa Xe đen. Nhưng nó đi rồi, con Mã đỏ giữa kia có còn ai đỡ?
 6|A|Mã ấy đang nằm trong tầm chiếc Xe đen thứ hai. Đỏ đang nhử đấy.
 6|A|Một nước dọa Xe, một quân hở để dụ. Giống hệt đầu phim, chỉ đổi con cá.
@@ -125,6 +126,7 @@
 49|C|Kỵ Binh Hai Ngả! Mã 6 tiến 4, vó sắt đen giẫm ngay thềm cung, chiếu!
 49|A|Một chân dọa Tướng, một chân dọa Tượng góc. Đỏ chỉ cứu được một.
 49|C|Nền gạch cung đỏ nứt toác theo từng dấu móng!
+49|C|Lính gác đỏ dạt hai bên, giáo rơi loảng xoảng!
 50|B|Tướng 5 tiến 1, Tướng đỏ leo lên một bậc.
 50|A|Tướng né, nhưng Tượng góc thì vẫn đứng chịu trận. Nhìn coi Đen có nhào vô ăn liền không.
 51|A|Xe 4 bình 6. Đen chưa ăn Tượng vội! Xe đen dời sang dọa con Sĩ trước.
@@ -140,6 +142,7 @@
 55|C|Mã 3 thoái 4! Lại nhảy về đúng chỗ cũ, chiếu tiếp!
 55|C|Tiếng vó dội hai vách tường, nghe như cả đoàn!
 56|B|Tướng 5 bình 6, Tướng đỏ né ra cánh.
+56|C|Vua đỏ trượt chân, áo choàng quẹt một vệt bụi dài!
 57|C|Xe 6 tiến 1! Đao đen hất tung con Sĩ trên cao!
 57|A|Sĩ này lúc nãy có ai đỡ không? Không. Lúc nãy bận chiếu, giờ rảnh mới nhặt.
 57|A|Tượng, rồi Sĩ. Hai món rơi trong năm lượt, vì Xe đỏ đi xa nhà.

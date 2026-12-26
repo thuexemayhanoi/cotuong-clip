@@ -110,6 +110,73 @@
    97
   ]
  ],
- "branches": {},
+ "branches": {
+  "1": {
+   "line": [
+    "d1d8",
+    "c2c9"
+   ],
+   "text": [
+    "Đây, thử ăn cho bạn coi. Xe 4 thoái 7, chiếc Xe đỏ nằm gọn trong tay. Pháo 7 tiến 7, Pháo đỏ bắn xuống đáy.",
+    "Chiếu bí luôn! Mã đỏ canh hết đường chạy, quân Đen đầy bàn mà không ai cứu kịp."
+   ],
+   "back": "Một miếng cá khô, đổi cả ván cờ. Quay về, coi Đen khôn cỡ nào."
+  },
+  "7": {
+   "line": [
+    "e8c7",
+    "e7c8"
+   ],
+   "text": [
+    "Đen mà không dám ăn, Mã 5 tiến 3 né đi. Mã 5 tiến 7, con Mã đỏ được tha liền nhảy vào sát cung.",
+    "Máy đang chấm Đen hơn nhiều, quay ngược sang Đỏ hơn hai con tốt."
+   ],
+   "back": "Sợ bẫy quá cũng thua. Bẫy mà lời thì vẫn cứ ăn. Trở lại ván."
+  },
+  "19": {
+   "line": [
+    "e8g9",
+    "c6c5"
+   ],
+   "text": [
+    "Nếu Đen lo cất Mã trước, Mã 5 thoái 7. Xe 7 thoái 1, Đỏ lượm con tốt vừa chạy.",
+    "Đen vẫn hơn, chỉ ít hơn một chút xíu. Hai đường đều tốt, máy chọn đường no bụng hơn."
+   ],
+   "back": "Không phải lúc nào cũng có một đáp án duy nhất. Về bàn chính."
+  },
+  "46": {
+   "line": [
+    "c6f6",
+    "e5g4"
+   ],
+   "text": [
+    "Đỏ thôi ăn tốt, đưa Xe về giữ nhà, Xe 7 bình 4. Mã 5 tiến 7, Đen quay sang ăn luôn con Tượng bờ sông.",
+    "Con Tượng ấy cũng đứng một mình, không ai đỡ. Đằng nào Đỏ cũng mất một món."
+   ],
+   "back": "Vậy là Đỏ không quên hỏi, chỉ là hết câu trả lời đẹp. Quay lại."
+  },
+  "53": {
+   "line": [
+    "f3f2",
+    "h5h9"
+   ],
+   "text": [
+    "Đen đổi thứ tự, Xe 6 tiến 1 ăn Sĩ trước. Xe 2 tiến 4, Xe đỏ được một nhịp, phóng lên đáy.",
+    "Phần hơn của Đen rơi mất gần nửa. Ăn Tượng thì có chiếu kèm, ăn Sĩ thì không."
+   ],
+   "back": "Hai món cùng hở, lấy món có tiếng chiếu trước. Về ván thật."
+  },
+  "73": {
+   "line": [
+    "c1b1",
+    "d0e0"
+   ],
+   "text": [
+    "Đen lo cứu con tốt, Tốt 3 bình 2. Tướng đỏ tranh thủ vào giữa, Tướng 6 bình 5.",
+    "Vẫn thắng, nhưng chậm lại thấy rõ. Giữ một đồng, lỡ mất chuyến tàu."
+   ],
+   "back": "Đen chọn bỏ tốt để dọa Tượng. Coi tiếp."
+  }
+ },
  "pool": "101-10"
 }
