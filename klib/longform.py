@@ -816,6 +816,9 @@ def build(code):
     pauses = {int(k): int(v) for k, v in data.get("pauses", {}).items()}
     pace = {int(k): v for k, v in (data.get("pace") or {}).get("classes", {}).items()}
     limits = pace_range(data)
+    # "files": viền số lộ quanh bàn suốt tập. "flip": [[lượt, câu], …] mỗi mục là một lần xoay bàn 180 độ từ câu đó.
+    turns, flip = {tuple(x) for x in data.get("flip", [])}, False
+    view = lambda c: c.update({k: True for k, on in (("files", data.get("files")), ("flip", flip)) if on})
     scenes = []
     for r in [dict(ply=0, after=g["start"])] + rows:
         n = r["ply"]
@@ -825,6 +828,7 @@ def build(code):
             c = cue(r["before"], "", n - 1, title, "", "", "pause")
             c.update(slot=pauses[n] * 30, pause=pauses[n])
             tag(c, n, "A", windows, bounds=edges)
+            view(c)
             scenes.append(c)
         if n in branches:
             b = branches[n]
@@ -834,6 +838,7 @@ def build(code):
                 c = cue(f, m, n - 1, "Nếu đổi nước", screen(f, m), spoken(t), "variation")
                 c.update(root=r["before"], proof=record["cache_key"])
                 tag(c, n, "A", windows, bounds=edges)
+                view(c)
                 scenes.append(c)
                 f = c["after"]
             c = cue(r["before"], "", n - 1, "Trở về ván chính", r["move"][:2], spoken(b["back"]), "return")
@@ -844,11 +849,14 @@ def build(code):
                 labels=[k for k, m in pairs if scores[m][0] == "cp"],
             )
             tag(c, n, "A", windows, bounds=edges)
+            view(c)
             scenes.append(c)
         first = len(scenes)
         for j, (t, tone, art) in enumerate(narration[n] or [("", None, None)]):
             c = segment(r, title, t, n and not j, "")
             tag(c, n, tone or "A", windows, art, bounds=edges)
+            flip ^= (n, j + 1) in turns
+            view(c)
             sq = data.get("hints", {}).get(str(n), {}).get(str(j + 1))
             if sq:  # tô ô đi được (vòng xanh) và ô sai luật (dấu cấm đỏ), không phải nước của kỳ phổ
                 require(not c["move"], ("Chỉ tô ô ở câu không có nước đi", n, j + 1))
@@ -877,7 +885,7 @@ def build(code):
 def validate(plan, g=None):
     """Đối chiếu bản dựng với hồ sơ tập (gọi từ mix.validate)."""
     expected = json.loads(json.dumps(build(plan["episode"])))
-    keys = ("ply", "move", "kind", "text", "tone", "role", "theme", "art", "root", "comparison", "labels", "cam")
+    keys = ("ply", "move", "kind", "text", "tone", "role", "theme", "art", "root", "comparison", "labels", "cam", "files", "flip")
     for a, b in zip(plan["scenes"], expected["scenes"], strict=True):
         require(all(a.get(k) == b.get(k) for k in keys), ("Sai lời, mã hoặc nhạc", a.get("ply")))
         if a["text"]:

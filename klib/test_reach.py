@@ -13,3 +13,10 @@ def test_knight_between_kings_has_no_move():
 
 def test_elephant_eye():
     assert reach("6PP1/4k4/4b4/1P7/9/9/9/9/9/3K5 b - - 0 1", "e7") == (["c5", "c9", "g5", "g9"], [])
+
+
+def test_turned_board_puts_black_at_the_bottom():
+    from klib.studio import turned
+
+    assert [turned(dict(flip=True))(q) for q in ("e9", "a0", "h7e7"[:2])] == ["e0", "i9", "b2"]
+    assert turned({})("h7e7") == "h7"

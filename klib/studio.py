@@ -381,7 +381,7 @@ def banner(plan, c, *, show_caption=True):
     if c.get("root") and var:
         panel = jade.copy()
         for k, piece in board(c["root"]).items():
-            drop(panel, pos(k), piece)
+            drop(panel, pos(turned(c)(k)), piece)
         im.paste(panel.resize((420, 465), Image.Resampling.LANCZOS), (58, 172))
         d.rectangle((35, 114, 500, 165), fill=DARK)
         label(d, 268, 139, "THẾ GỐC", 30, gold)
@@ -409,22 +409,47 @@ def forbid(d, sq):
         d.line((x - 17, y - 17, x + 17, y + 17), col, w)
 
 
+def turned(c):
+    """Ô trên màn hình của một ô bàn cờ: xoay 180 độ khi cảnh nhìn từ phía Đen."""
+    return (lambda q: chr(202 - ord(q[0])) + str(9 - int(q[1]))) if c.get("flip") else (lambda q: q[:2])
+
+
+def numbered(im, flip):
+    """Thu bàn 92% rồi ghi số lộ ngoài viền. Mỗi bên đếm từ tay phải mình nên cạnh dưới luôn là 9…1, cạnh trên 1…9."""
+    out = Image.new("RGB", im.size, "#0b1720")
+    out.paste(im.resize((768, 850), Image.Resampling.LANCZOS), (36, 40))
+    d = ImageDraw.Draw(out)
+    for k in range(9):
+        x = 36 + (60 + 90 * k) * 768 // 840
+        label(d, x, 20, str(k + 1), 34, COL[not flip], 1)
+        label(d, x, 909, str(9 - k), 34, COL[flip], 1)
+    return out
+
+
 def table(c):
+    at = turned(c)
+    draw = layout(c, at)
+    if not c.get("files"):
+        return draw
+    return lambda h: numbered(draw(h), bool(c.get("flip")))
+
+
+def layout(c, at_):
     grid = board(c["after"])
     m = c["move"]
     plate = jade.copy()
     for k, p in grid.items():
         if m and k == m[2:]:
             continue
-        drop(plate, pos(k), p)
+        drop(plate, pos(at_(k)), p)
     color = BRANCH if c["kind"] == "variation" else "#fff281"
 
     def at(h):
         im = plate.copy()
         d = ImageDraw.Draw(im)
         if m:
-            x, y = pos(m)
-            u, v = pos(m[2:])
+            x, y = pos(at_(m))
+            u, v = pos(at_(m[2:]))
             dx, dy = u - x, v - y
             L = math.hypot(dx, dy)
             t = (1 - math.cos(math.pi * min(1, max(0, (h - 2) / (HIT - 2))))) / 2
@@ -436,7 +461,7 @@ def table(c):
                 for k in range(0, int((L - 42) * t), 20):
                     if any(
                         math.hypot(
-                            x + dx * (k + 5) / L - pos(q)[0], y + dy * (k + 5) / L - pos(q)[1]
+                            x + dx * (k + 5) / L - pos(at_(q))[0], y + dy * (k + 5) / L - pos(at_(q))[1]
                         )
                         < 39
                         for q in grid
@@ -461,17 +486,17 @@ def table(c):
                     ],
                     fill=color,
                 )
-                mark(d, m[2:], color)
+                mark(d, at_(m[2:]), color)
                 if h < HIT + 10:
-                    mark(d, m[2:], color, 43 + 2 * (h - HIT))
+                    mark(d, at_(m[2:]), color, 43 + 2 * (h - HIT))
                 if c["check"]:
                     king = "K" if c["after"].split()[1] == "w" else "k"
-                    mark(d, next(k for k, p in grid.items() if p == king), "#ff422e")
+                    mark(d, at_(next(k for k, p in grid.items() if p == king)), "#ff422e")
         if not m or h >= HIT:
             for sq in c["marks"]:
-                mark(d, sq, "#74fff3")
+                mark(d, at_(sq), "#74fff3")
             for sq in c.get("cam", ()):
-                forbid(d, sq)
+                forbid(d, at_(sq))
         if c["kind"] == "variation":
             d.rectangle((2, 2, 837, 927), outline=BRANCH, width=7)
         return im
