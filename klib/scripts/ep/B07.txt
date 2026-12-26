@@ -2,7 +2,7 @@
 0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen. Bốn đề độc lập do kênh tự soạn, đi thành hai cặp.
 0|B|Ông thợ may cài lệch đúng một nút, cả vạt áo méo xệch!
 0|A|Đề thứ nhất. Đỏ có Xe với hai Pháo. Nhìn con tốt đen ở góc dưới bên phải, nhớ kỹ nó đứng cột nào.
-1|A|Xe 9 tiến 2, chiếu ngang hàng đáy. Đen chỉ có 1 cách, Tướng bước xuống.
+1|B|Xe 9 tiến 2, chiếu ngang hàng đáy. Đen chỉ có 1 cách, Tướng bước xuống.
 1|A|Mở màn đơn giản. Đuổi Tướng ra khỏi góc, cho nó đứng vào đúng hàng mà Pháo mình muốn bắn.
 1|B|Đo vai, đo cổ, đường kéo đầu tiên bao giờ cũng thẳng!
 1|A|Đen cũng có Xe với Pháo rình sẵn dưới nhà Đỏ. Nên Đỏ không được dừng chiếu nước nào.
@@ -15,7 +15,7 @@
 3|C|Khói kéo thành một vệt dài, sân thành rung bần bật!
 3|A|Đen có bốn cách đỡ, máy tính hết rồi, cách nào cũng chỉ thêm được một hai nước.
 3|C|Tiếng nổ dội ngược từ vách thành bên kia!
-4|A|Sĩ 5 thoái 4, Đen rút ngòi. Hết ngòi thì Pháo câm, đỡ vậy là khéo.
+4|B|Sĩ 5 thoái 4, Đen rút ngòi. Hết ngòi thì Pháo câm, đỡ vậy là khéo.
 4|B|Đen rút một cây kim, tà áo sổ ra hết!
 4|A|Bạn mà ngồi ghế Đỏ, lúc này nghĩ gì? Pháo câm rồi, hay Pháo chỉ đang chờ người tới phụ?
 5|C|Pháo 3 tiến 4! Khẩu thứ hai lao lên chồng ngay trước khẩu thứ nhất, chiếu tiếp!
@@ -38,7 +38,7 @@
 8|A|Đây là một đề khác hẳn, đừng đem lời giải cũ ra chép. Bạn thử tìm coi, nước thứ hai giờ còn đi được không?
 8|B|Khách khác tới, đưa đúng xấp vải đó, đòi may y như vậy!
 8|A|Cách làm đúng là kiểm lại từng nước cũ. Nước một được không, nước hai được không. Gãy ở đâu thì tính lại từ đó.
-9|A|Xe 9 tiến 2, nước đầu thì vẫn y như cũ. Vẫn chiếu, Đen vẫn chỉ có 1 cách.
+9|B|Xe 9 tiến 2, nước đầu thì vẫn y như cũ. Vẫn chiếu, Đen vẫn chỉ có 1 cách.
 9|A|Máy không thấy chiếu bí nữa. Điểm nghiêng về Đen, dù Đỏ đang là người chiếu.
 9|B|Đường kéo đầu tiên vẫn thẳng, ông thợ vẫn huýt sáo!
 9|A|Người chơi thuộc lòng đề trước sẽ thấy yên tâm ở đây. Nước đầu trùng, Đen cũng trả lời trùng.
@@ -50,7 +50,7 @@
 11|A|Một nhịp nghe nhỏ. Mà trong thế hai bên cùng tấn công, một nhịp là đổi người cầm dao.
 11|B|Tháo nút ra cài lại, khách đã đứng dậy đi mất!
 11|A|Bước ngang sang cột này để làm gì? Để tìm đường phóng lên bằng lối khác. Ý thì đúng, mà chậm một nước.
-12|A|Pháo 9 bình 5, Đen chụp liền. Pháo đen vào giữa, nhảy qua Tượng đỏ mà chiếu.
+12|B|Pháo 9 bình 5, Đen chụp liền. Pháo đen vào giữa, nhảy qua Tượng đỏ mà chiếu.
 12|A|Khẩu Pháo đen ấy ở đề trước cũng đứng y chỗ đó. Chỉ là nó không bao giờ tới lượt.
 12|A|Đỏ có năm cách đỡ, mà cách nào cũng làm rối đội hình của mình. Đang đánh mà phải quay về đỡ là gãy nhịp.
 12|B|Khách nổi nóng, đập bàn cái rầm, thước dây rớt xuống đất!
@@ -59,7 +59,7 @@
 14|A|Xe 7 bình 5, Xe đen dồn vào lộ giữa. Bây giờ người bị đè là Đỏ.
 14|B|Cái kéo đổi tay, giờ khách cắt áo thợ!
 14|A|Xe đen vào giữa thì ngó luôn cả Pháo lẫn Tượng của Đỏ. Một nước, hai món nằm trong tầm.
-15|A|Pháo 4 tiến 8, Đỏ vẫn cố bài cũ, đi vòng qua cột bên. Chiếu được, mà trễ.
+15|B|Pháo 4 tiến 8, Đỏ vẫn cố bài cũ, đi vòng qua cột bên. Chiếu được, mà trễ.
 15|B|Chạy vòng cửa sau thì cửa sau cũng có người đứng!
 16|B|Sĩ 5 thoái 4, Đen lại rút ngòi như lần trước.
 16|A|Lần trước tới đây Đỏ có khẩu thứ hai chồng lên. Lần này khẩu ấy đang kẹt giữa nhà mình.
@@ -82,7 +82,7 @@
 24|A|Đen không vội gì. Nó biết đối thủ đang đi vòng tròn, còn mình thì đã có Xe Pháo đứng sẵn chỗ tốt.
 25|B|Xe 9 thoái 1, vẫn hai ô ấy.
 25|A|Lặp nữa là phạm luật chiếu dai. Đỏ biết, nên sắp phải đổi bài.
-26|A|Tướng 4 thoái 1. Đỏ chiếu hoài mà không thêm được ai. Một chiếc Xe đi một mình thì chỉ là chơi rượt bắt.
+26|B|Tướng 4 thoái 1. Đỏ chiếu hoài mà không thêm được ai. Một chiếc Xe đi một mình thì chỉ là chơi rượt bắt.
 27|B|Xe 9 thoái 2, Xe đỏ quay xuống dí khẩu Pháo đen ở giữa.
 27|A|Đây là hy vọng cuối. Bắt được khẩu Pháo giữa thì Tướng đỏ mới thở được.
 28|A|Xe 5 bình 4. Xe đen bước ra khỏi lộ giữa, vậy mà lại là chiếu. Xe đi, Pháo sau lưng hiện ra.
@@ -105,7 +105,7 @@
 34|C|Đao đen rít qua gấu áo vua đỏ!
 35|B|Tướng 5 thoái 1, lùi về đáy.
 35|B|Đường chỉ bung từ cổ xuống tới gấu áo!
-36|A|Tốt 7 bình 6. Con tốt vào tới cung Đỏ. Cả ván nó đi có hai bước, mà bước nào cũng đúng lúc.
+36|B|Tốt 7 bình 6. Con tốt vào tới cung Đỏ. Cả ván nó đi có hai bước, mà bước nào cũng đúng lúc.
 36|A|Xe với tốt đen, mỗi đứa kẹp một bên Tướng. Thêm một nước nữa là bí.
 36|B|Cái nút nhỏ xíu, giờ thành cái then cài cửa!
 37|A|Xe 5 tiến 3, Đỏ liều đưa Xe vào miệng Tướng đen, mong kéo dài.
@@ -134,7 +134,7 @@
 47|B|Lần này cái nút nằm ngay giữa ngực áo!
 47|A|Tướng đen đứng ở cột nào? Cột ấy từ trên xuống dưới có trống không? Trả lời xong là ra nước đầu.
 47|A|Đen thì đang dọa gì? Tốt với Pháo đã kề sát Tướng đỏ. Đỏ chậm một nhịp là tới lượt Đen ra đòn.
-48|A|Xe 9 bình 6, chiếu dọc từ đáy nhà mình. Đen có ba cách đỡ.
+48|B|Xe 9 bình 6, chiếu dọc từ đáy nhà mình. Đen có ba cách đỡ.
 48|A|Xe này đang bị Xe đen nhìn dọc theo biên, nên bước ra vừa chiếu vừa thoát. Hai việc một nước.
 48|B|Kéo một đường thẳng từ gấu lên cổ, không vấp!
 49|A|Tốt 5 bình 4, Đen lấy chính con tốt ấy ra chắn. Nó bước sang đúng cột Xe.
@@ -164,7 +164,7 @@
 55|A|Còn bây giờ nó đứng sẵn ở đó. Xe đỏ sang cột ấy thì chỉ là đi dạo, không còn là chiếu.
 55|B|Vẫn cái nút đó, cài trước một nhịp là thành áo khác!
 55|A|Bạn thử nhẩm coi. Nếu cứ nhắm mắt chép lại nước cũ thì Đỏ sẽ mất gì?
-56|A|Xe 9 tiến 7. Không chiếu được, Đỏ đành ăn Xe đen, đổi Xe cho yên.
+56|B|Xe 9 tiến 7. Không chiếu được, Đỏ đành ăn Xe đen, đổi Xe cho yên.
 56|A|Vì nếu không đổi, chiếc Xe đen kia đang nhìn thẳng xuống Xe đỏ. Ai ăn trước người đó đỡ lo.
 56|B|Thấy nút lệch thì tháo ra may lại, đừng ráng kéo!
 57|B|Tượng 3 tiến 1, voi đen ăn lại Xe.
@@ -187,7 +187,7 @@
 69|A|Hai bên giữ rất sạch. Đỏ không ham bắt tốt, Đen không ham đưa tốt vào chỗ chết.
 70|B|Tượng 3 tiến 5, Đỏ dựng Tượng giữa.
 71|B|Kim chỉ rì rì, mưa rơi lách tách ngoài hiên!
-73|A|Pháo 7 bình 5. Pháo với tốt mà muốn thắng Mã với một Sĩ một Tượng, thì con tốt phải sống trong cung. Mã đỏ canh đúng chỗ đó.
+73|B|Pháo 7 bình 5. Pháo với tốt mà muốn thắng Mã với một Sĩ một Tượng, thì con tốt phải sống trong cung. Mã đỏ canh đúng chỗ đó.
 74|A|Mã với Tướng đỏ chia nhau canh. Tốt vào ô nào thì cũng có một trong hai người ngó tới.
 76|B|Mã 4 tiến 6, Mã đỏ đi vòng lại chỗ tốt.
 77|B|Ông thợ nhấp ngụm trà nguội, khách ngáp một cái!
@@ -211,7 +211,7 @@
 101|B|Lấy thước đo lại, đo hai lần rồi hãy cắt một lần!
 102|A|Thấy có một quân lạ đứng trên đường ấy, dù chỉ là con tốt, thì coi như đề mới.
 104|B|Đèn dầu cạn, ông thợ dụi mắt, xỏ lại cây kim cuối!
-105|A|Tốt 3 bình 2, hai bên thỏa thuận hòa. Đề thứ ba thắng, đề thứ tư hòa.
+105|B|Tốt 3 bình 2, hai bên thỏa thuận hòa. Đề thứ ba thắng, đề thứ tư hòa.
 105|A|Bốn đề, hai ô tốt. Thắng, thua, thắng, hòa.
 105|B|Ông thợ may tháo kính, dặn khách, soi gương trước khi ra đường nghe!
 105|A|Bạn từng chép nguyên đòn trong sách ra bàn rồi bị phản đòn chưa? Kể nghe thử, lệch ở quân nào.

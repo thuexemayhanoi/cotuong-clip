@@ -66,5 +66,72 @@
    54
   ]
  ],
- "branches": {}
+ "branches": {
+  "1": {
+   "line": [
+    "h0h8",
+    "i5e5"
+   ],
+   "text": [
+    "Thử đảo thứ tự, Pháo 2 tiến 8 phóng lên trước. Đen rảnh tay chiếu ngược liền, Pháo 9 bình 5.",
+    "Tướng chưa bị đuổi vào hàng ấy thì phát Pháo kia chưa phải là chiếu. Vẫn hơn, mà hết chiếu bí."
+   ],
+   "back": "Thứ tự cũng là một phần của lời giải. Quay về bàn chính."
+  },
+  "9": {
+   "line": [
+    "h0f0",
+    "i5e5"
+   ],
+   "text": [
+    "Hay là dời Pháo trước cho chắc, Pháo 2 bình 4. Đen vẫn y bài đó, Pháo 9 bình 5 chiếu giữa.",
+    "Máy chấm hai đường suýt soát, đường nào Đỏ cũng kém. Con tốt chắn một ô mà không có thuốc chữa."
+   ],
+   "back": "Đành đi nước tốt nhất trong mấy nước dở. Trở lại."
+  },
+  "30": {
+   "line": [
+    "d3d4",
+    "a5a8"
+   ],
+   "text": [
+    "Đen mà rụt tay, Xe 4 thoái 1 không ăn Sĩ. Đỏ có thêm một nhịp, Xe 9 tiến 3 chiếu lấy lại.",
+    "Vẫn hơn, nhưng hết đường bí. Con Sĩ duy nhất đó là cánh cửa cuối, phải đập liền."
+   ],
+   "back": "Đen đập. Về bàn chính."
+  },
+  "34": {
+   "line": [
+    "d2d3",
+    "e5f5"
+   ],
+   "text": [
+    "Đen mà lùi nhầm, Xe 4 thoái 1. Đỏ kịp đưa Xe về cứu, Xe 5 bình 4 canh luôn con tốt.",
+    "Từ chỗ sắp chiếu bí, Đen rớt xuống kém. Người thắng cũng chỉ hơn người thua đúng một ô."
+   ],
+   "back": "May cho Đen là nó tiến chứ không lùi. Về ván."
+  },
+  "52": {
+   "line": [
+    "e7d5",
+    "d9e9"
+   ],
+   "text": [
+    "Đỏ thử khoan ăn Xe, Mã 5 thoái 6 nhảy ra cho đẹp. Tướng 4 bình 5, Tướng đen lánh vào giữa là yên.",
+    "Dứt chiếu một nhịp, từ thắng thành hòa. Đang có đà thì đừng ngó chỗ khác."
+   ],
+   "back": "Đỏ ăn Xe, không nghĩ ngợi. Quay về."
+  },
+  "56": {
+   "line": [
+    "a0d0",
+    "d1d0"
+   ],
+   "text": [
+    "Đây, thử nhắm mắt chép lời giải của đề trước, Xe 9 bình 6. Tốt 4 tiến 1, con tốt đen ăn luôn chiếc Xe!",
+    "Đứng sẵn ở đó mà, đâu cần bước. Đỏ mất Xe, Đen quay qua chiếu bí ngược."
+   ],
+   "back": "Chép bài mà không coi lại đề là vậy đó. Trở về, Đỏ tính lại từ đầu."
+  }
+ }
 }
