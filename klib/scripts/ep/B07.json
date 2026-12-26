@@ -26,11 +26,45 @@
   1
  ],
  "alternatives": {
-  "9": "a7a9"
+  "9": "h0f0",
+  "56": "a0d0"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Đề thứ nhất",
+  "3": "Pháo chạy dài",
+  "5": "Pháo chồng",
+  "8": "Đề thứ hai",
+  "11": "Mất một nhịp",
+  "15": "Bài cũ, trễ giờ",
+  "20": "Tốt về ô cũ",
+  "28": "Kéo rèm",
+  "36": "Hai bên một Tướng",
+  "47": "Đề thứ ba",
+  "50": "Hai lần chắn",
+  "55": "Đề thứ tư",
+  "60": "Mã về giữ nhà",
+  "73": "Canh con tốt",
+  "88": "So hai cặp đề",
+  "98": "Đừng chép lời giải",
+  "105": "Thắng, thua, thắng, hòa"
  },
- "windows": [],
+ "windows": [
+  [
+   3,
+   7
+  ],
+  [
+   30,
+   34
+  ],
+  [
+   46,
+   46
+  ],
+  [
+   50,
+   54
+  ]
+ ],
  "branches": {}
 }

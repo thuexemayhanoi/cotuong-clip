@@ -10,12 +10,122 @@
   1
  ],
  "alternatives": {
-  "1": "d7f7"
+  "1": "d7f7",
+  "25": "f9f8"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Nhà mất cửa",
+  "5": "Quân lớn đứng gác",
+  "13": "Còn ít người gác",
+  "20": "Vòng ra sau quán",
+  "24": "Gõ cửa đáy",
+  "28": "Chặn gần, chặn xa",
+  "33": "Một Xe một Pháo",
+  "44": "Con tốt đỏ",
+  "50": "Gõ cửa lần hai",
+  "56": "Lên gác, xuống nhà",
+  "62": "Khóa cầu thang",
+  "67": "Pháo thế vai Sĩ",
+  "79": "Thầy trò chồng nhau",
+  "87": "Bảy cách, một cách",
+  "97": "Canh bạc cuối",
+  "106": "Người gác thành ngòi",
+  "113": "Tốt đẩy cửa",
+  "122": "Bốn cách chặn"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   11,
+   12
+  ],
+  [
+   30,
+   35
+  ],
+  [
+   50,
+   53
+  ],
+  [
+   97,
+   101
+  ],
+  [
+   111,
+   112
+  ],
+  [
+   36,
+   36
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "d7f7",
+    "e8e5"
+   ],
+   "text": [
+    "Đen thử né sang bên kia, Xe 4 bình 6. Đỏ có Xe 5 thoái 3, tóm gọn chiếc Xe đen giữa bàn.",
+    "Né cho Tướng mà quên mất nhà còn một chiếc Xe nằm cùng lộ. Thua luôn từ nước đầu."
+   ],
+   "back": "Bước vào giữa là nước duy nhất cứu được cả hai. Quay về."
+  },
+  "3": {
+   "line": [
+    "g3h5",
+    "d6d2"
+   ],
+   "text": [
+    "Nếu Đen lo cứu Mã, Mã 7 thoái 8. Đỏ rút Pháo về tuyến nhà, Pháo 6 thoái 4, ngắm lại từ đầu.",
+    "Đen giữ được quân mà mất nhịp chiếu. Phần hơn của Đỏ nhích lên thêm."
+   ],
+   "back": "Nhà hở thì đừng để người ta rảnh tay. Trở lại ván."
+  },
+  "25": {
+   "line": [
+    "f9f8",
+    "d5d0"
+   ],
+   "text": [
+    "Đen cũng có thể cho chủ quán lên gác liền, Tướng 6 tiến 1. Đỏ chẳng vội, Pháo 6 thoái 5 về giữ nhà.",
+    "Khỏi tốn khẩu Pháo để chặn, mà Tướng lơ lửng sớm quá. Máy chấm hai cách suýt soát nhau."
+   ],
+   "back": "Đen thích có người đứng gác hơn. Về ván thật."
+  },
+  "31": {
+   "line": [
+    "e7e3",
+    "a7i7"
+   ],
+   "text": [
+    "Đen thôi đòi Xe, Xe 5 tiến 4 xuống ăn Mã đỏ. Đỏ có Xe sau bình 1, quét ngang ăn luôn con Tượng.",
+    "Hai Xe đỏ còn nguyên, nhà Đen thì mất thêm một tấm liếp. Lỗ nặng."
+   ],
+   "back": "Phải đổi bớt Xe thì cái đáy mới dễ thở. Về bàn chính."
+  },
+  "53": {
+   "line": [
+    "i4i3",
+    "c9c8"
+   ],
+   "text": [
+    "Giả sử Đen không phá Sĩ, chỉ lo đẩy tốt, Tốt 9 tiến 1. Xe 7 thoái 1, Đỏ chiếu tiếp trên gác.",
+    "Máy chấm hai đường ngang nhau. Khác ở chỗ Đỏ còn nguyên hai con Sĩ mà ngồi."
+   ],
+   "back": "Đằng nào cũng khổ, thà kéo đối thủ khổ theo. Quay về."
+  },
+  "100": {
+   "line": [
+    "e0d0",
+    "e1e0"
+   ],
+   "text": [
+    "Tướng đỏ né nhầm bên, Tướng 5 bình 6. Xe đen được Xe 5 tiến 1, chiếu tiếp, còn kiếm chác thêm được.",
+    "Đỏ vẫn thắng, nhưng phần hơn rơi đi cả khúc. Bên mất Sĩ rồi thì né bên nào cũng phải tính."
+   ],
+   "back": "Đỏ chọn bên có Xe nhà. Trở lại."
+  }
+ },
  "nodes": 1000000
 }
