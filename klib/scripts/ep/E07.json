@@ -9,10 +9,143 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "2": "e9e8"
  },
- "windows": [],
- "branches": {}
+ "chapters": {
+  "0": "Súng trên đỉnh đèo",
+  "1": "Con Mã làm cầu",
+  "3": "Đứng sai bờ",
+  "11": "Lối mòn lên núi",
+  "19": "Thu lại vốn",
+  "25": "Ngòi là Tướng đen",
+  "36": "Gõ cửa liên miên",
+  "46": "Ngựa về theo tù và",
+  "59": "Chiếu để lấy chỗ",
+  "69": "Một Xe hai món",
+  "83": "Vòng sau núi",
+  "101": "Hiện ra từ vách đá",
+  "115": "Phiên mấy con tốt",
+  "131": "Vua đen lên xuống",
+  "143": "Khép cung lần nữa",
+  "155": "Ghim cứng con Mã",
+  "165": "Mã vào để thu",
+  "175": "Đếm ngòi hai lần"
+ },
+ "windows": [
+  [
+   1,
+   2
+  ],
+  [
+   19,
+   20
+  ],
+  [
+   30,
+   34
+  ],
+  [
+   48,
+   52
+  ],
+  [
+   165,
+   169
+  ],
+  [
+   173,
+   175
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "b6d6",
+    "b7e7"
+   ],
+   "text": [
+    "Đỏ chưa thí, đi Pháo sau bình 6 trước.",
+    "Đen đem Pháo 2 bình 5 vào giữa, Đỏ vẫn hơn mà kém đi một chút."
+   ],
+   "back": "Thí Mã trước thì Tướng đen phải tự bước vào chỗ xấu."
+  },
+  "2": {
+   "line": [
+    "e9e8",
+    "b6d6"
+   ],
+   "text": [
+    "Đen không ăn Mã, bước lên, Tướng 5 tiến 1.",
+    "Đỏ đi Pháo sau bình 6, con Mã còn nguyên, Đỏ hơn nhiều hơn nữa."
+   ],
+   "back": "Mồi mà không ăn cũng khổ, thì mới là mồi tốt."
+  },
+  "19": {
+   "line": [
+    "d3d5",
+    "h5g7"
+   ],
+   "text": [
+    "Đỏ để dành Xe đen, đi Xe 6 tiến 2.",
+    "Mã đen kịp về, Mã 8 thoái 7, máy chấm gần như nhau."
+   ],
+   "back": "Đã ghim lâu rồi, chín thì hái."
+  },
+  "44": {
+   "line": [
+    "b1b6",
+    "c7c8"
+   ],
+   "text": [
+    "Đen thôi chiếu, về dòm Mã, Xe 2 thoái 5.",
+    "Xe đỏ lên chỗ cao, Xe 7 tiến 1, Đỏ hơn thêm."
+   ],
+   "back": "Bởi vậy Đen mới gõ cửa hoài, ngừng tay là khổ."
+  },
+  "71": {
+   "line": [
+    "d1d0",
+    "e9e8"
+   ],
+   "text": [
+    "Đỏ lùi Tướng 6 thoái 1, chưa ăn.",
+    "Đen đáp Tướng 5 tiến 1, máy chấm chỉ kém đi chút xíu."
+   ],
+   "back": "Con tốt nằm ngay dưới chân Xe thì cứ nhặt."
+  },
+  "94": {
+   "line": [
+    "b0b7",
+    "f0e1"
+   ],
+   "text": [
+    "Đen về giữ nhà sớm, Xe 2 thoái 7.",
+    "Đỏ khép cung, Sĩ 4 tiến 5, thế trận vẫn vậy."
+   ],
+   "back": "Chiếu thêm hay thôi, đường về cũng chừng ấy."
+  },
+  "125": {
+   "line": [
+    "e2g4",
+    "i3h3"
+   ],
+   "text": [
+    "Đỏ dọn Tượng 5 tiến 3 trước.",
+    "Tốt đen đi vào, Tốt 9 bình 8, máy chấm gần bằng nhau."
+   ],
+   "back": "Chiếu một tiếng để Xe được chọn chỗ đứng."
+  },
+  "165": {
+   "line": [
+    "f3f6",
+    "a6a5"
+   ],
+   "text": [
+    "Đỏ giữ tốt, đi Xe 4 tiến 3.",
+    "Đen đẩy Tốt 1 tiến 1, Đỏ vẫn thắng mà chậm hơn một nhịp."
+   ],
+   "back": "Đường ngắn bày ra rồi thì đi đường ngắn."
+  }
+ }
 }
