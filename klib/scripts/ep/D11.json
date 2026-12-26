@@ -2,7 +2,7 @@
  "code": "D11",
  "source": "d11",
  "title": "Còn ba nước đáng tính, loại nước nào trước?",
- "opening": "thế tự dựng, lấy từ một ván tập AI đấu AI trong kho của kênh, hai bên cân sức, đến lượt Đỏ đi",
+ "opening": "thế tự dựng, lấy từ một ván tập AI đấu AI trong kho của kênh, quân số hai bên bằng nhau, đến lượt Đỏ đi",
  "prefix": [
   "c0e2",
   "g6g5",
@@ -39,9 +39,118 @@
   "51": "h2i2"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Ba chỗ chạy",
+  "1": "Gạch hai nước",
+  "6": "Dừng lần hai",
+  "7": "Vừa đỡ vừa tiến",
+  "13": "Bỏ đỡ, chọn tiến",
+  "18": "Dừng lần ba",
+  "21": "Bốn lần ăn",
+  "32": "Tốt cho không",
+  "45": "Thôi rượt",
+  "50": "Dừng lần bốn",
+  "55": "Mời đổi Xe",
+  "69": "Canh hai con tốt",
+  "91": "Một nước thử hỏng",
+  "103": "Phần hơn mòn dần",
+  "129": "Một đổi một",
+  "145": "Thiếu một nhịp",
+  "180": "Gom bài",
+  "242": "Hòa"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   8,
+   11
+  ],
+  [
+   14,
+   16
+  ],
+  [
+   21,
+   24
+  ],
+  [
+   56,
+   57
+  ],
+  [
+   129,
+   132
+  ],
+  [
+   154,
+   158
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "i3i2",
+    "h7h0"
+   ],
+   "text": [
+    "Thử trái thứ hai, Xe 1 thoái 1 lùi về. Pháo 8 tiến 7, Pháo đen nhảy qua đầu Mã nhà, ăn gọn con Mã góc.",
+    "Đỏ sẽ bắt lại được khẩu Pháo ấy, nhưng phải tốn thêm nước. Phần hơn mất gần hết."
+   ],
+   "back": "Câu trả lời của Đen dễ thấy quá, nên gạch trước. Quay về."
+  },
+  "7": {
+   "line": [
+    "b2c2",
+    "a9b9"
+   ],
+   "text": [
+    "Đỏ dời khẩu Pháo kia, Pháo 8 bình 7. Xe 1 bình 2, Xe đen góc nhà liền có cột để ra.",
+    "Dời quân mình mà lại mở đường cho quân người ta. Phần hơn tụt đi một nửa con tốt."
+   ],
+   "back": "Cho nên nhảy Mã vẫn gọn nhất. Về bàn chính."
+  },
+  "15": {
+   "line": [
+    "g2g9",
+    "e7g9"
+   ],
+   "text": [
+    "Ham ăn, Pháo 3 tiến 7 bắn tung con Tượng góc. Tượng 5 thoái 7, voi kia quay lại đạp nát khẩu Pháo.",
+    "Một Pháo đổi một Tượng, lỗ quá nửa. Phần hơn còn chưa tới phân nửa."
+   ],
+   "back": "Nước đẹp mắt nhất bàn lại là nước phải gạch. Trở lại ván."
+  },
+  "19": {
+   "line": [
+    "e5b5",
+    "e3e4"
+   ],
+   "text": [
+    "Đây là nước thứ tư, Xe 5 bình 8, lấy Xe giữa mà rượt Pháo. Xe 5 thoái 1, Xe đen ăn liền con Mã đỏ.",
+    "Mã ấy mất người đỡ rồi. Đang hơn gần hai con tốt, rớt thẳng về số không."
+   ],
+   "back": "Cùng rượt một khẩu Pháo, mà chọn nhầm chiếc Xe là hỏng. Quay về."
+  },
+  "51": {
+   "line": [
+    "h2i2",
+    "e7c9"
+   ],
+   "text": [
+    "Đỏ có thể đưa Pháo ra biên, Pháo 2 bình 1. Tượng 5 thoái 3, Đen lo giữ nhà trước.",
+    "Máy chấm nước này nhỉnh hơn nước trong ván một chút xíu. Chút xíu thôi."
+   ],
+   "back": "Tới đây chọn nước nào cũng được, miễn quân mình có việc làm. Về ván."
+  },
+  "158": {
+   "line": [
+    "h3f4",
+    "e6e5"
+   ],
+   "text": [
+    "Đen cũng có thể về liền, Mã 8 thoái 6. Pháo 5 thoái 1, Pháo đỏ lùi lại giữ khoảng cách.",
+    "Không chiếu cũng chẳng sao. Tiếng chiếu kia chỉ để thử tay nhau."
+   ],
+   "back": "Quay lại coi Đen thử tay thêm mấy lần nữa."
+  }
+ },
  "pool": "101-8"
 }
