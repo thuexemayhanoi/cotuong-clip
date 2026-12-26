@@ -22,10 +22,152 @@
  ],
  "alternatives": {},
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Món quà gói giấy đỏ",
+  "1": "Súng trong chuồng ngựa",
+  "7": "Đuổi Tướng khỏi ghế",
+  "13": "Sách không kể tiếp",
+  "25": "Nấp sau lưng Xe",
+  "37": "Ba tiếng nổ",
+  "45": "Mời đổi Xe",
+  "52": "Mùa gặt",
+  "57": "Bắt kẻ trộm",
+  "67": "Tốt đỏ qua sông",
+  "100": "Không mở quà",
+  "104": "Suýt bị nhốt",
+  "111": "Đuổi một con ngựa",
+  "121": "Kém thì kiếm chuyện",
+  "129": "Dọn ruộng",
+  "142": "Tốt đen lên đường",
+  "170": "Gõ nhầm nhà",
+  "194": "Nhận hay không nhận"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   3,
+   5
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   37,
+   39
+  ],
+  [
+   48,
+   49
+  ],
+  [
+   57,
+   59
+  ],
+  [
+   122,
+   127
+  ]
+ ],
+ "branches": {
+  "3": {
+   "line": [
+    "a1d1",
+    "f9e8"
+   ],
+   "text": [
+    "Đỏ chưa ăn vội, đưa Xe 9 bình 6 ra trước.",
+    "Đen lên Sĩ 6 tiến 5, con Mã kia vẫn bị nhắm, máy chấm Đỏ vẫn hơn như vậy."
+   ],
+   "back": "Ăn trước hay ra Xe trước, đường nào cũng tốt."
+  },
+  "11": {
+   "line": [
+    "g7g8",
+    "a6a5"
+   ],
+   "text": [
+    "Đỏ đẩy Pháo xuống sâu thêm, Pháo 3 tiến 1.",
+    "Đen được một nhịp thở, Tốt 1 tiến 1."
+   ],
+   "back": "Có quân trước mặt thì ăn cho chắc."
+  },
+  "29": {
+   "line": [
+    "f4f7",
+    "e8f7"
+   ],
+   "text": [
+    "Đỏ ăn khẩu Pháo ngay, Pháo 4 tiến 3.",
+    "Sĩ đen ăn lại, Sĩ 5 tiến 6, hai bên chẳng ai lời."
+   ],
+   "back": "Chiếu trước một tiếng, biết đâu nhặt thêm được con tốt."
+  },
+  "38": {
+   "line": [
+    "e3e7",
+    "f7f8"
+   ],
+   "text": [
+    "Đen không ăn lại, đi Xe 5 thoái 4.",
+    "Pháo đỏ chạy thoát, Pháo 4 tiến 1, lời hẳn một quân."
+   ],
+   "back": "Mất Sĩ cũng phải ăn, không ăn còn đau hơn."
+  },
+  "48": {
+   "line": [
+    "h2f2",
+    "c6f6"
+   ],
+   "text": [
+    "Đen lánh đi, Xe 8 bình 6.",
+    "Đỏ đem chiếc Xe kia ra chặn, Xe 7 bình 4, lại mời đổi."
+   ],
+   "back": "Tránh được một lần, không tránh được mãi."
+  },
+  "59": {
+   "line": [
+    "g0e2",
+    "a0b0"
+   ],
+   "text": [
+    "Đỏ lo khép cung trước, Tượng 3 tiến 5.",
+    "Kẻ trộm chuồn mất, Pháo 1 bình 2."
+   ],
+   "back": "Bắt được tay thì đừng quay đi pha trà."
+  },
+  "114": {
+   "line": [
+    "a9a7",
+    "c2e3"
+   ],
+   "text": [
+    "Đen đem Xe nhà ra trước, Xe 1 tiến 2.",
+    "Mã đỏ nhảy ra giữa, Mã 7 tiến 5, thế cờ thành ngang nhau."
+   ],
+   "back": "Nên con Mã đen đổi mạng ngay cho được giá."
+  },
+  "118": {
+   "line": [
+    "i3d3",
+    "f4g4"
+   ],
+   "text": [
+    "Đen bỏ con tốt, đi Xe 9 bình 4.",
+    "Xe đỏ sang dòm cánh kia, Xe 4 bình 3, và Đỏ lại nhỉnh hơn."
+   ],
+   "back": "Lợi nhỏ mà nhặt đều, cũng thành lợi lớn."
+  },
+  "140": {
+   "line": [
+    "g5g4",
+    "d7d5"
+   ],
+   "text": [
+    "Đen quên ăn lại, đẩy Tốt 7 tiến 1.",
+    "Pháo đỏ chạy thoát, Pháo 6 thoái 2, lời một quân."
+   ],
+   "back": "Người ta ăn mình, việc đầu tiên là ăn lại."
+  }
+ },
  "manual": {
   "url": "https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/全局/橘中秘/得先/顺炮横车破直车弃马001.xqf",
   "line": [
