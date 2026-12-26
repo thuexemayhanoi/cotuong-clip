@@ -25,8 +25,137 @@
   "2": "c9e7"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Bó mía trước chuồng",
+  "2": "Đen chê mồi",
+  "8": "Bó mía lăn sang bên",
+  "12": "Voi già tới muộn",
+  "19": "Vòng ra cửa hông",
+  "25": "Gọi ngựa vào",
+  "34": "Cho voi ăn thử",
+  "38": "Thêm một thế nữa",
+  "45": "Mía đặt đầy sân",
+  "52": "Nhặt từng con voi",
+  "58": "Lên xuống một lộ",
+  "67": "Chạm mũi vào vua",
+  "75": "Đen hết Xe",
+  "83": "Thói quen lùi xa",
+  "90": "Bậc cao nhất",
+  "97": "Đặt trước chuồng nào"
  },
- "windows": [],
- "branches": {}
+ "windows": [
+  [
+   1,
+   6
+  ],
+  [
+   21,
+   23
+  ],
+  [
+   35,
+   37
+  ],
+  [
+   48,
+   51
+  ],
+  [
+   71,
+   74
+  ],
+  [
+   93,
+   97
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "g7f5",
+    "d1d5"
+   ],
+   "text": [
+    "Đỏ không thí, đi Mã 3 thoái 4 dòm Xe đen.",
+    "Đen kịp thở, kéo Pháo 4 thoái 4 về đỡ, Đỏ vẫn hơn mà bớt đi nhiều."
+   ],
+   "back": "Bó mía đặt đúng lúc thì đáng giá hơn một con Mã đi dạo."
+  },
+  "6": {
+   "line": [
+    "d1d5",
+    "e6e5"
+   ],
+   "text": [
+    "Đen không đổi Xe, rút Pháo 4 thoái 4 về.",
+    "Đỏ đáp Xe trước thoái 1, dòm ngay khẩu Pháo ấy, Đỏ hơn thêm."
+   ],
+   "back": "Không đổi thì hai Xe đỏ còn nguyên, Đen càng khổ."
+  },
+  "23": {
+   "line": [
+    "a2b4",
+    "f7e8"
+   ],
+   "text": [
+    "Đỏ chưa ăn Sĩ, gọi Mã 9 tiến 8 trước.",
+    "Đen đáp Sĩ trước thoái 5, kéo dài thêm được một đoạn."
+   ],
+   "back": "Bụi còn mù thì chém tiếp, đừng đợi bụi lắng."
+  },
+  "48": {
+   "line": [
+    "d3d9",
+    "c7d9"
+   ],
+   "text": [
+    "Đen khoan ăn Mã, đem Pháo 4 thoái 6 về đáy.",
+    "Mã đỏ nhảy vào ăn luôn, Mã 7 tiến 6, Đen càng nguy."
+   ],
+   "back": "Mồi thì biết là mồi, mà không ăn còn đau hơn."
+  },
+  "51": {
+   "line": [
+    "b7b9",
+    "d3d9"
+   ],
+   "text": [
+    "Đỏ ham chiếu, Xe 8 tiến 2.",
+    "Pháo đen về che, Pháo 4 thoái 6, và Đỏ mất sạch phần hơn."
+   ],
+   "back": "Thí xong thì phải thu. Quên thu là thí uổng."
+  },
+  "62": {
+   "line": [
+    "h4g4",
+    "e7h7"
+   ],
+   "text": [
+    "Đen đi ngang, Xe 8 bình 7.",
+    "Xe đỏ dòm con Mã trong góc, Xe 5 bình 2, Đỏ hơn thêm."
+   ],
+   "back": "Đuổi theo khẩu Pháo ít ra cũng giữ được tay chân."
+  },
+  "77": {
+   "line": [
+    "i8i6",
+    "d9e9"
+   ],
+   "text": [
+    "Đỏ tiếc, lùi Pháo 1 thoái 2.",
+    "Pháo đen kịp vào giữa, Pháo 4 bình 5, ván cờ còn dài."
+   ],
+   "back": "Có hai ông Tướng làm chứng, cứ việc ăn."
+  },
+  "93": {
+   "line": [
+    "a4a5",
+    "d7a7"
+   ],
+   "text": [
+    "Đỏ đẩy tốt, Tốt 9 tiến 1.",
+    "Pháo đen dòm theo, Pháo 4 bình 1, Đỏ vẫn thắng mà lâu hơn."
+   ],
+   "back": "Ngòi đã có trong tay thì đặt xuống ngay."
+  }
+ }
 }
