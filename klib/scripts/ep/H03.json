@@ -24,7 +24,9 @@
  "survey": [
   1
  ],
- "alternatives": {},
+ "alternatives": {
+  "2": "d9e8"
+ },
  "chapters": {
   "0": "Đập bức bình phong",
   "2": "Máy rẽ khỏi sách",
@@ -71,7 +73,118 @@
    114
   ]
  ],
- "branches": {},
+ "branches": {
+  "1": {
+   "line": [
+    "e5d5",
+    "f9e8"
+   ],
+   "text": [
+    "Đỏ lách Tốt 5 bình 6, hé lộ giữa cho Pháo chiếu.",
+    "Đen lên Sĩ 6 tiến 5, Xe đỏ trên sông vẫn bị dòm, thế cờ ngả sang Đen."
+   ],
+   "back": "Cùng là chiếu, mà ăn tốt giữa thì mạnh hơn hẳn."
+  },
+  "2": {
+   "line": [
+    "d9e8",
+    "e6d6"
+   ],
+   "text": [
+    "Theo sách, Đen lên Sĩ 4 tiến 5.",
+    "Đỏ lách Tốt 5 bình 6, Pháo sau lưng lại chiếu, rồi Xe ăn Mã. Đo sâu, Đỏ hơn rất xa."
+   ],
+   "back": "Bởi vậy máy không lên Sĩ, chịu đổi Pháo cho nhẹ người."
+  },
+  "7": {
+   "line": [
+    "a0a1",
+    "g9e7"
+   ],
+   "text": [
+    "Đỏ ra Xe trước, Xe 9 tiến 1.",
+    "Đen có một nhịp để khép cung, Tượng 7 tiến 5."
+   ],
+   "back": "Nên Đỏ chiếu ngay, không cho Đen được chọn."
+  },
+  "18": {
+   "line": [
+    "h2h3",
+    "h6h5"
+   ],
+   "text": [
+    "Đen không ăn lại Xe, lùi Pháo 8 thoái 1.",
+    "Đỏ ăn thêm con Mã, Xe 2 thoái 1, vậy là xong ván cờ."
+   ],
+   "back": "Người ta vừa ăn Xe mình, thì ăn lại đã rồi tính."
+  },
+  "35": {
+   "line": [
+    "g4g6",
+    "f6e4"
+   ],
+   "text": [
+    "Đỏ chưa ăn Mã, đi Xe 3 tiến 2.",
+    "Mã đen chạy thoát, Mã 6 tiến 5, Đỏ thiệt hẳn một quân."
+   ],
+   "back": "Mã đổi Mã thì phải đổi cho đủ cặp."
+  },
+  "41": {
+   "line": [
+    "g0e2",
+    "f6d5"
+   ],
+   "text": [
+    "Đỏ tiếc con Tượng, đi Tượng 3 tiến 5.",
+    "Mã đen nhảy mất, Mã 6 tiến 4."
+   ],
+   "back": "Tiếc con nhỏ thì mất con to."
+  },
+  "96": {
+   "line": [
+    "c9e7",
+    "e5d5"
+   ],
+   "text": [
+    "Đen lo khép cung, đi Tượng 3 tiến 5.",
+    "Khẩu Pháo đỏ chạy thoát, Pháo 5 bình 6, lời một quân."
+   ],
+   "back": "Nên lính đen ăn liền, chiếu cũng hết mà Pháo cũng về tay."
+  },
+  "109": {
+   "line": [
+    "d0e1",
+    "h8e8"
+   ],
+   "text": [
+    "Đỏ khoan đổi, lên Sĩ 6 tiến 5 trước.",
+    "Đen đem Pháo 8 bình 5 ra giữa. Đo sâu thì giữ như vậy tốt hơn một chút."
+   ],
+   "back": "Đỏ chọn đổi ngay, thế cờ nhẹ đi mà cơ hội cũng nhẹ đi."
+  },
+  "122": {
+   "line": [
+    "i9i6",
+    "f0e1"
+   ],
+   "text": [
+    "Đen chỉ lên nửa đường, Xe 9 tiến 3.",
+    "Đỏ khép cung trước, Sĩ 4 tiến 5, tốt đỏ bên phải vẫn còn."
+   ],
+   "back": "Có tốt ăn được thì ăn, để lâu nó qua sông."
+  },
+  "158": {
+   "line": [
+    "e7c5",
+    "a3c4"
+   ],
+   "text": [
+    "Đen không đổi, đi Tượng 5 tiến 3.",
+    "Mã đỏ nhảy vào, Mã 9 tiến 7, thế trận vẫn gần ngang."
+   ],
+   "back": "Đổi hay giữ, máy chấm như nhau, và Đen chọn đổi."
+  }
+ },
  "manual": {
   "url": "https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/全局/反梅花谱/第1局 当头炮直车破屏风马局.xqf",
   "line": [
