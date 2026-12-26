@@ -2,27 +2,40 @@
  "code": "F09",
  "source": "f09",
  "title": "Tướng đứng giữa hay né sang bên để giữ hòa?",
- "opening": "thế do kênh tự soạn, Đỏ có Mã và một Tốt, Đen chỉ còn Sĩ Tượng, đến lượt Đen đi",
+ "opening": "thế do kênh tự soạn, Đỏ có một Tốt, Đen có một Sĩ và vừa bước Tướng lên ở cột bên, đến lượt Đỏ đi",
  "prefix": [],
- "fen": "3Nk4/2P6/5a2b/9/2b6/9/9/3A5/5K3/9 b - - 0 1",
+ "fen": "9/5k3/5a3/2P6/9/9/9/5K3/9/9 w - - 0 1",
  "more": [
   {
    "source": "f09b",
-   "fen": "5a3/3Pa4/3k4b/5N3/9/9/9/5K3/9/9 b - - 0 1",
-   "opening": "thế thứ hai do kênh tự soạn, Tướng Đen đã bị đẩy lên cao"
+   "fen": "5k3/9/5a3/2P6/9/9/9/5K3/9/9 b - - 0 1",
+   "opening": "vẫn thế đầu, lùi lại một nước, Tướng Đen được chọn lại"
   },
   {
    "source": "f09c",
-   "fen": "4kNb2/9/5a3/9/2b6/9/9/5A3/9/2CK5 b - - 0 1",
-   "opening": "thế thứ ba do kênh tự soạn, Đỏ có Mã Pháo, Đen thiếu Sĩ"
+   "fen": "9/2P1k4/5a3/9/9/9/9/9/5K3/9 b - - 0 1",
+   "opening": "thế thứ hai do kênh tự soạn, Tướng Đen đang đứng ngay cột giữa"
+  },
+  {
+   "source": "f09d",
+   "fen": "4k4/2P6/5a3/9/9/9/9/9/5K3/9 w - - 0 1",
+   "opening": "vẫn thế thứ hai, Đen lùi Tướng xuống đáy mà vẫn ở cột giữa"
+  },
+  {
+   "source": "f09e",
+   "fen": "5a3/4k2N1/5a3/9/9/9/9/3K5/9/9 b - - 0 1",
+   "opening": "thế thứ ba do kênh tự soạn, Đỏ có một Mã, Đen có đủ hai Sĩ"
+  },
+  {
+   "source": "f09f",
+   "fen": "5a3/7N1/4ka3/9/9/9/9/3K5/9/9 w - - 0 1",
+   "opening": "vẫn thế thứ ba, Đen bước Tướng lên giữa cung"
   }
  ],
  "survey": [
   1
  ],
- "alternatives": {
-  "1": "e9f9"
- },
+ "alternatives": {},
  "chapters": {
   "0": "Mở đầu"
  },
