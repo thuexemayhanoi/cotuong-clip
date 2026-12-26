@@ -7,6 +7,11 @@
  "fen": "2bak4/4a4/3rb1N2/p1p1R3p/9/PC6P/2P1C1P2/N3R4/3c2r2/3K2B2 w - - 0 1",
  "more": [
   {
+   "source": "e05c",
+   "fen": "3ak4/4a4/3rb1N2/p1p1R3p/9/PC6P/2P3P2/N3R4/3c2r2/3K2B2 w - - 0 1",
+   "opening": "cùng thế ấy, giả sử Đen nhận lễ, lấy Tượng ăn khẩu Pháo giữa cung"
+  },
+  {
    "source": "e05b",
    "fen": "4ka1R1/4a4/3RbnC1r/8p/pNb1r4/6C2/P7c/4B4/4A4/2BAK4 w - - 0 1",
    "opening": "một thế khác, lấy từ ván tập khác trong kho, Pháo Đỏ lại đứng cạnh con Tượng giữa"
@@ -16,7 +21,8 @@
   1
  ],
  "alternatives": {
-  "1": "g7f5"
+  "1": "g7f5",
+  "2": "c9e7"
  },
  "chapters": {
   "0": "Mở đầu"
