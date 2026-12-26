@@ -16,11 +16,165 @@
   1
  ],
  "alternatives": {
-  "1": "g4i5"
+  "1": "g4i5",
+  "58": "g3h3"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Một bàn trà",
+  "1": "Đỏ rút kiếm trước",
+  "5": "Thả con tốt",
+  "9": "Con Mã đi có nhịp",
+  "18": "Đòn hay nhất",
+  "24": "Giữ quân trước đã",
+  "35": "Tốt đi thong thả",
+  "43": "Chém ngang phòng",
+  "51": "Kéo Tướng lên",
+  "56": "Rót lại chén trà",
+  "57": "Thanh đao mời ăn",
+  "63": "Quét ngang căn phòng",
+  "70": "Ngọn đèn đi lạc",
+  "79": "Nhặt tốt, nhặt Tượng",
+  "87": "Gọi hết quân ra",
+  "97": "Con Mã gọi thêm",
+  "107": "Đếm tới nước cuối",
+  "119": "Ai tới trước"
  },
- "windows": [],
- "branches": {}
+ "windows": [
+  [
+   3,
+   7
+  ],
+  [
+   19,
+   23
+  ],
+  [
+   43,
+   47
+  ],
+  [
+   51,
+   55
+  ],
+  [
+   61,
+   66
+  ],
+  [
+   115,
+   119
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "g4i5",
+    "g9e7"
+   ],
+   "text": [
+    "Đỏ đi hiền hơn, Mã 3 tiến 1.",
+    "Đen được một nhịp, lên Tượng 7 tiến 5, thế cờ về gần ngang."
+   ],
+   "back": "Chậm một nước thôi, đòn đã nguội mất."
+  },
+  "3": {
+   "line": [
+    "e7d7",
+    "e8d7"
+   ],
+   "text": [
+    "Đỏ thả tốt trước, Tốt 5 bình 6.",
+    "Sĩ đen ăn, Sĩ 5 tiến 4, Đỏ vẫn hơn như vậy."
+   ],
+   "back": "Thứ tự nào cũng được, miễn đừng để Đen kịp thở."
+  },
+  "7": {
+   "line": [
+    "i3i4",
+    "h4h8"
+   ],
+   "text": [
+    "Đỏ quên ăn Mã, đẩy Tốt 1 tiến 1.",
+    "Đen kéo Xe 8 thoái 4 về giữ, Đỏ hơn ít lại."
+   ],
+   "back": "Quân bày trước mặt thì ăn cho gọn."
+  },
+  "19": {
+   "line": [
+    "c8g8",
+    "c3e2"
+   ],
+   "text": [
+    "Đỏ đem Xe về, Xe 7 bình 3.",
+    "Đen ăn Pháo trước, Mã 3 tiến 5, Đỏ hơn ít đi."
+   ],
+   "back": "Đang dẫn nhịp thì chiếu tiếp, đừng quay về đỡ."
+  },
+  "37": {
+   "line": [
+    "c6c8",
+    "d8d9"
+   ],
+   "text": [
+    "Đỏ chiếu sớm, Xe 7 tiến 2.",
+    "Tướng đen lùi, Tướng 4 thoái 1, chưa bắt được."
+   ],
+   "back": "Chờ con tốt tới thêm một bậc, đòn mới chín."
+  },
+  "45": {
+   "line": [
+    "c8c9",
+    "d9d8"
+   ],
+   "text": [
+    "Đỏ mải chiếu, Xe 7 tiến 1.",
+    "Tướng đen bước lên, Tướng 4 tiến 1, vẫn thắng mà dài hơn."
+   ],
+   "back": "Ăn chiếc Xe là hết chuyện."
+  },
+  "58": {
+   "line": [
+    "g3h3",
+    "g8g0"
+   ],
+   "text": [
+    "Đỏ tham, ăn chiếc Xe chìa ra, Xe 3 bình 2.",
+    "Pháo đen bay một mạch xuống đáy, Pháo 7 tiến 8, chiếu bí tại chỗ."
+   ],
+   "back": "Chén trà mời ngon nhất, chính là chén có độc."
+  },
+  "71": {
+   "line": [
+    "e4d4",
+    "a9a6"
+   ],
+   "text": [
+    "Đen dạt Xe 5 bình 4 trước.",
+    "Pháo đỏ về nhặt tốt, Pháo 9 thoái 3, Đen vẫn hơn nhiều."
+   ],
+   "back": "Con tốt đầu sông thì hái luôn cho rảnh."
+  },
+  "95": {
+   "line": [
+    "c3f3",
+    "f2h1"
+   ],
+   "text": [
+    "Đen nhắm Mã đỏ bằng Xe, Xe 3 bình 6.",
+    "Mã đỏ chạy thoát, Mã 4 thoái 2."
+   ],
+   "back": "Mã đổi Mã là gọn nhất, Đen còn dư một con."
+  },
+  "103": {
+   "line": [
+    "c2b2",
+    "b6d6"
+   ],
+   "text": [
+    "Đen dòm Pháo, đi Xe 3 bình 2.",
+    "Pháo đỏ né ngay, Pháo 8 bình 6, còn cầm cự được."
+   ],
+   "back": "Chiếu trước thì Đỏ không có quyền chọn."
+  }
+ }
 }
