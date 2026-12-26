@@ -104,12 +104,13 @@
   "25": "Ăn muộn một nhịp",
   "31": "Con Tốt đi đều",
   "41": "Đạp nốt con Sĩ",
-  "43": "Pháo về mượn Sĩ",
   "50": "Nếu ham ăn liền",
   "57": "Cung kín như bưng",
-  "66": "Chiếu mà không đau",
-  "84": "Điểm máy tụt dần",
-  "98": "Nhớ khẩu Pháo"
+  "74": "Chiếu mà không đau",
+  "103": "Mã xấu của Đen",
+  "107": "Một Mã đổi một Xe",
+  "124": "Dọn nốt cung Đỏ",
+  "148": "Hết nước là thua"
  },
  "windows": [
   [
@@ -125,19 +126,75 @@
    21
   ],
   [
-   33,
-   34
-  ],
-  [
-   41,
-   42
-  ],
-  [
    47,
    49
+  ],
+  [
+   104,
+   108
+  ],
+  [
+   148,
+   152
   ]
  ],
- "branches": {},
+ "branches": {
+  "1": {
+   "line": [
+    "e7d5",
+    "b2b0"
+   ],
+   "text": [
+    "Thử đổi coi, Mã 5 thoái 6, ăn luôn con Mã đen.",
+    "Xe 2 tiến 2, Đen rảnh tay, chiếu ngược liền. Đỏ hết thấy chiếu bí."
+   ],
+   "back": "Ăn được quân mà mất cửa. Quay về."
+  },
+  "3": {
+   "line": [
+    "c9c8",
+    "d8d7"
+   ],
+   "text": [
+    "Nếu Đỏ chiếu tiếp bằng Xe, Xe 7 thoái 1.",
+    "Tướng 4 tiến 1, Tướng đen leo tới nóc là thoát. Đỏ vẫn hơn, mà hết thấy chiếu bí."
+   ],
+   "back": "Phải để con Mã ra tay."
+  },
+  "51": {
+   "line": [
+    "e7c9",
+    "e9e6"
+   ],
+   "text": [
+    "Nếu Đen không ăn Pháo, đi Tượng 5 thoái 3 chẳng hạn.",
+    "Pháo 5 thoái 3, khẩu Pháo đỏ chạy thoát. Đỏ lời trắng một Pháo, y như ván trước."
+   ],
+   "back": "Nên Tướng đen phải với tay ăn liền."
+  },
+  "104": {
+   "line": [
+    "f2e4",
+    "e5f7"
+   ],
+   "text": [
+    "Thử đổi Mã liền coi. Mã 6 thoái 5, ăn con Mã đỏ giữa bàn.",
+    "Mã 5 tiến 4, con Mã đỏ kia nhảy vô cung, vừa chiếu vừa ngó chiếc Xe đen. Đen đang thắng thành thua."
+   ],
+   "back": "Rút cục gạch ra là sập cửa thiệt. Quay về."
+  },
+  "108": {
+   "line": [
+    "h1e1",
+    "d0e1"
+   ],
+   "text": [
+    "Lỡ Đen ham chiếu, Xe 8 bình 5.",
+    "Sĩ 6 tiến 5, Đỏ ăn luôn chiếc Xe đen. Công cán đổ sông đổ biển."
+   ],
+   "back": "Ăn Xe bằng Tốt là đủ rồi."
+  }
+ },
  "pair": {
   "1": [
    "e7d5",
@@ -176,6 +233,12 @@
   },
   "50": {
    "2": "a9*"
+  },
+  "103": {
+   "2": "f2*"
+  },
+  "104": {
+   "2": "f1"
   }
  },
  "pool": "202-24"
