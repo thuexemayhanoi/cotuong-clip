@@ -1,0 +1,8 @@
+[Event "AI đấu AI • V5"]
+[Red "Xích Long"]
+[Black "Huyền Cơ"]
+[FEN "r3kab1r/4a4/2n1b2c1/p1p1p4/6pnP/1cP6/P3P3R/1C2BNC2/4A4/3RKABN1 w - - 6 13"]
+[Result "1/2-1/2"]
+[TimeControl "-"]
+
+i3f3 i9i5 f3f8 h7g7 f8f5 b4b6 f2e4 g7g2 b2g2 e6e5 f5e5 i5i3 c4c5 i3e3 c5c6 h5g3 d0d4 b6b0 d4b4 c7d9 b4b0 e3e4 e5e4 g3e4 b0b4 e4c5 b4c4 g9i7 c6d6 a9c9 h0i2 g5g4 c4g4 c5d3 i2h4 c9c5 g4d4 d3c1 d4d1 c1b3 d1b1 b3c1 e0d0 c1d3 b1b6 d9c7 g2h2 i7g9 b6b7 a6a5 h4f3 c7d5 f3d4 d5f4 b7b5 c5b5 d4b5 f4d5 e1d2 e7c9 b5d4 e8f7 f0e1 f9e8 d0e0 d5b4 h2h9 g9e7 d4b3 e8d9 h9h4 f7e8 h4d4 e8f7 e2c0 d9e8 e0f0 e7g9 g0e2 g9i7 d4e4 c9e7 e4h4 d3c5 e2c4 c5e4 c0e2 e7g5 f0e0 i7g9 d6e6 b4c6 e2g4 e4c3 e6d6 c6b4 g4e2 c3e4 h4f4 g5e7 f4g4 e7g5 g4h4 g9e7 h4i4 e9d9 e1d0 e4f2 e0f0 f2h1 f0e0 h1f2 e0f0 f2e4 i4h4 e7g9 d2e1 g9i7 e1d2 i7g9 d6e6 b4c6 e2g4 e4c3 e6d6 c6b4 c4e2 b4d3 b3a5 c3b5 a5b7 b5a3 b7a9 a3b5 a9c8 d3f2 d0e1 f2h3 e2c4 g9e7 h4h5 b5d4 g4e2 d4f3 h5h9 f3e5 f0f1 e5f3 f1f0 f3e5 f0f1 e5f3 e1f2 f3d2 h9h6 d2e4 h6e6 e4g3 f1e1 g3f5 e6e5 h3f4 e1e0 f4d5 e2g0 f5e3 e5e4 e3c4 e4d4 c4d2 e0e1 d2b3 d4d1 b3c1 e1e0 c1a2 f2e1 a2c3 d1d4 e7g9 d4d0 g5e7 d0d3 e7g5 g0e2 d9d8 e2g4 g9e7 g4e2 d8d9 e1f0 d9d8 e2c0 e7g9 d3d4 g9e7 d6c6 e8d7 f0e1 e7g9 c8a7 g5e7 c0a2 f7e8 a2c4 c3e4 c6d6 d8d9 a7c8 e4g5 d4h4 e7c9 h4h9 g9e7 h9h2 g5h3 h2a2 h3f4 a2a9 d9d8 a9a6 d8d9 c4e2 e7g5 a6a9 d9d8 e2c4 g5e7 a9a8 d8d9 e1d0 f4d3 d0e1 d3f4 a8a4 e7g5 a4a9 d9d8 a9a5 g5e7 a5a6 d8d9 1/2-1/2
