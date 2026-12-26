@@ -152,6 +152,24 @@ http://m.gdchess.com/Show.asp?id=1962 (tiểu sử danh thủ các thời kỳ) 
 
 Chỉ dùng dữ kiện (năm sinh mất, quê, biệt danh, cuộc đấu 50 ván giữa thập niên 1910). Hai nguồn không thống nhất kết quả cuộc đấu 50 ván: lời bình nêu cả hai, không chọn bên, không gán ván nào vào cuộc đấu đó. Không chép văn bản, không dùng ảnh hay lời trích của kỳ thủ.
 
+## xqdao-ct • xqdao.com • mục 近代名家对局, ván Chung Trân • REVIEW
+
+https://m.xqdao.com/qipu/show/54424/ (CT04), 54425 (CT05), 54422 (ván thua Đổng Văn Uyên, chỉ đối chiếu)
+
+Nguồn thứ hai bên cạnh kho wxf.ca trong wukong-xiangqi (tệp 24397, 26437, 26512). Hai kho trùng từng lượt nên chưa loại trừ cùng gốc xa. Chỉ dùng chuỗi nước, kết quả, tên kỳ thủ; không chép chú thích.
+
+## sohu-ct • sohu.com • loạt bài 民国棋王争雄录 • REVIEW
+
+https://www.sohu.com/a/242211419_495634 (CT01), 230019970_495634 (CT02), 230273507_495634 (CT03)
+
+Chỉ dùng chuỗi nước và dữ kiện ván. Không chép lời bình. Bài có thể lấy từ sách 广州棋坛六十年史.
+
+## xqipu-ct • xqipu.com • ván Chung Trân • REVIEW
+
+https://www.xqipu.com/qipu/68b8cba8-13e5-41a2-a034-7b6fba8a58d5 (CT01), 4f04c80a-1efa-4fbd-b462-4f6a3c227259 (CT02), e697dc28-8757-4c45-beb0-bdd33edeb478 (CT03)
+
+Trang chặn truy cập tự động; chỉ đọc đoạn trích qua chỉ mục tìm kiếm. CT01 đủ 40 lượt, CT02 được 97/127, CT03 chỉ trùng 20 lượt khai cuộc. Không chép chú thích.
+
 ## jb-th • 季本涵, bài lịch sử cờ tướng (PDF, wxf-xiangqi.org) • REVIEW
 
 Bối cảnh: Lạc Sơn 1980, Cúp Ngũ Dương 1981–1985, chức vô địch 1983 Côn Minh. Chỉ dùng dữ kiện, không chép văn bản.

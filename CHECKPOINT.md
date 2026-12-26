@@ -1,3 +1,9 @@
+# CT-CP01 • 27/12/2026 • Matrix 5 ván thâm sâu nhất của Chung Trân (钟珍) • Chủ kênh yêu cầu đưa lên kho
+- Tài liệu `SERIES_CHUNGTRAN.md`, bảng `CHUNG_TRAN_MATRIX.xlsx`, hồ sơ nước đi `data/chungtran.json` (cùng cấu trúc với `klib/records`). Cả 373 lượt đã kiểm hợp lệ.
+- Đủ 2 nguồn từng lượt: CT04 (thắng Đổng Văn Uyên 1939), CT05 (hòa Chu Đức Dụ 1938). Chờ duyệt nguồn: CT01 (thắng Đường Xương). Thiếu nguồn thứ hai: CT02, CT03.
+- Điểm máy trong bảng là bản sơ bộ (Fairy-Stockfish 14, không NNUE). Khi dựng phải chấm lại bằng `klib.history analyse`.
+- **Chưa làm:** chủ kênh chưa duyệt làm loạt này, nên chưa đưa vào `klib/records`, chưa viết lời, chưa dựng. Không đăng.
+
 # LDT-CP19 • 22/12/2026 • Gộp nốt PR #2, đồng bộ luật nguồn kỳ phổ vào AGENTS.md • Chủ kênh yêu cầu
 - PR #2 (17/12, chặn tên MC) đã được `klib/namegate.py` thay bằng bản mạnh hơn. Gộp nhánh theo bản `main`, không giữ `klib/public_guard.py` để khỏi có hai cổng. Lấy lại một điểm hay: `longform check` bắt tên MC ngay ở kịch bản và hồ sơ tập.
 - Luật nguồn kỳ phổ, ngoại lệ Hồ – Vương và chống làm lại ván cũ nay có trong `AGENTS.md`, `LICENSE_REGISTER.md`, `SERIES_TAMHUNG.md`.
