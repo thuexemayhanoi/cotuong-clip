@@ -160,8 +160,8 @@
 97|B|Xe 3 bình 2, Xe đỏ nhích ngang một cột.
 98|A|Tượng 1 tiến 3, từ mép bàn bay ra bờ sông. Hai nước, hai chữ tiến, mà số cuối toàn là tên cột.
 99|B|Xe 2 tiến 3, Xe đỏ đi thẳng ba ô.
-99|B|Ngồi ghế này thấy Xe đỏ chạy thẳng vô mặt mình, ớn thiệt!
-100|A|Sĩ 5 thoái 6, Sĩ đen lùi về đáy. Ngồi ghế Đen thì lùi là đi xuống, dễ thấy ghê chưa.
+99|B|Ngồi bên này mới thấy Xe đỏ lao thẳng vô mình, ớn thiệt!
+100|A|Sĩ 5 thoái 6, Sĩ đen lùi về đáy. Nhìn từ ghế Đen, lùi là đi xuống, quá dễ thấy.
 101|B|Mã 4 thoái 3, Mã đỏ rút.
 102|A|Xe 4 tiến 1, Xe đen đi tới một ô.
 103|B|Tốt 3 bình 4, Tốt đỏ sang cột bốn, còn một căn nữa.
