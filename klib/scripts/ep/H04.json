@@ -73,5 +73,23 @@
    "g6g9",
    "i7f7"
   ]
- }
+ },
+ "nodes": 1000000,
+ "more": [
+  {
+   "source": "h04b",
+   "fen": "3k5/4R4/4b3C/6RCc/5P3/9/9/4B4/3pp2p1/5K3 b - - 0 1",
+   "opening": "cùng thế ấy, nhưng Đỏ không bỏ Xe, mà đi Tượng 3 thoái 5 ăn con tốt giữa"
+  },
+  {
+   "source": "h04c",
+   "fen": "3k5/4R4/4bC3/6RCc/5P3/6B2/9/4p4/3pp2p1/5K3 b - - 1 1",
+   "opening": "cùng thế ấy, Đỏ rẽ lối thứ ba, Pháo 1 bình 4"
+  },
+  {
+   "source": "h04d",
+   "fen": "7C1/5cC2/3kb4/9/5P3/9/9/4B4/3p3p1/5K3 w - - 0 1",
+   "opening": "mười sáu nước đầu đi đúng theo bản chép trên mạng, rồi hai máy tự đánh tiếp"
+  }
+ ]
 }
