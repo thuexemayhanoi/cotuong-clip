@@ -33,9 +33,107 @@
   "1": "d4d2"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Lão gác bến",
+  "2": "Bị đuổi mà lời",
+  "5": "Săn con Mã lẻ",
+  "10": "Xe đỏ kẹt góc",
+  "13": "Đường đi lại",
+  "19": "Hai Pháo vào giữa",
+  "26": "Lão gác thứ hai",
+  "33": "Bỏ Pháo lấy Mã",
+  "39": "Ba lượt một hàng",
+  "46": "Mỗi bên một Xe",
+  "51": "Tốt đen qua sông",
+  "58": "Đỏ cũng lùi",
+  "69": "Đổi Xe chưa?",
+  "72": "Bến vắng",
+  "81": "Tua lại phim",
+  "95": "Khi nào nên lùi",
+  "117": "Tốt lẻ lang thang",
+  "153": "Trả bến cho nước"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   3,
+   4
+  ],
+  [
+   9,
+   12
+  ],
+  [
+   23,
+   24
+  ],
+  [
+   33,
+   37
+  ],
+  [
+   41,
+   46
+  ],
+  [
+   69,
+   71
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "d4d2",
+    "c4c5"
+   ],
+   "text": [
+    "Thử nước ngược lại, Xe 4 tiến 2, chui xuống sâu hơn. Đỏ đẩy tốt ăn liền, Tốt 7 tiến 1.",
+    "Đỏ có hai tốt sang sông mà không ai hỏi vé. Máy đang chấm Đen nhỉnh, quay sang Đỏ nhỉnh."
+   ],
+   "back": "Bỏ trống bến một nhịp thôi mà đổi chiều. Quay về bàn chính."
+  },
+  "3": {
+   "line": [
+    "d5d2",
+    "a0c0"
+   ],
+   "text": [
+    "Bị Mã đuổi mà hoảng, Xe 4 tiến 3 chạy tuốt xuống dưới. Đỏ kéo Xe ra, Xe 9 bình 7.",
+    "Máy chấm Đỏ hơn ba con tốt. Vẫn chiếc Xe ấy, chọn nhầm hàng là trả giá."
+   ],
+   "back": "Cho nên Đen chạy ngang, vừa né vừa ăn. Trở lại ván."
+  },
+  "35": {
+   "line": [
+    "d2d1",
+    "f0e1"
+   ],
+   "text": [
+    "Giả sử Đen ham chiếu, Xe 4 tiến 1. Sĩ 4 tiến 5, Đỏ che một phát là xong.",
+    "Con Mã đỏ còn sống, mà Pháo đen thì đã mất. Phần hơn của Đen bốc hơi sạch."
+   ],
+   "back": "Có quân hở trước mặt thì ăn đã, chiếu tính sau. Về ván thật."
+  },
+  "49": {
+   "line": [
+    "h6h2",
+    "f2f1"
+   ],
+   "text": [
+    "Nếu Đen tha con tốt để chiếu, Xe 8 tiến 4. Tướng đỏ tụt xuống, Tướng 4 thoái 1.",
+    "Con tốt đỏ giữa kia còn sống, sẽ quậy tiếp. Phần hơn của Đen chỉ còn chưa tới phân nửa."
+   ],
+   "back": "Vớt con tốt trước vẫn chắc hơn. Quay về."
+  },
+  "70": {
+   "line": [
+    "g2c2",
+    "i5i4"
+   ],
+   "text": [
+    "Đỏ không nhận đổi, Xe 3 bình 7 bỏ đi. Đen rảnh tay cho tốt biên qua sông, Tốt 9 tiến 1.",
+    "Máy chấm hai đường ngang ngửa. Khác ở chỗ, còn Xe đen thì Đỏ phải ngồi canh suốt."
+   ],
+   "back": "Đỏ chọn đường nhẹ đầu hơn. Trở về."
+  }
+ },
  "pool": "202-4"
 }
