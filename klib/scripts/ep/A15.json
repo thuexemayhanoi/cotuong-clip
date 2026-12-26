@@ -69,11 +69,137 @@
   1,
   2
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "2": "d4f5",
+  "8": "b8a8"
  },
- "windows": [],
- "branches": {},
- "pool": "101-5"
+ "chapters": {
+  "0": "Ba tấm lưới",
+  "2": "Chặn, đổi hay đánh?",
+  "5": "Mã gõ cửa",
+  "10": "Lưới trái rách",
+  "16": "Tính sổ quân",
+  "21": "Mượn Tượng làm ngòi",
+  "29": "Thôi chiếu, gom quân",
+  "41": "Đi vòng quanh ao",
+  "49": "Bắn con tốt lì",
+  "56": "Cá vẫn táp",
+  "63": "Lại cột giữa",
+  "75": "Tướng đỏ xuống nước",
+  "87": "Siết lưới",
+  "97": "Mất con Mã cuối",
+  "106": "Con tốt chạy đua",
+  "113": "Cất lưới"
+ },
+ "windows": [
+  [
+   5,
+   7
+  ],
+  [
+   10,
+   15
+  ],
+  [
+   21,
+   26
+  ],
+  [
+   91,
+   96
+  ],
+  [
+   101,
+   105
+  ],
+  [
+   113,
+   117
+  ]
+ ],
+ "branches": {
+  "2": {
+   "line": [
+    "d4f5",
+    "f6g8"
+   ],
+   "text": [
+    "Thử kiểu chặn trước. Mã 4 thoái 6, kéo Mã về giữ nhà.",
+    "Mã 4 tiến 3, Mã đỏ vẫn nhảy vào chiếu như thường. Máy chấm Đen kém nặng nhất trong ba kiểu."
+   ],
+   "back": "Che được một mặt, hở hai mặt. Quay lại coi Đen phản công."
+  },
+  "4": {
+   "line": [
+    "b8a8",
+    "f6g8"
+   ],
+   "text": [
+    "Giờ thử kiểu đổi quân. Xe 2 bình 1, Xe đen ăn Pháo bên trái liền.",
+    "Mã 4 tiến 3, Đỏ chiếu trước rồi tính sau. Đen lời một Pháo mà Tướng bị lôi ra gió."
+   ],
+   "back": "Đổi thì được, nhưng đổi sớm quá là nguy. Về ván."
+  },
+  "8": {
+   "line": [
+    "b8a8",
+    "h8h4"
+   ],
+   "text": [
+    "Lúc này mà đổi thì sao? Xe 2 bình 1, ăn Pháo.",
+    "Xe 2 thoái 4, Xe đỏ lùi về bờ sông, nhắm luôn con Mã đen chưa kịp chạy."
+   ],
+   "back": "Đen phải cứu Mã trước rồi mới ăn Pháo. Thứ tự là vậy."
+  },
+  "15": {
+   "line": [
+    "g7g4",
+    "g8g4"
+   ],
+   "text": [
+    "Đỏ mà quên ăn Xe, Xe 3 thoái 3 thì thành chuyện cười.",
+    "Xe 7 tiến 4, Xe đen ăn ngược lại Xe đỏ. Đang thắng to thành thua to."
+   ],
+   "back": "Ăn qua ăn lại thì phải đếm cho hết chuỗi. Quay về."
+  },
+  "25": {
+   "line": [
+    "g9f9",
+    "f1g1"
+   ],
+   "text": [
+    "Đỏ khỏi chiếu nữa, đi thẳng Xe 3 bình 4 bắt Sĩ.",
+    "Tốt 6 bình 7, tốt đen né. Máy chấm hai đường gần như nhau."
+   ],
+   "back": "Vậy nên lát nữa Đỏ cũng quay về đúng ý này. Về ván."
+  },
+  "96": {
+   "line": [
+    "e8f9",
+    "d6d5"
+   ],
+   "text": [
+    "Thử lui Sĩ, Sĩ 5 thoái 6.",
+    "Xe 6 thoái 1, Đỏ vẫn ăn Mã. Đỡ kiểu nào cũng mất con đó."
+   ],
+   "back": "Đòn hai việc là vậy, che được một thì hở một. Về bàn."
+  },
+  "103": {
+   "line": [
+    "e2g0",
+    "b3b2"
+   ],
+   "text": [
+    "Đỏ thong thả đi Tượng 5 thoái 3 thử.",
+    "Tốt 2 tiến 1, tốt đen chạy thêm một bước. Vẫn thắng, mà chậm hơn."
+   ],
+   "back": "Cá đã nằm trong lưới thì kéo luôn. Về ván."
+  }
+ },
+ "pool": "101-5",
+ "hints": {
+  "117": {
+   "2": "e8"
+  }
+ }
 }
