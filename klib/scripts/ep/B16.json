@@ -9,7 +9,9 @@
  "survey": [
   1
  ],
- "alternatives": {},
+ "alternatives": {
+  "1": "d7f7"
+ },
  "chapters": {
   "0": "Mở đầu"
  },
