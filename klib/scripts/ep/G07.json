@@ -24,9 +24,152 @@
  ],
  "alternatives": {},
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Phải của ai?",
+  "2": "Ngồi vào ghế Đen",
+  "5": "Số cuối là gì?",
+  "8": "Tiến, bình, thoái",
+  "13": "Trước với sau",
+  "16": "Năm ô, cột năm",
+  "22": "Hai nhà số tám",
+  "30": "Đổi Pháo liên hoàn",
+  "41": "Đếm ô, đếm cột",
+  "53": "Sĩ Tượng bên Đen",
+  "61": "Tốt đi ngang",
+  "83": "Tướng cũng đọc vậy",
+  "96": "Tượng đen một vòng",
+  "109": "Về lại phía Đỏ",
+  "131": "Tốt húc Tượng",
+  "142": "Đen gõ cổng",
+  "165": "Khúc cuối"
  },
- "windows": [],
- "branches": {},
- "pool": "101-59"
+ "windows": [
+  [
+   22,
+   26
+  ],
+  [
+   30,
+   32
+  ],
+  [
+   36,
+   39
+  ],
+  [
+   51,
+   53
+  ],
+  [
+   131,
+   132
+  ],
+  [
+   144,
+   148
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "g0i2",
+    "a8c8"
+   ],
+   "text": [
+    "Đọc thử một nước khác. Tượng 3 tiến 1, Tượng ở cột ba bay ra cột một.",
+    "Xe 1 bình 3, Xe đen từ cột một sang cột ba. Vẫn đúng một kiểu đọc."
+   ],
+   "back": "Ăn được Mã thì ai lại đi bay Tượng. Về ván chính."
+  },
+  "22": {
+   "line": [
+    "b9c7",
+    "c5c6"
+   ],
+   "text": [
+    "Đen chạy Mã trước thì sao, Mã 2 tiến 3. Cột hai nhảy qua cột ba.",
+    "Tốt 7 tiến 1, Tốt đỏ đuổi theo, đi tới một ô. Đen kém thêm chút nữa."
+   ],
+   "back": "Đen chọn ăn trước cho gọn. Trở lại."
+  },
+  "28": {
+   "line": [
+    "f9e8",
+    "b4d4"
+   ],
+   "text": [
+    "Thay vì ăn Tốt, Đen lo nhà, Sĩ 6 tiến 5.",
+    "Xe 8 bình 6, Xe đỏ sang cột sáu. Đỏ được yên thân, hơn nhiều hơn."
+   ],
+   "back": "Tốt biên cho không mà bỏ thì uổng. Về nước thật."
+  },
+  "32": {
+   "line": [
+    "a3a0",
+    "e1d0"
+   ],
+   "text": [
+    "Đen ham chiếu, Xe 1 tiến 3, đi tới ba ô.",
+    "Sĩ 5 thoái 6, Sĩ đỏ lùi xéo xuống che. Chiếu xong mà Pháo chưa ăn được, Đen kém hẳn."
+   ],
+   "back": "Ăn lại trước, chiếu sau. Quay về."
+  },
+  "38": {
+   "line": [
+    "a3i3",
+    "i2g3"
+   ],
+   "text": [
+    "Máy còn thấy một nước nhỉnh hơn, Xe 1 bình 9, ăn Tốt ở mép bên kia.",
+    "Mã 1 tiến 3, Mã đỏ chạy ra. Từ cột một tới cột chín là hết bề ngang bàn cờ."
+   ],
+   "back": "Đen thật thì ăn Tốt bằng Tượng. Về ván."
+  },
+  "146": {
+   "line": [
+    "h0h3",
+    "c3d1"
+   ],
+   "text": [
+    "Nếu Xe rút về, Xe 8 thoái 3, lùi ba ô.",
+    "Mã 7 thoái 6, Mã đỏ nhảy về ăn luôn con Tốt đen trong cung."
+   ],
+   "back": "Tốt sắp mất thì đổi lấy con Sĩ, vậy là lời. Quay lại."
+  }
+ },
+ "pool": "101-59",
+ "files": true,
+ "flip": [
+  [
+   2,
+   3
+  ],
+  [
+   11,
+   1
+  ],
+  [
+   53,
+   2
+  ],
+  [
+   61,
+   1
+  ],
+  [
+   96,
+   1
+  ],
+  [
+   109,
+   1
+  ],
+  [
+   142,
+   2
+  ],
+  [
+   165,
+   1
+  ]
+ ]
 }

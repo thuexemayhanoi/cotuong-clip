@@ -1,0 +1,259 @@
+0|A|Hỏi đường mà người ta đứng đối diện, nói rẽ phải, là phải của ai? Đọc cờ bên Đen rối y chang vậy.
+0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen. Thế dựng từ một ván tập trong kho của kênh.
+0|B|Hôm nay làm xe ôm, đọc địa chỉ cho thiệt lẹ!
+0|A|Kênh gắn số cột hai đầu bàn. Số đỏ là của Đỏ, số xanh là của Đen.
+1|B|Pháo 3 tiến 5, ăn Mã. Đọc theo thứ tự, quân gì, đang đứng cột mấy, đi hướng nào, tới đâu.
+1|A|Nhìn hàng số đỏ bên dưới. Số một nằm ngoài cùng bên phải, đếm dần sang trái. Pháo này ở cột số ba.
+1|A|Tiến là đi về phía đối phương. Số năm cuối cùng nghĩa là đi tới năm ô.
+1|B|Địa chỉ bốn chữ, gọn hơn địa chỉ nhà mình nhiều!
+2|A|Xe 1 bình 7. Rắc rối bắt đầu, vì chiếc Xe này vừa đi từ bên trái qua bên phải.
+2|A|Sao bên trái lại là số một? Vì Đen đếm từ tay phải của Đen, chứ không phải tay phải của mình.
+2|A|Giờ xoay bàn lại, ngồi vào ghế của Đen. Tay phải của Đen giờ trùng với tay phải của bạn.
+2|A|Số xanh số một nằm bên phải. Chiếc Xe từ cột một chạy qua cột bảy, đọc cái ra liền.
+2|B|Thì ra hồi nãy cầm bản đồ ngược!
+3|B|Pháo 5 bình 3. Đỏ kéo khẩu Pháo giữa sang cột ba. Bình là đi ngang, số cuối là cột mới.
+3|A|Ngồi bên Đen thì quân đỏ nằm trên, nên số cột của Đỏ là hàng số đỏ phía trên màn hình.
+4|A|Xe 7 bình 2, Đen lại đi ngang. Từ cột bảy về cột hai.
+4|A|Nhớ câu này là đủ. Bình thì số cuối luôn là tên cột, bất kể quân gì.
+4|B|Đi ngang đường thì đọc số nhà đầu bên kia!
+5|B|Mã 8 tiến 7, Mã đỏ ra quân.
+5|A|Ủa, tiến bảy là tiến bảy ô hả? Không phải. Mã, Tượng, Sĩ đi xéo nên số cuối cũng là tên cột.
+5|B|Con Mã mà nhảy bảy ô thì bay ra khỏi bàn rồi!
+6|A|Pháo 5 bình 3, Pháo đen cũng dời sang cột ba của nó.
+6|B|Hai bên vừa đọc y hệt nhau, Pháo 5 bình 3. Mà hai cột ba nằm ở hai phía ngược nhau.
+6|B|Trùng số nhà, khác quận, giao hàng nhầm như chơi!
+7|A|Xe 4 bình 7, Xe đỏ sang cột bảy, đứng sau lưng Mã.
+7|B|Nhà hai mặt tiền, đứng mặt nào đọc số mặt đó!
+8|B|Pháo 3 thoái 1. Đây là nước lùi đầu tiên. Thoái là đi về phía nhà mình.
+8|A|Đang ngồi ghế của Đen nên thấy rõ, quân đen lùi là đi xuống phía dưới màn hình.
+9|A|Xe 1 tiến 1, Xe đỏ bên kia nhích lên.
+9|A|Tiến một là đi về phía mình đang ngồi, vì bên này mình là đối phương của nó.
+10|B|Xe 2 tiến 1. Đủ bộ ba rồi đó, bình, thoái, tiến, quân đen đi cả ba kiểu.
+10|A|Tóm lại một câu. Xe, Pháo, Tốt, Tướng mà tiến hay thoái thì số cuối là số ô.
+10|B|Còn đi ngang hay đi xéo thì số cuối là số cột, thuộc chưa?
+11|A|Mã 2 tiến 1. Mình xoay bàn về lại phía Đỏ, coi bạn còn đọc kịp không.
+11|B|Xoay một vòng mà chưa chóng mặt là có khiếu rồi!
+12|B|Xe 2 bình 6, Xe đen đi ngang. Nhìn hàng số xanh phía trên, cột hai qua cột sáu.
+12|B|Giờ khỏi xoay bàn, liếc số xanh là xong!
+13|A|Pháo trước thoái 1. Khoan, sao không có số cột mà lại có chữ trước?
+13|A|Vì Đỏ có hai khẩu Pháo cùng một cột. Đọc số thì không biết khẩu nào, nên gọi bằng trước với sau.
+13|A|Trước là con gần đối phương hơn. Ở đây khẩu trên cao là khẩu trước.
+13|B|Hai anh em ở chung nhà, phải kêu anh Hai với thằng Út!
+14|B|Xe 6 tiến 5, Xe đen chạy thẳng xuống năm ô.
+14|A|Đọc thử không nhìn quân. Xe, cột sáu, đi tới, năm ô. Nhắm mắt cũng hình dung ra.
+15|A|Tượng 7 tiến 5, Tượng đỏ lên giữa. Tượng đi xéo, số năm là cột năm.
+16|B|Pháo 8 tiến 5. Cũng là tiến năm, mà Pháo đi thẳng nên lần này là năm ô.
+16|A|Hai nước liền nhau, cùng chữ tiến năm mà nghĩa khác hẳn. Chỗ này người mới lộn nhiều nhất.
+16|B|Năm ô với cột năm, nghe giống mà lạc cả cây số!
+17|A|Sĩ 6 tiến 5, Đỏ lên Sĩ giữ nhà.
+18|B|Xe 6 thoái 4, Xe đen rút về bốn ô.
+18|B|Chạy tới năm, lùi về bốn, khách đổi ý giữa đường!
+19|A|Tượng 5 tiến 3, Tượng đỏ ăn con Tốt đen bên bờ sông.
+19|A|Ván này Đỏ hơn được một con Mã từ nước đầu, giờ thêm con Tốt. Máy chấm Đỏ nhỉnh.
+20|B|Tượng 7 tiến 5, Tượng đen lên giữa. Bạn thử chỉ coi cột bảy của Đen nằm bên nào.
+20|B|Bên phải màn hình, ai chỉ bên trái là đi lạc rồi!
+21|A|Xe 7 bình 8, Xe đỏ sang cột tám, dòm thẳng lên con Mã đen còn ngủ ở đáy.
+21|B|Tìm trúng nhà rồi, cửa còn mở nữa chứ!
+22|C|Pháo 3 tiến 6, Pháo đen bắn thẳng, ăn Mã!
+23|C|Xe 8 tiến 8, Xe đỏ phóng một lèo, ăn lại Mã đen!
+24|C|Xe 8 tiến 6, Xe đen bên kia cũng lao xuống!
+24|A|Xe đen này đi từ đáy bên Đen, cột tám của nó nằm phía bên phải màn hình.
+25|C|Xe 8 thoái 5, Xe đỏ rút về giữ nhà!
+26|C|Xe 8 bình 5, Kéo Lưới Thu Binh! Xe đen lượm Tốt giữa!
+26|A|Bốn nước liền đều gọi tên Xe 8. Hai chiếc của Đỏ với Đen khác nhau, mà số cột trùng nhau.
+26|A|Cho nên ghi biên bản cờ phải ghi rõ lượt của ai. Thiếu cái đó thì đọc lại trật hết.
+26|B|Hai nhà cùng số tám, một bên chẵn một bên lẻ!
+27|B|Xe 1 bình 2, chiếc Xe đỏ còn lại bắt đầu đi làm.
+28|A|Xe 5 bình 1, Xe đen quét ngang ra mép, ăn thêm Tốt biên.
+28|A|Cột một của Đen là mép trái màn hình. Đang nhìn từ phía Đỏ nên thấy vậy.
+29|B|Tượng sau tiến 5. Lại có chữ sau, vì hai con Tượng đỏ đang đứng chung một cột.
+29|A|Sau là con gần nhà mình hơn. Con dưới đáy là con sau.
+29|B|Kêu thằng Út ra coi nhà, anh Hai đi vắng rồi!
+30|C|Pháo 8 bình 5, Pháo đen ăn Tượng giữa, chiếu luôn!
+31|C|Tượng 3 thoái 5, Tượng Lùi Khép Trướng! Tượng đỏ ăn lại Pháo!
+32|C|Pháo 3 bình 7, khẩu Pháo đen thứ hai quét ngang, ăn Pháo đỏ!
+32|A|Đọc lại coi. Pháo đen từ cột ba qua cột bảy, nhảy qua đầu con Tượng ở giữa mà ăn.
+32|B|Một chuyến ba nhà, nhà nào cũng có khách!
+33|A|Xe 2 tiến 5, Xe đỏ đi thẳng năm ô, ép vô bên hông khẩu Pháo nhà.
+34|B|Xe 6 tiến 5, Xe đen cũng tiến năm ô. Lần này số giống mà nghĩa cũng giống.
+35|A|Xe 8 bình 3, Xe đỏ kia đứng chặn trước Pháo đen.
+35|B|Đậu xe chắn cửa người ta, gan thiệt!
+36|C|Pháo 7 thoái 4, Pháo đen lùi mà vẫn ăn được Pháo đỏ!
+37|C|Xe 2 bình 3, Xe đỏ ăn lại liền tay!
+38|C|Tượng 5 tiến 3, Tượng đen ăn Tốt!
+39|C|Xe trước bình 5, Hoành Xa Ép Chính Môn! Ăn Tốt, chiếu!
+39|A|Xe trước, vì hai Xe đỏ vừa đứng chồng cột với nhau. Chiếc đứng cao hơn là chiếc trước.
+40|B|Tượng trước thoái 5. Bên Đen cũng xài trước với sau y vậy.
+40|A|Mà trước của Đen là hướng xuống dưới màn hình, vì đối phương của Đen nằm ở dưới.
+40|B|Anh Hai nhà bên kia đứng gần nhà mình hơn!
+41|A|Xe 5 bình 1, Xe đỏ quẹo ra biên ăn luôn con Tốt.
+41|B|Tiện đường ghé ăn luôn, khỏi tốn cuốc xe!
+42|B|Xe 6 thoái 2, Xe đen lùi hai ô cho dễ xoay.
+43|A|Tốt 1 tiến 1, Tốt biên né Xe.
+44|B|Xe 6 bình 5, Xe đen vào cột giữa.
+44|A|Hai Xe đen giờ một chiếc ở cột một, một chiếc ở cột năm. Đọc số là biết đang nói chiếc nào.
+45|A|Mã 1 thoái 3. Mã lùi, số ba vẫn là tên cột. Lùi hay tiến gì cũng vậy.
+46|B|Xe 1 tiến 3, Đao Biên Vọng Thành, Xe đen xuống tận đáy, chiếu.
+46|A|Ở nước này số ba là ba ô. Xe đi thẳng thì đếm ô, nhắc lại lần nữa cho nhớ.
+47|A|Sĩ 5 thoái 6, Sĩ đỏ về che.
+48|B|Tốt 1 tiến 1, con này đi bộ, mỗi lần một ô.
+49|A|Xe 1 bình 4, Xe đỏ dời vô trong.
+49|B|Hết khách ngoài biên, chạy vô trung tâm!
+50|B|Xe 1 thoái 4, Xe đen lùi bốn ô, đứng ngang hàng với chiếc Xe đỏ dưới bờ sông.
+51|C|Xe 4 thoái 2, Xe đỏ chen vào giữa, mời đổi!
+52|C|Xe 1 bình 6, Xe đen ăn liền!
+53|C|Xe 3 bình 4, Xe đỏ ăn lại! Mỗi bên còn đúng một chiếc! Đường vắng hẳn!
+53|A|Bài học đọc coi như xong nửa đầu. Giờ xoay bàn sang phía Đen, để coi Sĩ Tượng đen đi ra sao.
+54|A|Sĩ 4 tiến 5. Từ ghế của Đen nhìn, con Sĩ bên phải bước xéo lên giữa.
+55|B|Sĩ 6 tiến 5, Sĩ đỏ bên kia cũng bước vô giữa.
+56|A|Sĩ 5 tiến 4, Sĩ đen đi tiếp lên góc.
+56|A|Để ý hai nước Sĩ vừa rồi. Số cuối là cột bốn với cột năm, không phải bốn ô năm ô.
+56|B|Sĩ mà đi năm ô là ra tới chợ luôn!
+57|B|Xe 4 bình 2, Xe đỏ dời ra ngoài.
+58|A|Xe 5 thoái 2, Xe đen lùi về phía mình hai ô.
+58|A|Ngồi ghế Đen coi, chiếc Xe vừa lùi xuống phía mình. Chữ thoái bỗng dễ hiểu liền.
+59|B|Tượng 5 tiến 3, Tượng đỏ ra bờ sông.
+60|A|Tốt 1 tiến 1. Tốt biên của Đen ở cột một, ngồi ghế Đen thì thấy nó ngay bên tay phải.
+61|B|Tượng 3 thoái 1. Xoay về phía Đỏ lại nha.
+62|A|Tốt 1 tiến 1, con Tốt đen đó giờ nằm bên trái. Bàn không đổi, chỉ có chỗ ngồi đổi.
+62|B|Nhà vẫn chỗ cũ, tại mình đi vô từ đầu hẻm khác!
+63|B|Mã 3 tiến 2, Mã đỏ tìm đường ra.
+64|A|Xe 5 bình 3, Xe đen dạt sang cột ba của nó.
+65|B|Mã 2 thoái 4, Mã đỏ quay đầu về cột bốn.
+66|A|Xe 3 thoái 1, Xe đen lùi một ô, đứng gần nhà cho chắc.
+67|B|Tốt 1 tiến 1, Tốt đỏ qua sông thật.
+67|B|Qua cầu rồi nha, hết đường quay đầu!
+68|A|Tốt 1 bình 2, Tốt đen đi ngang. Qua sông rồi Tốt mới được bình.
+68|A|Nghe chữ Tốt mà có chữ bình là biết liền, con đó đã ở bên kia sông.
+68|B|Có bằng lái mới được quẹo ngang!
+69|B|Tốt 1 bình 2, Tốt đỏ cũng quẹo.
+69|A|Hai bên lại đọc giống hệt nhau. Mà một con ở mép trái, một con ở mép phải.
+70|A|Tốt 2 tiến 1, Tốt đen đi xuống thêm.
+71|B|Sĩ 5 thoái 6, Sĩ đỏ xuống góc, số sáu là cột sáu.
+72|A|Tốt 2 tiến 1, Tốt đen xuống thêm một ô nữa.
+73|B|Mã 4 tiến 3, Mã đỏ nhảy lên bờ sông.
+73|A|Mã từ cột bốn sang cột ba. Mã chỉ nhảy lệch một hoặc hai cột, nên nghe số xa quá là biết ghi sai.
+74|A|Sĩ 6 tiến 5, Sĩ đen vô giữa.
+75|B|Xe 2 bình 1, Xe đỏ dời ra tận mép.
+76|A|Tốt 2 bình 3, Tốt đen lấn vô gần cung.
+76|B|Hỏi từng nhà một, rồi cũng tới!
+77|B|Sĩ 4 tiến 5, Sĩ đỏ che lại.
+78|A|Tốt 3 bình 4, con Tốt này đi bộ mà tới tận cửa nhà Đỏ.
+78|B|Đi bộ mà đúng địa chỉ, giỏi hơn xe ôm!
+79|B|Tượng 1 thoái 3, Tượng đỏ về đáy, nằm đúng cột ba.
+80|A|Xe 3 bình 4, Xe đen sang cột bốn, đứng cùng cột với Tốt nhà để làm lưng cho nó.
+80|A|Chỗ này đọc số cũng thấy được ý đồ. Xe cột bốn, Tốt cột bốn, vậy là Xe làm hậu thuẫn.
+81|B|Xe 1 thoái 1, Xe đỏ lùi có một ô.
+83|A|Tướng 5 bình 4, Tướng đỏ dời sang bên, xa con Tốt đen.
+83|A|Tướng thì đọc y như Xe với Tốt. Bình là tên cột, tiến thoái là số ô.
+85|B|Tượng 3 tiến 1, Tượng này đi ra đi vô hoài.
+87|A|Xe 1 bình 4, Xe đỏ vô đứng cùng cột với Tướng.
+87|A|Đọc mà thấy Xe với Tướng cùng một cột là biết Đỏ đang lo nhà.
+89|B|Mã 3 tiến 4, Mã đỏ vượt sông.
+90|A|Tướng 5 bình 4, Tướng đen cũng dời. Hai ông cùng đọc bình bốn, mà đi về hai phía khác nhau.
+91|B|Tốt 2 bình 3, Tốt đỏ quẹo thêm một căn nhà.
+92|A|Xe 4 bình 3, Xe đen dạt sang một cột.
+93|B|Tốt 3 tiến 1, Tốt đỏ tới sát Mã nhà, hai đứa dìu nhau.
+94|A|Xe 3 bình 4, Xe đen về lại cột cũ.
+95|B|Xe 4 bình 3, Xe đỏ ra sau lưng Tốt.
+96|A|Tượng 3 tiến 1. Xoay bàn sang Đen lần nữa, coi con Tượng đen đi một vòng.
+97|B|Xe 3 bình 2, Xe đỏ nhích ngang một cột.
+98|A|Tượng 1 tiến 3, từ mép bàn bay ra bờ sông. Hai nước, hai chữ tiến, mà số cuối toàn là tên cột.
+99|B|Xe 2 tiến 3, Xe đỏ đi thẳng ba ô.
+99|B|Ngồi ghế này thấy Xe đỏ chạy thẳng vô mặt mình, ớn thiệt!
+100|A|Sĩ 5 thoái 6, Sĩ đen lùi về đáy. Ngồi ghế Đen thì lùi là đi xuống, dễ thấy ghê chưa.
+101|B|Mã 4 thoái 3, Mã đỏ rút.
+102|A|Xe 4 tiến 1, Xe đen đi tới một ô.
+103|B|Tốt 3 bình 4, Tốt đỏ sang cột bốn, còn một căn nữa.
+104|A|Sĩ 4 thoái 5, Sĩ đen về giữa.
+105|B|Tốt 4 bình 5, Tốt đỏ vô tới cột giữa, nhìn thẳng con Tượng đen.
+105|B|Tới đúng cổng rồi, bấm chuông đi!
+106|A|Tướng 4 bình 5, Tướng đen về giữa.
+107|B|Tướng 4 bình 5, Tướng đỏ cũng về. Lại một cặp nước đọc y chang nhau.
+107|B|Hai ông chào nhau đúng một câu!
+108|A|Tượng 5 tiến 7, Tượng đen né con Tốt.
+109|B|Xe 2 thoái 4. Trả bàn về phía Đỏ, mình đi nốt ván.
+110|A|Tốt 4 bình 3, Tốt đen lui ra ngoài một căn.
+111|B|Xe 2 tiến 1, Xe đỏ lên lại một ô.
+112|A|Sĩ 5 thoái 4, Sĩ đen xéo về góc nhà.
+113|B|Tượng 1 thoái 3, Tượng đỏ về đáy.
+114|A|Sĩ 4 tiến 5, Sĩ đen vô giữa lại.
+115|B|Xe 2 bình 9, Xe đỏ băng một mạch sang mép trái. Cột chín của Đỏ là bên trái.
+116|A|Tốt 3 bình 2, Tốt đen né.
+117|B|Xe 9 tiến 3, Xe đỏ men theo mép đi lên.
+118|A|Sĩ 5 thoái 4, rồi lại ra góc.
+119|B|Xe 9 bình 7, Xe đỏ dòm con Tượng đen ở bờ sông.
+120|A|Tốt 2 bình 3, Tốt đen quay lại gần cung.
+121|B|Xe 7 tiến 1, Xe đỏ lên sát hông Tượng.
+122|A|Tốt 3 bình 4, về đúng căn nhà lúc nãy.
+123|B|Tượng 3 tiến 5, Tượng đỏ về giữa che nhà.
+124|A|Sĩ 4 tiến 5, Sĩ đen đóng cửa giữa.
+125|B|Mã 3 tiến 1, Mã đỏ chạy ra biên. Đang hơn mà máy bắt đầu hạ điểm Đỏ xuống từ chỗ này.
+125|B|Đang đường lớn tự nhiên quẹo vô hẻm cụt!
+126|A|Tượng 7 thoái 5, Tượng đen về lại giữa, đứng ngay trước mũi con Tốt đỏ.
+127|B|Mã 1 tiến 2, Mã đỏ nhảy vào sâu thêm.
+128|A|Xe 4 thoái 2, Xe đen lùi về đỡ Tượng.
+129|B|Xe 7 thoái 1, Xe đỏ lùi về một ô.
+130|A|Tượng 3 thoái 1, Tượng đen chạy ra mép trái.
+131|C|Tốt 5 tiến 1, Tiểu Binh Phá Tượng! Tốt đỏ húc luôn con Tượng giữa!
+132|C|Xe 4 bình 5, Xe đen ăn lại Tốt! Một đổi một, giữa ngã tư!
+132|A|Đổi xong, Đỏ còn hơn con Mã. Mà nhà Đỏ thì có con Tốt đen đứng chực sẵn sát cung.
+133|B|Mã 2 thoái 4, Mã quay về.
+134|A|Xe 5 bình 7, Xe đen quẹo qua cột bảy.
+135|B|Xe 7 bình 8, Xe đỏ bên kia cũng quẹo.
+136|A|Xe 7 bình 6, Xe đen đuổi theo con Mã.
+136|B|Chạy theo sát đuôi, bóp còi inh ỏi!
+137|B|Mã 4 thoái 5, Mã né.
+138|A|Xe 6 bình 3, Xe đen quét sang cột ba.
+139|B|Mã 5 tiến 6, Mã đỏ lại nhảy lên.
+140|A|Xe 3 bình 4, đuổi tiếp. Nghe đọc thôi cũng biết Xe đen cứ đi ngang mãi, toàn chữ bình.
+141|B|Mã 6 thoái 5, Mã đỏ chạy không kịp thở.
+142|A|Xe 4 bình 8, Xe đen bỗng quẹo sang bên kia bàn.
+142|A|Xoay bàn sang Đen lần cuối. Từ ghế này bạn sẽ thấy vì sao nó quẹo.
+142|B|Khách nói rẽ gấp, anh tài thắng cái két!
+143|B|Mã 5 thoái 7, Mã đỏ về tới sân nhà.
+144|C|Xe 8 tiến 7, Trường Xa Gõ Cổng! Xe đen chạy thẳng bảy ô, chiếu!
+145|C|Sĩ 5 thoái 4, Sĩ đỏ lùi xuống che! Cửa nhà rung bần bật!
+146|C|Tốt 4 tiến 1, Tốt Ép Hai Cửa! Tốt đen ăn Sĩ, chiếu!
+147|C|Tướng 5 bình 6, Tướng đỏ ăn Tốt!
+148|C|Xe 8 bình 6, Xe đen quét đáy, ăn nốt con Sĩ, chiếu!
+148|A|Bốn nước đó toàn là tiến với bình, đi tới với đi ngang. Đọc biên bản là hình dung được cả trận.
+149|A|Tướng 6 tiến 1, Tướng đỏ né lên.
+149|B|Mở cửa ló đầu ra, thấy khách dữ quá đóng lại!
+150|A|Xe 6 thoái 1, chiếu theo.
+151|A|Tướng 6 thoái 1, Tướng đỏ thụt xuống lại.
+152|A|Xe 6 tiến 1, chiếu nữa.
+153|A|Tướng 6 tiến 1, Tướng đỏ lại ló lên.
+154|A|Xe 6 thoái 1. Tiến một, thoái một, tiến một, thoái một, đọc nghe như hò khoan.
+154|B|Tới nhà rồi mà bấm chuông hoài, chủ không mở!
+156|A|Sĩ 5 thoái 4, Đen dừng chiếu, lo lại nhà mình.
+157|A|Mã 7 tiến 6, Mã đỏ tranh thủ ra ngoài.
+157|A|Từ ghế Đen nhìn lên, con Mã đỏ đang đi về phía mình, mà bên Đỏ vẫn gọi là tiến.
+158|A|Xe 6 tiến 1, rồi lại chiếu.
+160|A|Xe 6 thoái 1, Xe đen vẫn bám theo.
+162|A|Xe 6 tiến 1, bấm chuông thêm lần nữa.
+164|A|Xe 6 thoái 7, Xe đen lùi một hơi bảy ô về tận nhà.
+165|A|Mã 6 tiến 4. Trả bàn lại phía Đỏ, còn khúc cuối.
+166|A|Xe 6 bình 7, Xe đen đổi sang cột bảy.
+168|A|Tượng 1 thoái 3, Tượng đen về góc.
+170|A|Xe 7 tiến 7, lại xuống chiếu.
+170|B|Lại là ông khách hồi nãy, bấm chuông nữa!
+172|A|Xe 7 thoái 1, Xe đen lùi một ô mà chiếu.
+174|A|Xe 7 tiến 1, tới thêm một ô, chiếu tiếp.
+176|A|Xe 7 thoái 1, vẫn chiếu.
+178|A|Xe 7 thoái 6, Đen tự thôi. Chiếu lặp hoài là phạm luật, phải đổi nước.
+178|B|Thôi trả khách, quay xe đi về nhà!
+179|A|Xe 8 bình 6, Xe đỏ vô cột sáu.
+180|A|Sĩ 4 tiến 5, Sĩ đen che cột giữa.
+181|A|Xe 6 bình 5, Xe đỏ chiếm cột giữa.
+182|A|Xe 7 bình 2, Xe đen sang phía bên kia.
+184|A|Tượng 3 tiến 1, Tượng đen ra mép bàn.
+186|A|Xe 2 bình 5, Xe đen vô giữa chiếu, đối diện luôn với Tướng đỏ.
+186|A|Chiếu bằng nước bình. Đi ngang một cái mà thành chiếu, vì cột giữa đang trống.
+187|A|Tượng 7 tiến 5, Tượng Bay Nghênh Kiếm. Tượng đỏ nhảy vô che.
+188|A|Xe 5 bình 7, Xe đen tránh sang bên.
+190|A|Xe 7 tiến 6. Bốn mươi lượt không ai mất quân, hai bên hòa.
+190|A|Ôn lại ba câu. Mỗi bên đếm cột từ tay phải mình. Tiến là về phía địch, thoái là về nhà, bình là đi ngang.
+190|A|Số cuối là tên cột khi quân đi ngang hay đi xéo. Quân đi thẳng thì số cuối là số ô.
+190|A|Thử liền nha. Nước cuối cùng của ván, Xe 7 tiến 6, Xe đen vừa đi mấy ô, ở cột nào? Ghi dưới bình luận.
+190|B|Đọc đúng là khỏi hỏi đường nữa, tự lái được rồi!
