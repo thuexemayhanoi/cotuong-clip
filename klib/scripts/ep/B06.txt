@@ -104,7 +104,7 @@
 43|A|Pháo cần ngòi. Đen sắp hết quân để mượn, nên Pháo phải về nhà mượn con Sĩ của mình.
 43|B|Hàng xóm dọn đi hết rồi, thì về mượn đồ của má!
 44|B|Tướng 6 tiến 1, Tướng đen leo lên, tìm chỗ núp.
-44|A|Con Tượng đen ở giữa cản một chân Mã, mà cũng cản luôn đường về của Tướng nhà nó.
+44|A|Con Tượng đen ở giữa đang cản một chân Mã. Vậy mà Mã vẫn canh được ô giữa hàng đáy.
 45|A|Tốt 7 bình 6, con Tốt bước vô trong cung.
 46|B|Tướng 6 thoái 1, lên không được thì xuống.
 46|A|Hai ô của Tướng đen, ô nào cũng có người nhìn. Chỉ còn chờ nhát cuối.
