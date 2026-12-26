@@ -168,14 +168,114 @@
   1
  ],
  "alternatives": {
-  "b18:1": "g6f8",
-  "b18b:1": "g7g8",
-  "b18c:1": "e3h3"
+  "1": "g6f8",
+  "105": "g7g8",
+  "239": "e3h3"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Mồi một: chiếc Xe",
+  "1": "Lưỡi câu ở đâu?",
+  "9": "Rỉa lại từng miếng",
+  "17": "Xe Pháo xuống đáy",
+  "37": "Đổi đôi Xe",
+  "57": "Mã đen vào cung",
+  "90": "Đỏ liều mạng",
+  "104": "Mồi hai: con Mã",
+  "109": "Ăn trễ bốn lượt",
+  "120": "Hai bên đổi Xe",
+  "135": "Con Tốt đi bộ",
+  "161": "Vỡ cung Đỏ",
+  "206": "Tìm nhát cuối",
+  "238": "Mồi ba: khẩu Pháo",
+  "243": "Pháo từ dưới đáy",
+  "258": "Bàn cờ hết Xe",
+  "282": "Bốn nước đổi quân",
+  "305": "Hai Tốt tới đích"
  },
- "windows": [],
- "branches": {},
- "pool": "101-66+202-5+101-35"
+ "windows": [
+  [
+   1,
+   3
+  ],
+  [
+   17,
+   22
+  ],
+  [
+   37,
+   39
+  ],
+  [
+   128,
+   130
+  ],
+  [
+   163,
+   166
+  ],
+  [
+   243,
+   246
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "g6f8",
+    "g2g9"
+   ],
+   "text": [
+    "Cắn thử. Mã 7 thoái 6, ăn trọn chiếc Xe.",
+    "Pháo 3 tiến 7, chiếu bí luôn. Mã vừa đi, cột đó trống trơn."
+   ],
+   "back": "Nhả ra, quay lại."
+  },
+  "105": {
+   "line": [
+    "g7g8",
+    "h0h9"
+   ],
+   "text": [
+    "Cắn thử. Xe 7 thoái 1, ăn con Mã.",
+    "Xe 2 tiến 9, chiếu ở đáy. Xe đen nhảy ra đỡ thì bị ăn nốt, hết cờ."
+   ],
+   "back": "Nhả ra, bước Tướng trước đã."
+  },
+  "130": {
+   "line": [
+    "e2g0",
+    "i3b3"
+   ],
+   "text": [
+    "Nếu Đỏ không ăn lại, lui Tượng 5 thoái 3.",
+    "Xe 9 bình 2, vậy là Đen lời trọn một chiếc Xe. Khỏi đánh nữa."
+   ],
+   "back": "Tượng phải ăn thôi."
+  },
+  "239": {
+   "line": [
+    "e3h3",
+    "e4e1"
+   ],
+   "text": [
+    "Cắn thử. Pháo 5 bình 8, ăn khẩu Pháo đỏ.",
+    "Xe 5 thoái 3, tường vừa mất là Xe đen bị ăn liền. Đang hơn hai con Tốt, thành kém ba con rưỡi."
+   ],
+   "back": "Nhả ra, giữ bức tường."
+  }
+ },
+ "pool": "101-66+202-5+101-35",
+ "hints": {
+  "0": {
+   "4": "g6"
+  },
+  "104": {
+   "2": "g7"
+  }
+ },
+ "pauses": {
+  "1": 5,
+  "105": 5,
+  "239": 5
+ }
 }
