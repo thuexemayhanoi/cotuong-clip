@@ -174,9 +174,46 @@
   "167": "b7f7"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Đẹp mà sai?",
+  "1": "Nước nhìn chán hơn",
+  "5": "Ăn Sĩ đúng lúc",
+  "11": "Đổi Xe trong cung",
+  "19": "Dọn sạch Tượng",
+  "29": "Hai Tốt sang sông",
+  "59": "Tướng đen trơ trọi",
+  "80": "Biểu diễn phế Xe",
+  "83": "Hết phép rồi sao?",
+  "105": "Đen đánh lại",
+  "121": "Phế Xe kiểu Đen",
+  "141": "Rụng từng món",
+  "166": "Thế ba: mồi thơm",
+  "175": "Khóa cửa nhà",
+  "189": "Lời mà chưa phế",
+  "201": "Mã vào đúng chỗ",
+  "209": "Giờ mới phế Xe"
  },
- "windows": [],
+ "windows": [
+  [
+   3,
+   6
+  ],
+  [
+   11,
+   13
+  ],
+  [
+   81,
+   84
+  ],
+  [
+   121,
+   125
+  ],
+  [
+   207,
+   211
+  ]
+ ],
  "branches": {},
  "pool": "202-6+101-63",
  "pair": {
@@ -188,5 +225,13 @@
    "b7f7",
    "c4e2"
   ]
+ },
+ "hints": {
+  "0": {
+   "4": "d6"
+  },
+  "166": {
+   "2": "b7"
+  }
  }
 }
