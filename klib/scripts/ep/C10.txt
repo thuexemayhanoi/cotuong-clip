@@ -48,11 +48,13 @@
 15|A|Pháo 5 thoái 1, Pháo đỏ lùi một bước, vẫn giữ lộ giữa.
 15|B|Khẩu súng đỏ lùi nửa bước, khói còn phủ kín mặt nước!
 16|C|Pháo 5 tiến 3! Con vịt đen nhảy qua lưng voi nhà, hạ khẩu súng đỏ, chiếu lại!
+16|C|Khẩu súng đỏ chìm nghỉm, khói đen phủ kín cánh sen!
 17|C|Tốt 5 tiến 1! Lính đỏ vung sào, đập trúng con vịt ấy!
 17|C|Lông vịt bay lả tả, trắng cả một góc hồ!
 18|C|Hoành Xa Ép Chính Môn! Xe 2 bình 5, thuyền đen quét ngang sông, hạ người chống sào, chiếu!
 18|A|Sáu nước, bốn quân rơi xuống nước. Pháo đổi Pháo, tốt đổi tốt, và chiếc Xe ra sớm bên phải chính là quân kết thúc trận này.
 18|A|Nếu nó còn nằm trong góc, thì ai ăn lại con tốt giữa? Vậy câu hỏi đầu phim đã có nửa câu trả lời.
+18|C|Người lính văng khỏi bè, sào gãy làm đôi!
 19|B|Sĩ 6 tiến 5, cửa nhà Đỏ khép vội, then còn chưa kịp cài!
 19|B|Người hầu đỏ chạy ra bến, kéo vội tấm liếp!
 20|A|Tốt 3 tiến 1, Đen đẩy tốt, mở lối cho Mã.
@@ -66,6 +68,7 @@
 24|C|Pháo 6 bình 3! Con vịt còn lại bắn qua lưng voi, hạ con ngựa ấy!
 24|A|Mã đổi Mã. Mỗi bên còn hai Xe, một Mã, một Pháo. Đỏ bốn tốt, Đen ba. Chênh đúng một con.
 24|B|Con vịt lẻ đôi ngậm cọng lau, trôi một mình!
+24|C|Ngựa hồng gục bên cầu, nước đỏ như son!
 25|A|Xe sau tiến 2, Đỏ giữ con tốt, giữ luôn hàng ngang.
 25|B|Thuyền đỏ hạ buồm, neo ngang trước bến nhà!
 26|A|Xe 9 bình 6, bây giờ chiếc Xe trái của Đen mới ra. Ra sau, mà ra đúng chỗ, đứng sau lưng con Mã.
@@ -120,6 +123,7 @@
 47|C|Xe 6 tiến 1! Thuyền đỏ đâm thẳng, hạ thuyền đen!
 47|C|Hai mũi thuyền húc nhau, cột buồm gãy răng rắc!
 48|C|Mã 6 tiến 4! Ngựa đen phi xuống nước, đạp lật chiếc thuyền ấy!
+48|C|Mạn thuyền vỡ toác, cánh buồm đỏ trôi theo dòng!
 49|A|Pháo 7 bình 6, Pháo đỏ sang đứng cùng lộ với con Mã.
 49|B|Khẩu súng đỏ rê nòng theo bóng ngựa dưới nước!
 50|C|Pháo 7 tiến 7! Con vịt dưới bùn trồi lên, bắn qua đầu lính nhà, hạ ngựa hồng!
@@ -231,6 +235,7 @@
 118|A|Lâu rồi không ai ăn được quân nào. Điểm máy đứng đúng mức hòa.
 118|B|Người lính nào cũng ngồi xuống bờ cỏ, tháo nón quạt!
 120|B|Ngựa đen ngoạm cỏ ven hồ, tai vẫn dỏng lên!
+120|B|Một ngày trên hồ, bắt đầu bằng đôi vịt, kết thúc bằng tiếng dế!
 121|B|Bông sen trên nón rụng cánh cuối cùng!
 122|A|Hai bên thỏa thuận hòa. Đỏ hơn tốt từ đầu tới cuối, mà không đổi ra được chiến thắng.
 122|A|Trả lời câu hỏi. Theo máy, đôi Pháo chập lại cánh trái, thì Xe cánh phải nên ra trước, vì lộ của nó đã trống sẵn.
