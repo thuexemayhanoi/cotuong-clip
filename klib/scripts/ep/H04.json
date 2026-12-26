@@ -7,11 +7,55 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "i7f7"
  },
- "windows": [],
+ "chapters": {
+  "0": "Bảy người ngâm thơ",
+  "1": "Dâng chiếc Xe đầu",
+  "6": "Đen phải chiếu trước",
+  "11": "Hai Pháo chồng nhau",
+  "16": "Không ai dám nhúc nhích",
+  "31": "Lối hai, ăn tốt",
+  "41": "Chiếu trong vô vọng",
+  "47": "Lối ba, kéo Pháo giữ",
+  "56": "Pháo khóa cái ghế",
+  "63": "Theo đúng bản chép",
+  "78": "Rút ngòi, đổi ngòi",
+  "88": "Phát súng bắn ngược",
+  "94": "Một tốt một Pháo",
+  "116": "Tượng làm bệ súng",
+  "140": "Con voi cuối cùng",
+  "156": "Tìm đường bên phải",
+  "176": "Cạn bàn",
+  "205": "Có nên đổi không"
+ },
+ "windows": [
+  [
+   1,
+   2
+  ],
+  [
+   6,
+   11
+  ],
+  [
+   33,
+   37
+  ],
+  [
+   41,
+   46
+  ],
+  [
+   57,
+   62
+  ],
+  [
+   88,
+   92
+  ]
+ ],
  "branches": {},
  "manual": {
   "url": "https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/残局/江湖八大排局/火烧连营/七子联吟.XQF",
