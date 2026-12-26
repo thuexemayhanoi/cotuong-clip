@@ -18,27 +18,176 @@
   },
   {
    "source": "b11d",
-   "fen": "2bC5/3Nak3/3a4R/9/r8/9/9/9/4K4/3A5 b - - 0 1",
-   "opening": "vẫn thế thứ ba, nhưng Đỏ lại chiếu liền bằng Mã, đến lượt Đen đi"
+   "fen": "2bC1N3/4ak2R/3a5/9/r8/9/9/9/4K4/3A5 b - - 0 1",
+   "opening": "vẫn thế thứ ba, nhưng Đỏ lại ham chiếu, cho Xe chiếu trước, đến lượt Đen đi"
   }
  ],
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "h6f5",
+  "93": "i7i8"
  },
- "windows": [],
- "branches": {},
+ "chapters": {
+  "0": "Dừng chiếu!",
+  "1": "Nước im đầu tiên",
+  "4": "Xe đánh Sĩ Tượng",
+  "13": "Hai nước im nữa",
+  "17": "Giờ mới chiếu",
+  "27": "Đuổi con Tượng",
+  "37": "Nước chốt cũng im",
+  "40": "Lần này ham chiếu",
+  "46": "Ăn Tượng, ăn Tốt",
+  "58": "Đuổi qua đuổi lại",
+  "73": "Đen cũng chiếu",
+  "92": "Thế thứ hai",
+  "94": "Đen hết ô bước",
+  "101": "Mã mở đường Xe",
+  "112": "Chiếu trước coi sao",
+  "123": "Đen chiếu trả",
+  "148": "Mười lần, số không"
+ },
+ "windows": [
+  [
+   2,
+   3
+  ],
+  [
+   23,
+   25
+  ],
+  [
+   31,
+   31
+  ],
+  [
+   46,
+   48
+  ],
+  [
+   109,
+   114
+  ],
+  [
+   134,
+   136
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "h6f5",
+    "e7f7"
+   ],
+   "text": [
+    "Chiếu thử. Mã 2 thoái 4.",
+    "Tướng 5 bình 6, lọt ngay qua ô vừa có dấu đỏ."
+   ],
+   "back": "Kéo Mã về, nghĩ lại."
+  },
+  "2": {
+   "line": [
+    "h5h0",
+    "c6e6"
+   ],
+   "text": [
+    "Nếu Đen bỏ mặc, cho Xe 8 tiến 5 xuống đáy.",
+    "Xe 7 bình 5, chiếu ở giữa. Mã khóa bên hông, Sĩ nhà chật chỗ, hết cờ liền."
+   ],
+   "back": "Nên Đen buộc phải phá con Mã."
+  },
+  "5": {
+   "line": [
+    "h6e6",
+    "e7f7"
+   ],
+   "text": [
+    "Còn nếu ham chiếu, Xe 2 bình 5.",
+    "Tướng 5 bình 6, né qua bên. Con Tượng bờ sông vẫn ngồi nguyên đó."
+   ],
+   "back": "Chiếu vậy không sai, mà chưa được miếng nào."
+  },
+  "93": {
+   "line": [
+    "i7i8",
+    "f8f9"
+   ],
+   "text": [
+    "Chiếu thử. Xe 1 tiến 1.",
+    "Tướng 6 thoái 1, lùi một cái ăn luôn con Mã."
+   ],
+   "back": "Kéo Xe về, giữ con Mã lại."
+  },
+  "94": {
+   "line": [
+    "a5a1",
+    "e1e0"
+   ],
+   "text": [
+    "Đen chiếu kiểu khác, Xe 1 tiến 4.",
+    "Tướng 5 thoái 1, Đỏ lùi một bước là yên. Tướng đen vẫn kẹt cứng."
+   ],
+   "back": "Chiếu kiểu nào cũng chỉ là câu giờ."
+  },
+  "101": {
+   "line": [
+    "d9d8",
+    "e8f7"
+   ],
+   "text": [
+    "Đỏ chiếu bằng Pháo trước thì sao? Pháo 6 thoái 1.",
+    "Sĩ 5 tiến 6, rút ngòi. Máy thấy vẫn thắng, mà phải đi lâu hơn."
+   ],
+   "back": "Chiếu bằng Mã mới ăn được Xe."
+  },
+  "113": {
+   "line": [
+    "f8f7",
+    "f9h8"
+   ],
+   "text": [
+    "Nếu Tướng đen bước ra, Tướng 6 tiến 1.",
+    "Mã 4 thoái 2, chiếu tiếp. Lần này Mã còn sống, máy thấy Đỏ sắp chiếu bí."
+   ],
+   "back": "Cho nên Đen lùi, ăn Mã."
+  }
+ },
  "pair": {
-  "b11:1": [
+  "1": [
    "h6f5",
    "c7c6"
   ],
-  "b11b:1": [
-   "f9d8",
+  "93": [
+   "i7i8",
    "f9h8"
   ]
+ },
+ "hints": {
+  "0": {
+   "4": "e7"
+  },
+  "1": {
+   "2": "e7"
+  },
+  "39": {
+   "2": "d7"
+  },
+  "40": {
+   "2": "e7"
+  },
+  "92": {
+   "2": "f8"
+  },
+  "93": {
+   "2": "f8"
+  },
+  "111": {
+   "2": "f7"
+  }
+ },
+ "pauses": {
+  "1": 5,
+  "93": 5
  }
 }

@@ -1,0 +1,294 @@
+0|A|Đỏ có sẵn ba kiểu chiếu. Vậy mà nước thắng lại không chiếu gì hết.
+0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen. Thế này kênh tự bày.
+0|B|Con mèo rình chuột có bao giờ kêu meo meo đâu!
+0|A|Dấu đỏ là ô Tướng đen không bước vô được. Bạn tìm nước im đi.
+1|B|Xe 7 thoái 1. Xe đỏ lùi có một bước, không chiếu ai.
+1|A|Bạn coi con Mã đỏ trước. Nó đang canh cái ô bên hông Tướng đen. Nó mà nhảy đi chiếu là ô đó mở ra liền.
+1|A|Còn hai ô kia thì Sĩ đen ngồi mất rồi. Vậy Tướng đen đang không có chỗ nào để bước.
+1|A|Đã nhốt được rồi thì đâu cần gõ cửa. Xe lùi xuống một hàng, lượt sau bình vô giữa là hết cờ.
+1|B|Con mèo nằm im, mà nằm ngay miệng hang!
+2|C|Xe 8 thoái 1! Xe đen đâm thẳng vô con Mã, ăn luôn!
+2|A|Đen biết Mã đó có Xe đỏ giữ chứ. Nhưng con Mã còn đứng đó là Tướng còn bị nhốt, nên đành đổi lỗ.
+2|B|Chuột cắn đuôi mèo để chạy thoát thân!
+3|C|Xe 7 bình 2! Xe đỏ ăn lại chiếc Xe, nguyên một chiếc!
+3|A|Đỏ mất Mã, Đen mất Xe. Một nước im đổi được chừng đó, mà nãy giờ chưa chiếu tiếng nào.
+3|C|Lưỡi dao chưa kêu leng keng mà Đen đã mất cỗ Xe!
+4|A|Tốt 7 tiến 1. Giờ Đỏ còn Xe với một Sĩ. Đen còn đủ hai Sĩ, hai Tượng và con Tốt này.
+4|A|Người chơi lâu năm hay nói, một Xe khó thắng Sĩ Tượng bền. Đúng, nếu bốn con đó đứng đúng chỗ.
+4|B|Còn ở đây mỗi con ngồi một góc, như nhà đang giận nhau!
+5|B|Xe 2 bình 3. Xe đỏ đứng ngay sau lưng con Tượng đen ở bờ sông. Con Tượng này không ai giữ.
+5|A|Nước này cũng không chiếu. Đỏ kiếm ăn trước.
+5|B|Mèo đói thì lo bắt cá trước, la để sau!
+6|A|Tướng 5 bình 6. Tướng đen nhường ô giữa, để con Tượng kia có chỗ nhảy về giữ.
+6|B|Nhường ghế thì tốt, mà nhường hơi trễ!
+7|B|Xe 3 thoái 1, ăn con Tượng. Đen chưa kịp nhảy về thì đã mất rồi.
+7|A|Trước mặt Xe còn con Tốt đen nữa, nằm cùng một cột.
+8|A|Tướng 6 thoái 1. Tướng đen lùi sâu vô trong.
+8|B|Bữa ăn có hai món, món thứ hai dọn sẵn phía trước!
+9|B|Xe 3 thoái 2, ăn luôn con Tốt. Đen hết quân qua sông được, từ đây chỉ còn đỡ.
+9|B|Ăn từ trên xuống dưới, khỏi rửa đũa!
+10|A|Tượng 3 tiến 5. Con Tượng còn lại nhảy về giữa.
+10|B|Đứng giữa nhà như anh bảo vệ ca đêm!
+11|B|Xe 3 bình 5. Xe đỏ sang cột giữa, nhắm con Tượng. Vẫn chưa chiếu.
+11|B|Đi nãy giờ mà mèo chưa kêu tiếng nào!
+12|A|Tượng 5 thoái 3. Tượng lại chạy về chỗ cũ. Nó mà đứng lại là bị ăn.
+12|B|Ngồi chưa nóng ghế đã phải đứng dậy!
+13|B|Sĩ 5 thoái 6. Nước này mới lạ nè. Đỏ kéo con Sĩ ra khỏi cột giữa.
+13|A|Không ăn, không dọa gì hết. Nó dọn đường cho Tướng đỏ bước vô đứng sau lưng Xe.
+13|B|Mèo dời cái ghế cho dễ rình!
+14|A|Tướng 6 thoái 1. Đen giờ chỉ biết đi qua đi lại chờ.
+15|B|Tướng 6 bình 5. Tướng đỏ ra cột giữa, đứng dưới chiếc Xe. Vậy là hai nước im liền nhau.
+15|A|Tướng trong cờ tướng không chỉ để trốn. Cột nào có Tướng đỏ đứng trống trải thì Tướng đen không được bước vô cột đó.
+15|B|Ông chủ ra đứng sau lưng, không nói câu nào!
+16|A|Tướng 6 tiến 1. Tướng đen lại bước ra.
+16|B|Chuột thập thò, mèo còn đếm nhịp!
+17|B|Xe 5 bình 4. Rồi, giờ mới chiếu. Nước chiếu đầu tiên của Đỏ từ lúc bắt đầu ván.
+17|A|Nước chiếu này có việc để làm. Nó ép con Sĩ phải nhảy ra đỡ.
+17|B|Nín lâu vậy, kêu một tiếng là phải có cá!
+18|A|Sĩ 5 tiến 6. Sĩ đen ra che. Bạn nhớ mặt con Sĩ này nha.
+19|B|Tướng 5 bình 4. Lại im. Tướng đỏ bước sang đúng cột Tướng đen, đứng sau chiếc Xe.
+19|A|Chút nữa Xe tránh ra thì con Sĩ đang che hết đường nhảy. Nó đi là hai Tướng nhìn thẳng mặt nhau, sai luật.
+19|B|Không đụng ai mà ai cũng đứng im re!
+20|A|Sĩ 4 thoái 5. Con Sĩ kia chạy vô giữa, đỡ phía sau.
+20|B|Một con bị dán keo, một con đứng canh!
+21|B|Xe 4 bình 1. Xe đỏ nhả Tướng ra, đi tuốt ra biên. Lại không chiếu.
+21|A|Người ham chiếu sẽ tiếc lắm. Nhưng cột biên trống, từ đó Xe lên đánh ngang được.
+22|A|Tượng 3 tiến 1. Tượng đen nhảy ra biên bên kia.
+22|B|Đi ra ban công hóng gió cho đỡ lo!
+23|C|Xe 1 tiến 5, Cô Kiếm Qua Sông! Xe đỏ lên ngang hàng Tướng, chiếu!
+23|A|Tướng muốn tiến ra hay bước ngang đều vướng Sĩ nhà. Chỉ còn đường lùi.
+24|B|Tướng 6 thoái 1, lùi sát đáy. Lùi xong thì con Sĩ giữa hết người giữ.
+24|C|Tướng đen lùi sát vách, sau lưng không còn một tấc đất!
+25|C|Xe 1 bình 5, Xé Bức Rèm Son! Con Sĩ giữa bay mất!
+25|A|Con Sĩ kia đứng sát đó mà không ăn lại được. Nó bị dán vô cột từ nước Tướng im hồi nãy.
+25|B|Nước im trả lương trễ, mà trả đủ!
+25|C|Rèm rớt xuống, Tướng đen đứng trơ giữa gió!
+26|A|Tượng 1 thoái 3. Đen còn một Sĩ, một Tượng.
+26|B|Chạy về nhà thì nhà mất cái cửa giữa!
+27|B|Xe 5 bình 7. Xe đỏ dí con Tượng.
+28|A|Tượng 3 tiến 5. Tượng chạy vô giữa.
+28|B|Con này chạy muốn mòn chân luôn!
+29|B|Xe 7 thoái 1. Dí tiếp. Hàng ngang này có cả Tượng lẫn Sĩ, né con này thì lộ con kia.
+30|A|Tượng 5 tiến 7. Tượng né ra bờ sông. Con Sĩ lộ ra liền.
+30|B|Cái mền ngắn, kéo đầu thì hở chân!
+31|C|Xe 7 bình 4, Dứt Sĩ Ép Vua! Ăn Sĩ, chiếu luôn!
+31|A|Tới đây Đỏ mới chiếu ba lần. Lần nào chiếu cũng ép được hoặc ăn được cái gì.
+31|C|Cột giữa sập, bên hông sập, thành đen trống hoác!
+32|B|Tướng 6 bình 5. Tướng đen chạy vô cột giữa.
+32|B|Chạy phòng nào cũng thấy đèn sáng!
+33|A|Xe 4 bình 3. Không chiếu theo. Xe quay sang con Tượng cuối cùng.
+33|B|Mèo no rồi vẫn dọn sạch dĩa!
+34|B|Tướng 5 bình 4. Tướng đen né thêm một bước, bỏ Tượng luôn.
+35|A|Xe 3 thoái 2, ăn Tượng. Đen còn trơ ông Tướng.
+36|B|Tướng 4 tiến 1. Hết quân, chỉ còn đi bằng Tướng.
+36|B|Đi một mình trong nhà trống, nghe rõ tiếng dép mình!
+37|A|Xe 3 bình 5. Xe chiếm cột giữa. Lại im. Tướng đen hết đường qua bên kia.
+38|B|Tướng 4 tiến 1. Tướng đen bước ra mép cung.
+38|B|Ra hiên đứng, mà cổng khóa mất rồi!
+39|A|Xe 5 tiến 3. Nước cuối cùng, và nó cũng không chiếu.
+39|A|Tướng đen hết ô để đi. Luật cờ tướng, hết nước đi là thua.
+39|A|Cả ván Đỏ đi hai mươi nước, chiếu đúng ba lần.
+39|B|Mèo vồ xong mà chuột còn chưa nghe tiếng!
+40|A|Giờ dựng lại y chang thế đầu. Lần này Đỏ ham chiếu, cho Mã nhảy ra chiếu trước.
+40|A|Vòng xanh đó, cái ô lúc nãy còn dấu đỏ. Mã nhảy đi nên hết ai canh.
+40|B|Mèo lần này vừa chạy vừa la!
+41|B|Tướng 5 bình 6. Tướng đen bước vô đúng ô đó, thở phào.
+41|A|Đỏ chiếu được một tiếng, Đen được một cửa ra. Kèo này ai lời?
+41|B|Cửa có ai đẩy đâu, tự mình mở cho nó!
+42|A|Xe 7 thoái 2. Xe đỏ lùi về giữ con Mã.
+42|B|La xong phải quay lại dọn dẹp!
+43|B|Xe 8 thoái 1. Xe đen lùi một bước. Ở ván trước, giờ này nó đã bị ăn rồi.
+43|B|Con chuột ván này còn đủ răng!
+44|A|Mã 4 thoái 5. Mã đỏ lùi, mở hàng ngang cho Xe ngó con Tượng bờ sông.
+45|B|Tướng 6 thoái 1. Đen cho Tướng về sâu thêm.
+45|B|Vô phòng, khóa cửa, chuyện gì tính sau!
+46|C|Xe 7 bình 3, Quét Ngà Qua Sông! Xe đỏ ăn được con Tượng!
+46|A|Đỏ cũng lời được chút. Nhưng nhớ là Xe đen còn đó.
+47|A|Tượng 3 tiến 5. Tượng kia về giữa, dí ngược chiếc Xe đỏ.
+47|C|Con Tượng nhào về giữa, quay ngà húc ngược chiếc Xe!
+48|C|Xe 3 bình 4! Xe đỏ né ra, sẵn tay chiếu thêm một tiếng!
+49|B|Sĩ 5 tiến 6. Sĩ đen che lại, nhẹ hều. Chiếu xong Đen không mất gì.
+49|B|Nhà có người mở cửa thay, khỏi cần dậy!
+50|A|Mã 5 tiến 3, Mã đỏ ăn con Tốt. Đen còn Xe, hai Sĩ, một Tượng.
+50|A|Đỏ có Xe, Mã, một Sĩ. Hơn được con Mã, nghe thì ngon.
+50|A|Nhưng từ đây tới hết ván này, không bên nào ăn thêm được quân nào.
+51|B|Xe 8 bình 7. Xe đen dí Mã ngay.
+51|B|Tới lượt con chuột đuổi con mèo!
+52|A|Mã 3 thoái 4. Mã lùi về nhà.
+52|B|Mới ăn miếng bánh đã phải chạy!
+53|B|Sĩ 4 thoái 5. Đen nối hai con Sĩ lại, con này giữ con kia.
+54|A|Xe 4 bình 5. Xe đỏ sang giữa, nhắm con Tượng.
+55|B|Tượng 5 tiến 7. Tượng nhảy ra bờ sông.
+56|A|Mã 4 tiến 2. Mã đỏ lò dò theo con Tượng.
+56|B|Đi theo con Tượng như đi đòi nợ!
+57|B|Tượng 7 thoái 9. Tượng né ra biên.
+57|B|Dí chỗ này nó qua chỗ kia, y như đập chuột trong hội chợ!
+58|A|Mã 2 tiến 4. Mã đỏ nhảy lên phía trước.
+59|B|Xe 7 bình 6. Xe đen dí liền.
+60|A|Mã 4 tiến 2. Mã né, dí ngược lại chiếc Xe.
+60|B|Quay lại nhe răng một cái cho nó nể!
+61|B|Xe 6 bình 8. Xe đen lại qua ngay trên đầu Mã.
+61|B|Hai đứa chơi cút bắt luôn rồi!
+62|A|Xe 5 bình 9. Xe đỏ ra biên, mà vẫn phải đứng đúng hàng để giữ Mã.
+63|B|Sĩ 5 thoái 4. Đen xếp lại Sĩ.
+63|B|Dọn nhà lúc khách đang ngồi, coi thường khách quá!
+64|A|Mã 2 thoái 4. Mã lại lùi. Đỏ đi tới đi lui mà Tướng đen lúc nào cũng có chỗ đứng.
+65|B|Tướng 6 thoái 1. Tướng đen về đáy.
+66|A|Xe 9 tiến 2. Xe đỏ lên hàng của con Sĩ, nhắm ăn.
+67|B|Tướng 6 tiến 1. Tướng bước ra giữ Sĩ.
+67|B|Chủ nhà ra đứng coi con cho chắc!
+68|A|Xe 9 bình 6. Xe đỏ chui vô tới trong cung.
+69|B|Sĩ 4 tiến 5. Con Sĩ bước một bước là đuổi được chiếc Xe.
+70|A|Xe 6 thoái 4. Xe đỏ phải rút về.
+70|B|Vô nhà người ta chưa kịp ngồi đã bị mời ra!
+71|B|Tướng 6 thoái 1. Đen vẫn thong thả.
+72|A|Xe 6 bình 3. Xe đỏ đổi cột, kiếm chỗ khác.
+72|B|Đổi chỗ ngồi thì dễ, đổi vận mới khó!
+73|B|Xe 8 bình 4. Tới lượt Đen chiếu Đỏ một cái.
+73|B|Chuột leo lên bàn ăn ngồi luôn!
+74|A|Sĩ 5 tiến 6. Sĩ đỏ che lại, cũng dễ như Đen hồi nãy.
+75|B|Xe 4 bình 9. Xe đen về biên, đứng cạnh con Tượng.
+75|B|Hai đứa ngồi sát nhau cho đỡ lạnh!
+76|A|Xe 3 bình 7. Xe đỏ lại đổi cột nữa.
+77|B|Xe 9 bình 6. Xe đen quay lại dí Mã.
+78|A|Mã 4 tiến 2. Mã nhảy về đúng chỗ cũ.
+78|B|Con Mã này thuê trọ đúng mấy phòng quen!
+79|A|Xe 6 bình 8. Xe đen cũng về đúng chỗ cũ.
+79|B|Có ai bấm nút tua lại hả?
+80|A|Xe 7 tiến 6, Trường Xa Gõ Cổng. Xe đỏ lao xuống đáy, chiếu.
+80|A|Nghe oai vậy thôi. Tướng đen bước ra một ô là xong chuyện.
+81|A|Tướng 6 tiến 1. Thấy chưa, còn ô để bước thì chiếu chỉ là đuổi chạy vòng vòng.
+82|A|Mã 2 thoái 4. Đỏ kéo Mã về.
+83|A|Xe 8 bình 6. Đen dí tiếp.
+84|A|Mã 4 thoái 2. Mã lại chạy.
+84|B|Mã nào chạy nhiều vậy chắc ốm nhom!
+85|A|Xe 6 bình 7. Xe đen dời sang cột trống.
+86|A|Xe 7 bình 2. Xe đỏ chạy ngang dưới đáy, sang bên kia.
+87|A|Xe 7 tiến 6. Xe đen cũng xuống đáy bên Đỏ.
+87|B|Khách qua nhà chủ, chủ cũng qua nhà khách!
+88|A|Sĩ 6 thoái 5. Sĩ đỏ về giữa cho kín.
+89|A|Xe 7 bình 8. Xe đen dí Mã từ phía sau.
+90|A|Xe 2 thoái 1. Đỏ chiếu thêm một cái nữa, cái thứ tư của ván này.
+90|B|La lần thứ tư thì ai còn giật mình!
+91|A|Tướng 6 thoái 1. Lùi một bước, hết chuyện.
+91|A|Từ lúc Mã ăn Tốt tới giờ là bốn mươi mốt lượt không ai ăn được ai. Máy chấm gần ngang nhau, trọng tài cho hòa.
+91|A|Cùng một thế. Im thì thắng, chiếu trước thì hòa.
+91|B|Meo một tiếng, mất bữa tối!
+92|A|Thế thứ hai, kênh cũng tự bày. Đỏ lại có ba kiểu chiếu.
+92|A|Tướng đen bước được đúng một ô, vòng xanh đó. Mà ô đó đang có con Mã đỏ đứng.
+92|A|Bạn có mấy giây thôi. Nhớ nha, tìm nước im.
+93|A|Mã 4 thoái 2. Mã đỏ nhảy ra ngoài, không ăn, không chiếu.
+93|A|Mà coi dấu đỏ kìa. Từ chỗ mới, nó canh luôn cả ô trên lẫn ô dưới của Tướng đen.
+93|A|Ô bên hông thì Sĩ nhà ngồi rồi. Tướng đen đứng một chỗ, hết bước nổi. Từ giờ, tiếng chiếu nào không đỡ được là hết cờ.
+93|B|Cửa trước cửa sau, một con mèo canh hết!
+94|A|Xe 1 bình 5. Đen thấy nguy nên chiếu trước để giành lượt.
+95|A|Tướng 5 bình 6. Tướng đỏ né qua một bên.
+95|B|Nghiêng người né cái chổi rồi ngồi rình tiếp!
+96|A|Xe 5 bình 7. Xe đen quay về canh cột sát bên Tướng. Nó sợ con Mã nhảy vô đó chiếu.
+96|B|Chuột chạy về lấy thân bít cái lỗ!
+97|A|Xe 1 tiến 1. Thêm một nước im nữa. Xe đỏ nấp ngay sau lưng con Mã.
+97|A|Con Mã nhảy đi đâu cũng được. Hễ nó nhảy là Xe chiếu.
+97|B|Con mèo núp sau tấm màn cửa!
+98|A|Xe 7 tiến 4. Đen lại chiếu, câu giờ thêm chút.
+99|A|Sĩ 6 tiến 5. Sĩ đỏ che lại là xong.
+99|B|Xong chuyện lặt vặt, quay lại chuyện chính!
+100|A|Xe 7 thoái 6. Xe đen vội quay về đứng gần Tướng.
+100|B|Đi một vòng tốn tiền xe, về lại chỗ lo!
+101|A|Mã 2 thoái 1. Giờ mới tới lúc. Mã nhảy ra, lộ chiếc Xe đằng sau, chiếu.
+101|A|Mà con Mã nhảy xong còn dí luôn Xe đen. Đen phải lo Tướng trước.
+102|A|Tướng 6 tiến 1. Tướng đen chạy ra, vì con Mã vừa bỏ chỗ canh.
+102|B|Cửa vừa hé là chạy, mà chạy vô hẻm cụt!
+103|A|Mã 1 tiến 3, ăn trọn chiếc Xe đen. Một nước chiếu mà được hai việc, vậy mới đáng chiếu.
+104|A|Sĩ 5 thoái 4. Đen ăn lại được khẩu Pháo.
+104|B|Đổi cái nhà lấy cái ghế!
+105|A|Mã 3 tiến 2. Đỏ không vội. Mã vòng ra sát đáy bên Đen.
+106|A|Tướng 6 bình 5. Tướng đen đổi chỗ.
+106|B|Đổi ghế thì được, đổi phòng thì không!
+107|A|Mã 2 thoái 1. Mã đỏ lại vòng ra biên, tìm góc nhảy.
+108|A|Sĩ trước thoái 5. Sĩ đen lùi về che phía sau.
+108|B|Kéo rèm lại, tưởng vậy là kín!
+109|A|Mã 1 thoái 3. Tới đây mới chiếu, và Đen chỉ có một nước tránh.
+109|C|Vó ngựa đỏ dội vô tận sân Tướng!
+110|A|Tướng 5 bình 6. Tướng đen bước sang.
+110|C|Chạy sang bên này, mà bên này đã có người chờ!
+111|C|Xe 1 thoái 1! Chiếu, hết cờ! Không còn ô nào!
+111|A|Mười nước là xong, trong đó chỉ có ba lần chiếu.
+111|B|Kêu ba tiếng, tiếng cuối là hết chuột!
+111|C|Xe khóa ngang, Mã khóa hai đầu, cung đen sập cửa!
+112|A|Dựng lại thế đó, lần này Đỏ ham chiếu. Xe đã tiến lên chiếu một cái rồi, tới lượt Đen.
+112|A|Bạn đếm giùm coi cả ván này Đỏ chiếu bao nhiêu lần.
+112|B|Mèo này uống nhầm cà phê rồi!
+113|C|Tướng 6 thoái 1! Lùi một bước, ăn luôn con Mã!
+113|A|Tiếng chiếu đầu tiên đẩy Tướng đen vô đúng con Mã của mình.
+113|A|Đỏ còn Xe, Pháo, một Sĩ. Đen còn Xe, hai Sĩ, một Tượng.
+113|C|Ngựa đỏ chưa kịp nhảy đã ngã ngay trước mặt Tướng!
+114|C|Xe 1 tiến 1, Đao Biên Vọng Thành! Chiếu tiếp dưới đáy!
+114|B|Hai tiếng rồi, hàng xóm bắt đầu thức!
+114|C|Mũi dao cắm phập vô vách, sượt ngang vai Tướng!
+115|A|Tướng 6 tiến 1. Bước ra một ô, hết chiếu.
+115|B|Còn cửa sau thì tiếng la nào cũng thành tiếng gió!
+116|A|Pháo 6 thoái 1. Pháo mượn con Sĩ đen làm ngòi, chiếu lần thứ ba.
+117|A|Sĩ 5 tiến 6. Con Sĩ bước đi, Pháo mất ngòi. Đỡ kiểu này không tốn gì hết.
+117|B|Rút cái ghế là cái thang đổ liền!
+118|A|Xe 1 thoái 1. Chiếu lần thứ tư.
+118|B|Tiếng thứ tư, hàng xóm đóng cửa sổ!
+119|A|Tướng 6 thoái 1. Tướng đen lên xuống hai ô, như đi thang máy.
+120|A|Xe 1 thoái 1. Đỏ nghỉ tay một nước, nhắm hai con Sĩ nằm trên hàng này.
+121|A|Tướng 6 tiến 1. Tướng đen ra giữ Sĩ liền.
+121|B|Ông đi thang máy kiêm luôn bảo vệ!
+122|A|Pháo 6 tiến 1. Pháo đỏ trở về đáy.
+123|A|Xe 1 tiến 4. Tới Đen chiếu.
+123|B|Mèo ồn quá, chuột đi kiện ngược!
+124|A|Tướng 5 tiến 1. Tướng đỏ bước lên né.
+125|A|Xe 1 thoái 4. Xe đen về lại hàng cũ.
+125|B|Đi kiện xong thì về nhà ăn cơm!
+126|A|Xe 1 bình 2. Xe đỏ nhích vô một cột.
+127|A|Xe 1 tiến 3. Đen chiếu thêm.
+128|A|Tướng 5 thoái 1. Đỏ lùi.
+129|A|Xe 1 tiến 1. Chiếu nữa.
+130|A|Tướng 5 tiến 1. Đỏ lại bước lên.
+130|A|Bên nào cũng chiếu được, mà bên nào cũng còn ô để né. Vậy thì chiếu bao nhiêu cũng như không.
+131|A|Xe 1 thoái 4. Đen chán trước, kéo Xe về.
+132|A|Xe 2 tiến 1. Đỏ chiếu tiếp. Lần thứ năm.
+133|A|Tướng 6 thoái 1. Tướng đen lùi.
+133|B|Tầng trệt, tầng một, lại tầng trệt!
+134|C|Xe 2 tiến 1, Sóng Kiếm Cuối Thành! Lần thứ sáu!
+135|A|Tướng 6 tiến 1. Tướng đen bước ra.
+135|C|Dao quét đáy thành, chém trúng toàn gió!
+136|C|Xe 2 thoái 1, Hồi Đao Tái Kích! Lần thứ bảy!
+136|C|Lưỡi dao chém tới chém lui, Tướng đen chỉ nghiêng người!
+137|A|Tướng 6 thoái 1. Lại lùi vô.
+137|B|Thang máy này chạy êm, khỏi bảo trì luôn!
+138|A|Xe 2 tiến 1. Lần thứ tám, vẫn y hai ô đó.
+139|A|Tướng 6 tiến 1. Tướng đen vẫn đi thang máy.
+139|A|Đỏ không được chiếu kiểu này hoài đâu. Luật cờ tướng cấm chiếu dai, một bên cứ chiếu mãi là bị xử thua.
+140|A|Xe 2 bình 5. Nên Đỏ phải đổi nước, Xe chạy vô giữa đáy.
+141|A|Xe 1 thoái 3. Xe đen về canh cùng hàng với Tướng.
+142|A|Xe 5 bình 1. Xe đỏ lại ra biên. Đi vô rồi đi ra.
+142|B|Quên chìa khóa hay sao mà quay lại!
+143|A|Xe 1 tiến 5. Xe đen khỏi canh luôn.
+144|A|Xe 1 thoái 1. Chiếu lần thứ chín.
+145|A|Tướng 6 thoái 1. Tướng đen lùi.
+146|A|Xe 1 tiến 1. Lần thứ mười.
+147|A|Tướng 6 tiến 1. Tướng đen vẫn đứng đó, không sứt miếng nào.
+147|B|Mười lần chuông reo, không lần nào mở cửa!
+148|A|Xe 1 thoái 2. Đỏ thôi chiếu. Từ giờ tới hết ván Đỏ không chiếu thêm lần nào.
+148|B|La nhiều quá khan tiếng rồi chớ gì!
+149|A|Xe 1 bình 5. Đen chiếu lại.
+150|A|Tướng 5 bình 4. Đỏ né sang bên.
+151|A|Xe 5 bình 6. Chiếu theo.
+152|A|Tướng 4 bình 5. Đỏ né về.
+153|A|Xe 6 bình 3. Xe đen rời ra.
+154|A|Tướng 5 thoái 1. Đỏ lùi về nhà.
+155|A|Xe 3 tiến 2. Đen chiếu thêm một cái.
+156|A|Tướng 5 thoái 1. Tướng đỏ xuống tới đáy.
+156|B|Đi lùi hoài, lùi tới vách rồi đó!
+157|A|Xe 3 thoái 2. Đen cũng hết hứng.
+158|A|Xe 1 bình 3. Xe đỏ dời một nước cho qua lượt.
+159|A|Xe 3 bình 5. Đen chiếu tiếng cuối.
+160|A|Tướng 5 bình 4. Đỏ né, hai bên đồng ý hòa.
+160|A|Đỏ chiếu mười lần. Không bắt được quân nào, mà còn mất con Mã ngay tiếng đầu.
+160|A|Cùng thế đó, đi nước im thì mười nước là thắng.
+160|A|Vậy trước khi chiếu, bạn đếm giùm ô thoát của Tướng bên kia. Còn ô thì khóa ô trước đã.
+160|B|Mèo giỏi là mèo mà chuột không nghe thấy!
+160|A|Bạn từng chiếu cho đã rồi thua ván nào chưa? Kể dưới bình luận nha.
