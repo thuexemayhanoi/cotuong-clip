@@ -124,3 +124,4 @@ Dựng bằng `klib.m100`. QA vẫn `Chưa kiểm`: máy đã kiểm nước đi
 | D08 | d08, 52 lượt đầu dựng sẵn | 163 | Đỏ thắng | 16:10 | 163/163 nước |
 | D09 | d09, 58 lượt đầu dựng sẵn | 145 | Đỏ thắng | 16:16 | 145/145 nước |
 | B10 | b10, thế tự soạn | 91 | Đỏ thắng | 15:57 | 91/91 nước |
+| B12 | b12, thế tự soạn + 1 thế nữa | 130 | hòa | 15:57 | 130/130 nước |

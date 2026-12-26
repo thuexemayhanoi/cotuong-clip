@@ -61,7 +61,107 @@
    68
   ]
  ],
- "branches": {},
+ "branches": {
+  "2": {
+   "line": [
+    "h7f7",
+    "a3a4"
+   ],
+   "text": [
+    "Đi như phổ, Đen dời Pháo trước bình 6.",
+    "Đỏ đáp Tốt 9 tiến 1. Đo sâu ở đúng thế này, Đỏ hơn nhiều hơn so với khi Đen ra Xe."
+   ],
+   "back": "Một lượt đo thì chưa đủ chê ai, nhưng máy chọn Xe là có lý do."
+  },
+  "13": {
+   "line": [
+    "e4e5",
+    "b5e5"
+   ],
+   "text": [
+    "Đỏ đẩy tốt trước, Tốt 5 tiến 1.",
+    "Xe đen ăn liền, Xe 2 bình 5, thế cờ ngang ngay."
+   ],
+   "back": "Chiếc Xe ra sớm canh sẵn hàng sông, tốt không lên được."
+  },
+  "17": {
+   "line": [
+    "d0e1",
+    "e5e6"
+   ],
+   "text": [
+    "Đỏ lo che, đi Sĩ 6 tiến 5.",
+    "Pháo đen ăn xong chạy về, Pháo 5 thoái 1, Đỏ lỗ hẳn quân."
+   ],
+   "back": "Con vịt đứng ngay trước mũi sào thì đập thôi."
+  },
+  "21": {
+   "line": [
+    "c3c4",
+    "i7h7"
+   ],
+   "text": [
+    "Đỏ đẩy Tốt 7 tiến 1 trước.",
+    "Xe trái của Đen kịp ra, Xe 9 bình 8, thế thành ngang."
+   ],
+   "back": "Mã đang có miếng, ăn rồi hãy tính."
+  },
+  "24": {
+   "line": [
+    "e5e1",
+    "f0e1"
+   ],
+   "text": [
+    "Đen ham hố, lao Xe 5 tiến 4 ăn Sĩ.",
+    "Sĩ đỏ ăn lại, Sĩ 4 tiến 5, Đen mất trắng chiếc Xe."
+   ],
+   "back": "Ăn lại con Mã, vừa đủ vừa an toàn."
+  },
+  "39": {
+   "line": [
+    "i4h4",
+    "g6g9"
+   ],
+   "text": [
+    "Đỏ sang Xe 1 bình 2, chưa ăn tốt.",
+    "Pháo đen kịp lui, Pháo 7 thoái 3, Đỏ hết phần hơn."
+   ],
+   "back": "Tốt biên đứng một mình, không ăn thì phí."
+  },
+  "47": {
+   "line": [
+    "d3d0",
+    "d4d0"
+   ],
+   "text": [
+    "Đỏ lùi Xe 6 thoái 3 xuống đáy mời lại.",
+    "Đen ăn ở dưới đó, Xe 4 tiến 4, máy chấm vẫn vậy."
+   ],
+   "back": "Đổi ở đâu cũng là đổi, Đỏ chọn chỗ gần nhà mình hơn."
+  },
+  "54": {
+   "line": [
+    "f7f3",
+    "i6i9"
+   ],
+   "text": [
+    "Đen cho Xe 6 tiến 4 xuống trước.",
+    "Xe đỏ chiếu đáy, Xe 1 tiến 3. Máy chấm đường này nhỉnh hơn chút xíu."
+   ],
+   "back": "Đen thì thích hù một tiếng rồi mới tới."
+  },
+  "67": {
+   "line": [
+    "i9i5",
+    "g4g3"
+   ],
+   "text": [
+    "Đỏ không đổi, rút Xe 1 thoái 4.",
+    "Tốt đen được thả, Tốt 7 tiến 1, và Đen lại nhỉnh hơn."
+   ],
+   "back": "Đã mở cửa thì bước vào cho trọn."
+  }
+ },
  "manual": {
   "url": [
    "https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/布局/象棋布局陷阱100局/一.布局陷阱选例/43中炮巡河车攻鸳鸯炮.XQF",
