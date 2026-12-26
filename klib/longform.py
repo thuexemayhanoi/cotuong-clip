@@ -153,6 +153,28 @@ def reach(fen, sq):
     return sorted(seen & allowed), sorted(seen - allowed)
 
 
+def legs(fen, sq):
+    """Ô có quân đứng cản chân Mã hoặc bịt mắt Tượng ở sq, chỉ tính hướng còn chỗ đáp trên bàn."""
+    grid = board(fen)
+    p = grid[sq]
+    red = p.isupper()
+    x, y = "abcdefghi".index(sq[0]), int(sq[1])
+    if p in "Nn":
+        ways = [((dx, dy), [(2 * dx + e * dy, 2 * dy + e * dx) for e in (1, -1)]) for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))]
+        side = range(10)
+    elif p in "Bb":
+        ways = [((dx, dy), [(2 * dx, 2 * dy)]) for dx in (1, -1) for dy in (1, -1)]
+        side = range(5) if red else range(5, 10)
+    else:
+        raise ValueError(("Chỉ Mã và Tượng mới bị cản", p))
+    name = lambda u, v: "abcdefghi"[u] + str(v)
+    return sorted(
+        name(x + dx, y + dy)
+        for (dx, dy), ends in ways
+        if any(0 <= x + a < 9 and y + b in side for a, b in ends) and name(x + dx, y + dy) in grid
+    )
+
+
 def material(fen):
     g = board(fen)
 
@@ -860,7 +882,9 @@ def build(code):
             sq = data.get("hints", {}).get(str(n), {}).get(str(j + 1))
             if sq:  # tô ô đi được (vòng xanh) và ô sai luật (dấu cấm đỏ), không phải nước của kỳ phổ
                 require(not c["move"], ("Chỉ tô ô ở câu không có nước đi", n, j + 1))
-                c["marks"], c["cam"] = reach(c["after"], sq)
+                c["marks"], c["cam"] = reach(c["after"], sq[:2])
+                if sq.endswith("*"):  # thêm dấu đỏ lên quân đang cản chân
+                    c["cam"] = c["cam"] + legs(c["after"], sq[:2])
             scenes.append(c)
         if n in pace:
             # Nhịp tối thiểu theo loại nước (khai cuộc / trung cuộc / then chốt); score.mix đệm tối đa 2,5 giây.
