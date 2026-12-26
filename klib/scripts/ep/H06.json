@@ -31,10 +31,141 @@
  ],
  "alternatives": {},
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Hai cái nụ mai",
+  "2": "Mã đổi Mã",
+  "11": "Ba khách áo đen",
+  "18": "Súng trước cửa",
+  "29": "Khói trên tuyết",
+  "42": "Kẹt dưới đáy",
+  "53": "Hơn hai con tốt",
+  "75": "Một Xe canh ba tốt",
+  "105": "Một cặp không rời",
+  "124": "Còn hai tốt đỏ",
+  "143": "Gõ cổng qua lại",
+  "183": "Đổi đúng một nước",
+  "194": "Dựng ngòi cho địch",
+  "211": "Ba quân một góc",
+  "223": "Đang thắng vẫn lo",
+  "240": "Hai tốt chạy đua",
+  "265": "Gọi quân cuối",
+  "297": "Nụ nào nở"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   1,
+   4
+  ],
+  [
+   29,
+   33
+  ],
+  [
+   37,
+   41
+  ],
+  [
+   49,
+   53
+  ],
+  [
+   211,
+   216
+  ],
+  [
+   289,
+   293
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "a9a8",
+    "d1c3"
+   ],
+   "text": [
+    "Đen không ăn, ra Xe 1 tiến 1.",
+    "Con Mã đỏ nhảy mất, Mã 6 tiến 7, và Đỏ hơn hẳn."
+   ],
+   "back": "Bởi vậy quà này phải nhận, không nhận còn khổ hơn."
+  },
+  "30": {
+   "line": [
+    "h3h4",
+    "d4d1"
+   ],
+   "text": [
+    "Đỏ lùi Pháo 2 tiến 1, không ăn Mã.",
+    "Xe đen thọc xuống, Xe 4 tiến 3, thế thành ngang ngay."
+   ],
+   "back": "Người ta đã vào tầm súng thì bắn thôi."
+  },
+  "38": {
+   "line": [
+    "c3c4",
+    "b2b4"
+   ],
+   "text": [
+    "Đỏ chần chừ, đi Pháo 7 tiến 1.",
+    "Xe đen kịp lùi, Xe 2 thoái 2, Đỏ vẫn nhỉnh mà ít hơn."
+   ],
+   "back": "Bắn một phát dài, được luôn con voi."
+  },
+  "51": {
+   "line": [
+    "g9e7",
+    "c9c7"
+   ],
+   "text": [
+    "Đen giữ nhà, lên Tượng 7 tiến 5.",
+    "Pháo đỏ rút về, Pháo 7 thoái 2, Đỏ hơn thêm một chút."
+   ],
+   "back": "Đen chọn đổi cho sạch, bớt quân thì dễ thủ."
+  },
+  "125": {
+   "line": [
+    "b3h3",
+    "d1d5"
+   ],
+   "text": [
+    "Đen bỏ qua con tốt, đi Xe 2 bình 8.",
+    "Xe đỏ bước lên, Xe 6 tiến 4, ba tốt còn nguyên, Đỏ hơn rất xa."
+   ],
+   "back": "Một con tốt lúc này nặng bằng cả ván cờ."
+  },
+  "195": {
+   "line": [
+    "g8g9",
+    "e9e8"
+   ],
+   "text": [
+    "Đỏ chiếu trước, Xe 3 tiến 1.",
+    "Tướng đen bước lên, Tướng 5 tiến 1, máy chấm cũng chừng ấy."
+   ],
+   "back": "Đường nào cũng tốt, Đỏ chọn đường ăn được quân."
+  },
+  "214": {
+   "line": [
+    "b1b0",
+    "d5c7"
+   ],
+   "text": [
+    "Đen ăn chiếc Xe kia trước, Xe 2 tiến 1.",
+    "Mã đỏ thoát ra, Mã 6 tiến 7, Đỏ còn hơn nhiều hơn nữa."
+   ],
+   "back": "Vào tới đây thì Đen chỉ còn chọn cách mất ít nhất."
+  },
+  "262": {
+   "line": [
+    "c3c5",
+    "b5b9"
+   ],
+   "text": [
+    "Đen lùi giữ nhà, Xe 3 thoái 2.",
+    "Pháo đỏ xuống đáy, Pháo 8 tiến 4, vẫn hơn như vậy."
+   ],
+   "back": "Đen gỡ được con Tượng nào thì hay con ấy."
+  }
+ },
  "manual": {
   "url": "https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/全局/梅花谱/顺炮横车破直车/第2局攻直车守河口挺卒兑兵.XQF",
   "line": [
