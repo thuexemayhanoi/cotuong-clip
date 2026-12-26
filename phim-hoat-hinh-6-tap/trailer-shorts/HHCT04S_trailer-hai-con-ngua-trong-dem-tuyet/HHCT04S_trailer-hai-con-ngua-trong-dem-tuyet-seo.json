@@ -1,0 +1,107 @@
+{
+ "code": "HHCT04S",
+ "type": "YouTube Shorts · trailer",
+ "tap": 4,
+ "film": "Hai con ngựa trong đêm tuyết",
+ "title": "Hai Con Ngựa Chặn Đại Pháo | Mai Hoa Phổ, Bình Phong Mã #Shorts",
+ "title_length": 63,
+ "title_options": [
+  "Cả Chợ Cười Ông Đồ Lấy Ngựa Chặn Pháo | Mai Hoa Phổ #Shorts",
+  "Bình Phong Mã Chặn Pháo Đầu: Đêm Bàn Cờ Hóa Chiến Trường #Shorts"
+ ],
+ "description": "Mai Hoa Phổ và thế Bình phong Mã: một khẩu đại pháo, hai con ngựa gầy, và ông đồ nghèo bị cả chợ cười. Rồi một đêm tuyết, bàn cờ hoá thành chiến trường.\n\nTrailer phim hoạt hình 3D “Hai con ngựa trong đêm tuyết”, tập 4/6 của bộ phim về cờ tướng. Vương Tái Việt là tác giả Mai Hoa Phổ có thật, đêm tuyết trong phim là hư cấu.\n\n🎬 Xem trọn phim trên kênh Kỳ Đài Phong Vân.\n🔔 Ủng hộ và đăng ký kênh để đón phim mới nhé.\n\nLồng tiếng bằng giọng tổng hợp offline VieNeu-TTS (Apache-2.0). Nhạc nền tự tạo.\n\n#MaiHoaPho #BinhPhongMa #CoTuong #PhaoDau #Shorts",
+ "primary_keyword": "mai hoa phổ",
+ "keywords": [
+  "mai hoa phổ",
+  "bình phong mã",
+  "cờ tướng",
+  "phim hoạt hình 3d",
+  "phim hoạt hình"
+ ],
+ "keyword_data": {
+  "nguon": "Google Ads Keyword Planner, Việt Nam, tiếng Việt, trung bình 12 tháng",
+  "ngay_do": "26/12/2026",
+  "luot_tim_moi_thang": {
+   "mai hoa phổ": 140,
+   "bình phong mã": 170,
+   "cờ tướng": 301000,
+   "phim hoạt hình 3d": 165000,
+   "phim hoạt hình": 90500
+  },
+  "ghi_chu": "Đây là lượt tìm trên Google, không phải trên YouTube."
+ },
+ "tags": [
+  "mai hoa phổ",
+  "bình phong mã",
+  "pháo đầu",
+  "cờ tướng",
+  "vương tái việt",
+  "khai cuộc cờ tướng",
+  "pháo đầu đối bình phong mã",
+  "phim hoạt hình 3d",
+  "phim hoạt hình",
+  "phim hoạt hình cờ tướng",
+  "trailer phim hoạt hình"
+ ],
+ "hashtags": [
+  "#MaiHoaPho",
+  "#BinhPhongMa",
+  "#CoTuong",
+  "#PhaoDau",
+  "#Shorts"
+ ],
+ "thumbnail_text": "2 NGỰA CHẶN 1 ĐẠI PHÁO",
+ "playlist": "Phim hoạt hình cờ tướng 3D (6 tập)",
+ "pinned_comment": "Bạn thuộc phe Pháo đầu hay phe Bình phong Mã?",
+ "related_video": {
+  "phim": "Mai Hoa Phổ: Ông Đồ Lấy Bình Phong Mã Chặn Pháo Đầu | Phim Hoạt Hình 3D",
+  "ma": "HHCT04",
+  "ghi_chu": "Gắn phim dài làm Video liên quan sau khi phim dài đã công khai. Lời kết mời xem trọn phim trên kênh nên phim dài phải công khai trước hoặc cùng lúc với trailer."
+ },
+ "series": {
+  "ten": "Hoạt hình cờ tướng",
+  "tap": 4,
+  "tong": 6
+ },
+ "intro": {
+  "file": "assets/brand/mo-man-short-10s.mp4",
+  "sha256": "ee0d2296eeeec9ae165f6e2d949e06b2b834b925a8f3e860bf598edabb6c84b1",
+  "seconds": 10,
+  "check": {
+   "intro_seconds": 10.0,
+   "intro_sha256": "ee0d2296eeeec9ae165f6e2d949e06b2b834b925a8f3e860bf598edabb6c84b1",
+   "picture_error": 3.01,
+   "pictures_checked": 8,
+   "music_correlation": 0.9967,
+   "music_lag_ms": 1.0,
+   "frames": 1420
+  }
+ },
+ "hook_at_seconds": 10,
+ "cta": "Ủng hộ và đăng ký kênh",
+ "metadata": {
+  "duration_seconds": 47.34,
+  "duration": "00:47",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "loudness": "-13.8 LUFS",
+  "true_peak": "-1.2 dBTP",
+  "language": "vi",
+  "caption_language": "vi",
+  "category": "Phim và hoạt hình",
+  "channel": "Kỳ Đài Phong Vân (@kydaiphongvan)",
+  "made_for_kids": "chủ kênh tự khai trong Studio",
+  "privacy": "private",
+  "privacy_note": "Để Riêng tư cho đến khi chủ kênh đặt lịch",
+  "video_file": "HHCT04S_trailer-hai-con-ngua-trong-dem-tuyet.mp4",
+  "thumbnail_file": "HHCT04S_trailer-hai-con-ngua-trong-dem-tuyet.jpg",
+  "subtitle_file": "HHCT04S_trailer-hai-con-ngua-trong-dem-tuyet.srt",
+  "status": "REVIEW"
+ },
+ "repo_gate": {
+  "intro_shorts_10s": "đã gắn, đã kiểm",
+  "namegate_video": "PASS",
+  "video_sha256": "7d23094c85125a99a0fca275f3cdfda4f629517573b28292fdc1a4b5f64802e3",
+  "watermark_XQW1": "chưa đóng: cần tệp cấu hình riêng của chủ kênh"
+ }
+}

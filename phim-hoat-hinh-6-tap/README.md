@@ -18,3 +18,5 @@ Lượt tìm từ khoá: Google Ads Keyword Planner, Việt Nam, đo ngày 26/12
 **Chưa làm theo luật repo này:** 6 MP4 chưa gắn INTRO KÊNH 10 giây, chưa đóng watermark XQW1 và chưa chạy `klib.namegate post`. Nếu gắn intro 10 giây thì phải dời phụ đề và mốc chương thêm 10 giây. GIÔNG và GIỚI THIỆU VÁN là phần của video bình luận ván đấu, phim kể chuyện không có.
 
 Các thế cờ chiếu hết trong phim là thế mới soạn, không phải kỳ phổ của ván đấu có thật. Mã dựng phim nằm ở repo `video-youtube`, nhánh `cine3d-film-dsl`.
+
+**Trailer Shorts:** 6 clip dọc giới thiệu 6 phim nằm ở [trailer-shorts](trailer-shorts/).
