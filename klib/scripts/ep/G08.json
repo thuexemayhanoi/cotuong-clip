@@ -22,11 +22,130 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "14": "b6d7",
+  "16": "a6a5",
+  "86": "g1f1",
+  "112": "d5d8"
  },
- "windows": [],
- "branches": {},
- "pool": "101-60"
+ "chapters": {
+  "0": "Coi lại camera",
+  "5": "Hai Xe vô nhà",
+  "13": "Dừng lần một",
+  "15": "Mã đi chơi",
+  "23": "Đổi quân giữa bàn",
+  "29": "Mất đồ",
+  "41": "Trả đũa",
+  "48": "Chạy qua chạy lại",
+  "58": "Bảo vệ ngủ gật",
+  "75": "Yên trước bão",
+  "85": "Dừng lần hai",
+  "87": "Điểm bắt đầu leo",
+  "101": "Con Tốt đi vô",
+  "111": "Dừng lần ba",
+  "113": "Mất đủ hai món",
+  "128": "Đánh liều",
+  "139": "Khuân nốt",
+  "165": "Cú đóng cửa"
+ },
+ "windows": [
+  [
+   23,
+   26
+  ],
+  [
+   29,
+   31
+  ],
+  [
+   41,
+   42
+  ],
+  [
+   125,
+   128
+  ],
+  [
+   165,
+   170
+  ],
+  [
+   171,
+   172
+  ]
+ ],
+ "branches": {
+  "8": {
+   "line": [
+    "g5g4",
+    "a8c8"
+   ],
+   "text": [
+    "Đen mà không ăn lại Xe, đi Tốt 7 tiến 1.",
+    "Xe 9 bình 7, Xe đỏ chạy thoát rồi quay lại phá tiếp. Đen thua một mạch luôn."
+   ],
+   "back": "Nước nào bắt buộc thì đi liền, khỏi nghĩ. Về ván."
+  },
+  "14": {
+   "line": [
+    "b6d7",
+    "h6g6"
+   ],
+   "text": [
+    "Đáp án của máy đây. Mã 2 thoái 4, đem Mã về đứng gần Tướng.",
+    "Pháo 2 bình 3, Pháo đỏ dạt ra. Đen vẫn kém, mà nhà cửa kín hơn."
+   ],
+   "back": "Hết khai cuộc thì gom quân về trước rồi mới đi chơi. Giờ coi ván thật."
+  },
+  "16": {
+   "line": [
+    "a6a5",
+    "h6g6"
+   ],
+   "text": [
+    "Nước máy thích hơn là Tốt 1 tiến 1.",
+    "Pháo 2 bình 3, hết món để thèm, Pháo đỏ đành đi chỗ khác."
+   ],
+   "back": "Cất món đồ người ta đang ngó, vậy thôi. Quay về."
+  },
+  "47": {
+   "line": [
+    "e2d2",
+    "d7c5"
+   ],
+   "text": [
+    "Đỏ mà quên ăn lại, đi Pháo 5 bình 6.",
+    "Mã 4 tiến 3, Mã đen thoát ra. Đang hơn rõ mà tụt về gần huề."
+   ],
+   "back": "Trộm cũng có lúc hụt tay. Về bàn thật."
+  },
+  "86": {
+   "line": [
+    "g1f1",
+    "b4c4"
+   ],
+   "text": [
+    "Máy chọn Tốt 7 bình 6. Con Tốt sâu áp sát cung Đỏ, còn cặp Sĩ để yên.",
+    "Xe 8 bình 7, Đỏ vẫn đuổi Mã, mà cửa giữa của Đen còn khóa. Điểm kém ít hơn hẳn."
+   ],
+   "back": "Muốn đánh thì đem quân đánh, đừng đem cửa nhà ra đánh. Coi ván thật nha."
+  },
+  "112": {
+   "line": [
+    "d5d8",
+    "f3f1"
+   ],
+   "text": [
+    "Đáp án của máy là Xe 4 thoái 3, Xe lui về đáy canh hai con Sĩ.",
+    "Xe 4 thoái 2, Đỏ ăn Tốt. Chịu mất Tốt mà cặp Sĩ còn nguyên."
+   ],
+   "back": "Giữ được một trong hai là đủ để thở tiếp. Còn ván thật thì vầy."
+  }
+ },
+ "pool": "101-60",
+ "pauses": {
+  "14": 5,
+  "86": 5,
+  "112": 5
+ }
 }
