@@ -25,20 +25,82 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "g4d4",
+  "93": "a3a6"
  },
- "windows": [],
+ "chapters": {
+  "0": "Đứng sau hay đứng cạnh?",
+  "1": "Vịn yên phía sau",
+  "9": "Tốt về trước Xe",
+  "15": "Buông tay đúng lúc",
+  "24": "Xe đen kẹt cột",
+  "36": "Nếu đứng lệch cột",
+  "44": "Vòng vòng rồi hòa",
+  "72": "Chiếu cho đỡ buồn",
+  "92": "Hai con Tốt",
+  "97": "Đứa thứ hai đạp tới",
+  "104": "Đường ngang hết sợ",
+  "115": "Hai ngả ép vào",
+  "125": "Tốt né, Xe chiếu",
+  "136": "Xe đỏ thức dậy",
+  "147": "Hai Tốt khép cửa",
+  "152": "Đỡ từ bên hông",
+  "160": "Học bài trễ",
+  "174": "Hai cách, bốn ván"
+ },
+ "windows": [
+  [
+   13,
+   17
+  ],
+  [
+   30,
+   35
+  ],
+  [
+   37,
+   42
+  ],
+  [
+   125,
+   128
+  ],
+  [
+   143,
+   147
+  ],
+  [
+   153,
+   156
+  ]
+ ],
  "branches": {},
  "pair": {
-  "f10:1": [
+  "1": [
    "g4d4",
    "g4e4"
   ],
-  "f10b:1": [
+  "93": [
    "a3a6",
    "a3e3"
   ]
+ },
+ "hints": {
+  "0": {
+   "4": "g5"
+  },
+  "3": {
+   "2": "e4"
+  },
+  "36": {
+   "2": "g5"
+  },
+  "92": {
+   "3": "d5"
+  },
+  "152": {
+   "2": "d5"
+  }
  }
 }
