@@ -14,7 +14,9 @@
  "survey": [
   1
  ],
- "alternatives": {},
+ "alternatives": {
+  "1": "h0h6"
+ },
  "chapters": {
   "0": "Mở đầu"
  },
@@ -74,5 +76,36 @@
    "h0h6",
    "b0c2"
   ]
- }
+ },
+ "more": [
+  {
+   "source": "h05b",
+   "prefix": [
+    "h2e2",
+    "h7e7",
+    "h0g2",
+    "h9g7",
+    "i0h0",
+    "i9i8",
+    "h0h6"
+   ],
+   "opening": "cùng cục ấy, lần này Đỏ ra Xe đúng như phổ, Xe 2 tiến 6"
+  },
+  {
+   "source": "h05c",
+   "prefix": [
+    "h2e2",
+    "h7e7",
+    "h0g2",
+    "h9g7",
+    "i0h0",
+    "i9i8",
+    "h0h6",
+    "i8d8",
+    "h6g6",
+    "d8d2"
+   ],
+   "opening": "theo phổ thêm ba lượt nữa, tới chỗ Đen thọc Xe 4 tiến 6"
+  }
+ ]
 }
