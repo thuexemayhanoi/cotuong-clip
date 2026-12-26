@@ -30,32 +30,168 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "e3h3",
+  "27": "h8h9",
+  "111": "i9i6",
+  "64": "d8d7",
+  "143": "d9e8"
  },
- "windows": [],
- "branches": {},
+ "chapters": {
+  "0": "Có người biếu Xe",
+  "1": "Đếm cách trả lời",
+  "3": "Quà là tiền cọc",
+  "9": "Rượt khẩu Pháo",
+  "26": "Đồ sắp hư đem biếu",
+  "30": "Một Xe phá Sĩ Tượng",
+  "47": "Bắt từng con Tượng",
+  "62": "Thế ba: lắc đầu",
+  "68": "Từ chối rồi vẫn khổ",
+  "74": "Xe nhà còn chạy",
+  "91": "Mời lần thứ hai",
+  "110": "Thế tư: phải nhận",
+  "117": "Mã Tốt khép vòng",
+  "142": "Thế cuối: hai chiếc Xe",
+  "149": "Cờ về gần hòa",
+  "161": "Một con Tượng giữ",
+  "178": "Nhận hay từ chối?"
+ },
+ "windows": [
+  [
+   1,
+   5
+  ],
+  [
+   27,
+   29
+  ],
+  [
+   63,
+   67
+  ],
+  [
+   106,
+   109
+  ],
+  [
+   111,
+   113
+  ],
+  [
+   143,
+   147
+  ]
+ ],
+ "branches": {
+  "2": {
+   "line": [
+    "f8f9",
+    "b4b9"
+   ],
+   "text": [
+    "Nếu không nhận, Tướng 6 thoái 1, lùi xuống đáy.",
+    "Xe 8 tiến 5, chiếc Xe kia xuống đáy chiếu bí. Một nước là xong."
+   ],
+   "back": "Nên đành phải ăn."
+  },
+  "3": {
+   "line": [
+    "b4b5",
+    "i8i0"
+   ],
+   "text": [
+    "Ăn Sĩ xong mà đánh chậm, Xe 8 tiến 1 chẳng hạn.",
+    "Xe 9 tiến 8, Xe đen chiếu ngược liền. Đỏ đang thắng thành kém hơn hai con Tốt."
+   ],
+   "back": "Phế xong là phải đánh tiếp ngay."
+  },
+  "28": {
+   "line": [
+    "f9e9",
+    "h8h9"
+   ],
+   "text": [
+    "Nếu không nhận, Tướng 6 bình 5, bước vô giữa.",
+    "Xe 2 tiến 1, chiếu bí ngay."
+   ],
+   "back": "Hai cách, một cách chết liền."
+  },
+  "29": {
+   "line": [
+    "h8h9",
+    "f9f8"
+   ],
+   "text": [
+    "Nếu Đỏ ham chiếu, Xe 2 tiến 1.",
+    "Tướng 6 tiến 1, Tướng đen leo lên là thoát, Xe đen vẫn còn. Máy chấm về hòa."
+   ],
+   "back": "Lấy lại Xe trước đã."
+  },
+  "64": {
+   "line": [
+    "d8d7",
+    "g3d3"
+   ],
+   "text": [
+    "Thử nhận coi. Tướng 4 tiến 1, ăn chiếc Xe.",
+    "Xe 3 bình 6, Xe đỏ kia núp sau lưng con Mã. Mã mà nhảy ra là chiếu, vài nước nữa hết cờ."
+   ],
+   "back": "Cho nên Đen lắc đầu."
+  },
+  "112": {
+   "line": [
+    "e9e8",
+    "a8c7"
+   ],
+   "text": [
+    "Nếu không nhận, Tướng 5 tiến 1, leo lên.",
+    "Mã 9 thoái 7, Mã đỏ nhảy vô chiếu. Hai nước nữa là chiếu bí."
+   ],
+   "back": "Đành phải nhận vậy thôi."
+  },
+  "143": {
+   "line": [
+    "d9e8",
+    "g1g5"
+   ],
+   "text": [
+    "Nếu Đen ham, Sĩ 4 tiến 5, ăn chiếc Xe.",
+    "Xe 3 tiến 4, Xe đỏ kia ăn luôn Xe đen. Đen hết Xe, máy chấm thua đứt."
+   ],
+   "back": "Vậy nên Đen mới nhìn sang bên phải."
+  }
+ },
  "pair": {
-  "e03:1": [
+  "1": [
    "e3h3",
    "e3e8"
   ],
-  "e03b:1": [
+  "27": [
    "h8h9",
    "e7f7"
   ],
-  "e03c:1": [
+  "111": [
    "i9i6",
    "i9f9"
   ],
-  "e03d:2": [
+  "64": [
    "d8d7",
    "d8e8"
   ],
-  "e03e:1": [
+  "143": [
    "d9e8",
    "g5g1"
   ]
+ },
+ "hints": {
+  "0": {
+   "4": "e3"
+  },
+  "1": {
+   "2": "f7"
+  },
+  "142": {
+   "3": "g5"
+  }
  }
 }
