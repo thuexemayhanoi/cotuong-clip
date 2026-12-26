@@ -56,7 +56,107 @@
    92
   ]
  ],
- "branches": {},
+ "branches": {
+  "8": {
+   "line": [
+    "d1e1",
+    "e0f0"
+   ],
+   "text": [
+    "Đen chưa chiếu vội, dồn quân trước, Tốt 4 bình 5.",
+    "Tướng đỏ né ngay, Tướng 5 bình 4, còn nguyên chiếc Xe, và Đỏ hơn hẳn."
+   ],
+   "back": "Bởi vậy Đen phải chiếu tới tấp, chậm là mất."
+  },
+  "15": {
+   "line": [
+    "g8g9",
+    "d9d8"
+   ],
+   "text": [
+    "Đỏ còn có thể chiếu thêm, Pháo 3 tiến 1.",
+    "Tướng đen lại bước lên, Tướng 4 tiến 1, vòng cũ quay lại từ đầu."
+   ],
+   "back": "Chiếu hoài chẳng tới đâu, Đỏ dừng lại ăn tốt."
+  },
+  "37": {
+   "line": [
+    "e9d9",
+    "d8d9"
+   ],
+   "text": [
+    "Đỏ quăng Xe sớm hơn, Xe 5 bình 6.",
+    "Tướng đen tự ăn luôn, Tướng 4 thoái 1."
+   ],
+   "back": "Quăng sớm hay muộn, vẫn thiếu quân thứ hai."
+  },
+  "51": {
+   "line": [
+    "e7e9",
+    "d9e9"
+   ],
+   "text": [
+    "Đỏ liều mạng, đâm Xe 5 tiến 2.",
+    "Tướng đen ăn luôn, Tướng 4 bình 5, chẳng được gì."
+   ],
+   "back": "Chiếu bên hông thì ít ra còn bắt được con tốt."
+  },
+  "58": {
+   "line": [
+    "e9e8",
+    "d9e9"
+   ],
+   "text": [
+    "Tướng đen không ăn Xe, bước lên, Tướng 5 tiến 1.",
+    "Xe đỏ bám theo, Xe 6 bình 5, còn chiếu thêm mấy tiếng, mà Đen vẫn thắng."
+   ],
+   "back": "Ăn được thì ăn, khỏi nghe chiếu lâu."
+  },
+  "82": {
+   "line": [
+    "g6g1",
+    "b1g1"
+   ],
+   "text": [
+    "Đỏ hạ con tốt đen trước, Pháo 3 thoái 5.",
+    "Pháo đen ăn lại, Pháo 2 bình 7, đôi bên nhạt hẳn."
+   ],
+   "back": "Đỏ còn hai Pháo thì còn chuyện để làm."
+  },
+  "89": {
+   "line": [
+    "b1d1",
+    "e5d5"
+   ],
+   "text": [
+    "Đen giữ tốt, đi Pháo 2 bình 4.",
+    "Pháo đỏ chiếu tiếp, Pháo trước bình 6, Đỏ hơn hẳn một quân."
+   ],
+   "back": "Nên người lính cuối phải liều, đổi mạng lấy khẩu súng."
+  },
+  "94": {
+   "line": [
+    "e1d1",
+    "b1b7"
+   ],
+   "text": [
+    "Đỏ đi chậm lại, Tướng 5 bình 6.",
+    "Pháo đen kịp về nhà, Pháo 2 thoái 6, điểm vẫn vậy."
+   ],
+   "back": "Đi trước hay đi sau, máy chấm gần như nhau."
+  },
+  "136": {
+   "line": [
+    "f6f7",
+    "a7c7"
+   ],
+   "text": [
+    "Đỏ đẩy tốt luôn, Tốt 4 tiến 1.",
+    "Đen đáp Pháo 1 bình 3, máy chấm nước này nhỉnh hơn một chút."
+   ],
+   "back": "Đỏ chọn chiếu thêm mấy nhịp rồi cũng đẩy tốt."
+  }
+ },
  "manual": {
   "url": "https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/残局/江湖八大排局/火烧连营/七子联吟.XQF",
   "line": [
