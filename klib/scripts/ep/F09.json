@@ -35,10 +35,172 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "13": "e9f9",
+  "23": "d8d7",
+  "42": "e8f8",
+  "72": "e8e9",
+  "78": "f7e8",
+  "102": "e8f7",
+  "106": "d7e8",
+  "135": "f1e1"
  },
- "windows": [],
- "branches": {}
+ "chapters": {
+  "0": "Chọn sai một bước",
+  "5": "Chín lượt là hết",
+  "10": "Đá lại quả đó",
+  "22": "Bốn nước chết",
+  "30": "Tốt đi dạo",
+  "41": "Bài hai: ba lựa chọn",
+  "46": "Cao hơn con tốt",
+  "65": "Vẫn giữa mà thua",
+  "71": "Mã ngắm hai Sĩ",
+  "81": "Nép giữa hai Sĩ",
+  "93": "Mã về chỗ cũ",
+  "112": "Mê đứng giữa",
+  "123": "Nước chờ đáng sợ",
+  "135": "Máy đi lạc",
+  "148": "Nhốt ở cột bên",
+  "167": "Bắt con Sĩ cuối",
+  "173": "Nước kết im lặng"
+ },
+ "windows": [
+  [
+   5,
+   9
+  ],
+  [
+   66,
+   70
+  ],
+  [
+   81,
+   85
+  ],
+  [
+   113,
+   114
+  ],
+  [
+   167,
+   171
+  ],
+  [
+   173,
+   177
+  ]
+ ],
+ "branches": {
+  "9": {
+   "line": [
+    "e2e1",
+    "e8d7"
+   ],
+   "text": [
+    "Khoan ăn liền thử coi. Đỏ đi nước chờ, Tướng 5 thoái 1.",
+    "Sĩ 5 tiến 4, Sĩ đen chạy thoát. Từ sắp thắng, giờ thành hòa."
+   ],
+   "back": "Có một nhịp đó thôi, chậm là mất. Quay về ăn Sĩ."
+  },
+  "13": {
+   "line": [
+    "e9f9",
+    "d6d7"
+   ],
+   "text": [
+    "Vào giữa rồi mà lại dạt ra, Tướng 5 bình 6.",
+    "Tốt 6 tiến 1, y hệt ván đầu. Đỏ lại thấy đường thắng."
+   ],
+   "back": "Giành được cột giữa thì đừng tự bỏ. Về ván."
+  },
+  "23": {
+   "line": [
+    "d8d7",
+    "e6e7"
+   ],
+   "text": [
+    "Thử một trong bốn nước chết. Tướng 4 tiến 1, leo lên.",
+    "Tốt 5 tiến 1, tốt lọt vào nách Tướng, Đỏ thắng."
+   ],
+   "back": "Leo cao chỉ đúng khi tốt đã xuống sâu. Ở đây thì chưa."
+  },
+  "42": {
+   "line": [
+    "e8f8",
+    "c8d8"
+   ],
+   "text": [
+    "Né sang bên thì sao? Tướng 5 bình 6.",
+    "Tốt 7 bình 6, tốt vào cung. Ba lượt nữa là xong, còn nhanh hơn lùi xuống."
+   ],
+   "back": "Ba ô chỉ có một ô sống, là ô phía trên. Quay lại."
+  },
+  "72": {
+   "line": [
+    "e8e9",
+    "h8f7"
+   ],
+   "text": [
+    "Lùi xuống đáy, Tướng 5 thoái 1. Đỡ được con Sĩ dưới.",
+    "Mã 2 thoái 4, Mã ăn con Sĩ trên. Hai đường giữa đều thua."
+   ],
+   "back": "Chỉ có nép vào giữa hai Sĩ mới giữ đủ cả đôi. Về ván."
+  },
+  "78": {
+   "line": [
+    "f7e8",
+    "g6e5"
+   ],
+   "text": [
+    "Thử đi Sĩ trước, Sĩ trước thoái 5.",
+    "Mã 3 thoái 5, Mã vào giữa bàn, Đỏ thắng được rồi đó."
+   ],
+   "back": "Hai con Sĩ đang yên thì để yên. Tướng nhích thôi."
+  },
+  "102": {
+   "line": [
+    "e8f7",
+    "h8f7"
+   ],
+   "text": [
+    "Lỡ tay một cái, Sĩ 5 tiến 6.",
+    "Mã 2 thoái 4, Mã ăn Sĩ mà chiếu luôn, hết cờ ngay."
+   ],
+   "back": "Đang hòa mà thua trong một nước, tàn cuộc nó vậy. Về ván."
+  },
+  "135": {
+   "line": [
+    "f1e1",
+    "e9d9"
+   ],
+   "text": [
+    "Đường ngắn đây. Đỏ chỉ cần Tướng 4 bình 5, đứng vào cột giữa.",
+    "Tướng 5 bình 4, Tướng đen dạt sang bên. Mười lượt nữa là chiếu bí hoặc hết nước."
+   ],
+   "back": "Lại là chuyện giành cột giữa. Máy bỏ lỡ, mình thì nhớ."
+  }
+ },
+ "hints": {
+  "9": {
+   "2": "f9",
+   "3": "f9"
+  },
+  "10": {
+   "1": "f9",
+   "2": "f9"
+  },
+  "41": {
+   "2": "e8"
+  },
+  "70": {
+   "2": "f9"
+  },
+  "71": {
+   "1": "e8",
+   "2": "h8"
+  },
+  "177": {
+   "2": "f7"
+  }
+ }
 }

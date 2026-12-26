@@ -110,7 +110,7 @@ def notation(fen, m):
 
 
 def reach(fen, sq):
-    """(ô đi được, ô bị cấm vì hở Tướng) của Xe, Mã, Sĩ hoặc Tướng đứng ở sq, tính cho bên có quân đó dù chưa tới lượt."""
+    """(ô đi được, ô bị cấm vì hở Tướng) của Xe, Mã, Tượng, Sĩ hoặc Tướng đứng ở sq, tính cho bên có quân đó dù chưa tới lượt."""
     grid = board(fen)
     p = grid[sq]
     red = p.isupper()
@@ -141,6 +141,10 @@ def reach(fen, sq):
         for dx, dy in steps if p in "Kk" else ((1, 1), (1, -1), (-1, 1), (-1, -1)):
             if 3 <= x + dx <= 5 and y + dy in ((0, 1, 2) if red else (7, 8, 9)):
                 put(x + dx, y + dy)
+    elif p in "Bb":
+        for dx, dy in ((1, 1), (1, -1), (-1, 1), (-1, -1)):
+            if y + 2 * dy in (range(5) if red else range(5, 10)) and 0 <= x + dx < 9 and "abcdefghi"[x + dx] + str(y + dy) not in grid:
+                put(x + 2 * dx, y + 2 * dy)
     else:
         raise ValueError(("Chưa hỗ trợ tô ô cho quân", p))
     a = fen.split()

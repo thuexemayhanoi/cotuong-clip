@@ -89,6 +89,13 @@ def deep(code):
     """Khóa "pair" trong hồ sơ: {"lượt": [nước A, nước B]}, hai cách đi mà tập cần so. Nước nào không được chọn trong
     ván thật thì thành nhánh; nếu ván đi nước thứ ba thì so với nước A."""
     data = L.spec(code)
+    if any(":" in k for name in ("pair", "alternatives") for k in data.get(name, {})):
+        # Khóa "nguồn:lượt" (lượt trong riêng ván đó) → lượt chung của cả tập, chỉ biết được sau khi đấu xong.
+        skip = {x["source"]: n for x, (n, _) in zip([data, *data.get("more", [])], L.game(data)["parts"], strict=True)}
+        for name in ("pair", "alternatives"):
+            if name in data:
+                data[name] = {str(skip[k.split(":")[0]] + int(k.split(":")[1])) if ":" in k else k: v for k, v in data[name].items()}
+        (L.EP / f"{code}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
     if data.get("pair"):
         rows = L.game(data)["rows"]
         for ply, moves in data["pair"].items():

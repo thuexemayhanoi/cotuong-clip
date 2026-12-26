@@ -126,13 +126,17 @@
  "survey": [
   1
  ],
- "alternatives": {
-  "1": "d6d9"
- },
+ "alternatives": {},
  "chapters": {
   "0": "Mở đầu"
  },
  "windows": [],
  "branches": {},
- "pool": "202-6+101-63"
+ "pool": "202-6+101-63",
+ "pair": {
+  "e10:1": [
+   "d6d9",
+   "d6d8"
+  ]
+ }
 }

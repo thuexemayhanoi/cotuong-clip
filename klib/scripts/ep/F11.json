@@ -2,25 +2,104 @@
  "code": "F11",
  "source": "f11",
  "title": "Giữ con Tượng cuối hay dùng nó đổi lấy một Tốt?",
- "opening": "thế do kênh tự soạn, Đen còn đúng một con Tượng và có thể ăn con Tốt Đỏ, đến lượt Đen đi",
+ "opening": "thế do kênh tự soạn, Đen còn một con Tượng với hai Sĩ, Tượng đang ngắm con Tốt Đỏ sát cung, đến lượt Đen đi",
  "prefix": [],
- "fen": "4ka3/8n/4P3R/9/6b2/9/9/9/9/5K3 b - - 0 1",
+ "fen": "3a1k3/4a4/4P4/6N2/6b2/9/9/9/9/4K4 b - - 0 1",
  "more": [
   {
    "source": "f11b",
-   "fen": "9/4k4/bP1a5/9/2P6/9/cN7/9/4A4/4K4 b - - 0 1",
-   "opening": "thế thứ hai do kênh tự soạn, lại một con Tượng cuối và một con Tốt Đỏ trong tầm"
+   "fen": "3a1k3/4a4/4P3b/6N2/9/9/9/9/9/4K4 w - - 0 1",
+   "opening": "vẫn thế đầu, Đen tiếc Tượng nên bay ra biên"
+  },
+  {
+   "source": "f11c",
+   "fen": "6PP1/4k4/4b4/1P7/9/9/9/9/9/3K5 b - - 0 1",
+   "opening": "thế thứ hai do kênh tự soạn, con Tượng cuối đứng giữa, hai Tốt Đỏ đã xuống đáy"
+  },
+  {
+   "source": "f11d",
+   "fen": "6bP1/4k4/9/1P7/9/9/9/9/9/3K5 w - - 0 1",
+   "opening": "vẫn thế thứ hai, Đen đem Tượng đổi lấy Tốt"
+  },
+  {
+   "source": "f11e",
+   "fen": "2b2k3/9/P2a1C3/9/9/9/9/5A3/9/5K3 b - - 0 1",
+   "opening": "thế thứ ba do kênh tự soạn, Đỏ có Pháo với Tốt biên, Đen còn một Tượng một Sĩ"
+  },
+  {
+   "source": "f11f",
+   "fen": "5k3/9/b2a1C3/9/9/9/9/5A3/9/5K3 w - - 0 1",
+   "opening": "vẫn thế thứ ba, Đen đem Tượng đổi lấy Tốt biên"
   }
  ],
  "survey": [
   1
  ],
  "alternatives": {
-  "1": "g5e7"
+  "7": "f8f7",
+  "21": "f9f8"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Con trâu cuối cùng",
+  "3": "Mã gặp đôi Sĩ",
+  "20": "Chiếu cho vui",
+  "39": "Tiếc trâu",
+  "46": "Mất từng con",
+  "53": "Trâu đổi gà già?",
+  "68": "Canh ô giữa cung",
+  "85": "Thay ca nhau",
+  "94": "Lỡ đổi rồi",
+  "105": "Tốt già gác cổng",
+  "106": "Của cho không",
+  "107": "Rút ngòi trước",
+  "118": "Pháo hết ngòi",
+  "150": "Ăn liền thì sao",
+  "165": "Dựng thang bắn",
+  "173": "Pháo về nhà"
  },
- "windows": [],
- "branches": {}
+ "windows": [
+  [
+   1,
+   2
+  ],
+  [
+   40,
+   44
+  ],
+  [
+   48,
+   52
+  ],
+  [
+   95,
+   98
+  ],
+  [
+   167,
+   171
+  ],
+  [
+   173,
+   177
+  ]
+ ],
+ "branches": {},
+ "hints": {
+  "0": {
+   "4": "g5"
+  },
+  "53": {
+   "2": "e7"
+  },
+  "105": {
+   "2": "f8"
+  },
+  "106": {
+   "2": "c9",
+   "3": "c9"
+  },
+  "177": {
+   "2": "d8"
+  }
+ }
 }

@@ -1,0 +1,244 @@
+0|A|Thủ môn trước cú phạt đền, đứng giữa hay nhào sang bên? Tướng đen vừa chọn, và chọn sai.
+0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen. Ba thế do kênh tự soạn, thế nào cũng đi thử cả đúng lẫn sai.
+0|B|Thua có một bước chân thôi, đau lắm!
+0|A|Đỏ chỉ có một con tốt. Đen còn nguyên con Sĩ, vậy mà chín lượt nữa là hết cờ.
+1|B|Tốt 7 bình 6, tốt đỏ rẽ vào sát cung. Coi cái cung này là khung thành của Đen đi.
+1|A|Tướng đen lúc nãy đứng trong góc cung. Nó có hai chỗ để đi, một là vào giữa, hai là bước lên. Nó đã bước lên.
+1|A|Nói trước cho khỏi lộn. Đáy của Đen là mép trên màn hình, Tướng đen đi về phía sông gọi là đi lên.
+2|B|Tướng 6 thoái 1, thấy sai nên lùi về. Mà bóng đâu có chờ!
+2|A|Đi lên rồi lùi xuống là mất trọn một nhịp. Tàn cuộc mất một nhịp nhiều khi mất cả ván.
+3|A|Tốt 6 tiến 1, tốt đặt chân vào trong cung, đứng ngang hàng với con Sĩ.
+3|B|Bóng vô vòng cấm rồi, mà thủ môn còn đang quay lưng!
+4|B|Tướng 6 bình 5, bây giờ mới chịu vào giữa. Đúng chỗ rồi, có điều đã muộn.
+4|B|Bóng bay ngang mặt rồi mới xòe tay!
+5|C|Tốt 6 tiến 1, tốt lách xuống thêm một bậc!
+6|C|Sĩ 6 thoái 5, Sĩ đen lao vào giữa che khung thành!
+7|C|Tướng 4 bình 5, Tướng đỏ bước vào cột giữa! Khóa chặt cửa chính!
+8|C|Tướng 5 bình 6, Tướng đen bật khỏi khung!
+9|C|Tốt 6 bình 5, tốt ăn Sĩ, chiếm luôn giữa cung! Hết cờ!
+9|A|Nhìn dấu cấm. Tướng đen không bị chiếu mà không còn ô nào đi được, cờ tướng tính vậy là thua.
+9|A|Một con tốt đứng giữa cung khóa một lúc hai ô, ô phía trước với ô bên hông.
+9|B|Có một cầu thủ mà ghi bàn, nhục cho thủ môn không!
+9|A|Để ý Tướng đỏ. Nó đứng ở cột giữa nên con Sĩ lúc nãy không dám nhúc nhích, cứ đứng đó cho tốt ăn.
+10|A|Đá lại quả đó. Vẫn thế cũ, lùi về trước khi sai. Hai vòng xanh là hai ô Tướng đen được chọn.
+10|A|Một ô là chỗ vừa thua, nằm ở cột bên. Ô kia nằm ở cột giữa. Lần này Huyền Cơ được tự chọn.
+10|B|Cho đá lại mà còn nhào bậy nữa là hết cãi!
+11|A|Tướng 6 bình 5, vào giữa trước. Khác hồi nãy đúng một nhịp.
+11|A|Kênh cho máy dò hết hơn tám mươi mốt ngàn thế Tướng với Tốt chống Tướng với Sĩ. Đứng giữa là hòa, không phải máy đoán.
+11|B|Đứng đúng vạch rồi, sút đi coi!
+12|B|Tốt 7 bình 6, tốt đỏ vẫn đi y bài cũ.
+12|A|Khác ở chỗ, bây giờ Tướng đen đã ngồi sẵn ở giữa, không phải tốn nhịp chạy về.
+13|A|Sĩ 6 thoái 5, Sĩ về đứng ngay trên đầu Tướng. Tướng một lớp, Sĩ một lớp.
+13|A|Lượt này mà Tướng dạt lại cột bên phải, hay bước lên, là lại thua như cũ. Hai cái bẫy nằm sát nhau.
+14|B|Tốt 6 bình 5, tốt vào cột giữa, nhìn thẳng con Sĩ.
+15|A|Tướng 5 bình 4, tới lúc này Tướng lại rời cột giữa. Nghe ngược đời, mà không sao hết.
+15|A|Đứng giữa là để giành nhịp đầu. Sĩ vào chỗ rồi thì lượt này Đen đi nước nào cũng hòa, máy dò ra vậy.
+15|B|Hậu vệ vô rồi thì thủ môn lui ra, đừng ôm nhau trước khung thành!
+16|B|Tướng 4 thoái 1, Đỏ đi một nước chờ.
+16|B|Hai ông đứng nhìn nhau, coi ai chớp mắt trước!
+17|A|Tướng 4 tiến 1, Đen cũng chờ lại. Chỗ này có hai nước Sĩ nhìn hiền khô mà đi là thua.
+17|A|Cả hai đều là bước Sĩ leo lên hàng trên. Sĩ mà bỏ giữa cung đi lên là tốt chen vào liền.
+18|B|Tốt 5 bình 4, tốt đổi hướng sang bên kia.
+18|B|Rê qua trái, rê qua phải, kiếm chỗ hở!
+19|A|Sĩ 5 thoái 6, Sĩ lùi xuống góc. Lùi thì an toàn, còn leo lên ngay trước mũi tốt là thua.
+20|B|Tốt 4 bình 5, tốt quay lại giữa.
+20|A|Con tốt đỏ không ăn được gì, mà nó cứ ép Đen phải đi cho đúng từng nước.
+21|A|Sĩ 6 tiến 5, Sĩ cũng quay lại. Tốt vô giữa thì Sĩ vô giữa.
+21|B|Bóng tới đâu, hậu vệ chạy tới đó, đơn giản vậy thôi!
+22|B|Tướng 4 bình 5, Tướng đỏ vào cột giữa. Đây là lúc nguy hiểm nhất ván.
+22|B|Cả sân đứng dậy hết rồi, hồi hộp quá!
+23|A|Sĩ 5 thoái 6. Lượt vừa rồi Đen có sáu nước, mà bốn nước là thua.
+23|A|Hòa được không phải nhờ may. Phải đi trúng hoài, trật một lần là hết.
+24|B|Tốt 5 bình 4, tốt dòm sang con Sĩ dưới góc.
+24|B|Bốn nước chết mà né được hết, giỏi!
+25|A|Tướng 4 thoái 1, Tướng đen lùi xuống đáy, giữ nguyên cột bên.
+26|B|Tốt 4 bình 5, lại vào giữa.
+26|A|Đỏ thử đi thử lại một chỗ. Đây là cách máy dò coi bên kia có lỡ tay không.
+27|A|Sĩ 6 tiến 5, lại che giữa. Hai bên lặp bài.
+28|B|Tốt 5 bình 6, tốt qua bên có Tướng đen.
+29|A|Tướng 4 tiến 1. Ngay lúc này mà Sĩ leo lên phía Tướng thì Đỏ đi một nước nữa là xong.
+29|B|Nhìn y chang mà lệch một ô là thủng lưới!
+30|B|Tốt 6 bình 7, tốt rút ra ngoài, tìm đường vòng.
+30|A|Từ lúc này nhịp thở của Đen dễ chịu hơn. Tốt càng xa cung thì Tướng càng thảnh thơi.
+31|A|Sĩ 5 thoái 6, Sĩ xuống góc, đúng nhịp.
+32|B|Tốt 7 bình 8, càng đi càng xa khung thành.
+32|B|Đi bộ ra ngoài mua nước luôn hả?
+33|A|Sĩ 6 tiến 5. Con Sĩ này nãy giờ chỉ đi qua đi lại đúng hai ô.
+34|B|Tốt 8 bình 9, tốt ra tận mép bàn.
+34|B|Hết ý tưởng, dắt bóng ra sát đường biên luôn!
+35|A|Sĩ 5 thoái 6, Sĩ xuống.
+36|B|Tốt 9 bình 8. Tốt mà đi xuống nữa là hết đường lên lại, nên Đỏ cứ dạo ngang.
+36|B|Dắt qua dắt lại một mình, đồng đội đâu hết rồi!
+37|A|Tướng 4 thoái 1, Tướng đen cũng dạo theo.
+39|B|Tướng 4 tiến 1, Đen cứ lên xuống tại chỗ.
+40|A|Tốt 9 bình 8. Ba mươi lượt không ăn được quân nào, hai bên bắt tay hòa.
+40|A|Một nhịp đầu ván, vào giữa thì hòa, bước lên bên hông thì thua. Bài thứ nhất nghiêng về phía đứng giữa.
+40|B|Vậy cứ đứng giữa là xong chứ gì? Khoan mừng!
+41|A|Thế thứ hai. Tướng đen đang ở cột giữa sẵn rồi. Tốt đỏ đã xuống sâu, đứng cùng hàng với Tướng.
+41|A|Ba vòng xanh, ba lựa chọn. Lùi xuống, né sang bên, hay leo lên trên. Chỉ có một ô sống.
+41|B|Chọn đi, trọng tài sắp thổi còi rồi đó!
+42|B|Tướng 5 tiến 1, leo lên! Vẫn cột giữa, mà là bước lên chứ không lùi.
+42|A|Lý do dễ nhớ lắm. Tốt chỉ biết đi tới với đi ngang, không bao giờ đi lùi.
+42|A|Tướng đứng cao hơn tốt là tốt hết với tới. Con tốt này lỡ xuống sâu quá, giờ ngó lên mà chịu.
+42|B|Tiền đạo chạy lố khung thành, quay đầu không được!
+43|A|Tốt 7 bình 8, tốt đi ngang chờ thời.
+43|A|Nó có rẽ vào cung cũng không làm gì được, Tướng đen đã ở phía trên rồi.
+44|B|Sĩ 6 thoái 5, Sĩ xuống đứng dưới chân Tướng.
+45|A|Tốt 8 bình 9, ra mép bàn.
+45|B|Bóng ra biên, trọng tài chưa thổi mà ai cũng bỏ về!
+46|B|Sĩ 5 thoái 4. Từ đây Đen thong thả, vì máy dò hết rồi, tới cuối ván không có nước nào của Đen làm thua nữa.
+46|B|Thủ môn ngồi uống nước được luôn!
+47|A|Tướng 4 thoái 1, Tướng đỏ cũng chỉ đi cho có.
+47|A|Lạ không, cùng một Tướng với một Sĩ, chỉ đổi chỗ đứng mà một bên khổ, một bên khỏe.
+48|B|Sĩ 4 tiến 5, Sĩ về lại giữa.
+50|A|Sĩ 5 thoái 4. So với bài đầu, Đen vất vả từng nhịp, còn bài này đứng chơi cũng hòa.
+50|B|Đá banh mà như ngồi quán cà phê!
+52|B|Sĩ 4 tiến 5, Sĩ về giữa.
+53|A|Tốt 9 bình 8. Đỏ còn đúng một nước tiến cho con tốt này, mà tiến là xuống tận đáy, càng vô dụng.
+55|B|Tướng 4 tiến 1, Tướng đỏ lên lại.
+55|B|Bên kia đi dạo thì bên này cũng đi dạo!
+58|A|Sĩ 5 thoái 6, Sĩ đổi góc cho đỡ buồn.
+61|B|Tốt 8 bình 9, đi qua đi lại y như lúc nãy.
+61|A|Đỏ biết là hết cửa. Ngoài đi ngang ra, con tốt này không còn việc gì để làm.
+62|B|Hai đội chuyền qua chuyền lại chờ hết giờ!
+64|A|Sĩ 4 tiến 5. Thế cờ lặp lại ba lần, không ai chiếu không ai đuổi, xử hòa.
+64|A|Giờ coi thử lựa chọn sai. Nhiều người sẽ nghĩ đứng giữa là đủ, nên lùi xuống đáy cho chắc.
+65|A|Đây, vẫn thế hai. Tướng đen lùi xuống đáy, vẫn nằm đúng cột giữa. Đếm coi được mấy lượt.
+65|B|Vẫn đứng giữa khung đó, mà đứng thấp hơn một bậc!
+66|C|Tốt 7 bình 6, tốt lọt vào trong cung!
+67|C|Sĩ 6 thoái 5, Sĩ che lên đầu Tướng!
+68|C|Tướng 4 bình 5, Tướng đỏ khóa cột giữa!
+69|C|Tướng 5 bình 6, Tướng đen chạy ra cột bên!
+69|B|Nhào ra góc mà bóng đi vô giữa!
+70|C|Tốt 6 bình 5, ăn Sĩ, hết đường! Đúng năm lượt!
+70|A|Hình cuối gần như y hệt ván đầu tiên. Tốt đứng giữa cung, Tướng đen kẹt trong góc, chung quanh toàn dấu cấm.
+70|A|Vậy là cùng cột giữa mà lên thì hòa, xuống thì thua. Đứng giữa thôi chưa đủ, phải coi cao hay thấp nữa.
+70|A|Hai bài đầu gom lại thế này. Gặp tốt thì giành cột giữa. Tốt đã xuống sâu thì leo lên đứng cao hơn nó.
+71|A|Bài ba đổi cầu thủ. Đỏ bỏ tốt, xài Mã. Đen có đủ hai con Sĩ, Tướng đứng giữa. Lại ba lựa chọn.
+71|A|Gợi ý nha. Con Mã kia đang ngắm một lúc hai con Sĩ, con trên với con dưới.
+71|B|Một cú sút mà hai góc, thủ môn đứng đâu bây giờ?
+72|B|Tướng 5 bình 6, né sang bên! Lần này đứng giữa mới là sai.
+72|A|Nhìn kỹ chỗ Tướng vừa bước tới. Nó nằm lọt giữa hai con Sĩ, sát cả hai, nên đỡ được cả hai.
+72|A|Đứng lại giữa thì lên hay xuống cũng chỉ đỡ được một con. Con còn lại vô bụng Mã.
+72|B|Dang hai tay ra, mỗi tay ôm một góc!
+73|A|Mã 2 thoái 3, Mã chiếu. Đen chỉ có một chỗ né.
+74|B|Tướng 6 bình 5, Chuyển Giá Vào Trung. Mã đã đổi chỗ, hết ngắm hai Sĩ, thì Tướng về giữa được rồi.
+74|B|Bóng đổi cánh thì thủ môn đổi chỗ, chân di chuyển liên tục!
+75|A|Tướng 6 thoái 1, Đỏ đi nước chờ.
+76|B|Tướng 5 thoái 1, Đen cũng chờ, vẫn canh cột giữa.
+76|A|Quy tắc của bài này gọn lắm. Mã ngắm hai Sĩ thì nép vào giữa, Mã đi chỗ khác thì về lại cột giữa.
+78|A|Tướng 5 tiến 1. Đen phải đi bằng Tướng. Lúc này đụng tới con Sĩ nào cũng thua.
+78|A|Vì hai con Sĩ đang đỡ nhau qua ông Tướng. Rút một con đi là con kia mồ côi.
+79|B|Mã 3 thoái 4, Mã vòng ra xa tìm góc sút khác.
+79|B|Lùi lại lấy đà, coi chừng cú này mạnh!
+80|A|Tướng 5 bình 6, lại lọt vào giữa hai con Sĩ. Mã chưa tới mà Tướng đã đứng sẵn.
+80|B|Đoán hướng bóng trước, thủ môn này có nghề!
+81|C|Mã 4 tiến 5, Nhất Kỵ Ép Quan! Chiếu!
+82|C|Tướng 6 bình 5, né về giữa!
+83|C|Mã 5 tiến 6, Mã chui tuốt vào trong cung!
+84|C|Tướng 5 bình 6, che liền cả hai Sĩ!
+85|C|Mã 6 thoái 5, chiếu nữa!
+86|B|Tướng 6 bình 5. Mã nhảy kiểu nào Tướng cũng trả lời được, vì nó biết khi nào phải nép vào hai con Sĩ.
+86|B|Bắt dính hai cú liên tiếp, khán đài vỗ tay!
+87|A|Mã 5 thoái 4, Mã lại lùi ra.
+88|B|Tướng 5 thoái 1, Tướng đen xuống đáy chờ.
+88|B|Lau tay cho khô, chờ quả tiếp theo!
+89|A|Mã 4 tiến 3, Mã tìm về chỗ cũ.
+90|B|Tướng 5 tiến 1. Chỗ này cũng vậy, Tướng đi thì hòa, Sĩ đi thì thua.
+91|A|Tướng 6 tiến 1, Đỏ lại chờ một nhịp.
+91|A|Nước chờ của Đỏ có ý hết. Nó muốn Đen đi trước, để lúc Mã nhảy tới thì Tướng đứng lệch nhịp.
+92|B|Tướng 5 thoái 1, Tướng đen xuống đáy.
+93|A|Mã 3 tiến 2, Mã về đúng ô đầu tiên, ngắm lại hai con Sĩ. Mà lần này Tướng đen không đứng kịp chỗ cũ.
+94|B|Sĩ trước thoái 5, Sĩ tự chạy vào giữa. Ba nước đi được thì hai nước thua, Đen chọn trúng nước còn lại.
+94|B|Hết giờ nhào, thì lấy chân cản!
+95|A|Tướng 6 thoái 1, Đỏ đứng coi Đen xoay xở.
+96|B|Sĩ 5 tiến 4, Sĩ nhảy sang phía bên kia, cách xa con Mã.
+96|A|Hai con Sĩ giờ không còn đứng cùng một phía. Mã muốn ngắm cả hai cùng lúc cũng khó.
+97|A|Mã 2 thoái 4, Kỵ Binh Hai Ngả, Mã chiếu tiếp.
+98|B|Tướng 5 bình 4, Tướng né sang cột có con Sĩ mới nhảy qua.
+100|A|Sĩ 6 tiến 5, Sĩ còn lại vào giữa.
+101|B|Mã 4 tiến 2, Mã lùi ra lấy đà.
+101|B|Sút không vô thì chạy vòng vòng cho đỡ quê!
+102|A|Tướng 4 bình 5, Tướng về giữa, nấp dưới Sĩ. Sĩ mà nhúc nhích lúc này là thua, có nước còn thua ngay lập tức.
+104|B|Sĩ 5 thoái 4, Sĩ xuống góc.
+105|A|Tướng 6 tiến 1, Đỏ chờ Đen đi hụt chân.
+106|B|Tướng 5 tiến 1. Coi vậy chứ đi lộn con Sĩ là Mã đớp một phát hết cờ.
+106|B|Suýt nữa đá phản lưới nhà!
+107|A|Tướng 6 tiến 1, Đỏ vẫn chưa nghĩ ra cách sút.
+108|B|Tướng 5 thoái 1, Đen lùi về đáy.
+109|A|Mã 2 thoái 1, Mã ra mép bàn, coi bộ nản.
+109|B|Ra tới đường biên rồi, thôi về đi!
+110|B|Tướng 5 bình 6, Tướng né qua bên, thong thả.
+111|A|Tướng 6 bình 5. Bốn mươi lượt không ai mất quân, hòa.
+111|A|Máy cũng dò hết phần này, hơn một trăm ba mươi ngàn thế Mã với hai Sĩ. Né sang bên là nước duy nhất giữ được hòa.
+112|A|Ván cuối. Cũng thế đó, mà Tướng đen mê đứng giữa, bước lên ngay cột giữa. Nó chỉ còn đỡ được con Sĩ sát bên.
+112|B|Che góc trên, hở toang góc dưới!
+113|C|Mã 2 tiến 4, ăn Sĩ dưới, chiếu luôn!
+114|C|Tướng 5 thoái 1, Lùi Một Bước Độc Đạo! Mà Sĩ mất rồi!
+114|B|Vừa mê đứng giữa một nhịp là lưới rung!
+115|B|Mã 4 thoái 6, Mã rút ra an toàn. Mã chống một Sĩ thì khác hẳn, đường dài nhưng Đỏ thắng chắc.
+115|A|Theo lời giải trọn thì từ lúc Tướng bước sai, đúng ba mươi ba lượt là hết cờ.
+116|A|Tướng 5 tiến 1, Tướng đen phải theo giữ con Sĩ cuối.
+116|A|Một Sĩ một Tướng mà gặp Mã thì phải kè nhau từng bước. Rời ra là mất.
+117|B|Mã 6 thoái 5, Mã đứng ngay trước mặt Tướng đen.
+118|A|Sĩ 6 thoái 5, Sĩ rút vào giữa.
+119|B|Mã 5 tiến 7, Mã vòng qua hông.
+119|B|Rê bóng quanh khung thành, chờ hậu vệ hở lưng!
+120|A|Sĩ 5 tiến 6, Sĩ lại phải chạy.
+120|B|Còn một hậu vệ mà phải canh cả hai cánh!
+121|B|Mã 7 tiến 6, chiếu từ đáy lên.
+121|A|Đỏ chiếu để đẩy Tướng đen đi, không phải để bắt liền. Mã cần chỗ đứng đẹp hơn.
+123|A|Tướng 6 thoái 1, Tướng đỏ đi chờ. Trong thế này nước chờ còn đáng sợ hơn nước chiếu.
+123|A|Bởi vì Đen không được bỏ lượt. Mỗi lần tới phiên là phải nhích, mà nhích là hở.
+126|B|Tướng 5 bình 6, Tướng đen dạt sang bên, nép gần Sĩ.
+126|B|Đi đâu cũng có bóng Mã, mệt nghỉ!
+127|A|Tướng 6 bình 5, Tướng đỏ vào cột giữa, không cho Tướng đen quay về liền.
+127|B|Đội trưởng bên kia lên tham gia tấn công!
+129|B|Tướng 5 bình 4, thêm một nước chờ nữa.
+131|A|Mã 7 thoái 8, Mã lùi hẳn ra ngoài để đổi góc.
+131|A|Lùi ra xa vậy mà không phải bỏ cuộc. Mã đi hai bước mới đổi được góc, phải tính trước.
+133|B|Mã 8 tiến 6, vào lại, dòm chỗ Sĩ sắp đứng.
+134|A|Sĩ 6 thoái 5. Tới đây lời giải chỉ còn mười một lượt là xong.
+135|B|Mã 6 thoái 4. Đỏ đi lạc rồi. Nước này vẫn thắng, mà đường dài ra thành ba mươi lượt.
+135|B|Khung thành trống mà sút ra ngoài!
+136|A|Tướng 5 bình 4, Đen được thở thêm một hồi.
+136|A|Nói vậy để thấy máy cũng có lúc đi vòng. Lời giải trọn thì không đi vòng bao giờ.
+139|B|Mã 4 thoái 6, Mã lùi sâu, làm lại từ đầu.
+139|A|Người chơi mình cũng hay vậy. Biết là thắng mà quên đường, đi vòng một hồi mới nhớ.
+140|A|Sĩ 5 thoái 6, Sĩ xuống góc trốn.
+141|B|Mã 6 tiến 5, chiếu, đẩy Tướng đen vào giữa.
+144|A|Tướng 5 tiến 1, Tướng đen lên hàng trên cùng của cung.
+144|B|Bị dồn lên tới vạch rồi, sau lưng trống hoác!
+147|B|Mã 3 thoái 4, lại chiếu, ép Tướng dạt sang bên.
+148|A|Tướng 5 bình 6. Từ đây Tướng đen bị nhốt luôn ở cột này.
+149|B|Tướng 6 bình 5, Tướng đỏ khóa cột giữa lần nữa. Bài của tốt lúc nãy, giờ Mã cũng xài.
+149|B|Khóa cửa chính, giờ chỉ còn cửa sổ!
+151|A|Mã 4 tiến 6, Mã sang bên kia, canh chừng con Sĩ.
+153|B|Mã 6 tiến 8, thêm một vòng nữa.
+155|A|Mã 8 tiến 6, Mã chui vào sát con Sĩ.
+155|A|Con Sĩ này còn thì Đen còn thở. Cả đoạn cuối Đỏ chỉ lo có một việc, là bắt cho được nó.
+157|B|Tướng 5 thoái 1, lại nước chờ. Đen phải tự đi hỏng.
+157|B|Đứng im mà nguy hiểm, kiểu này mới đáng sợ!
+158|A|Sĩ 4 thoái 5, Sĩ hết chỗ, quay về giữa.
+159|B|Mã 6 thoái 5, chiếu, đuổi Tướng lên hàng trên.
+161|A|Mã 5 tiến 7, Mã vòng ra dòm Sĩ.
+163|B|Mã 7 thoái 6, Mã lùi ra trước mặt con Sĩ, chuẩn bị nhảy sang cánh kia.
+165|A|Mã 6 tiến 4, Mã đứng ngay trước mặt Tướng đen, vẫn ngắm con Sĩ.
+166|A|Sĩ 5 thoái 6, Sĩ lại trốn góc.
+167|C|Mã 4 tiến 2, Mã phóng sang cánh!
+168|C|Sĩ 6 tiến 5, Sĩ vội che giữa!
+169|C|Mã 2 tiến 3, Mã đâm tận đáy, chiếu ngược ra!
+170|C|Tướng 6 thoái 1, Tướng đen lùi, ngay sát con Sĩ!
+171|C|Mã 3 thoái 5, ăn luôn con Sĩ cuối cùng!
+172|A|Tướng 6 tiến 1. Tướng đứng sát Mã mà không ăn được, ăn là hai Tướng chạm mặt trên cột giữa.
+172|A|Từ đây Đen chỉ còn ông Tướng, đi lên đi xuống trong một cột.
+173|C|Mã 5 thoái 3, Mã vòng lại!
+174|C|Tướng 6 thoái 1, Tướng đen chỉ còn lên với xuống!
+175|C|Mã 3 tiến 2, Mã xuống tận góc, chiếu!
+176|C|Tướng 6 tiến 1, lên lại!
+177|C|Tướng 5 tiến 1, một nước chờ! Hết cờ!
+177|A|Nước kết không phải nước chiếu. Tướng đỏ nhích một ô, Tướng đen hết chỗ đi, thua.
+177|A|Vậy đứng giữa hay né sang bên? Gặp tốt thì giành cột giữa, leo cao hơn nó. Gặp Mã ngắm hai Sĩ thì nép vào giữa hai Sĩ.
+177|A|Đừng nhớ là giữa hay bên. Nhớ câu này thôi, coi quân địch đang nhắm cái gì rồi hẵng bước.
+177|B|Thủ môn giỏi nhìn chân người sút, không nhìn vạch vôi!
+177|A|Bạn chọn đúng mấy bài trong ba bài? Ghi dưới bình luận, nhớ nói bài nào làm bạn lưỡng lự nhất.
