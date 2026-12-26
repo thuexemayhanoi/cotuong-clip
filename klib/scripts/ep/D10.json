@@ -33,19 +33,130 @@
   "f1d1",
   "d5e3"
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "d1d3",
+  "59": "b8b3"
  },
- "windows": [],
- "branches": {},
+ "chapters": {
+  "0": "Đuổi hay giữ chỗ?",
+  "1": "Góc chợ bờ sông",
+  "5": "Gắp Mã tại chỗ",
+  "10": "Xe đen giành Tốt",
+  "17": "Dọn ra mặt tiền",
+  "24": "Hai Xe đổi nhau",
+  "36": "Hai cái neo",
+  "45": "Đuổi hụt một lần",
+  "58": "Thế hai: con Mã",
+  "60": "Con cá trong rổ",
+  "65": "Lấy đà vào cung",
+  "73": "Đuổi đúng lúc",
+  "81": "Bị giành góc chợ",
+  "88": "Mã rời chỗ êm",
+  "101": "Xe Pháo xuống đáy",
+  "113": "Tàn cuộc ít quân",
+  "129": "Con Tốt đi lẻ"
+ },
+ "windows": [
+  [
+   2,
+   5
+  ],
+  [
+   22,
+   27
+  ],
+  [
+   60,
+   62
+  ],
+  [
+   69,
+   71
+  ],
+  [
+   78,
+   80
+  ],
+  [
+   102,
+   107
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "d1d3",
+    "a9d9"
+   ],
+   "text": [
+    "Giờ thử đuổi một lần coi. Xe 6 tiến 2, Xe đỏ ngắm con Mã trước mặt Tượng.",
+    "Xe 1 bình 4, Đen mặc kệ, kéo Xe ra canh luôn cột đó. Góc chợ mất, máy chấm Đỏ kém hơn nửa con Tốt."
+   ],
+   "back": "Quay lại, Đỏ chiếm góc chợ trước."
+  },
+  "59": {
+   "line": [
+    "b8b3",
+    "g7g5"
+   ],
+   "text": [
+    "Thử cho Pháo 8 thoái 5, về đuổi con Mã đen. Mà nó có Xe đứng sau đỡ sẵn rồi.",
+    "Xe 7 tiến 2, Đen rảnh tay, Xe bước ra bờ sông. Giờ Mã đỏ mới qua thì máy chỉ chấm hòa."
+   ],
+   "back": "Về lại, Mã đỏ đã ngồi yên chỗ."
+  },
+  "62": {
+   "line": [
+    "h9h3",
+    "b6c8"
+   ],
+   "text": [
+    "Nếu Đen lo cứu Pháo trước, Pháo 8 tiến 6, không chiếu.",
+    "Mã 8 tiến 7, Mã đỏ nhảy vô chiếu Tướng, ngó luôn khẩu Pháo giữa. Máy chấm Đỏ hơn hẳn hai con Tốt."
+   ],
+   "back": "Vậy nên Đen phải chiếu trước."
+  },
+  "80": {
+   "line": [
+    "f9e8",
+    "e5d5"
+   ],
+   "text": [
+    "Nếu Đen chỉ kê Sĩ 6 tiến 5 để đỡ chiếu mà quên ăn.",
+    "Pháo 5 bình 6, khẩu Pháo đỏ bước sang bên là thoát. Đen mất trắng một Pháo."
+   ],
+   "back": "Cho nên con Tốt phải ra tay."
+  },
+  "101": {
+   "line": [
+    "d5e7",
+    "g4d4"
+   ],
+   "text": [
+    "Giả sử Đỏ lại cho Mã 6 tiến 5, nhảy vô cung lần nữa.",
+    "Xe 7 bình 4, Xe đen chiếu ngang một cái. Máy chấm Đỏ kém gần một con Tốt."
+   ],
+   "back": "Đỏ chọn cách chiếu trước."
+  },
+  "109": {
+   "line": [
+    "h3h9",
+    "f3f9"
+   ],
+   "text": [
+    "Nếu Đỏ mê chiếu, Xe 2 tiến 6, xuống đáy lần nữa.",
+    "Pháo 6 thoái 6, Pháo đen chạy về đỡ là yên. Đỏ mất trắng con Mã hồi nãy."
+   ],
+   "back": "Nên phải ăn Pháo liền."
+  }
+ },
  "pool": "101-20+101-73",
  "pair": {
-  "d10:1": [
+  "1": [
    "d1d3",
    "d1d5"
   ],
-  "d10b:1": [
+  "59": [
    "b8b3",
    "c4b6"
   ]
@@ -115,5 +226,13 @@
  "survey": [
   1
  ],
- "nodes": 1000000
+ "nodes": 1000000,
+ "hints": {
+  "1": {
+   "2": "d5"
+  },
+  "59": {
+   "2": "b6"
+  }
+ }
 }
