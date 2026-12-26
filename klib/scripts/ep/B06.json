@@ -15,18 +15,21 @@
  "survey": [
   1
  ],
- "alternatives": {},
+ "alternatives": {
+  "1": "e7d5",
+  "23": "b7a9"
+ },
  "chapters": {
   "0": "Mở đầu"
  },
  "windows": [],
  "branches": {},
  "pair": {
-  "b06:1": [
+  "1": [
    "e7d5",
    "c4c9"
   ],
-  "b06b:1": [
+  "23": [
    "b7a9",
    "e9b9"
   ]

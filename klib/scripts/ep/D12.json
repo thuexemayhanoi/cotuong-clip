@@ -39,15 +39,114 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "117": "g5h5"
  },
- "windows": [],
- "branches": {},
+ "chapters": {
+  "0": "Sai từ bao giờ?",
+  "1": "Mùi khét nhè nhẹ",
+  "4": "Xe đỏ húc Pháo",
+  "9": "Gom từng đồng lẻ",
+  "20": "Điểm máy đứng yên",
+  "37": "Con Tốt lặng lẽ",
+  "54": "Đỏ đánh gắt",
+  "68": "Chiếu cho đã tay",
+  "82": "Vỡ trận",
+  "93": "Tốt vô cung",
+  "105": "Nhát dao cuối",
+  "116": "Lùi đúng một nước",
+  "121": "Xe về cột giữa",
+  "131": "Hai khẩu Pháo",
+  "142": "Mỗi bên một Xe",
+  "164": "Vặn lửa trước",
+  "177": "Tàn cuộc yên ả"
+ },
+ "windows": [
+  [
+   3,
+   8
+  ],
+  [
+   68,
+   72
+  ],
+  [
+   82,
+   85
+  ],
+  [
+   90,
+   95
+  ],
+  [
+   111,
+   115
+  ],
+  [
+   136,
+   141
+  ]
+ ],
+ "branches": {
+  "2": {
+   "line": [
+    "h5e5",
+    "e6e5"
+   ],
+   "text": [
+    "Thử không chờ nữa. Xe 2 bình 5, Đỏ đổi Xe lấy Pháo ngay lúc này.",
+    "Tốt 5 tiến 1, Tốt đen ăn lại. Máy vẫn chấm Đỏ kém hơn ba con Tốt, không khá hơn chút nào."
+   ],
+   "back": "Đi kiểu nào cũng kém. Vậy là trễ rồi."
+  },
+  "4": {
+   "line": [
+    "e3g2",
+    "c6c5"
+   ],
+   "text": [
+    "Giờ thử giữ Xe, Mã 5 thoái 3, con Mã chạy trước.",
+    "Tốt 3 tiến 1, Đen cứ từ từ siết. Máy chấm còn tệ hơn, kém tới hơn bốn con Tốt."
+   ],
+   "back": "Vậy mất Xe là lối ít đau nhất rồi."
+  },
+  "44": {
+   "line": [
+    "f6e6",
+    "b3g3"
+   ],
+   "text": [
+    "Nếu Đỏ ngừng chiếu, Xe 4 bình 5, ngắm con Tượng giữa.",
+    "Xe 2 bình 7, Xe đen quay qua ngó ngay khẩu Pháo. Đỏ kém thêm gần hai con Tốt."
+   ],
+   "back": "Nên Đỏ mới chiếu liền tay."
+  },
+  "117": {
+   "line": [
+    "g5h5",
+    "a9d9"
+   ],
+   "text": [
+    "Đây là nước sai lúc nãy, Xe 3 bình 2, sang ngang một ô.",
+    "Xe 1 bình 4, đúng cảnh mở màn. Một nước này làm Đỏ mất hơn ba con Tốt giá trị."
+   ],
+   "back": "Bỏ nó đi. Đỏ chọn ô khác."
+  },
+  "141": {
+   "line": [
+    "h6g4",
+    "c4c3"
+   ],
+   "text": [
+    "Nếu Đỏ quên ăn con Tốt vừa qua sông, Mã 2 thoái 3 chẳng hạn.",
+    "Tốt 3 tiến 1, nó đi thêm bước là thành con Tốt lặng lẽ của ván trước."
+   ],
+   "back": "Rút kinh nghiệm, ăn liền."
+  }
+ },
  "pool": "101-28",
  "pair": {
-  "d12b:1": [
+  "117": [
    "g5h5",
    "g5g4"
   ]
@@ -89,5 +188,13 @@
    ],
    "opening": "cùng ván tập đó, lùi lại đúng một nước, Đỏ được chọn lại"
   }
- ]
+ ],
+ "hints": {
+  "0": {
+   "4": "h5"
+  },
+  "117": {
+   "2": "g4"
+  }
+ }
 }
