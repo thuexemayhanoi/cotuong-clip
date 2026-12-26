@@ -401,6 +401,14 @@ def mark(d, sq, col, r=43):
     d.ellipse((x - r, y - r, x + r, y + r), outline=col, width=5)
 
 
+def forbid(d, sq):
+    """Dấu cấm đỏ: ô mà quân đi tới thì sai luật (hở mặt Tướng), không phải nước của ván."""
+    x, y = pos(sq)
+    for w, col in ((13, "#2a0505"), (8, "#ff422e")):
+        d.ellipse((x - 27, y - 27, x + 27, y + 27), outline=col, width=w)
+        d.line((x - 17, y - 17, x + 17, y + 17), col, w)
+
+
 def table(c):
     grid = board(c["after"])
     m = c["move"]
@@ -462,6 +470,8 @@ def table(c):
         if not m or h >= HIT:
             for sq in c["marks"]:
                 mark(d, sq, "#74fff3")
+            for sq in c.get("cam", ()):
+                forbid(d, sq)
         if c["kind"] == "variation":
             d.rectangle((2, 2, 837, 927), outline=BRANCH, width=7)
         return im

@@ -109,6 +109,46 @@ def notation(fen, m):
     return f"{head} {'tiến' if dy > 0 else 'thoái'} {amount}"
 
 
+def reach(fen, sq):
+    """(ô đi được, ô bị cấm vì hở Tướng) của Xe, Mã, Sĩ hoặc Tướng đứng ở sq, tính cho bên có quân đó dù chưa tới lượt."""
+    grid = board(fen)
+    p = grid[sq]
+    red = p.isupper()
+    x, y = "abcdefghi".index(sq[0]), int(sq[1])
+    seen = set()
+
+    def put(u, v):
+        if not (0 <= u < 9 and 0 <= v < 10):
+            return False
+        q = "abcdefghi"[u] + str(v)
+        if q in grid and (grid[q].isupper() == red or grid[q] in "Kk"):
+            return False
+        seen.add(q)
+        return q not in grid
+
+    steps = ((1, 0), (-1, 0), (0, 1), (0, -1))
+    if p in "Rr":
+        for dx, dy in steps:
+            k = 1
+            while put(x + k * dx, y + k * dy):
+                k += 1
+    elif p in "Nn":
+        for dx, dy in steps:
+            if 0 <= x + dx < 9 and 0 <= y + dy < 10 and "abcdefghi"[x + dx] + str(y + dy) not in grid:
+                for e in (1, -1):
+                    put(x + 2 * dx + e * dy, y + 2 * dy + e * dx)
+    elif p in "KkAa":
+        for dx, dy in steps if p in "Kk" else ((1, 1), (1, -1), (-1, 1), (-1, -1)):
+            if 3 <= x + dx <= 5 and y + dy in ((0, 1, 2) if red else (7, 8, 9)):
+                put(x + dx, y + dy)
+    else:
+        raise ValueError(("Chưa hỗ trợ tô ô cho quân", p))
+    a = fen.split()
+    a[1] = "w" if red else "b"
+    allowed = {m[2:] for m in legal(" ".join(a)) if m[:2] == sq}
+    return sorted(seen & allowed), sorted(seen - allowed)
+
+
 def material(fen):
     g = board(fen)
 
@@ -805,6 +845,10 @@ def build(code):
         for j, (t, tone, art) in enumerate(narration[n] or [("", None, None)]):
             c = segment(r, title, t, n and not j, "")
             tag(c, n, tone or "A", windows, art, bounds=edges)
+            sq = data.get("hints", {}).get(str(n), {}).get(str(j + 1))
+            if sq:  # tô ô đi được (vòng xanh) và ô sai luật (dấu cấm đỏ), không phải nước của kỳ phổ
+                require(not c["move"], ("Chỉ tô ô ở câu không có nước đi", n, j + 1))
+                c["marks"], c["cam"] = reach(c["after"], sq)
             scenes.append(c)
         if n in pace:
             # Nhịp tối thiểu theo loại nước (khai cuộc / trung cuộc / then chốt); score.mix đệm tối đa 2,5 giây.
@@ -829,7 +873,7 @@ def build(code):
 def validate(plan, g=None):
     """Đối chiếu bản dựng với hồ sơ tập (gọi từ mix.validate)."""
     expected = json.loads(json.dumps(build(plan["episode"])))
-    keys = ("ply", "move", "kind", "text", "tone", "role", "theme", "art", "root", "comparison", "labels")
+    keys = ("ply", "move", "kind", "text", "tone", "role", "theme", "art", "root", "comparison", "labels", "cam")
     for a, b in zip(plan["scenes"], expected["scenes"], strict=True):
         require(all(a.get(k) == b.get(k) for k in keys), ("Sai lời, mã hoặc nhạc", a.get("ply")))
         if a["text"]:
