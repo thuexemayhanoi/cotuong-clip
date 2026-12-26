@@ -1,0 +1,299 @@
+0|A|Xe đổi Xe, Pháo đổi Pháo, Mã đổi Mã. Đánh xong một trận loạn đả, ai lời, ai lỗ? Mở sổ ra mà cộng!
+0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, thế lấy từ kho ván tập của Kỳ Đài.
+0|B|Tiệm tạp hóa vừa mở cửa, bà chủ đã lật cuốn sổ nợ!
+0|A|Cách ghi sổ rất giản dị. Xe tính chín đồng, Pháo bốn đồng rưỡi, Mã bốn đồng.
+0|A|Sĩ với Tượng hai đồng mỗi con. Tốt một đồng cho dễ nhớ, dù qua sông thì nó đáng hơn.
+0|B|Bút chì gác trên vành tai, bàn tính đẩy ra giữa quầy!
+0|A|Trước trận, hai bên giống nhau như đúc. Đủ Xe, Pháo, Mã, Sĩ, Tượng, mỗi bên bốn tốt.
+0|A|Nhưng nhìn góc trái của Đỏ kìa. Xe đen đứng kẹp giữa Xe với Pháo đỏ, đụng độ tới nơi rồi.
+0|B|Hai bà hàng xóm cùng nắm một góc cái rổ, chưa ai chịu buông!
+0|A|Mỗi lần có quân rời bàn, mình ghi một dòng. Cuối phim cộng lại, coi con số có nói thật không.
+1|C|Xe 2 tiến 1! Đao đen bổ thẳng xuống, Xe đỏ ngã ngay góc nhà!
+1|A|Đỏ mất chín đồng. Mới dòng đầu tiên thôi, đừng vội la làng.
+1|B|Ngòi bút chì vạch một nét, đậm muốn rách giấy!
+2|C|Pháo trước thoái 4! Súng đỏ dội ngược về, bắn tung chiếc Xe vừa ăn mình!
+2|A|Pháo đỏ nhảy qua con Pháo nhà mà ăn. Chín đồng trả chín đồng, cột Đỏ cột Đen ngang nhau.
+2|B|Trả đủ, không thiếu một xu, mà mặt ai cũng hầm hầm!
+2|A|Người mới hay dừng sổ ở chỗ này. Xe đổi Xe, hòa. Thật ra chuỗi ăn quân còn chưa xong.
+3|C|Pháo 7 thoái 5! Đạn đen bay vòng ra sau, tiễn con tốt đỏ sát bờ!
+3|A|Đó, món thứ ba. Đỏ mất thêm một đồng. Con tốt này đã qua sông, nên tiếc hơn một đồng thường.
+3|B|Bà khách tiện tay nhón thêm quả ớt trên quầy!
+3|A|Trong lúc đổi, người lời thường là người có nước ăn kèm. Ăn kèm mà không ai đòi được, đó là lãi.
+4|A|Mã 5 thoái 7, Đỏ phải rút Mã về. Vì sao không ăn lại?
+4|A|Vì con tốt đen đang chĩa thẳng vào nó. Mã mà mất nữa là sổ Đỏ thủng một lỗ lớn.
+4|B|Tay giữ cái ví, tay kia mới tính chuyện đòi nợ!
+4|A|Vậy là Đen còn thêm một lượt đi tự do, trong khi quân Đỏ vẫn đang phơi ra.
+5|C|Pháo 7 tiến 6! Lại khẩu Pháo ấy, xuyên một mạch xuống đáy, hất văng Tượng đỏ!
+5|A|Thêm hai đồng nữa. Một khẩu Pháo, hai lần nổ, gom được một tốt một tượng.
+5|B|Quả ớt chưa đủ, bà ta bưng luôn chai nước mắm!
+5|A|Con Mã đỏ làm ngòi cho cả hai lần. Quân nhà mình mà thành bệ đỡ cho người ta.
+6|C|Xe 2 tiến 5! Đao đỏ vung lên tận nóc nhà Đen, chém ngã chiếc Xe cuối!
+6|A|Đỏ được chín đồng. Nhìn riêng dòng này thì sướng. Nhưng Xe đỏ đang đứng ngay trước mũi Mã đen.
+6|B|Cầm được tờ bạc lớn, chưa kịp gấp đã nghe tiếng chân sau lưng!
+7|C|Hồi Kỵ Trảm Xa! Mã 7 thoái 8, vó ngựa đen quay đầu, đạp nát cỗ Xe đỏ!
+7|A|Chín đồng lại trả chín đồng. Hết Xe trên bàn. Giờ mới tới lúc gạch ngang mà cộng.
+7|B|Bà chủ thổi bụi trên bàn tính, lách cách, lách cách!
+7|A|Đỏ mất hai Xe, một tốt, một tượng. Đen mất hai Xe. Đỏ lỗ ba đồng.
+7|A|Để ý nhé, phần Xe đổi Xe thì hòa. Lỗ nằm hết ở hai món lặt vặt ăn kèm.
+7|B|Tiền lớn thì đếm kỹ, tiền lẻ rơi dưới gầm tủ!
+8|A|Máy thì chấm Đen hơn khoảng bảy phần mười con tốt thôi. Sổ nói ba đồng, máy nói chưa tới một.
+8|A|Vì sao lệch? Pháo trước bình 5, Đỏ dựng Pháo ngay giữa. Vị trí bù lại một phần món nợ.
+8|B|Thiếu tiền, nhưng chỗ ngồi ngay mặt đường!
+9|B|Pháo 1 tiến 1, Đen cho khẩu Pháo kia xuống sát đáy.
+9|A|Nó nhìn theo hàng đáy, qua Pháo đỏ, thấy con Sĩ. Nhưng Sĩ ấy còn có bạn đỡ.
+9|B|Mắt liếc qua tủ kính, tay chưa dám thò!
+10|C|Cờ Hồng Vượt Ải! Pháo 5 tiến 3, đạn đỏ khoan thủng tốt giữa, chiếu!
+10|A|Đòi lại được một đồng. Lỗ ba, giờ còn hai. Đúng bằng một con Tượng.
+10|B|Nhặt lại đồng xu dưới gầm tủ, phủi bụi, bỏ hộp!
+11|A|Sĩ 6 tiến 5, Đen cho Sĩ vào che. Trước Tướng có hai lớp, Pháo đỏ hết bắn.
+11|B|Hai cánh cửa gỗ khép lại, kêu một tiếng kẹt!
+12|A|Tướng 5 bình 4, Đỏ cho Tướng bước sang bên, né đường giữa đang mở toang.
+12|A|Đỏ có hai Pháo hai Mã, Đen cũng vậy. Quân lớn ngang nhau, khác nhau ở đồ phòng thủ.
+12|B|Hai tiệm hàng hóa bằng nhau, tiệm bên này hở một tấm vách!
+13|B|Mã 8 tiến 6, con Mã đen vừa đòi nợ quay vào nhà.
+13|A|Ăn xong mà quân đứng xa thì chưa gọi là lời hẳn. Phải kéo nó về chỗ có việc để làm.
+14|B|Tốt 5 tiến 1, Đỏ thúc tốt giữa lên sát bờ sông.
+14|A|Đang nợ thì đừng ngồi im. Đỏ có con tốt giữa thông đường, đó là vốn để làm ăn.
+14|B|Còn một đồng cũng đem ra chợ, chứ không cất tủ!
+15|A|Mã 6 tiến 5, Mã đen nhảy lên chặn ngay trước Pháo đỏ.
+15|B|Đứng khoanh tay giữa lối đi, hỏi bà tính sao!
+16|A|Pháo 5 bình 2, Đỏ cho Pháo né ra ngoài.
+16|A|Pháo ở lại thì con tốt sau lưng cũng kẹt theo. Dời ra, đường giữa lại trống cho tốt chạy.
+17|B|Mã 5 thoái 7, Mã đen quay lại, dọa luôn khẩu Pháo vừa đi.
+17|B|Đi đâu tôi theo đó, chủ nợ dai như đỉa!
+18|B|Pháo 2 thoái 1, Pháo đỏ lùi một bước là khỏi tầm Mã.
+18|A|Lùi về hàng này còn đỡ luôn con tốt giữa, Pháo với tốt đứng ngang nhau.
+19|A|Tốt 3 tiến 1, Đen đẩy tốt mở đường cho Mã bên góc.
+19|B|Kéo cái ghế ra cho cô em có lối chạy!
+20|B|Tốt 5 tiến 1, tốt đỏ bước qua sông.
+20|A|Qua sông rồi nó được đi ngang. Sổ vẫn ghi một đồng, nhưng ngoài chợ người ta trả hai.
+20|B|Đồng xu cũ, đánh bóng lên là khách hỏi ngay!
+21|B|Mã 1 thoái 3, Mã đen góc nhà vòng ra phía trong.
+22|A|Tốt 5 bình 6, tốt đỏ rẽ ngang, dí sát con tốt đen.
+22|B|Một cậu nhóc áo đỏ, đi nghênh ngang giữa sân nhà người ta!
+23|B|Mã 3 tiến 2, Mã đen nhảy ra, vồ cậu nhóc ấy.
+23|A|Tốt đỏ bị dọa. Chạy hay ăn? Bên cạnh có sẵn một món, ngại gì không lấy.
+24|C|Tốt 6 bình 7! Cậu nhóc áo đỏ đâm một nhát, hạ gục tốt đen!
+24|A|Ghi sổ, Đen mất một đồng. Đỏ chỉ còn lỗ một. Nhưng tốt đỏ đứng ngay miệng Tượng đen.
+24|B|Ăn vội miếng bánh, vụn còn dính đầy mép!
+25|C|Tượng Tiến Bạt Cờ! Tượng 5 tiến 3, voi đen vươn vòi, cuốn phăng tốt đỏ!
+25|A|Tốt đổi tốt. Đỏ lại lỗ hai đồng như cũ. Nhưng Tượng đen vừa bỏ chỗ giữa để ăn.
+25|A|Đây là món không ghi được vào sổ. Ăn thì có ăn, mà nhà cửa hở ra một khe.
+25|B|Chạy ra vỉa hè nhặt tiền, quên khép cửa tiệm!
+26|C|Hỏa Ấn Trung Tâm! Pháo 2 bình 5, súng đỏ dập thẳng vào cửa giữa, chiếu!
+26|A|Tượng vừa rời, giữa đường chỉ còn một con Sĩ. Đủ một ngòi, vậy là chiếu.
+26|B|Cửa chưa kịp khép, khách đã đứng giữa nhà!
+27|A|Tượng Lùi Khép Trướng! Tượng trước thoái 5, voi đen vội vã quay về chỗ cũ.
+27|A|Đỏ không ăn được gì, nhưng Đen mất một lượt đi về. Lượt đi cũng là tiền, mà sổ không có cột ấy.
+27|B|Khép cửa xong, tim còn đập thình thịch!
+28|B|Mã 7 tiến 8, Mã đỏ lên sát bờ, vào việc.
+28|A|Bàn cờ thưa bớt, Mã càng chạy khỏe. Ít quân cản chân, bốn đồng ấy đáng giá hơn lúc đầu.
+29|B|Mã 7 tiến 5, Mã đen cũng nhảy lên giữa.
+29|B|Hai cô bán hàng rong, gánh qua gánh lại chạm vai nhau!
+30|A|Mã 8 tiến 6, Mã đỏ xông vào sát cung Đen.
+30|A|Từ ô này nó muốn nhảy vào trong cung. Đen phải lo cái chân ngựa.
+31|A|Sĩ 5 tiến 4, Đen chặn đúng chân ngựa. Không ăn, không đuổi, chỉ kê một viên gạch.
+31|B|Viên gạch chèn dưới bánh xe, xe hàng đứng khựng!
+32|A|Mã 6 thoái 7, vào không được thì quay ra. Mã đỏ tìm Mã đen mà đổi.
+32|A|Khoan, đang lỗ mà rủ đổi quân thì có nên không? Người ta hay dạy, lỗ thì đừng đổi.
+32|B|Bà chủ cắn đầu bút chì, nhìn khách trân trân!
+33|B|Mã 2 tiến 3, Đen nhận lời, ăn Mã đỏ trước.
+33|A|Đỏ mất bốn đồng. Sổ lúc này lỗ sáu, nhìn mà hết hồn. Khoan gạch chân vội.
+34|B|Tượng 9 tiến 7, voi đỏ bước lên, ăn lại Mã đen.
+34|A|Bốn đồng trả bốn đồng. Về lại lỗ hai. Đọc sổ giữa chừng là hay sợ oan như vậy.
+34|B|Nửa câu chưa dứt mà đòi khóc, để người ta nói hết đã!
+34|A|Bài học đây. Chỉ cộng khi chuỗi ăn quân đã dừng, tức là không còn ai ăn lại được nữa.
+35|B|Sĩ sau tiến 5, Đen gom hai con Sĩ lại thành bậc thang.
+35|B|Dọn dẹp quầy kệ, xếp lại mấy hũ dưa!
+36|A|Sĩ 5 tiến 6, Đỏ dời Sĩ lên cao. Con Sĩ ở đáy mất người đỡ.
+36|A|Mà khẩu Pháo đen kia chỉ chờ có vậy. Ngòi của nó lần này là chính Tướng đỏ.
+36|B|Khách đứng ngay cửa, che khuất cả tay kẻ nhón đồ!
+37|A|Pháo 7 bình 4, Pháo đen nhảy qua đầu Tướng đỏ, lấy Sĩ. Đỏ mất hai đồng, lỗ thành bốn.
+37|B|Đánh rầm một cái, cái hũ trên kệ trống trơn!
+37|A|Đây là lúc Đỏ lỗ nặng nhất tính theo sổ. Thiếu một Sĩ, thiếu một Tượng.
+37|A|Vậy mà máy chấm Đen hơn có nửa con tốt. Còn thấp hơn lúc mới đổi Xe.
+37|B|Sổ thì đỏ lòm, mà bà chủ vẫn ngồi quạt phe phẩy!
+38|A|Lý do nằm ở nước này. Mã 3 tiến 2, con Mã đỏ cuối cùng ra khỏi nhà.
+38|A|Đỏ bỏ Sĩ để đổi lấy thời gian. Hai Pháo một Mã của Đỏ sắp cùng hướng về một phía.
+39|B|Mã 5 thoái 3, Mã đen lùi về phòng bên cánh.
+39|B|Người thắng tiền lại là người ngồi giữ két!
+40|B|Tốt 9 tiến 1, Đỏ thí thêm con tốt biên.
+40|A|Đang lỗ mà còn cho thêm sao? Coi kỹ đi, phía sau nó có Pháo giữa với Tượng làm ngòi.
+41|A|Đổi Cờ Mé Nước! Tốt 1 tiến 1, tốt đen ăn tốt đỏ.
+41|B|Chìa ra một hạt dưa, con chim sà xuống mổ liền!
+42|A|Pháo 5 bình 9, Pháo đỏ nhảy qua Tượng nhà, ăn lại. Tốt đổi tốt, sổ vẫn lỗ bốn.
+42|A|Nhưng khẩu Pháo đỏ đã sang được cánh trống. Đổi ngang tiền, mà lời được chỗ đứng.
+42|B|Hai xu đổi hai xu, thêm được chỗ ngồi có mái che!
+43|B|Mã 3 tiến 4, Mã đen trở lại giữa sân.
+44|B|Tướng 4 tiến 1, Đỏ kéo Tướng lên một bậc.
+44|A|Dưới đáy có hai khẩu Pháo đen rình sẵn. Tướng rời hàng đáy là bớt được một mối lo.
+44|B|Nước ngập tới thềm, bà cụ xách ghế lên gác!
+45|B|Tượng 3 tiến 1, Đen cho Tượng ra biên.
+45|A|Con Tượng này đi rồi, hai Tượng đen hết đỡ được nhau. Nhớ giùm, lát nữa có chuyện.
+46|A|Pháo 8 tiến 7, Pháo đỏ ở nhà bay vọt lên cao, ngang hàng hai con Sĩ đen.
+46|B|Từ gầm giường trèo thẳng lên nóc tủ!
+46|A|Giờ nó nhắm qua Sĩ mà bắn. Đỏ đang trữ sẵn mấy món để đòi, chưa đòi thôi.
+47|B|Pháo 4 bình 5, Pháo đen dạt vào giữa đáy.
+48|B|Tượng 7 thoái 5, con Tượng đỏ duy nhất về giữa nhà.
+48|B|Còn mỗi cái chổi, bà quét cả sân trước lẫn sân sau!
+49|B|Pháo 1 thoái 2, khẩu Pháo đen kia rút lên hai hàng.
+50|A|Mã 2 tiến 3, Mã đỏ qua sông. Hai Pháo một Mã của Đỏ đã đứng hết trên đất người ta.
+50|A|Đen có đủ Sĩ Tượng, tức là nhà kiên cố. Mà nhà kiên cố thì không đi đánh ai được.
+50|B|Tường dày ba lớp, nhưng tường có biết cầm gậy đâu!
+51|A|Tượng 5 tiến 7, Đen dời Tượng giữa ra bờ sông. Hai Tượng giờ mỗi con một ngả.
+51|B|Hai chị em cãi nhau, mỗi người dọn ra một góc!
+52|B|Tượng 5 thoái 7, Tượng đỏ lùi về góc, tránh khẩu Pháo giữa đáy.
+53|B|Pháo 1 thoái 1, Pháo đen thêm một nấc, dò dẫm.
+53|A|Đen đang hơn bốn đồng mà không có nước nào ăn thêm. Tiền nằm trong tủ, không sinh lời.
+54|B|Tướng 4 bình 5, Tướng đỏ bước vào giữa, dọa lại Pháo đen.
+54|B|Bà cụ cầm chổi đi thẳng tới, ai đứng đó tránh ra!
+55|B|Pháo 5 bình 4, Pháo đen né sang một bên.
+56|A|Mã 3 tiến 2, Mã đỏ nhảy sâu thêm. Nó đang vòng ra phía sau lưng Tướng đen.
+56|B|Bước rón rén sau dãy kệ, lần tới cái két!
+57|B|Mã 4 tiến 3, Mã đen cũng lao xuống nhà Đỏ.
+57|A|Hai bên bỏ thế thủ, cùng kéo quân sang nhà nhau. Chỗ này đếm tiền không kịp nữa rồi.
+58|B|Pháo 9 tiến 1, Pháo đỏ nhích lên một hàng.
+58|A|Nhìn điểm máy kìa. Sổ vẫn ghi Đỏ lỗ bốn đồng, máy đã chấm gần như bằng nhau.
+58|A|Máy tính trước mấy nước, thấy Đỏ sắp đòi được nợ. Sổ thì phải đợi tiền vào tay mới ghi.
+58|B|Mưa chưa rơi, con kiến đã dọn trứng lên cao!
+59|B|Pháo 1 tiến 2, Pháo đen áp sát hàng Tướng đỏ.
+60|C|Kỵ Binh Hai Ngả! Mã 2 thoái 4, vó sắt đỏ đáp xuống giữa thành, chiếu!
+60|A|Một chân giẫm Tướng, một chân giẫm con Tượng bờ sông. Tượng ấy đứng lẻ, không ai đỡ.
+60|B|Cánh cửa két bật tung, tiếng xu rơi loảng xoảng!
+61|B|Tướng 5 bình 4, Tướng đen chạy trước đã.
+61|A|Bị bắt hai thứ một lúc thì phải bỏ món nhẹ. Hai đồng còn hơn cả tiệm.
+62|C|Mã 4 thoái 3! Ngựa đỏ quật ngang, voi đen đổ sầm bên bờ nước!
+62|A|Đỏ thu về hai đồng. Lỗ bốn, giờ còn hai. Món nợ cũ bắt đầu được trả.
+62|B|Đồng tiền đi vòng cả chợ, rồi cũng về đúng túi!
+63|A|Sĩ 5 tiến 6, Sĩ đen bước lên. Mà lên trúng ngay hàng khẩu Pháo đỏ đang nằm.
+63|B|Tự dưng bưng khay bánh ra đứng trước mặt con nít!
+64|B|Tướng 5 thoái 1, Đỏ chưa ăn vội, kéo Tướng về đáy cho yên.
+64|A|Món đã chắc trong tay thì đừng cuống. Coi nhà mình có hở không đã, rồi hãy thò tay.
+65|B|Pháo 4 thoái 1, Pháo đen cùng bạn dàn thành một hàng.
+65|A|Hai Pháo đen đứng chung hàng ngang. Tướng đỏ mà bước lên hàng ấy là dính đạn.
+66|A|Pháo 8 bình 4, Pháo đỏ nhảy qua Sĩ này ăn Sĩ kia. Thêm hai đồng, sổ về số không!
+66|A|Đếm thử đi. Mỗi bên một Sĩ, một Tượng, một Mã, hai Pháo, một tốt. Giống nhau y hệt.
+66|B|Bà chủ gạch hai đường, xóa sạch trang nợ!
+66|A|Đỏ lỗ suốt sáu chục nước mà vẫn đòi lại đủ. Vì quân đánh của Đỏ luôn có việc để làm.
+67|B|Pháo 1 tiến 1, Pháo đen chiếu từ hàng đáy, nhảy qua Tượng đỏ.
+67|A|Hết nợ, nhưng chưa hết chuyện. Tới lượt Đen có quân đứng gần Tướng người ta.
+67|B|Vừa huề nhau đó, đã lại đập cửa đòi mua chịu!
+68|B|Tướng 5 tiến 1, Tướng đỏ bước lên.
+69|A|Pháo 1 thoái 1, lại chiếu. Lần này ngòi là khẩu Pháo đen kia. Đỏ chỉ có 1 cách đỡ.
+70|B|Tướng 5 thoái 1, quay về chỗ cũ. Lên không được thì xuống.
+70|B|Lên gác, xuống gác, bà cụ mỏi cả đầu gối!
+71|B|Mã 3 tiến 2, Mã đen chui xuống sát đáy, ngắm con Sĩ đỏ.
+72|A|Pháo 4 thoái 6, Pháo đỏ bay về nhà, đứng cùng hàng với hai Pháo đen.
+72|A|Bốn khẩu Pháo thì ba khẩu nằm chung một hàng. Chuỗi đổi quân lớn tiếp theo ở đây.
+72|B|Ba cái rổ xếp hàng, ai chạm trước thì đổ hết!
+73|B|Pháo 1 tiến 1, Đen chiếu nữa. Đỏ lại chỉ có 1 đường.
+74|A|Tướng 5 tiến 1, Tướng đỏ đứng lọt giữa hai khẩu Pháo, một đen một đỏ.
+74|A|Tính trước nhé. Đen sắp nhảy qua Tướng mà ăn Pháo. Đỏ ăn lại được không, và sau đó còn gì?
+75|C|Pháo 4 bình 6! Súng đen nổ sượt đầu vua, Pháo đỏ vỡ tan tành!
+75|A|Đỏ mất bốn đồng rưỡi. Nhớ bài lúc nãy, chưa hết chuỗi thì chưa cộng.
+75|B|Tờ bạc bay ngang, chưa kịp chạm đất!
+76|C|Tướng 5 bình 4! Vua đỏ tự tay chém xuống, hạ khẩu súng đen!
+76|A|Bốn đồng rưỡi trả lại đủ. Đã hết chuỗi chưa? Chưa. Tướng đỏ vừa rời giữa, Sĩ mất người giữ.
+76|B|Bà chủ chạy theo kẻ cắp, để quầy trống sau lưng!
+77|C|Mã 2 thoái 4! Ngựa đen đớp gọn con Sĩ cuối, chiếu luôn!
+77|A|Món ăn kèm! Y như lúc đầu phim. Pháo đổi Pháo thì hòa, lỗ là lỗ ở hai đồng đi kèm.
+77|B|Lại chai nước mắm, lại đúng cái kệ ấy!
+78|A|Tượng Bay Nghênh Kiếm! Tượng 7 tiến 5, voi đỏ nhảy vào kê đúng chân ngựa, hết chiếu.
+78|B|Đặt cái bao gạo ngay lối, khách hết đường vào!
+78|A|Cộng lại, Đỏ lỗ hai đồng, không còn con Sĩ nào. Đen thì còn đủ một Sĩ một Tượng.
+79|B|Pháo 1 thoái 2, Pháo đen dọa luôn con Tượng vừa cứu giá.
+80|B|Tướng 4 bình 5, Tướng đỏ đứng sau lưng, đỡ lấy Tượng.
+80|B|Bao gạo cuối cùng, bà ngồi hẳn lên mà giữ!
+81|B|Mã 4 thoái 2, Mã đen rút ra tìm đường khác.
+82|B|Pháo 9 bình 8, Pháo đỏ dời một cột, giữ mặt trước.
+83|B|Tượng 1 tiến 3, voi đen rời biên, bước vào.
+84|A|Mã 3 tiến 1, Mã đỏ ăn con tốt đen cuối cùng. Sổ còn lỗ một đồng.
+84|A|Một đồng này đáng tiền nhất ván. Đen hết tốt rồi, mà Đỏ vẫn còn một.
+84|B|Đồng xu mẻ cạnh, vậy mà mua được cả buổi chợ!
+84|A|Hết tốt nghĩa là Đen muốn thắng chỉ còn trông vào Pháo với Mã. Đỏ thì còn con tốt để dành.
+85|B|Mã 2 thoái 4, Mã đen vòng vào giữa.
+86|B|Pháo 8 tiến 1, Pháo đỏ nhích thêm một hàng.
+87|A|Mã 4 tiến 3, Mã đen chiếu. Nhưng nó đâu chỉ chiếu, nó còn xuống làm ngòi.
+87|B|Một công đôi việc, vừa gõ cửa vừa bắc ghế!
+88|B|Tướng 5 thoái 1, Tướng đỏ xuống đáy, bỏ lại con Tượng.
+89|A|Pháo 1 bình 5, Pháo đen nhảy qua Mã nhà, ăn Tượng. Đỏ lỗ ba đồng, hết sạch Sĩ Tượng.
+89|B|Kệ hàng trống trơn, gió lùa từ trước ra sau!
+89|A|Con số giống hệt sau trận đổi Xe đầu tiên, cũng lỗ ba. Hồi đó máy chấm Đen hơn, giờ máy chấm hòa.
+89|A|Cùng một con số, hai số phận. Đây là chỗ sổ quân chịu thua, phải nhìn bàn cờ.
+90|B|Pháo 8 bình 6, Pháo đỏ chiếu lại, nhảy qua con Sĩ đen.
+90|B|Nhà trống thì trống, tay vẫn còn cầm được cái chày!
+91|B|Tướng 4 bình 5, Tướng đen về giữa.
+92|A|Pháo 6 bình 5, Pháo đỏ cắm vào đường giữa, đứng chắn cho Tướng mình.
+92|A|Đây là lý do Đỏ không gãy. Không còn Sĩ Tượng, Đỏ lấy Pháo với Mã làm vách.
+93|B|Pháo 5 thoái 3, Pháo đen lùi lên, hai khẩu gườm nhau.
+94|B|Mã 1 thoái 3, Mã đỏ từ biên trở vào.
+95|B|Tướng 5 tiến 1, Tướng đen lên lầu cho thoáng.
+96|B|Mã 3 thoái 4, Mã đỏ chạy hẳn về nhà canh cổng.
+96|B|Đứa con đi chợ xa, chiều cũng ghé về đóng cửa giùm mẹ!
+97|B|Pháo 5 tiến 2, Đen thử lấn xuống.
+98|B|Mã 4 tiến 3, Mã đỏ nhảy lên lại.
+99|B|Mã 3 thoái 4, Mã đen trấn giữa bàn.
+99|A|Đen có Pháo với Mã, thiếu tốt, nên dọa hoài mà không ghim được. Thiếu một bàn tay thứ ba.
+100|B|Tướng 5 tiến 1, Tướng đỏ bước lên né trước.
+101|B|Pháo 5 thoái 2, Đen lui về, đổi hướng.
+102|B|Mã 3 tiến 4, Mã đỏ lại lên quấy.
+103|B|Mã 4 tiến 6, Đen chiếu một tiếng.
+104|B|Tướng 5 bình 6, Tướng đỏ sang bên, nhẹ như không.
+104|B|Khách gõ cửa trước, bà ra cửa sau hái rau!
+105|B|Pháo 5 bình 4, Pháo đen rượt theo cột ấy.
+106|B|Mã 4 thoái 2, Mã đỏ vòng ra ngoài.
+107|B|Mã 6 thoái 5, Đen gom Mã về gần Pháo.
+108|B|Tướng 6 thoái 1, Tướng đỏ xuống đáy.
+109|A|Mã 5 tiến 4, Mã xuống làm ngòi cho Pháo, chiếu! Đỏ chỉ có 1 lối.
+109|B|Dây phơi căng ngang, chỉ chừa một khe để chui!
+110|B|Tướng 6 bình 5, chui qua đúng khe ấy, yên.
+110|A|Đỏ sống được ở đây vì khẩu Pháo giữa chắn hai Tướng nhìn nhau. Một quân mà giữ cả đường.
+111|B|Pháo 4 bình 5, Pháo đen trở vào giữa.
+112|B|Mã 2 thoái 3, Mã đỏ cũng về, đứng sát sông.
+113|A|Mã 4 thoái 6, Mã đen tới đứng cạnh Mã đỏ. Mùi đổi quân lại bốc lên.
+113|B|Hai gánh hàng rong đặt sát nhau, bắt đầu cò kè!
+114|B|Pháo 5 bình 2, Pháo đỏ rời giữa, vòng ra cánh.
+115|B|Tướng 5 bình 6, Tướng đen bước lệch sang.
+116|A|Pháo 2 thoái 2, Pháo đỏ nấp sau Mã nhà, ngắm Mã đen.
+116|B|Kê cái cân lên quầy, hai bên cùng thò tay!
+117|C|Pháo 5 tiến 1! Súng đen cũng nấp sau ngựa mình, chĩa ngược lại!
+117|A|Nhìn đẹp chưa. Pháo đỏ, Mã đỏ, Mã đen, Pháo đen, bốn quân đứng một hàng ngang.
+117|A|Ai bắn trước cũng ăn được một Mã, rồi mất lại một Mã. Trước khi bấm, đếm giùm coi còn gì ăn kèm.
+118|C|Pháo 2 bình 4! Đạn đỏ khai hỏa, ngựa đen gục tại chỗ!
+118|B|Bốn đồng bỏ vào hộp, nghe cộp một tiếng!
+119|C|Pháo 5 bình 7! Đạn đen trả đòn, ngựa đỏ ngã theo!
+119|A|Bốn đồng trả bốn đồng, lần này không ai có món kèm. Chuỗi dừng, sổ vẫn lỗ ba.
+119|A|Mã đi khỏi bàn, Đen còn một Pháo, một Sĩ, một Tượng. Đỏ còn một Pháo, một tốt.
+119|A|Sổ ghi Đen hơn ba đồng. Mà Đen lấy gì để thắng? Sĩ với Tượng đâu có qua sông được.
+119|B|Tủ đầy chum vại, mà không có xu nào ra chợ!
+120|A|Tốt 1 tiến 1, con tốt để dành giờ mới đứng dậy. Cả bàn chỉ mình nó còn tiến được.
+121|B|Pháo 7 thoái 5, Pháo đen về nhà phòng xa.
+121|A|Bên hơn tiền lại phải quay về thủ. Bên thiếu tiền lại là bên đi tấn công.
+122|B|Pháo 4 thoái 3, Pháo đỏ về sát Tướng.
+123|B|Pháo 7 bình 5, Pháo đen vào giữa, sau lưng Tướng mình.
+124|B|Tốt 1 tiến 1, tốt đỏ qua sông.
+124|B|Cậu út xách đèn, một mình lội sang bên kia!
+125|B|Sĩ 4 thoái 5, Sĩ đen lùi vào giữa thành ngòi, chiếu!
+126|B|Tướng 5 bình 6, Tướng đỏ bước ra ngoài đường đạn.
+127|B|Sĩ 5 tiến 4, Sĩ đen trở lại chỗ cũ.
+128|B|Pháo 4 bình 6, Pháo đỏ che cho Tướng.
+129|B|Tượng 3 thoái 1, voi đen đi qua đi lại.
+130|B|Tốt 1 bình 2, cậu út rẽ vào trong.
+131|B|Tướng 6 bình 5, Tướng đen về giữa đón khách.
+132|B|Tốt 2 bình 3, thêm một ô nữa.
+133|B|Tượng 1 tiến 3, voi đen quay ra.
+134|B|Tốt 3 bình 4, cậu út tới sát cung.
+134|A|Một tốt một Pháo có thắng nổi Pháo với Sĩ Tượng không? Ở thế này, máy đều đều chấm hòa.
+136|B|Pháo 6 tiến 2, Pháo đỏ lên theo yểm trợ.
+137|B|Tượng 1 thoái 3, Đen chỉ việc đi tới đi lui.
+138|A|Giờ thì Sĩ Tượng mới đáng tiền. Thủ thì chúng đáng đủ hai đồng, công thì bằng không.
+140|A|Cho nên cùng một quân, tùy ván mà giá khác nhau. Sổ ghi giá niêm yết, bàn cờ trả giá thật.
+140|B|Cái áo mưa, trời nắng cho không ai lấy, trời mưa giá gấp ba!
+143|A|Vậy tổng kết sổ. Cả ván có hai mươi ba lần ăn quân. Đỏ ăn mười một, Đen ăn mười hai.
+145|A|Xe đổi Xe hai lần, Mã đổi Mã hai lần, Pháo đổi Pháo một lần. Tất cả đều hòa vốn.
+146|A|Mọi chênh lệch trong ván nằm ở Sĩ, Tượng và tốt. Toàn đồ lặt vặt mà mình hay quên đếm.
+148|A|Nhớ ba bước. Đợi hết chuỗi mới cộng. Nhìn món ăn kèm. Rồi hỏi, quân còn lại có làm được gì không.
+149|B|Pháo 6 bình 5, hai bên thỏa thuận hòa.
+149|A|Sổ ghi Đỏ lỗ ba đồng, kết quả ghi hòa. Sổ không sai, chỉ là sổ chưa kể hết chuyện.
+149|B|Bà chủ gấp cuốn sổ, tắt đèn, kéo cửa sắt cái rầm!
+149|A|Ván gần nhất bạn thua, bạn lỗ ở chỗ đổi lớn, hay ở mấy đồng lẻ? Kể dưới bình luận nhé.

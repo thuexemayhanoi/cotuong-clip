@@ -47,9 +47,51 @@
  ],
  "alternatives": {},
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Mở sổ nợ",
+  "1": "Hai Xe đổi hai Xe",
+  "8": "Cộng sổ lần đầu",
+  "14": "Đồng vốn ra chợ",
+  "24": "Tốt đổi tốt",
+  "28": "Hai Mã tìm nhau",
+  "32": "Lỗ mà rủ đổi",
+  "36": "Lỗ nặng nhất",
+  "43": "Quân đánh qua sông",
+  "56": "Sổ và điểm máy",
+  "60": "Đòi nợ",
+  "66": "Sổ về không",
+  "72": "Ba Pháo một hàng",
+  "79": "Con tốt cuối cùng",
+  "89": "Cùng số, khác phận",
+  "113": "Bốn quân một hàng",
+  "120": "Tốt lẻ qua sông",
+  "143": "Tổng kết sổ"
  },
- "windows": [],
+ "windows": [
+  [
+   1,
+   3
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   24,
+   26
+  ],
+  [
+   60,
+   62
+  ],
+  [
+   75,
+   77
+  ],
+  [
+   117,
+   119
+  ]
+ ],
  "branches": {},
  "pool": "101-50"
 }
