@@ -17,8 +17,150 @@
  ],
  "alternatives": {},
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Thiếu một cái thang",
+  "1": "Ghế đẩu nhà mình",
+  "4": "Khẩu súng góc vườn",
+  "8": "Đen phải đánh trước",
+  "10": "Mượn thang của Đỏ",
+  "15": "Thí Xe, thả ngựa",
+  "20": "Chỉ còn một Sĩ",
+  "24": "Sang xóm khác",
+  "36": "Chen thêm một ngòi",
+  "47": "Mượn được rồi",
+  "53": "Ngoảnh lại nhà mình",
+  "62": "Sang đòi nợ",
+  "66": "Cái vai rụt lại",
+  "72": "Nhà không người giữ",
+  "88": "Một mũi trúng hai",
+  "97": "Hết đồ để mượn",
+  "108": "Hai câu phải hỏi"
  },
- "windows": [],
- "branches": {}
+ "windows": [
+  [
+   1,
+   5
+  ],
+  [
+   14,
+   18
+  ],
+  [
+   21,
+   23
+  ],
+  [
+   47,
+   51
+  ],
+  [
+   89,
+   93
+  ],
+  [
+   98,
+   102
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "b8g8",
+    "c0a0"
+   ],
+   "text": [
+    "Đỏ ăn Pháo trước, Xe 8 bình 3.",
+    "Pháo đen kia né, Pháo 3 bình 1. Máy chấm đường này thắng còn nhanh hơn một chút."
+   ],
+   "back": "Đỏ thích chiếu một tiếng rồi mới ăn, cho chắc."
+  },
+  "10": {
+   "line": [
+    "c0c5",
+    "d0e1"
+   ],
+   "text": [
+    "Đen rút Xe 3 thoái 5, cũng để hở Pháo phía sau mà chiếu.",
+    "Đỏ đáp y như vậy, Sĩ 6 tiến 5, giật thang về."
+   ],
+   "back": "Rút xa rút gần, cái thang vẫn là của người ta."
+  },
+  "16": {
+   "line": [
+    "e3f1",
+    "f0e1"
+   ],
+   "text": [
+    "Đen cho Mã 5 tiến 6 nhảy hướng khác.",
+    "Đỏ khép Sĩ 4 tiến 5, yên cửa ngay."
+   ],
+   "back": "Nhảy vào giữa sân thì còn làm phiền được thêm mấy tiếng."
+  },
+  "25": {
+   "line": [
+    "h6h9",
+    "f9f8"
+   ],
+   "text": [
+    "Đỏ đem Xe đi trước, Xe 2 tiến 3.",
+    "Tướng đen bước lên, Tướng 6 tiến 1, máy chấm gần như nhau."
+   ],
+   "back": "Đi đường nào cũng phải quay lại tìm cái ngòi."
+  },
+  "31": {
+   "line": [
+    "h6f6",
+    "f9e9"
+   ],
+   "text": [
+    "Đỏ chiếu kiểu khác, Xe 2 bình 4.",
+    "Tướng đen bước sang, Tướng 6 bình 5, vẫn ngang nhau."
+   ],
+   "back": "Thế này ngang thật, đường nào cũng ngang."
+  },
+  "48": {
+   "line": [
+    "f4e4",
+    "h9h6"
+   ],
+   "text": [
+    "Đen rút vai đi, Tốt 6 bình 5.",
+    "Đỏ lùi Xe 2 thoái 3 giữ thế, và điểm lại về ngang."
+   ],
+   "back": "Đen không rút, mà chen thêm người vào, hay hơn hẳn."
+  },
+  "65": {
+   "line": [
+    "h4c4",
+    "d9e9"
+   ],
+   "text": [
+    "Đỏ thôi mượn, quay Xe 2 bình 7 về nhà.",
+    "Đen đáp Pháo 4 bình 5. Đỏ vẫn kém, mà đỡ hơn."
+   ],
+   "back": "Tiếc là Đỏ còn ham cái thang bên kia."
+  },
+  "89": {
+   "line": [
+    "f4e4",
+    "f7e8"
+   ],
+   "text": [
+    "Đỏ sang giữa, Xe 4 bình 5, tính chiếu.",
+    "Đen che gọn, Sĩ 6 thoái 5, Đỏ còn kém nhiều hơn."
+   ],
+   "back": "Đường nào cũng mất, Đỏ chọn lấy lại một con tốt."
+  },
+  "98": {
+   "line": [
+    "g3e3",
+    "e1f1"
+   ],
+   "text": [
+    "Đen chưa ăn Pháo, chiếu thêm Pháo 7 bình 5.",
+    "Tướng đỏ né, Tướng 5 bình 4, Đen vẫn thắng mà chậm hơn."
+   ],
+   "back": "Quân nằm ngay trước mũi đao thì lấy luôn."
+  }
+ },
+ "nodes": 1000000
 }

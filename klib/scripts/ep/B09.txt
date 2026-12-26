@@ -1,0 +1,241 @@
+0|A|Pháo đỏ với Tướng đen đứng thẳng hàng nhau, mà ở giữa trống trơn. Thiếu đúng một cái ngòi, biết hỏi mượn ai?
+0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, trên hai thế lấy từ kho ván tập của Kỳ Đài.
+0|B|Muốn trèo tường mà không có thang, đành ngó sang nhà hàng xóm!
+1|A|Pháo ăn xa được là nhờ nhảy qua một quân. Quân đó của ai cũng được, của mình hay của người ta.
+1|B|Trước hết, Đỏ dùng đồ nhà đã. Pháo 6 tiến 5, khẩu Pháo kia lên đứng giữa làm ngòi.
+1|C|Khẩu súng nhỏ khom lưng xuống, súng lớn gác nòng lên vai nó, chiếu!
+1|B|Cái ghế đẩu nhà mình, kê đỡ một lần!
+1|B|Chó hàng xóm sủa một tiếng, rồi im!
+2|B|Đen chỉ có 1 cách đỡ. Xe 3 thoái 6, Xe đen chạy về chen vào giữa.
+2|A|Chen vậy thì trên đường có tới hai quân. Pháo cần đúng một ngòi, thiếu cũng câm, dư cũng câm.
+2|B|Ghế chồng thêm ghế, trèo lên không còn vững nữa!
+3|C|Xe 8 bình 3! Đao đỏ quét ngang bức tường, hạ khẩu súng đen!
+3|A|Ăn được Pháo là nhờ Xe đen bận chạy về. Chiếu một tiếng để kéo người ta đi, rồi lấy món khác.
+3|B|Chủ nhà ngó lên mái, kẻ trộm bưng mất nồi cơm!
+3|A|Đen có hai khẩu Pháo, giờ còn một. Mà Xe đen thì vẫn kẹt ở hàng ngang trước mặt Tướng.
+3|C|Mái ngói lún xuống, cả bếp nhà Đen đầy khói!
+4|B|Pháo 3 bình 1, khẩu Pháo đen còn lại né sang góc.
+4|A|Đừng coi thường nó. Khẩu Pháo góc ấy lát nữa cũng đi mượn ngòi, mà mượn của Đỏ.
+4|B|Khẩu súng đen nép vào góc vườn, lặng lẽ nhìn sang!
+4|A|Đen không đòi lại được chiếc nào, nên chuyển sang tìm đường phản công.
+5|C|Xe 3 thoái 1! Đao đỏ hạ xuống ngang ngực vua, chiếu!
+5|A|Trước mặt Tướng đen không có ai. Xe đỏ đứng ngang mà chiếu, chẳng cần ngòi gì hết.
+5|C|Gạch trên đầu tường rơi lộp bộp xuống sân!
+6|A|Tướng 6 thoái 1, cũng chỉ có một đường ấy.
+6|B|Vua đen lùi vào trong, lưng chạm tường gạch!
+6|A|Lùi rồi thì khỏi tầm khẩu Pháo hàng ngang. Đỏ phải tính cái ngòi khác, ở một hàng khác.
+7|B|Tốt 5 tiến 1, Đỏ không chiếu nữa, cho tốt áp vào.
+7|A|Đang có đà mà dừng lại đẩy tốt, nghe phí. Mà con tốt ấy khóa mất ô giữa, Tướng đen hết đường sang ngang.
+7|B|Một cậu lính trèo lên bờ rào, ngồi chặn ngay cổng hông!
+8|B|Trường Xa Gõ Cổng! Xe 3 tiến 7, đao đen lao một mạch xuống nhà Đỏ, chiếu!
+8|A|Đen biết mình sắp thua, nên phải đánh trước. Từ đây tới gần cuối, nước nào của Đen cũng là chiếu.
+9|B|Sĩ 5 thoái 6, Đỏ cho Sĩ xuống chắn.
+9|B|Người hầu đỏ nhảy xuống bậc, đứng án ngữ!
+9|A|Con Sĩ này xuống đáy để che Xe. Nhớ chỗ nó đứng, vì một nước nữa thôi là có chuyện.
+10|B|Xe 3 thoái 4. Xe đen rút ra, mà lại thành chiếu. Vì sao?
+10|A|Vì khẩu Pháo góc vườn. Nó nhìn dọc hàng đáy, gặp đúng một quân là con Sĩ đỏ vừa xuống. Đen mượn thang của Đỏ rồi đó.
+10|B|Hàng xóm trèo qua bằng chính cái thang nhà mình!
+11|A|Sĩ 6 tiến 5, Đỏ rút Sĩ đi. Cách gỡ gọn nhất, lấy lại cái thang.
+11|B|Người hầu đỏ giật thang về, kẻ kia hụt chân!
+11|A|Nước rút ngòi này ai chơi cờ cũng nên thuộc. Bị Pháo chiếu, đừng vội che, coi thử cái ngòi có dời đi được không.
+12|B|Xe 3 tiến 4, Xe đen lại xuống chiếu.
+12|B|Đao đen quay lại, lần này đập cửa mạnh hơn!
+12|A|Đen chưa chịu. Vẫn đường cũ, vẫn chiếc Xe ấy.
+13|B|Sĩ 5 thoái 6, Sĩ lại phải xuống. Hai bên chơi trò cho mượn rồi đòi lại.
+13|B|Thang dựng lên, thang hạ xuống, mồ hôi nhễ nhại!
+14|C|Ngang Kiếm Dồn Cung! Xe 3 bình 4, đao đen hết kiên nhẫn, chém luôn người giữ thang, chiếu!
+14|A|Đòi qua đòi lại mãi cũng hòa. Đen thua thế nên phải liều, thí luôn chiếc Xe.
+14|C|Thang gãy làm đôi, người hầu đỏ rơi bịch xuống sân!
+15|C|Tướng 5 bình 6! Vua đỏ bước tới, tự tay hạ thanh đao ấy!
+15|A|Đen thí cả Xe để kéo Tướng đỏ ra khỏi giữa. Giờ tới lượt con Mã.
+15|C|Vua đỏ nhổ thanh đao lên, tay còn run!
+16|C|Kỵ Binh Hai Ngả! Mã 5 tiến 3, ngựa đen nhảy xổ vào sân, chiếu!
+16|A|Tướng đỏ vừa rời ghế, chỗ ấy lại đúng tầm Mã đen. Cú thí kia không phải bừa đâu.
+16|B|Ngựa đen phi qua luống rau, lá bay lả tả!
+17|B|Tướng 6 tiến 1, Tướng đỏ bước lên.
+17|B|Vua đỏ trèo lên thềm, gấu áo dính cỏ ngựa!
+17|A|Có hai đường, Đỏ chọn đường đi lên. Lên cao thì xa Mã, xa cả Pháo.
+18|C|Liên Kỵ Thúc Thành! Mã 3 tiến 2, ngựa đen quành lại, chiếu nữa!
+18|B|Vó ngựa cào vào chân thềm, gạch vỡ tung tóe!
+19|A|Tướng 6 tiến 1, lên thêm bậc nữa, và hết Mã nào với tới.
+19|A|Đỏ bị chiếu sáu lần liền mà không rối. Vì đếm trước rồi, chiếu hết hơi thì tới lượt mình.
+19|B|Vua đỏ đứng trên nóc nhà, nhìn xuống con ngựa thở dốc!
+20|B|Sĩ 6 tiến 5, Đen hết chiếu, đành quay về giữ nhà, kéo con Sĩ dưới đáy lên.
+20|A|Chư vị ngó hàng đáy của Đen giùm. Con Sĩ này đi lên, thì dưới đáy chỉ còn đúng một con Sĩ kia.
+20|B|Người hầu đen leo lên tầng trên, bỏ bạn lại dưới hiên!
+20|B|Sân sau vắng hoe, gió lùa qua cửa bếp!
+21|C|Xe 3 tiến 1! Đao đỏ thúc từ hông, chiếu!
+21|A|Chiếu ở đây để dồn. Tướng đen lên không được vì tốt đỏ canh, thì chỉ còn đường xuống.
+22|A|Tướng 6 thoái 1, Tướng đen lùi xuống đáy. Đúng cái hàng ấy.
+22|B|Vua đen chui xuống hiên, đứng cạnh người hầu cuối cùng!
+22|A|Giờ đếm từ góc trái bàn cờ sang. Ô trống, ô trống, ô trống, một con Sĩ, ô trống, rồi tới Tướng.
+23|C|Gõ Thành Từ Góc Bể! Pháo 9 tiến 2, súng lớn trèo lên góc cao nhất, chiếu bí!
+23|C|Cái thang dựng ngay trong nhà người ta, súng cứ thế mà bước qua!
+23|A|Từ góc bàn nhìn ngang, trên đường chỉ có một con Sĩ đen. Pháo đỏ mượn nó làm ngòi.
+23|A|Đen có rút con Sĩ ấy đi được không? Không. Ô duy nhất nó bước tới, thì con Sĩ kia vừa ngồi vào.
+23|A|Muốn đòi thang cũng không đòi được, vì chính người nhà đứng chặn mất lối. Mượn kiểu này mới gọi là mượn chắc.
+23|B|Người hầu đen vịn cái thang, dở khóc dở cười!
+24|A|Thế thứ hai, để chư vị thấy mặt bên kia. Có khi mượn được ngòi, mượn đúng của Đen, mà vẫn thua.
+24|A|Đỏ có Xe, một Pháo, một Mã với ba con tốt. Đen có Xe, đôi Pháo, đôi Sĩ, cũng ba con tốt. Pháo đỏ lại đứng thẳng lộ với Tướng đen, giữa trống trơn.
+24|B|Sang xóm khác, vẫn bức tường, vẫn thiếu cái thang!
+24|A|Đen bên này không dễ bắt nạt. Hai khẩu Pháo đen đã nằm sẵn dưới đáy nhà Đỏ.
+25|B|Tốt 3 bình 4, lần này đồ nhà là con tốt. Nó bước vào giữa làm ngòi, chiếu luôn.
+25|B|Cậu lính đỏ khom lưng, súng gác lên vai!
+25|A|Chưa cần đi mượn vội, thử đồ nhà trước xem sao.
+26|A|Tướng 6 bình 5, Tướng đen tránh sang giữa.
+26|B|Vua đen bước ngang một bước, đạn bay hụt!
+26|A|Đen có mấy cách, mà bước ngang là nhẹ nhàng nhất. Hụt ngòi, hụt luôn cả lộ.
+27|A|Pháo 4 bình 5, Pháo đỏ dời theo. Trên lộ giữa có tốt đen, có Sĩ đen. Hai ngòi, lại dư.
+27|B|Khẩu súng đỏ lăn sang, ngắm thấy hai cái lưng chồng lên nhau!
+28|A|Xe 2 tiến 2, Đen chiếu trả.
+28|B|Đao đen thọc xuống sân nhà Đỏ, cát bay rát mặt!
+28|A|Tới lượt Đen gõ cửa. Hai bên cùng hở, ai được chiếu trước thì người ấy đỡ khổ.
+29|A|Tướng 5 thoái 1, Tướng đỏ lùi.
+29|B|Vua đỏ ngồi xuống ghế thấp, kéo màn che!
+30|A|Tướng 5 bình 6, Tướng đen lại quay về lộ cũ.
+30|B|Vua đen thấy bên này nóng quá, lại bước về bên kia!
+30|A|Tướng đen chạy qua chạy lại giữa hai lộ, mà Pháo đỏ cũng lăn theo giữa hai lộ. Mèo vờn chuột.
+31|B|Đáy Thành Nhất Tuyến! Xe 2 tiến 3, đao đỏ bổ thẳng xuống đáy, chiếu!
+31|A|Xe đỏ đang rảnh thì cho nó làm việc.
+32|A|Tướng 6 tiến 1, Tướng đen lên.
+32|B|Vua đen leo lên bậc, tay chống đầu gối mà thở!
+33|A|Xe 2 thoái 1, chiếu tiếp.
+33|B|Đao đỏ nhích ra, chặn ngang bậc thềm!
+34|B|Vua đen lên lên xuống xuống, giày tuột một chiếc!
+35|A|Pháo 5 bình 4, Pháo đỏ về theo, vẫn mượn vai con tốt nhà mà chiếu.
+35|B|Súng quay về đúng chỗ cũ, cậu lính vẫn khom lưng chờ!
+35|A|Cả Xe lẫn Pháo cùng ngắm một chỗ. Nhìn qua cứ tưởng xong rồi.
+36|A|Tốt 5 bình 6. Đây, nước này khôn. Tốt đen bước vào cùng lộ, chen thêm một quân.
+36|A|Một ngòi thành hai ngòi, Pháo câm. Đen không rút ngòi được, thì Đen thêm ngòi.
+36|B|Lính đen bước tới đứng ngay trước cậu lính đỏ, lưng kề lưng!
+37|A|Đỏ chiếu bằng Xe, Tướng đen lên xuống hai ô.
+37|B|Đao đỏ lại cắm xuống đáy, bùn văng lên vách!
+38|B|Vua đen lại lên thềm, đếm bậc bằng gót chân!
+38|A|Tướng đen có hai ô mà bước, Pháo đỏ có hai ngòi mà không bắn. Thế này gọi là ngang ngửa.
+39|A|Xe 2 thoái 3, Xe đỏ lùi ra tìm góc khác.
+39|B|Đao đỏ lùi ra tới bờ ao, tìm chỗ đứng khác!
+40|B|Vua đen nghe yên yên, lén bước xuống bậc dưới!
+41|A|Rồi lại vào. Máy chấm hai bên bằng nhau chằn chặn, Đỏ chiếu mãi cũng chỉ được vậy.
+42|B|Tiếng đao gõ cửa đều như giã gạo cuối xóm!
+43|A|Mỗi lần chiếu là một lần Đỏ dò. Có khe nào chưa? Vẫn chưa.
+44|A|Chỗ này Đỏ có quyền chọn. Chiếu hoài thì phạm luật, sớm muộn cũng phải đổi nước. Đổi sao cho khéo đây?
+45|B|Vua đỏ nhìn cái thang nhà bên, bụng bảo dạ hay là mượn thử!
+45|A|Cứ nhìn vào hai người lính đứng nối nhau kia. Một đỏ, một đen. Bớt đi một thì vừa đủ.
+46|B|Vua đen đứng trên thềm, thở chưa đều lại!
+47|C|Tốt 4 bình 3! Cậu lính đỏ bước tránh ra, sau lưng nó lòi ra người lính đen, súng nổ, chiếu!
+47|A|Hai ngòi rút bớt một, còn đúng một. Mà cái còn lại là con tốt của Đen. Mượn được thang hàng xóm rồi.
+47|A|Đẹp thì đẹp lắm. Nhưng cũng từ nước này, điểm máy bắt đầu nghiêng về Đen. Để xem vì sao.
+47|B|Lính đen ngơ ngác, tự dưng thấy nòng súng gác lên vai mình!
+48|A|Sĩ 5 tiến 6, Đen lại chen thêm một quân. Vẫn cách cũ, mà vẫn hiệu nghiệm.
+48|B|Người hầu đen nhảy vào hàng, thang lại thành hai cái!
+49|C|Xe 2 thoái 1! Đao đỏ gõ thêm một tiếng, chiếu!
+49|B|Vua đen giật bắn người, tuột luôn khỏi bậc thềm!
+50|A|Tướng 6 thoái 1, Tướng đen xuống đáy.
+50|A|Lại xuống đáy. Lần này Đỏ thôi chiếu, chuyển qua kiếm ăn.
+51|A|Xe 2 thoái 1, Xe đỏ dòm con Sĩ vừa chen vào.
+51|B|Lưỡi đao kề sát vai người hầu, chỉ còn chờ lệnh!
+52|A|Sĩ 4 tiến 5, con Sĩ kia lên đỡ.
+52|B|Người hầu còn lại nắm tay bạn, kéo mạnh!
+53|A|Pháo 4 tiến 5, Pháo đỏ nhảy qua con tốt đen, ăn Sĩ. Mượn thang nhà người, lấy được một món thật.
+53|A|Mà nhìn lại đi. Khẩu Pháo ấy vừa rời nhà. Ở nhà còn mỗi con Mã với đôi Sĩ, một con Tượng.
+53|B|Trèo qua được bên kia, ngoảnh lại thấy nhà mình cửa mở!
+53|B|Khẩu súng đỏ nhảy qua hàng rào, ôm trọn một bao gạo!
+54|A|Xe 2 bình 3, Xe đen quay sang ngay, dòm Mã, dòm cả tốt.
+54|B|Đao đen vòng ra sân sau, chó cũng không sủa!
+55|A|Pháo 4 bình 7, Pháo đỏ về cùng lộ mà canh.
+55|B|Khẩu súng đỏ ôm bao gạo chạy ngược, thở phì phò!
+56|A|Xe 3 thoái 2, Xe đen ăn tốt trước.
+56|B|Buồng chuối đầu tiên trong vườn đỏ rơi xuống!
+57|A|Tượng 3 tiến 5, Đỏ lo khép cung.
+57|B|Voi đỏ bước vào giữa sân, đứng chắn trước thềm!
+58|A|Pháo 1 bình 4, Pháo đen vào dòm hông.
+58|B|Khẩu súng góc vườn lăn tới sát hiên nhà Đỏ!
+59|A|Tướng 5 tiến 1, Tướng đỏ bước lên, dòm lại nó.
+59|B|Vua đỏ cầm chổi ra đứng canh hiên!
+60|A|Pháo 4 thoái 8, Pháo đen rút một mạch về nhà.
+60|B|Khẩu súng đen chạy tuốt về cuối xóm, bụi mù theo sau!
+60|A|Pháo về đáy vừa đỡ cho Tướng, vừa tránh Tướng đỏ dòm. Đen đi quân nào cũng gọn.
+61|A|Pháo 7 bình 8, Pháo đỏ đổi hướng.
+61|A|Ai cũng chạy về chạy đi. Khác ở chỗ, quân đen đi đâu cũng dính tới Tướng đỏ. Quân đỏ thì chưa.
+61|B|Khẩu súng đỏ dọ dẫm dưới chân tường, tìm cái thang mới!
+62|A|Tốt 6 tiến 1, con tốt đen từng cho mượn vai, giờ đi vào nhà Đỏ.
+62|B|Người cho mượn thang, nay sang đòi nợ!
+63|A|Xe 2 thoái 3, Xe đỏ quay về giữ.
+64|A|Sĩ 5 tiến 6, Đen để trống hàng đáy, chỉ còn Pháo với Tướng.
+64|B|Người hầu đen dạt ra, để lại hai bóng người dưới hiên!
+65|A|Pháo 8 tiến 2, Pháo đỏ xuống đáy, mượn khẩu Pháo đen làm ngòi mà chiếu. Lại đi mượn đồ của Đen.
+65|B|Súng đỏ trèo lên vai súng đen, cười khanh khách!
+66|A|Pháo 4 tiến 6. Đen chỉ cần rút khẩu Pháo ấy đi. Mà rút đi đâu? Rút thẳng vào nhà Đỏ, vừa gỡ chiếu, vừa tấn công.
+66|A|Mượn đồ của người ta thì phải nhớ, người ta rút về lúc nào là quyền của người ta.
+66|B|Cái vai rụt lại, kẻ trèo tường ngã chỏng chơ!
+67|A|Xe 2 bình 4, Xe đỏ dòm tốt đen.
+67|B|Đao đỏ chạy theo người đòi nợ, gọi với mấy tiếng!
+68|A|Xe 3 tiến 2, Xe đen chiếu.
+68|B|Đao đen gõ cửa trước, tiếng gõ thong thả!
+69|A|Tướng 5 thoái 1, Tướng đỏ lùi.
+69|B|Vua đỏ chạy vào nhà, tay với cái then!
+69|A|Lúc này mới thấy tiếc khẩu Pháo. Nó mà còn ở nhà thì Đỏ đã có người đỡ.
+70|B|Hỏa Ấn Trung Tâm! Pháo 4 bình 5, súng đen vào giữa, mượn chính con voi đỏ làm bệ, chiếu!
+70|A|Thấy chưa, Đen cũng biết mượn. Mà Đen mượn lúc quân mình đang tụ, nên mượn cái nào ăn cái đó.
+71|B|Tượng Giữ Chân Thành! Tượng 5 thoái 3, voi đỏ tránh ra, không cho mượn lưng nữa!
+72|A|Xe 3 tiến 1, Xe đen ăn Mã. Nhà Đỏ mất luôn con Mã giữ sân.
+72|B|Ngựa hồng trong chuồng sau ngã xuống, máng cỏ còn đầy!
+73|A|Tướng 5 tiến 1, Tướng đỏ phải tự ra ngoài.
+73|B|Vua đỏ ra đứng giữa sân, nhìn máng cỏ mà lặng người!
+74|A|Xe đen nằm sâu trong nhà Đỏ, muốn chiếu lúc nào thì chiếu. Còn Xe đỏ đang ở ngoài sông, về không có đường.
+75|B|Vua đỏ bị rượt quanh hiên, áo choàng vướng hàng rào!
+76|A|Xe đen chiếu qua chiếu lại, mỗi lần một ô.
+76|B|Tiếng đao gõ từng nhịp, vua đỏ bước theo từng nhịp!
+77|B|Rượt từ hiên trước ra hiên sau, đèn dầu đổ lênh láng!
+78|A|Tốt 6 tiến 1, tốt đen bước hẳn vào cung.
+78|B|Người đòi nợ bước hẳn lên thềm, chống nạnh!
+79|A|Pháo 8 bình 6, Pháo đỏ ở tận bên kia, về không kịp.
+80|A|Tướng đen thong thả bước vào giữa, vì chẳng còn ai dọa.
+81|A|Tướng 5 bình 6, Tướng đỏ né sang bên.
+82|B|Đao đen lại gõ, lần này gõ ngay trên đầu giường!
+83|B|Vua đỏ lên một bậc, xuống một bậc, hơi thở đứt quãng!
+83|A|Đỏ còn bước được, nhưng bước nào cũng do Đen chọn giùm.
+84|A|Để ý khẩu Pháo đen đứng giữa. Nó chưa bắn phát nào từ lâu, mà Tướng đỏ không dám quay lại ghế.
+85|B|Vua đỏ nép sau cột, ló nửa con mắt!
+86|A|Đen vẫn chiếu. Lúc này Xe, Pháo, tốt của Đen đều ở bên nhà Đỏ. Còn Xe đỏ thì kẹt giữa đường.
+87|A|Đỏ còn đúng một hy vọng, là bắt được con tốt đen đang đứng trong cung.
+88|A|Pháo 5 bình 7, Pháo đen dạt sang.
+89|C|Xe 4 thoái 2! Đao đỏ chém ngã người đòi nợ!
+89|A|Ăn được tốt rồi. Mà chiếc Xe đỏ vừa bước vào đúng hàng ngang của Tướng mình.
+90|C|Xe 3 thoái 1! Đao đen quét ngang, chiếu, mà lưỡi đao trỏ thẳng sang đao đỏ phía sau!
+90|C|Cột hiên đổ sầm, lửa bén lên tấm rèm đỏ!
+91|A|Tướng 6 thoái 1, Tướng né thì Xe mất. Cùng một hàng, một mũi trúng hai.
+91|B|Vua đỏ lùi xuống, bỏ lại thanh đao giữa nền nhà!
+92|C|Xe 3 bình 6! Đao đen hạ thanh đao cuối cùng của Đỏ!
+92|B|Trong sân chỉ còn tiếng gà bay tán loạn!
+93|A|Pháo 6 thoái 4, Pháo đỏ còn một mình.
+93|B|Khẩu súng đỏ quay về, tay không, bao gạo rơi từ hồi nào!
+94|A|Xe 6 thoái 1, Xe đen ung dung lùi lên.
+94|B|Đao đen lùi một nấc, ngắm nghía như người chọn quả chín!
+95|A|Tượng 3 tiến 5, Đỏ vá chỗ nào hay chỗ ấy.
+95|B|Voi đỏ cuối cùng vào đứng chắn, chân run bần bật!
+96|A|Xe 6 bình 4, Xe đen vừa chiếu vừa dòm Pháo.
+96|B|Lưỡi đao kẹp vua một bên, súng một bên!
+97|A|Tướng 6 bình 5, Tướng chạy, Pháo ở lại.
+97|B|Vua đỏ chạy thoát, quay lại không dám nhìn!
+98|C|Xe 4 thoái 2! Đao đen hạ khẩu súng từng đi mượn thang!
+99|A|Tốt 3 bình 4, cậu lính ngày nào khom lưng làm ngòi, giờ bước ra trước mũi Xe.
+100|C|Xe 4 bình 6! Đao đen không tha!
+100|B|Cậu lính cho mượn vai ngày nào, nay nằm giữa lối đi!
+101|A|Tốt 1 tiến 1, Đỏ còn con tốt cuối.
+101|B|Người lính cuối cùng của xóm Đỏ rời cổng, đi được một bước!
+102|C|Tốt 9 tiến 1! Lính đen ngoài bìa hạ nốt người lính ấy!
+103|B|Vua đỏ đi quanh căn nhà trống, bước nào cũng vọng tiếng!
+104|A|Pháo 7 tiến 2, Đen khép vòng.
+104|B|Khẩu súng đen lăn tới chân thềm, chặn lối ra vườn!
+105|A|Đỏ còn Tướng, đôi Sĩ, một Tượng. Nước nào đi được thì đi, chứ không còn nước nào để đánh.
+106|A|Xe 6 tiến 3, Xe đen xuống ngang hàng.
+106|B|Đao đen dựng sát cửa sổ, ánh thép hắt lên trần!
+107|B|Vua đỏ nép vào góc, nghe tiếng then cài từ bên ngoài!
+107|A|Đi loanh quanh hai ô, mà Đen thì đã xếp quân kín bốn phía.
+108|A|Xe 6 bình 5, Xe đen ăn con Tượng, và Đỏ hết nước đi. Đen thắng.
+108|A|Hai thế, đều mượn quân Đen làm ngòi. Thế đầu mượn xong là chiếu bí. Thế sau mượn xong được một con Sĩ, rồi mất cả nhà.
+108|A|Khác nhau chỗ nào? Thế đầu, con Sĩ đen bị kẹt, muốn rút cũng không rút được. Thế sau, quân đen muốn đi lúc nào thì đi.
+108|A|Bài học của Kỳ Đài. Mượn ngòi của người, hãy hỏi hai câu. Nó có rút đi được không? Và nhà mình ai canh?
+108|B|Thang nhà hàng xóm cao thật, mà nhớ khóa cửa nhà mình trước khi trèo!
+108|A|Chư vị thích mượn ngòi nhà hay ngòi địch? Kể cho Kỳ Đài nghe với.
