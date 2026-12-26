@@ -75,7 +75,63 @@
    156
   ]
  ],
- "branches": {},
+ "branches": {
+  "5": {
+   "line": [
+    "e4e3",
+    "g5d5"
+   ],
+   "text": [
+    "Nếu Đỏ cứ vịn hoài, Xe 5 thoái 1.",
+    "Xe 7 bình 4, Xe đen về kề bên che cho Tướng. Đỏ vẫn hơn, mà đi chậm hơn nhiều."
+   ],
+   "back": "Vịn đúng lúc, buông cũng phải đúng lúc."
+  },
+  "9": {
+   "line": [
+    "d2d1",
+    "f5c5"
+   ],
+   "text": [
+    "Nếu Tốt không quẹo, Đỏ đi nước chờ, Tướng 6 thoái 1.",
+    "Xe 6 bình 3, Xe đen có thêm một lượt tìm chỗ rình. Máy chấm Đỏ hơn ít đi."
+   ],
+   "back": "Quẹo về trước Xe là gọn nhất."
+  },
+  "30": {
+   "line": [
+    "e6e5",
+    "e0f0"
+   ],
+   "text": [
+    "Nếu Đen không liều, Xe 5 tiến 1.",
+    "Tướng 5 bình 4, Tướng đỏ né sang bên, đòn ép vẫn còn nguyên. Vẫn thua, chỉ là lâu hơn chút."
+   ],
+   "back": "Hết đường nên mới liều."
+  },
+  "114": {
+   "line": [
+    "b1i1",
+    "e7f7"
+   ],
+   "text": [
+    "Nếu Xe đen thôi về ngó Tốt, chạy Xe 2 bình 9.",
+    "Tốt 5 bình 4, Tốt né sang bên là Xe đỏ chiếu liền. Đỏ vẫn thắng thế."
+   ],
+   "back": "Đi đường nào cũng vướng chiếc Xe đứng sau."
+  },
+  "125": {
+   "line": [
+    "e7d7",
+    "d9e8"
+   ],
+   "text": [
+    "Nếu Tốt bước qua bên kia, Tốt 5 bình 6.",
+    "Sĩ 4 tiến 5, Đen cũng phải kê Sĩ che y như vậy. Bên nào cũng chiếu được."
+   ],
+   "back": "Miễn có Xe ở sau lưng."
+  }
+ },
  "pair": {
   "1": [
    "g4d4",
