@@ -8,10 +8,119 @@
  ],
  "alternatives": {},
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Đổi hay giữ?",
+  "5": "Rượt Tướng",
+  "14": "Đóng đinh con Tượng",
+  "31": "Cái cột trống",
+  "45": "Mỗi bên một hơi",
+  "65": "Xe đen bị trói",
+  "82": "Đổi lỗ vốn",
+  "102": "Thế đầu, không Xe",
+  "116": "Hai chú tiểu đồng",
+  "146": "Hơn hai tốt",
+  "159": "Xe đen phá đám",
+  "178": "Điệu múa cũ",
+  "199": "Hơn tốt, không Xe",
+  "224": "Ba tốt ba ngả",
+  "257": "Mã đen liều mạng",
+  "282": "Đổi hết Sĩ",
+  "300": "Khép vòng",
+  "314": "Bốn lần đánh"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   11,
+   13
+  ],
+  [
+   45,
+   48
+  ],
+  [
+   97,
+   101
+  ],
+  [
+   107,
+   111
+  ],
+  [
+   148,
+   152
+  ],
+  [
+   282,
+   285
+  ]
+ ],
+ "branches": {
+  "4": {
+   "line": [
+    "b5d4",
+    "b7b8"
+   ],
+   "text": [
+    "Thử tha con tốt biên, Mã 2 tiến 4 vào giữa. Đỏ vẫn lên Xe mà chiếu, Xe 8 tiến 1.",
+    "Tướng đen vẫn phải chạy, trong tay lại không có tốt nào. Máy chấm Đỏ còn hơn thêm một chút."
+   ],
+   "back": "Thôi ăn được thì cứ ăn. Quay về bàn chính."
+  },
+  "52": {
+   "line": [
+    "h1b1",
+    "e2d2"
+   ],
+   "text": [
+    "Nếu Đen thôi chiếu ở đây, Xe 8 bình 2. Tướng đỏ bước ngang, Tướng 5 bình 6, tóm luôn con Mã.",
+    "Con Mã ấy sống được là nhờ tiếng chiếu liên hồi. Dứt một tiếng là mất ngay."
+   ],
+   "back": "Vậy nên Đen phải chiếu tới cùng. Về ván thật."
+  },
+  "98": {
+   "line": [
+    "e9d9",
+    "f3d3"
+   ],
+   "text": [
+    "Thử né trước khỏi ăn tốt, Tướng 5 bình 4. Xe 4 bình 6, Xe đỏ sang cột ấy, hết cờ luôn.",
+    "Hai con tốt khóa cửa, chiếc Xe đóng then. Đường nào cũng gặp nó."
+   ],
+   "back": "Trở lại, coi Đen kéo dài thêm được mấy nước."
+  },
+  "152": {
+   "line": [
+    "e5e3",
+    "i4i5"
+   ],
+   "text": [
+    "Giả sử Đen tha con Tượng, Xe 5 tiến 2 dòm tốt biên. Đỏ mặc kệ, Tốt 1 tiến 1 qua sông.",
+    "Máy vẫn chấm gần như hòa, không nhích bao nhiêu. Xe đen còn đó thì đi lối nào cũng vậy."
+   ],
+   "back": "Quay về, Đen chọn món lớn hơn."
+  },
+  "186": {
+   "line": [
+    "e7g9",
+    "a5e5"
+   ],
+   "text": [
+    "Đen không chiếu nữa thì sao? Tượng 5 thoái 7 đi chơi, Đỏ đưa Xe vào giữa, Xe 9 bình 5.",
+    "Điểm máy vẫn nằm im quanh số không. Đen vững tới mức muốn nghỉ cũng được."
+   ],
+   "back": "Hơn hai tốt mà bất lực như vậy đó. Về bàn chính."
+  },
+  "273": {
+   "line": [
+    "h1g3",
+    "f6e6"
+   ],
+   "text": [
+    "Nếu Mã đen bỏ chiếu chạy về thủ, Mã 8 thoái 7. Đỏ đưa tốt vào lộ giữa, Tốt 4 bình 5.",
+    "Lợi thế Đỏ phình thêm liền. Một con Mã, vừa đánh vừa giữ, làm sao kịp."
+   ],
+   "back": "Đằng nào cũng khổ, Đen chọn chiếu tiếp."
+  }
+ },
  "fen": "2ba1a3/3k3C1/2n1R4/p3p1p1p/9/6P2/P1r1P3P/9/4A4/3AK1B2 w - - 0 1",
  "more": [
   {
