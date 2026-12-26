@@ -83,7 +83,74 @@
    177
   ]
  ],
- "branches": {},
+ "branches": {
+  "1": {
+   "line": [
+    "f9e9",
+    "e7f7"
+   ],
+   "text": [
+    "Đen không bán cũng không giấu trâu, chạy Tướng 6 bình 5.",
+    "Tốt 5 bình 4, tốt lách sang bên, sắp đi xuống bắt cả nhà. Đỏ nhìn thấy đường thắng luôn."
+   ],
+   "back": "Nợ tới cửa mà làm lơ là mất cả nhà. Quay về nước bán trâu."
+  },
+  "7": {
+   "line": [
+    "f8f7",
+    "f6d7"
+   ],
+   "text": [
+    "Lỡ đi Tướng thử coi, Tướng 6 tiến 1.",
+    "Mã 4 tiến 6, Mã ăn con Sĩ lẻ. Một Sĩ thì không chống nổi Mã nữa."
+   ],
+   "back": "Hòa thì hòa thật, nhưng phải đi đúng. Về ván."
+  },
+  "21": {
+   "line": [
+    "f9f8",
+    "e7d9"
+   ],
+   "text": [
+    "Bị chiếu mà Đen né bằng Tướng, Tướng 6 tiến 1.",
+    "Mã 5 tiến 6, con Sĩ ở góc bị bắt. Lại thành Mã với một Sĩ, Đỏ thắng."
+   ],
+   "back": "Bốn cách đỡ mà có cách thua. Lấy Sĩ che là đúng nhất."
+  },
+  "95": {
+   "line": [
+    "b6c6",
+    "g9i7"
+   ],
+   "text": [
+    "Đỏ mà lo đẩy tốt, quên ăn lại, Tốt 8 bình 7.",
+    "Tượng 7 tiến 9, trâu chạy mất. Vậy là Đen được không một con tốt, ván về hòa."
+   ],
+   "back": "Nên Đỏ ăn lại liền, không để trâu ra khỏi cổng."
+  },
+  "109": {
+   "line": [
+    "f9e9",
+    "a7a8"
+   ],
+   "text": [
+    "Bẫy gỡ rồi mà Đen còn chần chừ, Tướng 6 bình 5.",
+    "Tốt 9 tiến 1, con tốt biên đi qua luôn, và Đen lại lâm vào thế thua."
+   ],
+   "back": "Dọn xong đường thì phải ăn ngay. Chậm một nhịp là hụt."
+  },
+  "151": {
+   "line": [
+    "f0f1",
+    "d7e8"
+   ],
+   "text": [
+    "Giả sử Đỏ không để ý, Tướng 4 tiến 1.",
+    "Sĩ 4 thoái 5, Đen rút ngòi kịp. Ăn được tốt mà Tượng vẫn sống, gần như hòa."
+   ],
+   "back": "Tiếc là Đỏ có để ý. Về nước bắn thật."
+  }
+ },
  "hints": {
   "0": {
    "4": "g5"

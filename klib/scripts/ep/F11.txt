@@ -7,54 +7,56 @@
 2|A|Đổi xong, coi hai bên còn gì. Đỏ còn đúng con Mã. Đen còn hai con Sĩ với ông Tướng.
 2|A|Con tốt đỏ lúc nãy đứng sát mặt Sĩ, bóp cổ cả cái cung. Nó mất rồi thì Đen thở được.
 2|B|Hết trâu, mà cũng hết nợ, đêm nay ngủ ngon!
-3|A|Tướng 6 tiến 1, Tướng đen bước lên cho thoáng.
+2|A|Nhìn sơ thì Đen lỗ, mất con Tượng lấy con tốt. Tính cho kỹ thì Đen vừa gỡ được sợi dây trên cổ.
+3|B|Tướng 6 tiến 1, Tướng đen bước lên cho thoáng.
 3|A|Một con Mã mà gặp đủ hai Sĩ thì không thắng nổi, nếu bên thủ đi đúng. Cái này máy dò hết rồi, chắc chắn.
 3|B|Nhà nghèo mà còn hai đứa con trai khỏe, sợ gì!
 4|A|Mã 5 thoái 6, Mã lùi ra tìm góc khác.
 4|A|Muốn thắng, Đỏ phải bắt được ít nhất một con Sĩ. Đen thì chỉ cần đừng để Sĩ đứng lẻ.
-5|A|Sĩ 5 tiến 4, Sĩ dạt qua một bên.
+5|B|Sĩ 5 tiến 4, Sĩ dạt qua một bên.
 6|A|Mã 6 tiến 4, Mã nhảy sang cánh phải.
 6|B|Chủ nợ hết giấy tờ, giờ đi rình ngoài rào!
-7|A|Sĩ trước thoái 5, Sĩ về giữa. Đen phải đi đúng, lượt này mà Tướng tự ý chạy là thua.
+7|B|Sĩ trước thoái 5, Sĩ về giữa. Đen phải đi đúng, lượt này mà Tướng tự ý chạy là thua.
 7|B|Con lớn đi vắng thì con nhỏ giữ nhà!
 8|A|Tướng 5 tiến 1, Tướng đỏ ra tham gia.
-9|A|Tướng 6 thoái 1, Tướng đen về đáy. Vẫn hòa.
+9|B|Tướng 6 thoái 1, Tướng đen về đáy. Vẫn hòa.
 9|A|Từ lúc đổi Tượng tới giờ, Đỏ chưa có nước nào dọa được thật sự.
 10|A|Mã 4 thoái 3, Mã đi vòng xa hơn.
-11|A|Sĩ 5 tiến 4, hai con Sĩ xếp thẳng một cột.
+11|B|Sĩ 5 tiến 4, hai con Sĩ xếp thẳng một cột.
 11|B|Hai anh em đứng hàng dọc, khám hộ khẩu!
 12|A|Mã 3 thoái 2, Mã về tận sân nhà.
 12|B|Đi đâu xa dữ vậy, bỏ đòi nợ luôn rồi hả?
-13|A|Tướng 6 tiến 1, Đen đi lên.
+13|B|Tướng 6 tiến 1, Đen đi lên.
 14|A|Mã 2 tiến 4, Mã quay lại.
 14|A|Mã đi một vòng lớn chỉ để đổi góc nhìn. Nó tìm lúc hai con Sĩ đứng xa Tướng.
-15|A|Tướng 6 thoái 1, Đen đi xuống. Nhà nghèo mà nề nếp.
+15|B|Tướng 6 thoái 1, Đen đi xuống. Nhà nghèo mà nề nếp.
 16|A|Mã 4 tiến 5, Mã ra giữa bàn.
 16|B|Lại vô tới sân, chó sủa rồi kìa!
-17|A|Sĩ trước thoái 5, Sĩ che cột giữa.
+17|B|Sĩ trước thoái 5, Sĩ che cột giữa.
 18|A|Mã 5 tiến 7, thử cánh bên kia.
 18|A|Mã đổi cánh thì Đen đổi Sĩ, nhịp nào ra nhịp đó.
-19|A|Sĩ 5 tiến 4, Sĩ lại nhường đường.
+19|B|Sĩ 5 tiến 4, Sĩ lại nhường đường.
 20|A|Mã 7 tiến 5, Mã nhảy vào chiếu. Đen có tới bốn cách đỡ.
-21|A|Sĩ trước thoái 5, Sĩ đứng ngay trên đầu Mã che lại. Chiếu cho vui chứ không ép được gì.
+21|B|Sĩ trước thoái 5, Sĩ đứng ngay trên đầu Mã che lại. Chiếu cho vui chứ không ép được gì.
 21|B|Gõ cửa hoài mà trong nhà đâu còn gì để lấy!
 22|A|Tướng 5 thoái 1, Đỏ lui về.
-23|A|Tướng 6 tiến 1, Tướng đen lên bậc giữa, đứng cạnh Sĩ cho chắc.
+23|B|Tướng 6 tiến 1, Tướng đen lên bậc giữa, đứng cạnh Sĩ cho chắc.
 24|A|Mã 5 thoái 7, Mã rút.
-25|A|Sĩ 5 tiến 4, hai Sĩ lại giãn ra.
+25|B|Sĩ 5 tiến 4, hai Sĩ lại giãn ra.
 26|A|Mã 7 thoái 5, Mã lại ra giữa.
 26|B|Coi bộ chủ nợ còn quyến luyến dữ!
-27|A|Sĩ trước thoái 5, đúng bài. Hai Sĩ một Tướng cứ dựa vào nhau.
+27|B|Sĩ trước thoái 5, đúng bài. Hai Sĩ một Tướng cứ dựa vào nhau.
 28|A|Mã 5 thoái 6, Mã lui xa.
-29|A|Sĩ 5 thoái 6, Sĩ về góc.
+29|B|Sĩ 5 thoái 6, Sĩ về góc.
 30|A|Tướng 5 tiến 1, thêm một nước chờ.
-31|A|Sĩ 6 tiến 5, Sĩ lên giữa. Lượt này Đen đi sao cũng hòa.
+31|B|Sĩ 6 tiến 5, Sĩ lên giữa. Lượt này Đen đi sao cũng hòa.
 32|A|Mã 6 tiến 4, đi tới.
 33|B|Ba cha con thay nhau gác, ngủ luân phiên!
-34|A|Mã 4 thoái 6, đi lui.
+34|B|Mã 4 thoái 6, đi lui.
 34|B|Đi tới đi lui mòn cả đường làng!
+35|B|Sĩ trước thoái 5, con lớn lại về gác cửa giữa!
 36|A|Mã 6 thoái 7, Mã về gần đáy nhà.
-37|A|Tướng 6 thoái 1, Đen về đáy lần cuối.
+37|B|Tướng 6 thoái 1, Đen về đáy lần cuối.
 38|A|Tướng 5 thoái 1. Đủ số lượt không ăn quân, xử hòa.
 38|A|Vậy đổi con Tượng cuối là đúng. Mà sao đúng, phải coi nhánh kia mới hiểu.
 39|A|Cũng thế đó. Lần này Đen tiếc trâu, Tượng không ăn Tốt mà chạy ra biên.
@@ -65,12 +67,12 @@
 41|A|Đen mất Tượng mà không lấy lại được gì. Con tốt vẫn đứng sát mặt Sĩ như cũ.
 42|C|Tướng 5 bình 4, Tướng đỏ chặn luôn đường bên!
 43|C|Sĩ 5 tiến 6, Sĩ né khỏi mũi tốt!
-44|C|Mã 1 tiến 3, Mã nhảy lên, chiếu!
-45|A|Tướng 5 bình 6. Chỉ có một chỗ né.
+44|C|Mã 1 tiến 3, Mã nhảy lên, chiếu! Cả nhà bị dồn vào góc bếp!
+45|B|Tướng 5 bình 6. Chỉ có một chỗ né.
 45|B|Vô nhà thì gặp chủ nợ, ra ngõ cũng gặp chủ nợ!
 46|A|Tốt 5 bình 4, tốt ăn Sĩ. Con tốt này lúc nãy đổi được mà không đổi, giờ nó ăn từng con một.
 46|B|Không trả bằng trâu thì nó xiết luôn cái cửa!
-47|A|Sĩ 4 tiến 5, con Sĩ cuối vào che.
+47|B|Sĩ 4 tiến 5, con Sĩ cuối vào che.
 47|A|Mã với tốt phối hợp là đủ sức thắng. Vì vậy đổi được con tốt sớm là cứu cả nhà.
 48|C|Tốt 4 tiến 1, tốt dí sát mặt Tướng, chiếu!
 49|C|Tướng 6 bình 5, Chuyển Giá Vào Trung! Chạy đâu cho thoát!
@@ -86,59 +88,62 @@
 53|B|Người ta trả có con gà già mà đòi dắt trâu về!
 54|A|Tượng 5 tiến 7, Đen không thèm đổi. Tượng bay ra bờ sông, giữ nguyên.
 54|A|Hai con tốt dưới đáy hết đường tiến rồi, chỉ đi ngang được thôi. Đổi con Tượng còn khỏe lấy một con đó là lỗ.
-55|A|Tốt 8 bình 7, con tốt còn sung sức bắt đầu lấn vô.
+54|B|Trâu còn cày được mười mẫu, ai đem đổi lấy ông già!
+55|B|Tốt 8 bình 7, con tốt còn sung sức bắt đầu lấn vô.
 55|B|Người khỏe nhất bên kia bắt đầu xắn tay áo!
 56|A|Tượng 7 thoái 9, Tượng lùi về biên.
 56|A|Đen chưa cần làm gì lớn. Giữ Tượng sống, giữ Tướng ở cao, vậy là đủ.
-57|A|Tướng 6 tiến 1, Đỏ đi chờ.
+57|B|Tướng 6 tiến 1, Đỏ đi chờ.
 58|A|Tướng 5 tiến 1, Tướng đen leo lên hàng trên. Tốt ở dưới đáy không với tới chỗ này.
 58|B|Trèo lên nóc nhà ngồi, nước dâng cũng không tới!
-59|A|Tốt 3 bình 4, tốt đáy đi ngang vào trong cung.
+59|B|Tốt 3 bình 4, tốt đáy đi ngang vào trong cung.
 59|B|Hai ông già lụm cụm đi trong sân, có đụng ai đâu!
 60|A|Tượng 9 tiến 7, Tượng ra lại. Nó cứ đi đi về về giữa hai ô này.
 60|A|Hai ô này không quân nào của Đỏ dòm tới. Tượng có chỗ đi an toàn thì Đen không bao giờ bị ép.
-61|A|Tướng 6 thoái 1, Đỏ lùi.
+61|B|Tướng 6 thoái 1, Đỏ lùi.
 61|B|Hai bên nhìn nhau, trâu thì nằm nhai cỏ!
 62|A|Tướng 5 bình 6, Tướng đen sang bên một chút.
-63|A|Tướng 6 bình 5, Tướng đỏ thử vào cột giữa.
+62|A|Tướng né sang một ô để khỏi phải động tới Tượng. Nước chờ của Đen lúc nào cũng có sẵn.
+63|B|Tướng 6 bình 5, Tướng đỏ thử vào cột giữa.
 64|A|Tượng 7 thoái 9, Tượng về biên.
-65|A|Tướng 5 bình 6, rồi lại dời ra.
+65|B|Tướng 5 bình 6, rồi lại dời ra.
 66|A|Tướng 6 bình 5, Tướng đen về lại cột giữa.
-67|A|Tốt 7 bình 6, tốt tới sát cung.
+67|B|Tốt 7 bình 6, tốt tới sát cung.
 67|A|Đây mới là con tốt nguy hiểm. Nó chưa xuống đáy, còn đi tới được.
 68|A|Tượng 9 tiến 7. Để ý chỗ đứng này, nó đang canh đúng cái ô mà Tướng đen đang đứng.
-69|A|Tốt 6 bình 5, tốt vào cột giữa, chiếu Tướng.
+69|B|Tốt 6 bình 5, tốt vào cột giữa, chiếu Tướng.
 70|A|Tướng 5 thoái 1, Tướng lùi một bước. Tốt có dám đi tới không?
 70|A|Không dám. Vì đi tới là Tượng bay về ăn liền. Con Tượng này đang giữ đúng cái ô mà tốt cần.
 70|B|Trâu nằm chắn ngang cổng, ai dám bước qua!
-71|A|Tốt 5 bình 4, tốt đành né sang bên, đứng chặn mắt con Tượng.
+71|B|Tốt 5 bình 4, tốt đành né sang bên, đứng chặn mắt con Tượng.
 71|A|Đi khôn lắm. Tượng muốn bay phải qua ô chéo kế bên, mà tốt đang ngồi đúng ô đó.
 72|A|Tướng 5 tiến 1. Tượng vừa bị chặn thì Tướng đích thân lên giữ ô đó.
 72|A|Hai người thay ca nhau canh một ô. Có Tượng mới thay ca được, chứ một mình Tướng thì mỏi chân.
-73|A|Tướng 6 tiến 1, Đỏ chờ coi Đen có lỡ không.
+73|B|Tướng 6 tiến 1, Đỏ chờ coi Đen có lỡ không.
 74|A|Tượng 7 thoái 9, Tượng rảnh thì đi dạo.
-75|A|Tốt 2 bình 3, tốt già dời qua một ô.
+75|B|Tốt 2 bình 3, tốt già dời qua một ô.
 75|B|Ông già đổi chỗ phơi nắng!
 76|A|Tượng 9 tiến 7, Tượng lại ra bờ sông.
-77|A|Tốt trước bình 5, tốt kia vào giữa đáy.
+77|B|Tốt trước bình 5, tốt kia vào giữa đáy.
 77|B|Đi cho giãn gân cốt thôi, chứ cày bừa gì nữa!
 78|A|Tượng 7 thoái 9, Đen vẫn đúng một bài.
-79|A|Tốt 3 bình 2, quay lại chỗ cũ.
+79|B|Tốt 3 bình 2, quay lại chỗ cũ.
 80|A|Tượng 9 tiến 7, không sai một nhịp nào.
-81|A|Tướng 6 thoái 1, Đỏ hết ý.
+81|B|Tướng 6 thoái 1, Đỏ hết ý.
 82|A|Tượng 7 thoái 9. Cứ vậy mà đi, Đỏ hết cách.
-83|A|Tốt 5 bình 6, tốt đáy dạt sang bên.
+83|B|Tốt 5 bình 6, tốt đáy dạt sang bên.
 83|B|Hai ông già đi dạo hết một vòng quanh ao rồi!
 84|A|Tượng 9 tiến 7, về đúng chỗ canh trước khi tốt vào.
-85|A|Tốt 4 bình 5, lại chiếu.
+84|B|Nghe tiếng chân ngoài cổng là trâu đứng dậy liền!
+85|B|Tốt 4 bình 5, lại chiếu.
 86|A|Tướng 5 thoái 1. Tượng đã đứng sẵn ở bờ sông, tốt lại không dám đi tới.
 86|B|Đúng giờ là trâu có mặt, khỏi cần gọi!
-87|A|Tốt 5 bình 4, lại lui ra.
+87|B|Tốt 5 bình 4, lại lui ra.
 88|A|Tướng 5 tiến 1, Tướng lại lên.
 88|B|Cha ra thay ca cho trâu nghỉ, nhà có nề nếp!
-90|A|Tượng 7 thoái 9. Tượng ở ngoài biên thì bên kia tưởng có cửa.
+90|B|Tượng 7 thoái 9. Tượng ở ngoài biên thì bên kia tưởng có cửa.
 91|A|Tốt 4 bình 5, chiếu tiếp.
-92|A|Tướng 5 thoái 1. Tốt có bước tới nữa thì Tướng ăn luôn, vì Tướng đỏ đứng cột khác, đâu có đỡ.
+92|B|Tướng 5 thoái 1. Tốt có bước tới nữa thì Tướng ăn luôn, vì Tướng đỏ đứng cột khác, đâu có đỡ.
 92|B|Ba lần gõ cổng, ba lần quay về!
 93|A|Tốt 1 bình 2. Bốn mươi lượt không ai mất quân, hòa.
 93|A|Giữ Tượng thì hòa. Bây giờ coi thử tham con tốt già thì ra sao.
@@ -149,21 +154,22 @@
 96|A|Đứng cao vậy để tránh con tốt đáy. Ý thì đúng, có điều thiếu người phụ.
 97|C|Tốt 8 bình 7, tốt khỏe lao vào!
 98|C|Tướng 5 thoái 1, lùi lại! Không còn ai thay ca nữa!
-99|A|Tốt 7 bình 6, tốt tới sát cung.
+99|B|Tốt 7 bình 6, tốt tới sát cung.
 99|A|Tướng một mình thì phải tự canh mọi ô. Mà mỗi lượt lại bắt buộc phải đi, đứng yên cũng không được.
 99|B|Ruộng thì rộng mà trâu bán rồi, lấy gì cày!
 100|A|Tướng 5 bình 6, Tướng dạt sang bên.
-101|A|Tốt 6 bình 5, tốt chiếm cột giữa. Lần này không có Tượng nào dọa nó.
+101|B|Tốt 6 bình 5, tốt chiếm cột giữa. Lần này không có Tượng nào dọa nó.
 101|A|Hồi nãy tốt đứng ở đây là bị Tượng dọa liền. Giờ nó đứng tỉnh bơ.
 102|A|Tướng 6 tiến 1, Tướng đen lên hàng trên.
-103|A|Tướng 6 tiến 1, Đỏ đi một nước chờ, và nước chờ này giết người.
+103|B|Tướng 6 tiến 1, Đỏ đi một nước chờ, và nước chờ này giết người.
 103|B|Đứng yên không làm gì, mà bên kia toát mồ hôi!
 104|A|Tướng 6 thoái 1, bị ép phải lùi.
 104|A|Đây là chỗ khác nhau lớn nhất. Hồi nãy Đen còn Tượng để đi thay, bây giờ chỉ có Tướng, tới phiên là phải nhích.
-105|A|Tốt 5 tiến 1, tốt bước vào đúng ô mà hồi nãy Tượng canh. Hết nước đi, Đen thua.
+105|B|Tốt 5 tiến 1, tốt bước vào đúng ô mà hồi nãy Tượng canh. Hết nước đi, Đen thua.
 105|A|Nhìn ba dấu cấm. Hai ô do con tốt giữa khóa, còn ô góc đáy lại do con tốt già khóa.
 105|B|Con gà già bị chê, ai ngờ nó gác cổng sau!
 105|A|Cho nên trước khi đổi, đếm coi con Tượng đang canh những ô nào. Nó đi rồi ai canh thay?
+105|A|Mười một lượt thôi, từ thế đang hòa thành thế thua. Chỉ vì ham một con tốt không còn đi tới được.
 106|A|Thế thứ ba khó hơn. Đỏ có Pháo với con tốt biên. Đen còn một Tượng, một Sĩ.
 106|A|Vòng xanh bên trái nằm ngay trên con tốt biên. Nó đứng một mình, trông như cho không.
 106|A|Mà nhìn kỹ hàng ngang đó. Pháo đỏ ở đầu này, tốt ở đầu kia, con Sĩ đen đứng giữa.
@@ -171,54 +177,58 @@
 107|A|Sĩ 4 thoái 5. Đen chưa ăn vội. Con Sĩ rời hàng ngang trước đã.
 107|A|Pháo muốn ăn phải có ngòi. Con Sĩ lúc nãy chính là cái ngòi. Rút ngòi rồi thì Pháo hết bắn tới chỗ con tốt.
 107|A|Nước này gọn mà sâu. Bán hay giữ gì cũng từ từ, dọn cái bẫy trước.
-108|A|Pháo 4 bình 8, Pháo chạy sang sát con tốt. Trễ rồi, đứng sát quá cũng không bắn được.
+108|B|Pháo 4 bình 8, Pháo chạy sang sát con tốt. Trễ rồi, đứng sát quá cũng không bắn được.
 108|B|Dây bẫy bị cắt rồi mà thợ săn chưa hay!
 109|A|Tượng 3 tiến 1, Tượng Tiến Bạt Cờ, giờ mới ăn. Được con tốt mà Tượng vẫn còn sống.
 109|B|Trâu còn trong chuồng, nợ thì xóa sạch!
 109|A|Chỉ khác có một nhịp. Ăn liền thì phải đổi, chờ một nước thì ăn không.
-110|A|Pháo 8 thoái 1, Pháo lùi lại.
+110|B|Pháo 8 thoái 1, Pháo lùi lại.
 110|B|Bẫy không dính, xách lồng về!
 111|A|Tượng 1 thoái 3, Tượng về nhà.
-112|A|Tướng 4 tiến 1, Đỏ chuẩn bị ép dài hơi.
+112|B|Tướng 4 tiến 1, Đỏ chuẩn bị ép dài hơi.
 112|A|Con tốt biên mất rồi, Đỏ chỉ còn Pháo với Sĩ, lấy gì mà ép.
 113|A|Tượng 3 tiến 5, Tượng lên giữa, đứng ngay trước mặt Sĩ.
-114|A|Pháo 8 thoái 6, Pháo về đáy.
+114|B|Pháo 8 thoái 6, Pháo về đáy.
 114|A|Pháo với một Sĩ mà gặp đủ một Tượng một Sĩ thì khó phá lắm. Hai con đó che cho nhau.
 115|A|Tướng 6 tiến 1, Tướng đen lên một bậc.
 115|B|Lên hiên ngồi hóng mát, hết chuyện rồi!
-116|A|Tướng 4 bình 5, Tướng đỏ vào cột giữa giúp Pháo.
+116|B|Tướng 4 bình 5, Tướng đỏ vào cột giữa giúp Pháo.
 117|A|Tượng 5 thoái 3, Tượng lại về góc.
-118|A|Pháo 8 tiến 8, Pháo bay lên chiếu, mượn chính con Sĩ đen làm ngòi.
+118|B|Pháo 8 tiến 8, Pháo bay lên chiếu, mượn chính con Sĩ đen làm ngòi.
 118|B|Mượn thang nhà người ta để trèo vô nhà người ta!
 119|A|Tướng 6 thoái 1, né xuống. Đen có tới sáu cách đỡ, chẳng gấp gì.
-120|A|Tướng 5 tiến 1, Đỏ kéo Tướng lên cao.
+120|B|Tướng 5 tiến 1, Đỏ kéo Tướng lên cao.
 121|A|Sĩ 5 tiến 6, Sĩ đứng che trên đầu Tướng.
-122|A|Pháo 8 thoái 5, Pháo rút.
+121|A|Dời Sĩ khỏi cột giữa là lấy luôn cái ngòi khỏi tay Pháo.
+122|B|Pháo 8 thoái 5, Pháo rút.
 123|A|Tướng 6 tiến 1, Đen lại lên. Mỗi lần Pháo đổi cánh là Đen đổi thế theo.
-124|A|Pháo 8 bình 2, sang cánh phải thử vận.
+124|B|Pháo 8 bình 2, sang cánh phải thử vận.
 124|B|Dạo quanh làng coi nhà nào còn hở cửa!
 125|A|Tượng 3 tiến 5, Tượng về đứng cạnh Sĩ.
-126|A|Pháo 2 tiến 5, Pháo leo lên ngang hàng Tướng đen.
+126|B|Pháo 2 tiến 5, Pháo leo lên ngang hàng Tướng đen.
 127|A|Sĩ 6 thoái 5, Sĩ che ngang cho Tướng.
-128|A|Pháo 2 bình 3, áp sát thêm một chút.
+128|B|Pháo 2 bình 3, áp sát thêm một chút.
 129|A|Sĩ 5 tiến 6, Sĩ qua lại hai ô quen thuộc.
-130|A|Sĩ 4 thoái 5, Đỏ đem Sĩ nhà ra xếp hàng.
+130|B|Sĩ 4 thoái 5, Đỏ đem Sĩ nhà ra xếp hàng.
 130|B|Hết người làm, kêu cả bảo vệ ra cày!
 132|A|Pháo 3 bình 2, đứng đâu cũng thiếu một cái ngòi.
-133|A|Sĩ 5 tiến 4, Đen dời Sĩ sang bên kia.
+133|B|Sĩ 5 tiến 4, Đen dời Sĩ sang bên kia.
 134|A|Pháo 2 thoái 8, Pháo về tận nhà.
-136|A|Sĩ 5 thoái 6, Sĩ đỏ nhường cột giữa.
+135|A|Sĩ 4 thoái 5, Sĩ đen về giữa vì lúc này Pháo đang ở xa.
+136|B|Sĩ 5 thoái 6, Sĩ đỏ nhường cột giữa.
 137|A|Tượng 5 thoái 3, Tượng cũng rời cột giữa, không cho Pháo mượn đường.
-138|A|Pháo 2 bình 5, Pháo vào giữa.
+138|B|Pháo 2 bình 5, Pháo vào giữa.
 139|A|Sĩ 5 tiến 4, Sĩ đen né khỏi đường đạn.
-140|A|Sĩ 6 tiến 5, Đỏ kê ngòi trước mặt Pháo.
+140|B|Sĩ 6 tiến 5, Đỏ kê ngòi trước mặt Pháo.
 141|A|Sĩ 4 thoái 5, vừa hết đạn là về liền.
-143|A|Sĩ 5 tiến 6, Đen dời Sĩ khỏi cột giữa. Cột trống thì Pháo có bắn cũng chẳng trúng ai.
+143|B|Sĩ 5 tiến 6, Đen dời Sĩ khỏi cột giữa. Cột trống thì Pháo có bắn cũng chẳng trúng ai.
+143|A|Bài của Đen chỉ có một câu, đừng cho Pháo cái ngòi nào.
 144|A|Pháo 5 bình 1, Pháo ra biên.
 145|A|Tượng 3 tiến 5, Tượng về chỗ quen.
 145|A|Có Tượng thì Đen luôn có nước để đi. Đỏ không ép được chuyện hết nước.
 147|A|Tượng 5 thoái 3, vẫn hai ô đó.
 148|A|Pháo 1 tiến 4, thử lần cuối.
+148|B|Lần cuối rồi nghen, không được nữa thì về ăn cơm!
 149|A|Tượng 3 tiến 5. Bốn mươi lượt trôi qua, hòa.
 149|B|Trâu già mà khôn, đi đúng hai bờ ruộng!
 150|A|Ván cuối. Cũng thế ba, mà Đen thấy tốt là ăn liền. Tượng đang đứng ở biên, con Sĩ vẫn nằm giữa hàng.
@@ -239,6 +249,7 @@
 159|B|Về nhà lấy súng, đi từ từ mà chắc!
 160|A|Sĩ 4 thoái 5, Sĩ đen không dám đi xa.
 161|A|Pháo 9 bình 5, Pháo vào giữa.
+161|B|Súng đặt giữa sân, chỉ chờ người dựng thang!
 162|A|Sĩ 5 tiến 4, Sĩ dạt ra che cho Tướng.
 163|A|Sĩ 4 thoái 5, Sĩ đỏ vào làm ngòi.
 164|A|Sĩ 4 thoái 5, Sĩ đen lại vào giữa.
@@ -255,7 +266,7 @@
 172|B|Trâu mất, con đi, còn mình ông già giữ nhà!
 173|C|Pháo 6 bình 4, Pháo rút sang bên!
 174|C|Tướng 4 thoái 1, chạy lên chạy xuống!
-175|C|Pháo 4 thoái 7, Pháo phóng về tận nhà!
+175|C|Pháo 4 thoái 7, Pháo phóng về tận nhà! Sĩ đỏ vẫn đứng làm thang!
 176|C|Tướng 4 tiến 1, hết đường!
 177|C|Pháo 4 bình 6, bắn qua đầu Sĩ, chiếu bí!
 177|A|Tướng đen muốn né vào giữa cũng không được, cột đó Tướng đỏ đang ngó thẳng lên.
