@@ -1,4 +1,4 @@
-"""Phối Phong Vân 60/30/10 cho tập dài, đã duyệt ngày 17/12/2026.
+"""Phong Vân PV9 dùng 50/30/20 cho lời mới theo klib.binh. Tập cũ giữ khuôn ngày 17/12/2026.
 
 Mỗi câu mang mã A (kiếm hiệp, phân tích), B (phim chưởng, đấu trí) hoặc C (Phong Thần,
 cao trào). Một MC Hải Đăng đọc xuyên suốt. Nhạc nền theo diễn biến: khai cuộc A, trung cuộc
@@ -150,6 +150,16 @@ def shares(plan):
     return {k: round(spent[k] / total, 4) for k in TONES}
 
 
+def check_duration(plan):
+    """Một cổng dùng chung khi phối âm và khi kiểm lại timeline."""
+    from .binh import active, TIME_LIMITS
+    got = shares(plan)
+    limits = TIME_LIMITS if active(plan) else SHARE
+    for k, (low, high) in limits.items():
+        require(low <= got[k] <= high, ("Tỷ lệ thời lượng", k, got[k], low, high))
+    return got
+
+
 def validate(plan, g=None):
     """Đối chiếu bản dựng với kịch bản phối, giọng và tỷ lệ đã duyệt."""
     from .story import episode
@@ -173,10 +183,7 @@ def validate(plan, g=None):
             require(all(a.get(k) == b.get(k) for k in keys), ("Sai lời, mã hoặc nhạc", a.get("ply")))
             if a["text"]:
                 require(a.get("preset") == MC, "Sai giọng MC")
-    got = shares(plan)
-    for k, (low, high) in SHARE.items():
-        require(low <= got[k] <= high, ("Tỷ lệ thời lượng", k, got[k]))
-    return got
+    return check_duration(plan)
 
 
 if __name__ == "__main__":

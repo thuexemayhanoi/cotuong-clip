@@ -70,3 +70,9 @@ Mọi Short dựng mới mở bằng INTRO SHORTS 10 giây, kể cả Short đ�
 
 ## CP08 · Âm thanh hội chiến và giông mở trận
 Đọc `v7/QA-CP08.md`. Phim dài có hai đối thủ: GIÔNG mở trận theo đúng bảng ở mục "Mở đầu video dài", trời đen chỉ phủ bàn cờ, hết giông bàn trở về nguyên bản; không lặp ở nước đi, phát lại, biến phân tích hay Shorts dạy khai cuộc. Khi dựng mới phải tạo lại WAV và timeline cùng lúc (`sound_profile=CP08`), không chắp lên timeline/MP4 đã duyệt. Giữ nguyên preset giọng, lời thoại, kỳ phổ và mốc hạ quân. Tách Foley, nền và giọng; ưu tiên lời. Master mục tiêu −14 LUFS ±0,5, true peak ≤−1 dBTP. Kiểm cả hai kênh, đồng bộ hit ≤1 khung, namegate và XQW1 đầy đủ khi giao/phát hành; không tự đăng hoặc chấm cảm quan thay cho người nghe.
+
+## Lời bình dài Phong Vân PV9
+
+- Đọc [hướng dẫn PV9](klib/scripts/qa9/README.md) trước khi viết tập dài mới với Matrix 100, LD hoặc TH. Hồ sơ mới dùng `"commentary": "PV9"`. Tập đã có lời giữ phiên bản cũ. Tệp B15 dưới `qa9/` chỉ là bản thử, không thay bản đã giao trong `ep/`.
+- Giữ 50% kỳ nghệ, 30% đấu trí và phản đòn, 20% phim chưởng kiếm hiệp ở cao trào. Đọc cả đường biến và câu trở lại khi tính tỷ lệ. Lấy lý do từ bàn cờ, giữ tên chiêu đúng lượt. Không tự đổi nhãn để qua cổng.
+- Sửa từng mục dưới 8/10, chấm lại sau khi sửa và chỉ dựng khi trung bình chín mục đạt 9/10. Phiếu cần người chấm, số lượt và dẫn chứng cho từng mục. Chạy `python -m klib.binh verify MÃ` trước khi dựng. Kiểm hình, tiếng, quyền và nghiệm thu phim riêng.

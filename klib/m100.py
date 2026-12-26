@@ -14,7 +14,7 @@ import sys
 import time
 from pathlib import Path
 
-from . import OUT
+from . import OUT, binh, digest
 from . import longform as L
 from .audit import require
 
@@ -27,6 +27,7 @@ RED, BLACK = "Xích Long", "Huyền Cơ"
 def play(code):
     from .match import trial
 
+    binh.enable_unwritten(L.EP, code)
     data = L.spec(code)
     for part in [data] + data.get("more", []):  # tập so nhiều thế: mỗi thế một ván riêng
         folder = OUT / part["source"]
@@ -88,6 +89,7 @@ def rejudge(code):
 def deep(code):
     """Khóa "pair" trong hồ sơ: {"lượt": [nước A, nước B]}, hai cách đi mà tập cần so. Nước nào không được chọn trong
     ván thật thì thành nhánh; nếu ván đi nước thứ ba thì so với nước A."""
+    binh.enable_unwritten(L.EP, code)
     data = L.spec(code)
     if any(":" in k for name in ("pair", "alternatives") for k in data.get(name, {})):
         # Khóa "nguồn:lượt" (lượt trong riêng ván đó) → lượt chung của cả tập, chỉ biết được sau khi đấu xong.
@@ -116,13 +118,36 @@ def run(cmd, log):
     require(r.returncode == 0, ("Lỗi, xem", str(LOGS / log)))
 
 
+def check_resume(code):
+    data = L.spec(code)
+    if binh.active(data):
+        lines = L.load_script(code)
+        binh.approval(L.EP, data, lines)
+        binh.check_saved(OUT, code, data, lines)
+
+
+def check_delivery(code, data, gate, qa):
+    """Xác nhận đúng bản phim PV9 đã kiểm, kể cả khi dùng lại kết quả từ lần chạy trước."""
+    if not binh.active(data):
+        return
+    src = OUT / f"{code}.mp4"
+    master = OUT / f"{code}_master.mp4"
+    require(gate.get("complete") and gate.get("sha256") == digest(master), "Cổng tên MC khác bản giao")
+    require(qa.get("sha256") == digest(src) and qa.get("commentary_sha256") ==
+            binh.fingerprint(data, L.load_script(code)), "Cần kiểm lại hình và lời trên đúng phim")
+    require(qa["min_audio_correlation"] >= .99 and qa["max_pcm_lag_ms"] <= 1,
+            "Đồng bộ âm thanh dưới chuẩn PV9")
+
+
 def render(code):
     """Kiểm lời → plan → giọng → dựng, có thủy vân XQW1. Xong thì để dấu cache/m100/<MÃ>.dung cho làn hoàn thiện."""
     py = sys.executable
     L.check_opening(code)
     L.check(code)
     mark = LOGS / f"{code}.dung"
-    if not mark.exists():
+    if mark.exists():
+        check_resume(code)
+    else:
         run(f"{py} -m klib.longform build {code}", f"{code}_plan.log")
         run(" & ".join(f"cache/v5/tts/bin/python -m klib.speech out/v5/{code}.json --shard={k}/2" for k in range(2)) + " & wait", f"{code}_tts.log")
         run(f"cache/v5/tts/bin/python -m klib.speech out/v5/{code}.json", f"{code}_tts2.log")
@@ -136,6 +161,7 @@ def finish(code):
     py = sys.executable
     while not (LOGS / f"{code}.dung").exists():
         time.sleep(5)
+    check_resume(code)
     master, gate = OUT / f"{code}_master.mp4", OUT / f"{code}.namegate.json"
     if not (OUT / f"{code}.qa.json").exists():
         run(f"{py} -m klib.videoqa out/v5/{code}.mp4", f"qa_{code}.log")
@@ -145,7 +171,9 @@ def finish(code):
     require(master.stat().st_size < 395 * 2**20, ("Tệp giao quá 400 MiB", code))
     if not gate.exists() or json.loads(gate.read_text()).get("status") != "PASS":
         run(f"{py} -m klib.namegate post out/v5/{code}_master.mp4 --threads=2", f"namegate_{code}.log")
-    require(json.loads(gate.read_text())["status"] == "PASS", ("Cổng tên MC", code))
+    result = json.loads(gate.read_text())
+    require(result["status"] == "PASS", ("Cổng tên MC", code))
+    check_delivery(code, L.spec(code), result, json.loads((OUT / f"{code}.qa.json").read_text()))
     print(code, "xong", master.stat().st_size // 2**20, "MiB", flush=True)
 
 
@@ -157,11 +185,13 @@ def note(code):
     import zipfile
     from html import escape
 
+    check_resume(code)
     data = L.spec(code)
     g = L.game(data)
     gate = json.loads((OUT / f"{code}.namegate.json").read_text())
     qa = json.loads((OUT / f"{code}.qa.json").read_text())
     require(gate["status"] == "PASS" and gate["complete"], "Chưa qua cổng")
+    check_delivery(code, data, gate, qa)
     home = ROOT / "klib/evidence/M100"
     home.mkdir(parents=True, exist_ok=True)
     for part in [data] + data.get("more", []):

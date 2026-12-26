@@ -1,4 +1,4 @@
-"""Tập dài Phong Vân cho ván mới (C01, C02, B01, B02...), cùng khuôn phối 60/30/10 của PV01M.
+"""Tập dài Phong Vân cho ván mới (C01, C02, B01, B02...), PV9 cho lời mới, giữ nguyên hồ sơ trước PV9.
 
 Một tập gồm ván AI đấu AI có đủ nhật ký UCI (out/v5/<nguồn>, kiểm bằng audit) và hồ sơ trong Git:
     klib/scripts/ep/<MÃ>.json   tiêu đề, khai cuộc dựng sẵn, chương, cửa sổ cao trào, nhánh
@@ -21,7 +21,7 @@ import math
 import re
 import sys
 from engine import START, board, legal, step, ff, V, up
-from . import OUT, save
+from . import OUT, save, binh
 from .audit import audit, require, search_proof
 from .excerpt import cue
 from .story import screen, segment
@@ -403,7 +403,8 @@ def facts(data, g=None):
     """Bảng sự kiện theo lượt {lượt: câu}. Lượt 0 là thông tin chung của ván."""
     g = g or game(data)
     if history_mode(g):
-        return history_facts(data, g)
+        out = history_facts(data, g)
+        return binh.enrich(out, g) if binh.active(data) else out
     rows = g["rows"]
     n = len(rows)
     out = {}
@@ -468,7 +469,7 @@ def facts(data, g=None):
     if deep_folder(data).exists():
         for k, text in survey_facts(data, g).items():
             out[k] += "; khảo sát: " + text
-    return out
+    return binh.enrich(out, g) if binh.active(data) else out
 
 
 def deep_folder(data):
@@ -611,10 +612,12 @@ def branch_facts(data, g):
             + f"[nước: {line[0]} {line[1]}]; "
             + ("biến tốt hơn cho bên đi" if (rank(*scores[line[0]]) - rank(*scores[r["move"]])) * (1 if r["side"] == "w" else -1) > 0 else "nước đã đi tốt hơn hoặc ngang")
         )
+        if binh.active(data):
+            out[n] += binh.variation(r["before"], line)
     return out
 
 
-MOVE = re.compile(r"(?:Tướng|Sĩ|Tượng|Mã|Xe|Pháo|Tốt) (?:\d|trước|sau|giữa) (?:tiến|thoái|bình) \d")
+MOVE = re.compile(r"(?:Tướng|Sĩ|Tượng|Mã|Xe|Pháo|Tốt) (?:\d|trước|sau|giữa|thứ tư|thứ năm) (?:tiến|thoái|bình) \d")
 COUNT = re.compile(r"(\d+) (xe|mã|pháo|tốt|sĩ|tượng)\b")
 PIECE = {"xe": "R", "mã": "N", "pháo": "C", "tốt": "P", "sĩ": "A", "tượng": "B"}
 
@@ -771,13 +774,36 @@ def check(code):
             extra = numbers(t) - numbers(known[k]) - numbers(base[k])
             require(not extra, ("Số liệu mới trong nhánh", k, dict(extra)))
             claims(t, k, base, rows, 0, known[k])
-    total = sum(words(spoken(t)) for _, _, t in lines)
-    extra_a = sum(words(spoken(t)) for b in branches.values() for t in b["text"] + [b["back"]])
-    share = {x: sum(words(spoken(t)) for _, y, t in lines if y == x) for x in TONES}
-    share["A"] += extra_a
-    share = {x: v / (total + extra_a) for x, v in share.items()}
-    for x, (low, high) in SHARE.items():
-        require(low <= share[x] <= high, ("Tỷ lệ", x, round(share[x], 3)))
+    share, extra_a, all_words = binh.word_report(lines, branches, spoken)
+    total = all_words - extra_a
+    if binh.active(data):
+        from .brand_intro import SUMMARY_SECONDS
+        first = branches.get(1)
+        intro_branch = [[spoken(t) for t in first["text"] + [first["back"]]]] if first else []
+        opening = estimate(0, [line for line in lines if line[0] == 0], intro_branch)
+        opening += int(data.get("pauses", {}).get("1", 0))
+        require(opening <= SUMMARY_SECONDS, ("Dời nhánh hoặc rút lời trước nước đầu", opening))
+        report = binh.audit(data, lines, spoken)
+        require(not report["issues"], ("PV9", report["issues"]))
+        by_ply = defaultdict(list)
+        for k, _, text in lines:
+            by_ply[k].append(text)
+        for r in rows:
+            key = r["ply"]
+            if r.get("bridge"):
+                require(by_ply[key], ("Thiếu lời chuyển ván", key))
+                continue
+            move = notation(r["before"], r["move"])
+            require(any(move in MOVE.findall(t) for t in by_ply[key]), ("Thiếu nước thực chiến", key, move))
+        for k, branch in branches.items():
+            fen = rows[k - 1]["before"]
+            for move, text in zip(branch["line"], branch["text"], strict=True):
+                written = notation(fen, move)
+                require(written in MOVE.findall(text), ("Thiếu ký hiệu biến", k, written))
+                fen = step(fen, move)
+    else:
+        for x, (low, high) in SHARE.items():
+            require(low <= share[x] <= high, ("Tỷ lệ", x, round(share[x], 3)))
     seconds = estimate(n, lines, [[spoken(t) for t in b["text"] + [b["back"]]] for b in branches.values()])
     low, high = seconds_range(data)
     require(low <= seconds <= high, ("Ước thời lượng", round(seconds), low, high))
@@ -808,7 +834,8 @@ def build(code):
     windows = {tuple(w) for w in data["windows"]}
     arts = {k: v[0] for k, v in found_arts(g).items()}
     narration = defaultdict(list)
-    for k, tone, text in load_script(code):
+    lines = load_script(code)
+    for k, tone, text in lines:
         art = next((a for a in [arts.get(k)] if a and a.lower() in text.lower()), None)
         narration[k].append((spoken(text), tone, art))
     chapters = {int(k): v for k, v in data["chapters"].items()}
@@ -876,6 +903,9 @@ def build(code):
         style="M",
         episode=code,
     )
+    if binh.active(data):
+        binh.approval(EP, data, lines)
+        plan.update(commentary=binh.PROFILE, commentary_sha256=binh.fingerprint(data, lines))
     if history_mode(g):
         plan.update(brand=data.get("brand", "Tam Hùng Kỳ Đài"), history=g["history"], seconds=list(seconds_range(data)),
                     engine_panel=bool(data.get("engine_panel")))
@@ -885,6 +915,8 @@ def build(code):
 def validate(plan, g=None):
     """Đối chiếu bản dựng với hồ sơ tập (gọi từ mix.validate)."""
     expected = json.loads(json.dumps(build(plan["episode"])))
+    for key in ("commentary", "commentary_sha256"):
+        require(plan.get(key) == expected.get(key), ("Sai bản lời bình", key))
     keys = ("ply", "move", "kind", "text", "tone", "role", "theme", "art", "root", "comparison", "labels", "cam", "files", "flip")
     for a, b in zip(plan["scenes"], expected["scenes"], strict=True):
         require(all(a.get(k) == b.get(k) for k in keys), ("Sai lời, mã hoặc nhạc", a.get("ply")))

@@ -104,6 +104,9 @@ def verify(src):
     if plan.get("format") == "short":
         require(40 * 30 <= plan["frames"] - brand_intro.overhead(plan) <= 60 * 30, "Shorts")  # chưa tính 10 giây intro Shorts
     report = sequence(plan, g)
+    if "commentary_sha256" in plan:
+        report["commentary_sha256"] = plan["commentary_sha256"]
+        report["mix"] = plan["mix"]
     if brand_intro.applies(plan):
         report["opening"] = brand_intro.gate(plan)  # cổng bắt buộc, số đo ở brand_intro.table()
     elif brand_intro.offset(plan) and brand_intro.applies_short(plan):

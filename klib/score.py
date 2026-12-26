@@ -505,11 +505,9 @@ def mix(plan, path):
     if cinematic:
         plan["sound_profile"] = "CP08"
     if style == "M":
-        from .mix import shares, SHARE
+        from .mix import check_duration
 
-        plan["mix"] = shares(plan)
-        for k, (a, b) in SHARE.items():
-            require(a <= plan["mix"][k] <= b, ("Tỷ lệ phối", k, plan["mix"][k]))
+        plan["mix"] = check_duration(plan)
     low, high = {"sample": (60, 90), "long": (900, 1800 if plan.get("history") else 1200), "short": (40, 60)}[plan["format"]]
     body = np.concatenate(chunks)
     if skip:

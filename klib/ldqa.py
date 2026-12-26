@@ -1,4 +1,4 @@
-"""Bảng chấm QA cho hai loạt của klib/ldseries.py (LDxx, TH21–TH38): 100 điểm, đạt khi ≥ 85 và không tiêu chí bắt buộc nào 0.
+"""Bảng chấm QA cho hai loạt của klib/ldseries.py (LDxx, TH21–TH38): PV9 cần ≥90/100 và từng mục ≥80%. Bản cũ giữ mốc 85.
 
 Điểm đo bằng máy trên tệp thật; chỉ tiêu chí «đọc trên điện thoại» dùng Vision API (khung hạ xuống 640×360
 và Shorts 360×640, giống màn hình điện thoại; loạt TH không có Shorts nên bỏ tiêu chí đó). Không hạ chuẩn để báo PASS: tiêu chí nào trượt thì trừ điểm và ghi lý do.
@@ -8,7 +8,7 @@ và Shorts 360×640, giống màn hình điện thoại; loạt TH không có Sh
 
 import json, subprocess, sys
 from pathlib import Path
-from . import brand_intro, digest
+from . import brand_intro, digest, binh
 from .audit import require
 from .history import verify as history_verify
 from .ldseries import series
@@ -121,8 +121,10 @@ def score(code):
     opening = brand_intro.gate(timeline)
     require(qa.get("opening", {}).get("intro_sha256") == opening["intro_sha256"], "videoqa chưa kiểm phần mở đầu")
     crit = []
+    raw = []
 
     def add(name, mx, sc, ev):
+        raw.append((name, sc, mx))
         crit.append(dict(name=name, max=mx, score=round(sc, 1), evidence=ev))
 
     # 1. Kỳ phổ
@@ -191,6 +193,17 @@ def score(code):
     total = round(sum(c["score"] for c in crit), 1)
     report = dict(code=code, opening=opening, total=total, threshold=85, passed=total >= 85 and all(c["score"] > 0 for c in crit[:3]),
                   criteria=crit, vision=data, vision_mode=mode, vision_frames=shots, video=master.name, sha256=digest(master))
+    data_spec = L.spec(code)
+    if binh.active(data_spec):
+        lines = L.load_script(code)
+        sha = binh.fingerprint(data_spec, lines)
+        require(all(binh.active(p) and p.get("commentary_sha256") == sha for p in (plan, timeline)),
+                "Lời PV9 chưa khớp timeline")
+        require(qa.get("commentary_sha256") == sha, "videoqa chưa kiểm đúng lời PV9")
+        editorial = binh.approval(L.EP, data_spec, lines)
+        low = binh.video_floor(raw, {k: data[k]["diem"] for k, _ in crits})
+        report.update(commentary=editorial, threshold=90, below8=low,
+                      passed=not low and sum(s for _, s, _ in raw) >= 90)
     (OUT / f"{code}.score.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
     print(code, "QA", total, "/100", "PASS" if report["passed"] else "FAIL")
     for c in crit:

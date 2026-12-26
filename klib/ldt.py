@@ -25,7 +25,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from engine import legal
-from . import OUT
+from . import OUT, binh
 from . import history as H
 from . import longform as L
 from .audit import require
@@ -162,6 +162,7 @@ def prep(code):
             "windows": [], "branches": {}, "pauses": {}, "engine_panel": True,
             "pace": rhythm,
         }, ensure_ascii=False, indent=1) + "\n")
+    binh.enable_unwritten(EP, code)
     CACHE.mkdir(parents=True, exist_ok=True)
     if not (OUT / f"history-{code}-deep").exists():
         sh(f"python3 -m klib.longform deep {code}", CACHE / f"deep_{code}.log")
@@ -229,8 +230,8 @@ Chỉ viết MỘT khối ```text cho lượt {split + 1} đến {n}, nối mạ
 Lượt {n} có thêm khoảng {OUTRO_WORDS} từ câu kết: kỳ phổ dừng ở đâu và kết quả ghi nhận như dòng lượt 0; tóm tắt bài học về Pháo đầu và trung lộ của ván; nhắc nhãn của máy là cái nhìn ngày nay; mời khán giả bình luận nước đáng nhớ nhất; chào loạt "{BRAND}" trên kênh "{CHANNEL}", hẹn tập sau (không nêu tên tập).
 """
     WORK.mkdir(parents=True, exist_ok=True)
-    (WORK / f"{code.lower()}_brief1.txt").write_text(p1)
-    (WORK / f"{code.lower()}_brief2.txt").write_text(p2)
+    (WORK / f"{code.lower()}_brief1.txt").write_text(binh.annotated_brief(spec, p1))
+    (WORK / f"{code.lower()}_brief2.txt").write_text(binh.annotated_brief(spec, p2))
     print(code, "brief", n, "lượt, chia ở", split, "ứng viên dừng", cands)
 
 
@@ -333,8 +334,8 @@ Nếu phần 1 chưa nói kỳ phổ theo một nguồn thì phần này phải 
 Lượt {n} có thêm khoảng {OUTRO_WORDS} từ câu kết, theo thứ tự: kỳ phổ dừng ở đâu và kết quả ghi nhận như dòng lượt 0; bài học của ván, rút từ đúng thế cờ vừa kể; nhắc nhãn của máy là cái nhìn ngày nay (cả tập chỉ nói ý này một lần); mời khán giả bình luận bằng một câu hỏi cụ thể về đúng ván này (không hỏi chung nước nào đáng nhớ nhất); mời đăng ký kênh (viết chữ thường) "{s.channel}"; chào loạt "{s.brand}". {lead}
 {secret}"""
     WORK.mkdir(parents=True, exist_ok=True)
-    (WORK / f"{code.lower()}_brief1.txt").write_text(p1)
-    (WORK / f"{code.lower()}_brief2.txt").write_text(p2)
+    (WORK / f"{code.lower()}_brief1.txt").write_text(binh.annotated_brief(spec, p1))
+    (WORK / f"{code.lower()}_brief2.txt").write_text(binh.annotated_brief(spec, p2))
     print(code, "brief", n, "lượt, chia ở", split, "nhịp", plan["mode"], target, "ước", plan["seconds"], "giây, ứng viên dừng", cands)
 
 
@@ -566,7 +567,7 @@ def finish(code):
 
 
 def fix(code, rounds=2):
-    if no_api():
+    if no_api() or binh.active(L.spec(code)):
         items = spec_todo(code) + script_todo(code)
         if items:
             stop_with(code, "fix", items)
@@ -652,7 +653,7 @@ def tune(code):
         (EP / f"{code}.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1) + "\n")
     cls = {int(k): v for k, v in spec["pace"]["classes"].items()}
     limits = L.pace_range(spec)
-    if no_api():
+    if no_api() or binh.active(spec):
         return tune_by_hand(code, cls, limits)
     per, total = ply_seconds(code)
     dropped = []
@@ -758,7 +759,13 @@ def retone(code, frm, to, idx):
 
 
 def balance(code, c_max=0.105):
-    """Giữ tỷ lệ từ để tỷ lệ thời lượng qua bộ phối: C ≤ 10,5%, B 26–34%, A 56–64%."""
+    """PV9 báo chỗ cần viết lại. Riêng bản cũ giữ bộ cân 60/30/10."""
+    data = L.spec(code)
+    if binh.active(data):
+        report = binh.audit(data, L.load_script(code), L.spoken)
+        print(code, "PV9 tỷ lệ từ (%)", report["percent"])
+        require(not report["issues"], ("Cần viết lại, không tự đổi nhãn", report["issues"]))
+        return
     for _ in range(80):
         s = shares(code)
         lines = (EP / f"{code}.txt").read_text().splitlines()
@@ -998,6 +1005,11 @@ def run(code):
     if not (ROOT / "out/v5" / f"{code}.json").exists() or not (OUT / f"{code}.timeline.json").exists():
         voice(code)
         timeline(code)
+    data = L.spec(code)
+    if binh.active(data):
+        lines = L.load_script(code)
+        binh.approval(EP, data, lines)
+        binh.check_saved(OUT, code, data, lines)
     if not (OUT / f"{code}.left3d.json").exists():
         battle3d(code)
     if not (OUT / f"{code}_master.mp4").exists():
