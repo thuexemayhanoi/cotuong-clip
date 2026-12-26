@@ -1,7 +1,7 @@
-0|A|Xe đổi Xe, Pháo đổi Pháo, Mã đổi Mã. Đánh xong một trận loạn đả, ai lời, ai lỗ? Mở sổ ra mà cộng!
-0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, thế lấy từ kho ván tập của Kỳ Đài.
-0|B|Tiệm tạp hóa vừa mở cửa, bà chủ đã lật cuốn sổ nợ!
-0|A|Trước trận, quân hai bên giống nhau như đúc. Mỗi lần có quân rời bàn, mình ghi một dòng.
+0|A|Xe đổi Xe, Pháo đổi Pháo, Mã đổi Mã. Loạn đả xong, ai lời, ai lỗ?
+0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, thế lấy từ kho ván tập.
+0|B|Tiệm tạp hóa mở cửa, bà chủ lật cuốn sổ nợ!
+0|A|Quân hai bên đang giống nhau như đúc. Mỗi lần có quân rời bàn, mình ghi một dòng.
 1|C|Xe 2 tiến 1! Đao đen bổ thẳng xuống, Xe đỏ ngã ngay góc nhà!
 1|A|Cách ghi sổ rất giản dị. Xe tính chín đồng, Pháo bốn đồng rưỡi, Mã bốn đồng.
 1|A|Sĩ với Tượng hai đồng mỗi con. Tốt một đồng cho dễ nhớ, dù qua sông thì nó đáng hơn.

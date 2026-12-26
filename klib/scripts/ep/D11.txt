@@ -1,7 +1,7 @@
-0|A|Xe đỏ đang bị Mã đen dọa. Ba chỗ chạy đều nghe được. Bạn gạch bỏ chỗ nào trước tiên?
-0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, thế lấy từ kho ván tập của Kỳ Đài.
-0|B|Ông bán dưa đẩy ra ba trái, trái nào cũng xanh, trái nào cũng bóng!
-0|A|Chỗ thứ nhất, chạy ngang sang cột Sĩ. Chỗ thứ hai, lùi một bước. Chỗ thứ ba, về hẳn đáy nhà.
+0|A|Xe đỏ bị Mã đen dọa. Ba chỗ chạy đều nghe được. Bạn gạch bỏ chỗ nào trước?
+0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, thế lấy từ kho ván tập.
+0|B|Ông bán dưa đẩy ra ba trái, trái nào cũng xanh, cũng bóng!
+0|A|Chỗ một, chạy ngang sang cột Sĩ. Chỗ hai, lùi một bước. Chỗ ba, về hẳn đáy nhà.
 1|B|Xe 1 bình 4, Đỏ chọn chạy ngang. Đừng hỏi nước nào hay nhất. Hỏi đối thủ trả lời nước nào dễ nhất, rồi gạch nước đó.
 1|A|Lùi một bước thì Pháo đen phóng xuống ăn Mã góc, Đỏ phải quay lại rượt, mất nhịp. Gạch.
 1|A|Về đáy thì Xe đen bên kia ra tranh cột với Xe nhà, Đỏ co cụm trong góc. Không mất quân, nhưng mất hết chỗ đứng. Gạch nốt.

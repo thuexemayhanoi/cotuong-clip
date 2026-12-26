@@ -100,9 +100,9 @@
    ],
    "text": [
     "Đen chọn đổi Xe bên cánh trước, Xe 8 tiến 5. Đỏ ăn lại, Mã 3 tiến 2.",
-    "Mã đỏ vừa rời chỗ, Pháo đen mất luôn cái ngòi. Hai món ăn kèm bay mất, phần hơn của Đen chỉ còn phân nửa."
+    "Mã đỏ rời chỗ, Pháo đen mất ngòi. Phần hơn của Đen chỉ còn phân nửa."
    ],
-   "back": "Cùng đổi hai Xe, mà đổi bên nào trước là khác tiền liền. Quay về bàn chính."
+   "back": "Cùng đổi hai Xe, mà khác tiền liền. Quay về."
   },
   "7": {
    "line": [

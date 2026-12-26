@@ -1,7 +1,7 @@
-0|A|Đuổi quân sướng tay thiệt. Mà có lúc đuổi xong mới biết mình vừa bỏ mất chỗ ngon nhất.
-0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen. Hai thế tự dựng, lấy từ ván tập của kênh.
-0|B|Bà bán bún bỏ sạp rượt thằng nhỏ giật cam, quay lại có người ngồi mất tiêu!
-0|A|Con Mã đen đứng ngay trước mặt Tượng đỏ. Xe đỏ nhích lên là đuổi được. Đuổi, hay thôi?
+0|A|Đuổi quân sướng tay thiệt. Mà có lúc đuổi xong mới biết mất chỗ ngon nhất.
+0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen. Hai thế lấy từ ván tập.
+0|B|Bà bán bún rượt thằng nhỏ giật cam, quay lại mất luôn góc chợ!
+0|A|Con Mã đen đứng trước mặt Tượng đỏ. Xe đỏ nhích lên là đuổi được. Đuổi, hay thôi?
 1|B|Xe 6 tiến 4. Đỏ không đuổi. Xe chạy một mạch lên sát bờ sông bên Đen, rồi đứng đó.
 1|A|Vòng xanh là những ô Xe đỏ đi được từ góc này. Một chỗ đứng mà ngó được bốn hướng.
 1|A|Bên phải, nó ngắm con Mã đen ở mép sông. Con Mã đó không có ai đỡ. Đây mới là chỗ đau.

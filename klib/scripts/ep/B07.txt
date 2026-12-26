@@ -1,7 +1,7 @@
-0|A|Dịch một con tốt sang bên đúng một ô. Một bên là chiếu bí, một bên là thua cờ. Tin không?
-0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen. Bốn đề độc lập do kênh tự soạn, đi thành hai cặp.
-0|B|Ông thợ may cài lệch đúng một nút, cả vạt áo méo xệch!
-0|A|Đề thứ nhất. Đỏ có Xe với hai Pháo. Nhìn con tốt đen ở góc dưới bên phải, nhớ kỹ nó đứng cột nào.
+0|A|Dịch một con tốt đúng một ô. Một bên là chiếu bí, một bên là thua cờ. Tin không?
+0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen. Bốn đề do kênh tự soạn, đi thành hai cặp.
+0|B|Ông thợ may cài lệch một nút, cả vạt áo méo xệch!
+0|A|Đề thứ nhất. Nhìn con tốt đen ở góc dưới bên phải, nhớ kỹ nó đứng cột nào.
 1|B|Xe 9 tiến 2, chiếu ngang hàng đáy. Đen chỉ có 1 cách, Tướng bước xuống.
 1|A|Mở màn đơn giản. Đuổi Tướng ra khỏi góc, cho nó đứng vào đúng hàng mà Pháo mình muốn bắn.
 1|B|Đo vai, đo cổ, đường kéo đầu tiên bao giờ cũng thẳng!

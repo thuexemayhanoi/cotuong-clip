@@ -1,7 +1,7 @@
-0|A|Xe đỏ đứng ngay trước mũi Xe đen, không một ai đỡ. Ăn liền chứ? Khoan, thử ba câu hỏi đã.
-0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, thế lấy từ kho ván tập của Kỳ Đài.
-0|B|Trong bếp có con cá khô thơm lừng, đặt ngay trên cái bẫy chuột!
-0|A|Tới lượt Đen. Bạn có mấy giây, nhìn chiếc Xe đỏ nằm sâu trong nhà Đen, rồi chọn, ăn hay không ăn.
+0|A|Xe đỏ đứng ngay trước mũi Xe đen, không ai đỡ. Ăn liền chứ? Khoan, hỏi ba câu đã.
+0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, thế lấy từ kho ván tập.
+0|B|Miếng cá khô thơm lừng, đặt ngay trên cái bẫy chuột!
+0|A|Tới lượt Đen. Nhìn chiếc Xe đỏ nằm sâu trong nhà Đen, rồi chọn, ăn hay không ăn.
 1|B|Mã 3 tiến 4. Đen không ăn! Con Mã nhảy lên, đứng chắn luôn giữa hai chiếc Xe.
 1|A|Vì sao? Câu hỏi đầu tiên, ăn xong Tướng mình có sao không? Xe đen mà ham ăn, Pháo đỏ nổ ngay hàng đáy.
 1|A|Khẩu Pháo ấy nằm dưới xa, ngắm qua một con tốt, trúng ngay chỗ Mã đen vừa đứng. Bắn tới đó là chiếu bí.

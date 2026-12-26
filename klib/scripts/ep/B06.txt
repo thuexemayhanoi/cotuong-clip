@@ -1,0 +1,153 @@
+0|A|Con Mã đỏ kẹt cứng trong cung Đen, hai chân bị cản, lại đang bị ngắm. Đổi quách nó đi cho xong?
+0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen. Các thế này do kênh tự soạn.
+0|B|Giống cục gạch chặn cửa vậy đó. Nhìn xấu, đứng im re, mà rút ra là cửa sập!
+0|A|Dấu đỏ là hai cái chân bị cản. Vòng xanh là bốn ô con Mã vẫn tới được. Bạn giữ hay đổi?
+1|A|Xe 7 tiến 5, Trường Xa Gõ Cổng. Đỏ mặc kệ con Mã, cho Xe lao thẳng xuống đáy, chiếu Tướng.
+1|A|Nhìn lại coi. Con Mã có thể ăn ngay con Mã đen ở giữa bàn. Miếng đó để không, ai mà chẳng ham.
+1|A|Thêm nữa, hai con Tượng đen đều đang ngắm nó. Không đi thì sợ mất. Vậy mà Đỏ vẫn để nguyên đó.
+1|A|Vì chiếu thì Đen phải đỡ trước. Đen đang bận cứu Tướng thì lấy đâu ra tay mà ăn Mã.
+1|B|Nhà đang cháy, ai rảnh ngồi nhặt cục gạch!
+1|C|Xe đỏ cắm xuống đáy, cửa sau bật tung!
+2|B|Tướng 4 tiến 1, Vua Rời Trướng Cũ. Tướng đen chỉ còn đúng một lối, là leo lên.
+2|A|Hai con Sĩ của Đen đứng ở hai chỗ mà cản luôn đường của Tướng nhà mình. Nên mới còn có một lối.
+2|A|Để ý ô mà Tướng vừa tới. Con Mã chưa ngắm được ô đó. Nhưng nó chỉ còn cách có một bước nhảy.
+3|C|Mã 5 thoái 7, Kỵ Binh Hai Ngả! Con Mã tưởng kẹt cứng, bật ra khỏi cung, chiếu Tướng!
+3|A|Chân bên trái của nó còn trống từ đầu tới giờ. Bị cản hai phía không có nghĩa là hết đường đi.
+3|A|Đây là cách tính đúng. Đừng đếm coi nó bị cản mấy chân, hãy coi mấy ô còn lại có đáng giá không.
+3|B|Cục gạch chặn cửa, có lúc cầm lên chọi trúng đầu người ta!
+3|A|Đen không ăn được nó nữa. Xe đỏ ở đáy vẫn đứng đó, canh luôn đường lùi.
+4|A|Mã 4 thoái 3, Mã đen về đứng sát dưới chân con Mã đỏ. Chiêu này gọi là cản chân.
+4|A|Nhìn dấu đỏ nè. Mã đỏ bị chặn ngay cái chân hướng về Tướng, nên hết chiếu.
+4|B|Đen cũng biết xài gạch chặn cửa, mà chặn bằng cả một con Mã!
+4|C|Đen thí luôn con Mã để đỡ một nhát!
+5|C|Xe 7 thoái 2, Xe đỏ ăn gọn con Mã vừa chạy về!
+5|A|Coi kỹ chỗ Xe đỏ vừa đáp xuống. Nó đứng đúng cái ô con Mã đen vừa đứng. Tức là giờ tới phiên Xe cản chân Mã nhà.
+5|A|Nghe như tự làm khó mình. Mà không, đây là cái bẫy. Xe bước đi lúc nào là Mã chiếu lúc đó.
+5|B|Tự mình kê gạch thì tự mình rút, khỏi xin phép ai!
+5|A|Điểm máy từ lúc mở màn đã báo có đường chiếu bí. Giờ chỉ còn đếm số nước.
+6|C|Xe 2 tiến 2, Đáy Thành Nhất Tuyến! Đen liều mạng, chiếu ngược lại!
+6|A|Đen không đỡ nổi nữa, nên phải chiếu liên tục cho Đỏ khỏi rảnh tay.
+6|B|Chủ nợ tới cửa trước thì mình chạy ra cửa sau la làng!
+7|A|Tướng 5 tiến 1, Tướng đỏ leo lên một bậc. Bình tĩnh thôi, Đen chỉ có một chiếc Xe.
+8|B|Xe 2 thoái 1, Hồi Đao Tái Kích. Xe đen đuổi theo, chiếu tiếp.
+8|A|Một Xe chiếu một mình, giống hồi nào giờ, chỉ lùa Tướng lên xuống được thôi.
+9|B|Tướng 5 thoái 1, xuống lại chỗ cũ, coi như tập thể dục.
+9|A|Bạn nhìn con Mã đỏ đi. Nãy giờ nó không nhúc nhích, mà Đen chưa có nước nào gỡ được nó.
+10|B|Xe 2 tiến 1, lại chiếu. Đen đang mua thời gian, mà tiệm này không bán chịu.
+11|B|Tướng 5 tiến 1, thêm một vòng lên thang.
+12|A|Xe 2 thoái 1, lặp lại lần nữa. Trọng tài không cho chiếu hoài kiểu này, nên sắp phải đổi.
+13|A|Tướng 5 thoái 1. Đỏ cứ việc lên xuống. Người đang thắng thì không cần vội.
+13|A|Trong lúc chờ, tính thử coi Đen còn gì. Hai Sĩ, hai Tượng, một Xe, mà không con nào đứng được chỗ cản Mã.
+14|C|Xe 2 bình 5, Ngang Kiếm Dồn Cung! Hết chiêu, Đen ném luôn chiếc Xe vô mặt Tướng đỏ!
+14|A|Nước này không cứu được gì, chỉ kéo thêm một nhịp. Máy thấy đường chết rồi thì hay đi kiểu đó.
+15|C|Sĩ 4 tiến 5, Sĩ đỏ ăn luôn chiếc Xe, dễ như lượm của rơi!
+15|B|Cửa sập tới nơi rồi, quăng đồ đạc ra ngoài hết!
+16|A|Tượng trước thoái 5, Đen kéo Tượng về trước cung, ngồi đúng chỗ con Mã đỏ đứng hồi đầu phim.
+16|A|Muộn rồi. Cái ô đó hồi nãy quan trọng, giờ thì Mã đã đi chỗ khác.
+17|C|Xe 7 bình 9! Xe đỏ bước sang bên, con Mã phía sau thức dậy, chiếu!
+17|A|Thấy chưa, hết dấu đỏ rồi. Chân Mã trống ra là nó nhìn thẳng vô Tướng liền.
+17|A|Chiêu này gọi là rút Xe mở chân Mã. Quân cản chân mà là quân nhà, thì đó là món quà để dành.
+17|B|Rút cục gạch một cái, cửa sập đúng đầu người ta!
+18|B|Tướng 4 thoái 1, Tướng đen chỉ còn 1 cách, tụt xuống lại.
+18|A|Con Mã đỏ bây giờ canh cứng cái ô phía trên. Tướng đen xuống đó rồi thì đừng hòng leo lên nữa.
+19|C|Xe 9 tiến 2, Đao Biên Vọng Thành! Xe đỏ chém ngang hàng đáy!
+20|B|Tượng 5 thoái 3, con Tượng nhào về đỡ, đỡ được đúng một nhịp.
+21|C|Xe 9 bình 7, Quét Ngà Qua Sông! Xe ăn Tượng, chiếu bí, Tướng đen hết đường!
+21|A|Nhìn vòng xanh lần cuối. Ô phía trên Tướng là do Mã giữ. Hàng đáy là do Xe giữ. Thiếu một trong hai là không xong.
+21|A|Nếu lúc đầu ham ăn con Mã đen thì sao? Kênh có cho hai bên đánh thử tới cùng rồi.
+21|A|Đỏ hơn hẳn một con Mã, mà đi tới lượt thứ một trăm năm mươi tư vẫn chỉ hòa. Còn giữ Mã thì hai mươi mốt lượt là thắng.
+21|B|Bán cục gạch được mấy đồng, xong ra ngủ ngoài đường!
+22|A|Qua thế thứ hai. Con Mã đỏ đứng cạnh Tốt nhà, và nó ăn được khẩu Pháo đen ở góc ngay lập tức.
+22|A|Mà khẩu Pháo đỏ thì đang đứng sát bên Tướng đen, Tướng với tay là ăn được. Vậy bạn cứu hay bạn ăn?
+22|A|Vòng xanh là những ô con Mã tới được. Ô xa nhất phía trên bên trái chính là khẩu Pháo đen.
+22|B|Miếng ngon ngay miệng, mà coi chừng nồi canh sau lưng!
+23|A|Pháo 5 bình 8. Đỏ không ăn. Pháo rút ra xa, đáp xuống sát ngay bên cạnh khẩu Pháo đen.
+23|A|Nước này cứu được Pháo nhà, mà còn khóa Pháo người ta. Bên cạnh bị chặn, phía dưới có Tốt đỏ. Nó hết đường chạy.
+23|A|Con Mã thì vẫn ngồi đó, vẫn ngắm. Miếng ăn không chạy được thì ăn trước ăn sau cũng là của mình.
+23|B|Đóng cửa trước đã, gà trong chuồng chứ có bay đi đâu!
+24|A|Sĩ 4 thoái 5, Đen không cứu được Pháo nên quay về lo cung mình.
+25|B|Mã 8 tiến 9. Giờ con Mã mới thong thả ăn khẩu Pháo.
+25|A|Lời trọn một Pháo. Nếu ăn từ nước đầu thì chỉ là một đổi một. Khác nhau đúng có một nhịp chờ.
+26|B|Tướng 6 tiến 1, Tướng đen leo lên cho thoáng.
+27|A|Mã 9 thoái 8, con Mã quay về liền. Đứng ở góc thì nó còn có hai ô để nhảy, về đây thì nhiều hơn.
+27|B|Ăn xong chùi miệng, về chỗ cũ ngồi tiếp!
+28|B|Tướng 6 thoái 1, Tướng đen xuống lại.
+29|A|Mã 8 thoái 6, Mã đỏ vòng vô trước cung Đen. Đây là chỗ nó ngắm được cả hai bên.
+29|A|Máy bắt đầu thấy đường chiếu bí từ đây. Một Mã, một Pháo, một Tốt là đủ, miễn là đứng đúng chỗ.
+30|A|Tướng 6 bình 5, Tướng đen vô giữa cho có hai Sĩ kèm.
+31|A|Tốt 9 bình 8, con Tốt biên bắt đầu đi vô. Quân chậm nhất thì phải xuất phát sớm nhất.
+31|B|Rùa thì đi trước, thỏ ngủ thêm chút nữa cũng kịp!
+32|A|Sĩ 5 tiến 4, Đen dời Sĩ, muốn đuổi con Mã khỏi trước cung.
+33|C|Mã 6 tiến 4, Mã đỏ nhảy vô ăn Sĩ, chiếu Tướng!
+33|A|Mất một con Sĩ là cung hở một góc. Từ giờ Tướng đen phải tự né lấy.
+34|C|Tướng 5 bình 6, Tướng đen dạt sang bên, tóc dựng đứng!
+35|A|Tốt 8 bình 7, con Tốt vẫn đi đều. Hai quân kia quậy cho Đen bận, còn nó âm thầm tới gần.
+36|A|Sĩ 4 thoái 5, Đen bịt lại ô giữa.
+37|A|Mã 4 thoái 5, Mã lùi ra giữa bàn. Ở đây nó nhìn ngược lên cung, chân nào cũng trống.
+37|A|Mã hay không nằm ở chỗ đứng gần Tướng. Nó hay vì từ đó nhảy được tới mấy ô đáng tiền.
+38|B|Tướng 6 bình 5, Tướng đen lại vô giữa.
+39|A|Tốt 7 tiến 1, Tốt đỏ xuống sát ngang cung. Thêm một bước nữa là vô nhà.
+40|B|Sĩ 5 tiến 4, con Sĩ cuối cùng nhấp nhổm.
+41|C|Mã 5 tiến 6, Mã đỏ đạp luôn con Sĩ thứ hai! Cung Đen trống hoác!
+41|A|Vẫn là con Mã đó. Từ đầu thế tới giờ nó ăn một Pháo với hai Sĩ, mà lúc đầu suýt bị đem đổi.
+42|B|Tướng 5 bình 6, Tướng đen chạy, không còn ai kèm.
+43|A|Pháo 8 thoái 9. Pháo đỏ chạy một mạch từ đáy bên kia về đáy nhà mình. Nhìn lạ, mà có lý do.
+43|A|Pháo cần ngòi. Đen sắp hết quân để mượn, nên Pháo phải về nhà mượn con Sĩ của mình.
+43|B|Hàng xóm dọn đi hết rồi, thì về mượn đồ của má!
+44|A|Tướng 6 tiến 1, Tướng đen leo lên, tìm chỗ núp.
+45|A|Tốt 7 bình 6, con Tốt bước vô trong cung.
+46|B|Tướng 6 thoái 1, lên không được thì xuống.
+47|C|Tốt 6 bình 5! Tốt đỏ chiếm luôn ô giữa cung, ngồi ghế của Sĩ!
+48|A|Tượng 7 thoái 9, Đen không còn nước nào ra hồn, đi cho có.
+49|C|Pháo 8 bình 4! Pháo núp sau Sĩ nhà, bắn dọc cả cột, chiếu bí!
+49|A|Nhìn dấu đỏ coi. Con Mã lại đang bị con Tượng đen cản một chân, y như thế đầu tiên.
+49|A|Vậy mà nó vẫn canh ô giữa hàng đáy, làm Tướng không chạy vô được. Bị cản chân, mà vẫn giữ cửa.
+49|B|Cục gạch cuối phim vẫn còn xài tốt!
+50|A|Giờ coi ngược lại. Cũng thế vừa rồi, nhưng lần này cho Đỏ ham, Mã nhảy lên ăn Pháo liền. Tới lượt Đen.
+50|A|Con Mã đang nằm trong góc. Nhìn mấy ô nó còn nhảy được đi, ít hẳn so với hồi nãy.
+51|B|Tướng 6 bình 5, Tướng đen với tay ăn luôn khẩu Pháo đỏ.
+51|A|Một Pháo đổi một Pháo. Tính trên giấy thì huề, không ai lỗ. Mà coi phần sau sẽ thấy lỗ ở chỗ nào.
+51|B|Bưng được tô phở, rớt mất cái bếp!
+52|A|Mã 9 thoái 7, Mã đỏ chiếu một cái để ra khỏi góc.
+53|B|Tướng 5 bình 6, Tướng đen né, không sao hết.
+54|A|Tốt 9 bình 8, con Tốt cũng bắt đầu đi vô, giống ván trước.
+55|B|Tướng 6 tiến 1, Tướng đen leo lên đứng coi.
+56|A|Tướng 5 bình 4, Tướng đỏ ra giữ cột bên này.
+57|A|Sĩ 6 thoái 5, Đen gom Sĩ lại. Hai Sĩ hai Tượng còn nguyên, cung kín như bưng.
+58|A|Mã 7 thoái 8, Mã lùi lại đứng dưới con Tốt.
+59|A|Tượng 5 tiến 3, con Tượng ra bờ sông. Đỏ không có Pháo nên Đen đi đứng thoải mái.
+60|A|Tốt 8 bình 7, Tốt đỏ đứng kề con Sĩ đen. Tới được đây rồi thì bí, vì không ai phụ.
+60|B|Đứng trước cửa nhà người ta, mà quên mang chìa khóa!
+61|B|Tượng 7 thoái 5, Tượng kia về giữ cửa giữa.
+62|A|Mã 8 thoái 6, Mã đỏ vòng ra trước cung, đúng kiểu đi của ván thắng.
+63|A|Tướng 6 tiến 1. Tướng đen leo tận nóc, còn đứng chặn trước mặt con Mã. Ván trước có Pháo, nó đâu dám.
+63|A|Đó, chỗ lỗ nằm ở đây. Mất Pháo thì con Mã chỉ còn dọa được, không còn ai đánh nốt.
+64|B|Mã 6 thoái 4, Mã phải vòng đường khác.
+65|B|Tướng 6 thoái 1, Tướng xuống lại, thong thả như đi chợ.
+66|A|Mã 4 tiến 3, Mã chiếu. Chiếu được, mà chiếu xong không có gì theo sau.
+67|B|Tướng 6 thoái 1, né một bước là hết chuyện.
+68|A|Tướng 4 bình 5, Đỏ đổi chỗ Tướng, thử dồn từ hướng khác.
+69|A|Tượng 5 tiến 7. Đen chỉ việc đưa Tượng ra đưa Tượng vô. Người giữ hòa thì chỉ cần có nước chờ.
+70|A|Tướng 5 bình 6, Tướng đỏ dò từng bước.
+71|B|Tượng 7 thoái 5, ra rồi lại vô.
+73|B|Cánh cửa này đóng mở suốt ngày, mà không lọt được con ruồi!
+74|A|Mã 3 tiến 2, Mã chiếu từ ngoài biên.
+75|B|Tướng 6 tiến 1, lên.
+76|A|Mã 2 thoái 3, chiếu nữa.
+77|B|Tướng 6 thoái 1, xuống. Quen bài rồi.
+78|A|Đếm thử coi. Đỏ còn Mã, Tốt với một Sĩ. Đen còn nguyên hai Sĩ hai Tượng. Bấy nhiêu đó Đen giữ dư sức.
+80|A|Mã 3 tiến 2, Đỏ thử lại lần nữa, biết đâu máy bên kia ngủ gật.
+81|B|Tướng 6 tiến 1, tỉnh queo, không ngủ!
+84|A|Con Mã nhảy qua nhảy lại hai ô, chiếu có, dọa có, mà điểm máy cứ tụt dần về hòa.
+88|A|Mã 3 thoái 2, Mã lùi ra xa, tính vòng một đường dài hơn.
+90|B|Sĩ đỏ cũng ra vô cho có công chuyện làm!
+92|A|Mã 2 tiến 1, Mã ra tận biên, tìm cửa vô.
+95|A|Tượng 5 thoái 3, Đen đổi chỗ Tượng, vẫn không hở ô nào.
+96|B|Mã 1 tiến 2, vòng một vòng lớn rồi cũng về đúng chỗ cũ.
+98|A|Mã 2 thoái 3, chiếu thêm lần nữa. Nãy giờ chiếu cả chục cái, chưa ăn được thêm quân nào.
+100|A|Còn nhớ ván trước không? Cũng con Mã đó, có khẩu Pháo đứng sau, hai mươi bảy lượt là chiếu bí.
+102|A|Sĩ 5 tiến 4. Bốn chục lượt liền không ai ăn ai, điểm máy sát hòa. Trọng tài cho hòa.
+102|A|Vậy là rõ. Con Mã xấu mà giữ được ô đáng giá thì quý hơn con Pháo đẹp mà mình ăn hụt nhịp.
+102|A|Trước khi đổi một con Mã bị cản chân, hỏi hai câu. Nó còn giữ ô nào? Đổi xong, ô đó ai giữ?
+102|B|Coi lại coi nhà bạn có cục gạch nào đang chặn cửa không!
+102|A|Bạn từng đổi con Mã xấu rồi hối hận chưa? Kể ở dưới nghe chơi.

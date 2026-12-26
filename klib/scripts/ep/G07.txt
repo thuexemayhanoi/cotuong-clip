@@ -1,5 +1,5 @@
-0|A|Hỏi đường mà người ta đứng đối diện, nói rẽ phải, là phải của ai? Đọc cờ bên Đen rối y chang vậy.
-0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen. Thế dựng từ một ván tập trong kho của kênh.
+0|A|Người đứng đối diện nói rẽ phải, là phải của ai? Đọc cờ bên Đen rối y chang vậy.
+0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen. Thế lấy từ một ván tập.
 0|B|Hôm nay làm xe ôm, đọc địa chỉ cho thiệt lẹ!
 0|A|Kênh gắn số cột hai đầu bàn. Số đỏ là của Đỏ, số xanh là của Đen.
 1|B|Pháo 3 tiến 5, ăn Mã. Đọc theo thứ tự, quân gì, đang đứng cột mấy, đi hướng nào, tới đâu.

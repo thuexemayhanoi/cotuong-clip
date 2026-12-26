@@ -1,7 +1,7 @@
-0|A|Nhà còn đúng một con trâu, mà chủ nợ đứng ngay cửa. Bán trâu trả nợ, hay giữ lại đi cày?
-0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen. Ba thế do kênh tự soạn, mỗi thế đi thử cả hai cách.
+0|A|Nhà còn đúng một con trâu, chủ nợ đứng ngay cửa. Bán trâu, hay giữ lại đi cày?
+0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen. Ba thế tự soạn, thế nào cũng thử hai cách.
 0|B|Con trâu là đầu cơ nghiệp, bán lộn là đói cả năm!
-0|A|Con trâu ở đây là con Tượng cuối cùng của Đen. Hai vòng xanh là hai ô nó đi được.
+0|A|Con trâu là con Tượng cuối cùng của Đen. Hai vòng xanh là hai ô nó đi được.
 1|C|Tượng 7 thoái 5, Tượng ăn Tốt! Bán trâu trả nợ!
 2|C|Mã 3 tiến 5, Mã đỏ ăn lại Tượng liền!
 2|A|Đổi xong, coi hai bên còn gì. Đỏ còn đúng con Mã. Đen còn hai con Sĩ với ông Tướng.

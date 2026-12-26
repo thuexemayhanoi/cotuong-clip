@@ -85,10 +85,10 @@
     "c4c5"
    ],
    "text": [
-    "Thử nước ngược lại, Xe 4 tiến 2, chui xuống sâu hơn. Đỏ đẩy tốt ăn liền, Tốt 7 tiến 1.",
-    "Đỏ có hai tốt sang sông mà không ai hỏi vé. Máy đang chấm Đen nhỉnh, quay sang Đỏ nhỉnh."
+    "Thử đi ngược lại, Xe 4 tiến 2, chui sâu. Đỏ đẩy tốt ăn liền, Tốt 7 tiến 1.",
+    "Đỏ có hai tốt sang sông. Máy đang chấm Đen nhỉnh, quay sang Đỏ nhỉnh."
    ],
-   "back": "Bỏ trống bến một nhịp thôi mà đổi chiều. Quay về bàn chính."
+   "back": "Bỏ trống bến một nhịp mà đổi chiều. Quay về."
   },
   "3": {
    "line": [

@@ -1,7 +1,7 @@
-0|A|Xe đen đang đứng tuốt bên đất Đỏ. Nước hay nhất là đi lùi, đúng một ô. Lùi thế thì được gì?
-0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, thế lấy từ kho ván tập của Kỳ Đài.
-0|B|Bến đò sương mù, lão gác bến xách đèn quay trở lại!
-0|A|Tới lượt Đen. Nhớ hình này, Xe đen đứng cạnh con tốt đỏ, một tốt đỏ khác đã lọt qua sông.
+0|A|Xe đen ở tuốt bên đất Đỏ. Nước hay nhất là lùi đúng một ô. Được gì?
+0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, thế lấy từ kho ván tập.
+0|B|Bến đò sương mù, lão gác bến xách đèn quay lại!
+0|A|Tới lượt Đen. Xe đen đứng cạnh con tốt đỏ, một tốt khác đã lọt qua sông.
 1|B|Xe 4 thoái 1. Lùi một ô thôi, mà Xe rơi đúng vào hàng bờ sông nhà Đen.
 1|A|Một bên nó đỡ con tốt nhà. Bên kia nó ngó suốt tới con tốt đỏ vừa vượt sông.
 1|B|Lão gác chống sào ngang bến, đò nào qua cũng phải hỏi lão!

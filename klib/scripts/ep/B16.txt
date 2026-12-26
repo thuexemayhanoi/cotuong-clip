@@ -1,7 +1,7 @@
-0|A|Hai con Sĩ mất sạch, Tướng đen đứng trơ giữa nhà. Xe đỏ gõ cửa đáy thì lấy gì mà chặn?
-0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, thế do kênh tự soạn từ một ván tập.
-0|B|Đêm bão, quán trọ bay mất hai cánh cửa, gió lùa thốc vào tận giường!
-0|A|Tới lượt Đen, mà Đen đang bị Pháo đỏ chiếu xuyên qua chính chiếc Xe của mình. Bây giờ chỉ được đi nước nào gỡ chiếu.
+0|A|Hai con Sĩ mất sạch, Tướng đen trơ giữa nhà. Xe đỏ gõ cửa đáy thì lấy gì chặn?
+0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen, thế do kênh tự soạn.
+0|B|Đêm bão, quán trọ bay mất hai cánh cửa, gió lùa tận giường!
+0|A|Tới lượt Đen, đang bị Pháo đỏ chiếu xuyên qua chính chiếc Xe của mình.
 1|B|Xe 4 bình 5. Chiếc Xe làm ngòi bước ra, hết chiếu, lại mời luôn Xe đỏ đổi mạng.
 1|A|Không có Sĩ thì quân nào cũng phải kiêm việc gác cửa. Từ đây mình đếm coi Đen có mấy cách gác.
 1|B|Ông chủ quán xô cái bàn ra chắn gió!
