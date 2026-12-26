@@ -12,36 +12,50 @@
    "opening": "thế thứ hai do kênh tự soạn, Xe Đỏ đứng sát con Sĩ trên lộ bên"
   },
   {
+   "source": "e03d",
+   "fen": "2r3b2/3k5/1R1aba1r1/6C2/3N3n1/6p2/6R2/9/4A4/5K3 w - - 0 1",
+   "opening": "thế thứ ba do kênh tự soạn, Tướng Đen đã leo lên giữa cung, Xe Đỏ đứng cùng hàng với con Sĩ"
+  },
+  {
    "source": "e03c",
    "fen": "4ka2R/N8/5a3/3P5/6b2/9/9/3r5/4A4/4K1p2 w - - 0 1",
-   "opening": "thế thứ ba do kênh tự soạn, Xe Đỏ đã nằm ở hàng đáy bên Đen"
+   "opening": "thế thứ tư do kênh tự soạn, Xe Đỏ đã nằm ở hàng đáy bên Đen"
+  },
+  {
+   "source": "e03e",
+   "fen": "2ba1kb2/4R2P1/9/c8/6r2/9/9/9/6R2/3K1AB2 b - - 0 1",
+   "opening": "thế cuối do kênh tự soạn, Xe Đỏ vừa lao vào ăn con Sĩ giữa, đến lượt Đen đáp"
   }
  ],
  "survey": [
   1
  ],
- "alternatives": {
-  "1": "e3h3",
-  "27": "h8h9",
-  "63": "i9i6"
- },
+ "alternatives": {},
  "chapters": {
   "0": "Mở đầu"
  },
  "windows": [],
  "branches": {},
  "pair": {
-  "1": [
+  "e03:1": [
    "e3h3",
    "e3e8"
   ],
-  "27": [
+  "e03b:1": [
    "h8h9",
    "e7f7"
   ],
-  "63": [
+  "e03c:1": [
    "i9i6",
    "i9f9"
+  ],
+  "e03d:2": [
+   "d8d7",
+   "d8e8"
+  ],
+  "e03e:1": [
+   "d9e8",
+   "g5g1"
   ]
  }
 }
