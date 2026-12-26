@@ -2,16 +2,16 @@
  "code": "E08",
  "source": "e08",
  "title": "Song Xe thay nhau chiếu, Tướng còn trốn được đâu?",
- "opening": "thế do kênh tự soạn, Đỏ có hai Xe đứng chung một hàng, Đen dọa chiếu bí trước, đến lượt Đỏ đi",
+ "opening": "thế do kênh tự soạn, hai bên đều có hai Xe, Đen chỉ còn một nước là chiếu bí, đến lượt Đỏ đi",
  "more": [
   {
    "source": "e08b",
-   "fen": "5k3/4a4/9/9/2b6/1R7/9/r8/1r4R2/2B2K3 w - - 0 1",
-   "opening": "thế thứ hai do kênh tự soạn, hai bên đều có hai Xe, đến lượt Đỏ đi"
+   "fen": "5k3/4a4/9/9/2b6/1R7/9/3K5/r1r3R2/2B6 w - - 0 1",
+   "opening": "thế thứ hai do kênh tự soạn, Đen cũng có hai Xe và đang dọa chiếu bí, đến lượt Đỏ đi"
   },
   {
    "source": "e08c",
-   "fen": "3k5/4a4/b4a2b/9/9/2R6/9/2r2r3/9/3K1A1R1 w - - 0 1",
+   "fen": "3k5/4a4/b4a2b/9/9/2R6/1R7/2r2r3/9/4KA3 w - - 0 1",
    "opening": "thế thứ ba do kênh tự soạn, Đen có hai Xe và đủ Sĩ Tượng, đến lượt Đỏ đi"
   },
   {
@@ -21,13 +21,13 @@
   },
   {
    "source": "e08e",
-   "fen": "3k1a3/4a4/4b4/6R2/6b2/1R7/r8/9/7p1/3K1A3 w - - 0 1",
+   "fen": "3k1a3/4a4/2R1b4/9/6b2/1R7/r8/9/5K1p1/5A3 w - - 0 1",
    "opening": "thế thứ năm do kênh tự soạn, Đen đủ Sĩ Tượng và một Xe, đến lượt Đỏ đi"
   },
   {
    "source": "e08f",
-   "fen": "1c3aR2/4k4/b2a5/9/2b6/9/3R5/3A5/9/4KA3 w - - 0 1",
-   "opening": "thế thứ sáu do kênh tự soạn, Tướng Đen đứng trên lầu, có Pháo với đủ Sĩ Tượng, đến lượt Đỏ đi"
+   "fen": "5k3/R3a4/9/9/2b6/9/9/r8/1r4R2/2BK5 w - - 0 1",
+   "opening": "thế thứ sáu do kênh tự soạn, một Xe Đen đang đứng cho Đỏ ăn, đến lượt Đỏ đi"
   }
  ],
  "survey": [
@@ -39,5 +39,5 @@
  },
  "windows": [],
  "branches": {},
- "fen": "4k4/9/5a3/9/9/5n3/1R1R5/7pB/9/4K4 w - - 0 1"
+ "fen": "5k3/4a4/3R5/9/2b6/9/2R6/9/1r6r/2B1K4 w - - 0 1"
 }

@@ -387,7 +387,7 @@ def facts(data, g=None):
         out[0] += " Luật đếm tự nhiên: 100 lượt liên tiếp không ăn quân thì xử hòa."
     arts = found_arts(g)
     previous = None
-    order = ["một", "hai", "ba", "bốn"]
+    order = ["một", "hai", "ba", "bốn", "năm", "sáu"]
     done = {o: (i, p) for i, (o, p) in enumerate(g.get("parts", []))}
     if done:
         out[0] += f" Tập có {order[len(done) - 1]} thế độc lập: " + "; ".join(
