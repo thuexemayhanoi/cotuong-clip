@@ -18,10 +18,163 @@
   "1": "h0h6"
  },
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Trong quả quýt",
+  "2": "Khoan ra Xe",
+  "10": "Mời nhau đổi Xe",
+  "18": "Vườn không còn Xe",
+  "26": "Kẻ trộm trong kho",
+  "41": "Nhặt quả rơi",
+  "55": "Tốt đỏ xách đèn",
+  "78": "Ngựa đi súng nổ",
+  "93": "Trả nước cho sách",
+  "102": "Súng sau chuồng ngựa",
+  "111": "Ngựa quay lại đòi",
+  "117": "Bốn Xe giữa đường",
+  "127": "Đường vòng của ngựa",
+  "138": "Đếm quả còn sót",
+  "150": "Ngựa đứng ngã tư",
+  "163": "Bằng tới từng con",
+  "182": "Cổng vườn khép",
+  "201": "Sớm hay muộn"
  },
- "windows": [],
- "branches": {},
+ "windows": [
+  [
+   12,
+   17
+  ],
+  [
+   24,
+   29
+  ],
+  [
+   33,
+   36
+  ],
+  [
+   130,
+   135
+  ],
+  [
+   136,
+   137
+  ],
+  [
+   161,
+   165
+  ]
+ ],
+ "branches": {
+  "1": {
+   "line": [
+    "h0h6",
+    "b9c7"
+   ],
+   "text": [
+    "Đi như sách, Xe 2 tiến 6.",
+    "Máy bên Đen đáp Mã 2 tiến 3. Đo sâu, Đỏ vẫn hơn, mà hơn ít hơn ra Mã."
+   ],
+   "back": "Lát nữa Kỳ Đài sẽ cho đánh trọn ván theo nước này."
+  },
+  "12": {
+   "line": [
+    "d8f8",
+    "d5d4"
+   ],
+   "text": [
+    "Đen không đổi, tránh Xe 4 bình 6.",
+    "Xe đỏ lùi lại một ô, Xe 6 thoái 1, máy chấm cũng chừng ấy."
+   ],
+   "back": "Đen thích đổi, vườn vắng thì dễ canh."
+  },
+  "17": {
+   "line": [
+    "e2e6",
+    "g7e6"
+   ],
+   "text": [
+    "Đỏ quên ăn lại, bắn Pháo 5 tiến 4 cho đã tay.",
+    "Mã đen ăn Pháo, Mã 7 tiến 5, Đỏ thua hẳn quân."
+   ],
+   "back": "Người ta vừa ăn Xe, thì phải ăn lại ngay."
+  },
+  "29": {
+   "line": [
+    "c2d4",
+    "b5a3"
+   ],
+   "text": [
+    "Đỏ đưa Mã 7 tiến 6 trước.",
+    "Mã đen ăn con tốt biên, Mã 2 tiến 1, thế thành ngang."
+   ],
+   "back": "Đỏ chọn ăn tốt cho chắc bụng."
+  },
+  "39": {
+   "line": [
+    "f6g8",
+    "e9d9"
+   ],
+   "text": [
+    "Đỏ chiếu trước, Mã 4 tiến 3.",
+    "Tướng đen né, Tướng 5 bình 4, khẩu Pháo kẹt trong kho vẫn còn đó."
+   ],
+   "back": "Kẻ trộm đã bí đường thì bắt luôn, đừng đi gõ cửa nhà khác."
+  },
+  "44": {
+   "line": [
+    "b7b3",
+    "e3e4"
+   ],
+   "text": [
+    "Đen không ăn tốt giữa, đi Pháo 2 tiến 4.",
+    "Tốt đỏ bước lên, Tốt 5 tiến 1, Đỏ nhỉnh hơn."
+   ],
+   "back": "Mã đã đứng cạnh tốt, ăn rồi đi cũng chưa muộn."
+  },
+  "101": {
+   "line": [
+    "f0e1",
+    "d3c3"
+   ],
+   "text": [
+    "Đỏ lên Sĩ 4 tiến 5 giữ nhà trước.",
+    "Xe đen dạt sang, Xe 4 bình 3, máy chấm gần như nhau."
+   ],
+   "back": "Mà đã đứng sát con tốt rồi thì hái luôn."
+  },
+  "131": {
+   "line": [
+    "c4c5",
+    "g3f3"
+   ],
+   "text": [
+    "Đỏ mải đẩy Tốt 7 tiến 1.",
+    "Xe đen chạy thoát, Xe 7 bình 6, Đỏ lỗ nguyên một Xe."
+   ],
+   "back": "Hai bên cùng dòm Xe nhau, ai chậm là mất."
+  },
+  "137": {
+   "line": [
+    "d2b3",
+    "f5b5"
+   ],
+   "text": [
+    "Đỏ ăn Pháo bằng Mã, Mã 6 tiến 8.",
+    "Xe đen quay về dòm theo, Xe 6 bình 2."
+   ],
+   "back": "Ăn bằng Xe thì Xe cũng được ra ngoài luôn."
+  },
+  "161": {
+   "line": [
+    "b3a5",
+    "c3h3"
+   ],
+   "text": [
+    "Đỏ ăn tốt, Mã 8 tiến 9.",
+    "Pháo đen bắn trước, Pháo 3 bình 8, hạ Xe đỏ, rồi Đỏ mới bắn lại."
+   ],
+   "back": "Bắn trước hay bắn sau, máy chấm chỉ lệch chút xíu."
+  }
+ },
  "manual": {
   "url": "https://github.com/weiyinfu/xqp/tree/7a9a02f0b52f51511513267de7b9ff31dc05e0c2/全局/橘中秘/得先/顺炮直车左炮巡河破横车010.xqf",
   "line": [
@@ -90,22 +243,6 @@
     "h0h6"
    ],
    "opening": "cùng cục ấy, lần này Đỏ ra Xe đúng như phổ, Xe 2 tiến 6"
-  },
-  {
-   "source": "h05c",
-   "prefix": [
-    "h2e2",
-    "h7e7",
-    "h0g2",
-    "h9g7",
-    "i0h0",
-    "i9i8",
-    "h0h6",
-    "i8d8",
-    "h6g6",
-    "d8d2"
-   ],
-   "opening": "theo phổ thêm ba lượt nữa, tới chỗ Đen thọc Xe 4 tiến 6"
   }
  ]
 }
