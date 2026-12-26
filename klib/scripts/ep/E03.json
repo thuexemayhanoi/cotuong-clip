@@ -20,22 +20,26 @@
  "survey": [
   1
  ],
- "alternatives": {},
+ "alternatives": {
+  "1": "e3h3",
+  "27": "h8h9",
+  "63": "i9i6"
+ },
  "chapters": {
   "0": "Mở đầu"
  },
  "windows": [],
  "branches": {},
  "pair": {
-  "e03:1": [
+  "1": [
    "e3h3",
    "e3e8"
   ],
-  "e03b:1": [
+  "27": [
    "h8h9",
    "e7f7"
   ],
-  "e03c:1": [
+  "63": [
    "i9i6",
    "i9f9"
   ]

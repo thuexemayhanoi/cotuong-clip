@@ -214,7 +214,41 @@
    211
   ]
  ],
- "branches": {},
+ "branches": {
+  "1": {
+   "line": [
+    "d6d9",
+    "e8d9"
+   ],
+   "text": [
+    "Nước đẹp đây, Xe trước tiến 3, ăn Sĩ chiếu liền.",
+    "Sĩ 5 thoái 4, Đen ăn gọn. Máy chấm Đỏ kém bốn con Tốt."
+   ],
+   "back": "Coi kỹ ở ván thứ hai nha."
+  },
+  "84": {
+   "line": [
+    "d9d7",
+    "c8e8"
+   ],
+   "text": [
+    "Nếu Đỏ thôi chiếu, Xe 6 thoái 2, quay qua ngắm con Tượng.",
+    "Pháo 3 bình 5, khẩu Pháo đen vào giữa, ngắm ngược khẩu Pháo đỏ. Đỏ còn kém hơn nữa."
+   ],
+   "back": "Nên Đỏ đành chiếu tiếp."
+  },
+  "167": {
+   "line": [
+    "b7f7",
+    "d9b9"
+   ],
+   "text": [
+    "Thử nước ngon mắt, Xe 8 bình 4, ăn khẩu Pháo trước cung.",
+    "Xe 4 bình 2, Đen lơ luôn, đưa Xe qua đánh thẳng vào cung trống của Đỏ. Máy chấm Đỏ kém gần tám con Tốt."
+   ],
+   "back": "Quay lại, Đỏ lo nhà trước."
+  }
+ },
  "pool": "202-6+101-63",
  "pair": {
   "1": [
