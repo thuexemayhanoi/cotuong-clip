@@ -67,8 +67,8 @@
 28|A|Xe 5 bình 1, Xe đen quét ngang ra mép, ăn thêm Tốt biên.
 28|A|Cột một của Đen là mép trái màn hình. Đang nhìn từ phía Đỏ nên thấy vậy.
 29|B|Tượng sau tiến 5. Lại có chữ sau, vì hai con Tượng đỏ đang đứng chung một cột.
-29|A|Sau là con gần nhà mình hơn. Con dưới đáy là con sau.
-29|B|Kêu thằng Út ra coi nhà, anh Hai đi vắng rồi!
+29|A|Con nào gần nhà mình hơn thì kêu là con sau. Ở đây là con dưới đáy.
+29|B|Thằng Út ở nhà giữ cửa, để thằng lớn ra đường!
 30|C|Pháo 8 bình 5, Pháo đen ăn Tượng giữa, chiếu luôn!
 31|C|Tượng 3 thoái 5, Tượng Lùi Khép Trướng! Tượng đỏ ăn lại Pháo!
 32|C|Pháo 3 bình 7, khẩu Pháo đen thứ hai quét ngang, ăn Pháo đỏ!
@@ -85,7 +85,7 @@
 39|A|Xe trước, vì hai Xe đỏ vừa đứng chồng cột với nhau. Chiếc đứng cao hơn là chiếc trước.
 40|B|Tượng trước thoái 5. Bên Đen cũng xài trước với sau y vậy.
 40|A|Mà trước của Đen là hướng xuống dưới màn hình, vì đối phương của Đen nằm ở dưới.
-40|B|Anh Hai nhà bên kia đứng gần nhà mình hơn!
+40|B|Thằng lớn nhà bên kia đứng gần nhà mình hơn!
 41|A|Xe 5 bình 1, Xe đỏ quẹo ra biên ăn luôn con Tốt.
 41|B|Tiện đường ghé ăn luôn, khỏi tốn cuốc xe!
 42|B|Xe 6 thoái 2, Xe đen lùi hai ô cho dễ xoay.
@@ -170,7 +170,7 @@
 105|B|Tới đúng cổng rồi, bấm chuông đi!
 106|A|Tướng 4 bình 5, Tướng đen về giữa.
 107|B|Tướng 4 bình 5, Tướng đỏ cũng về. Lại một cặp nước đọc y chang nhau.
-107|B|Hai ông chào nhau đúng một câu!
+107|B|Gặp nhau giữa đường, chào y một câu!
 108|A|Tượng 5 tiến 7, Tượng đen né con Tốt.
 109|B|Xe 2 thoái 4. Trả bàn về phía Đỏ, mình đi nốt ván.
 110|A|Tốt 4 bình 3, Tốt đen lui ra ngoài một căn.
