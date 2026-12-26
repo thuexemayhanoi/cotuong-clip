@@ -27,8 +27,138 @@
  ],
  "alternatives": {},
  "chapters": {
-  "0": "Mở đầu"
+  "0": "Người hầu chắn cửa",
+  "1": "Căn nhà thứ nhất",
+  "9": "Dọn lối giữa",
+  "15": "Dụ xuống hầm",
+  "19": "Chú nhóc xách đèn",
+  "26": "Căn nhà thứ hai",
+  "29": "Vấp chân người hầu",
+  "34": "Căn nhà thứ ba",
+  "38": "Đụng lưng người nhà",
+  "42": "Căn nhà lớn",
+  "48": "Chật như nêm",
+  "53": "Dời ghế ra hiên",
+  "58": "Người hầu tự tránh",
+  "63": "Ba khách một cửa",
+  "70": "Nhặt từng món",
+  "76": "Then sập từ trong",
+  "79": "Ổ khóa mang tên ai"
  },
- "windows": [],
- "branches": {}
+ "windows": [
+  [
+   15,
+   19
+  ],
+  [
+   21,
+   25
+  ],
+  [
+   29,
+   33
+  ],
+  [
+   37,
+   41
+  ],
+  [
+   43,
+   47
+  ],
+  [
+   77,
+   79
+  ]
+ ],
+ "branches": {
+  "5": {
+   "line": [
+    "i5i8",
+    "f8f9"
+   ],
+   "text": [
+    "Đỏ nóng ruột, chiếu luôn, Xe 1 tiến 3.",
+    "Tướng đen lùi, Tướng 6 thoái 1, Đỏ vẫn hơn mà bớt đi một chút."
+   ],
+   "back": "Tháo hết đèn ngoài cổng trước, rồi vào nhà cho dễ."
+  },
+  "17": {
+   "line": [
+    "e2d4",
+    "c6d6"
+   ],
+   "text": [
+    "Đỏ chưa ăn Sĩ, cho Mã 5 tiến 6 chiếu trước.",
+    "Xe đen che, Xe 3 bình 4, con Sĩ dưới hầm vẫn còn."
+   ],
+   "back": "Đã dụ được người ta xuống, thì phải khóa luôn."
+  },
+  "27": {
+   "line": [
+    "e5h5",
+    "f7e8"
+   ],
+   "text": [
+    "Đỏ lẳng lặng đem Pháo 5 bình 2 ra xa.",
+    "Đen tự kéo Sĩ 6 thoái 5 về, và vẫn thua, chỉ chậm hơn."
+   ],
+   "back": "Gõ một tiếng cho Sĩ về ngay thì nhanh hơn nhiều."
+  },
+  "35": {
+   "line": [
+    "h6f7",
+    "g7f7"
+   ],
+   "text": [
+    "Đỏ dùng Mã 2 tiến 4 vào chiếu trước.",
+    "Xe đen ăn mất Mã, Xe 7 bình 6, đường thắng dài thêm."
+   ],
+   "back": "Hạ con voi giữ cửa mới là lối thẳng."
+  },
+  "39": {
+   "line": [
+    "e4d4",
+    "f9e8"
+   ],
+   "text": [
+    "Đỏ đổi cách, đem Pháo 5 bình 6 ra chiếu.",
+    "Con Sĩ kia được dịp, Sĩ 6 tiến 5 ăn mất Xe đỏ, chiếu bí bay luôn."
+   ],
+   "back": "Người hầu đứng im thì để yên, đừng đánh thức."
+  },
+  "45": {
+   "line": [
+    "e7c7",
+    "e9d9"
+   ],
+   "text": [
+    "Đỏ bước ra nhầm chỗ, Xe 5 bình 7.",
+    "Tướng đen lánh, Tướng 5 bình 4, chiếc Xe đen vẫn còn nguyên."
+   ],
+   "back": "Bước ra thì phải bước đúng lộ có quà."
+  },
+  "49": {
+   "line": [
+    "c3c4",
+    "i6i5"
+   ],
+   "text": [
+    "Đỏ đi chờ, Tốt 7 tiến 1.",
+    "Đen cũng chờ, Tốt 9 tiến 1, máy chấm y như nhau."
+   ],
+   "back": "Chiếu hay chờ, đường dài vẫn vậy, Đỏ chọn thử cửa hầm."
+  },
+  "73": {
+   "line": [
+    "e5e6",
+    "a4a3"
+   ],
+   "text": [
+    "Đỏ bỏ qua con Tượng, đi Pháo trước tiến 1.",
+    "Đen đẩy Tốt 1 tiến 1, vẫn thua mà lâu hơn."
+   ],
+   "back": "Con voi ngoài mương, nhặt rồi vào nhà cũng chưa trễ."
+  }
+ }
 }
