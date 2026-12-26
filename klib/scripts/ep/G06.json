@@ -92,6 +92,84 @@
    119
   ]
  ],
- "branches": {},
+ "branches": {
+  "1": {
+   "line": [
+    "h9h4",
+    "g2h4"
+   ],
+   "text": [
+    "Đen chọn đổi Xe bên cánh trước, Xe 8 tiến 5. Đỏ ăn lại, Mã 3 tiến 2.",
+    "Mã đỏ vừa rời chỗ, Pháo đen mất luôn cái ngòi. Hai món ăn kèm bay mất, phần hơn của Đen chỉ còn phân nửa."
+   ],
+   "back": "Cùng đổi hai Xe, mà đổi bên nào trước là khác tiền liền. Quay về bàn chính."
+  },
+  "7": {
+   "line": [
+    "a7b5",
+    "c3b5"
+   ],
+   "text": [
+    "Thử cho Đen quên đòi nợ, Mã 1 tiến 2 nhảy lên. Mã 7 tiến 8, Đỏ ăn thêm con Mã ấy.",
+    "Đáng ra lời ba đồng, Đen thành lỗ mười đồng. Chuỗi chưa dứt mà bỏ ngang là vậy."
+   ],
+   "back": "Người ta trả lại Xe thì phải cầm. Về ván thật thôi."
+  },
+  "25": {
+   "line": [
+    "b6d7",
+    "c5d5"
+   ],
+   "text": [
+    "Nếu Đen tiếc cánh cửa, để yên con tốt, Mã 2 thoái 4. Đỏ kéo tốt vào trong, Tốt 7 bình 6.",
+    "Con tốt sống giữa đất Đen. Máy đang chấm Đen hơn, quay ngược sang Đỏ hơn."
+   ],
+   "back": "Vậy nên hở nhà một chút Đen vẫn phải ăn. Trở lại ván."
+  },
+  "34": {
+   "line": [
+    "e4e2",
+    "c4a3"
+   ],
+   "text": [
+    "Giả sử Đỏ thấy lỗ sáu rồi hoảng, rút Pháo 5 thoái 2. Đen ăn tiếp, Mã 3 tiến 1.",
+    "Thêm một tốt nữa ra đi, mà Mã đen vẫn sống nhăn. Lỗ thật chứ không phải lỗ oan."
+   ],
+   "back": "Còn món ăn lại thì đừng đọc sổ vội. Quay về."
+  },
+  "76": {
+   "line": [
+    "a5d5",
+    "d7e8"
+   ],
+   "text": [
+    "Khoan ăn lại, Đỏ chen một tiếng chiếu, Pháo 9 bình 6. Đen đỡ, Sĩ 4 thoái 5.",
+    "Khẩu Pháo đen vẫn đứng cạnh Tướng đỏ, chạy đâu kịp. Đỏ lấy sau cũng được, máy chấm hòa."
+   ],
+   "back": "Giữa chuỗi đổi quân có khi còn một nước chen như thế. Về bàn chính."
+  },
+  "84": {
+   "line": [
+    "e2c0",
+    "a2i2"
+   ],
+   "text": [
+    "Thử Đỏ chê đồng lẻ, Tượng 5 thoái 7 về góc. Pháo 1 bình 9, Pháo đen chạy sang biên giữ tốt.",
+    "Đen còn tốt là còn vốn qua sông. Bên thủ mệt thêm mấy chục nước."
+   ],
+   "back": "Một đồng đó phải nhặt. Trở về ván thật."
+  },
+  "118": {
+   "line": [
+    "i3i4",
+    "e4g4"
+   ],
+   "text": [
+    "Nếu Đỏ nhường cho Đen bắn trước, Tốt 1 tiến 1. Đen nổ súng, Pháo 5 bình 7, ăn Mã đỏ.",
+    "Pháo đỏ nhảy qua đầu nó, lấy lại Mã đen. Vẫn là bốn đồng đổi bốn đồng."
+   ],
+   "back": "Chuỗi nào không có món kèm thì ai trước ai sau cũng vậy. Quay lại."
+  }
+ },
  "pool": "101-50"
 }
