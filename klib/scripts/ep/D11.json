@@ -32,7 +32,12 @@
  "survey": [
   1
  ],
- "alternatives": {},
+ "alternatives": {
+  "1": "i3i2",
+  "7": "b2c2",
+  "19": "e5b5",
+  "51": "h2i2"
+ },
  "chapters": {
   "0": "Mở đầu"
  },

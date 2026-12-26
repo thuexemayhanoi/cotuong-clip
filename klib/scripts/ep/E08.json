@@ -33,11 +33,124 @@
  "survey": [
   1
  ],
- "alternatives": {},
- "chapters": {
-  "0": "Mở đầu"
+ "alternatives": {
+  "1": "c3f3",
+  "9": "b4f4",
+  "19": "b3d3",
+  "29": "b3f3",
+  "41": "b4d4",
+  "49": "g1b1"
  },
- "windows": [],
- "branches": {},
+ "chapters": {
+  "0": "Hai vai của Xe",
+  "4": "Gặp nước xen",
+  "8": "Xe nào chiếu trước?",
+  "12": "Sĩ nằm sau lưng",
+  "18": "Đủ Sĩ Tượng",
+  "24": "Ô trống sau lưng",
+  "28": "Thiếu một nước",
+  "32": "Hỏi quân chắn",
+  "35": "Hai Xe tráo hàng",
+  "40": "Chọn hướng",
+  "45": "Cái thang",
+  "48": "Xe cho không",
+  "53": "Nước im",
+  "57": "Bẫy trong nòng",
+  "63": "Gom sáu bài"
+ },
+ "windows": [
+  [
+   3,
+   7
+  ],
+  [
+   9,
+   13
+  ],
+  [
+   23,
+   27
+  ],
+  [
+   35,
+   39
+  ],
+  [
+   43,
+   47
+  ],
+  [
+   57,
+   61
+  ]
+ ],
+ "branches": {
+  "9": {
+   "line": [
+    "b4f4",
+    "e8f7"
+   ],
+   "text": [
+    "Thử chọn chiếc bên trái, Xe 8 bình 4 chiếu dọc trước. Sĩ 5 tiến 6, con Sĩ đen nhảy lên che gọn.",
+    "Tiếng chiếu dọc xài mất rồi, Đen lại được rảnh tay. Từ thắng cờ, rớt xuống hòa."
+   ],
+   "back": "Cũng hai chiếc Xe ấy, khác mỗi thứ tự. Quay về, đi chiếc bên phải."
+  },
+  "19": {
+   "line": [
+    "b3d3",
+    "d9e9"
+   ],
+   "text": [
+    "Chiếu dọc trước coi sao, Xe 8 bình 6. Tướng 4 bình 5, Tướng đen bước vào giữa, thở phào.",
+    "Quanh nó có Sĩ, có Tượng, có luôn Tướng đỏ đứng chung cột mà chẳng làm gì được. Máy chấm hòa."
+   ],
+   "back": "Đừng lùa gà vào giữa đám đông. Trở lại, chiếu từ mé vách."
+  },
+  "29": {
+   "line": [
+    "b3f3",
+    "f1f3"
+   ],
+   "text": [
+    "Nếu Đỏ dùng chiếc ở nhà, Xe 8 bình 4 chiếu dọc. Xe 6 thoái 2, Xe đen ăn luôn, chẳng cần chạy.",
+    "Quên mất trên cột ấy có Xe đen đứng gác. Đỏ mất Xe, rồi bị chiếu bí ngược."
+   ],
+   "back": "Trước khi chiếu, nhìn dọc cả cột coi có ai đứng sẵn không. Về ván thật."
+  },
+  "41": {
+   "line": [
+    "b4d4",
+    "d9e9"
+   ],
+   "text": [
+    "Chiếu dọc thử, Xe 8 bình 6. Tướng 4 bình 5, Tướng đen lại chui vào giữa.",
+    "Đỏ vẫn hơn chút đỉnh, nhưng cái thang gãy rồi. Coi như phải chơi lại từ đầu."
+   ],
+   "back": "Chọn đúng Xe mà sai hướng thì cũng hụt. Quay về."
+  },
+  "49": {
+   "line": [
+    "g1b1",
+    "a2a8"
+   ],
+   "text": [
+    "Ham con mồi, Xe 3 bình 8, Đỏ ăn Xe đen. Xe 1 thoái 6, chiếc Xe đen kia ăn lại Xe đỏ trên cao.",
+    "Xe đổi Xe, Đỏ còn đúng một chiếc, hết song Xe. Máy chấm hòa."
+   ],
+   "back": "Con gà mái béo thật, mà đắt quá. Trở lại bàn chính."
+  },
+  "59": {
+   "line": [
+    "g8g0",
+    "f1f4"
+   ],
+   "text": [
+    "Nước này Đỏ đi chậm một nhịp, Xe 3 thoái 8 về nhà. Xe 6 thoái 3, Đen có thời gian giăng Xe ra giữ.",
+    "Vẫn còn thắng, nhưng xa hơn nhiều. Đang có đà thì đừng quay về cất đồ."
+   ],
+   "back": "Cứ chiếu tiếp cho xong. Về ván."
+  }
+ },
  "fen": "5k3/4a4/3R5/9/2b6/9/2R6/9/1r6r/2B1K4 w - - 0 1"
 }
