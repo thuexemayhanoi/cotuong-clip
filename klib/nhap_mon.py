@@ -43,6 +43,9 @@ PACE = .86                                   # đọc chậm hơn các Shorts kh
 GAP = 34                                     # phần dư tối đa rải vào cuối mỗi nhịp, để người mới kịp nhìn
 STEP = 18                                    # khung từ lúc nhấc quân tới lúc đặt xuống
 NAME = dict(k="TƯỚNG", a="SĨ", b="TƯỢNG", r="XE", n="MÃ", c="PHÁO", p="TỐT")
+HEAD = "CỜ TƯỚNG CHO NGƯỜI MỚI"               # dòng nhỏ góc phải; các hằng dưới đây loạt khác (klib.the_kho) đặt lại
+LO, HI = 165, 175                            # giới hạn cả clip, giây
+TAG, KIND, PLAYLIST = "nhap_mon", "YouTube Shorts · dạy cờ tướng cho người mới", "Học cờ tướng cho người mới"
 COLOR = dict(vang=(255, 207, 92), xanh=(112, 240, 212), do=(255, 90, 67))
 START = "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR"
 
@@ -411,7 +414,7 @@ def window(cam):
 
 def compose(e, S, total, subs):
     base = T.backdrop().copy()
-    tag = T.text(f"CỜ TƯỚNG CHO NGƯỜI MỚI  •  {e['so']}", 27, T.MUTED, T.SANS, 560, False)
+    tag = T.text(f"{HEAD}  •  {e['so']}", 27, T.MUTED, T.SANS, 560, False)
     T.paste(base, tag, 962 - tag[0].shape[1] / 2, 92)
     ember = T.Embers(int(e["id"][2:]) + 70)
     cams = [window(c) for c in camera(S)]
@@ -578,14 +581,14 @@ def build(code):
     video = folder / f"{code}.mp4"
     require(not video.exists(), ("Không ghi đè", video.name))
     S, total, _ = layout(e)
-    require(165 <= (total + I) / FPS <= 175, (code, "thời lượng", round((total + I) / FPS, 1)))
+    require(LO <= (total + I) / FPS <= HI, (code, "thời lượng", round((total + I) / FPS, 1)))
     subs = subtitles(S)
     body = np.repeat(audio(e, S, total)[:, None], 2, 1)
     pcm, wav = np.concatenate([brand_intro.matched(body), body]), folder / "tieng.wav"
     lufs = T.master(pcm, wav)
     cg = T.watermark()
     require(cg, "Thiếu copyright-owner.local.json")
-    raw = cg.register("nhap_mon:" + code)
+    raw = cg.register(f"{TAG}:{code}")
     mark = T.QuickMark(raw)
     tmp, only = folder / f"{code}.tam.mp4", folder / "than.mp4"
     p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
@@ -608,7 +611,7 @@ def build(code):
         lufs = T.master(pcm, wav, limit)
     only.unlink()
     wav.unlink()
-    proof = cg.seal(tmp, raw, "nhap_mon:" + code)
+    proof = cg.seal(tmp, raw, f"{TAG}:{code}")
     tmp.replace(video)
     cg.write_evidence(video, proof)
     thumb(e, folder / f"{code}.jpg")
@@ -624,10 +627,10 @@ def build(code):
 def write_seo(e, folder, total):
     s = e["seo"]
     sec = round((total + I) / FPS, 2)
-    seo = dict(code=e["id"], type="YouTube Shorts · dạy cờ tướng cho người mới", bai=e["so"], title=s["title"], title_length=len(s["title"]),
+    seo = dict(e.get("them", {}), code=e["id"], type=KIND, bai=e["so"], title=s["title"], title_length=len(s["title"]),
                title_options=s["title_options"], description=s["description"], primary_keyword=s["primary_keyword"], keywords=s["keywords"],
                keyword_data=s["keyword_data"], tags=s["tags"], hashtags=s["hashtags"], thumbnail_text=" ".join(e["bia"]["chu"]),
-               playlist="Học cờ tướng cho người mới", pinned_comment=s["pinned_comment"],
+               playlist=PLAYLIST, pinned_comment=s["pinned_comment"],
                metadata=dict(duration_seconds=sec, duration=f"{int(sec // 60):02d}:{int(sec % 60):02d}", resolution="1080x1920", fps=FPS, language="vi",
                              caption_language="vi", categoryId=27, category="Giáo dục", channel="Kỳ Đài Phong Vân (@kydaiphongvan)",
                              privacy="private", publish_at=s["publish_at"], timezone="Asia/Ho_Chi_Minh", made_for_kids=False,
@@ -664,7 +667,7 @@ def qa(code):
     v = next(s for s in meta["streams"] if s["codec_type"] == "video")
     a = next(s for s in meta["streams"] if s["codec_type"] == "audio")
     sec = float(meta["format"]["duration"])
-    require(165 <= sec <= 175 and (v["width"], v["height"], v["avg_frame_rate"], v["pix_fmt"]) == (W, H, "30/1", "yuv420p") and a["sample_rate"] == "48000",
+    require(LO <= sec <= HI and (v["width"], v["height"], v["avg_frame_rate"], v["pix_fmt"]) == (W, H, "30/1", "yuv420p") and a["sample_rate"] == "48000",
             (code, "quy cách", sec))
     tl = json.loads((folder / f"{code}.timeline.json").read_text())
     require(int(v["nb_frames"]) == tl["frames"], (code, "số khung"))
@@ -683,8 +686,7 @@ def qa(code):
     return r
 
 
-if __name__ == "__main__":
-    what, codes = sys.argv[1], sys.argv[2:]
+def main(what, codes):
     if what == "kiem":
         for e in lessons():
             print(e["id"], check(e), "nước đúng luật;", len(e["nhip"]), "nhịp;", sum(len(b["loi"].split()) for b in e["nhip"]), "từ")
@@ -701,3 +703,7 @@ if __name__ == "__main__":
     else:
         for c in codes:
             print(json.dumps(dict(dung=build, xem=sheet, qa=qa)[what](c), ensure_ascii=False), flush=True)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1], sys.argv[2:])

@@ -1,0 +1,3994 @@
+[
+ {
+  "id": "TK01",
+  "goc": "304",
+  "zh": "众星拱月",
+  "vi": "Chúng Tinh Củng Nguyệt",
+  "url": "43286",
+  "trich": 7,
+  "fen": "2ba2CN1/R8/5k3/8p/5r3/2p6/P1P5P/3CR4/4K4/5AB1c w - - 1 8",
+  "mate": 3,
+  "quan": 18,
+  "giai": [
+   {
+    "m": "a8f8",
+    "ten": "Xe 9 bình 4",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "2ba2CN1/R8/5k3/8p/5r3/2p6/P1P5P/3CR4/4K4/5AB1c w - - 1 8"
+   },
+   {
+    "m": "f7f8",
+    "ten": "Tướng 6 thoái 1",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 41,
+    "fen": "2ba2CN1/5R3/5k3/8p/5r3/2p6/P1P5P/3CR4/4K4/5AB1c b - - 2 8"
+   },
+   {
+    "m": "g9c9",
+    "ten": "Pháo 3 bình 7",
+    "an": "Tượng",
+    "chieu": true,
+    "dap": 1,
+    "fen": "2ba2CN1/5k3/9/8p/5r3/2p6/P1P5P/3CR4/4K4/5AB1c w - - 0 9"
+   },
+   {
+    "m": "f8f7",
+    "ten": "Tướng 6 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 37,
+    "fen": "2Ca3N1/5k3/9/8p/5r3/2p6/P1P5P/3CR4/4K4/5AB1c b - - 0 9"
+   },
+   {
+    "m": "e2e7",
+    "ten": "Xe 5 tiến 5",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "2Ca3N1/9/5k3/8p/5r3/2p6/P1P5P/3CR4/4K4/5AB1c w - - 1 10"
+   }
+  ],
+  "doa": "",
+  "dangchieu": false,
+  "khac": null,
+  "ban": {
+   "c9": "b",
+   "d9": "a",
+   "g9": "C",
+   "h9": "N",
+   "a8": "R",
+   "f7": "k",
+   "i6": "p",
+   "f5": "r",
+   "c4": "p",
+   "a3": "P",
+   "c3": "P",
+   "i3": "P",
+   "d2": "C",
+   "e2": "R",
+   "e1": "K",
+   "f0": "A",
+   "g0": "B",
+   "i0": "c"
+  },
+  "ban_cuoi": {
+   "c9": "C",
+   "d9": "a",
+   "h9": "N",
+   "e7": "R",
+   "f7": "k",
+   "i6": "p",
+   "f5": "r",
+   "c4": "p",
+   "a3": "P",
+   "c3": "P",
+   "i3": "P",
+   "d2": "C",
+   "e1": "K",
+   "f0": "A",
+   "g0": "B",
+   "i0": "c"
+  },
+  "doa_nuoc": ""
+ },
+ {
+  "id": "TK02",
+  "goc": "084",
+  "zh": "双蜓点水",
+  "vi": "Song Đình Điểm Thủy",
+  "url": "42892",
+  "trich": 0,
+  "fen": "1C3k3/1N2P4/1nN1b4/9/9/9/9/4p4/3p1p3/4K4 w - - 0 1",
+  "mate": 4,
+  "quan": 11,
+  "giai": [
+   {
+    "m": "c7d9",
+    "ten": "Mã 7 tiến 6",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "1C3k3/1N2P4/1nN1b4/9/9/9/9/4p4/3p1p3/4K4 w - - 0 1"
+   },
+   {
+    "m": "e7c9",
+    "ten": "Tượng 5 thoái 3",
+    "an": "",
+    "chieu": false,
+    "dap": 9,
+    "fen": "1C1N1k3/1N2P4/1n2b4/9/9/9/9/4p4/3p1p3/4K4 b - - 1 1"
+   },
+   {
+    "m": "e8f8",
+    "ten": "Tốt 5 bình 4",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "1CbN1k3/1N2P4/1n7/9/9/9/9/4p4/3p1p3/4K4 w - - 2 2"
+   },
+   {
+    "m": "f9e9",
+    "ten": "Tướng 6 bình 5",
+    "an": "",
+    "chieu": false,
+    "dap": 8,
+    "fen": "1CbN1k3/1N3P3/1n7/9/9/9/9/4p4/3p1p3/4K4 b - - 3 2"
+   },
+   {
+    "m": "d9c7",
+    "ten": "Mã 6 thoái 7",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "1CbNk4/1N3P3/1n7/9/9/9/9/4p4/3p1p3/4K4 w - - 4 3"
+   },
+   {
+    "m": "c9e7",
+    "ten": "Tượng 3 tiến 5",
+    "an": "",
+    "chieu": false,
+    "dap": 14,
+    "fen": "1Cb1k4/1N3P3/1nN6/9/9/9/9/4p4/3p1p3/4K4 b - - 5 3"
+   },
+   {
+    "m": "b8d7",
+    "ten": "Mã 8 thoái 6",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "1C2k4/1N3P3/1nN1b4/9/9/9/9/4p4/3p1p3/4K4 w - - 6 4"
+   }
+  ],
+  "doa": "Tốt 6 tiến 1 Tốt 6 bình 5",
+  "dangchieu": false,
+  "khac": [
+   [
+    "b8d9",
+    "mate",
+    -14
+   ],
+   [
+    "e8f8",
+    "mate",
+    -4
+   ],
+   [
+    "e8e9",
+    "mate",
+    -2
+   ]
+  ],
+  "ban": {
+   "b9": "C",
+   "f9": "k",
+   "b8": "N",
+   "e8": "P",
+   "b7": "n",
+   "c7": "N",
+   "e7": "b",
+   "e2": "p",
+   "d1": "p",
+   "f1": "p",
+   "e0": "K"
+  },
+  "ban_cuoi": {
+   "b9": "C",
+   "e9": "k",
+   "f8": "P",
+   "b7": "n",
+   "c7": "N",
+   "d7": "N",
+   "e7": "b",
+   "e2": "p",
+   "d1": "p",
+   "f1": "p",
+   "e0": "K"
+  },
+  "doa_nuoc": "f1f0"
+ },
+ {
+  "id": "TK03",
+  "goc": "265",
+  "zh": "入穴取虎",
+  "vi": "Nhập Huyệt Thủ Hổ",
+  "url": "42977",
+  "trich": 0,
+  "fen": "3k1a3/9/3a5/3rRN2C/9/9/9/6n2/5r3/4K4 w - - 0 1",
+  "mate": 4,
+  "quan": 10,
+  "giai": [
+   {
+    "m": "e6e9",
+    "ten": "Xe 5 tiến 3",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3k1a3/9/3a5/3rRN2C/9/9/9/6n2/5r3/4K4 w - - 0 1"
+   },
+   {
+    "m": "d9d8",
+    "ten": "Tướng 4 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 33,
+    "fen": "3kRa3/9/3a5/3r1N2C/9/9/9/6n2/5r3/4K4 b - - 1 1"
+   },
+   {
+    "m": "e9d9",
+    "ten": "Xe 5 bình 6",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "4Ra3/3k5/3a5/3r1N2C/9/9/9/6n2/5r3/4K4 w - - 2 2"
+   },
+   {
+    "m": "d8d9",
+    "ten": "Tướng 4 thoái 1",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 20,
+    "fen": "3R1a3/3k5/3a5/3r1N2C/9/9/9/6n2/5r3/4K4 b - - 3 2"
+   },
+   {
+    "m": "i6d6",
+    "ten": "Pháo 1 bình 6",
+    "an": "Xe",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3k1a3/9/3a5/3r1N2C/9/9/9/6n2/5r3/4K4 w - - 0 3"
+   },
+   {
+    "m": "d7e8",
+    "ten": "Sĩ 4 thoái 5",
+    "an": "",
+    "chieu": false,
+    "dap": 21,
+    "fen": "3k1a3/9/3a5/3C1N3/9/9/9/6n2/5r3/4K4 b - - 0 3"
+   },
+   {
+    "m": "f6d7",
+    "ten": "Mã 4 tiến 6",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "3k1a3/4a4/9/3C1N3/9/9/9/6n2/5r3/4K4 w - - 1 4"
+   }
+  ],
+  "doa": "Xe 6 tiến 1",
+  "dangchieu": false,
+  "khac": [
+   [
+    "i6i9",
+    "mate",
+    -4
+   ],
+   [
+    "e6e1",
+    "mate",
+    -1
+   ],
+   [
+    "e6e2",
+    "mate",
+    -1
+   ]
+  ],
+  "ban": {
+   "d9": "k",
+   "f9": "a",
+   "d7": "a",
+   "d6": "r",
+   "e6": "R",
+   "f6": "N",
+   "i6": "C",
+   "g2": "n",
+   "f1": "r",
+   "e0": "K"
+  },
+  "ban_cuoi": {
+   "d9": "k",
+   "f9": "a",
+   "e8": "a",
+   "d7": "N",
+   "d6": "C",
+   "g2": "n",
+   "f1": "r",
+   "e0": "K"
+  },
+  "doa_nuoc": "f1f0"
+ },
+ {
+  "id": "TK04",
+  "goc": "LK1",
+  "zh": "深入其阻",
+  "vi": "Thâm Nhập Kỳ Trở",
+  "url": "42449",
+  "trich": 0,
+  "fen": "3k5/4R4/4N1r2/9/9/2N5C/9/9/3r1p3/4K4 w - - 0 1",
+  "mate": 4,
+  "quan": 9,
+  "giai": [
+   {
+    "m": "e8e9",
+    "ten": "Xe 5 tiến 1",
+    "an": "",
+    "chieu": true,
+    "dap": 2,
+    "fen": "3k5/4R4/4N1r2/9/9/2N5C/9/9/3r1p3/4K4 w - - 0 1"
+   },
+   {
+    "m": "d9d8",
+    "ten": "Tướng 4 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 39,
+    "fen": "3kR4/9/4N1r2/9/9/2N5C/9/9/3r1p3/4K4 b - - 1 1"
+   },
+   {
+    "m": "e9d9",
+    "ten": "Xe 5 bình 6",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "4R4/3k5/4N1r2/9/9/2N5C/9/9/3r1p3/4K4 w - - 2 2"
+   },
+   {
+    "m": "d8e8",
+    "ten": "Tướng 4 bình 5",
+    "an": "",
+    "chieu": false,
+    "dap": 38,
+    "fen": "3R5/3k5/4N1r2/9/9/2N5C/9/9/3r1p3/4K4 b - - 3 2"
+   },
+   {
+    "m": "i4e4",
+    "ten": "Pháo 1 bình 5",
+    "an": "",
+    "chieu": true,
+    "dap": 2,
+    "fen": "3R5/4k4/4N1r2/9/9/2N5C/9/9/3r1p3/4K4 w - - 4 3"
+   },
+   {
+    "m": "e8e7",
+    "ten": "Tướng 5 tiến 1",
+    "an": "Mã",
+    "chieu": false,
+    "dap": 29,
+    "fen": "3R5/4k4/4N1r2/9/9/2N1C4/9/9/3r1p3/4K4 b - - 5 3"
+   },
+   {
+    "m": "c4e5",
+    "ten": "Mã 7 tiến 5",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "3R5/9/4k1r2/9/9/2N1C4/9/9/3r1p3/4K4 w - - 0 4"
+   }
+  ],
+  "doa": "Xe 4 tiến 1 Xe 4 bình 5",
+  "dangchieu": false,
+  "khac": [
+   [
+    "e8d8",
+    "mate",
+    6
+   ],
+   [
+    "e8a8",
+    "mate",
+    -2
+   ],
+   [
+    "e8b8",
+    "mate",
+    -2
+   ]
+  ],
+  "ban": {
+   "d9": "k",
+   "e8": "R",
+   "e7": "N",
+   "g7": "r",
+   "c4": "N",
+   "i4": "C",
+   "d1": "r",
+   "f1": "p",
+   "e0": "K"
+  },
+  "ban_cuoi": {
+   "d9": "R",
+   "e7": "k",
+   "g7": "r",
+   "e5": "N",
+   "e4": "C",
+   "d1": "r",
+   "f1": "p",
+   "e0": "K"
+  },
+  "doa_nuoc": "d1d0"
+ },
+ {
+  "id": "TK05",
+  "goc": "236",
+  "zh": "怀春育孕",
+  "vi": "Hoài Xuân Dục Dựng",
+  "url": "42948",
+  "trich": 0,
+  "fen": "2b1k1b2/3Ra4/2r2a2r/6R2/4P4/7C1/9/9/4p4/5K3 w - - 0 1",
+  "mate": 4,
+  "quan": 13,
+  "giai": [
+   {
+    "m": "h4h9",
+    "ten": "Pháo 2 tiến 5",
+    "an": "",
+    "chieu": true,
+    "dap": 2,
+    "fen": "2b1k1b2/3Ra4/2r2a2r/6R2/4P4/7C1/9/9/4p4/5K3 w - - 0 1"
+   },
+   {
+    "m": "g9e7",
+    "ten": "Tượng 7 tiến 5",
+    "an": "",
+    "chieu": false,
+    "dap": 46,
+    "fen": "2b1k1bC1/3Ra4/2r2a2r/6R2/4P4/9/9/9/4p4/5K3 b - - 1 1"
+   },
+   {
+    "m": "g6g9",
+    "ten": "Xe 3 tiến 3",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "2b1k2C1/3Ra4/2r1ba2r/6R2/4P4/9/9/9/4p4/5K3 w - - 2 2"
+   },
+   {
+    "m": "e8f9",
+    "ten": "Sĩ 5 thoái 6",
+    "an": "",
+    "chieu": false,
+    "dap": 41,
+    "fen": "2b1k1RC1/3Ra4/2r1ba2r/9/4P4/9/9/9/4p4/5K3 b - - 3 2"
+   },
+   {
+    "m": "d8e8",
+    "ten": "Xe 6 bình 5",
+    "an": "",
+    "chieu": true,
+    "dap": 3,
+    "fen": "2b1kaRC1/3R5/2r1ba2r/9/4P4/9/9/9/4p4/5K3 w - - 4 3"
+   },
+   {
+    "m": "f7e8",
+    "ten": "Sĩ trước thoái 5",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 24,
+    "fen": "2b1kaRC1/4R4/2r1ba2r/9/4P4/9/9/9/4p4/5K3 b - - 5 3"
+   },
+   {
+    "m": "g9f9",
+    "ten": "Xe 3 bình 4",
+    "an": "Sĩ",
+    "chieu": true,
+    "dap": 0,
+    "fen": "2b1kaRC1/4a4/2r1b3r/9/4P4/9/9/9/4p4/5K3 w - - 0 4"
+   }
+  ],
+  "doa": "",
+  "dangchieu": false,
+  "khac": [
+   [
+    "g6g9",
+    "mate",
+    -13
+   ],
+   [
+    "d8e8",
+    "mate",
+    -11
+   ],
+   [
+    "h4h0",
+    "mate",
+    -7
+   ]
+  ],
+  "ban": {
+   "c9": "b",
+   "e9": "k",
+   "g9": "b",
+   "d8": "R",
+   "e8": "a",
+   "c7": "r",
+   "f7": "a",
+   "i7": "r",
+   "g6": "R",
+   "e5": "P",
+   "h4": "C",
+   "e1": "p",
+   "f0": "K"
+  },
+  "ban_cuoi": {
+   "c9": "b",
+   "e9": "k",
+   "f9": "R",
+   "h9": "C",
+   "e8": "a",
+   "c7": "r",
+   "e7": "b",
+   "i7": "r",
+   "e5": "P",
+   "e1": "p",
+   "f0": "K"
+  },
+  "doa_nuoc": ""
+ },
+ {
+  "id": "TK06",
+  "goc": "275",
+  "zh": "路车乘马",
+  "vi": "Lộ Xa Thừa Mã",
+  "url": "42987",
+  "trich": 0,
+  "fen": "1c1k5/4R4/4N4/4rC3/9/6Rr1/9/6C2/4p4/5K3 w - - 0 1",
+  "mate": 4,
+  "quan": 11,
+  "giai": [
+   {
+    "m": "e8d8",
+    "ten": "Xe 5 bình 6",
+    "an": "",
+    "chieu": true,
+    "dap": 2,
+    "fen": "1c1k5/4R4/4N4/4rC3/9/6Rr1/9/6C2/4p4/5K3 w - - 0 1"
+   },
+   {
+    "m": "d9d8",
+    "ten": "Tướng 4 tiến 1",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 41,
+    "fen": "1c1k5/3R5/4N4/4rC3/9/6Rr1/9/6C2/4p4/5K3 b - - 1 1"
+   },
+   {
+    "m": "g4g8",
+    "ten": "Xe 3 tiến 4",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "1c7/3k5/4N4/4rC3/9/6Rr1/9/6C2/4p4/5K3 w - - 0 2"
+   },
+   {
+    "m": "d8d7",
+    "ten": "Tướng 4 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 43,
+    "fen": "1c7/3k2R2/4N4/4rC3/9/7r1/9/6C2/4p4/5K3 b - - 1 2"
+   },
+   {
+    "m": "g2g7",
+    "ten": "Pháo 3 tiến 5",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "1c7/6R2/3kN4/4rC3/9/7r1/9/6C2/4p4/5K3 w - - 2 3"
+   },
+   {
+    "m": "d7e7",
+    "ten": "Tướng 4 bình 5",
+    "an": "Mã",
+    "chieu": false,
+    "dap": 30,
+    "fen": "1c7/6R2/3kN1C2/4rC3/9/7r1/9/9/4p4/5K3 b - - 3 3"
+   },
+   {
+    "m": "f6f7",
+    "ten": "Pháo 4 tiến 1",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "1c7/6R2/4k1C2/4rC3/9/7r1/9/9/4p4/5K3 w - - 0 4"
+   }
+  ],
+  "doa": "",
+  "dangchieu": false,
+  "khac": [
+   [
+    "e8b8",
+    "mate",
+    8
+   ],
+   [
+    "e8c8",
+    "mate",
+    9
+   ],
+   [
+    "e8h8",
+    "mate",
+    9
+   ]
+  ],
+  "ban": {
+   "b9": "c",
+   "d9": "k",
+   "e8": "R",
+   "e7": "N",
+   "e6": "r",
+   "f6": "C",
+   "g4": "R",
+   "h4": "r",
+   "g2": "C",
+   "e1": "p",
+   "f0": "K"
+  },
+  "ban_cuoi": {
+   "b9": "c",
+   "g8": "R",
+   "e7": "k",
+   "f7": "C",
+   "g7": "C",
+   "e6": "r",
+   "h4": "r",
+   "e1": "p",
+   "f0": "K"
+  },
+  "doa_nuoc": ""
+ },
+ {
+  "id": "TK07",
+  "goc": "323",
+  "zh": "临难忘躯",
+  "vi": "Lâm Nạn Vong Khu",
+  "url": "43305",
+  "trich": 0,
+  "fen": "3ak4/3RaP1N1/5c1Cc/9/1rb6/9/9/5C3/1p2r1p2/3K5 w - - 0 1",
+  "mate": 4,
+  "quan": 16,
+  "giai": [
+   {
+    "m": "h7h1",
+    "ten": "Pháo 2 thoái 6",
+    "an": "",
+    "chieu": false,
+    "dap": 50,
+    "fen": "3ak4/3RaP1N1/5c1Cc/9/1rb6/9/9/5C3/1p2r1p2/3K5 w - - 0 1"
+   },
+   {
+    "m": "e1e0",
+    "ten": "Xe 5 tiến 1",
+    "an": "",
+    "chieu": true,
+    "dap": 2,
+    "fen": "3ak4/3RaP1N1/5c2c/9/1rb6/9/9/5C3/1p2r1pC1/3K5 b - - 1 1"
+   },
+   {
+    "m": "d0e0",
+    "ten": "Tướng 6 bình 5",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 38,
+    "fen": "3ak4/3RaP1N1/5c2c/9/1rb6/9/9/5C3/1p4pC1/3Kr4 w - - 2 2"
+   },
+   {
+    "m": "c5e7",
+    "ten": "Tượng 3 thoái 5",
+    "an": "",
+    "chieu": false,
+    "dap": 45,
+    "fen": "3ak4/3RaP1N1/5c2c/9/1rb6/9/9/5C3/1p4pC1/4K4 b - - 0 2"
+   },
+   {
+    "m": "f8f9",
+    "ten": "Tốt 4 tiến 1",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3ak4/3RaP1N1/4bc2c/9/1r7/9/9/5C3/1p4pC1/4K4 w - - 1 3"
+   },
+   {
+    "m": "e8f9",
+    "ten": "Sĩ 5 thoái 6",
+    "an": "Tốt",
+    "chieu": false,
+    "dap": 45,
+    "fen": "3akP3/3Ra2N1/4bc2c/9/1r7/9/9/5C3/1p4pC1/4K4 b - - 2 3"
+   },
+   {
+    "m": "h8f7",
+    "ten": "Mã 2 thoái 4",
+    "an": "Pháo",
+    "chieu": true,
+    "dap": 0,
+    "fen": "3aka3/3R3N1/4bc2c/9/1r7/9/9/5C3/1p4pC1/4K4 w - - 0 4"
+   }
+  ],
+  "doa": "",
+  "dangchieu": false,
+  "khac": [
+   [
+    "f2g2",
+    "mate",
+    6
+   ],
+   [
+    "f2i2",
+    "cp",
+    1297
+   ],
+   [
+    "f2a2",
+    "cp",
+    769
+   ]
+  ],
+  "ban": {
+   "d9": "a",
+   "e9": "k",
+   "d8": "R",
+   "e8": "a",
+   "f8": "P",
+   "h8": "N",
+   "f7": "c",
+   "h7": "C",
+   "i7": "c",
+   "b5": "r",
+   "c5": "b",
+   "f2": "C",
+   "b1": "p",
+   "e1": "r",
+   "g1": "p",
+   "d0": "K"
+  },
+  "ban_cuoi": {
+   "d9": "a",
+   "e9": "k",
+   "f9": "a",
+   "d8": "R",
+   "e7": "b",
+   "f7": "N",
+   "i7": "c",
+   "b5": "r",
+   "f2": "C",
+   "b1": "p",
+   "g1": "p",
+   "h1": "C",
+   "e0": "K"
+  },
+  "doa_nuoc": ""
+ },
+ {
+  "id": "TK08",
+  "goc": "284",
+  "zh": "一骑困魏",
+  "vi": "Nhất Kỵ Khốn Ngụy",
+  "url": "42996",
+  "trich": 0,
+  "fen": "r4k3/4a1P2/1n3a3/4N4/9/9/9/4C4/4p4/2BK5 w - - 0 1",
+  "mate": 4,
+  "quan": 11,
+  "giai": [
+   {
+    "m": "g8f8",
+    "ten": "Tốt 3 bình 4",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "r4k3/4a1P2/1n3a3/4N4/9/9/9/4C4/4p4/2BK5 w - - 0 1"
+   },
+   {
+    "m": "f9e9",
+    "ten": "Tướng 6 bình 5",
+    "an": "",
+    "chieu": false,
+    "dap": 23,
+    "fen": "r4k3/4aP3/1n3a3/4N4/9/9/9/4C4/4p4/2BK5 b - - 1 1"
+   },
+   {
+    "m": "f8f9",
+    "ten": "Tốt 4 tiến 1",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "r3k4/4aP3/1n3a3/4N4/9/9/9/4C4/4p4/2BK5 w - - 2 2"
+   },
+   {
+    "m": "e9f9",
+    "ten": "Tướng 5 bình 6",
+    "an": "Tốt",
+    "chieu": false,
+    "dap": 21,
+    "fen": "r3kP3/4a4/1n3a3/4N4/9/9/9/4C4/4p4/2BK5 b - - 3 2"
+   },
+   {
+    "m": "e6g7",
+    "ten": "Mã 5 tiến 3",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "r4k3/4a4/1n3a3/4N4/9/9/9/4C4/4p4/2BK5 w - - 0 3"
+   },
+   {
+    "m": "f9f8",
+    "ten": "Tướng 6 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 20,
+    "fen": "r4k3/4a4/1n3aN2/9/9/9/9/4C4/4p4/2BK5 b - - 1 3"
+   },
+   {
+    "m": "e2f2",
+    "ten": "Pháo 5 bình 4",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "r8/4ak3/1n3aN2/9/9/9/9/4C4/4p4/2BK5 w - - 2 4"
+   }
+  ],
+  "doa": "",
+  "dangchieu": false,
+  "khac": [
+   [
+    "g8f8",
+    "mate",
+    4
+   ],
+   [
+    "e6d8",
+    "mate",
+    6
+   ],
+   [
+    "e6d4",
+    "cp",
+    -955
+   ]
+  ],
+  "ban": {
+   "a9": "r",
+   "f9": "k",
+   "e8": "a",
+   "g8": "P",
+   "b7": "n",
+   "f7": "a",
+   "e6": "N",
+   "e2": "C",
+   "e1": "p",
+   "c0": "B",
+   "d0": "K"
+  },
+  "ban_cuoi": {
+   "a9": "r",
+   "e8": "a",
+   "f8": "k",
+   "b7": "n",
+   "f7": "a",
+   "g7": "N",
+   "f2": "C",
+   "e1": "p",
+   "c0": "B",
+   "d0": "K"
+  },
+  "doa_nuoc": ""
+ },
+ {
+  "id": "TK09",
+  "goc": "039",
+  "zh": "博望烧屯",
+  "vi": "Bác Vọng Thiêu Đồn",
+  "url": "42847",
+  "trich": 0,
+  "fen": "2bak1b2/4aR2C/6N1n/9/9/9/5c3/4BC3/3p1r1n1/4K2c1 w - - 0 1",
+  "mate": 4,
+  "quan": 17,
+  "giai": [
+   {
+    "m": "i8i9",
+    "ten": "Pháo 1 tiến 1",
+    "an": "",
+    "chieu": true,
+    "dap": 2,
+    "fen": "2bak1b2/4aR2C/6N1n/9/9/9/5c3/4BC3/3p1r1n1/4K2c1 w - - 0 1"
+   },
+   {
+    "m": "i7h9",
+    "ten": "Mã 9 thoái 8",
+    "an": "",
+    "chieu": false,
+    "dap": 32,
+    "fen": "2bak1b1C/4aR3/6N1n/9/9/9/5c3/4BC3/3p1r1n1/4K2c1 b - - 1 1"
+   },
+   {
+    "m": "f8f9",
+    "ten": "Xe 4 tiến 1",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "2bak1bnC/4aR3/6N2/9/9/9/5c3/4BC3/3p1r1n1/4K2c1 w - - 2 2"
+   },
+   {
+    "m": "e8f9",
+    "ten": "Sĩ 5 thoái 6",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 22,
+    "fen": "2bakRbnC/4a4/6N2/9/9/9/5c3/4BC3/3p1r1n1/4K2c1 b - - 3 2"
+   },
+   {
+    "m": "i9g9",
+    "ten": "Pháo 1 bình 3",
+    "an": "Tượng",
+    "chieu": true,
+    "dap": 1,
+    "fen": "2bakabnC/9/6N2/9/9/9/5c3/4BC3/3p1r1n1/4K2c1 w - - 0 3"
+   },
+   {
+    "m": "f9e8",
+    "ten": "Sĩ 6 tiến 5",
+    "an": "",
+    "chieu": false,
+    "dap": 15,
+    "fen": "2bakaCn1/9/6N2/9/9/9/5c3/4BC3/3p1r1n1/4K2c1 b - - 0 3"
+   },
+   {
+    "m": "g7f9",
+    "ten": "Mã 3 tiến 4",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "2bak1Cn1/4a4/6N2/9/9/9/5c3/4BC3/3p1r1n1/4K2c1 w - - 1 4"
+   }
+  ],
+  "doa": "Xe 6 tiến 1 Xe 6 bình 5",
+  "dangchieu": false,
+  "khac": [
+   [
+    "f8e8",
+    "mate",
+    -3
+   ],
+   [
+    "f8f9",
+    "mate",
+    -2
+   ],
+   [
+    "f8f3",
+    "mate",
+    -1
+   ]
+  ],
+  "ban": {
+   "c9": "b",
+   "d9": "a",
+   "e9": "k",
+   "g9": "b",
+   "e8": "a",
+   "f8": "R",
+   "i8": "C",
+   "g7": "N",
+   "i7": "n",
+   "f3": "c",
+   "e2": "B",
+   "f2": "C",
+   "d1": "p",
+   "f1": "r",
+   "h1": "n",
+   "e0": "K",
+   "h0": "c"
+  },
+  "ban_cuoi": {
+   "c9": "b",
+   "d9": "a",
+   "e9": "k",
+   "f9": "N",
+   "g9": "C",
+   "h9": "n",
+   "e8": "a",
+   "f3": "c",
+   "e2": "B",
+   "f2": "C",
+   "d1": "p",
+   "f1": "r",
+   "h1": "n",
+   "e0": "K",
+   "h0": "c"
+  },
+  "doa_nuoc": "f1f0"
+ },
+ {
+  "id": "TK10",
+  "goc": "295",
+  "zh": "绕江撒网",
+  "vi": "Nhiễu Giang Tát Võng",
+  "url": "43277",
+  "trich": 7,
+  "fen": "2C6/4ak3/2N2aR1b/4P4/2b6/6B2/8P/5p3/4K4/6c2 w - - 1 8",
+  "mate": 4,
+  "quan": 14,
+  "giai": [
+   {
+    "m": "g7h7",
+    "ten": "Xe 3 bình 2",
+    "an": "",
+    "chieu": false,
+    "dap": 22,
+    "fen": "2C6/4ak3/2N2aR1b/4P4/2b6/6B2/8P/5p3/4K4/6c2 w - - 1 8"
+   },
+   {
+    "m": "f2f1",
+    "ten": "Tốt 6 tiến 1",
+    "an": "",
+    "chieu": true,
+    "dap": 4,
+    "fen": "2C6/4ak3/2N2a1Rb/4P4/2b6/6B2/8P/5p3/4K4/6c2 b - - 2 8"
+   },
+   {
+    "m": "e1f1",
+    "ten": "Tướng 5 bình 4",
+    "an": "Tốt",
+    "chieu": false,
+    "dap": 19,
+    "fen": "2C6/4ak3/2N2a1Rb/4P4/2b6/6B2/8P/9/4Kp3/6c2 w - - 3 9"
+   },
+   {
+    "m": "e8d7",
+    "ten": "Sĩ 5 tiến 4",
+    "an": "",
+    "chieu": false,
+    "dap": 37,
+    "fen": "2C6/4ak3/2N2a1Rb/4P4/2b6/6B2/8P/9/5K3/6c2 b - - 0 9"
+   },
+   {
+    "m": "h7h8",
+    "ten": "Xe 2 tiến 1",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "2C6/5k3/2Na1a1Rb/4P4/2b6/6B2/8P/9/5K3/6c2 w - - 1 10"
+   },
+   {
+    "m": "f8f9",
+    "ten": "Tướng 6 thoái 1",
+    "an": "",
+    "chieu": false,
+    "dap": 38,
+    "fen": "2C6/5k1R1/2Na1a2b/4P4/2b6/6B2/8P/9/5K3/6c2 b - - 2 10"
+   },
+   {
+    "m": "c7d9",
+    "ten": "Mã 7 tiến 6",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "2C2k3/7R1/2Na1a2b/4P4/2b6/6B2/8P/9/5K3/6c2 w - - 3 11"
+   }
+  ],
+  "doa": "",
+  "dangchieu": false,
+  "khac": null,
+  "ban": {
+   "c9": "C",
+   "e8": "a",
+   "f8": "k",
+   "c7": "N",
+   "f7": "a",
+   "g7": "R",
+   "i7": "b",
+   "e6": "P",
+   "c5": "b",
+   "g4": "B",
+   "i3": "P",
+   "f2": "p",
+   "e1": "K",
+   "g0": "c"
+  },
+  "ban_cuoi": {
+   "c9": "C",
+   "d9": "N",
+   "f9": "k",
+   "h8": "R",
+   "d7": "a",
+   "f7": "a",
+   "i7": "b",
+   "e6": "P",
+   "c5": "b",
+   "g4": "B",
+   "i3": "P",
+   "f1": "K",
+   "g0": "c"
+  },
+  "doa_nuoc": ""
+ },
+ {
+  "id": "TK11",
+  "goc": "075",
+  "zh": "豪帅心服",
+  "vi": "Hào Soái Tâm Phục",
+  "url": "42883",
+  "trich": 0,
+  "fen": "4rc3/4ak3/9/9/9/9/9/2R6/3pA4/cr1AKC3 w - - 0 1",
+  "mate": 5,
+  "quan": 12,
+  "giai": [
+   {
+    "m": "c2f2",
+    "ten": "Xe 7 bình 4",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "4rc3/4ak3/9/9/9/9/9/2R6/3pA4/cr1AKC3 w - - 0 1"
+   },
+   {
+    "m": "e8f7",
+    "ten": "Sĩ 5 tiến 6",
+    "an": "",
+    "chieu": false,
+    "dap": 19,
+    "fen": "4rc3/4ak3/9/9/9/9/9/5R3/3pA4/cr1AKC3 b - - 1 1"
+   },
+   {
+    "m": "f2e2",
+    "ten": "Xe 4 bình 5",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "4rc3/5k3/5a3/9/9/9/9/5R3/3pA4/cr1AKC3 w - - 2 2"
+   },
+   {
+    "m": "f7e8",
+    "ten": "Sĩ 6 thoái 5",
+    "an": "",
+    "chieu": false,
+    "dap": 27,
+    "fen": "4rc3/5k3/5a3/9/9/9/9/4R4/3pA4/cr1AKC3 b - - 3 2"
+   },
+   {
+    "m": "e1f2",
+    "ten": "Sĩ 5 tiến 4",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "4rc3/4ak3/9/9/9/9/9/4R4/3pA4/cr1AKC3 w - - 4 3"
+   },
+   {
+    "m": "e8f7",
+    "ten": "Sĩ 5 tiến 6",
+    "an": "",
+    "chieu": false,
+    "dap": 14,
+    "fen": "4rc3/4ak3/9/9/9/9/9/4RA3/3p5/cr1AKC3 b - - 5 3"
+   },
+   {
+    "m": "e2e8",
+    "ten": "Xe 5 tiến 6",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "4rc3/5k3/5a3/9/9/9/9/4RA3/3p5/cr1AKC3 w - - 6 4"
+   },
+   {
+    "m": "e9e8",
+    "ten": "Xe 5 tiến 1",
+    "an": "Xe",
+    "chieu": true,
+    "dap": 1,
+    "fen": "4rc3/4Rk3/5a3/9/9/9/9/5A3/3p5/cr1AKC3 b - - 7 4"
+   },
+   {
+    "m": "f2e1",
+    "ten": "Sĩ 4 thoái 5",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "5c3/4rk3/5a3/9/9/9/9/5A3/3p5/cr1AKC3 w - - 0 5"
+   }
+  ],
+  "doa": "Xe 2 bình 4",
+  "dangchieu": false,
+  "khac": [
+   [
+    "e1f2",
+    "mate",
+    -8
+   ],
+   [
+    "f0f2",
+    "mate",
+    -1
+   ],
+   [
+    "f0f4",
+    "mate",
+    -1
+   ]
+  ],
+  "ban": {
+   "e9": "r",
+   "f9": "c",
+   "e8": "a",
+   "f8": "k",
+   "c2": "R",
+   "d1": "p",
+   "e1": "A",
+   "a0": "c",
+   "b0": "r",
+   "d0": "A",
+   "e0": "K",
+   "f0": "C"
+  },
+  "ban_cuoi": {
+   "f9": "c",
+   "e8": "r",
+   "f8": "k",
+   "f7": "a",
+   "d1": "p",
+   "e1": "A",
+   "a0": "c",
+   "b0": "r",
+   "d0": "A",
+   "e0": "K",
+   "f0": "C"
+  },
+  "doa_nuoc": "b0d0"
+ },
+ {
+  "id": "TK12",
+  "goc": "LK2",
+  "zh": "回风舞雪",
+  "vi": "Hồi Phong Vũ Tuyết",
+  "url": "42377",
+  "trich": 0,
+  "fen": "2bak4/2R6/4b4/5N3/4pC3/9/9/9/4p2r1/3p1K3 w - - 0 1",
+  "mate": 5,
+  "quan": 12,
+  "giai": [
+   {
+    "m": "f6g8",
+    "ten": "Mã 4 tiến 3",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "2bak4/2R6/4b4/5N3/4pC3/9/9/9/4p2r1/3p1K3 w - - 0 1"
+   },
+   {
+    "m": "e9f9",
+    "ten": "Tướng 5 bình 6",
+    "an": "",
+    "chieu": false,
+    "dap": 27,
+    "fen": "2bak4/2R3N2/4b4/9/4pC3/9/9/9/4p2r1/3p1K3 b - - 1 1"
+   },
+   {
+    "m": "c8f8",
+    "ten": "Xe 7 bình 4",
+    "an": "",
+    "chieu": true,
+    "dap": 2,
+    "fen": "2ba1k3/2R3N2/4b4/9/4pC3/9/9/9/4p2r1/3p1K3 w - - 2 2"
+   },
+   {
+    "m": "f9e9",
+    "ten": "Tướng 6 bình 5",
+    "an": "",
+    "chieu": false,
+    "dap": 21,
+    "fen": "2ba1k3/5RN2/4b4/9/4pC3/9/9/9/4p2r1/3p1K3 b - - 3 2"
+   },
+   {
+    "m": "f8d8",
+    "ten": "Xe 4 bình 6",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "2bak4/5RN2/4b4/9/4pC3/9/9/9/4p2r1/3p1K3 w - - 4 3"
+   },
+   {
+    "m": "e9f9",
+    "ten": "Tướng 5 bình 6",
+    "an": "",
+    "chieu": false,
+    "dap": 27,
+    "fen": "2bak4/3R2N2/4b4/9/4pC3/9/9/9/4p2r1/3p1K3 b - - 5 3"
+   },
+   {
+    "m": "d8d9",
+    "ten": "Xe 6 tiến 1",
+    "an": "Sĩ",
+    "chieu": true,
+    "dap": 1,
+    "fen": "2ba1k3/3R2N2/4b4/9/4pC3/9/9/9/4p2r1/3p1K3 w - - 6 4"
+   },
+   {
+    "m": "f9f8",
+    "ten": "Tướng 6 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 25,
+    "fen": "2bR1k3/6N2/4b4/9/4pC3/9/9/9/4p2r1/3p1K3 b - - 0 4"
+   },
+   {
+    "m": "g8f6",
+    "ten": "Mã 3 thoái 4",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "2bR5/5kN2/4b4/9/4pC3/9/9/9/4p2r1/3p1K3 w - - 1 5"
+   }
+  ],
+  "doa": "Xe 8 tiến 1 Xe 8 bình 6",
+  "dangchieu": false,
+  "khac": [
+   [
+    "c8e8",
+    "mate",
+    -3
+   ],
+   [
+    "f6d7",
+    "mate",
+    -3
+   ],
+   [
+    "c8c0",
+    "mate",
+    -1
+   ]
+  ],
+  "ban": {
+   "c9": "b",
+   "d9": "a",
+   "e9": "k",
+   "c8": "R",
+   "e7": "b",
+   "f6": "N",
+   "e5": "p",
+   "f5": "C",
+   "e1": "p",
+   "h1": "r",
+   "d0": "p",
+   "f0": "K"
+  },
+  "ban_cuoi": {
+   "c9": "b",
+   "d9": "R",
+   "f8": "k",
+   "e7": "b",
+   "f6": "N",
+   "e5": "p",
+   "f5": "C",
+   "e1": "p",
+   "h1": "r",
+   "d0": "p",
+   "f0": "K"
+  },
+  "doa_nuoc": "h1h0"
+ },
+ {
+  "id": "TK13",
+  "goc": "167",
+  "zh": "功成略地",
+  "vi": "Công Thành Lược Địa",
+  "url": "43072",
+  "trich": 0,
+  "fen": "2b1ka3/1R2a1P2/4b4/5R2C/4N4/4n4/9/4p4/1r5r1/4K4 w - - 0 1",
+  "mate": 5,
+  "quan": 15,
+  "giai": [
+   {
+    "m": "i6i9",
+    "ten": "Pháo 1 tiến 3",
+    "an": "",
+    "chieu": true,
+    "dap": 2,
+    "fen": "2b1ka3/1R2a1P2/4b4/5R2C/4N4/4n4/9/4p4/1r5r1/4K4 w - - 0 1"
+   },
+   {
+    "m": "h1h9",
+    "ten": "Xe 8 thoái 8",
+    "an": "",
+    "chieu": false,
+    "dap": 50,
+    "fen": "2b1ka2C/1R2a1P2/4b4/5R3/4N4/4n4/9/4p4/1r5r1/4K4 b - - 1 1"
+   },
+   {
+    "m": "b8e8",
+    "ten": "Xe 8 bình 5",
+    "an": "Sĩ",
+    "chieu": true,
+    "dap": 2,
+    "fen": "2b1ka1rC/1R2a1P2/4b4/5R3/4N4/4n4/9/4p4/1r7/4K4 w - - 2 2"
+   },
+   {
+    "m": "e9e8",
+    "ten": "Tướng 5 tiến 1",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 38,
+    "fen": "2b1ka1rC/4R1P2/4b4/5R3/4N4/4n4/9/4p4/1r7/4K4 b - - 0 2"
+   },
+   {
+    "m": "f6f8",
+    "ten": "Xe 4 tiến 2",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "2b2a1rC/4k1P2/4b4/5R3/4N4/4n4/9/4p4/1r7/4K4 w - - 0 3"
+   },
+   {
+    "m": "e8e9",
+    "ten": "Tướng 5 thoái 1",
+    "an": "",
+    "chieu": false,
+    "dap": 34,
+    "fen": "2b2a1rC/4kRP2/4b4/9/4N4/4n4/9/4p4/1r7/4K4 b - - 1 3"
+   },
+   {
+    "m": "f8f9",
+    "ten": "Xe 4 tiến 1",
+    "an": "Sĩ",
+    "chieu": true,
+    "dap": 1,
+    "fen": "2b1ka1rC/5RP2/4b4/9/4N4/4n4/9/4p4/1r7/4K4 w - - 2 4"
+   },
+   {
+    "m": "e9e8",
+    "ten": "Tướng 5 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 34,
+    "fen": "2b1kR1rC/6P2/4b4/9/4N4/4n4/9/4p4/1r7/4K4 b - - 0 4"
+   },
+   {
+    "m": "f9f8",
+    "ten": "Xe 4 thoái 1",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "2b2R1rC/4k1P2/4b4/9/4N4/4n4/9/4p4/1r7/4K4 w - - 1 5"
+   }
+  ],
+  "doa": "",
+  "dangchieu": false,
+  "khac": [
+   [
+    "e5d7",
+    "mate",
+    -8
+   ],
+   [
+    "e5f7",
+    "mate",
+    -7
+   ],
+   [
+    "f6f9",
+    "mate",
+    -6
+   ]
+  ],
+  "ban": {
+   "c9": "b",
+   "e9": "k",
+   "f9": "a",
+   "b8": "R",
+   "e8": "a",
+   "g8": "P",
+   "e7": "b",
+   "f6": "R",
+   "i6": "C",
+   "e5": "N",
+   "e4": "n",
+   "e2": "p",
+   "b1": "r",
+   "h1": "r",
+   "e0": "K"
+  },
+  "ban_cuoi": {
+   "c9": "b",
+   "h9": "r",
+   "i9": "C",
+   "e8": "k",
+   "f8": "R",
+   "g8": "P",
+   "e7": "b",
+   "e5": "N",
+   "e4": "n",
+   "e2": "p",
+   "b1": "r",
+   "e0": "K"
+  },
+  "doa_nuoc": ""
+ },
+ {
+  "id": "TK14",
+  "goc": "160",
+  "zh": "倚闾望子",
+  "vi": "Ỷ Lư Vọng Tử",
+  "url": "43065",
+  "trich": 0,
+  "fen": "3cka1n1/3Ra4/3nb4/7N1/9/6C2/9/9/2r2p2r/1R2K4 w - - 0 1",
+  "mate": 5,
+  "quan": 15,
+  "giai": [
+   {
+    "m": "g4g9",
+    "ten": "Pháo 3 tiến 5",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3cka1n1/3Ra4/3nb4/7N1/9/6C2/9/9/2r2p2r/1R2K4 w - - 0 1"
+   },
+   {
+    "m": "e7g9",
+    "ten": "Tượng 5 thoái 7",
+    "an": "Pháo",
+    "chieu": false,
+    "dap": 25,
+    "fen": "3ckaCn1/3Ra4/3nb4/7N1/9/9/9/9/2r2p2r/1R2K4 b - - 1 1"
+   },
+   {
+    "m": "h6f7",
+    "ten": "Mã 2 tiến 4",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3ckabn1/3Ra4/3n5/7N1/9/9/9/9/2r2p2r/1R2K4 w - - 0 2"
+   },
+   {
+    "m": "d7f8",
+    "ten": "Mã 4 thoái 6",
+    "an": "",
+    "chieu": false,
+    "dap": 30,
+    "fen": "3ckabn1/3Ra4/3n1N3/9/9/9/9/9/2r2p2r/1R2K4 b - - 1 2"
+   },
+   {
+    "m": "d8d9",
+    "ten": "Xe 6 tiến 1",
+    "an": "Pháo",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3ckabn1/3Ran3/5N3/9/9/9/9/9/2r2p2r/1R2K4 w - - 2 3"
+   },
+   {
+    "m": "e9d9",
+    "ten": "Tướng 5 bình 4",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 18,
+    "fen": "3Rkabn1/4an3/5N3/9/9/9/9/9/2r2p2r/1R2K4 b - - 0 3"
+   },
+   {
+    "m": "b0b9",
+    "ten": "Xe 8 tiến 9",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3k1abn1/4an3/5N3/9/9/9/9/9/2r2p2r/1R2K4 w - - 0 4"
+   },
+   {
+    "m": "c1c9",
+    "ten": "Xe 3 thoái 8",
+    "an": "",
+    "chieu": false,
+    "dap": 17,
+    "fen": "1R1k1abn1/4an3/5N3/9/9/9/9/9/2r2p2r/4K4 b - - 1 4"
+   },
+   {
+    "m": "b9c9",
+    "ten": "Xe 8 bình 7",
+    "an": "Xe",
+    "chieu": true,
+    "dap": 0,
+    "fen": "1Rrk1abn1/4an3/5N3/9/9/9/9/9/5p2r/4K4 w - - 2 5"
+   }
+  ],
+  "doa": "",
+  "dangchieu": false,
+  "khac": [
+   [
+    "h6f7",
+    "mate",
+    -6
+   ],
+   [
+    "h6g8",
+    "mate",
+    -5
+   ],
+   [
+    "d8d9",
+    "mate",
+    -5
+   ]
+  ],
+  "ban": {
+   "d9": "c",
+   "e9": "k",
+   "f9": "a",
+   "h9": "n",
+   "d8": "R",
+   "e8": "a",
+   "d7": "n",
+   "e7": "b",
+   "h6": "N",
+   "g4": "C",
+   "c1": "r",
+   "f1": "p",
+   "i1": "r",
+   "b0": "R",
+   "e0": "K"
+  },
+  "ban_cuoi": {
+   "c9": "R",
+   "d9": "k",
+   "f9": "a",
+   "g9": "b",
+   "h9": "n",
+   "e8": "a",
+   "f8": "n",
+   "f7": "N",
+   "f1": "p",
+   "i1": "r",
+   "e0": "K"
+  },
+  "doa_nuoc": ""
+ },
+ {
+  "id": "TK15",
+  "goc": "224",
+  "zh": "随形助胜",
+  "vi": "Tùy Hình Trợ Thắng",
+  "url": "42936",
+  "trich": 0,
+  "fen": "3a1k3/1Nc1a1R2/5rN2/9/9/9/9/9/3p5/4K1Rrc w - - 0 1",
+  "mate": 5,
+  "quan": 13,
+  "giai": [
+   {
+    "m": "g8g9",
+    "ten": "Xe trước tiến 1",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3a1k3/1Nc1a1R2/5rN2/9/9/9/9/9/3p5/4K1Rrc w - - 0 1"
+   },
+   {
+    "m": "f9f8",
+    "ten": "Tướng 6 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 15,
+    "fen": "3a1kR2/1Nc1a4/5rN2/9/9/9/9/9/3p5/4K1Rrc b - - 1 1"
+   },
+   {
+    "m": "g9f9",
+    "ten": "Xe trước bình 4",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3a2R2/1Nc1ak3/5rN2/9/9/9/9/9/3p5/4K1Rrc w - - 2 2"
+   },
+   {
+    "m": "e8f9",
+    "ten": "Sĩ 5 thoái 6",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 9,
+    "fen": "3a1R3/1Nc1ak3/5rN2/9/9/9/9/9/3p5/4K1Rrc b - - 3 2"
+   },
+   {
+    "m": "g7h9",
+    "ten": "Mã 3 tiến 2",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3a1a3/1Nc2k3/5rN2/9/9/9/9/9/3p5/4K1Rrc w - - 0 3"
+   },
+   {
+    "m": "h0h9",
+    "ten": "Xe 8 thoái 9",
+    "an": "Mã",
+    "chieu": true,
+    "dap": 10,
+    "fen": "3a1a1N1/1Nc2k3/5r3/9/9/9/9/9/3p5/4K1Rrc b - - 1 3"
+   },
+   {
+    "m": "g0g8",
+    "ten": "Xe 3 tiến 8",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3a1a1r1/1Nc2k3/5r3/9/9/9/9/9/3p5/4K1R1c w - - 0 4"
+   },
+   {
+    "m": "c8g8",
+    "ten": "Pháo 3 bình 7",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 4,
+    "fen": "3a1a1r1/1Nc2kR2/5r3/9/9/9/9/9/3p5/4K3c b - - 1 4"
+   },
+   {
+    "m": "b8d9",
+    "ten": "Mã 8 tiến 6",
+    "an": "Sĩ",
+    "chieu": true,
+    "dap": 0,
+    "fen": "3a1a1r1/1N3kc2/5r3/9/9/9/9/9/3p5/4K3c w - - 0 5"
+   }
+  ],
+  "doa": "Xe 8 bình 7",
+  "dangchieu": false,
+  "khac": [
+   [
+    "g8i8",
+    "mate",
+    -5
+   ],
+   [
+    "g8e8",
+    "mate",
+    -4
+   ],
+   [
+    "g8f8",
+    "mate",
+    -4
+   ]
+  ],
+  "ban": {
+   "d9": "a",
+   "f9": "k",
+   "b8": "N",
+   "c8": "c",
+   "e8": "a",
+   "g8": "R",
+   "f7": "r",
+   "g7": "N",
+   "d1": "p",
+   "e0": "K",
+   "g0": "R",
+   "h0": "r",
+   "i0": "c"
+  },
+  "ban_cuoi": {
+   "d9": "N",
+   "f9": "a",
+   "h9": "r",
+   "f8": "k",
+   "g8": "c",
+   "f7": "r",
+   "d1": "p",
+   "e0": "K",
+   "i0": "c"
+  },
+  "doa_nuoc": "h0g0"
+ },
+ {
+  "id": "TK16",
+  "goc": "012",
+  "zh": "颠猿饮涧",
+  "vi": "Điên Viên Ẩm Giản",
+  "url": "42820",
+  "trich": 0,
+  "fen": "1C2kab2/rN2a2R1/2r1c3b/9/9/5R3/9/7C1/9/3K5 w - - 0 1",
+  "mate": 5,
+  "quan": 14,
+  "giai": [
+   {
+    "m": "b8d9",
+    "ten": "Mã 8 tiến 6",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "1C2kab2/rN2a2R1/2r1c3b/9/9/5R3/9/7C1/9/3K5 w - - 0 1"
+   },
+   {
+    "m": "c7c9",
+    "ten": "Xe 3 thoái 2",
+    "an": "",
+    "chieu": false,
+    "dap": 56,
+    "fen": "1C1Nkab2/r3a2R1/2r1c3b/9/9/5R3/9/7C1/9/3K5 b - - 1 1"
+   },
+   {
+    "m": "h8e8",
+    "ten": "Xe 2 bình 5",
+    "an": "Sĩ",
+    "chieu": true,
+    "dap": 3,
+    "fen": "1CrNkab2/r3a2R1/4c3b/9/9/5R3/9/7C1/9/3K5 w - - 2 2"
+   },
+   {
+    "m": "f9e8",
+    "ten": "Sĩ 6 tiến 5",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 48,
+    "fen": "1CrNkab2/r3R4/4c3b/9/9/5R3/9/7C1/9/3K5 b - - 0 2"
+   },
+   {
+    "m": "h2h9",
+    "ten": "Pháo 2 tiến 7",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "1CrNk1b2/r3a4/4c3b/9/9/5R3/9/7C1/9/3K5 w - - 0 3"
+   },
+   {
+    "m": "e8f9",
+    "ten": "Sĩ 5 thoái 6",
+    "an": "",
+    "chieu": false,
+    "dap": 42,
+    "fen": "1CrNk1bC1/r3a4/4c3b/9/9/5R3/9/9/9/3K5 b - - 1 3"
+   },
+   {
+    "m": "f4f9",
+    "ten": "Xe 4 tiến 5",
+    "an": "Sĩ",
+    "chieu": true,
+    "dap": 1,
+    "fen": "1CrNkabC1/r8/4c3b/9/9/5R3/9/9/9/3K5 w - - 2 4"
+   },
+   {
+    "m": "e9e8",
+    "ten": "Tướng 5 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 36,
+    "fen": "1CrNkRbC1/r8/4c3b/9/9/9/9/9/9/3K5 b - - 0 4"
+   },
+   {
+    "m": "f9f8",
+    "ten": "Xe 4 thoái 1",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "1CrN1RbC1/r3k4/4c3b/9/9/9/9/9/9/3K5 w - - 1 5"
+   }
+  ],
+  "doa": "",
+  "dangchieu": false,
+  "khac": [
+   [
+    "f4f9",
+    "mate",
+    19
+   ],
+   [
+    "h8h4",
+    "cp",
+    0
+   ],
+   [
+    "f4b4",
+    "cp",
+    0
+   ]
+  ],
+  "ban": {
+   "b9": "C",
+   "e9": "k",
+   "f9": "a",
+   "g9": "b",
+   "a8": "r",
+   "b8": "N",
+   "e8": "a",
+   "h8": "R",
+   "c7": "r",
+   "e7": "c",
+   "i7": "b",
+   "f4": "R",
+   "h2": "C",
+   "d0": "K"
+  },
+  "ban_cuoi": {
+   "b9": "C",
+   "c9": "r",
+   "d9": "N",
+   "g9": "b",
+   "h9": "C",
+   "a8": "r",
+   "e8": "k",
+   "f8": "R",
+   "e7": "c",
+   "i7": "b",
+   "d0": "K"
+  },
+  "doa_nuoc": ""
+ },
+ {
+  "id": "TK17",
+  "goc": "040",
+  "zh": "决策九重",
+  "vi": "Quyết Sách Cửu Trùng",
+  "url": "42848",
+  "trich": 7,
+  "fen": "4ka1n1/3Pa2C1/4R4/5C3/6b2/9/9/6p2/2r3r2/4K4 w - - 1 8",
+  "mate": 5,
+  "quan": 13,
+  "giai": [
+   {
+    "m": "d8e8",
+    "ten": "Tốt 6 bình 5",
+    "an": "Sĩ",
+    "chieu": true,
+    "dap": 2,
+    "fen": "4ka1n1/3Pa2C1/4R4/5C3/6b2/9/9/6p2/2r3r2/4K4 w - - 1 8"
+   },
+   {
+    "m": "f9e8",
+    "ten": "Sĩ 6 tiến 5",
+    "an": "Tốt",
+    "chieu": false,
+    "dap": 45,
+    "fen": "4ka1n1/4P2C1/4R4/5C3/6b2/9/9/6p2/2r3r2/4K4 b - - 0 8"
+   },
+   {
+    "m": "e7e8",
+    "ten": "Xe 5 tiến 1",
+    "an": "Sĩ",
+    "chieu": true,
+    "dap": 2,
+    "fen": "4k2n1/4a2C1/4R4/5C3/6b2/9/9/6p2/2r3r2/4K4 w - - 0 9"
+   },
+   {
+    "m": "e9d9",
+    "ten": "Tướng 5 bình 4",
+    "an": "",
+    "chieu": false,
+    "dap": 43,
+    "fen": "4k2n1/4R2C1/9/5C3/6b2/9/9/6p2/2r3r2/4K4 b - - 0 9"
+   },
+   {
+    "m": "e8e9",
+    "ten": "Xe 5 tiến 1",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3k3n1/4R2C1/9/5C3/6b2/9/9/6p2/2r3r2/4K4 w - - 1 10"
+   },
+   {
+    "m": "d9d8",
+    "ten": "Tướng 4 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 45,
+    "fen": "3kR2n1/7C1/9/5C3/6b2/9/9/6p2/2r3r2/4K4 b - - 2 10"
+   },
+   {
+    "m": "f6f8",
+    "ten": "Pháo 4 tiến 2",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "4R2n1/3k3C1/9/5C3/6b2/9/9/6p2/2r3r2/4K4 w - - 3 11"
+   },
+   {
+    "m": "d8d7",
+    "ten": "Tướng 4 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 41,
+    "fen": "4R2n1/3k1C1C1/9/9/6b2/9/9/6p2/2r3r2/4K4 b - - 4 11"
+   },
+   {
+    "m": "e9d9",
+    "ten": "Xe 5 bình 6",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "4R2n1/5C1C1/3k5/9/6b2/9/9/6p2/2r3r2/4K4 w - - 5 12"
+   }
+  ],
+  "doa": "Xe 3 tiến 1",
+  "dangchieu": false,
+  "khac": null,
+  "ban": {
+   "e9": "k",
+   "f9": "a",
+   "h9": "n",
+   "d8": "P",
+   "e8": "a",
+   "h8": "C",
+   "e7": "R",
+   "f6": "C",
+   "g5": "b",
+   "g2": "p",
+   "c1": "r",
+   "g1": "r",
+   "e0": "K"
+  },
+  "ban_cuoi": {
+   "d9": "R",
+   "h9": "n",
+   "f8": "C",
+   "h8": "C",
+   "d7": "k",
+   "g5": "b",
+   "g2": "p",
+   "c1": "r",
+   "g1": "r",
+   "e0": "K"
+  },
+  "doa_nuoc": "c1c0"
+ },
+ {
+  "id": "TK18",
+  "goc": "279",
+  "zh": "将机就机",
+  "vi": "Tương Cơ Tựu Cơ",
+  "url": "42991",
+  "trich": 0,
+  "fen": "3ak4/1C2aR3/2n1c4/7N1/9/7R1/9/4C4/4A1rnr/3AK3c w - - 0 1",
+  "mate": 5,
+  "quan": 17,
+  "giai": [
+   {
+    "m": "h6g8",
+    "ten": "Mã 2 tiến 3",
+    "an": "",
+    "chieu": false,
+    "dap": 34,
+    "fen": "3ak4/1C2aR3/2n1c4/7N1/9/7R1/9/4C4/4A1rnr/3AK3c w - - 0 1"
+   },
+   {
+    "m": "g1g0",
+    "ten": "Xe 7 tiến 1",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3ak4/1C2aRN2/2n1c4/9/9/7R1/9/4C4/4A1rnr/3AK3c b - - 1 1"
+   },
+   {
+    "m": "f8f0",
+    "ten": "Xe 4 thoái 8",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3ak4/1C2aRN2/2n1c4/9/9/7R1/9/4C4/4A2nr/3AK1r1c w - - 2 2"
+   },
+   {
+    "m": "g0g8",
+    "ten": "Xe 7 thoái 8",
+    "an": "Mã",
+    "chieu": true,
+    "dap": 10,
+    "fen": "3ak4/1C2a1N2/2n1c4/9/9/7R1/9/4C4/4A2nr/3AKRr1c b - - 3 2"
+   },
+   {
+    "m": "f0f9",
+    "ten": "Xe 4 tiến 9",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3ak4/1C2a1r2/2n1c4/9/9/7R1/9/4C4/4A2nr/3AKR2c w - - 0 3"
+   },
+   {
+    "m": "e9f9",
+    "ten": "Tướng 5 bình 6",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 33,
+    "fen": "3akR3/1C2a1r2/2n1c4/9/9/7R1/9/4C4/4A2nr/3AK3c b - - 1 3"
+   },
+   {
+    "m": "h4h9",
+    "ten": "Xe 2 tiến 5",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3a1k3/1C2a1r2/2n1c4/9/9/7R1/9/4C4/4A2nr/3AK3c w - - 0 4"
+   },
+   {
+    "m": "g8g9",
+    "ten": "Xe 7 thoái 1",
+    "an": "",
+    "chieu": false,
+    "dap": 26,
+    "fen": "3a1k1R1/1C2a1r2/2n1c4/9/9/9/9/4C4/4A2nr/3AK3c b - - 1 4"
+   },
+   {
+    "m": "h9g9",
+    "ten": "Xe 2 bình 3",
+    "an": "Xe",
+    "chieu": true,
+    "dap": 0,
+    "fen": "3a1krR1/1C2a4/2n1c4/9/9/9/9/4C4/4A2nr/3AK3c w - - 2 5"
+   }
+  ],
+  "doa": "",
+  "dangchieu": false,
+  "khac": [
+   [
+    "f8f9",
+    "mate",
+    -12
+   ],
+   [
+    "b8b9",
+    "mate",
+    -12
+   ],
+   [
+    "f8e8",
+    "mate",
+    -10
+   ]
+  ],
+  "ban": {
+   "d9": "a",
+   "e9": "k",
+   "b8": "C",
+   "e8": "a",
+   "f8": "R",
+   "c7": "n",
+   "e7": "c",
+   "h6": "N",
+   "h4": "R",
+   "e2": "C",
+   "e1": "A",
+   "g1": "r",
+   "h1": "n",
+   "i1": "r",
+   "d0": "A",
+   "e0": "K",
+   "i0": "c"
+  },
+  "ban_cuoi": {
+   "d9": "a",
+   "f9": "k",
+   "g9": "R",
+   "b8": "C",
+   "e8": "a",
+   "c7": "n",
+   "e7": "c",
+   "e2": "C",
+   "e1": "A",
+   "h1": "n",
+   "i1": "r",
+   "d0": "A",
+   "e0": "K",
+   "i0": "c"
+  },
+  "doa_nuoc": ""
+ },
+ {
+  "id": "TK19",
+  "goc": "189",
+  "zh": "闭门扫轨",
+  "vi": "Bế Môn Tảo Quỹ",
+  "url": "42901",
+  "trich": 5,
+  "fen": "3a2RN1/4ak3/4b4/1N7/9/9/5r3/5p3/5p2p/3K1C3 w - - 8 6",
+  "mate": 5,
+  "quan": 13,
+  "giai": [
+   {
+    "m": "g9g3",
+    "ten": "Xe 3 thoái 6",
+    "an": "",
+    "chieu": true,
+    "dap": 2,
+    "fen": "3a2RN1/4ak3/4b4/1N7/9/9/5r3/5p3/5p2p/3K1C3 w - - 8 6"
+   },
+   {
+    "m": "f8f9",
+    "ten": "Tướng 6 thoái 1",
+    "an": "",
+    "chieu": false,
+    "dap": 28,
+    "fen": "3a3N1/4ak3/4b4/1N7/9/9/5rR2/5p3/5p2p/3K1C3 b - - 9 6"
+   },
+   {
+    "m": "g3f3",
+    "ten": "Xe 3 bình 4",
+    "an": "Xe",
+    "chieu": true,
+    "dap": 2,
+    "fen": "3a1k1N1/4a4/4b4/1N7/9/9/5rR2/5p3/5p2p/3K1C3 w - - 10 7"
+   },
+   {
+    "m": "e8f7",
+    "ten": "Sĩ 5 tiến 6",
+    "an": "",
+    "chieu": false,
+    "dap": 29,
+    "fen": "3a1k1N1/4a4/4b4/1N7/9/9/5R3/5p3/5p2p/3K1C3 b - - 0 7"
+   },
+   {
+    "m": "f3f7",
+    "ten": "Xe 4 tiến 4",
+    "an": "Sĩ",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3a1k1N1/9/4ba3/1N7/9/9/5R3/5p3/5p2p/3K1C3 w - - 1 8"
+   },
+   {
+    "m": "f9e9",
+    "ten": "Tướng 6 bình 5",
+    "an": "",
+    "chieu": false,
+    "dap": 27,
+    "fen": "3a1k1N1/9/4bR3/1N7/9/9/9/5p3/5p2p/3K1C3 b - - 0 8"
+   },
+   {
+    "m": "b6c8",
+    "ten": "Mã 8 tiến 7",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3ak2N1/9/4bR3/1N7/9/9/9/5p3/5p2p/3K1C3 w - - 1 9"
+   },
+   {
+    "m": "e9e8",
+    "ten": "Tướng 5 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 27,
+    "fen": "3ak2N1/2N6/4bR3/9/9/9/9/5p3/5p2p/3K1C3 b - - 2 9"
+   },
+   {
+    "m": "f7e7",
+    "ten": "Xe 4 bình 5",
+    "an": "Tượng",
+    "chieu": true,
+    "dap": 0,
+    "fen": "3a3N1/2N1k4/4bR3/9/9/9/9/5p3/5p2p/3K1C3 w - - 3 10"
+   }
+  ],
+  "doa": "",
+  "dangchieu": false,
+  "khac": null,
+  "ban": {
+   "d9": "a",
+   "g9": "R",
+   "h9": "N",
+   "e8": "a",
+   "f8": "k",
+   "e7": "b",
+   "b6": "N",
+   "f3": "r",
+   "f2": "p",
+   "f1": "p",
+   "i1": "p",
+   "d0": "K",
+   "f0": "C"
+  },
+  "ban_cuoi": {
+   "d9": "a",
+   "h9": "N",
+   "c8": "N",
+   "e8": "k",
+   "e7": "R",
+   "f2": "p",
+   "f1": "p",
+   "i1": "p",
+   "d0": "K",
+   "f0": "C"
+  },
+  "doa_nuoc": ""
+ },
+ {
+  "id": "TK20",
+  "goc": "090",
+  "zh": "骅骝争先",
+  "vi": "Hoa Lưu Tranh Tiên",
+  "url": "42898",
+  "trich": 4,
+  "fen": "4ka3/4a4/4bcc2/2pNp1p2/6n2/C6R1/2P1P4/2n1C4/4Ap2r/r2AK4 w - - 0 5",
+  "mate": 5,
+  "quan": 23,
+  "giai": [
+   {
+    "m": "d6c8",
+    "ten": "Mã 6 tiến 7",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "4ka3/4a4/4bcc2/2pNp1p2/6n2/C6R1/2P1P4/2n1C4/4Ap2r/r2AK4 w - - 0 5"
+   },
+   {
+    "m": "e9d9",
+    "ten": "Tướng 5 bình 4",
+    "an": "",
+    "chieu": false,
+    "dap": 47,
+    "fen": "4ka3/2N1a4/4bcc2/2p1p1p2/6n2/C6R1/2P1P4/2n1C4/4Ap2r/r2AK4 b - - 1 5"
+   },
+   {
+    "m": "h4d4",
+    "ten": "Xe 2 bình 6",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3k1a3/2N1a4/4bcc2/2p1p1p2/6n2/C6R1/2P1P4/2n1C4/4Ap2r/r2AK4 w - - 2 6"
+   },
+   {
+    "m": "e8d7",
+    "ten": "Sĩ 5 tiến 4",
+    "an": "",
+    "chieu": false,
+    "dap": 40,
+    "fen": "3k1a3/2N1a4/4bcc2/2p1p1p2/6n2/C2R5/2P1P4/2n1C4/4Ap2r/r2AK4 b - - 3 6"
+   },
+   {
+    "m": "d4d7",
+    "ten": "Xe 6 tiến 3",
+    "an": "Sĩ",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3k1a3/2N6/3abcc2/2p1p1p2/6n2/C2R5/2P1P4/2n1C4/4Ap2r/r2AK4 w - - 4 7"
+   },
+   {
+    "m": "f7d7",
+    "ten": "Pháo 6 bình 4",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 33,
+    "fen": "3k1a3/2N6/3Rbcc2/2p1p1p2/6n2/C8/2P1P4/2n1C4/4Ap2r/r2AK4 b - - 0 7"
+   },
+   {
+    "m": "e2d2",
+    "ten": "Pháo 5 bình 6",
+    "an": "",
+    "chieu": true,
+    "dap": 4,
+    "fen": "3k1a3/2N6/3cb1c2/2p1p1p2/6n2/C8/2P1P4/2n1C4/4Ap2r/r2AK4 w - - 0 8"
+   },
+   {
+    "m": "d7d0",
+    "ten": "Pháo 4 tiến 7",
+    "an": "Sĩ",
+    "chieu": false,
+    "dap": 39,
+    "fen": "3k1a3/2N6/3cb1c2/2p1p1p2/6n2/C8/2P1P4/2nC5/4Ap2r/r2AK4 b - - 1 8"
+   },
+   {
+    "m": "a4d4",
+    "ten": "Pháo 9 bình 6",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "3k1a3/2N6/4b1c2/2p1p1p2/6n2/C8/2P1P4/2nC5/4Ap2r/r2cK4 w - - 0 9"
+   }
+  ],
+  "doa": "",
+  "dangchieu": false,
+  "khac": null,
+  "ban": {
+   "e9": "k",
+   "f9": "a",
+   "e8": "a",
+   "e7": "b",
+   "f7": "c",
+   "g7": "c",
+   "c6": "p",
+   "d6": "N",
+   "e6": "p",
+   "g6": "p",
+   "g5": "n",
+   "a4": "C",
+   "h4": "R",
+   "c3": "P",
+   "e3": "P",
+   "c2": "n",
+   "e2": "C",
+   "e1": "A",
+   "f1": "p",
+   "i1": "r",
+   "a0": "r",
+   "d0": "A",
+   "e0": "K"
+  },
+  "ban_cuoi": {
+   "d9": "k",
+   "f9": "a",
+   "c8": "N",
+   "e7": "b",
+   "g7": "c",
+   "c6": "p",
+   "e6": "p",
+   "g6": "p",
+   "g5": "n",
+   "d4": "C",
+   "c3": "P",
+   "e3": "P",
+   "c2": "n",
+   "d2": "C",
+   "e1": "A",
+   "f1": "p",
+   "i1": "r",
+   "a0": "r",
+   "d0": "c",
+   "e0": "K"
+  },
+  "doa_nuoc": ""
+ },
+ {
+  "id": "TK21",
+  "goc": "242",
+  "zh": "明修栈道",
+  "vi": "Minh Tu Sạn Đạo",
+  "url": "42954",
+  "trich": 0,
+  "fen": "3r1k3/C5P2/b4a3/CR2R4/9/9/9/2n6/5pr2/4K4 w - - 0 1",
+  "mate": 6,
+  "quan": 13,
+  "giai": [
+   {
+    "m": "g8f8",
+    "ten": "Tốt 3 bình 4",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3r1k3/C5P2/b4a3/CR2R4/9/9/9/2n6/5pr2/4K4 w - - 0 1"
+   },
+   {
+    "m": "f9f8",
+    "ten": "Tướng 6 tiến 1",
+    "an": "Tốt",
+    "chieu": false,
+    "dap": 36,
+    "fen": "3r1k3/C4P3/b4a3/CR2R4/9/9/9/2n6/5pr2/4K4 b - - 1 1"
+   },
+   {
+    "m": "b6b8",
+    "ten": "Xe 8 tiến 2",
+    "an": "",
+    "chieu": true,
+    "dap": 3,
+    "fen": "3r5/C4k3/b4a3/CR2R4/9/9/9/2n6/5pr2/4K4 w - - 0 2"
+   },
+   {
+    "m": "f8f9",
+    "ten": "Tướng 6 thoái 1",
+    "an": "",
+    "chieu": false,
+    "dap": 41,
+    "fen": "3r5/CR3k3/b4a3/C3R4/9/9/9/2n6/5pr2/4K4 b - - 1 2"
+   },
+   {
+    "m": "b8f8",
+    "ten": "Xe 8 bình 4",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3r1k3/CR7/b4a3/C3R4/9/9/9/2n6/5pr2/4K4 w - - 2 3"
+   },
+   {
+    "m": "f9f8",
+    "ten": "Tướng 6 tiến 1",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 29,
+    "fen": "3r1k3/C4R3/b4a3/C3R4/9/9/9/2n6/5pr2/4K4 b - - 3 3"
+   },
+   {
+    "m": "e6e8",
+    "ten": "Xe 5 tiến 2",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3r5/C4k3/b4a3/C3R4/9/9/9/2n6/5pr2/4K4 w - - 0 4"
+   },
+   {
+    "m": "f8f9",
+    "ten": "Tướng 6 thoái 1",
+    "an": "",
+    "chieu": false,
+    "dap": 33,
+    "fen": "3r5/C3Rk3/b4a3/C8/9/9/9/2n6/5pr2/4K4 b - - 1 4"
+   },
+   {
+    "m": "e8f8",
+    "ten": "Xe 5 bình 4",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3r1k3/C3R4/b4a3/C8/9/9/9/2n6/5pr2/4K4 w - - 2 5"
+   },
+   {
+    "m": "f9f8",
+    "ten": "Tướng 6 tiến 1",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 19,
+    "fen": "3r1k3/C4R3/b4a3/C8/9/9/9/2n6/5pr2/4K4 b - - 3 5"
+   },
+   {
+    "m": "a6f6",
+    "ten": "Pháo sau bình 4",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "3r5/C4k3/b4a3/C8/9/9/9/2n6/5pr2/4K4 w - - 0 6"
+   }
+  ],
+  "doa": "Xe 7 tiến 1 Xe 4 tiến 9",
+  "dangchieu": false,
+  "khac": [
+   [
+    "g8g9",
+    "mate",
+    -3
+   ],
+   [
+    "e6e9",
+    "mate",
+    -2
+   ],
+   [
+    "b6b0",
+    "mate",
+    -1
+   ]
+  ],
+  "ban": {
+   "d9": "r",
+   "f9": "k",
+   "a8": "C",
+   "g8": "P",
+   "a7": "b",
+   "f7": "a",
+   "a6": "C",
+   "b6": "R",
+   "e6": "R",
+   "c2": "n",
+   "f1": "p",
+   "g1": "r",
+   "e0": "K"
+  },
+  "ban_cuoi": {
+   "d9": "r",
+   "a8": "C",
+   "f8": "k",
+   "a7": "b",
+   "f7": "a",
+   "f6": "C",
+   "c2": "n",
+   "f1": "p",
+   "g1": "r",
+   "e0": "K"
+  },
+  "doa_nuoc": "g1g0"
+ },
+ {
+  "id": "TK22",
+  "goc": "070",
+  "zh": "鸢飞泪天",
+  "vi": "Diên Phi Lệ Thiên",
+  "url": "42878",
+  "trich": 0,
+  "fen": "4k3C/5N1rC/5c3/4p4/4N4/9/9/6n2/2r2p3/3RK4 w - - 0 1",
+  "mate": 6,
+  "quan": 13,
+  "giai": [
+   {
+    "m": "f8h9",
+    "ten": "Mã 4 tiến 2",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "4k3C/5N1rC/5c3/4p4/4N4/9/9/6n2/2r2p3/3RK4 w - - 0 1"
+   },
+   {
+    "m": "f7f9",
+    "ten": "Pháo 6 thoái 2",
+    "an": "",
+    "chieu": false,
+    "dap": 28,
+    "fen": "4k2NC/7rC/5c3/4p4/4N4/9/9/6n2/2r2p3/3RK4 b - - 1 1"
+   },
+   {
+    "m": "d0d9",
+    "ten": "Xe 6 tiến 9",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "4kc1NC/7rC/9/4p4/4N4/9/9/6n2/2r2p3/3RK4 w - - 2 2"
+   },
+   {
+    "m": "e9d9",
+    "ten": "Tướng 5 bình 4",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 16,
+    "fen": "3Rkc1NC/7rC/9/4p4/4N4/9/9/6n2/2r2p3/4K4 b - - 3 2"
+   },
+   {
+    "m": "h9f8",
+    "ten": "Mã 2 thoái 4",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3k1c1NC/7rC/9/4p4/4N4/9/9/6n2/2r2p3/4K4 w - - 0 3"
+   },
+   {
+    "m": "d9d8",
+    "ten": "Tướng 4 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 22,
+    "fen": "3k1c2C/5N1rC/9/4p4/4N4/9/9/6n2/2r2p3/4K4 b - - 1 3"
+   },
+   {
+    "m": "f8e6",
+    "ten": "Mã 4 thoái 5",
+    "an": "Tốt",
+    "chieu": true,
+    "dap": 1,
+    "fen": "5c2C/3k1N1rC/9/4p4/4N4/9/9/6n2/2r2p3/4K4 w - - 2 4"
+   },
+   {
+    "m": "d8d7",
+    "ten": "Tướng 4 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 22,
+    "fen": "5c2C/3k3rC/9/4N4/4N4/9/9/6n2/2r2p3/4K4 b - - 0 4"
+   },
+   {
+    "m": "e6c7",
+    "ten": "Mã trước tiến 7",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "5c2C/7rC/3k5/4N4/4N4/9/9/6n2/2r2p3/4K4 w - - 1 5"
+   },
+   {
+    "m": "d7e7",
+    "ten": "Tướng 4 bình 5",
+    "an": "",
+    "chieu": false,
+    "dap": 19,
+    "fen": "5c2C/7rC/2Nk5/9/4N4/9/9/6n2/2r2p3/4K4 b - - 2 5"
+   },
+   {
+    "m": "c7d5",
+    "ten": "Mã 7 thoái 6",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "5c2C/7rC/2N1k4/9/4N4/9/9/6n2/2r2p3/4K4 w - - 3 6"
+   }
+  ],
+  "doa": "Xe 3 bình 5 Xe 8 tiến 8",
+  "dangchieu": false,
+  "khac": [
+   [
+    "d0d9",
+    "mate",
+    -7
+   ],
+   [
+    "f8d7",
+    "mate",
+    -2
+   ],
+   [
+    "d0a0",
+    "mate",
+    -1
+   ]
+  ],
+  "ban": {
+   "e9": "k",
+   "i9": "C",
+   "f8": "N",
+   "h8": "r",
+   "i8": "C",
+   "f7": "c",
+   "e6": "p",
+   "e5": "N",
+   "g2": "n",
+   "c1": "r",
+   "f1": "p",
+   "d0": "R",
+   "e0": "K"
+  },
+  "ban_cuoi": {
+   "f9": "c",
+   "i9": "C",
+   "h8": "r",
+   "i8": "C",
+   "e7": "k",
+   "d5": "N",
+   "e5": "N",
+   "g2": "n",
+   "c1": "r",
+   "f1": "p",
+   "e0": "K"
+  },
+  "doa_nuoc": "c1e1"
+ },
+ {
+  "id": "TK23",
+  "goc": "137",
+  "zh": "匹马平胡",
+  "vi": "Thất Mã Bình Hồ",
+  "url": "43042",
+  "trich": 0,
+  "fen": "3k1a1R1/9/2cab4/2n1R4/2b6/4P4/3N5/3CB4/1r1p4r/4K4 w - - 0 1",
+  "mate": 6,
+  "quan": 17,
+  "giai": [
+   {
+    "m": "d3e5",
+    "ten": "Mã 6 tiến 5",
+    "an": "",
+    "chieu": true,
+    "dap": 2,
+    "fen": "3k1a1R1/9/2cab4/2n1R4/2b6/4P4/3N5/3CB4/1r1p4r/4K4 w - - 0 1"
+   },
+   {
+    "m": "d7e8",
+    "ten": "Sĩ 4 thoái 5",
+    "an": "",
+    "chieu": false,
+    "dap": 36,
+    "fen": "3k1a1R1/9/2cab4/2n1R4/2b1N4/4P4/9/3CB4/1r1p4r/4K4 b - - 1 1"
+   },
+   {
+    "m": "e6d6",
+    "ten": "Xe 5 bình 6",
+    "an": "",
+    "chieu": true,
+    "dap": 3,
+    "fen": "3k1a1R1/4a4/2c1b4/2n1R4/2b1N4/4P4/9/3CB4/1r1p4r/4K4 w - - 2 2"
+   },
+   {
+    "m": "c7d7",
+    "ten": "Pháo 3 bình 4",
+    "an": "",
+    "chieu": false,
+    "dap": 39,
+    "fen": "3k1a1R1/4a4/2c1b4/2nR5/2b1N4/4P4/9/3CB4/1r1p4r/4K4 b - - 3 2"
+   },
+   {
+    "m": "h9f9",
+    "ten": "Xe 2 bình 4",
+    "an": "Sĩ",
+    "chieu": true,
+    "dap": 2,
+    "fen": "3k1a1R1/4a4/3cb4/2nR5/2b1N4/4P4/9/3CB4/1r1p4r/4K4 w - - 4 3"
+   },
+   {
+    "m": "e8f9",
+    "ten": "Sĩ 5 thoái 6",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 27,
+    "fen": "3k1R3/4a4/3cb4/2nR5/2b1N4/4P4/9/3CB4/1r1p4r/4K4 b - - 0 3"
+   },
+   {
+    "m": "d6c6",
+    "ten": "Xe 6 bình 7",
+    "an": "Mã",
+    "chieu": true,
+    "dap": 4,
+    "fen": "3k1a3/9/3cb4/2nR5/2b1N4/4P4/9/3CB4/1r1p4r/4K4 w - - 0 4"
+   },
+   {
+    "m": "d9e9",
+    "ten": "Tướng 4 bình 5",
+    "an": "",
+    "chieu": false,
+    "dap": 28,
+    "fen": "3k1a3/9/3cb4/2R6/2b1N4/4P4/9/3CB4/1r1p4r/4K4 b - - 0 4"
+   },
+   {
+    "m": "e5d7",
+    "ten": "Mã 5 tiến 6",
+    "an": "Pháo",
+    "chieu": true,
+    "dap": 1,
+    "fen": "4ka3/9/3cb4/2R6/2b1N4/4P4/9/3CB4/1r1p4r/4K4 w - - 1 5"
+   },
+   {
+    "m": "e9e8",
+    "ten": "Tướng 5 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 30,
+    "fen": "4ka3/9/3Nb4/2R6/2b6/4P4/9/3CB4/1r1p4r/4K4 b - - 0 5"
+   },
+   {
+    "m": "c6c8",
+    "ten": "Xe 7 tiến 2",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "5a3/4k4/3Nb4/2R6/2b6/4P4/9/3CB4/1r1p4r/4K4 w - - 1 6"
+   }
+  ],
+  "doa": "Xe 2 tiến 1",
+  "dangchieu": false,
+  "khac": [
+   [
+    "d3b2",
+    "mate",
+    -7
+   ],
+   [
+    "d3f2",
+    "mate",
+    -7
+   ],
+   [
+    "h9f9",
+    "mate",
+    -12
+   ]
+  ],
+  "ban": {
+   "d9": "k",
+   "f9": "a",
+   "h9": "R",
+   "c7": "c",
+   "d7": "a",
+   "e7": "b",
+   "c6": "n",
+   "e6": "R",
+   "c5": "b",
+   "e4": "P",
+   "d3": "N",
+   "d2": "C",
+   "e2": "B",
+   "b1": "r",
+   "d1": "p",
+   "i1": "r",
+   "e0": "K"
+  },
+  "ban_cuoi": {
+   "f9": "a",
+   "c8": "R",
+   "e8": "k",
+   "d7": "N",
+   "e7": "b",
+   "c5": "b",
+   "e4": "P",
+   "d2": "C",
+   "e2": "B",
+   "b1": "r",
+   "d1": "p",
+   "i1": "r",
+   "e0": "K"
+  },
+  "doa_nuoc": "b1b0"
+ },
+ {
+  "id": "TK24",
+  "goc": "067",
+  "zh": "凫罗鱼网",
+  "vi": "Phù La Ngư Võng",
+  "url": "42875",
+  "trich": 0,
+  "fen": "1n1ck3C/2PPa1R2/5a3/9/8N/9/9/3n5/4p2r1/5K3 w - - 0 1",
+  "mate": 6,
+  "quan": 14,
+  "giai": [
+   {
+    "m": "g8g9",
+    "ten": "Xe 3 tiến 1",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "1n1ck3C/2PPa1R2/5a3/9/8N/9/9/3n5/4p2r1/5K3 w - - 0 1"
+   },
+   {
+    "m": "e8f9",
+    "ten": "Sĩ 5 thoái 6",
+    "an": "",
+    "chieu": false,
+    "dap": 24,
+    "fen": "1n1ck1R1C/2PPa4/5a3/9/8N/9/9/3n5/4p2r1/5K3 b - - 1 1"
+   },
+   {
+    "m": "d8e8",
+    "ten": "Tốt 6 bình 5",
+    "an": "",
+    "chieu": true,
+    "dap": 2,
+    "fen": "1n1ckaR1C/2PP5/5a3/9/8N/9/9/3n5/4p2r1/5K3 w - - 2 2"
+   },
+   {
+    "m": "e9e8",
+    "ten": "Tướng 5 tiến 1",
+    "an": "Tốt",
+    "chieu": false,
+    "dap": 23,
+    "fen": "1n1ckaR1C/2P1P4/5a3/9/8N/9/9/3n5/4p2r1/5K3 b - - 3 2"
+   },
+   {
+    "m": "g9g8",
+    "ten": "Xe 3 thoái 1",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "1n1c1aR1C/2P1k4/5a3/9/8N/9/9/3n5/4p2r1/5K3 w - - 0 3"
+   },
+   {
+    "m": "e8e7",
+    "ten": "Tướng 5 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 27,
+    "fen": "1n1c1a2C/2P1k1R2/5a3/9/8N/9/9/3n5/4p2r1/5K3 b - - 1 3"
+   },
+   {
+    "m": "i5g6",
+    "ten": "Mã 1 tiến 3",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "1n1c1a2C/2P3R2/4ka3/9/8N/9/9/3n5/4p2r1/5K3 w - - 2 4"
+   },
+   {
+    "m": "e7d7",
+    "ten": "Tướng 5 bình 4",
+    "an": "",
+    "chieu": false,
+    "dap": 30,
+    "fen": "1n1c1a2C/2P3R2/4ka3/6N2/9/9/9/3n5/4p2r1/5K3 b - - 3 4"
+   },
+   {
+    "m": "g8d8",
+    "ten": "Xe 3 bình 6",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "1n1c1a2C/2P3R2/3k1a3/6N2/9/9/9/3n5/4p2r1/5K3 w - - 4 5"
+   },
+   {
+    "m": "b9d8",
+    "ten": "Mã 2 tiến 4",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 23,
+    "fen": "1n1c1a2C/2PR5/3k1a3/6N2/9/9/9/3n5/4p2r1/5K3 b - - 5 5"
+   },
+   {
+    "m": "i9d9",
+    "ten": "Pháo 1 bình 6",
+    "an": "Pháo",
+    "chieu": true,
+    "dap": 0,
+    "fen": "3c1a2C/2Pn5/3k1a3/6N2/9/9/9/3n5/4p2r1/5K3 w - - 0 6"
+   }
+  ],
+  "doa": "Xe 8 bình 6 Tốt 5 tiến 1",
+  "dangchieu": false,
+  "khac": [
+   [
+    "d8e8",
+    "mate",
+    -13
+   ],
+   [
+    "d8d9",
+    "mate",
+    -8
+   ],
+   [
+    "g8e8",
+    "mate",
+    -4
+   ]
+  ],
+  "ban": {
+   "b9": "n",
+   "d9": "c",
+   "e9": "k",
+   "i9": "C",
+   "c8": "P",
+   "d8": "P",
+   "e8": "a",
+   "g8": "R",
+   "f7": "a",
+   "i5": "N",
+   "d2": "n",
+   "e1": "p",
+   "h1": "r",
+   "f0": "K"
+  },
+  "ban_cuoi": {
+   "d9": "C",
+   "f9": "a",
+   "c8": "P",
+   "d8": "n",
+   "d7": "k",
+   "f7": "a",
+   "g6": "N",
+   "d2": "n",
+   "e1": "p",
+   "h1": "r",
+   "f0": "K"
+  },
+  "doa_nuoc": "h1f1"
+ },
+ {
+  "id": "TK25",
+  "goc": "166",
+  "zh": "立倾敌国",
+  "vi": "Lập Khuynh Địch Quốc",
+  "url": "43071",
+  "trich": 0,
+  "fen": "4ka3/2R1aR3/3cb4/9/3N5/9/9/C3C4/3p1pnr1/4K4 w - - 0 1",
+  "mate": 6,
+  "quan": 15,
+  "giai": [
+   {
+    "m": "c8c9",
+    "ten": "Xe 7 tiến 1",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "4ka3/2R1aR3/3cb4/9/3N5/9/9/C3C4/3p1pnr1/4K4 w - - 0 1"
+   },
+   {
+    "m": "d7d9",
+    "ten": "Pháo 4 thoái 2",
+    "an": "",
+    "chieu": false,
+    "dap": 57,
+    "fen": "2R1ka3/4aR3/3cb4/9/3N5/9/9/C3C4/3p1pnr1/4K4 b - - 1 1"
+   },
+   {
+    "m": "c9d9",
+    "ten": "Xe 7 bình 6",
+    "an": "Pháo",
+    "chieu": true,
+    "dap": 1,
+    "fen": "2Rcka3/4aR3/4b4/9/3N5/9/9/C3C4/3p1pnr1/4K4 w - - 2 2"
+   },
+   {
+    "m": "e9d9",
+    "ten": "Tướng 5 bình 4",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 45,
+    "fen": "3Rka3/4aR3/4b4/9/3N5/9/9/C3C4/3p1pnr1/4K4 b - - 0 2"
+   },
+   {
+    "m": "f8f9",
+    "ten": "Xe 4 tiến 1",
+    "an": "Sĩ",
+    "chieu": true,
+    "dap": 2,
+    "fen": "3k1a3/4aR3/4b4/9/3N5/9/9/C3C4/3p1pnr1/4K4 w - - 0 3"
+   },
+   {
+    "m": "d9d8",
+    "ten": "Tướng 4 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 49,
+    "fen": "3k1R3/4a4/4b4/9/3N5/9/9/C3C4/3p1pnr1/4K4 b - - 0 3"
+   },
+   {
+    "m": "a2d2",
+    "ten": "Pháo 9 bình 6",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "5R3/3ka4/4b4/9/3N5/9/9/C3C4/3p1pnr1/4K4 w - - 1 4"
+   },
+   {
+    "m": "e8d7",
+    "ten": "Sĩ 5 tiến 4",
+    "an": "",
+    "chieu": false,
+    "dap": 39,
+    "fen": "5R3/3ka4/4b4/9/3N5/9/9/3CC4/3p1pnr1/4K4 b - - 2 4"
+   },
+   {
+    "m": "f9f8",
+    "ten": "Xe 4 thoái 1",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "5R3/3k5/3ab4/9/3N5/9/9/3CC4/3p1pnr1/4K4 w - - 3 5"
+   },
+   {
+    "m": "d8d9",
+    "ten": "Tướng 4 thoái 1",
+    "an": "",
+    "chieu": false,
+    "dap": 39,
+    "fen": "9/3k1R3/3ab4/9/3N5/9/9/3CC4/3p1pnr1/4K4 b - - 4 5"
+   },
+   {
+    "m": "d5c7",
+    "ten": "Mã 6 tiến 7",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "3k5/5R3/3ab4/9/3N5/9/9/3CC4/3p1pnr1/4K4 w - - 5 6"
+   }
+  ],
+  "doa": "Xe 8 tiến 1 Tốt 4 tiến 1",
+  "dangchieu": false,
+  "khac": [
+   [
+    "f8e8",
+    "mate",
+    -11
+   ],
+   [
+    "c8e8",
+    "mate",
+    -11
+   ],
+   [
+    "f8f9",
+    "mate",
+    -4
+   ]
+  ],
+  "ban": {
+   "e9": "k",
+   "f9": "a",
+   "c8": "R",
+   "e8": "a",
+   "f8": "R",
+   "d7": "c",
+   "e7": "b",
+   "d5": "N",
+   "a2": "C",
+   "e2": "C",
+   "d1": "p",
+   "f1": "p",
+   "g1": "n",
+   "h1": "r",
+   "e0": "K"
+  },
+  "ban_cuoi": {
+   "d9": "k",
+   "f8": "R",
+   "c7": "N",
+   "d7": "a",
+   "e7": "b",
+   "d2": "C",
+   "e2": "C",
+   "d1": "p",
+   "f1": "p",
+   "g1": "n",
+   "h1": "r",
+   "e0": "K"
+  },
+  "doa_nuoc": "h1h0"
+ },
+ {
+  "id": "TK26",
+  "goc": "343",
+  "zh": "深入敌境",
+  "vi": "Thâm Nhập Địch Cảnh",
+  "url": "43325",
+  "trich": 0,
+  "fen": "C8/C2Pak3/3cba2b/9/9/9/2R2p1r1/9/4r2p1/5K3 w - - 0 1",
+  "mate": 6,
+  "quan": 15,
+  "giai": [
+   {
+    "m": "c3c9",
+    "ten": "Xe 7 tiến 6",
+    "an": "",
+    "chieu": false,
+    "dap": 41,
+    "fen": "C8/C2Pak3/3cba2b/9/9/9/2R2p1r1/9/4r2p1/5K3 w - - 0 1"
+   },
+   {
+    "m": "e1f1",
+    "ten": "Xe 5 bình 6",
+    "an": "",
+    "chieu": true,
+    "dap": 2,
+    "fen": "C1R6/C2Pak3/3cba2b/9/9/9/5p1r1/9/4r2p1/5K3 b - - 1 1"
+   },
+   {
+    "m": "f0e0",
+    "ten": "Tướng 4 bình 5",
+    "an": "",
+    "chieu": false,
+    "dap": 37,
+    "fen": "C1R6/C2Pak3/3cba2b/9/9/9/5p1r1/9/5r1p1/5K3 w - - 2 2"
+   },
+   {
+    "m": "f1f0",
+    "ten": "Xe 6 tiến 1",
+    "an": "",
+    "chieu": true,
+    "dap": 2,
+    "fen": "C1R6/C2Pak3/3cba2b/9/9/9/5p1r1/9/5r1p1/4K4 b - - 3 2"
+   },
+   {
+    "m": "e0f0",
+    "ten": "Tướng 5 bình 4",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 29,
+    "fen": "C1R6/C2Pak3/3cba2b/9/9/9/5p1r1/9/7p1/4Kr3 w - - 4 3"
+   },
+   {
+    "m": "h3h2",
+    "ten": "Xe 8 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 33,
+    "fen": "C1R6/C2Pak3/3cba2b/9/9/9/5p1r1/9/7p1/5K3 b - - 0 3"
+   },
+   {
+    "m": "c9f9",
+    "ten": "Xe 7 bình 4",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "C1R6/C2Pak3/3cba2b/9/9/9/5p3/7r1/7p1/5K3 w - - 1 4"
+   },
+   {
+    "m": "f8f9",
+    "ten": "Tướng 6 thoái 1",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 20,
+    "fen": "C4R3/C2Pak3/3cba2b/9/9/9/5p3/7r1/7p1/5K3 b - - 2 4"
+   },
+   {
+    "m": "d8d9",
+    "ten": "Tốt 6 tiến 1",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "C4k3/C2Pa4/3cba2b/9/9/9/5p3/7r1/7p1/5K3 w - - 0 5"
+   },
+   {
+    "m": "e7c9",
+    "ten": "Tượng 5 thoái 3",
+    "an": "",
+    "chieu": false,
+    "dap": 16,
+    "fen": "C2P1k3/C3a4/3cba2b/9/9/9/5p3/7r1/7p1/5K3 b - - 1 5"
+   },
+   {
+    "m": "d9e9",
+    "ten": "Tốt 6 bình 5",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "C1bP1k3/C3a4/3c1a2b/9/9/9/5p3/7r1/7p1/5K3 w - - 2 6"
+   }
+  ],
+  "doa": "",
+  "dangchieu": false,
+  "khac": [
+   [
+    "d8e8",
+    "cp",
+    -1271
+   ],
+   [
+    "d8d9",
+    "mate",
+    -11
+   ],
+   [
+    "a9b9",
+    "mate",
+    -11
+   ]
+  ],
+  "ban": {
+   "a9": "C",
+   "a8": "C",
+   "d8": "P",
+   "e8": "a",
+   "f8": "k",
+   "d7": "c",
+   "e7": "b",
+   "f7": "a",
+   "i7": "b",
+   "c3": "R",
+   "f3": "p",
+   "h3": "r",
+   "e1": "r",
+   "h1": "p",
+   "f0": "K"
+  },
+  "ban_cuoi": {
+   "a9": "C",
+   "c9": "b",
+   "e9": "P",
+   "f9": "k",
+   "a8": "C",
+   "e8": "a",
+   "d7": "c",
+   "f7": "a",
+   "i7": "b",
+   "f3": "p",
+   "h2": "r",
+   "h1": "p",
+   "f0": "K"
+  },
+  "doa_nuoc": ""
+ },
+ {
+  "id": "TK27",
+  "goc": "059",
+  "zh": "变现出没",
+  "vi": "Biến Hiện Xuất Một",
+  "url": "42867",
+  "trich": 0,
+  "fen": "2b1ka1r1/3Pa4/5Rc2/5Nr2/9/9/9/7C1/C2p5/4K4 w - - 0 1",
+  "mate": 6,
+  "quan": 14,
+  "giai": [
+   {
+    "m": "a1a9",
+    "ten": "Pháo 9 tiến 8",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "2b1ka1r1/3Pa4/5Rc2/5Nr2/9/9/9/7C1/C2p5/4K4 w - - 0 1"
+   },
+   {
+    "m": "c9a7",
+    "ten": "Tượng 3 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 37,
+    "fen": "C1b1ka1r1/3Pa4/5Rc2/5Nr2/9/9/9/7C1/3p5/4K4 b - - 1 1"
+   },
+   {
+    "m": "d8d9",
+    "ten": "Tốt 6 tiến 1",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "C3ka1r1/3Pa4/b4Rc2/5Nr2/9/9/9/7C1/3p5/4K4 w - - 2 2"
+   },
+   {
+    "m": "e9d9",
+    "ten": "Tướng 5 bình 4",
+    "an": "Tốt",
+    "chieu": false,
+    "dap": 33,
+    "fen": "C2Pka1r1/4a4/b4Rc2/5Nr2/9/9/9/7C1/3p5/4K4 b - - 3 2"
+   },
+   {
+    "m": "f7d7",
+    "ten": "Xe 4 bình 6",
+    "an": "",
+    "chieu": true,
+    "dap": 2,
+    "fen": "C2k1a1r1/4a4/b4Rc2/5Nr2/9/9/9/7C1/3p5/4K4 w - - 0 3"
+   },
+   {
+    "m": "e8d7",
+    "ten": "Sĩ 5 tiến 4",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 27,
+    "fen": "C2k1a1r1/4a4/b2R2c2/5Nr2/9/9/9/7C1/3p5/4K4 b - - 1 3"
+   },
+   {
+    "m": "h2d2",
+    "ten": "Pháo 2 bình 6",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "C2k1a1r1/9/b2a2c2/5Nr2/9/9/9/7C1/3p5/4K4 w - - 0 4"
+   },
+   {
+    "m": "d7e8",
+    "ten": "Sĩ 4 thoái 5",
+    "an": "",
+    "chieu": false,
+    "dap": 25,
+    "fen": "C2k1a1r1/9/b2a2c2/5Nr2/9/9/9/3C5/3p5/4K4 b - - 1 4"
+   },
+   {
+    "m": "f6d7",
+    "ten": "Mã 4 tiến 6",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "C2k1a1r1/4a4/b5c2/5Nr2/9/9/9/3C5/3p5/4K4 w - - 2 5"
+   },
+   {
+    "m": "g6d6",
+    "ten": "Xe 7 bình 4",
+    "an": "",
+    "chieu": false,
+    "dap": 22,
+    "fen": "C2k1a1r1/4a4/b2N2c2/6r2/9/9/9/3C5/3p5/4K4 b - - 3 5"
+   },
+   {
+    "m": "d7c9",
+    "ten": "Mã 6 tiến 7",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "C2k1a1r1/4a4/b2N2c2/3r5/9/9/9/3C5/3p5/4K4 w - - 4 6"
+   }
+  ],
+  "doa": "Xe 7 tiến 6",
+  "dangchieu": false,
+  "khac": [
+   [
+    "f7g7",
+    "cp",
+    -1287
+   ],
+   [
+    "d8d9",
+    "mate",
+    -17
+   ],
+   [
+    "d8e8",
+    "mate",
+    -11
+   ]
+  ],
+  "ban": {
+   "c9": "b",
+   "e9": "k",
+   "f9": "a",
+   "h9": "r",
+   "d8": "P",
+   "e8": "a",
+   "f7": "R",
+   "g7": "c",
+   "f6": "N",
+   "g6": "r",
+   "h2": "C",
+   "a1": "C",
+   "d1": "p",
+   "e0": "K"
+  },
+  "ban_cuoi": {
+   "a9": "C",
+   "c9": "N",
+   "d9": "k",
+   "f9": "a",
+   "h9": "r",
+   "e8": "a",
+   "a7": "b",
+   "g7": "c",
+   "d6": "r",
+   "d2": "C",
+   "d1": "p",
+   "e0": "K"
+  },
+  "doa_nuoc": "g6g0"
+ },
+ {
+  "id": "TK28",
+  "goc": "338",
+  "zh": "英略盖世",
+  "vi": "Anh Lược Cái Thế",
+  "url": "43320",
+  "trich": 0,
+  "fen": "1nb2kr2/3Pa2R1/3nba3/N3C2C1/6r2/9/9/9/9/5K3 w - - 0 1",
+  "mate": 7,
+  "quan": 15,
+  "giai": [
+   {
+    "m": "h8f8",
+    "ten": "Xe 2 bình 4",
+    "an": "",
+    "chieu": true,
+    "dap": 2,
+    "fen": "1nb2kr2/3Pa2R1/3nba3/N3C2C1/6r2/9/9/9/9/5K3 w - - 0 1"
+   },
+   {
+    "m": "f9e9",
+    "ten": "Tướng 6 bình 5",
+    "an": "",
+    "chieu": false,
+    "dap": 39,
+    "fen": "1nb2kr2/3PaR3/3nba3/N3C2C1/6r2/9/9/9/9/5K3 b - - 1 1"
+   },
+   {
+    "m": "d8e8",
+    "ten": "Tốt 6 bình 5",
+    "an": "Sĩ",
+    "chieu": true,
+    "dap": 2,
+    "fen": "1nb1k1r2/3PaR3/3nba3/N3C2C1/6r2/9/9/9/9/5K3 w - - 2 2"
+   },
+   {
+    "m": "f7e8",
+    "ten": "Sĩ 6 thoái 5",
+    "an": "Tốt",
+    "chieu": false,
+    "dap": 42,
+    "fen": "1nb1k1r2/4PR3/3nba3/N3C2C1/6r2/9/9/9/9/5K3 b - - 0 2"
+   },
+   {
+    "m": "f8e8",
+    "ten": "Xe 4 bình 5",
+    "an": "Sĩ",
+    "chieu": true,
+    "dap": 1,
+    "fen": "1nb1k1r2/4aR3/3nb4/N3C2C1/6r2/9/9/9/9/5K3 w - - 0 3"
+   },
+   {
+    "m": "e9d9",
+    "ten": "Tướng 5 bình 4",
+    "an": "",
+    "chieu": false,
+    "dap": 39,
+    "fen": "1nb1k1r2/4R4/3nb4/N3C2C1/6r2/9/9/9/9/5K3 b - - 0 3"
+   },
+   {
+    "m": "a6c7",
+    "ten": "Mã 9 tiến 7",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "1nbk2r2/4R4/3nb4/N3C2C1/6r2/9/9/9/9/5K3 w - - 1 4"
+   },
+   {
+    "m": "b9c7",
+    "ten": "Mã 2 tiến 3",
+    "an": "Mã",
+    "chieu": false,
+    "dap": 36,
+    "fen": "1nbk2r2/4R4/2Nnb4/4C2C1/6r2/9/9/9/9/5K3 b - - 2 4"
+   },
+   {
+    "m": "e8d8",
+    "ten": "Xe 5 bình 6",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "2bk2r2/4R4/2nnb4/4C2C1/6r2/9/9/9/9/5K3 w - - 0 5"
+   },
+   {
+    "m": "d9d8",
+    "ten": "Tướng 4 tiến 1",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 26,
+    "fen": "2bk2r2/3R5/2nnb4/4C2C1/6r2/9/9/9/9/5K3 b - - 1 5"
+   },
+   {
+    "m": "e6d6",
+    "ten": "Pháo 5 bình 6",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "2b3r2/3k5/2nnb4/4C2C1/6r2/9/9/9/9/5K3 w - - 0 6"
+   },
+   {
+    "m": "d8e8",
+    "ten": "Tướng 4 bình 5",
+    "an": "",
+    "chieu": false,
+    "dap": 27,
+    "fen": "2b3r2/3k5/2nnb4/3C3C1/6r2/9/9/9/9/5K3 b - - 1 6"
+   },
+   {
+    "m": "h6e6",
+    "ten": "Pháo 2 bình 5",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "2b3r2/4k4/2nnb4/3C3C1/6r2/9/9/9/9/5K3 w - - 2 7"
+   }
+  ],
+  "doa": "",
+  "dangchieu": false,
+  "khac": [
+   [
+    "h6f6",
+    "cp",
+    -1228
+   ],
+   [
+    "e6e3",
+    "cp",
+    -1258
+   ],
+   [
+    "e6f6",
+    "cp",
+    -1288
+   ]
+  ],
+  "ban": {
+   "b9": "n",
+   "c9": "b",
+   "f9": "k",
+   "g9": "r",
+   "d8": "P",
+   "e8": "a",
+   "h8": "R",
+   "d7": "n",
+   "e7": "b",
+   "f7": "a",
+   "a6": "N",
+   "e6": "C",
+   "h6": "C",
+   "g5": "r",
+   "f0": "K"
+  },
+  "ban_cuoi": {
+   "c9": "b",
+   "g9": "r",
+   "e8": "k",
+   "c7": "n",
+   "d7": "n",
+   "e7": "b",
+   "d6": "C",
+   "e6": "C",
+   "g5": "r",
+   "f0": "K"
+  },
+  "doa_nuoc": ""
+ },
+ {
+  "id": "TK29",
+  "goc": "156",
+  "zh": "三献刖足",
+  "vi": "Tam Hiến Ngoạt Túc",
+  "url": "43061",
+  "trich": 0,
+  "fen": "3k5/1PR1a4/2Nab3b/6C2/9/4n4/9/9/2cp5/1rc1K2R1 w - - 0 1",
+  "mate": 7,
+  "quan": 16,
+  "giai": [
+   {
+    "m": "h0h9",
+    "ten": "Xe 2 tiến 9",
+    "an": "",
+    "chieu": true,
+    "dap": 3,
+    "fen": "3k5/1PR1a4/2Nab3b/6C2/9/4n4/9/9/2cp5/1rc1K2R1 w - - 0 1"
+   },
+   {
+    "m": "i7g9",
+    "ten": "Tượng 9 thoái 7",
+    "an": "",
+    "chieu": false,
+    "dap": 37,
+    "fen": "3k3R1/1PR1a4/2Nab3b/6C2/9/4n4/9/9/2cp5/1rc1K4 b - - 1 1"
+   },
+   {
+    "m": "h9g9",
+    "ten": "Xe 2 bình 3",
+    "an": "Tượng",
+    "chieu": true,
+    "dap": 2,
+    "fen": "3k2bR1/1PR1a4/2Nab4/6C2/9/4n4/9/9/2cp5/1rc1K4 w - - 2 2"
+   },
+   {
+    "m": "e7g9",
+    "ten": "Tượng 5 thoái 7",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 26,
+    "fen": "3k2R2/1PR1a4/2Nab4/6C2/9/4n4/9/9/2cp5/1rc1K4 b - - 0 2"
+   },
+   {
+    "m": "c8c9",
+    "ten": "Xe 7 tiến 1",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3k2b2/1PR1a4/2Na5/6C2/9/4n4/9/9/2cp5/1rc1K4 w - - 0 3"
+   },
+   {
+    "m": "d9d8",
+    "ten": "Tướng 4 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 33,
+    "fen": "2Rk2b2/1P2a4/2Na5/6C2/9/4n4/9/9/2cp5/1rc1K4 b - - 1 3"
+   },
+   {
+    "m": "g6d6",
+    "ten": "Pháo 3 bình 6",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "2R3b2/1P1ka4/2Na5/6C2/9/4n4/9/9/2cp5/1rc1K4 w - - 2 4"
+   },
+   {
+    "m": "e4d6",
+    "ten": "Mã 5 thoái 4",
+    "an": "Pháo",
+    "chieu": false,
+    "dap": 17,
+    "fen": "2R3b2/1P1ka4/2Na5/3C5/9/4n4/9/9/2cp5/1rc1K4 b - - 3 4"
+   },
+   {
+    "m": "c9d9",
+    "ten": "Xe 7 bình 6",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "2R3b2/1P1ka4/2Na5/3n5/9/9/9/9/2cp5/1rc1K4 w - - 0 5"
+   },
+   {
+    "m": "e8d9",
+    "ten": "Sĩ 5 thoái 4",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 10,
+    "fen": "3R2b2/1P1ka4/2Na5/3n5/9/9/9/9/2cp5/1rc1K4 b - - 1 5"
+   },
+   {
+    "m": "c7b9",
+    "ten": "Mã 7 tiến 8",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3a2b2/1P1k5/2Na5/3n5/9/9/9/9/2cp5/1rc1K4 w - - 0 6"
+   },
+   {
+    "m": "c1c9",
+    "ten": "Pháo sau thoái 8",
+    "an": "",
+    "chieu": false,
+    "dap": 3,
+    "fen": "1N1a2b2/1P1k5/3a5/3n5/9/9/9/9/2cp5/1rc1K4 b - - 1 6"
+   },
+   {
+    "m": "b8c8",
+    "ten": "Tốt 8 bình 7",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "1Nca2b2/1P1k5/3a5/3n5/9/9/9/9/3p5/1rc1K4 w - - 2 7"
+   }
+  ],
+  "doa": "Pháo trước bình 8 Pháo trước thoái 7",
+  "dangchieu": false,
+  "khac": [
+   [
+    "c8c9",
+    "mate",
+    -13
+   ],
+   [
+    "g6d6",
+    "mate",
+    -8
+   ],
+   [
+    "c8d8",
+    "mate",
+    -7
+   ]
+  ],
+  "ban": {
+   "d9": "k",
+   "b8": "P",
+   "c8": "R",
+   "e8": "a",
+   "c7": "N",
+   "d7": "a",
+   "e7": "b",
+   "i7": "b",
+   "g6": "C",
+   "e4": "n",
+   "c1": "c",
+   "d1": "p",
+   "b0": "r",
+   "c0": "c",
+   "e0": "K",
+   "h0": "R"
+  },
+  "ban_cuoi": {
+   "b9": "N",
+   "c9": "c",
+   "d9": "a",
+   "g9": "b",
+   "c8": "P",
+   "d8": "k",
+   "d7": "a",
+   "d6": "n",
+   "d1": "p",
+   "b0": "r",
+   "c0": "c",
+   "e0": "K"
+  },
+  "doa_nuoc": "c0h0"
+ },
+ {
+  "id": "TK30",
+  "goc": "LK3",
+  "zh": "杀代用张",
+  "vi": "Sát Đại Dụng Trương",
+  "url": "42439",
+  "trich": 0,
+  "fen": "4k1b2/2R6/b2a5/9/N8/8R/9/8C/c3p1p2/3p1K3 w - - 0 1",
+  "mate": 7,
+  "quan": 13,
+  "giai": [
+   {
+    "m": "i4e4",
+    "ten": "Xe 1 bình 5",
+    "an": "",
+    "chieu": true,
+    "dap": 3,
+    "fen": "4k1b2/2R6/b2a5/9/N8/8R/9/8C/c3p1p2/3p1K3 w - - 0 1"
+   },
+   {
+    "m": "g9e7",
+    "ten": "Tượng 7 tiến 5",
+    "an": "",
+    "chieu": false,
+    "dap": 52,
+    "fen": "4k1b2/2R6/b2a5/9/N8/4R4/9/8C/c3p1p2/3p1K3 b - - 1 1"
+   },
+   {
+    "m": "e4e7",
+    "ten": "Xe 5 tiến 3",
+    "an": "Tượng",
+    "chieu": true,
+    "dap": 2,
+    "fen": "4k4/2R6/b2ab4/9/N8/4R4/9/8C/c3p1p2/3p1K3 w - - 2 2"
+   },
+   {
+    "m": "e9d9",
+    "ten": "Tướng 5 bình 4",
+    "an": "",
+    "chieu": false,
+    "dap": 51,
+    "fen": "4k4/2R6/b2aR4/9/N8/9/9/8C/c3p1p2/3p1K3 b - - 0 2"
+   },
+   {
+    "m": "c8d8",
+    "ten": "Xe 7 bình 6",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3k5/2R6/b2aR4/9/N8/9/9/8C/c3p1p2/3p1K3 w - - 1 3"
+   },
+   {
+    "m": "d9d8",
+    "ten": "Tướng 4 tiến 1",
+    "an": "Xe",
+    "chieu": false,
+    "dap": 34,
+    "fen": "3k5/3R5/b2aR4/9/N8/9/9/8C/c3p1p2/3p1K3 b - - 2 3"
+   },
+   {
+    "m": "a5c6",
+    "ten": "Mã 9 tiến 7",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "9/3k5/b2aR4/9/N8/9/9/8C/c3p1p2/3p1K3 w - - 0 4"
+   },
+   {
+    "m": "d8d9",
+    "ten": "Tướng 4 thoái 1",
+    "an": "",
+    "chieu": false,
+    "dap": 37,
+    "fen": "9/3k5/b2aR4/2N6/9/9/9/8C/c3p1p2/3p1K3 b - - 1 4"
+   },
+   {
+    "m": "c6b8",
+    "ten": "Mã 7 tiến 8",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "3k5/9/b2aR4/2N6/9/9/9/8C/c3p1p2/3p1K3 w - - 2 5"
+   },
+   {
+    "m": "d9d8",
+    "ten": "Tướng 4 tiến 1",
+    "an": "",
+    "chieu": false,
+    "dap": 34,
+    "fen": "3k5/1N7/b2aR4/9/9/9/9/8C/c3p1p2/3p1K3 b - - 3 5"
+   },
+   {
+    "m": "i2d2",
+    "ten": "Pháo 1 bình 6",
+    "an": "",
+    "chieu": true,
+    "dap": 1,
+    "fen": "9/1N1k5/b2aR4/9/9/9/9/8C/c3p1p2/3p1K3 w - - 4 6"
+   },
+   {
+    "m": "d7e8",
+    "ten": "Sĩ 4 thoái 5",
+    "an": "",
+    "chieu": false,
+    "dap": 33,
+    "fen": "9/1N1k5/b2aR4/9/9/9/9/3C5/c3p1p2/3p1K3 b - - 5 6"
+   },
+   {
+    "m": "b8d7",
+    "ten": "Mã 8 thoái 6",
+    "an": "",
+    "chieu": true,
+    "dap": 0,
+    "fen": "9/1N1ka4/b3R4/9/9/9/9/3C5/c3p1p2/3p1K3 w - - 6 7"
+   }
+  ],
+  "doa": "Tốt 4 bình 5 Tốt 5 tiến 1",
+  "dangchieu": false,
+  "khac": [
+   [
+    "c8e8",
+    "mate",
+    -5
+   ],
+   [
+    "c8c9",
+    "mate",
+    -4
+   ],
+   [
+    "i4i3",
+    "mate",
+    -1
+   ]
+  ],
+  "ban": {
+   "e9": "k",
+   "g9": "b",
+   "c8": "R",
+   "a7": "b",
+   "d7": "a",
+   "a5": "N",
+   "i4": "R",
+   "i2": "C",
+   "a1": "c",
+   "e1": "p",
+   "g1": "p",
+   "d0": "p",
+   "f0": "K"
+  },
+  "ban_cuoi": {
+   "d8": "k",
+   "e8": "a",
+   "a7": "b",
+   "d7": "N",
+   "e7": "R",
+   "d2": "C",
+   "a1": "c",
+   "e1": "p",
+   "g1": "p",
+   "d0": "p",
+   "f0": "K"
+  },
+  "doa_nuoc": "d0e0"
+ }
+]

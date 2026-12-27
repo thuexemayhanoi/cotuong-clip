@@ -1,3 +1,10 @@
+# TK-CP01 • 27/12/2026 • 30 Shorts "Thế cờ khó" TK01–TK30 • Chủ kênh yêu cầu làm và hẹn giờ đăng
+- Khung mỗi clip (51,2–56,8 giây): INTRO SHORTS 10 giây, câu đố, 10 giây đếm ngược, lời giải từng nước, kêu gọi đăng ký. Mã `klib/the_kho.py` (dùng chung bộ dựng `klib/nhap_mon.py`), lời và SEO `klib/scripts/the_kho/viet_bai.py` (ghi ra `bai.json`), FEN và nước đi `du_kien.json`, bản giao SRT, JPG, JSON ở `giao/`, bảng Excel cùng thư mục, kiểm thử `klib/test_the_kho.py`.
+- Nguồn: 25 thế nguyên từ sách cổ, 5 thế (TK01, TK10, TK17, TK19, TK20) là đoạn cuối của thế dài hơn, đã ghi rõ trong mô tả. Không trùng thế nào của loạt 60 Shorts. Fairy-Stockfish chứng minh Đỏ chiếu bí bắt buộc: 1 thế 3 nước, 9 thế 4 nước, 10 thế 5 nước, 7 thế 6 nước, 3 thế 7 nước; thế chiếu liên tục còn được vét cạn lại trong kiểm thử.
+- QA: 30/30 đúng intro, −14 LUFS, true peak ≤ −1, cổng tên MC PASS, XQW1 XQ-00002161 tới XQ-00002190.
+- Lịch: 18:15 (giờ Việt Nam) mỗi ngày, 28/12/2026 tới 26/01/2027, đăng qua repo `stickman-studio` nhánh `yt-test`. YouTube đã đọc lại đúng giờ, đủ bìa, 13 thẻ mỗi clip; mã video ở `klib/scripts/the_kho/youtube.json`. **Không đăng lại.**
+- **Chưa làm:** chưa ai nghe duyệt giọng bằng tai; SRT, danh sách phát và bình luận ghim chưa tải được vì thiếu quyền.
+
 # NM-CP01 • 27/12/2026 • 3 Shorts "Cờ tướng cho người mới" NM01–NM03 • Chủ kênh yêu cầu làm và hẹn giờ đăng
 - NM01 cách đi 7 quân (2:48), NM02 chiếu Tướng và chiếu bí (2:48), NM03 ván đầu tiên (2:46), đã gồm INTRO SHORTS. Mã `klib/nhap_mon.py`, lời và SEO `klib/scripts/nhap_mon/viet_bai.py` (ghi ra `bai.json`), bản giao SRT, JPG, JSON ở `klib/scripts/nhap_mon/giao/`, kiểm thử `klib/test_nhap_mon.py`.
 - QA: đúng intro, −14 LUFS, true peak ≤ −1, cổng tên MC PASS, XQW1 XQ-00002158 tới XQ-00002160. Mọi nước và mọi câu "chiếu, chiếu bí, hết nước đi, bị ghim" đều được máy thử lại.

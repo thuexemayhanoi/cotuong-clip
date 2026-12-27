@@ -1,0 +1,8248 @@
+[
+ {
+  "id": "TK01",
+  "so": "Thế 1/30",
+  "nhan": "THẾ CỜ KHÓ 1 / 30",
+  "nhip": [
+   {
+    "loi": "Đỏ còn đủ hai Xe. Vậy mà cách thắng nhanh nhất lại là bỏ bớt một con.",
+    "chu": [
+     "BỎ XE NGAY?",
+     "Còn hai Xe, bỏ một con"
+    ],
+    "the": "2ba2CN1/R8/5k3/8p/5r3/2p6/P1P5P/3CR4/4K4/5AB1c",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 1 / 30",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "f7"
+      ],
+      "mau": "do",
+      "luc": 0.3
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong ba nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 3 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Thí Xe! Xe lao thẳng vào mặt Tướng. Đen chỉ có một nước, là Tướng ăn Xe.",
+    "chu": [
+     "NƯỚC 1",
+     "Xe 9 bình 4"
+    ],
+    "nhan": "LỜI GIẢI 1 / 3",
+    "ve": [
+     {
+      "k": "di",
+      "m": "a8f8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f7f8",
+      "luc": 0.49
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Pháo bỏ đi ăn Tượng, mở chân cho con Mã trong góc. Mã chiếu! Tướng phải chạy lên.",
+    "chu": [
+     "NƯỚC 2",
+     "Pháo 3 bình 7"
+    ],
+    "nhan": "LỜI GIẢI 2 / 3",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g9c9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f8f7",
+      "luc": 0.74
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe giữa lao tới sát Tướng. Tướng không dám ăn, vì ăn là lộ mặt Tướng Đỏ. Chiếu bí!",
+    "chu": [
+     "NƯỚC 3",
+     "Xe 5 tiến 5"
+    ],
+    "nhan": "LỜI GIẢI 3 / 3",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e2e7",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "f7"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Giải được thì bình luận số một. Nhớ đăng ký kênh, mai có thế mới!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "BỎ XE NGAY?",
+    "CHIẾU BÍ 3 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "2ba2CN1/R8/5k3/8p/5r3/2p6/P1P5P/3CR4/4K4/5AB1c",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 304, Chúng Tinh Củng Nguyệt (众星拱月), trích từ sau lượt 7 của đường giải",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_43286.html",
+   "fen": "2ba2CN1/R8/5k3/8p/5r3/2p6/P1P5P/3CR4/4K4/5AB1c w - - 1 8",
+   "so_nuoc": 3,
+   "loi_giai": [
+    "Xe 9 bình 4",
+    "Tướng 6 thoái 1",
+    "Pháo 3 bình 7",
+    "Tướng 6 tiến 1",
+    "Xe 5 tiến 5"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế khó: thí Xe ngay nước đầu, chiếu bí 3 nước | Thế 1/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Bỏ xe ngay? Đỏ thắng trong 3 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 3 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Đỏ còn đủ hai Xe. Vậy mà cách thắng nhanh nhất lại là bỏ bớt một con. Đỏ đi trước, chiếu bí trong 3 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Xe 9 bình 4 – Tướng 6 thoái 1\n2. Pháo 3 bình 7 – Tướng 6 tiến 1\n3. Xe 5 tiến 5 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 304, Chúng Tinh Củng Nguyệt (众星拱月), trích từ sau lượt 7 của đường giải. Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 3 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Xe 9 bình 4) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2026-12-28T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK02",
+  "so": "Thế 2/30",
+  "nhan": "THẾ CỜ KHÓ 2 / 30",
+  "nhip": [
+   {
+    "loi": "Đen sắp chiếu bí bằng Tốt. Đỏ chỉ có một nước để thắng, đi khác là thua.",
+    "chu": [
+     "ĐI SAI LÀ THUA",
+     "Đen sắp chiếu bí bằng Tốt"
+    ],
+    "the": "1C3k3/1N2P4/1nN1b4/9/9/9/9/4p4/3p1p3/4K4",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 2 / 30",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "f1",
+       "f0"
+      ],
+      "mau": "do",
+      "luc": 0.25,
+      "ho": 70
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong bốn nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 4 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Mã nhảy vào cung, tự làm ngòi cho Pháo chiếu. Đen chỉ còn cách kéo Tượng về chắn.",
+    "chu": [
+     "NƯỚC 1",
+     "Mã 7 tiến 6"
+    ],
+    "nhan": "LỜI GIẢI 1 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "c7d9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e7c9",
+      "luc": 0.56
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Tốt bước sang, chiếu tiếp. Có Mã giữ Tốt, Tướng phải né vào giữa.",
+    "chu": [
+     "NƯỚC 2",
+     "Tốt 5 bình 4"
+    ],
+    "nhan": "LỜI GIẢI 2 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e8f8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f9e9",
+      "luc": 0.41
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã lùi về. Giờ chính con Tượng lại thành ngòi cho Pháo! Tượng phải bỏ chạy.",
+    "chu": [
+     "NƯỚC 3",
+     "Mã 6 thoái 7"
+    ],
+    "nhan": "LỜI GIẢI 3 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "d9c7",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "c9e7",
+      "luc": 0.74
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Con Mã thứ hai nhảy vào. Hai Mã một Tốt khóa kín cung. Chiếu bí!",
+    "chu": [
+     "NƯỚC 4",
+     "Mã 8 thoái 6"
+    ],
+    "nhan": "LỜI GIẢI 4 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "b8d7",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e9"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Thấy hay thì đăng ký kênh nhé. Mỗi ngày một thế cờ khó!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "ĐI SAI LÀ THUA",
+    "CHIẾU BÍ 4 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "1C3k3/1N2P4/1nN1b4/9/9/9/9/4p4/3p1p3/4K4",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 84, Song Đình Điểm Thủy (双蜓点水)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_42892.html",
+   "fen": "1C3k3/1N2P4/1nN1b4/9/9/9/9/4p4/3p1p3/4K4 w - - 0 1",
+   "so_nuoc": 4,
+   "loi_giai": [
+    "Mã 7 tiến 6",
+    "Tượng 5 thoái 3",
+    "Tốt 5 bình 4",
+    "Tướng 6 bình 5",
+    "Mã 6 thoái 7",
+    "Tượng 3 tiến 5",
+    "Mã 8 thoái 6"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế khó: hai Mã một Tốt khóa cung, chiếu bí 4 nước | Thế 2/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Đi sai là thua Đỏ thắng trong 4 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 4 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Đen sắp chiếu bí bằng Tốt. Đỏ chỉ có một nước để thắng, đi khác là thua. Đỏ đi trước, chiếu bí trong 4 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Mã 7 tiến 6 – Tượng 5 thoái 3\n2. Tốt 5 bình 4 – Tướng 6 bình 5\n3. Mã 6 thoái 7 – Tượng 3 tiến 5\n4. Mã 8 thoái 6 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 84, Song Đình Điểm Thủy (双蜓点水). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 4 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Mã 7 tiến 6) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2026-12-29T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK03",
+  "so": "Thế 3/30",
+  "nhan": "THẾ CỜ KHÓ 3 / 30",
+  "nhip": [
+   {
+    "loi": "Xe Đen chỉ cần một nước nữa là chiếu bí. Đỏ phải ra tay trước.",
+    "chu": [
+     "CÒN MỘT NHỊP",
+     "Xe Đen sắp chiếu bí"
+    ],
+    "the": "3k1a3/9/3a5/3rRN2C/9/9/9/6n2/5r3/4K4",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 3 / 30",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "f1",
+       "f0"
+      ],
+      "mau": "do",
+      "luc": 0.25,
+      "ho": 70
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong bốn nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 4 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Xe xuống sát đáy, chiếu. Tướng chỉ còn một chỗ để bước lên.",
+    "chu": [
+     "NƯỚC 1",
+     "Xe 5 tiến 3"
+    ],
+    "nhan": "LỜI GIẢI 1 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e6e9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d9d8",
+      "luc": 0.42
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe chui luôn ra sau lưng Tướng. Bỏ Xe! Tướng buộc phải quay lại ăn.",
+    "chu": [
+     "NƯỚC 2",
+     "Xe 5 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 2 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e9d9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d8d9",
+      "luc": 0.57
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Giờ Pháo mới ăn Xe Đen, lấy Sĩ làm ngòi mà chiếu. Sĩ phải tránh ra.",
+    "chu": [
+     "NƯỚC 3",
+     "Pháo 1 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 3 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "i6d6",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d7e8",
+      "luc": 0.74
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã nhảy lên đứng trước Pháo. Đây là đòn Mã hậu Pháo, chiếu bí!",
+    "chu": [
+     "NƯỚC 4",
+     "Mã 4 tiến 6"
+    ],
+    "nhan": "LỜI GIẢI 4 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f6d7",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "d9"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Bạn giải được mấy nước? Đăng ký kênh nhé, mỗi ngày một thế cờ khó!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "MÃ HẬU PHÁO",
+    "CHIẾU BÍ 4 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "3k1a3/9/3a5/3rRN2C/9/9/9/6n2/5r3/4K4",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 265, Nhập Huyệt Thủ Hổ (入穴取虎)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_42977.html",
+   "fen": "3k1a3/9/3a5/3rRN2C/9/9/9/6n2/5r3/4K4 w - - 0 1",
+   "so_nuoc": 4,
+   "loi_giai": [
+    "Xe 5 tiến 3",
+    "Tướng 4 tiến 1",
+    "Xe 5 bình 6",
+    "Tướng 4 thoái 1",
+    "Pháo 1 bình 6",
+    "Sĩ 4 thoái 5",
+    "Mã 4 tiến 6"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Giải cờ thế: thí Xe rồi Mã hậu Pháo, chiếu bí 4 nước | Thế 3/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Mã hậu pháo Đỏ thắng trong 4 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 4 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Xe Đen chỉ cần một nước nữa là chiếu bí. Đỏ phải ra tay trước. Đỏ đi trước, chiếu bí trong 4 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Xe 5 tiến 3 – Tướng 4 tiến 1\n2. Xe 5 bình 6 – Tướng 4 thoái 1\n3. Pháo 1 bình 6 – Sĩ 4 thoái 5\n4. Mã 4 tiến 6 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 265, Nhập Huyệt Thủ Hổ (入穴取虎). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 4 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "giải cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Xe 5 tiến 3) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2026-12-30T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK04",
+  "so": "Thế 4/30",
+  "nhan": "THẾ CỜ KHÓ 4 / 30",
+  "nhip": [
+   {
+    "loi": "Trên bàn chỉ còn chín quân. Nhìn thì dễ, nhưng Đen đang dọa chiếu bí.",
+    "chu": [
+     "CHỈ CÓ 9 QUÂN",
+     "Mà vẫn không dễ"
+    ],
+    "the": "3k5/4R4/4N1r2/9/9/2N5C/9/9/3r1p3/4K4",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 4 / 30",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "d1",
+       "d0"
+      ],
+      "mau": "do",
+      "luc": 0.25,
+      "ho": 70
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong bốn nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 4 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Xe xuống đáy, chiếu. Tướng bước lên.",
+    "chu": [
+     "NƯỚC 1",
+     "Xe 5 tiến 1"
+    ],
+    "nhan": "LỜI GIẢI 1 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e8e9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d9d8",
+      "luc": 0.57
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe sang ngang, chiếu từ sau lưng. Có Mã giữ nên Tướng không dám ăn, phải né vào giữa.",
+    "chu": [
+     "NƯỚC 2",
+     "Xe 5 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 2 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e9d9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d8e8",
+      "luc": 0.79
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Pháo kéo vào giữa, lấy chính con Mã làm ngòi. Tướng ăn luôn con Mã!",
+    "chu": [
+     "NƯỚC 3",
+     "Pháo 1 bình 5"
+    ],
+    "nhan": "LỜI GIẢI 3 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "i4e4",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e8e7",
+      "luc": 0.68
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Trúng kế rồi! Con Mã còn lại nhảy vào trước Pháo. Mã hậu Pháo, chiếu bí!",
+    "chu": [
+     "NƯỚC 4",
+     "Mã 7 tiến 5"
+    ],
+    "nhan": "LỜI GIẢI 4 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "c4e5",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e7"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Giải được thì bình luận số một. Nhớ đăng ký kênh, mai có thế mới!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "CHỈ CÒN 9 QUÂN",
+    "CHIẾU BÍ 4 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "3k5/4R4/4N1r2/9/9/2N5C/9/9/3r1p3/4K4",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Lạn Kha Thần Cơ (烂柯神机), Thâm Nhập Kỳ Trở (深入其阻)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_42449.html",
+   "fen": "3k5/4R4/4N1r2/9/9/2N5C/9/9/3r1p3/4K4 w - - 0 1",
+   "so_nuoc": 4,
+   "loi_giai": [
+    "Xe 5 tiến 1",
+    "Tướng 4 tiến 1",
+    "Xe 5 bình 6",
+    "Tướng 4 bình 5",
+    "Pháo 1 bình 5",
+    "Tướng 5 tiến 1",
+    "Mã 7 tiến 5"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế 9 quân: bỏ một Mã, chiếu bí 4 nước | Thế 4/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Chỉ còn 9 quân Đỏ thắng trong 4 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 4 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Trên bàn chỉ còn chín quân. Nhìn thì dễ, nhưng Đen đang dọa chiếu bí. Đỏ đi trước, chiếu bí trong 4 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Xe 5 tiến 1 – Tướng 4 tiến 1\n2. Xe 5 bình 6 – Tướng 4 bình 5\n3. Pháo 1 bình 5 – Tướng 5 tiến 1\n4. Mã 7 tiến 5 (chiếu bí)\n\nThế cờ: Lạn Kha Thần Cơ (烂柯神机), Thâm Nhập Kỳ Trở (深入其阻). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 4 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Xe 5 tiến 1) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2026-12-31T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK05",
+  "so": "Thế 5/30",
+  "nhan": "THẾ CỜ KHÓ 5 / 30",
+  "nhip": [
+   {
+    "loi": "Quân quyết định thế này đứng im từ đầu tới cuối. Bạn đoán ra quân nào không?",
+    "chu": [
+     "AI KẾT LIỄU?",
+     "Một quân đứng im từ đầu"
+    ],
+    "the": "2b1k1b2/3Ra4/2r2a2r/6R2/4P4/7C1/9/9/4p4/5K3",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 5 / 30",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "e9"
+      ],
+      "mau": "do",
+      "luc": 0.3
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong bốn nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 4 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Pháo xuống góc, chiếu. Tượng Đen bay lên để bỏ ngòi.",
+    "chu": [
+     "NƯỚC 1",
+     "Pháo 2 tiến 5"
+    ],
+    "nhan": "LỜI GIẢI 1 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h4h9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "g9e7",
+      "luc": 0.43
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe theo xuống ngay, chiếu tiếp. Sĩ giữa phải lùi về chắn.",
+    "chu": [
+     "NƯỚC 2",
+     "Xe 3 tiến 3"
+    ],
+    "nhan": "LỜI GIẢI 2 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g6g9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e8f9",
+      "luc": 0.55
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Giờ thí Xe! Xe đâm thẳng vào giữa cung. Sĩ còn lại ăn Xe, lộ bốn bị mở toang.",
+    "chu": [
+     "NƯỚC 3",
+     "Xe 6 bình 5"
+    ],
+    "nhan": "LỜI GIẢI 3 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "d8e8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f7e8",
+      "luc": 0.51
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe ăn Sĩ, chiếu. Tướng Đen không dám ăn lại, vì Tướng Đỏ đứng canh từ dưới nhà. Chiếu bí!",
+    "chu": [
+     "NƯỚC 4",
+     "Xe 3 bình 4"
+    ],
+    "nhan": "LỜI GIẢI 4 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g9f9",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e9"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Thấy hay thì đăng ký kênh nhé. Mỗi ngày một thế cờ khó!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "AI KẾT LIỄU?",
+    "CHIẾU BÍ 4 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "2b1k1b2/3Ra4/2r2a2r/6R2/4P4/7C1/9/9/4p4/5K3",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 236, Hoài Xuân Dục Dựng (怀春育孕)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_42948.html",
+   "fen": "2b1k1b2/3Ra4/2r2a2r/6R2/4P4/7C1/9/9/4p4/5K3 w - - 0 1",
+   "so_nuoc": 4,
+   "loi_giai": [
+    "Pháo 2 tiến 5",
+    "Tượng 7 tiến 5",
+    "Xe 3 tiến 3",
+    "Sĩ 5 thoái 6",
+    "Xe 6 bình 5",
+    "Sĩ trước thoái 5",
+    "Xe 3 bình 4"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế khó: quân kết liễu là Tướng Đỏ, chiếu bí 4 nước | Thế 5/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Ai kết liễu? Đỏ thắng trong 4 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 4 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Quân quyết định thế này đứng im từ đầu tới cuối. Bạn đoán ra quân nào không? Đỏ đi trước, chiếu bí trong 4 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Pháo 2 tiến 5 – Tượng 7 tiến 5\n2. Xe 3 tiến 3 – Sĩ 5 thoái 6\n3. Xe 6 bình 5 – Sĩ trước thoái 5\n4. Xe 3 bình 4 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 236, Hoài Xuân Dục Dựng (怀春育孕). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 4 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Pháo 2 tiến 5) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-01T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK06",
+  "so": "Thế 6/30",
+  "nhan": "THẾ CỜ KHÓ 6 / 30",
+  "nhip": [
+   {
+    "loi": "Đỏ có hai Xe, hai Pháo. Muốn thắng nhanh nhất thì phải bỏ quân nào trước?",
+    "chu": [
+     "HAI XE, HAI PHÁO",
+     "Bỏ quân nào trước?"
+    ],
+    "the": "1c1k5/4R4/4N4/4rC3/9/6Rr1/9/6C2/4p4/5K3",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 6 / 30",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "d9"
+      ],
+      "mau": "do",
+      "luc": 0.3
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong bốn nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 4 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Bỏ Xe! Xe giữa lao vào miệng Tướng. Tướng ăn Xe.",
+    "chu": [
+     "NƯỚC 1",
+     "Xe 5 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 1 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e8d8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d9d8",
+      "luc": 0.73
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe còn lại lên hàng tám, chiếu. Tướng phải bước lên nữa.",
+    "chu": [
+     "NƯỚC 2",
+     "Xe 3 tiến 4"
+    ],
+    "nhan": "LỜI GIẢI 2 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g4g8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d8d7",
+      "luc": 0.56
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Pháo tiến lên chiếu ngang, lấy Mã làm ngòi. Tướng hết đường, đành ăn Mã.",
+    "chu": [
+     "NƯỚC 3",
+     "Pháo 3 tiến 5"
+    ],
+    "nhan": "LỜI GIẢI 3 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g2g7",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d7e7",
+      "luc": 0.6
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Pháo thứ hai nhích một bước. Hai Pháo chồng nhau, gọi là trùng Pháo. Chiếu bí!",
+    "chu": [
+     "NƯỚC 4",
+     "Pháo 4 tiến 1"
+    ],
+    "nhan": "LỜI GIẢI 4 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f6f7",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e7"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Bạn giải được mấy nước? Đăng ký kênh nhé, mỗi ngày một thế cờ khó!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "BỎ QUÂN NÀO?",
+    "CHIẾU BÍ 4 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "1c1k5/4R4/4N4/4rC3/9/6Rr1/9/6C2/4p4/5K3",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 275, Lộ Xa Thừa Mã (路车乘马)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_42987.html",
+   "fen": "1c1k5/4R4/4N4/4rC3/9/6Rr1/9/6C2/4p4/5K3 w - - 0 1",
+   "so_nuoc": 4,
+   "loi_giai": [
+    "Xe 5 bình 6",
+    "Tướng 4 tiến 1",
+    "Xe 3 tiến 4",
+    "Tướng 4 tiến 1",
+    "Pháo 3 tiến 5",
+    "Tướng 4 bình 5",
+    "Pháo 4 tiến 1"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Giải cờ thế: bỏ Xe, bỏ Mã, trùng Pháo chiếu bí 4 nước | Thế 6/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Bỏ quân nào? Đỏ thắng trong 4 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 4 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Đỏ có hai Xe, hai Pháo. Muốn thắng nhanh nhất thì phải bỏ quân nào trước? Đỏ đi trước, chiếu bí trong 4 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Xe 5 bình 6 – Tướng 4 tiến 1\n2. Xe 3 tiến 4 – Tướng 4 tiến 1\n3. Pháo 3 tiến 5 – Tướng 4 bình 5\n4. Pháo 4 tiến 1 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 275, Lộ Xa Thừa Mã (路车乘马). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 4 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "giải cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Xe 5 bình 6) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-02T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK07",
+  "so": "Thế 7/30",
+  "nhan": "THẾ CỜ KHÓ 7 / 30",
+  "nhip": [
+   {
+    "loi": "Nước hay nhất ở đây không chiếu, cũng không ăn quân nào. Bạn tìm ra không?",
+    "chu": [
+     "KHÔNG CHIẾU",
+     "Mà vẫn thắng nhanh nhất"
+    ],
+    "the": "3ak4/3RaP1N1/5c1Cc/9/1rb6/9/9/5C3/1p2r1p2/3K5",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 7 / 30",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "e9"
+      ],
+      "mau": "do",
+      "luc": 0.3
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong bốn nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 4 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Pháo Đỏ bỏ đi thật xa. Nó vừa rút mất ngòi của Pháo Đen ngoài biên. Đen đâm Xe xuống chiếu.",
+    "chu": [
+     "NƯỚC 1",
+     "Pháo 2 thoái 6"
+    ],
+    "nhan": "LỜI GIẢI 1 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h7h1",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e1e0",
+      "luc": 0.74
+     }
+    ],
+    "kiem": {
+     "chieu": true,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Tướng ăn luôn Xe. Đen kéo Tượng về giữa, nhưng muộn rồi.",
+    "chu": [
+     "NƯỚC 2",
+     "Tướng 6 bình 5"
+    ],
+    "nhan": "LỜI GIẢI 2 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "d0e0",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "c5e7",
+      "luc": 0.4
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Tốt xuống đáy, chiếu. Sĩ phải ăn Tốt.",
+    "chu": [
+     "NƯỚC 3",
+     "Tốt 4 tiến 1"
+    ],
+    "nhan": "LỜI GIẢI 3 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f8f9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e8f9",
+      "luc": 0.58
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã nhảy vào ăn Pháo, chiếu bí! Pháo biên mất ngòi rồi, không ăn lại Mã được.",
+    "chu": [
+     "NƯỚC 4",
+     "Mã 2 thoái 4"
+    ],
+    "nhan": "LỜI GIẢI 4 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h8f7",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e9"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Giải được thì bình luận số một. Nhớ đăng ký kênh, mai có thế mới!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "KHÔNG CẦN CHIẾU",
+    "CHIẾU BÍ 4 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "3ak4/3RaP1N1/5c1Cc/9/1rb6/9/9/5C3/1p2r1p2/3K5",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 323, Lâm Nạn Vong Khu (临难忘躯)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_43305.html",
+   "fen": "3ak4/3RaP1N1/5c1Cc/9/1rb6/9/9/5C3/1p2r1p2/3K5 w - - 0 1",
+   "so_nuoc": 4,
+   "loi_giai": [
+    "Pháo 2 thoái 6",
+    "Xe 5 tiến 1",
+    "Tướng 6 bình 5",
+    "Tượng 3 thoái 5",
+    "Tốt 4 tiến 1",
+    "Sĩ 5 thoái 6",
+    "Mã 2 thoái 4"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế khó: nước lặng rút ngòi Pháo, chiếu bí 4 nước | Thế 7/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Không cần chiếu Đỏ thắng trong 4 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 4 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Nước hay nhất ở đây không chiếu, cũng không ăn quân nào. Bạn tìm ra không? Đỏ đi trước, chiếu bí trong 4 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Pháo 2 thoái 6 – Xe 5 tiến 1\n2. Tướng 6 bình 5 – Tượng 3 thoái 5\n3. Tốt 4 tiến 1 – Sĩ 5 thoái 6\n4. Mã 2 thoái 4 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 323, Lâm Nạn Vong Khu (临难忘躯). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 4 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Pháo 2 thoái 6) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-03T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK08",
+  "so": "Thế 8/30",
+  "nhan": "THẾ CỜ KHÓ 8 / 30",
+  "nhip": [
+   {
+    "loi": "Đỏ chỉ còn một Mã, một Pháo, một Tốt để tấn công. Vậy có đủ chiếu bí không?",
+    "chu": [
+     "MÃ, PHÁO, TỐT",
+     "Đủ để chiếu bí không?"
+    ],
+    "the": "r4k3/4a1P2/1n3a3/4N4/9/9/9/4C4/4p4/2BK5",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 8 / 30",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "f9"
+      ],
+      "mau": "do",
+      "luc": 0.3
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong bốn nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 4 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Tốt bước sang trước mặt Tướng. Có Mã giữ, Tướng không dám ăn, phải né.",
+    "chu": [
+     "NƯỚC 1",
+     "Tốt 3 bình 4"
+    ],
+    "nhan": "LỜI GIẢI 1 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g8f8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f9e9",
+      "luc": 0.44
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Tốt xuống tận đáy, tự nộp mạng! Tướng buộc phải ăn.",
+    "chu": [
+     "NƯỚC 2",
+     "Tốt 4 tiến 1"
+    ],
+    "nhan": "LỜI GIẢI 2 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f8f9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e9f9",
+      "luc": 0.62
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã nhảy lên chiếu. Tướng chỉ còn một chỗ để bước.",
+    "chu": [
+     "NƯỚC 3",
+     "Mã 5 tiến 3"
+    ],
+    "nhan": "LỜI GIẢI 3 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e6g7",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f9f8",
+      "luc": 0.4
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Pháo kéo sang đúng lộ Tướng, mượn Sĩ Đen làm ngòi. Chiếu bí!",
+    "chu": [
+     "NƯỚC 4",
+     "Pháo 5 bình 4"
+    ],
+    "nhan": "LỜI GIẢI 4 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e2f2",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "f8"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Thấy hay thì đăng ký kênh nhé. Mỗi ngày một thế cờ khó!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "ĐỦ CHIẾU BÍ?",
+    "CHIẾU BÍ 4 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "r4k3/4a1P2/1n3a3/4N4/9/9/9/4C4/4p4/2BK5",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 284, Nhất Kỵ Khốn Ngụy (一骑困魏)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_42996.html",
+   "fen": "r4k3/4a1P2/1n3a3/4N4/9/9/9/4C4/4p4/2BK5 w - - 0 1",
+   "so_nuoc": 4,
+   "loi_giai": [
+    "Tốt 3 bình 4",
+    "Tướng 6 bình 5",
+    "Tốt 4 tiến 1",
+    "Tướng 5 bình 6",
+    "Mã 5 tiến 3",
+    "Tướng 6 tiến 1",
+    "Pháo 5 bình 4"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế khó: Mã Pháo Tốt có đủ chiếu bí? Giải trong 4 nước | Thế 8/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Đủ chiếu bí? Đỏ thắng trong 4 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 4 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Đỏ chỉ còn một Mã, một Pháo, một Tốt để tấn công. Vậy có đủ chiếu bí không? Đỏ đi trước, chiếu bí trong 4 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Tốt 3 bình 4 – Tướng 6 bình 5\n2. Tốt 4 tiến 1 – Tướng 5 bình 6\n3. Mã 5 tiến 3 – Tướng 6 tiến 1\n4. Pháo 5 bình 4 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 284, Nhất Kỵ Khốn Ngụy (一骑困魏). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 4 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Tốt 3 bình 4) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-04T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK09",
+  "so": "Thế 9/30",
+  "nhan": "THẾ CỜ KHÓ 9 / 30",
+  "nhip": [
+   {
+    "loi": "Đen đang dọa chiếu bí. Đỏ đi sai một nước là thua.",
+    "chu": [
+     "ĐI SAI LÀ THUA",
+     "Đen đang dọa chiếu bí"
+    ],
+    "the": "2bak1b2/4aR2C/6N1n/9/9/9/5c3/4BC3/3p1r1n1/4K2c1",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 9 / 30",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "f1",
+       "f0"
+      ],
+      "mau": "do",
+      "luc": 0.25,
+      "ho": 70
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong bốn nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 4 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Pháo xuống góc, chiếu. Mã Đen lùi về đỡ.",
+    "chu": [
+     "NƯỚC 1",
+     "Pháo 1 tiến 1"
+    ],
+    "nhan": "LỜI GIẢI 1 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "i8i9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "i7h9",
+      "luc": 0.56
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí Xe ngay sát Tướng! Sĩ buộc phải ăn.",
+    "chu": [
+     "NƯỚC 2",
+     "Xe 4 tiến 1"
+    ],
+    "nhan": "LỜI GIẢI 2 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f8f9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e8f9",
+      "luc": 0.57
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Pháo nhảy vào ăn Tượng, chiếu tiếp. Sĩ lại phải chạy về giữa.",
+    "chu": [
+     "NƯỚC 3",
+     "Pháo 1 bình 3"
+    ],
+    "nhan": "LỜI GIẢI 3 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "i9g9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f9e8",
+      "luc": 0.58
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã nhảy vào giữa Pháo và Tướng. Mã hậu Pháo nằm ngang, chiếu bí!",
+    "chu": [
+     "NƯỚC 4",
+     "Mã 3 tiến 4"
+    ],
+    "nhan": "LỜI GIẢI 4 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g7f9",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e9"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Bạn giải được mấy nước? Đăng ký kênh nhé, mỗi ngày một thế cờ khó!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "MỘT NƯỚC DUY NHẤT",
+    "CHIẾU BÍ 4 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "2bak1b2/4aR2C/6N1n/9/9/9/5c3/4BC3/3p1r1n1/4K2c1",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 39, Bác Vọng Thiêu Đồn (博望烧屯)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_42847.html",
+   "fen": "2bak1b2/4aR2C/6N1n/9/9/9/5c3/4BC3/3p1r1n1/4K2c1 w - - 0 1",
+   "so_nuoc": 4,
+   "loi_giai": [
+    "Pháo 1 tiến 1",
+    "Mã 9 thoái 8",
+    "Xe 4 tiến 1",
+    "Sĩ 5 thoái 6",
+    "Pháo 1 bình 3",
+    "Sĩ 6 tiến 5",
+    "Mã 3 tiến 4"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Thế cờ khó: thí Xe, Mã hậu Pháo nằm ngang, chiếu bí 4 nước | Thế 9/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Một nước duy nhất Đỏ thắng trong 4 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 4 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Đen đang dọa chiếu bí. Đỏ đi sai một nước là thua. Đỏ đi trước, chiếu bí trong 4 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Pháo 1 tiến 1 – Mã 9 thoái 8\n2. Xe 4 tiến 1 – Sĩ 5 thoái 6\n3. Pháo 1 bình 3 – Sĩ 6 tiến 5\n4. Mã 3 tiến 4 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 39, Bác Vọng Thiêu Đồn (博望烧屯). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 4 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Pháo 1 tiến 1) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-05T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK10",
+  "so": "Thế 10/30",
+  "nhan": "THẾ CỜ KHÓ 10 / 30",
+  "nhip": [
+   {
+    "loi": "Ở thế này, chiếu ngay chưa phải là nhanh nhất. Vậy Đỏ nên đi gì?",
+    "chu": [
+     "ĐỪNG VỘI CHIẾU",
+     "Nhanh nhất là nước lặng"
+    ],
+    "the": "2C6/4ak3/2N2aR1b/4P4/2b6/6B2/8P/5p3/4K4/6c2",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 10 / 30",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "f8"
+      ],
+      "mau": "do",
+      "luc": 0.3
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong bốn nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 4 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Xe chỉ nhích ngang một ô, rồi dọa lên hàng tám. Đen đem Tốt ra chiếu trả.",
+    "chu": [
+     "NƯỚC 1",
+     "Xe 3 bình 2"
+    ],
+    "nhan": "LỜI GIẢI 1 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g7h7",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f2f1",
+      "luc": 0.65
+     }
+    ],
+    "kiem": {
+     "chieu": true,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Tướng ăn Tốt, vẫn bình tĩnh. Đen vội kéo Sĩ lên.",
+    "chu": [
+     "NƯỚC 2",
+     "Tướng 5 bình 4"
+    ],
+    "nhan": "LỜI GIẢI 2 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e1f1",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e8d7",
+      "luc": 0.59
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe lên hàng tám, chiếu. Tướng phải lùi về đáy.",
+    "chu": [
+     "NƯỚC 3",
+     "Xe 2 tiến 1"
+    ],
+    "nhan": "LỜI GIẢI 3 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h7h8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f8f9",
+      "luc": 0.51
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã nhảy vào đứng cạnh Pháo. Mã hậu Pháo, chiếu bí!",
+    "chu": [
+     "NƯỚC 4",
+     "Mã 7 tiến 6"
+    ],
+    "nhan": "LỜI GIẢI 4 / 4",
+    "ve": [
+     {
+      "k": "di",
+      "m": "c7d9",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "f9"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Giải được thì bình luận số một. Nhớ đăng ký kênh, mai có thế mới!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "ĐỪNG VỘI CHIẾU",
+    "CHIẾU BÍ 4 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "2C6/4ak3/2N2aR1b/4P4/2b6/6B2/8P/5p3/4K4/6c2",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 295, Nhiễu Giang Tát Võng (绕江撒网), trích từ sau lượt 7 của đường giải",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_43277.html",
+   "fen": "2C6/4ak3/2N2aR1b/4P4/2b6/6B2/8P/5p3/4K4/6c2 w - - 1 8",
+   "so_nuoc": 4,
+   "loi_giai": [
+    "Xe 3 bình 2",
+    "Tốt 6 tiến 1",
+    "Tướng 5 bình 4",
+    "Sĩ 5 tiến 4",
+    "Xe 2 tiến 1",
+    "Tướng 6 thoái 1",
+    "Mã 7 tiến 6"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Giải cờ thế: đừng vội chiếu, nước lặng thắng trong 4 nước | Thế 10/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Đừng vội chiếu Đỏ thắng trong 4 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 4 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Ở thế này, chiếu ngay chưa phải là nhanh nhất. Vậy Đỏ nên đi gì? Đỏ đi trước, chiếu bí trong 4 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Xe 3 bình 2 – Tốt 6 tiến 1\n2. Tướng 5 bình 4 – Sĩ 5 tiến 4\n3. Xe 2 tiến 1 – Tướng 6 thoái 1\n4. Mã 7 tiến 6 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 295, Nhiễu Giang Tát Võng (绕江撒网), trích từ sau lượt 7 của đường giải. Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 4 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "giải cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Xe 3 bình 2) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-06T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK11",
+  "so": "Thế 11/30",
+  "nhan": "THẾ CỜ KHÓ 11 / 30",
+  "nhip": [
+   {
+    "loi": "Nước cuối của thế này vừa đỡ chiếu, vừa chiếu bí. Bạn thấy được không?",
+    "chu": [
+     "VỪA ĐỠ, VỪA BÍ",
+     "Nước cuối đẹp nhất loạt"
+    ],
+    "the": "4rc3/4ak3/9/9/9/9/9/2R6/3pA4/cr1AKC3",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 11 / 30",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "b0",
+       "d0"
+      ],
+      "mau": "do",
+      "luc": 0.25,
+      "ho": 70
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong năm nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 5 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Xe sang chiếu. Đen chỉ có một nước, lên Sĩ che.",
+    "chu": [
+     "NƯỚC 1",
+     "Xe 7 bình 4"
+    ],
+    "nhan": "LỜI GIẢI 1 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "c2f2",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e8f7",
+      "luc": 0.4
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe tránh qua, lộ Pháo phía sau. Sĩ vừa che lại thành ngòi! Đen phải rút Sĩ.",
+    "chu": [
+     "NƯỚC 2",
+     "Xe 4 bình 5"
+    ],
+    "nhan": "LỜI GIẢI 2 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f2e2",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f7e8",
+      "luc": 0.78
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Đỏ đưa Sĩ mình ra làm ngòi. Pháo lại chiếu. Đen lại lên Sĩ.",
+    "chu": [
+     "NƯỚC 3",
+     "Sĩ 5 tiến 4"
+    ],
+    "nhan": "LỜI GIẢI 3 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e1f2",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e8f7",
+      "luc": 0.73
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí Xe sát mặt Tướng! Đen phải ăn, và chiếu ngược lại Đỏ.",
+    "chu": [
+     "NƯỚC 4",
+     "Xe 5 tiến 6"
+    ],
+    "nhan": "LỜI GIẢI 4 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e2e8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e9e8",
+      "luc": 0.4
+     }
+    ],
+    "kiem": {
+     "chieu": true,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Sĩ Đỏ lùi về che Tướng, mở luôn đường Pháo. Chiếu bí!",
+    "chu": [
+     "NƯỚC 5",
+     "Sĩ 4 thoái 5"
+    ],
+    "nhan": "LỜI GIẢI 5 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f2e1",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "f8"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Thấy hay thì đăng ký kênh nhé. Mỗi ngày một thế cờ khó!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "VỪA ĐỠ VỪA BÍ",
+    "CHIẾU BÍ 5 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "4rc3/4ak3/9/9/9/9/9/2R6/3pA4/cr1AKC3",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 75, Hào Soái Tâm Phục (豪帅心服)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_42883.html",
+   "fen": "4rc3/4ak3/9/9/9/9/9/2R6/3pA4/cr1AKC3 w - - 0 1",
+   "so_nuoc": 5,
+   "loi_giai": [
+    "Xe 7 bình 4",
+    "Sĩ 5 tiến 6",
+    "Xe 4 bình 5",
+    "Sĩ 6 thoái 5",
+    "Sĩ 5 tiến 4",
+    "Sĩ 5 tiến 6",
+    "Xe 5 tiến 6",
+    "Xe 5 tiến 1",
+    "Sĩ 4 thoái 5"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế khó: nước cuối vừa đỡ vừa chiếu bí, giải 5 nước | Thế 11/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Vừa đỡ vừa bí Đỏ thắng trong 5 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 5 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Nước cuối của thế này vừa đỡ chiếu, vừa chiếu bí. Bạn thấy được không? Đỏ đi trước, chiếu bí trong 5 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Xe 7 bình 4 – Sĩ 5 tiến 6\n2. Xe 4 bình 5 – Sĩ 6 thoái 5\n3. Sĩ 5 tiến 4 – Sĩ 5 tiến 6\n4. Xe 5 tiến 6 – Xe 5 tiến 1\n5. Sĩ 4 thoái 5 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 75, Hào Soái Tâm Phục (豪帅心服). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 5 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Xe 7 bình 4) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-07T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK12",
+  "so": "Thế 12/30",
+  "nhan": "THẾ CỜ KHÓ 12 / 30",
+  "nhip": [
+   {
+    "loi": "Đen dọa chiếu bí tới nơi. Chỉ một nước cứu được Đỏ, mà còn thắng luôn.",
+    "chu": [
+     "ĐEN DỌA BÍ RỒI",
+     "Chỉ một nước cứu được"
+    ],
+    "the": "2bak4/2R6/4b4/5N3/4pC3/9/9/9/4p2r1/3p1K3",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 12 / 30",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "h1",
+       "h0"
+      ],
+      "mau": "do",
+      "luc": 0.25,
+      "ho": 70
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong năm nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 5 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Mã nhảy vào chiếu. Tướng phải né sang cánh.",
+    "chu": [
+     "NƯỚC 1",
+     "Mã 4 tiến 3"
+    ],
+    "nhan": "LỜI GIẢI 1 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f6g8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e9f9",
+      "luc": 0.43
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe sang trước mặt Tướng, chiếu. Tướng quay lại giữa.",
+    "chu": [
+     "NƯỚC 2",
+     "Xe 7 bình 4"
+    ],
+    "nhan": "LỜI GIẢI 2 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "c8f8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f9e9",
+      "luc": 0.6
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe bỏ đi, mở chân cho Mã. Mã chiếu! Tướng lại phải né.",
+    "chu": [
+     "NƯỚC 3",
+     "Xe 4 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 3 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f8d8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e9f9",
+      "luc": 0.65
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe ăn Sĩ, chiếu từ dưới đáy. Tướng phải bước lên.",
+    "chu": [
+     "NƯỚC 4",
+     "Xe 6 tiến 1"
+    ],
+    "nhan": "LỜI GIẢI 4 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "d8d9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f9f8",
+      "luc": 0.58
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã lùi về ngay trước Pháo. Mã hậu Pháo, chiếu bí!",
+    "chu": [
+     "NƯỚC 5",
+     "Mã 3 thoái 4"
+    ],
+    "nhan": "LỜI GIẢI 5 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g8f6",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "f8"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Bạn giải được mấy nước? Đăng ký kênh nhé, mỗi ngày một thế cờ khó!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "MỘT NƯỚC CỨU ĐỎ",
+    "CHIẾU BÍ 5 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "2bak4/2R6/4b4/5N3/4pC3/9/9/9/4p2r1/3p1K3",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Lạn Kha Thần Cơ (烂柯神机), Hồi Phong Vũ Tuyết (回风舞雪)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_42377.html",
+   "fen": "2bak4/2R6/4b4/5N3/4pC3/9/9/9/4p2r1/3p1K3 w - - 0 1",
+   "so_nuoc": 5,
+   "loi_giai": [
+    "Mã 4 tiến 3",
+    "Tướng 5 bình 6",
+    "Xe 7 bình 4",
+    "Tướng 6 bình 5",
+    "Xe 4 bình 6",
+    "Tướng 5 bình 6",
+    "Xe 6 tiến 1",
+    "Tướng 6 tiến 1",
+    "Mã 3 thoái 4"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Giải cờ thế: một nước cứu Đỏ, chiếu bí 5 nước | Thế 12/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Một nước cứu đỏ Đỏ thắng trong 5 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 5 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Đen dọa chiếu bí tới nơi. Chỉ một nước cứu được Đỏ, mà còn thắng luôn. Đỏ đi trước, chiếu bí trong 5 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Mã 4 tiến 3 – Tướng 5 bình 6\n2. Xe 7 bình 4 – Tướng 6 bình 5\n3. Xe 4 bình 6 – Tướng 5 bình 6\n4. Xe 6 tiến 1 – Tướng 6 tiến 1\n5. Mã 3 thoái 4 (chiếu bí)\n\nThế cờ: Lạn Kha Thần Cơ (烂柯神机), Hồi Phong Vũ Tuyết (回风舞雪). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 5 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "giải cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Mã 4 tiến 3) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-08T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK13",
+  "so": "Thế 13/30",
+  "nhan": "THẾ CỜ KHÓ 13 / 30",
+  "nhip": [
+   {
+    "loi": "Có một cách bắt Xe Đen tự tay hại Tướng nhà mình. Bạn tìm ra không?",
+    "chu": [
+     "XE ĐEN HẠI TƯỚNG",
+     "Làm sao bắt nó tự hại?"
+    ],
+    "the": "2b1ka3/1R2a1P2/4b4/5R2C/4N4/4n4/9/4p4/1r5r1/4K4",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 13 / 30",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "e9"
+      ],
+      "mau": "do",
+      "luc": 0.3
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong năm nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 5 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Pháo xuống góc, chiếu. Xe Đen chạy về đỡ.",
+    "chu": [
+     "NƯỚC 1",
+     "Pháo 1 tiến 3"
+    ],
+    "nhan": "LỜI GIẢI 1 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "i6i9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "h1h9",
+      "luc": 0.55
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí Xe ăn Sĩ! Tướng bước lên ăn lại.",
+    "chu": [
+     "NƯỚC 2",
+     "Xe 8 bình 5"
+    ],
+    "nhan": "LỜI GIẢI 2 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "b8e8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e9e8",
+      "luc": 0.4
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe thứ hai vào chiếu, có Tốt giữ. Tướng phải lùi.",
+    "chu": [
+     "NƯỚC 3",
+     "Xe 4 tiến 2"
+    ],
+    "nhan": "LỜI GIẢI 3 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f6f8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e8e9",
+      "luc": 0.68
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe ăn nốt Sĩ, chiếu. Tướng lại phải lên.",
+    "chu": [
+     "NƯỚC 4",
+     "Xe 4 tiến 1"
+    ],
+    "nhan": "LỜI GIẢI 4 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f8f9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e9e8",
+      "luc": 0.51
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe lùi một bước. Tướng muốn về đáy thì chính Xe Đen làm ngòi cho Pháo. Chiếu bí!",
+    "chu": [
+     "NƯỚC 5",
+     "Xe 4 thoái 1"
+    ],
+    "nhan": "LỜI GIẢI 5 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f9f8",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e8"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Giải được thì bình luận số một. Nhớ đăng ký kênh, mai có thế mới!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "XE ĐEN HẠI TƯỚNG",
+    "CHIẾU BÍ 5 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "2b1ka3/1R2a1P2/4b4/5R2C/4N4/4n4/9/4p4/1r5r1/4K4",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 167, Công Thành Lược Địa (功成略地)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_43072.html",
+   "fen": "2b1ka3/1R2a1P2/4b4/5R2C/4N4/4n4/9/4p4/1r5r1/4K4 w - - 0 1",
+   "so_nuoc": 5,
+   "loi_giai": [
+    "Pháo 1 tiến 3",
+    "Xe 8 thoái 8",
+    "Xe 8 bình 5",
+    "Tướng 5 tiến 1",
+    "Xe 4 tiến 2",
+    "Tướng 5 thoái 1",
+    "Xe 4 tiến 1",
+    "Tướng 5 tiến 1",
+    "Xe 4 thoái 1"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế khó: bắt Xe Đen tự hại Tướng, chiếu bí 5 nước | Thế 13/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Xe đen hại tướng Đỏ thắng trong 5 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 5 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Có một cách bắt Xe Đen tự tay hại Tướng nhà mình. Bạn tìm ra không? Đỏ đi trước, chiếu bí trong 5 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Pháo 1 tiến 3 – Xe 8 thoái 8\n2. Xe 8 bình 5 – Tướng 5 tiến 1\n3. Xe 4 tiến 2 – Tướng 5 thoái 1\n4. Xe 4 tiến 1 – Tướng 5 tiến 1\n5. Xe 4 thoái 1 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 167, Công Thành Lược Địa (功成略地). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 5 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Pháo 1 tiến 3) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-09T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK14",
+  "so": "Thế 14/30",
+  "nhan": "THẾ CỜ KHÓ 14 / 30",
+  "nhip": [
+   {
+    "loi": "Đỏ phải bỏ một Pháo, bỏ một Xe, rồi mới thắng. Theo kịp không?",
+    "chu": [
+     "BỎ PHÁO, BỎ XE",
+     "Rồi mới thắng"
+    ],
+    "the": "3cka1n1/3Ra4/3nb4/7N1/9/6C2/9/9/2r2p2r/1R2K4",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 14 / 30",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "e9"
+      ],
+      "mau": "do",
+      "luc": 0.3
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong năm nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 5 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Bỏ Pháo! Pháo nhảy xuống đáy chiếu, Tượng phải ăn.",
+    "chu": [
+     "NƯỚC 1",
+     "Pháo 3 tiến 5"
+    ],
+    "nhan": "LỜI GIẢI 1 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g4g9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e7g9",
+      "luc": 0.71
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã nhảy vào chiếu. Đen lùi Mã về cản chân, nước đỡ duy nhất.",
+    "chu": [
+     "NƯỚC 2",
+     "Mã 2 tiến 4"
+    ],
+    "nhan": "LỜI GIẢI 2 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h6f7",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d7f8",
+      "luc": 0.4
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Bỏ luôn Xe! Xe ăn Pháo, Tướng phải ăn lại.",
+    "chu": [
+     "NƯỚC 3",
+     "Xe 6 tiến 1"
+    ],
+    "nhan": "LỜI GIẢI 3 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "d8d9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e9d9",
+      "luc": 0.56
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe cuối cùng phóng một mạch xuống đáy. Xe Đen vội về che.",
+    "chu": [
+     "NƯỚC 4",
+     "Xe 8 tiến 9"
+    ],
+    "nhan": "LỜI GIẢI 4 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "b0b9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "c1c9",
+      "luc": 0.67
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe ăn Xe, chiếu bí! Con Mã Đỏ khóa mất chỗ chạy của Tướng.",
+    "chu": [
+     "NƯỚC 5",
+     "Xe 8 bình 7"
+    ],
+    "nhan": "LỜI GIẢI 5 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "b9c9",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "d9"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Thấy hay thì đăng ký kênh nhé. Mỗi ngày một thế cờ khó!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "BỎ PHÁO, BỎ XE",
+    "CHIẾU BÍ 5 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "3cka1n1/3Ra4/3nb4/7N1/9/6C2/9/9/2r2p2r/1R2K4",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 160, Ỷ Lư Vọng Tử (倚闾望子)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_43065.html",
+   "fen": "3cka1n1/3Ra4/3nb4/7N1/9/6C2/9/9/2r2p2r/1R2K4 w - - 0 1",
+   "so_nuoc": 5,
+   "loi_giai": [
+    "Pháo 3 tiến 5",
+    "Tượng 5 thoái 7",
+    "Mã 2 tiến 4",
+    "Mã 4 thoái 6",
+    "Xe 6 tiến 1",
+    "Tướng 5 bình 4",
+    "Xe 8 tiến 9",
+    "Xe 3 thoái 8",
+    "Xe 8 bình 7"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế khó: bỏ Pháo, bỏ Xe rồi chiếu bí 5 nước | Thế 14/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Bỏ pháo, bỏ xe Đỏ thắng trong 5 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 5 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Đỏ phải bỏ một Pháo, bỏ một Xe, rồi mới thắng. Theo kịp không? Đỏ đi trước, chiếu bí trong 5 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Pháo 3 tiến 5 – Tượng 5 thoái 7\n2. Mã 2 tiến 4 – Mã 4 thoái 6\n3. Xe 6 tiến 1 – Tướng 5 bình 4\n4. Xe 8 tiến 9 – Xe 3 thoái 8\n5. Xe 8 bình 7 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 160, Ỷ Lư Vọng Tử (倚闾望子). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 5 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Pháo 3 tiến 5) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-10T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK15",
+  "so": "Thế 15/30",
+  "nhan": "THẾ CỜ KHÓ 15 / 30",
+  "nhip": [
+   {
+    "loi": "Đỏ sẽ bỏ hai Xe, bỏ cả một Mã. Còn đúng một con Mã, mà vẫn thắng.",
+    "chu": [
+     "CÒN ĐÚNG 1 MÃ",
+     "Mà vẫn chiếu bí"
+    ],
+    "the": "3a1k3/1Nc1a1R2/5rN2/9/9/9/9/9/3p5/4K1Rrc",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 15 / 30",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "h0",
+       "g0"
+      ],
+      "mau": "do",
+      "luc": 0.25,
+      "ho": 70
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong năm nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 5 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Xe xuống đáy, chiếu. Tướng chỉ có nước bước lên.",
+    "chu": [
+     "NƯỚC 1",
+     "Xe trước tiến 1"
+    ],
+    "nhan": "LỜI GIẢI 1 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g8g9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f9f8",
+      "luc": 0.43
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí Xe thứ nhất! Sĩ phải ăn.",
+    "chu": [
+     "NƯỚC 2",
+     "Xe trước bình 4"
+    ],
+    "nhan": "LỜI GIẢI 2 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g9f9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e8f9",
+      "luc": 0.59
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí luôn Mã! Xe Đen ăn Mã, mà Pháo Đen lại thành chiếu Đỏ.",
+    "chu": [
+     "NƯỚC 3",
+     "Mã 3 tiến 2"
+    ],
+    "nhan": "LỜI GIẢI 3 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g7h9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "h0h9",
+      "luc": 0.4
+     }
+    ],
+    "kiem": {
+     "chieu": true,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí nốt Xe thứ hai, vừa đỡ vừa chiếu lại! Pháo Đen buộc phải ăn.",
+    "chu": [
+     "NƯỚC 4",
+     "Xe 3 tiến 8"
+    ],
+    "nhan": "LỜI GIẢI 4 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g0g8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "c8g8",
+      "luc": 0.65
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Đỏ còn đúng một con Mã. Nó nhảy vào ăn Sĩ, chiếu bí!",
+    "chu": [
+     "NƯỚC 5",
+     "Mã 8 tiến 6"
+    ],
+    "nhan": "LỜI GIẢI 5 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "b8d9",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "f8"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Bạn giải được mấy nước? Đăng ký kênh nhé, mỗi ngày một thế cờ khó!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "CÒN ĐÚNG 1 MÃ",
+    "CHIẾU BÍ 5 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "3a1k3/1Nc1a1R2/5rN2/9/9/9/9/9/3p5/4K1Rrc",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 224, Tùy Hình Trợ Thắng (随形助胜)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_42936.html",
+   "fen": "3a1k3/1Nc1a1R2/5rN2/9/9/9/9/9/3p5/4K1Rrc w - - 0 1",
+   "so_nuoc": 5,
+   "loi_giai": [
+    "Xe trước tiến 1",
+    "Tướng 6 tiến 1",
+    "Xe trước bình 4",
+    "Sĩ 5 thoái 6",
+    "Mã 3 tiến 2",
+    "Xe 8 thoái 9",
+    "Xe 3 tiến 8",
+    "Pháo 3 bình 7",
+    "Mã 8 tiến 6"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế khó: bỏ hai Xe một Mã, còn đúng một Mã vẫn chiếu bí | Thế 15/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Còn đúng 1 mã Đỏ thắng trong 5 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 5 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Đỏ sẽ bỏ hai Xe, bỏ cả một Mã. Còn đúng một con Mã, mà vẫn thắng. Đỏ đi trước, chiếu bí trong 5 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Xe trước tiến 1 – Tướng 6 tiến 1\n2. Xe trước bình 4 – Sĩ 5 thoái 6\n3. Mã 3 tiến 2 – Xe 8 thoái 9\n4. Xe 3 tiến 8 – Pháo 3 bình 7\n5. Mã 8 tiến 6 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 224, Tùy Hình Trợ Thắng (随形助胜). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 5 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Xe trước tiến 1) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-11T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK16",
+  "so": "Thế 16/30",
+  "nhan": "THẾ CỜ KHÓ 16 / 30",
+  "nhip": [
+   {
+    "loi": "Hai Xe, hai Pháo, một Mã cùng muốn đánh. Quân nào phải đi trước?",
+    "chu": [
+     "QUÂN NÀO ĐI TRƯỚC?",
+     "Hai Xe, hai Pháo, một Mã"
+    ],
+    "the": "1C2kab2/rN2a2R1/2r1c3b/9/9/5R3/9/7C1/9/3K5",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 16 / 30",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "e9"
+      ],
+      "mau": "do",
+      "luc": 0.3
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong năm nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 5 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Mã nhảy vào góc cung, làm ngòi cho Pháo chiếu. Xe Đen vội về che.",
+    "chu": [
+     "NƯỚC 1",
+     "Mã 8 tiến 6"
+    ],
+    "nhan": "LỜI GIẢI 1 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "b8d9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "c7c9",
+      "luc": 0.71
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí Xe ăn Sĩ giữa! Sĩ kia ăn lại.",
+    "chu": [
+     "NƯỚC 2",
+     "Xe 2 bình 5"
+    ],
+    "nhan": "LỜI GIẢI 2 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h8e8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f9e8",
+      "luc": 0.56
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Pháo thứ hai xuống đáy, mượn Tượng Đen làm ngòi. Sĩ phải quay về.",
+    "chu": [
+     "NƯỚC 3",
+     "Pháo 2 tiến 7"
+    ],
+    "nhan": "LỜI GIẢI 3 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h2h9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e8f9",
+      "luc": 0.74
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe ăn Sĩ, chiếu. Tướng phải bước lên.",
+    "chu": [
+     "NƯỚC 4",
+     "Xe 4 tiến 5"
+    ],
+    "nhan": "LỜI GIẢI 4 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f4f9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e9e8",
+      "luc": 0.45
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe lùi một bước, có Mã giữ. Tướng hết đường, chiếu bí!",
+    "chu": [
+     "NƯỚC 5",
+     "Xe 4 thoái 1"
+    ],
+    "nhan": "LỜI GIẢI 5 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f9f8",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e8"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Giải được thì bình luận số một. Nhớ đăng ký kênh, mai có thế mới!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "AI ĐI TRƯỚC?",
+    "CHIẾU BÍ 5 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "1C2kab2/rN2a2R1/2r1c3b/9/9/5R3/9/7C1/9/3K5",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 12, Điên Viên Ẩm Giản (颠猿饮涧)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_42820.html",
+   "fen": "1C2kab2/rN2a2R1/2r1c3b/9/9/5R3/9/7C1/9/3K5 w - - 0 1",
+   "so_nuoc": 5,
+   "loi_giai": [
+    "Mã 8 tiến 6",
+    "Xe 3 thoái 2",
+    "Xe 2 bình 5",
+    "Sĩ 6 tiến 5",
+    "Pháo 2 tiến 7",
+    "Sĩ 5 thoái 6",
+    "Xe 4 tiến 5",
+    "Tướng 5 tiến 1",
+    "Xe 4 thoái 1"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Giải cờ thế: hai Xe hai Pháo một Mã, quân nào đi trước? | Thế 16/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Ai đi trước? Đỏ thắng trong 5 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 5 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Hai Xe, hai Pháo, một Mã cùng muốn đánh. Quân nào phải đi trước? Đỏ đi trước, chiếu bí trong 5 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Mã 8 tiến 6 – Xe 3 thoái 2\n2. Xe 2 bình 5 – Sĩ 6 tiến 5\n3. Pháo 2 tiến 7 – Sĩ 5 thoái 6\n4. Xe 4 tiến 5 – Tướng 5 tiến 1\n5. Xe 4 thoái 1 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 12, Điên Viên Ẩm Giản (颠猿饮涧). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 5 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "giải cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Mã 8 tiến 6) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-12T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK17",
+  "so": "Thế 17/30",
+  "nhan": "THẾ CỜ KHÓ 17 / 30",
+  "nhip": [
+   {
+    "loi": "Xe Đen còn một nước nữa là chiếu bí. Đỏ phải đánh thế nào?",
+    "chu": [
+     "CỨU TƯỚNG ĐỎ",
+     "Xe Đen sắp chiếu bí"
+    ],
+    "the": "4ka1n1/3Pa2C1/4R4/5C3/6b2/9/9/6p2/2r3r2/4K4",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 17 / 30",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "c1",
+       "c0"
+      ],
+      "mau": "do",
+      "luc": 0.25,
+      "ho": 70
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong năm nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 5 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Tốt ăn Sĩ, chiếu. Sĩ kia ăn lại Tốt.",
+    "chu": [
+     "NƯỚC 1",
+     "Tốt 6 bình 5"
+    ],
+    "nhan": "LỜI GIẢI 1 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "d8e8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f9e8",
+      "luc": 0.49
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe ăn tiếp Sĩ, chiếu. Tướng né sang cánh.",
+    "chu": [
+     "NƯỚC 2",
+     "Xe 5 tiến 1"
+    ],
+    "nhan": "LỜI GIẢI 2 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e7e8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e9d9",
+      "luc": 0.52
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe xuống đáy, chiếu. Tướng chỉ còn nước bước lên.",
+    "chu": [
+     "NƯỚC 3",
+     "Xe 5 tiến 1"
+    ],
+    "nhan": "LỜI GIẢI 3 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e8e9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d9d8",
+      "luc": 0.42
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Pháo lên đứng trước Pháo. Trùng Pháo chiếu ngang! Tướng phải lên thêm một ô.",
+    "chu": [
+     "NƯỚC 4",
+     "Pháo 4 tiến 2"
+    ],
+    "nhan": "LỜI GIẢI 4 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f6f8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d8d7",
+      "luc": 0.65
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe vòng ra sau lưng, chiếu bí! Muốn né vào giữa thì đụng mặt Tướng Đỏ.",
+    "chu": [
+     "NƯỚC 5",
+     "Xe 5 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 5 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e9d9",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "d7"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Thấy hay thì đăng ký kênh nhé. Mỗi ngày một thế cờ khó!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "TRÙNG PHÁO",
+    "CHIẾU BÍ 5 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "4ka1n1/3Pa2C1/4R4/5C3/6b2/9/9/6p2/2r3r2/4K4",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 40, Quyết Sách Cửu Trùng (决策九重), trích từ sau lượt 7 của đường giải",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_42848.html",
+   "fen": "4ka1n1/3Pa2C1/4R4/5C3/6b2/9/9/6p2/2r3r2/4K4 w - - 1 8",
+   "so_nuoc": 5,
+   "loi_giai": [
+    "Tốt 6 bình 5",
+    "Sĩ 6 tiến 5",
+    "Xe 5 tiến 1",
+    "Tướng 5 bình 4",
+    "Xe 5 tiến 1",
+    "Tướng 4 tiến 1",
+    "Pháo 4 tiến 2",
+    "Tướng 4 tiến 1",
+    "Xe 5 bình 6"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế khó: trùng Pháo chiếu ngang, chiếu bí 5 nước | Thế 17/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Trùng pháo Đỏ thắng trong 5 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 5 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Xe Đen còn một nước nữa là chiếu bí. Đỏ phải đánh thế nào? Đỏ đi trước, chiếu bí trong 5 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Tốt 6 bình 5 – Sĩ 6 tiến 5\n2. Xe 5 tiến 1 – Tướng 5 bình 4\n3. Xe 5 tiến 1 – Tướng 4 tiến 1\n4. Pháo 4 tiến 2 – Tướng 4 tiến 1\n5. Xe 5 bình 6 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 40, Quyết Sách Cửu Trùng (决策九重), trích từ sau lượt 7 của đường giải. Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 5 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Tốt 6 bình 5) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-13T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK18",
+  "so": "Thế 18/30",
+  "nhan": "THẾ CỜ KHÓ 18 / 30",
+  "nhip": [
+   {
+    "loi": "Thế này hai bên thi nhau chiếu. Ai nhanh hơn một nhịp thì thắng.",
+    "chu": [
+     "ĐUA TỪNG NHỊP",
+     "Hai bên thi nhau chiếu"
+    ],
+    "the": "3ak4/1C2aR3/2n1c4/7N1/9/7R1/9/4C4/4A1rnr/3AK3c",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 18 / 30",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "e9"
+      ],
+      "mau": "do",
+      "luc": 0.3
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong năm nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 5 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Mã vào sát cung, chưa chiếu gì. Đen chiếu trước bằng Xe.",
+    "chu": [
+     "NƯỚC 1",
+     "Mã 2 tiến 3"
+    ],
+    "nhan": "LỜI GIẢI 1 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h6g8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "g1g0",
+      "luc": 0.56
+     }
+    ],
+    "kiem": {
+     "chieu": true,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe rút về che Tướng, mở chân cho Mã. Vừa đỡ, vừa chiếu! Xe Đen ăn Mã, lại thành chiếu Đỏ.",
+    "chu": [
+     "NƯỚC 2",
+     "Xe 4 thoái 8"
+    ],
+    "nhan": "LỜI GIẢI 2 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f8f0",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "g0g8",
+      "luc": 0.62
+     }
+    ],
+    "kiem": {
+     "chieu": true,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe phóng ngược lên đáy, thoát chiếu mà vẫn chiếu. Tướng phải ăn Xe.",
+    "chu": [
+     "NƯỚC 3",
+     "Xe 4 tiến 9"
+    ],
+    "nhan": "LỜI GIẢI 3 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f0f9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e9f9",
+      "luc": 0.74
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe còn lại xuống đáy, chiếu. Xe Đen chạy về che.",
+    "chu": [
+     "NƯỚC 4",
+     "Xe 2 tiến 5"
+    ],
+    "nhan": "LỜI GIẢI 4 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h4h9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "g8g9",
+      "luc": 0.59
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe ăn Xe. Đỏ nhanh hơn một nhịp, chiếu bí!",
+    "chu": [
+     "NƯỚC 5",
+     "Xe 2 bình 3"
+    ],
+    "nhan": "LỜI GIẢI 5 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h9g9",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "f9"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Bạn giải được mấy nước? Đăng ký kênh nhé, mỗi ngày một thế cờ khó!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "ĐUA TỪNG NHỊP",
+    "CHIẾU BÍ 5 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "3ak4/1C2aR3/2n1c4/7N1/9/7R1/9/4C4/4A1rnr/3AK3c",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 279, Tương Cơ Tựu Cơ (将机就机)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_42991.html",
+   "fen": "3ak4/1C2aR3/2n1c4/7N1/9/7R1/9/4C4/4A1rnr/3AK3c w - - 0 1",
+   "so_nuoc": 5,
+   "loi_giai": [
+    "Mã 2 tiến 3",
+    "Xe 7 tiến 1",
+    "Xe 4 thoái 8",
+    "Xe 7 thoái 8",
+    "Xe 4 tiến 9",
+    "Tướng 5 bình 6",
+    "Xe 2 tiến 5",
+    "Xe 7 thoái 1",
+    "Xe 2 bình 3"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế khó: hai bên thi nhau chiếu, Đỏ thắng 5 nước | Thế 18/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Đua từng nhịp Đỏ thắng trong 5 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 5 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Thế này hai bên thi nhau chiếu. Ai nhanh hơn một nhịp thì thắng. Đỏ đi trước, chiếu bí trong 5 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Mã 2 tiến 3 – Xe 7 tiến 1\n2. Xe 4 thoái 8 – Xe 7 thoái 8\n3. Xe 4 tiến 9 – Tướng 5 bình 6\n4. Xe 2 tiến 5 – Xe 7 thoái 1\n5. Xe 2 bình 3 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 279, Tương Cơ Tựu Cơ (将机就机). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 5 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Mã 2 tiến 3) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-14T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK19",
+  "so": "Thế 19/30",
+  "nhan": "THẾ CỜ KHÓ 19 / 30",
+  "nhip": [
+   {
+    "loi": "Có một nước lùi Xe, vừa chiếu Tướng, vừa bắt luôn Xe Đen. Nhìn ra chưa?",
+    "chu": [
+     "LÙI ĐỂ THẮNG",
+     "Vừa chiếu, vừa bắt Xe"
+    ],
+    "the": "3a2RN1/4ak3/4b4/1N7/9/9/5r3/5p3/5p2p/3K1C3",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 19 / 30",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "f8"
+      ],
+      "mau": "do",
+      "luc": 0.3
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong năm nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 5 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Xe lùi một mạch, mở chân cho Mã chiếu, mà vẫn nhắm Xe Đen! Tướng chạy về đáy.",
+    "chu": [
+     "NƯỚC 1",
+     "Xe 3 thoái 6"
+    ],
+    "nhan": "LỜI GIẢI 1 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g9g3",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f8f9",
+      "luc": 0.76
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe ăn Xe, chiếu tiếp. Sĩ lên che.",
+    "chu": [
+     "NƯỚC 2",
+     "Xe 3 bình 4"
+    ],
+    "nhan": "LỜI GIẢI 2 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g3f3",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e8f7",
+      "luc": 0.65
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe ăn luôn Sĩ. Tướng phải né vào giữa.",
+    "chu": [
+     "NƯỚC 3",
+     "Xe 4 tiến 4"
+    ],
+    "nhan": "LỜI GIẢI 3 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f3f7",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f9e9",
+      "luc": 0.4
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã thứ hai nhảy vào, chiếu. Tướng bước lên.",
+    "chu": [
+     "NƯỚC 4",
+     "Mã 8 tiến 7"
+    ],
+    "nhan": "LỜI GIẢI 4 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "b6c8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e9e8",
+      "luc": 0.64
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe ăn Tượng ngay trước mặt Tướng, có Mã giữ. Chiếu bí!",
+    "chu": [
+     "NƯỚC 5",
+     "Xe 4 bình 5"
+    ],
+    "nhan": "LỜI GIẢI 5 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f7e7",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e8"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Giải được thì bình luận số một. Nhớ đăng ký kênh, mai có thế mới!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "LÙI ĐỂ THẮNG",
+    "CHIẾU BÍ 5 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "3a2RN1/4ak3/4b4/1N7/9/9/5r3/5p3/5p2p/3K1C3",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 189, Bế Môn Tảo Quỹ (闭门扫轨), trích từ sau lượt 5 của đường giải",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_42901.html",
+   "fen": "3a2RN1/4ak3/4b4/1N7/9/9/5r3/5p3/5p2p/3K1C3 w - - 8 6",
+   "so_nuoc": 5,
+   "loi_giai": [
+    "Xe 3 thoái 6",
+    "Tướng 6 thoái 1",
+    "Xe 3 bình 4",
+    "Sĩ 5 tiến 6",
+    "Xe 4 tiến 4",
+    "Tướng 6 bình 5",
+    "Mã 8 tiến 7",
+    "Tướng 5 tiến 1",
+    "Xe 4 bình 5"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Giải cờ thế: lùi Xe vừa chiếu vừa bắt Xe, thắng 5 nước | Thế 19/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Lùi để thắng Đỏ thắng trong 5 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 5 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Có một nước lùi Xe, vừa chiếu Tướng, vừa bắt luôn Xe Đen. Nhìn ra chưa? Đỏ đi trước, chiếu bí trong 5 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Xe 3 thoái 6 – Tướng 6 thoái 1\n2. Xe 3 bình 4 – Sĩ 5 tiến 6\n3. Xe 4 tiến 4 – Tướng 6 bình 5\n4. Mã 8 tiến 7 – Tướng 5 tiến 1\n5. Xe 4 bình 5 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 189, Bế Môn Tảo Quỹ (闭门扫轨), trích từ sau lượt 5 của đường giải. Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 5 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "giải cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Xe 3 thoái 6) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-15T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK20",
+  "so": "Thế 20/30",
+  "nhan": "THẾ CỜ KHÓ 20 / 30",
+  "nhip": [
+   {
+    "loi": "Hai mươi ba quân rối mù. Đỏ phải chiếu liên tục, lệch một nước là thua.",
+    "chu": [
+     "23 QUÂN RỐI MÙ",
+     "Đường thắng chỉ có một"
+    ],
+    "the": "4ka3/4a4/4bcc2/2pNp1p2/6n2/C6R1/2P1P4/2n1C4/4Ap2r/r2AK4",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 20 / 30",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "e9"
+      ],
+      "mau": "do",
+      "luc": 0.3
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong năm nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 5 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Mã nhảy vào chiếu. Tướng chỉ có một chỗ để né.",
+    "chu": [
+     "NƯỚC 1",
+     "Mã 6 tiến 7"
+    ],
+    "nhan": "LỜI GIẢI 1 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "d6c8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e9d9",
+      "luc": 0.4
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe vào đúng lộ Tướng, chiếu. Sĩ phải lên che.",
+    "chu": [
+     "NƯỚC 2",
+     "Xe 2 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 2 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h4d4",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e8d7",
+      "luc": 0.63
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí Xe ăn Sĩ! Pháo Đen buộc phải ăn lại.",
+    "chu": [
+     "NƯỚC 3",
+     "Xe 6 tiến 3"
+    ],
+    "nhan": "LỜI GIẢI 3 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "d4d7",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f7d7",
+      "luc": 0.4
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Pháo giữa sang ngang, lấy chính Pháo Đen làm ngòi. Pháo Đen bỏ chạy, ăn được con Sĩ.",
+    "chu": [
+     "NƯỚC 4",
+     "Pháo 5 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 4 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e2d2",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d7d0",
+      "luc": 0.6
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Nhưng Pháo thứ hai đã vào kịp. Trùng Pháo, chiếu bí!",
+    "chu": [
+     "NƯỚC 5",
+     "Pháo 9 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 5 / 5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "a4d4",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "d9"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Thấy hay thì đăng ký kênh nhé. Mỗi ngày một thế cờ khó!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "23 QUÂN RỐI MÙ",
+    "CHIẾU BÍ 5 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "4ka3/4a4/4bcc2/2pNp1p2/6n2/C6R1/2P1P4/2n1C4/4Ap2r/r2AK4",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 90, Hoa Lưu Tranh Tiên (骅骝争先), trích từ sau lượt 4 của đường giải",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_42898.html",
+   "fen": "4ka3/4a4/4bcc2/2pNp1p2/6n2/C6R1/2P1P4/2n1C4/4Ap2r/r2AK4 w - - 0 5",
+   "so_nuoc": 5,
+   "loi_giai": [
+    "Mã 6 tiến 7",
+    "Tướng 5 bình 4",
+    "Xe 2 bình 6",
+    "Sĩ 5 tiến 4",
+    "Xe 6 tiến 3",
+    "Pháo 6 bình 4",
+    "Pháo 5 bình 6",
+    "Pháo 4 tiến 7",
+    "Pháo 9 bình 6"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế 23 quân rối mù: đường thắng chỉ có một, giải 5 nước | Thế 20/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: 23 quân rối mù Đỏ thắng trong 5 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 5 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Hai mươi ba quân rối mù. Đỏ phải chiếu liên tục, lệch một nước là thua. Đỏ đi trước, chiếu bí trong 5 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Mã 6 tiến 7 – Tướng 5 bình 4\n2. Xe 2 bình 6 – Sĩ 5 tiến 4\n3. Xe 6 tiến 3 – Pháo 6 bình 4\n4. Pháo 5 bình 6 – Pháo 4 tiến 7\n5. Pháo 9 bình 6 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 90, Hoa Lưu Tranh Tiên (骅骝争先), trích từ sau lượt 4 của đường giải. Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 5 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Mã 6 tiến 7) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-16T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK21",
+  "so": "Thế 21/30",
+  "nhan": "THẾ CỜ KHÓ 21 / 30",
+  "nhip": [
+   {
+    "loi": "Bỏ một Tốt, bỏ cả hai Xe, rồi một phát Pháo là xong. Thứ tự thế nào?",
+    "chu": [
+     "BỎ CẢ HAI XE",
+     "Bỏ thêm một Tốt"
+    ],
+    "the": "3r1k3/C5P2/b4a3/CR2R4/9/9/9/2n6/5pr2/4K4",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 21 / 30",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "g1",
+       "g0"
+      ],
+      "mau": "do",
+      "luc": 0.25,
+      "ho": 70
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong sáu nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 6 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Tốt nộp mạng trước. Tướng phải ăn.",
+    "chu": [
+     "NƯỚC 1",
+     "Tốt 3 bình 4"
+    ],
+    "nhan": "LỜI GIẢI 1 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g8f8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f9f8",
+      "luc": 0.57
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe thứ nhất vào chiếu. Tướng lùi về đáy.",
+    "chu": [
+     "NƯỚC 2",
+     "Xe 8 tiến 2"
+    ],
+    "nhan": "LỜI GIẢI 2 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "b6b8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f8f9",
+      "luc": 0.56
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí luôn Xe đó! Tướng lại phải ăn.",
+    "chu": [
+     "NƯỚC 3",
+     "Xe 8 bình 4"
+    ],
+    "nhan": "LỜI GIẢI 3 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "b8f8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f9f8",
+      "luc": 0.46
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe thứ hai vào chiếu tiếp. Tướng lại phải lùi.",
+    "chu": [
+     "NƯỚC 4",
+     "Xe 5 tiến 2"
+    ],
+    "nhan": "LỜI GIẢI 4 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e6e8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f8f9",
+      "luc": 0.57
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí nốt Xe thứ hai! Tướng ăn hết sạch.",
+    "chu": [
+     "NƯỚC 5",
+     "Xe 5 bình 4"
+    ],
+    "nhan": "LỜI GIẢI 5 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e8f8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f9f8",
+      "luc": 0.51
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Giờ Pháo mới ra tay, mượn Sĩ Đen làm ngòi. Chiếu bí!",
+    "chu": [
+     "NƯỚC 6",
+     "Pháo sau bình 4"
+    ],
+    "nhan": "LỜI GIẢI 6 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "a6f6",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "f8"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Bạn giải được mấy nước? Đăng ký kênh nhé, mỗi ngày một thế cờ khó!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "BỎ CẢ HAI XE",
+    "CHIẾU BÍ 6 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "3r1k3/C5P2/b4a3/CR2R4/9/9/9/2n6/5pr2/4K4",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 242, Minh Tu Sạn Đạo (明修栈道)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_42954.html",
+   "fen": "3r1k3/C5P2/b4a3/CR2R4/9/9/9/2n6/5pr2/4K4 w - - 0 1",
+   "so_nuoc": 6,
+   "loi_giai": [
+    "Tốt 3 bình 4",
+    "Tướng 6 tiến 1",
+    "Xe 8 tiến 2",
+    "Tướng 6 thoái 1",
+    "Xe 8 bình 4",
+    "Tướng 6 tiến 1",
+    "Xe 5 tiến 2",
+    "Tướng 6 thoái 1",
+    "Xe 5 bình 4",
+    "Tướng 6 tiến 1",
+    "Pháo sau bình 4"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế khó: bỏ Tốt, bỏ cả hai Xe, chiếu bí 6 nước | Thế 21/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Bỏ cả hai xe Đỏ thắng trong 6 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 6 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Bỏ một Tốt, bỏ cả hai Xe, rồi một phát Pháo là xong. Thứ tự thế nào? Đỏ đi trước, chiếu bí trong 6 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Tốt 3 bình 4 – Tướng 6 tiến 1\n2. Xe 8 tiến 2 – Tướng 6 thoái 1\n3. Xe 8 bình 4 – Tướng 6 tiến 1\n4. Xe 5 tiến 2 – Tướng 6 thoái 1\n5. Xe 5 bình 4 – Tướng 6 tiến 1\n6. Pháo sau bình 4 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 242, Minh Tu Sạn Đạo (明修栈道). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 6 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Tốt 3 bình 4) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-17T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK22",
+  "so": "Thế 22/30",
+  "nhan": "THẾ CỜ KHÓ 22 / 30",
+  "nhip": [
+   {
+    "loi": "Đen dọa chiếu bí rồi. Đỏ phải đuổi Tướng Đen chạy không ngừng nghỉ.",
+    "chu": [
+     "HAI MÃ ĐUỔI TƯỚNG",
+     "Chạy vòng quanh cung"
+    ],
+    "the": "4k3C/5N1rC/5c3/4p4/4N4/9/9/6n2/2r2p3/3RK4",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 22 / 30",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "c1",
+       "e1"
+      ],
+      "mau": "do",
+      "luc": 0.25,
+      "ho": 70
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong sáu nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 6 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Mã nhảy ra góc, làm ngòi cho Pháo chiếu. Pháo Đen về che.",
+    "chu": [
+     "NƯỚC 1",
+     "Mã 4 tiến 2"
+    ],
+    "nhan": "LỜI GIẢI 1 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f8h9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f7f9",
+      "luc": 0.71
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí Xe xuống đáy! Tướng phải ăn.",
+    "chu": [
+     "NƯỚC 2",
+     "Xe 6 tiến 9"
+    ],
+    "nhan": "LỜI GIẢI 2 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "d0d9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e9d9",
+      "luc": 0.55
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã quay lại, Pháo chiếu tiếp. Tướng phải lên.",
+    "chu": [
+     "NƯỚC 3",
+     "Mã 2 thoái 4"
+    ],
+    "nhan": "LỜI GIẢI 3 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h9f8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d9d8",
+      "luc": 0.65
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã ăn Tốt, chiếu. Tướng lên nữa.",
+    "chu": [
+     "NƯỚC 4",
+     "Mã 4 thoái 5"
+    ],
+    "nhan": "LỜI GIẢI 4 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f8e6",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d8d7",
+      "luc": 0.55
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã tránh ra, mở chân cho Mã thứ hai. Tướng né vào giữa.",
+    "chu": [
+     "NƯỚC 5",
+     "Mã trước tiến 7"
+    ],
+    "nhan": "LỜI GIẢI 5 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e6c7",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d7e7",
+      "luc": 0.66
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã quay lại lần cuối. Hai Mã kẹp Tướng, chiếu bí!",
+    "chu": [
+     "NƯỚC 6",
+     "Mã 7 thoái 6"
+    ],
+    "nhan": "LỜI GIẢI 6 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "c7d5",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e7"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Giải được thì bình luận số một. Nhớ đăng ký kênh, mai có thế mới!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "HAI MÃ ĐUỔI TƯỚNG",
+    "CHIẾU BÍ 6 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "4k3C/5N1rC/5c3/4p4/4N4/9/9/6n2/2r2p3/3RK4",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 70, Diên Phi Lệ Thiên (鸢飞泪天)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_42878.html",
+   "fen": "4k3C/5N1rC/5c3/4p4/4N4/9/9/6n2/2r2p3/3RK4 w - - 0 1",
+   "so_nuoc": 6,
+   "loi_giai": [
+    "Mã 4 tiến 2",
+    "Pháo 6 thoái 2",
+    "Xe 6 tiến 9",
+    "Tướng 5 bình 4",
+    "Mã 2 thoái 4",
+    "Tướng 4 tiến 1",
+    "Mã 4 thoái 5",
+    "Tướng 4 tiến 1",
+    "Mã trước tiến 7",
+    "Tướng 4 bình 5",
+    "Mã 7 thoái 6"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế khó: hai Mã đuổi Tướng quanh cung, chiếu bí 6 nước | Thế 22/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Hai mã đuổi tướng Đỏ thắng trong 6 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 6 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Đen dọa chiếu bí rồi. Đỏ phải đuổi Tướng Đen chạy không ngừng nghỉ. Đỏ đi trước, chiếu bí trong 6 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Mã 4 tiến 2 – Pháo 6 thoái 2\n2. Xe 6 tiến 9 – Tướng 5 bình 4\n3. Mã 2 thoái 4 – Tướng 4 tiến 1\n4. Mã 4 thoái 5 – Tướng 4 tiến 1\n5. Mã trước tiến 7 – Tướng 4 bình 5\n6. Mã 7 thoái 6 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 70, Diên Phi Lệ Thiên (鸢飞泪天). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 6 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Mã 4 tiến 2) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-18T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK23",
+  "so": "Thế 23/30",
+  "nhan": "THẾ CỜ KHÓ 23 / 30",
+  "nhip": [
+   {
+    "loi": "Khẩu Pháo ở nhà không hề nhúc nhích, mà chiếu được tới hai lần. Làm sao?",
+    "chu": [
+     "PHÁO ĐỨNG IM",
+     "Mà chiếu tới hai lần"
+    ],
+    "the": "3k1a1R1/9/2cab4/2n1R4/2b6/4P4/3N5/3CB4/1r1p4r/4K4",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 23 / 30",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "b1",
+       "b0"
+      ],
+      "mau": "do",
+      "luc": 0.25,
+      "ho": 70
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong sáu nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 6 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Mã nhảy ra, mở đường cho Pháo phía sau. Chiếu! Sĩ tránh đi.",
+    "chu": [
+     "NƯỚC 1",
+     "Mã 6 tiến 5"
+    ],
+    "nhan": "LỜI GIẢI 1 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "d3e5",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d7e8",
+      "luc": 0.78
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe vào lộ Tướng, chiếu tiếp. Pháo Đen chen vào đỡ.",
+    "chu": [
+     "NƯỚC 2",
+     "Xe 5 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 2 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e6d6",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "c7d7",
+      "luc": 0.57
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí Xe ăn Sĩ! Sĩ kia ăn lại.",
+    "chu": [
+     "NƯỚC 3",
+     "Xe 2 bình 4"
+    ],
+    "nhan": "LỜI GIẢI 3 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h9f9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e8f9",
+      "luc": 0.48
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe ăn Mã, lại lộ Pháo phía sau. Tướng né vào giữa.",
+    "chu": [
+     "NƯỚC 4",
+     "Xe 6 bình 7"
+    ],
+    "nhan": "LỜI GIẢI 4 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "d6c6",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d9e9",
+      "luc": 0.63
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã ăn Pháo, chiếu. Tướng phải bước lên.",
+    "chu": [
+     "NƯỚC 5",
+     "Mã 5 tiến 6"
+    ],
+    "nhan": "LỜI GIẢI 5 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e5d7",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e9e8",
+      "luc": 0.47
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe lên hàng tám. Chiếu bí!",
+    "chu": [
+     "NƯỚC 6",
+     "Xe 7 tiến 2"
+    ],
+    "nhan": "LỜI GIẢI 6 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "c6c8",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e8"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Thấy hay thì đăng ký kênh nhé. Mỗi ngày một thế cờ khó!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "PHÁO ĐỨNG IM",
+    "CHIẾU BÍ 6 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "3k1a1R1/9/2cab4/2n1R4/2b6/4P4/3N5/3CB4/1r1p4r/4K4",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 137, Thất Mã Bình Hồ (匹马平胡)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_43042.html",
+   "fen": "3k1a1R1/9/2cab4/2n1R4/2b6/4P4/3N5/3CB4/1r1p4r/4K4 w - - 0 1",
+   "so_nuoc": 6,
+   "loi_giai": [
+    "Mã 6 tiến 5",
+    "Sĩ 4 thoái 5",
+    "Xe 5 bình 6",
+    "Pháo 3 bình 4",
+    "Xe 2 bình 4",
+    "Sĩ 5 thoái 6",
+    "Xe 6 bình 7",
+    "Tướng 4 bình 5",
+    "Mã 5 tiến 6",
+    "Tướng 5 tiến 1",
+    "Xe 7 tiến 2"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Giải cờ thế: Pháo đứng im chiếu hai lần, thắng 6 nước | Thế 23/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Pháo đứng im Đỏ thắng trong 6 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 6 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Khẩu Pháo ở nhà không hề nhúc nhích, mà chiếu được tới hai lần. Làm sao? Đỏ đi trước, chiếu bí trong 6 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Mã 6 tiến 5 – Sĩ 4 thoái 5\n2. Xe 5 bình 6 – Pháo 3 bình 4\n3. Xe 2 bình 4 – Sĩ 5 thoái 6\n4. Xe 6 bình 7 – Tướng 4 bình 5\n5. Mã 5 tiến 6 – Tướng 5 tiến 1\n6. Xe 7 tiến 2 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 137, Thất Mã Bình Hồ (匹马平胡). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 6 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "giải cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Mã 6 tiến 5) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-19T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK24",
+  "so": "Thế 24/30",
+  "nhan": "THẾ CỜ KHÓ 24 / 30",
+  "nhip": [
+   {
+    "loi": "Đỏ phải ép Tướng Đen đi đúng từng ô một. Lệch một nước là thua.",
+    "chu": [
+     "ÉP TỪNG BƯỚC",
+     "Lệch một nước là thua"
+    ],
+    "the": "1n1ck3C/2PPa1R2/5a3/9/8N/9/9/3n5/4p2r1/5K3",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 24 / 30",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "h1",
+       "f1"
+      ],
+      "mau": "do",
+      "luc": 0.25,
+      "ho": 70
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong sáu nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 6 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Xe xuống đáy, chiếu. Sĩ phải về che.",
+    "chu": [
+     "NƯỚC 1",
+     "Xe 3 tiến 1"
+    ],
+    "nhan": "LỜI GIẢI 1 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g8g9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e8f9",
+      "luc": 0.57
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Tốt đâm vào giữa cung. Tướng ăn Tốt.",
+    "chu": [
+     "NƯỚC 2",
+     "Tốt 6 bình 5"
+    ],
+    "nhan": "LỜI GIẢI 2 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "d8e8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e9e8",
+      "luc": 0.62
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe quay lại, chiếu. Tướng phải lên.",
+    "chu": [
+     "NƯỚC 3",
+     "Xe 3 thoái 1"
+    ],
+    "nhan": "LỜI GIẢI 3 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g9g8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e8e7",
+      "luc": 0.56
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã nhảy vào, chiếu. Tướng né sang cánh.",
+    "chu": [
+     "NƯỚC 4",
+     "Mã 1 tiến 3"
+    ],
+    "nhan": "LỜI GIẢI 4 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "i5g6",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e7d7",
+      "luc": 0.5
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí Xe! Mã Đen buộc phải ăn.",
+    "chu": [
+     "NƯỚC 5",
+     "Xe 3 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 5 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g8d8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "b9d8",
+      "luc": 0.4
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Pháo ăn Pháo dưới đáy, mượn con Mã vừa ăn làm ngòi. Chiếu bí!",
+    "chu": [
+     "NƯỚC 6",
+     "Pháo 1 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 6 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "i9d9",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "d7"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Bạn giải được mấy nước? Đăng ký kênh nhé, mỗi ngày một thế cờ khó!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "ÉP TỪNG BƯỚC",
+    "CHIẾU BÍ 6 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "1n1ck3C/2PPa1R2/5a3/9/8N/9/9/3n5/4p2r1/5K3",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 67, Phù La Ngư Võng (凫罗鱼网)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_42875.html",
+   "fen": "1n1ck3C/2PPa1R2/5a3/9/8N/9/9/3n5/4p2r1/5K3 w - - 0 1",
+   "so_nuoc": 6,
+   "loi_giai": [
+    "Xe 3 tiến 1",
+    "Sĩ 5 thoái 6",
+    "Tốt 6 bình 5",
+    "Tướng 5 tiến 1",
+    "Xe 3 thoái 1",
+    "Tướng 5 tiến 1",
+    "Mã 1 tiến 3",
+    "Tướng 5 bình 4",
+    "Xe 3 bình 6",
+    "Mã 2 tiến 4",
+    "Pháo 1 bình 6"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế khó: ép Tướng từng bước, chiếu bí 6 nước | Thế 24/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Ép từng bước Đỏ thắng trong 6 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 6 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Đỏ phải ép Tướng Đen đi đúng từng ô một. Lệch một nước là thua. Đỏ đi trước, chiếu bí trong 6 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Xe 3 tiến 1 – Sĩ 5 thoái 6\n2. Tốt 6 bình 5 – Tướng 5 tiến 1\n3. Xe 3 thoái 1 – Tướng 5 tiến 1\n4. Mã 1 tiến 3 – Tướng 5 bình 4\n5. Xe 3 bình 6 – Mã 2 tiến 4\n6. Pháo 1 bình 6 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 67, Phù La Ngư Võng (凫罗鱼网). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 6 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Xe 3 tiến 1) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-20T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK25",
+  "so": "Thế 25/30",
+  "nhan": "THẾ CỜ KHÓ 25 / 30",
+  "nhip": [
+   {
+    "loi": "Nước cuối, hai quân cùng chiếu một lúc. Bạn tìm được đường tới đó không?",
+    "chu": [
+     "HAI QUÂN CÙNG CHIẾU",
+     "Nước cuối tìm ra không?"
+    ],
+    "the": "4ka3/2R1aR3/3cb4/9/3N5/9/9/C3C4/3p1pnr1/4K4",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 25 / 30",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "h1",
+       "h0"
+      ],
+      "mau": "do",
+      "luc": 0.25,
+      "ho": 70
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong sáu nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 6 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Xe xuống đáy, chiếu. Pháo Đen lùi về che.",
+    "chu": [
+     "NƯỚC 1",
+     "Xe 7 tiến 1"
+    ],
+    "nhan": "LỜI GIẢI 1 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "c8c9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d7d9",
+      "luc": 0.5
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí Xe ăn Pháo! Tướng phải ăn lại.",
+    "chu": [
+     "NƯỚC 2",
+     "Xe 7 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 2 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "c9d9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e9d9",
+      "luc": 0.46
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe kia ăn Sĩ, chiếu. Tướng bước lên.",
+    "chu": [
+     "NƯỚC 3",
+     "Xe 4 tiến 1"
+    ],
+    "nhan": "LỜI GIẢI 3 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f8f9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d9d8",
+      "luc": 0.57
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Pháo vào lộ Tướng, lấy Mã làm ngòi. Sĩ phải chen vào.",
+    "chu": [
+     "NƯỚC 4",
+     "Pháo 9 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 4 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "a2d2",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e8d7",
+      "luc": 0.67
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe lùi một bước, chiếu. Tướng phải về đáy.",
+    "chu": [
+     "NƯỚC 5",
+     "Xe 4 thoái 1"
+    ],
+    "nhan": "LỜI GIẢI 5 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f9f8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d8d9",
+      "luc": 0.56
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã nhảy đi, cả Mã lẫn Pháo cùng chiếu. Chiếu bí!",
+    "chu": [
+     "NƯỚC 6",
+     "Mã 6 tiến 7"
+    ],
+    "nhan": "LỜI GIẢI 6 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "d5c7",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "d9"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Giải được thì bình luận số một. Nhớ đăng ký kênh, mai có thế mới!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "CHIẾU ĐÔI",
+    "CHIẾU BÍ 6 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "4ka3/2R1aR3/3cb4/9/3N5/9/9/C3C4/3p1pnr1/4K4",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 166, Lập Khuynh Địch Quốc (立倾敌国)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_43071.html",
+   "fen": "4ka3/2R1aR3/3cb4/9/3N5/9/9/C3C4/3p1pnr1/4K4 w - - 0 1",
+   "so_nuoc": 6,
+   "loi_giai": [
+    "Xe 7 tiến 1",
+    "Pháo 4 thoái 2",
+    "Xe 7 bình 6",
+    "Tướng 5 bình 4",
+    "Xe 4 tiến 1",
+    "Tướng 4 tiến 1",
+    "Pháo 9 bình 6",
+    "Sĩ 5 tiến 4",
+    "Xe 4 thoái 1",
+    "Tướng 4 thoái 1",
+    "Mã 6 tiến 7"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế khó: Mã và Pháo cùng chiếu một lúc, thắng 6 nước | Thế 25/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Chiếu đôi Đỏ thắng trong 6 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 6 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Nước cuối, hai quân cùng chiếu một lúc. Bạn tìm được đường tới đó không? Đỏ đi trước, chiếu bí trong 6 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Xe 7 tiến 1 – Pháo 4 thoái 2\n2. Xe 7 bình 6 – Tướng 5 bình 4\n3. Xe 4 tiến 1 – Tướng 4 tiến 1\n4. Pháo 9 bình 6 – Sĩ 5 tiến 4\n5. Xe 4 thoái 1 – Tướng 4 thoái 1\n6. Mã 6 tiến 7 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 166, Lập Khuynh Địch Quốc (立倾敌国). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 6 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Xe 7 tiến 1) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-21T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK26",
+  "so": "Thế 26/30",
+  "nhan": "THẾ CỜ KHÓ 26 / 30",
+  "nhip": [
+   {
+    "loi": "Đen được chiếu liền hai lần, mà Đỏ vẫn thắng. Nhờ đúng nước đầu tiên.",
+    "chu": [
+     "ĐỂ ĐEN CHIẾU",
+     "Đỏ vẫn thắng"
+    ],
+    "the": "C8/C2Pak3/3cba2b/9/9/9/2R2p1r1/9/4r2p1/5K3",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 26 / 30",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "f8"
+      ],
+      "mau": "do",
+      "luc": 0.3
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong sáu nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 6 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Xe xuống đáy, chưa chiếu mà đã dọa kết liễu. Đen đem Xe ra chiếu trước.",
+    "chu": [
+     "NƯỚC 1",
+     "Xe 7 tiến 6"
+    ],
+    "nhan": "LỜI GIẢI 1 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "c3c9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e1f1",
+      "luc": 0.62
+     }
+    ],
+    "kiem": {
+     "chieu": true,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Tướng né vào giữa. Xe Đen xuống tận đáy, chiếu tiếp.",
+    "chu": [
+     "NƯỚC 2",
+     "Tướng 4 bình 5"
+    ],
+    "nhan": "LỜI GIẢI 2 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f0e0",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f1f0",
+      "luc": 0.4
+     }
+    ],
+    "kiem": {
+     "chieu": true,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Tướng ăn luôn Xe. Đen đưa Xe kia xuống, nhưng chậm rồi.",
+    "chu": [
+     "NƯỚC 3",
+     "Tướng 5 bình 4"
+    ],
+    "nhan": "LỜI GIẢI 3 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e0f0",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "h3h2",
+      "luc": 0.4
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe Đỏ tự nộp mạng sát Tướng. Tướng phải ăn.",
+    "chu": [
+     "NƯỚC 4",
+     "Xe 7 bình 4"
+    ],
+    "nhan": "LỜI GIẢI 4 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "c9f9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f8f9",
+      "luc": 0.66
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Tốt xuống đáy, làm ngòi cho Pháo. Tượng phải về che.",
+    "chu": [
+     "NƯỚC 5",
+     "Tốt 6 tiến 1"
+    ],
+    "nhan": "LỜI GIẢI 5 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "d8d9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e7c9",
+      "luc": 0.64
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Tốt bước ngang một ô. Chiếu bí!",
+    "chu": [
+     "NƯỚC 6",
+     "Tốt 6 bình 5"
+    ],
+    "nhan": "LỜI GIẢI 6 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "d9e9",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "f9"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Thấy hay thì đăng ký kênh nhé. Mỗi ngày một thế cờ khó!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "ĐỂ ĐEN CHIẾU?",
+    "CHIẾU BÍ 6 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "C8/C2Pak3/3cba2b/9/9/9/2R2p1r1/9/4r2p1/5K3",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 343, Thâm Nhập Địch Cảnh (深入敌境)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_43325.html",
+   "fen": "C8/C2Pak3/3cba2b/9/9/9/2R2p1r1/9/4r2p1/5K3 w - - 0 1",
+   "so_nuoc": 6,
+   "loi_giai": [
+    "Xe 7 tiến 6",
+    "Xe 5 bình 6",
+    "Tướng 4 bình 5",
+    "Xe 6 tiến 1",
+    "Tướng 5 bình 4",
+    "Xe 8 tiến 1",
+    "Xe 7 bình 4",
+    "Tướng 6 thoái 1",
+    "Tốt 6 tiến 1",
+    "Tượng 5 thoái 3",
+    "Tốt 6 bình 5"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Giải cờ thế: để Đen chiếu hai lần, Đỏ vẫn thắng 6 nước | Thế 26/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Để đen chiếu? Đỏ thắng trong 6 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 6 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Đen được chiếu liền hai lần, mà Đỏ vẫn thắng. Nhờ đúng nước đầu tiên. Đỏ đi trước, chiếu bí trong 6 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Xe 7 tiến 6 – Xe 5 bình 6\n2. Tướng 4 bình 5 – Xe 6 tiến 1\n3. Tướng 5 bình 4 – Xe 8 tiến 1\n4. Xe 7 bình 4 – Tướng 6 thoái 1\n5. Tốt 6 tiến 1 – Tượng 5 thoái 3\n6. Tốt 6 bình 5 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 343, Thâm Nhập Địch Cảnh (深入敌境). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 6 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "giải cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Xe 7 tiến 6) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-22T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK27",
+  "so": "Thế 27/30",
+  "nhan": "THẾ CỜ KHÓ 27 / 30",
+  "nhip": [
+   {
+    "loi": "Hai Pháo ở hai bên cánh, một con Mã chạy giữa. Đỏ thắng kiểu gì đây?",
+    "chu": [
+     "HAI PHÁO, MỘT MÃ",
+     "Phối hợp kiểu gì?"
+    ],
+    "the": "2b1ka1r1/3Pa4/5Rc2/5Nr2/9/9/9/7C1/C2p5/4K4",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 27 / 30",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "g6",
+       "g0"
+      ],
+      "mau": "do",
+      "luc": 0.25,
+      "ho": 70
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong sáu nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 6 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Pháo phóng xuống góc, chiếu. Tượng phải bay đi.",
+    "chu": [
+     "NƯỚC 1",
+     "Pháo 9 tiến 8"
+    ],
+    "nhan": "LỜI GIẢI 1 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "a1a9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "c9a7",
+      "luc": 0.6
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Tốt xuống đáy nộp mạng. Tướng phải ăn.",
+    "chu": [
+     "NƯỚC 2",
+     "Tốt 6 tiến 1"
+    ],
+    "nhan": "LỜI GIẢI 2 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "d8d9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e9d9",
+      "luc": 0.62
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí luôn Xe! Sĩ Đen ăn Xe.",
+    "chu": [
+     "NƯỚC 3",
+     "Xe 4 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 3 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f7d7",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e8d7",
+      "luc": 0.48
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Pháo thứ hai vào lộ Tướng, mượn Sĩ làm ngòi. Sĩ phải tránh.",
+    "chu": [
+     "NƯỚC 4",
+     "Pháo 2 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 4 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h2d2",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d7e8",
+      "luc": 0.75
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã nhảy vào làm ngòi. Xe Đen chen vào đỡ.",
+    "chu": [
+     "NƯỚC 5",
+     "Mã 4 tiến 6"
+    ],
+    "nhan": "LỜI GIẢI 5 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f6d7",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "g6d6",
+      "luc": 0.52
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã nhảy sang cạnh Pháo kia. Hai Pháo cùng chiếu, chiếu bí!",
+    "chu": [
+     "NƯỚC 6",
+     "Mã 6 tiến 7"
+    ],
+    "nhan": "LỜI GIẢI 6 / 6",
+    "ve": [
+     {
+      "k": "di",
+      "m": "d7c9",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "d9"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Bạn giải được mấy nước? Đăng ký kênh nhé, mỗi ngày một thế cờ khó!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "HAI PHÁO, MỘT MÃ",
+    "CHIẾU BÍ 6 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "2b1ka1r1/3Pa4/5Rc2/5Nr2/9/9/9/7C1/C2p5/4K4",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 59, Biến Hiện Xuất Một (变现出没)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_42867.html",
+   "fen": "2b1ka1r1/3Pa4/5Rc2/5Nr2/9/9/9/7C1/C2p5/4K4 w - - 0 1",
+   "so_nuoc": 6,
+   "loi_giai": [
+    "Pháo 9 tiến 8",
+    "Tượng 3 tiến 1",
+    "Tốt 6 tiến 1",
+    "Tướng 5 bình 4",
+    "Xe 4 bình 6",
+    "Sĩ 5 tiến 4",
+    "Pháo 2 bình 6",
+    "Sĩ 4 thoái 5",
+    "Mã 4 tiến 6",
+    "Xe 7 bình 4",
+    "Mã 6 tiến 7"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế khó: hai Pháo cùng chiếu, chiếu bí 6 nước | Thế 27/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Hai pháo, một mã Đỏ thắng trong 6 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 6 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Hai Pháo ở hai bên cánh, một con Mã chạy giữa. Đỏ thắng kiểu gì đây? Đỏ đi trước, chiếu bí trong 6 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Pháo 9 tiến 8 – Tượng 3 tiến 1\n2. Tốt 6 tiến 1 – Tướng 5 bình 4\n3. Xe 4 bình 6 – Sĩ 5 tiến 4\n4. Pháo 2 bình 6 – Sĩ 4 thoái 5\n5. Mã 4 tiến 6 – Xe 7 bình 4\n6. Mã 6 tiến 7 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 59, Biến Hiện Xuất Một (变现出没). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 6 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Pháo 9 tiến 8) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-23T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK28",
+  "so": "Thế 28/30",
+  "nhan": "THẾ CỜ KHÓ 28 / 30",
+  "nhip": [
+   {
+    "loi": "Bảy nước liền, nước nào cũng chiếu. Bạn tính được tới đâu?",
+    "chu": [
+     "CHIẾU 7 NƯỚC",
+     "Nước nào cũng chiếu"
+    ],
+    "the": "1nb2kr2/3Pa2R1/3nba3/N3C2C1/6r2/9/9/9/9/5K3",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 28 / 30",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "f9"
+      ],
+      "mau": "do",
+      "luc": 0.3
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong bảy nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 7 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Xe vào chiếu. Tướng né sang giữa.",
+    "chu": [
+     "NƯỚC 1",
+     "Xe 2 bình 4"
+    ],
+    "nhan": "LỜI GIẢI 1 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h8f8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f9e9",
+      "luc": 0.41
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Tốt ăn Sĩ, chiếu. Sĩ kia ăn lại.",
+    "chu": [
+     "NƯỚC 2",
+     "Tốt 6 bình 5"
+    ],
+    "nhan": "LỜI GIẢI 2 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "d8e8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "f7e8",
+      "luc": 0.55
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe ăn nốt Sĩ. Tướng phải né tiếp.",
+    "chu": [
+     "NƯỚC 3",
+     "Xe 4 bình 5"
+    ],
+    "nhan": "LỜI GIẢI 3 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "f8e8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e9d9",
+      "luc": 0.41
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí Mã! Mã Đen phải ăn.",
+    "chu": [
+     "NƯỚC 4",
+     "Mã 9 tiến 7"
+    ],
+    "nhan": "LỜI GIẢI 4 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "a6c7",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "b9c7",
+      "luc": 0.4
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí Xe! Tướng cũng phải ăn.",
+    "chu": [
+     "NƯỚC 5",
+     "Xe 5 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 5 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e8d8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d9d8",
+      "luc": 0.4
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Pháo sang ngang, chiếu. Tướng chạy vào giữa.",
+    "chu": [
+     "NƯỚC 6",
+     "Pháo 5 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 6 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e6d6",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d8e8",
+      "luc": 0.53
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Pháo thứ hai chờ sẵn. Chiếu bí!",
+    "chu": [
+     "NƯỚC 7",
+     "Pháo 2 bình 5"
+    ],
+    "nhan": "LỜI GIẢI 7 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h6e6",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e8"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Giải được thì bình luận số một. Nhớ đăng ký kênh, mai có thế mới!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "CHIẾU LIỀN 7 NƯỚC",
+    "CHIẾU BÍ 7 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "1nb2kr2/3Pa2R1/3nba3/N3C2C1/6r2/9/9/9/9/5K3",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 338, Anh Lược Cái Thế (英略盖世)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_43320.html",
+   "fen": "1nb2kr2/3Pa2R1/3nba3/N3C2C1/6r2/9/9/9/9/5K3 w - - 0 1",
+   "so_nuoc": 7,
+   "loi_giai": [
+    "Xe 2 bình 4",
+    "Tướng 6 bình 5",
+    "Tốt 6 bình 5",
+    "Sĩ 6 thoái 5",
+    "Xe 4 bình 5",
+    "Tướng 5 bình 4",
+    "Mã 9 tiến 7",
+    "Mã 2 tiến 3",
+    "Xe 5 bình 6",
+    "Tướng 4 tiến 1",
+    "Pháo 5 bình 6",
+    "Tướng 4 bình 5",
+    "Pháo 2 bình 5"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế siêu khó: chiếu liền 7 nước tới bí | Thế 28/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Chiếu liền 7 nước Đỏ thắng trong 7 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 7 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Bảy nước liền, nước nào cũng chiếu. Bạn tính được tới đâu? Đỏ đi trước, chiếu bí trong 7 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Xe 2 bình 4 – Tướng 6 bình 5\n2. Tốt 6 bình 5 – Sĩ 6 thoái 5\n3. Xe 4 bình 5 – Tướng 5 bình 4\n4. Mã 9 tiến 7 – Mã 2 tiến 3\n5. Xe 5 bình 6 – Tướng 4 tiến 1\n6. Pháo 5 bình 6 – Tướng 4 bình 5\n7. Pháo 2 bình 5 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 338, Anh Lược Cái Thế (英略盖世). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 7 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Xe 2 bình 4) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-24T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK29",
+  "so": "Thế 29/30",
+  "nhan": "THẾ CỜ KHÓ 29 / 30",
+  "nhip": [
+   {
+    "loi": "Bỏ hai Xe, bỏ cả Pháo, để một con Tốt kết liễu. Bạn có dám không?",
+    "chu": [
+     "TỐT KẾT LIỄU",
+     "Bỏ hai Xe, bỏ cả Pháo"
+    ],
+    "the": "3k5/1PR1a4/2Nab3b/6C2/9/4n4/9/9/2cp5/1rc1K2R1",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 29 / 30",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "c0",
+       "h0"
+      ],
+      "mau": "do",
+      "luc": 0.25,
+      "ho": 70
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong bảy nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 7 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Xe phóng một mạch xuống đáy. Tượng về che.",
+    "chu": [
+     "NƯỚC 1",
+     "Xe 2 tiến 9"
+    ],
+    "nhan": "LỜI GIẢI 1 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h0h9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "i7g9",
+      "luc": 0.67
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí Xe ăn Tượng! Tượng kia ăn lại.",
+    "chu": [
+     "NƯỚC 2",
+     "Xe 2 bình 3"
+    ],
+    "nhan": "LỜI GIẢI 2 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h9g9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e7g9",
+      "luc": 0.49
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe thứ hai xuống đáy. Tướng phải lên.",
+    "chu": [
+     "NƯỚC 3",
+     "Xe 7 tiến 1"
+    ],
+    "nhan": "LỜI GIẢI 3 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "c8c9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d9d8",
+      "luc": 0.58
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí Pháo! Mã Đen phải ăn.",
+    "chu": [
+     "NƯỚC 4",
+     "Pháo 3 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 4 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g6d6",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e4d6",
+      "luc": 0.4
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí nốt Xe! Sĩ phải ăn.",
+    "chu": [
+     "NƯỚC 5",
+     "Xe 7 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 5 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "c9d9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e8d9",
+      "luc": 0.5
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã nhảy ra góc, chiếu. Pháo Đen về cản chân.",
+    "chu": [
+     "NƯỚC 6",
+     "Mã 7 tiến 8"
+    ],
+    "nhan": "LỜI GIẢI 6 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "c7b9",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "c1c9",
+      "luc": 0.51
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Tốt bước ngang một ô. Chiếu bí!",
+    "chu": [
+     "NƯỚC 7",
+     "Tốt 8 bình 7"
+    ],
+    "nhan": "LỜI GIẢI 7 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "b8c8",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "d8"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Thấy hay thì đăng ký kênh nhé. Mỗi ngày một thế cờ khó!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Mỗi ngày một thế cờ khó"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "TỐT KẾT LIỄU",
+    "CHIẾU BÍ 7 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "3k5/1PR1a4/2Nab3b/6C2/9/4n4/9/9/2cp5/1rc1K2R1",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Thích Tình Nhã Thú (适情雅趣), thế 156, Tam Hiến Ngoạt Túc (三献刖足)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_43061.html",
+   "fen": "3k5/1PR1a4/2Nab3b/6C2/9/4n4/9/9/2cp5/1rc1K2R1 w - - 0 1",
+   "so_nuoc": 7,
+   "loi_giai": [
+    "Xe 2 tiến 9",
+    "Tượng 9 thoái 7",
+    "Xe 2 bình 3",
+    "Tượng 5 thoái 7",
+    "Xe 7 tiến 1",
+    "Tướng 4 tiến 1",
+    "Pháo 3 bình 6",
+    "Mã 5 thoái 4",
+    "Xe 7 bình 6",
+    "Sĩ 5 thoái 4",
+    "Mã 7 tiến 8",
+    "Pháo sau thoái 8",
+    "Tốt 8 bình 7"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế siêu khó: bỏ hai Xe một Pháo, Tốt chiếu bí 7 nước | Thế 29/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Tốt kết liễu Đỏ thắng trong 7 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 7 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Bỏ hai Xe, bỏ cả Pháo, để một con Tốt kết liễu. Bạn có dám không? Đỏ đi trước, chiếu bí trong 7 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Xe 2 tiến 9 – Tượng 9 thoái 7\n2. Xe 2 bình 3 – Tượng 5 thoái 7\n3. Xe 7 tiến 1 – Tướng 4 tiến 1\n4. Pháo 3 bình 6 – Mã 5 thoái 4\n5. Xe 7 bình 6 – Sĩ 5 thoái 4\n6. Mã 7 tiến 8 – Pháo sau thoái 8\n7. Tốt 8 bình 7 (chiếu bí)\n\nThế cờ: Thích Tình Nhã Thú (适情雅趣), thế 156, Tam Hiến Ngoạt Túc (三献刖足). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 7 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn tìm ra nước đầu (Xe 2 tiến 9) trước khi hết 10 giây không? Bình luận 1 nếu có nhé 👇 Đăng ký kênh, 18h15 mai có thế mới!",
+   "publish_at": "2027-01-25T18:15:00+07:00"
+  }
+ },
+ {
+  "id": "TK30",
+  "so": "Thế 30/30",
+  "nhan": "THẾ CỜ KHÓ 30 / 30",
+  "nhip": [
+   {
+    "loi": "Thế cuối cùng của loạt, dài bảy nước. Đi sai nước đầu là thua.",
+    "chu": [
+     "THẾ CUỐI: 7 NƯỚC",
+     "Đi sai là thua"
+    ],
+    "the": "4k1b2/2R6/b2a5/9/N8/8R/9/8C/c3p1p2/3p1K3",
+    "vao": true,
+    "may": "het",
+    "nhan": "THẾ CỜ KHÓ 30 / 30",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "d0",
+       "e0"
+      ],
+      "mau": "do",
+      "luc": 0.25,
+      "ho": 70
+     }
+    ],
+    "nghi": 4
+   },
+   {
+    "loi": "Đỏ đi trước, chiếu bí trong bảy nước. Bạn có mười giây!",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Chiếu bí trong 7 nước"
+    ],
+    "nhan": "BẠN CÓ 10 GIÂY",
+    "dem": 10,
+    "nghi": 3
+   },
+   {
+    "loi": "Xe vào giữa, chiếu. Tượng về che.",
+    "chu": [
+     "NƯỚC 1",
+     "Xe 1 bình 5"
+    ],
+    "nhan": "LỜI GIẢI 1 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "i4e4",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "g9e7",
+      "luc": 0.59
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Xe ăn luôn Tượng. Tướng né sang cánh.",
+    "chu": [
+     "NƯỚC 2",
+     "Xe 5 tiến 3"
+    ],
+    "nhan": "LỜI GIẢI 2 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "e4e7",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "e9d9",
+      "luc": 0.47
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Thí Xe kia! Tướng phải ăn.",
+    "chu": [
+     "NƯỚC 3",
+     "Xe 7 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 3 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "c8d8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d9d8",
+      "luc": 0.44
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã nhảy lên, chiếu. Tướng phải lùi.",
+    "chu": [
+     "NƯỚC 4",
+     "Mã 9 tiến 7"
+    ],
+    "nhan": "LỜI GIẢI 4 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "a5c6",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d8d9",
+      "luc": 0.56
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã nhảy tiếp. Tướng lại phải lên.",
+    "chu": [
+     "NƯỚC 5",
+     "Mã 7 tiến 8"
+    ],
+    "nhan": "LỜI GIẢI 5 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "c6b8",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d9d8",
+      "luc": 0.41
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Pháo vào lộ Tướng. Sĩ phải tránh.",
+    "chu": [
+     "NƯỚC 6",
+     "Pháo 1 bình 6"
+    ],
+    "nhan": "LỜI GIẢI 6 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "i2d2",
+      "luc": 0.04
+     },
+     {
+      "k": "di",
+      "m": "d7e8",
+      "luc": 0.56
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "w"
+    },
+    "nghi": 3
+   },
+   {
+    "loi": "Mã nhảy vào trước Pháo. Mã hậu Pháo, chiếu bí!",
+    "chu": [
+     "NƯỚC 7",
+     "Mã 8 thoái 6"
+    ],
+    "nhan": "LỜI GIẢI 7 / 7",
+    "ve": [
+     {
+      "k": "di",
+      "m": "b8d7",
+      "luc": 0.04
+     },
+     {
+      "k": "vong",
+      "o": [
+       "d8"
+      ],
+      "mau": "do",
+      "luc": 0.45
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.8,
+      "cao": 0.6
+     }
+    ],
+    "kiem": {
+     "bi": true,
+     "ben": "b"
+    },
+    "nghi": 8
+   },
+   {
+    "loi": "Hết loạt ba mươi thế rồi. Đăng ký kênh, để không lỡ loạt mới nhé!",
+    "chu": [
+     "ĐĂNG KÝ KÊNH",
+     "Để không lỡ loạt mới"
+    ],
+    "nhan": "KỲ ĐÀI PHONG VÂN",
+    "ve": [
+     {
+      "k": "dau",
+      "chu": "ĐĂNG KÝ",
+      "tot": 1,
+      "luc": 0.3,
+      "cao": 0.5
+     }
+    ],
+    "nghi": 10
+   }
+  ],
+  "bia": {
+   "chu": [
+    "THẾ CUỐI: 7 NƯỚC",
+    "CHIẾU BÍ 7 NƯỚC"
+   ],
+   "duoi": "Đỏ đi trước • 10 giây để nghĩ",
+   "the": "4k1b2/2R6/b2a5/9/N8/8R/9/8C/c3p1p2/3p1K3",
+   "may": [
+    4,
+    4.5,
+    1.0
+   ]
+  },
+  "them": {
+   "nguon": "Lạn Kha Thần Cơ (烂柯神机), Sát Đại Dụng Trương (杀代用张)",
+   "url": "http://www.dpxq.com/hldcg/search/view_u_42439.html",
+   "fen": "4k1b2/2R6/b2a5/9/N8/8R/9/8C/c3p1p2/3p1K3 w - - 0 1",
+   "so_nuoc": 7,
+   "loi_giai": [
+    "Xe 1 bình 5",
+    "Tượng 7 tiến 5",
+    "Xe 5 tiến 3",
+    "Tướng 5 bình 4",
+    "Xe 7 bình 6",
+    "Tướng 4 tiến 1",
+    "Mã 9 tiến 7",
+    "Tướng 4 thoái 1",
+    "Mã 7 tiến 8",
+    "Tướng 4 tiến 1",
+    "Pháo 1 bình 6",
+    "Sĩ 4 thoái 5",
+    "Mã 8 thoái 6"
+   ],
+   "cta": "Đăng ký kênh, mỗi ngày một thế cờ khó"
+  },
+  "seo": {
+   "title": "Cờ thế siêu khó: thế cuối, chiếu bí 7 nước | Thế 30/30 #Shorts",
+   "title_options": [
+    "Giải cờ thế: Thế cuối: 7 nước Đỏ thắng trong 7 nước #Shorts",
+    "Đỏ đi trước, chiếu bí 7 nước. Bạn có 10 giây! | Cờ thế khó #Shorts"
+   ],
+   "description": "Thế cuối cùng của loạt, dài bảy nước. Đi sai nước đầu là thua. Đỏ đi trước, chiếu bí trong 7 nước. Bạn có 10 giây trước khi xem lời giải!\n\n👉 ĐĂNG KÝ kênh Kỳ Đài Phong Vân (@kydaiphongvan) để giải cờ thế mỗi ngày: 18h15 có một thế cờ khó mới.\n\nLời giải (Đỏ – Đen):\n1. Xe 1 bình 5 – Tượng 7 tiến 5\n2. Xe 5 tiến 3 – Tướng 5 bình 4\n3. Xe 7 bình 6 – Tướng 4 tiến 1\n4. Mã 9 tiến 7 – Tướng 4 thoái 1\n5. Mã 7 tiến 8 – Tướng 4 tiến 1\n6. Pháo 1 bình 6 – Sĩ 4 thoái 5\n7. Mã 8 thoái 6 (chiếu bí)\n\nThế cờ: Lạn Kha Thần Cơ (烂柯神机), Sát Đại Dụng Trương (杀代用张). Mọi nước được máy cờ kiểm: Đen đỡ cách nào cũng bị chiếu bí trong tối đa 7 nước.\nHình và giọng đọc do máy tính dựng (giọng tổng hợp).\n\n#CoThe #GiaiCoThe #CoTuong #TheCoKho #Shorts",
+   "primary_keyword": "cờ thế",
+   "keywords": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ tướng",
+    "chiếu bí"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "21/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ thế": 229855,
+     "giải cờ thế": 57444,
+     "đánh cờ tướng": 31390,
+     "cờ tướng": 516206
+    }
+   },
+   "tags": [
+    "cờ thế",
+    "giải cờ thế",
+    "thế cờ khó",
+    "cờ thế khó giải",
+    "giải thế cờ tướng",
+    "cờ tướng",
+    "chiếu bí cờ tướng",
+    "sát pháp cờ tướng",
+    "cờ thế hay",
+    "đánh cờ tướng",
+    "Kỳ Đài Phong Vân",
+    "xiangqi",
+    "象棋残局"
+   ],
+   "hashtags": [
+    "#CoThe",
+    "#GiaiCoThe",
+    "#CoTuong",
+    "#TheCoKho",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn giải được bao nhiêu thế trong 30 thế? Bình luận con số nhé 👇 Đăng ký kênh để không lỡ loạt mới!",
+   "publish_at": "2027-01-26T18:15:00+07:00"
+  }
+ }
+]
