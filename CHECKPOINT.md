@@ -351,3 +351,13 @@ Chủ kênh giao làm hết 94 tập còn lại (trừ A16 chờ khán giả bì
 - Luật mới của kênh: hai máy cùng chấm gần 0 trong 30 lượt không ăn quân thì thỏa thuận hòa (`klib/referee.py`).
 - Tập nhiều thế dùng khóa `more` trong hồ sơ; mỗi thế là một ván riêng, có biên bản riêng.
 - Cột QA để `Chưa kiểm`: chưa có người nghe hết từng câu.
+
+### Xong lô 2 • 27/12/2026
+
+- Đủ 94/94 tập đã dựng và giao cho chủ kênh. Mỗi tập qua `videoqa`, master −14 LUFS và cổng tên MC, khớp sha256, có XQW1; mã cuối XQ-00002157. Vài mã bị bỏ vì dựng lại (G07 hai lần, B18 một lần).
+- Hồ sơ tập có thêm khóa: `hints` (vòng xanh là ô tới được, dấu đỏ là ô cấm hoặc chân bị cản), `files` (số cột), `flip` (xoay bàn), `pauses` (ô câu đố đếm ngược).
+- D12, B06, E10, E03, F10, B11 có thêm ván "nếu đi nước kia" từ cùng một thế; lời nói rõ là thế kênh dựng lại.
+- Mở đầu có ô câu đố 5 giây thì lời trước nước đầu nên từ 83 từ trở xuống, không thì vượt mốc 30 giây. B18 từng vướng.
+- G07 bị cổng chặn hai lần do ASR nghe nhầm ở câu không có tên ai: đã sửa lời và dựng lại, không nới cổng.
+- Ô câu đố nay đọc bên sắp đi từ thế cờ (`studio.turn`). Trước đó suy từ số lượt nên sai khi Đen đi trước. Chỉ B18 dính và đã sửa trước khi giao.
+- **Chưa làm:** A16 chờ khán giả bình chọn; chưa ai nghe hết bằng tai; chưa đăng tập nào; chưa gộp nhánh vào `main`.
