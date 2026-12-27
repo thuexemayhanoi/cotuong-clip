@@ -1,0 +1,2534 @@
+[
+ {
+  "id": "NM01",
+  "so": "Bài 1/3",
+  "nhan": "DỄ HIỂU TỪ SỐ 0",
+  "nhip": [
+   {
+    "loi": "Chưa biết gì về cờ tướng? Xem hết clip này là bạn đi được cả bảy loại quân.",
+    "chu": [
+     "CHƯA BIẾT GÌ?",
+     "Xem xong đi được cả 7 quân"
+    ],
+    "the": "dau",
+    "vao": true,
+    "nhan": "DỄ HIỂU TỪ SỐ 0"
+   },
+   {
+    "loi": "Chữ trên quân khó đọc thì đừng lo. Bên dưới có dán sẵn tên tiếng Việt.",
+    "chu": [
+     "NHÌN TÊN BÊN DƯỚI",
+     "Khỏi cần đọc chữ Hán"
+    ],
+    "may": [
+     4,
+     1.2,
+     1.75
+    ],
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "e0"
+      ],
+      "luc": 0.55,
+      "mau": "vang"
+     }
+    ]
+   },
+   {
+    "loi": "Quân cờ đứng ở chỗ hai đường cắt nhau, chứ không đứng trong ô như cờ vua.",
+    "chu": [
+     "ĐỨNG Ở GIAO ĐIỂM",
+     "Không đứng trong ô"
+    ],
+    "the": "9/9/9/9/9/4R4/9/9/9/9",
+    "may": [
+     4.3,
+     4,
+     2.1
+    ],
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "e4"
+      ],
+      "luc": 0.2,
+      "mau": "xanh"
+     },
+     {
+      "k": "cam",
+      "o": [
+       [
+        5.5,
+        4.5
+       ]
+      ],
+      "luc": 0.6
+     }
+    ]
+   },
+   {
+    "loi": "Khoảng trống ở giữa là con sông. Hai khung có dấu chéo là cung, nhà của Tướng.",
+    "chu": [
+     "SÔNG VÀ CUNG",
+     "Hai chỗ cần nhớ"
+    ],
+    "the": "dau",
+    "may": "het",
+    "ve": [
+     {
+      "k": "vung",
+      "o": [
+       "a5",
+       "i4"
+      ],
+      "chu": "SÔNG",
+      "luc": 0.05,
+      "mau": "xanh",
+      "le": -0.06
+     },
+     {
+      "k": "vung",
+      "o": [
+       "d2",
+       "f0"
+      ],
+      "chu": "CUNG",
+      "luc": 0.5,
+      "mau": "vang"
+     },
+     {
+      "k": "vung",
+      "o": [
+       "d9",
+       "f7"
+      ],
+      "chu": "CUNG",
+      "luc": 0.6,
+      "mau": "vang"
+     }
+    ]
+   },
+   {
+    "loi": "Mỗi bên có mười sáu quân. Đỏ đi trước, rồi hai bên thay phiên nhau, mỗi lượt một nước.",
+    "chu": [
+     "ĐỎ ĐI TRƯỚC",
+     "Mỗi lượt đi một nước"
+    ],
+    "ve": [
+     {
+      "k": "di",
+      "m": "h2e2",
+      "luc": 0.3
+     },
+     {
+      "k": "di",
+      "m": "h9g7",
+      "luc": 0.62
+     }
+    ]
+   },
+   {
+    "loi": "Muốn thắng thì dồn Tướng bên kia vào đường cùng. Giờ học cách đi từng quân nhé.",
+    "chu": [
+     "LÀM SAO THẮNG?",
+     "Dồn Tướng bên kia hết đường"
+    ],
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "e9"
+      ],
+      "luc": 0.2,
+      "mau": "do"
+     }
+    ]
+   },
+   {
+    "loi": "Mạnh nhất là Xe, đứng ở góc bàn. Xe đi thẳng, ngang hay dọc, xa bao nhiêu cũng được.",
+    "chu": [
+     "XE",
+     "Đi thẳng, bao xa cũng được"
+    ],
+    "the": "9/9/9/9/9/9/2R6/9/9/9",
+    "may": "het",
+    "ve": [
+     {
+      "k": "cham",
+      "o": "c3",
+      "luc": 0.45,
+      "so": 17
+     }
+    ],
+    "nhan": "QUÂN 1 / 7"
+   },
+   {
+    "loi": "Gặp quân địch trên đường thì ăn, rồi đứng luôn vào chỗ đó. Quân nào cũng ăn như vậy.",
+    "the": "9/9/9/2p6/9/9/2R6/9/9/9",
+    "may": [
+     3.2,
+     4.5,
+     1.35
+    ],
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "c3",
+       "c6"
+      ],
+      "luc": 0.02,
+      "mau": "do"
+     },
+     {
+      "k": "di",
+      "m": "c3c6",
+      "luc": 0.3
+     }
+    ]
+   },
+   {
+    "loi": "Nhưng Xe không nhảy qua đầu ai hết. Có quân chắn là phải dừng.",
+    "the": "9/9/2n6/2P6/9/9/2R6/9/9/9",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "c6"
+      ],
+      "luc": 0.45,
+      "mau": "vang"
+     },
+     {
+      "k": "cam",
+      "o": [
+       "c7"
+      ],
+      "luc": 0.7,
+      "cua": "c3"
+     }
+    ]
+   },
+   {
+    "loi": "Pháo đi y như Xe. Nhưng muốn ăn thì phải nhảy qua đúng một quân, giống chơi nhảy cóc.",
+    "chu": [
+     "PHÁO",
+     "Muốn ăn phải nhảy qua 1 quân"
+    ],
+    "the": "9/9/2n6/9/9/2P6/9/2C6/9/9",
+    "may": [
+     3.2,
+     4.5,
+     1.35
+    ],
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "c4"
+      ],
+      "luc": 0.52,
+      "mau": "vang"
+     },
+     {
+      "k": "di",
+      "m": "c2c7",
+      "luc": 0.64
+     }
+    ],
+    "nhan": "QUÂN 2 / 7"
+   },
+   {
+    "loi": "Quân ở giữa gọi là cái ngòi, của bên nào cũng được. Không có ngòi thì Pháo đành đứng nhìn.",
+    "the": "9/9/2n6/9/9/9/9/2C6/9/9",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "c2",
+       "c7"
+      ],
+      "luc": 0.5,
+      "mau": "do"
+     },
+     {
+      "k": "cam",
+      "o": [
+       "c4"
+      ],
+      "luc": 0.72
+     }
+    ]
+   },
+   {
+    "loi": "Mã đi thẳng một ô, rồi chéo thêm một ô ra ngoài, nhìn giống chữ L.",
+    "chu": [
+     "MÃ",
+     "Thẳng 1 ô, rồi chéo 1 ô"
+    ],
+    "the": "9/9/9/9/9/4N4/9/9/9/9",
+    "may": [
+     4,
+     4,
+     1.55
+    ],
+    "ve": [
+     {
+      "k": "duong",
+      "o": [
+       "e4",
+       "e5",
+       "f6"
+      ],
+      "luc": 0.12,
+      "dai": 44,
+      "mau": "vang"
+     }
+    ],
+    "nhan": "QUÂN 3 / 7"
+   },
+   {
+    "loi": "Đứng giữa bàn, Mã nhảy được tới tám chỗ.",
+    "ve": [
+     {
+      "k": "cham",
+      "o": "e4",
+      "luc": 0.1,
+      "so": 8
+     }
+    ]
+   },
+   {
+    "loi": "Nhưng có quân đứng sát bên thì Mã bị cản chân, hết nhảy về hướng đó. Luật này người mới hay quên nhất.",
+    "chu": [
+     "CẢN CHÂN MÃ",
+     "Luật hay bị quên nhất"
+    ],
+    "the": "9/9/9/9/4p4/4N4/9/9/9/9",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "e5"
+      ],
+      "luc": 0.1,
+      "mau": "do"
+     },
+     {
+      "k": "cam",
+      "o": [
+       "d6",
+       "f6"
+      ],
+      "luc": 0.32,
+      "cua": "e4"
+     },
+     {
+      "k": "cham",
+      "o": "e4",
+      "luc": 0.5,
+      "so": 6
+     }
+    ]
+   },
+   {
+    "loi": "Mẹo nhìn cho nhanh: chỗ ngay trước mặt Mã còn trống thì mới nhảy được.",
+    "chu": [
+     "MẸO NHÌN NHANH",
+     "Trước mặt trống mới nhảy"
+    ],
+    "the": "9/9/9/9/9/4N4/9/9/9/9",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "e5"
+      ],
+      "luc": 0.3,
+      "mau": "xanh"
+     },
+     {
+      "k": "duong",
+      "o": [
+       "e4",
+       "e5",
+       "f6"
+      ],
+      "luc": 0.6,
+      "dai": 30,
+      "mau": "vang"
+     }
+    ]
+   },
+   {
+    "loi": "Tượng đi chéo đúng hai ô, và không bao giờ qua sông. Nó chỉ lo giữ nhà.",
+    "chu": [
+     "TƯỢNG",
+     "Chéo 2 ô, không qua sông"
+    ],
+    "the": "9/9/9/9/9/9/9/4B4/9/9",
+    "may": [
+     4,
+     2.8,
+     1.45
+    ],
+    "ve": [
+     {
+      "k": "cham",
+      "o": "e2",
+      "luc": 0.2,
+      "so": 4
+     },
+     {
+      "k": "vung",
+      "o": [
+       "a5",
+       "i4"
+      ],
+      "chu": "SÔNG",
+      "luc": 0.5,
+      "mau": "do",
+      "co": 52,
+      "le": -0.06
+     }
+    ],
+    "nhan": "QUÂN 4 / 7"
+   },
+   {
+    "loi": "Có quân đứng giữa đường chéo thì Tượng cũng bị chặn luôn.",
+    "the": "9/9/9/9/9/9/3p5/4B4/9/9",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "d3"
+      ],
+      "luc": 0.1,
+      "mau": "do"
+     },
+     {
+      "k": "cam",
+      "o": [
+       "c4"
+      ],
+      "luc": 0.5,
+      "cua": "e2"
+     }
+    ]
+   },
+   {
+    "loi": "Sĩ đi chéo một ô, chỉ quanh quẩn trong cung như cận vệ.",
+    "chu": [
+     "SĨ",
+     "Chéo 1 ô, chỉ ở trong cung"
+    ],
+    "the": "9/9/9/9/9/9/9/9/4A4/4K4",
+    "may": [
+     4,
+     1.3,
+     2.1
+    ],
+    "ve": [
+     {
+      "k": "vung",
+      "o": [
+       "d2",
+       "f0"
+      ],
+      "chu": null,
+      "luc": 0.02,
+      "mau": "vang"
+     },
+     {
+      "k": "cham",
+      "o": "e1",
+      "luc": 0.3,
+      "so": 4
+     }
+    ],
+    "nhan": "QUÂN 5 / 7"
+   },
+   {
+    "loi": "Tướng đi thẳng một ô, cũng không được bước ra khỏi cung. Mất Tướng là hết ván.",
+    "chu": [
+     "TƯỚNG",
+     "Thẳng 1 ô, chỉ ở trong cung"
+    ],
+    "the": "9/9/9/9/9/9/9/9/5K3/9",
+    "may": [
+     4.7,
+     1.3,
+     2.0
+    ],
+    "ve": [
+     {
+      "k": "vung",
+      "o": [
+       "d2",
+       "f0"
+      ],
+      "chu": null,
+      "luc": 0.02,
+      "mau": "vang"
+     },
+     {
+      "k": "cham",
+      "o": "f1",
+      "luc": 0.1,
+      "so": 3
+     },
+     {
+      "k": "cam",
+      "o": [
+       "g1"
+      ],
+      "luc": 0.42,
+      "cua": "f1"
+     }
+    ],
+    "nhan": "QUÂN 6 / 7"
+   },
+   {
+    "loi": "Trong cung chỉ có chín chỗ đứng, nên Tướng ít đường chạy. Lúc nào cũng phải có quân canh.",
+    "chu": [
+     "CHỈ CÓ 9 CHỖ",
+     "Tướng cần quân canh"
+    ],
+    "the": "9/9/9/9/9/9/9/4B4/4A4/3AK4",
+    "may": [
+     4,
+     1.3,
+     2.0
+    ],
+    "ve": [
+     {
+      "k": "vung",
+      "o": [
+       "d2",
+       "f0"
+      ],
+      "chu": null,
+      "luc": 0.05,
+      "mau": "vang"
+     },
+     {
+      "k": "vong",
+      "o": [
+       "d0",
+       "e1",
+       "e2"
+      ],
+      "luc": 0.7,
+      "mau": "xanh"
+     }
+    ]
+   },
+   {
+    "loi": "Cuối cùng là Tốt. Mỗi lần tiến một ô. Qua sông rồi thì được đi ngang thêm.",
+    "chu": [
+     "TỐT",
+     "Chỉ tiến, không bao giờ lùi"
+    ],
+    "the": "9/9/9/9/9/4P4/9/9/9/9",
+    "may": [
+     4,
+     4.7,
+     1.5
+    ],
+    "ve": [
+     {
+      "k": "di",
+      "m": "e4e5",
+      "luc": 0.35
+     },
+     {
+      "k": "cham",
+      "o": "e5",
+      "luc": 0.68,
+      "so": 3
+     }
+    ],
+    "nhan": "QUÂN 7 / 7"
+   },
+   {
+    "loi": "Nhưng Tốt không bao giờ lùi. Đi là đi tới cùng!",
+    "ve": [
+     {
+      "k": "cam",
+      "o": [
+       "e4"
+      ],
+      "luc": 0.3,
+      "cua": "e5"
+     }
+    ]
+   },
+   {
+    "loi": "Nhớ nhanh nhé: Xe đi thẳng, Pháo cần ngòi, Mã chữ L.",
+    "chu": [
+     "NHỚ NHANH",
+     "Đọc theo một lần là nhớ"
+    ],
+    "the": "dau",
+    "may": "het",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "a0",
+       "i0"
+      ],
+      "luc": 0.28,
+      "mau": "vang",
+      "toi": 0.5
+     },
+     {
+      "k": "vong",
+      "o": [
+       "b2",
+       "h2"
+      ],
+      "luc": 0.52,
+      "mau": "vang",
+      "toi": 0.78
+     },
+     {
+      "k": "vong",
+      "o": [
+       "b0",
+       "h0"
+      ],
+      "luc": 0.8,
+      "mau": "vang"
+     }
+    ],
+    "nhan": "ÔN LẠI 7 QUÂN"
+   },
+   {
+    "loi": "Tượng chéo hai, Sĩ chéo một, Tướng một bước, Tốt không lùi.",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "c0",
+       "g0"
+      ],
+      "luc": 0.02,
+      "mau": "vang",
+      "toi": 0.25
+     },
+     {
+      "k": "vong",
+      "o": [
+       "d0",
+       "f0"
+      ],
+      "luc": 0.27,
+      "mau": "vang",
+      "toi": 0.5
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e0"
+      ],
+      "luc": 0.52,
+      "mau": "vang",
+      "toi": 0.75
+     },
+     {
+      "k": "vong",
+      "o": [
+       "a3",
+       "c3",
+       "e3",
+       "g3",
+       "i3"
+      ],
+      "luc": 0.77,
+      "mau": "vang"
+     }
+    ]
+   },
+   {
+    "loi": "Đố bạn: lúc mới bày bàn, con Mã này nhảy được mấy chỗ?",
+    "chu": [
+     "ĐỐ BẠN",
+     "Mã này nhảy được mấy chỗ?"
+    ],
+    "may": [
+     2,
+     1.6,
+     1.9
+    ],
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "b0"
+      ],
+      "luc": 0.35,
+      "mau": "vang"
+     }
+    ],
+    "dem": 5,
+    "nhan": "THỬ TÀI"
+   },
+   {
+    "loi": "Hai chỗ thôi. Muốn nhảy ngang thì con Tượng đứng sát bên cản chân rồi.",
+    "chu": [
+     "ĐÁP ÁN: 2 CHỖ",
+     "Tượng nhà mình cản chân"
+    ],
+    "ve": [
+     {
+      "k": "cham",
+      "o": "b0",
+      "luc": 0.02,
+      "so": 2
+     },
+     {
+      "k": "vong",
+      "o": [
+       "c0"
+      ],
+      "luc": 0.55,
+      "mau": "do"
+     },
+     {
+      "k": "cam",
+      "o": [
+       "d1"
+      ],
+      "luc": 0.7,
+      "cua": "b0"
+     }
+    ]
+   },
+   {
+    "loi": "Bài sau: chiếu Tướng là gì, và vì sao có người thua mà không hiểu sao mình thua. Theo dõi kênh để xem tiếp nhé!",
+    "chu": [
+     "BÀI 2: LUẬT CHIẾU",
+     "Theo dõi kênh để xem tiếp"
+    ],
+    "may": "het",
+    "nhan": "HẾT BÀI 1"
+   }
+  ],
+  "bia": {
+   "the": "9/9/9/9/9/2R1C1N2/9/1B1A1K1P1/9/9",
+   "may": [
+    4,
+    3,
+    1.28
+   ],
+   "chu": [
+    "7 QUÂN CỜ",
+    "ĐI THẾ NÀO?"
+   ],
+   "duoi": "Người mới xem là hiểu"
+  },
+  "seo": {
+   "title": "Cách chơi cờ tướng cho người mới: 7 quân cờ đi thế nào? | Bài 1 #Shorts",
+   "title_options": [
+    "Học cờ tướng từ số 0: nhớ cách đi 7 quân trong 3 phút | Bài 1 #Shorts",
+    "Cờ tướng cơ bản: Xe, Pháo, Mã, Tượng, Sĩ, Tướng, Tốt đi sao? #Shorts"
+   ],
+   "description": "Cách chơi cờ tướng cho người chưa biết gì: xem một clip là đi được cả 7 quân. Quân nào cũng dán tên tiếng Việt, khỏi cần đọc chữ Hán.\n\nTrong bài này:\n• Bàn cờ: sông, cung, quân đứng ở giao điểm\n• Xe đi thẳng, bao xa cũng được\n• Pháo muốn ăn phải nhảy qua đúng một quân\n• Mã đi chữ L và luật cản chân Mã\n• Tượng chéo hai ô, không qua sông\n• Sĩ, Tướng ở trong cung\n• Tốt qua sông được đi ngang, không bao giờ lùi\n\nLoạt 3 bài nhập môn:\nBài 1: 7 quân cờ đi thế nào\nBài 2: Chiếu Tướng, chiếu bí và những chỗ hay sai\nBài 3: Ván đầu tiên đi gì, 3 lỗi mất quân oan\n\nHình và giọng đọc do máy tính dựng (giọng tổng hợp). Mọi nước đi trong clip đều được máy kiểm đúng luật.\n\n#CoTuong #CachChoiCoTuong #HocCoTuong #CoTuongCoBan #Shorts",
+   "primary_keyword": "cách chơi cờ tướng",
+   "keywords": [
+    "cách chơi cờ tướng",
+    "học cờ tướng",
+    "cờ tướng cơ bản",
+    "cờ tướng cho người mới",
+    "luật cờ tướng"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "27/12/2026",
+    "luot_tim_moi_thang": {
+     "cách chơi cờ tướng": 18827,
+     "học cờ tướng": 21429,
+     "cờ tướng cơ bản": 7581,
+     "cờ tướng": 487407
+    }
+   },
+   "tags": [
+    "cách chơi cờ tướng",
+    "cách chơi cờ tướng cho người mới",
+    "học cờ tướng",
+    "học chơi cờ tướng",
+    "cờ tướng cơ bản",
+    "hướng dẫn chơi cờ tướng",
+    "cách đi quân cờ tướng",
+    "luật cờ tướng",
+    "cản chân mã",
+    "cờ tướng cho người mới bắt đầu",
+    "cờ tướng",
+    "how to play chinese chess",
+    "xiangqi"
+   ],
+   "hashtags": [
+    "#CoTuong",
+    "#CachChoiCoTuong",
+    "#HocCoTuong",
+    "#CoTuongCoBan",
+    "#Shorts"
+   ],
+   "pinned_comment": "Quân nào bạn thấy khó nhớ nhất? Bình luận tên quân đó nhé 👇 Bài 2 dạy chiếu Tướng và chiếu bí.",
+   "publish_at": "2026-12-27T22:00:00+07:00"
+  }
+ },
+ {
+  "id": "NM02",
+  "so": "Bài 2/3",
+  "nhan": "DỄ HIỂU TỪ SỐ 0",
+  "nhip": [
+   {
+    "loi": "Đang đánh ngon lành, tự nhiên người ta nói bạn thua. Ủa, sao lại thua?",
+    "chu": [
+     "ỦA, SAO THUA?",
+     "Luật chiếu Tướng cho người mới"
+    ],
+    "the": "R3k4/7R1/9/9/9/9/9/9/9/3K5",
+    "may": "het",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "e9"
+      ],
+      "luc": 0.5,
+      "mau": "do"
+     }
+    ],
+    "nhan": "DỄ HIỂU TỪ SỐ 0",
+    "kiem": {
+     "bi": true
+    }
+   },
+   {
+    "loi": "Xem hết clip này là bạn hiểu. Trước hết, nhớ một điều: cả ván cờ chỉ xoay quanh con Tướng.",
+    "chu": [
+     "CẢ VÁN VÌ TƯỚNG",
+     "Hết đường cứu Tướng là thua"
+    ],
+    "the": "dau",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "e0"
+      ],
+      "luc": 0.6,
+      "mau": "vang"
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e9"
+      ],
+      "luc": 0.75,
+      "mau": "do"
+     }
+    ]
+   },
+   {
+    "loi": "Khi một quân sẵn sàng ăn Tướng ở nước sau, người ta gọi là chiếu Tướng.",
+    "chu": [
+     "CHIẾU TƯỚNG",
+     "Dọa ăn Tướng ở nước sau"
+    ],
+    "the": "3ak4/9/9/9/9/r7R/9/9/9/3K5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "i4e4",
+      "luc": 0.05
+     },
+     {
+      "k": "ten",
+      "m": [
+       "e4",
+       "e9"
+      ],
+      "luc": 0.5,
+      "mau": "do"
+     }
+    ],
+    "nhan": "PHẦN 1: CHIẾU",
+    "kiem": {
+     "chieu": true,
+     "ben": "b"
+    }
+   },
+   {
+    "loi": "Mã cũng chiếu được. Nó nhảy vào đây, nước sau là ăn Tướng.",
+    "chu": [
+     "MÃ CŨNG CHIẾU",
+     "Nhìn theo hình chữ L"
+    ],
+    "the": "4k4/7c1/9/9/6N2/9/9/9/9/3K5",
+    "may": [
+     5,
+     6.6,
+     1.35
+    ],
+    "ve": [
+     {
+      "k": "di",
+      "m": "g5f7",
+      "luc": 0.28
+     },
+     {
+      "k": "duong",
+      "o": [
+       "f7",
+       "f8",
+       "e9"
+      ],
+      "luc": 0.6,
+      "dai": 30,
+      "mau": "do"
+     }
+    ],
+    "kiem": {
+     "chieu": true,
+     "ben": "b"
+    }
+   },
+   {
+    "loi": "Tốt qua sông cũng đừng xem thường. Đứng ngay trước mặt Tướng là chiếu luôn.",
+    "chu": [
+     "TỐT CŨNG CHIẾU",
+     "Qua sông là nguy hiểm"
+    ],
+    "the": "4k4/5P3/9/9/9/9/9/9/9/3K5",
+    "may": [
+     5,
+     6.6,
+     1.35
+    ],
+    "ve": [
+     {
+      "k": "di",
+      "m": "f8e8",
+      "luc": 0.4
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e9"
+      ],
+      "luc": 0.75,
+      "mau": "do"
+     }
+    ],
+    "kiem": {
+     "chieu": true,
+     "ben": "b"
+    }
+   },
+   {
+    "loi": "Chỉ có Tướng, Sĩ và Tượng là không chiếu được, vì ba loại này không được qua bên kia.",
+    "chu": [
+     "AI KHÔNG CHIẾU ĐƯỢC?",
+     "Tướng, Sĩ và Tượng"
+    ],
+    "the": "dau",
+    "may": "het",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "e0",
+       "d0",
+       "f0",
+       "c0",
+       "g0"
+      ],
+      "luc": 0.1,
+      "mau": "vang"
+     }
+    ]
+   },
+   {
+    "loi": "Có người hô chiếu, có người im re. Nên tới lượt mình, việc đầu tiên là xem Tướng mình có bị chiếu không.",
+    "chu": [
+     "KHÔNG AI NHẮC ĐÂU",
+     "Tự nhìn Tướng của mình trước"
+    ],
+    "the": "4k4/7c1/5N3/9/9/9/9/9/9/3K5",
+    "may": [
+     5,
+     6.6,
+     1.35
+    ],
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "e9"
+      ],
+      "luc": 0.55,
+      "mau": "do"
+     }
+    ]
+   },
+   {
+    "loi": "Bị chiếu là phải lo ngay, không được đi nước khác. Bạn có ba cách đỡ.",
+    "chu": [
+     "BỊ CHIẾU RỒI!",
+     "Có 3 cách đỡ"
+    ],
+    "the": "3ak4/9/9/9/9/r3R4/9/9/9/3K5",
+    "may": [
+     3,
+     6.2,
+     1.35
+    ],
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "e4",
+       "e9"
+      ],
+      "luc": 0,
+      "mau": "do"
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e9"
+      ],
+      "luc": 0.1,
+      "mau": "do"
+     }
+    ],
+    "nhan": "PHẦN 2: ĐỠ CHIẾU"
+   },
+   {
+    "loi": "Cách một: cho Tướng né sang chỗ khác.",
+    "chu": [
+     "CÁCH 1: NÉ",
+     "Tướng bước sang chỗ an toàn"
+    ],
+    "the": "3ak4/9/9/9/9/r3R4/9/9/9/3K5",
+    "may": [
+     3,
+     6.2,
+     1.35
+    ],
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "e4",
+       "e9"
+      ],
+      "luc": 0,
+      "mau": "do",
+      "toi": 0.4
+     },
+     {
+      "k": "di",
+      "m": "e9f9",
+      "luc": 0.45
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "b"
+    }
+   },
+   {
+    "loi": "Nhưng chỗ mới phải an toàn. Né vào chỗ vẫn bị ăn thì không được tính.",
+    "chu": [
+     "NÉ CHO ĐÚNG CHỖ",
+     "Đứng đây vẫn bị ăn"
+    ],
+    "the": "3ak4/9/9/9/9/r3R4/9/9/9/3K5",
+    "may": [
+     3,
+     6.2,
+     1.35
+    ],
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "e4",
+       "e8"
+      ],
+      "luc": 0.25,
+      "mau": "do",
+      "ho": 70
+     },
+     {
+      "k": "cam",
+      "o": [
+       "e8"
+      ],
+      "luc": 0.5
+     }
+    ],
+    "kiem": {
+     "cam": [
+      "e9e8"
+     ],
+     "ben": "b"
+    }
+   },
+   {
+    "loi": "Cách hai: đem quân khác ra che.",
+    "chu": [
+     "CÁCH 2: CHE",
+     "Lấy quân khác chắn ở giữa"
+    ],
+    "the": "3ak4/9/9/9/9/r3R4/9/9/9/3K5",
+    "may": [
+     3,
+     6.2,
+     1.35
+    ],
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "e4",
+       "e9"
+      ],
+      "luc": 0,
+      "mau": "do",
+      "toi": 0.4
+     },
+     {
+      "k": "di",
+      "m": "d9e8",
+      "luc": 0.45
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "b"
+    }
+   },
+   {
+    "loi": "Cách ba, sướng nhất: ăn luôn quân đang chiếu.",
+    "chu": [
+     "CÁCH 3: ĂN",
+     "Ăn luôn quân đang chiếu"
+    ],
+    "the": "3ak4/9/9/9/9/r3R4/9/9/9/3K5",
+    "may": [
+     3,
+     6.2,
+     1.35
+    ],
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "e4",
+       "e9"
+      ],
+      "luc": 0,
+      "mau": "do",
+      "toi": 0.4
+     },
+     {
+      "k": "di",
+      "m": "a4e4",
+      "luc": 0.55
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "b"
+    }
+   },
+   {
+    "loi": "Riêng Pháo chiếu thì có thêm một chiêu: rút cái ngòi ra. Mất ngòi là Pháo tịt.",
+    "chu": [
+     "PHÁO CHIẾU?",
+     "Rút ngòi ra là hết chiếu"
+    ],
+    "the": "4k4/4a4/9/9/9/9/9/4C4/9/3K5",
+    "may": "het",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "e2",
+       "e9"
+      ],
+      "luc": 0.05,
+      "mau": "do",
+      "toi": 0.6
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e8"
+      ],
+      "luc": 0.35,
+      "mau": "vang",
+      "toi": 0.62
+     },
+     {
+      "k": "di",
+      "m": "e8d7",
+      "luc": 0.64
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "b"
+    }
+   },
+   {
+    "loi": "Còn Mã chiếu thì cản chân nó. Đặt một quân sát bên là nó hết nhảy.",
+    "chu": [
+     "MÃ CHIẾU?",
+     "Cản chân Mã là xong"
+    ],
+    "the": "4k4/7c1/5N3/9/9/9/9/9/9/3K5",
+    "may": [
+     5,
+     6.6,
+     1.35
+    ],
+    "ve": [
+     {
+      "k": "duong",
+      "o": [
+       "f7",
+       "f8",
+       "e9"
+      ],
+      "luc": 0.02,
+      "dai": 20,
+      "toi": 0.45,
+      "mau": "do"
+     },
+     {
+      "k": "di",
+      "m": "h8f8",
+      "luc": 0.5
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "b"
+    }
+   },
+   {
+    "loi": "Né không được, che không được, ăn cũng không được, thì gọi là chiếu bí. Hết cờ!",
+    "chu": [
+     "CHIẾU BÍ",
+     "Hết cách đỡ là thua"
+    ],
+    "the": "4k4/7R1/9/9/R8/9/9/9/9/3K5",
+    "may": "het",
+    "ve": [
+     {
+      "k": "di",
+      "m": "a5a9",
+      "luc": 0.1
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.82
+     }
+    ],
+    "nhan": "PHẦN 3: CHIẾU BÍ",
+    "kiem": {
+     "bi": true
+    }
+   },
+   {
+    "loi": "Nhìn kỹ này. Xe này khóa hết hàng trên cùng. Xe kia khóa luôn hàng dưới. Tướng đứng đâu cũng dính.",
+    "chu": [
+     "VÌ SAO BÍ?",
+     "Hai Xe khóa hai hàng"
+    ],
+    "ve": [
+     {
+      "k": "vung",
+      "o": [
+       "b9",
+       "i9"
+      ],
+      "chu": null,
+      "luc": 0.2,
+      "mau": "do"
+     },
+     {
+      "k": "vung",
+      "o": [
+       "a8",
+       "g8"
+      ],
+      "chu": null,
+      "luc": 0.5,
+      "mau": "do"
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e9"
+      ],
+      "luc": 0.8,
+      "mau": "vang"
+     }
+    ]
+   },
+   {
+    "loi": "Muốn làm được vậy thì cho hai Xe thay nhau leo thang. Chiếu, Tướng lùi. Chiếu nữa, lùi nữa. Hết chỗ lùi là bí.",
+    "chu": [
+     "HAI XE LEO THANG",
+     "Chiêu thắng dễ học nhất"
+    ],
+    "the": "9/9/5k3/R8/1R7/9/9/9/9/3K5",
+    "may": [
+     3,
+     6.4,
+     1.35
+    ],
+    "ve": [
+     {
+      "k": "di",
+      "m": "b5b7",
+      "luc": 0.3
+     },
+     {
+      "k": "di",
+      "m": "f7f8",
+      "luc": 0.42
+     },
+     {
+      "k": "di",
+      "m": "a6a8",
+      "luc": 0.54
+     },
+     {
+      "k": "di",
+      "m": "f8f9",
+      "luc": 0.66
+     },
+     {
+      "k": "di",
+      "m": "b7b9",
+      "luc": 0.82
+     }
+    ],
+    "kiem": {
+     "bi": true
+    }
+   },
+   {
+    "loi": "Giờ tới ba chỗ người mới hay sai. Thứ nhất: hai Tướng không được nhìn thẳng mặt nhau.",
+    "chu": [
+     "HAI TƯỚNG ĐỐI MẶT",
+     "Luật không cho phép"
+    ],
+    "the": "3k5/9/9/9/9/9/9/9/9/4K4",
+    "may": "het",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "e0",
+       "d0"
+      ],
+      "luc": 0.4,
+      "mau": "vang",
+      "ho": 60
+     },
+     {
+      "k": "vung",
+      "o": [
+       "d8",
+       "d0"
+      ],
+      "chu": null,
+      "luc": 0.62,
+      "mau": "do"
+     },
+     {
+      "k": "cam",
+      "o": [
+       "d0"
+      ],
+      "luc": 0.75
+     }
+    ],
+    "nhan": "CHỖ HAY SAI 1 / 3",
+    "kiem": {
+     "cam": [
+      "e0d0"
+     ],
+     "ben": "w"
+    }
+   },
+   {
+    "loi": "Vì vậy con Mã đứng giữa này không nhảy đi được. Nó nhảy là hai Tướng thấy nhau ngay.",
+    "chu": [
+     "MÃ BỊ GHIM",
+     "Nhảy đi là lộ mặt Tướng"
+    ],
+    "the": "4k4/9/9/9/9/4N4/9/9/9/4K4",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "e4"
+      ],
+      "luc": 0.1,
+      "mau": "vang"
+     },
+     {
+      "k": "cam",
+      "o": [
+       "d6",
+       "f6",
+       "g5",
+       "g3",
+       "f2",
+       "d2",
+       "c3",
+       "c5"
+      ],
+      "luc": 0.4
+     }
+    ],
+    "kiem": {
+     "ghim": "e4",
+     "ben": "w"
+    }
+   },
+   {
+    "loi": "Thứ hai: tới lượt mình mà hết nước đi, cũng là thua. Cờ vua thì hòa, còn cờ tướng thì không.",
+    "chu": [
+     "HẾT NƯỚC ĐI",
+     "Không bị chiếu vẫn thua"
+    ],
+    "the": "3k5/2P6/9/9/4R4/9/9/9/9/4K4",
+    "may": [
+     4,
+     6.6,
+     1.35
+    ],
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "d9"
+      ],
+      "luc": 0.12,
+      "mau": "do"
+     },
+     {
+      "k": "cam",
+      "o": [
+       "d8",
+       "e9"
+      ],
+      "luc": 0.35
+     }
+    ],
+    "nhan": "CHỖ HAY SAI 2 / 3",
+    "kiem": {
+     "het": true,
+     "ben": "b"
+    }
+   },
+   {
+    "loi": "Thứ ba: đang bị chiếu mà ham ăn quân khác. Nước đó sai luật, phải lo cho Tướng trước.",
+    "chu": [
+     "HAM ĂN QUÊN TƯỚNG",
+     "Đi vậy là sai luật"
+    ],
+    "the": "3ak4/9/9/9/9/r3R4/9/9/P8/3K5",
+    "may": "het",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "e4",
+       "e9"
+      ],
+      "luc": 0.02,
+      "mau": "do"
+     },
+     {
+      "k": "ten",
+      "m": [
+       "a4",
+       "a1"
+      ],
+      "luc": 0.3,
+      "mau": "vang"
+     },
+     {
+      "k": "cam",
+      "o": [
+       [
+        0,
+        2.5
+       ]
+      ],
+      "luc": 0.55
+     }
+    ],
+    "nhan": "CHỖ HAY SAI 3 / 3",
+    "kiem": {
+     "cam": [
+      "a4a1"
+     ],
+     "ben": "b"
+    }
+   },
+   {
+    "loi": "Thêm một luật nên biết: không được chiếu mãi không thôi. Bên chiếu phải đổi nước, không đổi là bị xử thua.",
+    "chu": [
+     "CẤM CHIẾU MÃI",
+     "Bên chiếu phải đổi nước"
+    ],
+    "the": "4k4/9/9/9/3R5/9/9/9/9/5K3",
+    "may": [
+     4,
+     6.4,
+     1.35
+    ],
+    "ve": [
+     {
+      "k": "di",
+      "m": "d5e5",
+      "luc": 0.12
+     },
+     {
+      "k": "di",
+      "m": "e9d9",
+      "luc": 0.25
+     },
+     {
+      "k": "di",
+      "m": "e5d5",
+      "luc": 0.38
+     },
+     {
+      "k": "di",
+      "m": "d9e9",
+      "luc": 0.51
+     },
+     {
+      "k": "di",
+      "m": "d5e5",
+      "luc": 0.64
+     }
+    ],
+    "nhan": "LUẬT NÊN BIẾT",
+    "kiem": {
+     "chieu": true,
+     "ben": "b"
+    }
+   },
+   {
+    "loi": "Đố bạn: Đỏ đi A hay đi B thì chiếu bí?",
+    "chu": [
+     "ĐỐ BẠN",
+     "Đi A hay B là chiếu bí?"
+    ],
+    "the": "4k4/R8/9/9/7R1/9/9/9/9/3K5",
+    "may": "het",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "h5",
+       "e5"
+      ],
+      "luc": 0.3,
+      "mau": "vang",
+      "chu": "A",
+      "ho": 20,
+      "cho": 0.6
+     },
+     {
+      "k": "ten",
+      "m": [
+       "h5",
+       "h9"
+      ],
+      "luc": 0.5,
+      "mau": "xanh",
+      "chu": "B",
+      "ho": 20,
+      "cho": 0.62
+     }
+    ],
+    "dem": 6,
+    "nhan": "THỬ TÀI"
+   },
+   {
+    "loi": "Đi A thì Tướng né sang bên, thoát mất.",
+    "chu": [
+     "A: CHƯA BÍ",
+     "Tướng còn chỗ né"
+    ],
+    "the": "4k4/R8/9/9/7R1/9/9/9/9/3K5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h5e5",
+      "luc": 0.02
+     },
+     {
+      "k": "di",
+      "m": "e9f9",
+      "luc": 0.5
+     }
+    ],
+    "kiem": {
+     "chieu": false,
+     "ben": "b"
+    }
+   },
+   {
+    "loi": "Đi B mới đúng. Hàng trên, hàng dưới đều bị khóa. Chiếu bí!",
+    "chu": [
+     "ĐÁP ÁN: B",
+     "Hai Xe khóa hai hàng"
+    ],
+    "the": "4k4/R8/9/9/7R1/9/9/9/9/3K5",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h5h9",
+      "luc": 0.05
+     },
+     {
+      "k": "dau",
+      "chu": "CHIẾU BÍ!",
+      "luc": 0.85
+     }
+    ],
+    "kiem": {
+     "bi": true
+    }
+   },
+   {
+    "loi": "Bài sau: ván đầu tiên nên đi nước gì, và ba lỗi làm mất quân oan. Theo dõi kênh để xem tiếp nhé!",
+    "chu": [
+     "BÀI 3: VÁN ĐẦU TIÊN",
+     "Theo dõi kênh để xem tiếp"
+    ],
+    "the": "dau",
+    "may": "het",
+    "nhan": "HẾT BÀI 2"
+   }
+  ],
+  "bia": {
+   "the": "1R2k4/7R1/9/9/9/9/9/9/9/9",
+   "may": [
+    4,
+    7.6,
+    1.25
+   ],
+   "chu": [
+    "ỦA, SAO THUA?",
+    "CHIẾU BÍ LÀ GÌ"
+   ],
+   "duoi": "Luật chiếu cho người mới",
+   "ve": [
+    {
+     "k": "vong",
+     "o": [
+      "e9"
+     ],
+     "mau": "do"
+    },
+    {
+     "k": "vung",
+     "o": [
+      "c9",
+      "h9"
+     ],
+     "mau": "do"
+    }
+   ]
+  },
+  "seo": {
+   "title": "Học cờ tướng: chiếu Tướng, chiếu bí là gì? 3 chỗ người mới hay sai | Bài 2 #Shorts",
+   "title_options": [
+    "Luật cờ tướng cho người mới: bị chiếu thì đỡ thế nào? | Bài 2 #Shorts",
+    "Đang đánh tự nhiên thua? Luật cờ tướng người mới hay quên | Bài 2 #Shorts"
+   ],
+   "description": "Học cờ tướng bài 2: đang đánh ngon lành mà người ta nói bạn thua, vì sao? Clip này giải thích chiếu Tướng và chiếu bí bằng hình, người chưa biết gì cũng hiểu.\n\nTrong bài này:\n• Chiếu Tướng là gì\n• 3 cách đỡ: né, che, ăn. Pháo chiếu thì rút ngòi, Mã chiếu thì cản chân\n• Chiếu bí là gì, và chiêu hai Xe leo thang\n• 3 chỗ hay sai: hai Tướng đối mặt, hết nước đi là thua, bị chiếu mà ham ăn\n• Câu đố: đi A hay B thì chiếu bí?\n\nLoạt 3 bài nhập môn:\nBài 1: 7 quân cờ đi thế nào\nBài 2: Chiếu Tướng, chiếu bí và những chỗ hay sai\nBài 3: Ván đầu tiên đi gì, 3 lỗi mất quân oan\n\nHình và giọng đọc do máy tính dựng (giọng tổng hợp). Mọi nước đi trong clip đều được máy kiểm đúng luật.\n\n#CoTuong #HocCoTuong #LuatCoTuong #ChieuBi #Shorts",
+   "primary_keyword": "học cờ tướng",
+   "keywords": [
+    "học cờ tướng",
+    "luật cờ tướng",
+    "chiếu bí",
+    "chiếu tướng",
+    "cách chơi cờ tướng",
+    "cờ tướng cơ bản"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "27/12/2026",
+    "luot_tim_moi_thang": {
+     "học cờ tướng": 21429,
+     "cách chơi cờ tướng": 18827,
+     "cờ tướng cơ bản": 7581,
+     "cờ tướng": 487407
+    }
+   },
+   "tags": [
+    "học cờ tướng",
+    "luật cờ tướng",
+    "cờ tướng luật",
+    "chiếu tướng",
+    "chiếu bí",
+    "chiếu bí cờ tướng",
+    "hai tướng đối mặt",
+    "cách chơi cờ tướng",
+    "cờ tướng cơ bản",
+    "cờ tướng cho người mới",
+    "hướng dẫn chơi cờ tướng",
+    "cờ tướng",
+    "xiangqi"
+   ],
+   "hashtags": [
+    "#CoTuong",
+    "#HocCoTuong",
+    "#LuatCoTuong",
+    "#ChieuBi",
+    "#Shorts"
+   ],
+   "pinned_comment": "Câu đố trong clip bạn chọn A hay B lúc chưa xem đáp án? Nói thật nhé 😄",
+   "publish_at": "2026-12-28T22:00:00+07:00"
+  }
+ },
+ {
+  "id": "NM03",
+  "so": "Bài 3/3",
+  "nhan": "VÁN ĐẦU TIÊN CỦA BẠN",
+  "nhip": [
+   {
+    "loi": "Biết đi quân rồi, mà ngồi vào bàn lại không biết đi gì trước? Làm theo bốn bước này.",
+    "chu": [
+     "ĐI GÌ TRƯỚC?",
+     "4 bước mở đầu cho người mới"
+    ],
+    "the": "dau",
+    "may": "het",
+    "vao": true,
+    "nhan": "VÁN ĐẦU TIÊN CỦA BẠN"
+   },
+   {
+    "loi": "Bước một: kéo Pháo vào giữa. Nó nhắm thẳng con Tốt giữa của đối phương, phía sau là Tướng.",
+    "chu": [
+     "BƯỚC 1",
+     "Kéo Pháo vào giữa"
+    ],
+    "ve": [
+     {
+      "k": "di",
+      "m": "h2e2",
+      "luc": 0.1
+     },
+     {
+      "k": "ten",
+      "m": [
+       "e2",
+       "e6"
+      ],
+      "luc": 0.4,
+      "mau": "do"
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e9"
+      ],
+      "luc": 0.85,
+      "mau": "do"
+     }
+    ],
+    "nhan": "BƯỚC 1 / 4"
+   },
+   {
+    "loi": "Đường giữa chạy thẳng tới Tướng, nên giữ được đường này là dễ đánh hơn.",
+    "chu": [
+     "ĐƯỜNG GIỮA",
+     "Chạy thẳng tới Tướng"
+    ],
+    "ve": [
+     {
+      "k": "vung",
+      "o": [
+       "e1",
+       "e8"
+      ],
+      "chu": null,
+      "luc": 0.1,
+      "mau": "vang"
+     }
+    ]
+   },
+   {
+    "loi": "Đối phương cho Mã ra, giữ con Tốt đó. Bạn mà ăn thì Mã ăn lại Pháo.",
+    "chu": [
+     "ĐỐI PHƯƠNG ĐỠ",
+     "Mã ra giữ Tốt giữa"
+    ],
+    "ve": [
+     {
+      "k": "di",
+      "m": "h9g7",
+      "luc": 0.05
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e6"
+      ],
+      "luc": 0.4,
+      "mau": "xanh"
+     },
+     {
+      "k": "ten",
+      "m": [
+       "g7",
+       "e6"
+      ],
+      "luc": 0.7,
+      "mau": "xanh",
+      "ho": 120
+     }
+    ],
+    "kiem": {
+     "giu": [
+      [
+       "e6",
+       "g7"
+      ]
+     ],
+     "ben": "w"
+    }
+   },
+   {
+    "loi": "Bước hai: mình cũng cho Mã ra, giữ Tốt giữa nhà mình.",
+    "chu": [
+     "BƯỚC 2",
+     "Cho Mã ra giữ Tốt giữa"
+    ],
+    "ve": [
+     {
+      "k": "di",
+      "m": "h0g2",
+      "luc": 0.15
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e3"
+      ],
+      "luc": 0.65,
+      "mau": "xanh"
+     }
+    ],
+    "nhan": "BƯỚC 2 / 4",
+    "kiem": {
+     "giu": [
+      [
+       "e3",
+       "g2"
+      ]
+     ],
+     "ben": "b"
+    }
+   },
+   {
+    "loi": "Bên kia ra Xe. Bước ba: mình cũng đưa Xe ra đường trống. Để Xe ngủ trong góc là phí nhất.",
+    "chu": [
+     "BƯỚC 3",
+     "Đưa Xe ra đường trống"
+    ],
+    "ve": [
+     {
+      "k": "di",
+      "m": "i9h9",
+      "luc": 0.02
+     },
+     {
+      "k": "di",
+      "m": "i0h0",
+      "luc": 0.36
+     },
+     {
+      "k": "ten",
+      "m": [
+       "h0",
+       "h6"
+      ],
+      "luc": 0.62,
+      "mau": "vang"
+     }
+    ],
+    "nhan": "BƯỚC 3 / 4"
+   },
+   {
+    "loi": "Bước bốn: cho nốt con Mã còn lại ra. Vậy là xong phần mở đầu!",
+    "chu": [
+     "BƯỚC 4",
+     "Ra nốt con Mã còn lại"
+    ],
+    "ve": [
+     {
+      "k": "di",
+      "m": "b9c7",
+      "luc": 0.02
+     },
+     {
+      "k": "di",
+      "m": "b0c2",
+      "luc": 0.3
+     }
+    ],
+    "nhan": "BƯỚC 4 / 4"
+   },
+   {
+    "loi": "Nhớ một câu thôi: mỗi nước ra một quân mới, đừng đi mãi một con.",
+    "chu": [
+     "NHỚ MỘT CÂU",
+     "Mỗi nước ra một quân mới"
+    ],
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "e2",
+       "g2",
+       "h0",
+       "c2"
+      ],
+      "luc": 0.3,
+      "mau": "xanh"
+     }
+    ],
+    "nhan": "MẸO MỞ ĐẦU"
+   },
+   {
+    "loi": "Không thích kéo Pháo thì đẩy con Tốt này lên. Nó mở đường cho Mã nhảy ra.",
+    "chu": [
+     "CÁCH KHÁC",
+     "Đẩy Tốt mở đường cho Mã"
+    ],
+    "the": "dau",
+    "ve": [
+     {
+      "k": "di",
+      "m": "g3g4",
+      "luc": 0.35
+     },
+     {
+      "k": "duong",
+      "o": [
+       "h0",
+       "h1",
+       "g2"
+      ],
+      "luc": 0.62,
+      "dai": 20,
+      "mau": "xanh"
+     },
+     {
+      "k": "duong",
+      "o": [
+       "g2",
+       "g3",
+       "f4"
+      ],
+      "luc": 0.8,
+      "dai": 20,
+      "mau": "xanh"
+     }
+    ]
+   },
+   {
+    "loi": "Quân nào quý hơn? Tính cho dễ nhớ: Xe chín điểm, Pháo bốn rưỡi, Mã bốn.",
+    "chu": [
+     "QUÂN NÀO QUÝ?",
+     "Nhớ điểm để đổi cho lời"
+    ],
+    "the": "9/1R2C2N1/9/9/4P4/9/1P2B2A1/9/9/9",
+    "may": [
+     4,
+     5.6,
+     1.15
+    ],
+    "ve": [
+     {
+      "k": "nhan",
+      "o": [
+       [
+        "b8",
+        "9 điểm"
+       ]
+      ],
+      "luc": 0.42,
+      "mau": "vang"
+     },
+     {
+      "k": "nhan",
+      "o": [
+       [
+        "e8",
+        "4,5 điểm"
+       ]
+      ],
+      "luc": 0.62,
+      "mau": "vang"
+     },
+     {
+      "k": "nhan",
+      "o": [
+       [
+        "h8",
+        "4 điểm"
+       ]
+      ],
+      "luc": 0.85,
+      "mau": "vang"
+     }
+    ],
+    "nhan": "ĐIỂM TỪNG QUÂN"
+   },
+   {
+    "loi": "Tượng với Sĩ hai điểm. Tốt một điểm, qua sông rồi thì tính hai.",
+    "ve": [
+     {
+      "k": "nhan",
+      "o": [
+       [
+        "b8",
+        "9 điểm"
+       ],
+       [
+        "e8",
+        "4,5 điểm"
+       ],
+       [
+        "h8",
+        "4 điểm"
+       ]
+      ],
+      "luc": 0.0,
+      "mau": "vang"
+     },
+     {
+      "k": "nhan",
+      "o": [
+       [
+        "e3",
+        "2 điểm"
+       ],
+       [
+        "h3",
+        "2 điểm"
+       ]
+      ],
+      "luc": 0.1,
+      "mau": "vang"
+     },
+     {
+      "k": "nhan",
+      "o": [
+       [
+        "b3",
+        "1 điểm"
+       ],
+       [
+        "e5",
+        "Qua sông: 2"
+       ]
+      ],
+      "luc": 0.55,
+      "mau": "vang"
+     }
+    ]
+   },
+   {
+    "loi": "Vậy nên đổi Xe lấy một con Mã là lỗ nặng. Còn Mã đổi Mã thì hòa vốn.",
+    "chu": [
+     "LỜI HAY LỖ?",
+     "Cộng điểm là biết ngay"
+    ],
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "b8",
+       "h8"
+      ],
+      "luc": 0.12,
+      "mau": "do",
+      "toi": 0.6
+     },
+     {
+      "k": "vong",
+      "o": [
+       "h8"
+      ],
+      "luc": 0.65,
+      "mau": "xanh"
+     },
+     {
+      "k": "nhan",
+      "o": [
+       [
+        "b8",
+        "9 điểm"
+       ],
+       [
+        "e8",
+        "4,5 điểm"
+       ],
+       [
+        "h8",
+        "4 điểm"
+       ],
+       [
+        "e3",
+        "2 điểm"
+       ],
+       [
+        "h3",
+        "2 điểm"
+       ],
+       [
+        "b3",
+        "1 điểm"
+       ],
+       [
+        "e5",
+        "Qua sông: 2"
+       ]
+      ],
+      "luc": 0.0,
+      "mau": "vang"
+     }
+    ]
+   },
+   {
+    "loi": "Giờ tới ba lỗi mất quân oan. Lỗi một: thấy là ăn. Pháo nhảy qua ăn Mã ngay nước đầu, sướng chưa?",
+    "chu": [
+     "LỖI 1: THẤY LÀ ĂN",
+     "Quên xem có ai giữ không"
+    ],
+    "the": "dau",
+    "may": "het",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h2h9",
+      "luc": 0.7
+     }
+    ],
+    "nhan": "LỖI 1 / 3"
+   },
+   {
+    "loi": "Xe người ta ăn lại ngay. Mất Pháo bốn rưỡi, được Mã có bốn. Lỗ!",
+    "ve": [
+     {
+      "k": "di",
+      "m": "i9h9",
+      "luc": 0.05
+     },
+     {
+      "k": "dau",
+      "chu": "LỖ RỒI!",
+      "luc": 0.85
+     }
+    ]
+   },
+   {
+    "loi": "Trước khi ăn, hỏi một câu: con đó có ai giữ không?",
+    "chu": [
+     "HỎI TRƯỚC KHI ĂN",
+     "Con đó có ai giữ không?"
+    ],
+    "the": "dau",
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "h2",
+       "h9"
+      ],
+      "luc": 0.2,
+      "mau": "do"
+     },
+     {
+      "k": "ten",
+      "m": [
+       "i9",
+       "h9"
+      ],
+      "luc": 0.6,
+      "mau": "xanh",
+      "ho": 95
+     }
+    ]
+   },
+   {
+    "loi": "Có quân giữ, mà con đó quý hơn con mình thì cứ ăn. Đổi Mã lấy Xe là lời to.",
+    "chu": [
+     "KHI NÀO CỨ ĂN?",
+     "Mã 4 điểm đổi Xe 9 điểm"
+    ],
+    "the": "4k4/1n7/3r5/9/4N4/9/9/9/9/5K3",
+    "may": [
+     4,
+     6.6,
+     1.35
+    ],
+    "ve": [
+     {
+      "k": "di",
+      "m": "e5d7",
+      "luc": 0.3
+     },
+     {
+      "k": "di",
+      "m": "b8d7",
+      "luc": 0.6
+     },
+     {
+      "k": "dau",
+      "chu": "LỜI TO!",
+      "luc": 0.8,
+      "tot": 1
+     }
+    ]
+   },
+   {
+    "loi": "Lỗi hai: không xem đối phương vừa đi gì. Họ kéo Pháo vào giữa, mình lại lo đẩy Tốt ngoài biên.",
+    "chu": [
+     "LỖI 2: KHÔNG NHÌN",
+     "Đối phương vừa dọa gì?"
+    ],
+    "the": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/P8/2P1P1P1P/1C5C1/9/RNBAKABNR",
+    "may": "het",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h7e7",
+      "luc": 0.4
+     },
+     {
+      "k": "di",
+      "m": "i3i4",
+      "luc": 0.78
+     }
+    ],
+    "nhan": "LỖI 2 / 3"
+   },
+   {
+    "loi": "Bụp! Mất con Tốt giữa. Pháo của họ đứng ngay trước cửa nhà mình.",
+    "chu": [
+     "BỤP! MẤT TỐT",
+     "Pháo họ tới trước cửa nhà"
+    ],
+    "ve": [
+     {
+      "k": "di",
+      "m": "e7e3",
+      "luc": 0.02
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e3"
+      ],
+      "luc": 0.5,
+      "mau": "do"
+     }
+    ]
+   },
+   {
+    "loi": "Đúng ra phải cho Mã ra giữ, như ở bước hai. Đối phương đi xong, hỏi ngay: họ đang nhắm con nào?",
+    "chu": [
+     "SỬA LẠI CHO ĐÚNG",
+     "Hỏi: họ đang nhắm con nào?"
+    ],
+    "the": "rnbakabnr/9/1c2c4/p1p1p1p1p/9/P8/2P1P1P1P/1C5C1/9/RNBAKABNR",
+    "ve": [
+     {
+      "k": "di",
+      "m": "h0g2",
+      "luc": 0.1
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e3"
+      ],
+      "luc": 0.35,
+      "mau": "xanh"
+     }
+    ],
+    "kiem": {
+     "giu": [
+      [
+       "e3",
+       "g2"
+      ]
+     ],
+     "ben": "b"
+    }
+   },
+   {
+    "loi": "Lỗi ba: đem hết quân đi đánh, bỏ Tướng ở nhà một mình. Sĩ với Tượng sinh ra là để giữ nhà.",
+    "chu": [
+     "LỖI 3: BỎ NHÀ TRỐNG",
+     "Giữ Sĩ, Tượng quanh Tướng"
+    ],
+    "the": "4k4/9/9/9/9/9/9/4B4/4A4/2BAK4",
+    "may": [
+     4,
+     1.6,
+     1.6
+    ],
+    "ve": [
+     {
+      "k": "vung",
+      "o": [
+       "d2",
+       "f0"
+      ],
+      "chu": null,
+      "luc": 0.3,
+      "mau": "do",
+      "toi": 0.55
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e1",
+       "d0",
+       "e2",
+       "c0"
+      ],
+      "luc": 0.6,
+      "mau": "xanh"
+     }
+    ],
+    "nhan": "LỖI 3 / 3"
+   },
+   {
+    "loi": "Đố bạn: Xe đỏ nên ăn Mã hay ăn Tốt?",
+    "chu": [
+     "ĐỐ BẠN",
+     "Ăn Mã hay ăn Tốt?"
+    ],
+    "the": "2r1k4/9/2n6/9/9/2R3p2/9/9/9/3K5",
+    "may": [
+     4,
+     5.6,
+     1.12
+    ],
+    "ve": [
+     {
+      "k": "ten",
+      "m": [
+       "c4",
+       "c7"
+      ],
+      "luc": 0.3,
+      "mau": "vang",
+      "chu": "?",
+      "cho": 0.5
+     },
+     {
+      "k": "ten",
+      "m": [
+       "c4",
+       "g4"
+      ],
+      "luc": 0.55,
+      "mau": "xanh",
+      "chu": "?",
+      "cho": 0.5
+     }
+    ],
+    "dem": 5,
+    "nhan": "THỬ TÀI"
+   },
+   {
+    "loi": "Ăn Tốt! Con Mã có Xe giữ phía sau. Ham ăn Mã là mất luôn chiếc Xe chín điểm.",
+    "chu": [
+     "ĐÁP ÁN: ĂN TỐT",
+     "Mã có Xe đứng sau giữ"
+    ],
+    "ve": [
+     {
+      "k": "di",
+      "m": "c4g4",
+      "luc": 0.02
+     },
+     {
+      "k": "ten",
+      "m": [
+       "c9",
+       "c7"
+      ],
+      "luc": 0.4,
+      "mau": "do",
+      "ho": 118
+     },
+     {
+      "k": "vong",
+      "o": [
+       "c7"
+      ],
+      "luc": 0.55,
+      "mau": "do"
+     }
+    ]
+   },
+   {
+    "loi": "Tóm lại, trước mỗi nước, tự hỏi ba câu. Tướng mình có sao không? Họ đang nhắm con nào? Mình đi xong có bị ăn lại không?",
+    "chu": [
+     "3 CÂU TỰ HỎI",
+     "Trước mỗi nước đi"
+    ],
+    "the": "dau",
+    "may": "het",
+    "ve": [
+     {
+      "k": "vong",
+      "o": [
+       "e0"
+      ],
+      "luc": 0.36,
+      "mau": "vang",
+      "toi": 0.56
+     },
+     {
+      "k": "vong",
+      "o": [
+       "e3"
+      ],
+      "luc": 0.58,
+      "mau": "do",
+      "toi": 0.76
+     },
+     {
+      "k": "di",
+      "m": "h2e2",
+      "luc": 0.78
+     }
+    ],
+    "nhan": "GHI NHỚ"
+   },
+   {
+    "loi": "Đi chậm một chút cũng không sao. Hỏi đủ ba câu rồi hãy nhấc quân.",
+    "chu": [
+     "CỨ TỪ TỪ",
+     "Hỏi xong rồi mới nhấc quân"
+    ]
+   },
+   {
+    "loi": "Xong rồi đó! Mở bàn ra đánh thử một ván đi. Kẹt chỗ nào, hỏi ngay dưới bình luận nhé!",
+    "chu": [
+     "ĐÁNH THỬ MỘT VÁN!",
+     "Kẹt chỗ nào, hỏi bình luận"
+    ],
+    "may": "het",
+    "nhan": "HẾT 3 BÀI NHẬP MÔN"
+   }
+  ],
+  "bia": {
+   "the": "dau",
+   "may": [
+    5.2,
+    1.7,
+    1.6
+   ],
+   "chu": [
+    "ĐI GÌ TRƯỚC?",
+    "4 BƯỚC MỞ ĐẦU"
+   ],
+   "duoi": "Thêm 3 lỗi mất quân oan",
+   "ve": [
+    {
+     "k": "ten",
+     "m": [
+      "h2",
+      "e2"
+     ],
+     "mau": "do",
+     "ho": 70
+    }
+   ]
+  },
+  "seo": {
+   "title": "Cờ tướng cơ bản: ván đầu tiên đi gì? 4 bước mở đầu, 3 lỗi mất quân | Bài 3 #Shorts",
+   "title_options": [
+    "Người mới chơi cờ tướng nên đi nước gì trước? | Bài 3 #Shorts",
+    "Học cờ tướng: 4 nước khai cuộc dễ nhớ cho người mới | Bài 3 #Shorts"
+   ],
+   "description": "Cờ tướng cơ bản bài 3: biết đi quân rồi mà ngồi vào bàn không biết đi gì trước? Làm theo 4 bước mở đầu này, rồi tránh 3 lỗi làm mất quân oan.\n\nTrong bài này:\n• 4 bước mở đầu: Pháo vào giữa, ra Mã, ra Xe, ra nốt Mã\n• Điểm từng quân để biết đổi lời hay lỗ (cách tính quen thuộc, chỉ để ước lượng)\n• Lỗi 1: thấy là ăn\n• Lỗi 2: không nhìn nước đối phương vừa đi\n• Lỗi 3: bỏ Tướng ở nhà một mình\n• Câu đố: Xe nên ăn Mã hay ăn Tốt?\n• 3 câu tự hỏi trước mỗi nước đi\n\nLoạt 3 bài nhập môn:\nBài 1: 7 quân cờ đi thế nào\nBài 2: Chiếu Tướng, chiếu bí và những chỗ hay sai\nBài 3: Ván đầu tiên đi gì, 3 lỗi mất quân oan\n\nHình và giọng đọc do máy tính dựng (giọng tổng hợp). Mọi nước đi trong clip đều được máy kiểm đúng luật.\n\n#CoTuong #CoTuongCoBan #KhaiCuocCoTuong #HocCoTuong #Shorts",
+   "primary_keyword": "cờ tướng cơ bản",
+   "keywords": [
+    "cờ tướng cơ bản",
+    "khai cuộc cờ tướng",
+    "học cờ tướng",
+    "cách chơi cờ tướng",
+    "cờ tướng cho người mới"
+   ],
+   "keyword_data": {
+    "nguon": "vidIQ, YouTube, Việt Nam",
+    "ngay_do": "27/12/2026",
+    "luot_tim_moi_thang": {
+     "cờ tướng khai cuộc": 38705,
+     "học cờ tướng": 21429,
+     "cách chơi cờ tướng": 18827,
+     "cờ tướng cơ bản": 7581
+    }
+   },
+   "tags": [
+    "cờ tướng cơ bản",
+    "khai cuộc cờ tướng",
+    "cờ tướng khai cuộc",
+    "học cờ tướng",
+    "cách chơi cờ tướng",
+    "cách chơi cờ tướng giỏi",
+    "pháo đầu",
+    "cờ tướng cho người mới",
+    "hướng dẫn chơi cờ tướng",
+    "lỗi người mới chơi cờ tướng",
+    "cờ tướng",
+    "xiangqi"
+   ],
+   "hashtags": [
+    "#CoTuong",
+    "#CoTuongCoBan",
+    "#KhaiCuocCoTuong",
+    "#HocCoTuong",
+    "#Shorts"
+   ],
+   "pinned_comment": "Bạn hay dính lỗi nào nhất: 1, 2 hay 3? Bình luận số nhé 👇",
+   "publish_at": "2026-12-29T22:00:00+07:00"
+  }
+ }
+]

@@ -1,3 +1,8 @@
+# NM-CP01 • 27/12/2026 • 3 Shorts "Cờ tướng cho người mới" NM01–NM03 • Chủ kênh yêu cầu làm và hẹn giờ đăng
+- NM01 cách đi 7 quân (2:48), NM02 chiếu Tướng và chiếu bí (2:48), NM03 ván đầu tiên (2:46), đã gồm INTRO SHORTS. Mã `klib/nhap_mon.py`, lời và SEO `klib/scripts/nhap_mon/viet_bai.py` (ghi ra `bai.json`), bản giao SRT, JPG, JSON ở `klib/scripts/nhap_mon/giao/`, kiểm thử `klib/test_nhap_mon.py`.
+- QA: đúng intro, −14 LUFS, true peak ≤ −1, cổng tên MC PASS, XQW1 XQ-00002158 tới XQ-00002160. Mọi nước và mọi câu "chiếu, chiếu bí, hết nước đi, bị ghim" đều được máy thử lại.
+- Lịch: 22h (giờ Việt Nam) ngày 27, 28, 29/12/2026. Đăng qua repo `stickman-studio`, nhánh `yt-test` (đọc `yt_test/README.md` ở đó), kênh `@kydaiphongvan`. Khóa và quyền kênh nằm bên đó, không chép sang repo này. Quyền hiện có chưa tải được SRT và chưa thêm được vào danh sách phát.
+
 # TC-CP01 • 24/12/2026 • Loạt 60 Shorts "Thế cờ cổ" TC01–TC60 • Chủ kênh yêu cầu làm và giao thẳng
 - Hướng dẫn và bảng 60 thế: `SERIES_THE_CO_CO.md`. Mã `klib/the_co.py`, nội dung và SEO `klib/scripts/the_co/60.json`, kiểm thử `klib/test_the_co.py`.
 - 60/60 qua QA của loạt: intro đúng tệp, 58,7–62,5 giây, −14 LUFS, true peak ≤ −1, cổng tên MC PASS. TC14 và TC38 từng bị cổng tên MC chặn vì ASR nghe nhầm ở câu kết: đã sửa câu kết và dựng lại, không nới cổng.
