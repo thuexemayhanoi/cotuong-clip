@@ -1,7 +1,7 @@
-0|A|Ba miếng mồi, chung một cái lưỡi câu. Bạn nhả được mấy lần?
+0|A|Ba miếng mồi, chung một lưỡi câu. Bạn nhả được mấy lần?
 0|A|Đây là AI đấu AI, Xích Long cầm Đỏ, Huyền Cơ cầm Đen. Ba thế lấy từ ván tập.
 0|B|Cá khôn thì nhìn sợi cước trước khi nhìn mồi!
-0|A|Mồi thứ nhất. Xe đỏ nằm sâu trong cung Đen. Vòng xanh kìa, Mã đen ăn được. Cắn không?
+0|A|Mồi thứ nhất, Xe đỏ trong cung Đen. Vòng xanh kìa, Mã ăn được. Cắn không?
 1|B|Xe 9 bình 8. Đen không cắn. Đen chỉ bước chiếc Xe ngoài biên vô một cột.
 1|A|Bạn nhìn chỗ con Mã đang đứng coi. Dưới chân nó là Tốt đỏ, dưới nữa là khẩu Pháo đỏ. Trên đầu nó là con Tượng đen.
 1|A|Nó mà nhảy đi, cái cột đó chỉ còn một con Tốt làm ngòi. Pháo đỏ bắn tuốt lên đáy, hết cờ.
