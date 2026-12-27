@@ -70,3 +70,12 @@ def test_join_two_positions():
     assert [r["ply"] for r in g["rows"]] == list(range(1, 9))
     assert root(g, 2) == ("A w", ["m1"]) and root(g, 4) == ("B w", []) and root(g, 6) == ("B w", ["n1", "n2"]) and root(g, 8) == ("C b", [])
     assert after_search(g, 2)[0] == "x" and after_search(g, 3)[0] == "y0" and after_search(g, 6)[0] == "y" and after_search(g, 8)[0] == "z"
+
+
+def test_pause_names_the_side_to_move():
+    """Thế tự bày cho Đen đi trước: ô câu đố đọc bên sắp đi từ thế cờ, không suy từ số lượt lẻ hay chẵn."""
+    from klib.studio import turn
+
+    for ply in (0, 1, 104):
+        assert turn({"ply": ply, "after": "4k4/9/9/9/9/9/9/9/9/4K4 b - - 0 1"}) == "Đen"
+        assert turn({"ply": ply, "after": "4k4/9/9/9/9/9/9/9/9/4K4 w - - 0 1"}) == "Đỏ"

@@ -1,0 +1,8 @@
+[Event "AI đấu AI • V5"]
+[Red "Xích Long"]
+[Black "Huyền Cơ"]
+[FEN "2ba1kb2/4a4/1r4n2/p1p1n1N1p/9/PC2R3P/2P1c1PC1/N2R5/4r4/3K1cB2 b - - 3 20"]
+[Result "0-1"]
+[TimeControl "-"]
+
+f0e0 h3h9 g9e7 e4e5 e1d1 d2d1 e0e5 h9i9 e5e4 g3g4 c6c5 g6i7 f9f8 d1d5 b7d7 b4b8 f8f7 a2b4 e4i4 d5d7 e8d7 b4d5 e3i3 i9e9 e6d4 i7g8 i3g3 d0e0 i4i0 e0e1 g3g1 e9h9 d4c2 e1e2 c2d0 e2e1 g7f5 g8e9 f7f8 h9h0 d0c2 e1e0 c2e3 d5e3 f5e3 e9g8 g1g8 b8g8 i6i5 e0e1 i0i4 g0e2 i4a4 e1d1 a4d4 h0d0 d4d0 d1d0 i5i4 g8i8 i4h4 g4g5 e7g5 i8i0 a6a5 i0e0 e3c2 d0d1 a5a4 c3c4 c5c4 e0c0 a4b4 d1d2 h4h3 e2c4 h3g3 c4e2 g3g2 e2g4 b4b3 c0f0 f8e8 g4e2 g2f2 f0e0 e8d8 e2g0 b3c3 e0c0 c2b0 d2d1 d8e8 d1d0 f2f1 c0c1 f1e1 g0e2 c3c2 c1c0 c2d2 c0c1 d2d1 0-1

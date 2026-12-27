@@ -112,6 +112,11 @@ def music(mix, frame, talk):
         mix[-n:] *= np.linspace(0.54, 1, n)
 
 
+def turn(c):
+    """Bên sắp đi, đọc từ thế cờ: thế tự bày có thể cho Đen đi trước nên không suy từ số lượt."""
+    return "Đỏ" if c["after"].split()[1] == "w" else "Đen"
+
+
 def sound(plan, path):
     if plan.get("style"):
         from .score import mix
@@ -366,7 +371,7 @@ def banner(plan, c, *, show_caption=True):
     if m:
         desc = note(c["before"], m)
     elif c["kind"] == "pause":
-        desc = f"Lượt {n + 1}: {'Đỏ' if (n + 1) % 2 else 'Đen'} sắp đi"
+        desc = f"Lượt {n + 1}: {turn(c)} sắp đi"
     elif n and c["kind"] == "main":
         desc = played(plan).get(n, plan["title"])  # câu bình tiếp theo của cùng lượt: giữ tên nước vừa đi
     elif c["kind"] == "return":
