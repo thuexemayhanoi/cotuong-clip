@@ -54,7 +54,7 @@
 21|A|Tốt 3 tiến 1, Đỏ ăn luôn, và con Tốt Đỏ bây giờ đứng ngay bờ sông.
 21|A|Được một Tốt, mà lại mở được lộ cho Mã, Đỏ lãi cả hai đường.
 22|B|Mã 7 tiến 8, Mã Đen lao ra bờ sông, nhìn Tốt biên và chặn ngay trước Xe Đỏ.
-22|B|Máy chấm là nước hay, mất Tốt rồi thì phải lấy lại bằng nhịp.
+22|A|Máy chấm là nước hay, mất Tốt rồi thì phải lấy lại bằng nhịp.
 22|B|Ngựa đen nhảy qua hàng rào, đứng chặn ngang đầu chiến xa đỏ!
 23|A|Mã 3 tiến 2, Mã Đỏ nhảy ra biên, nhường lối cho Xe phía sau.
 23|A|Đỏ nhường một bước để Xe phía sau có đường, quân nào cũng nghĩ cho quân nào.
@@ -71,6 +71,7 @@
 28|A|Tới đây hai bên đã dồn gần hết quân về khoảng giữa bàn, đường đi mỗi lúc một hẹp.
 29|B|Mã 2 thoái 3, Mã Đỏ quay về, máy tiếc, vì con Tốt đang có đường tiến lên.
 29|B|Máy muốn Tốt 3 tiến 1 hơn, đẩy Tốt trước để đuổi Mã Đen, rồi mới đưa Mã về.
+29|B|Mã về thì chắc nhà, nhưng con Tốt bên sông lại phải tự lo cho mình.
 30|A|Mã 8 thoái 6, Mã Đen lùi về nhìn con Tốt Đỏ, lại một nước kém chính xác.
 30|A|Hai bên cùng nhường nhau một nhịp, và phần hơn của Đỏ vẫn còn nguyên.
 30|B|Anh nhường tôi một bước, tôi nhường anh một bước, mà khoảng cách thì vẫn thế!
@@ -143,6 +144,7 @@
 57|B|Máy thì muốn nhảy sang bên kia, mạnh hơn nhiều, nhưng chiếu thế này Đen cũng rất khó.
 58|A|Tướng 5 bình 4, Tướng Đen bước ra lộ sườn, nước duy nhất hợp lệ.
 58|B|Tướng Đen vừa đi chỗ khác. Quý vị cầm Đỏ, Mã sẽ ăn gì?
+58|B|Đứng ở lộ sườn, Tướng Đen được yên một nhịp, nhưng Tượng nhà thì hết người che.
 59|C|Mã 4 tiến 3! Mã Đỏ ăn chiếc Tượng, nhìn luôn khẩu Pháo Đen!
 59|A|Đen chỉ còn một chiếc Tượng, và chiếc ấy cũng đang đứng lạc.
 60|A|Pháo 8 bình 5, Pháo Đen vào giữa, đối đầu với Pháo Đỏ.

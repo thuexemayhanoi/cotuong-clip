@@ -47,6 +47,7 @@
 18|A|Xe 8 bình 2, Xe Đen chạy ngang, chồng hai Xe trên cùng một lộ.
 18|A|Hai Xe Đen giờ dồn hết sang một cánh, sức mạnh lớn mà cánh bên kia thì vắng.
 18|B|Hai cỗ chiến xa nối đuôi trên một con đường, bên kia phố không còn ai trông!
+18|B|Máy vẫn chấm Đỏ nhỉnh hơn, nhưng hai chiếc Xe chồng nhau ấy là thứ phải để mắt tới.
 19|B|Tốt 3 tiến 1, Đỏ đẩy Tốt lộ ba, chạm mặt Tốt Đen, mời đổi.
 19|A|Đỏ đánh vào đúng cánh vừa mất Xe của Đen, đó là cách tính rất hợp lý.
 20|A|Tốt 7 tiến 1, Tốt Đen ăn, nhìn luôn chiếc Xe Đỏ ở lộ sườn.
@@ -156,7 +157,7 @@
 58|C|Lính đen giật sập cột cổng bên trái, voi đỏ ngã nhào xuống sân!
 59|B|Xe 3 bình 6, Xe Đỏ lại sang ngang đuổi Mã, và đây là sai lầm nặng nhất ván.
 59|A|Nước đúng là Xe 3 thoái 1, còn Xe vừa rời lộ thì cung Đỏ hở ra đúng một khe.
-59|B|Vậy là hai bên mắc bốn sai lầm trong năm nước, và phần hơn đổi chủ hai lần.
+59|A|Vậy là hai bên mắc bốn sai lầm trong năm nước, và phần hơn đổi chủ hai lần.
 59|B|Sĩ góc của Đỏ đang bị Xe nhìn. Quý vị cầm Đen, có dám đổi cả một Xe không?
 60|C|Xuyên Sông Bạt Vệ! Xe 6 tiến 7, chiếu! Xe Đen lao xuống đáy ăn Sĩ, chui vào miệng Tướng!
 60|A|Đây là thí Xe, Tướng Đỏ chỉ còn 1 nước hợp lệ là ăn nó.

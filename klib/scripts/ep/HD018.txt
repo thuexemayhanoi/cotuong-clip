@@ -10,6 +10,7 @@
 4|B|Mã 8 tiến 7, Mã Đen lên giữ Tốt giữa.
 5|A|Mã 8 tiến 7, Mã Đỏ cũng lên, thế trận hai bên khá giống nhau.
 6|A|Xe 9 bình 8, Xe Đen ra lộ, nhìn khẩu Pháo Đỏ.
+6|A|Hai bên đều chọn cách xếp quân chắc chắn, không ai muốn mở trận quá sớm ở vòng cuối.
 7|A|Mã 7 tiến 6, Mã Đỏ nhảy ra bờ sông, nhìn hai con Tốt Đen cùng lúc.
 7|B|Ngựa đỏ ra tới mép nước, ngó sang vườn nhà bên kia!
 8|A|Mã 2 tiến 3, Đen lên nốt con Mã còn lại, đỡ cho Tốt giữa.
@@ -32,6 +33,7 @@
 20|B|Pháo 2 bình 1, Pháo Đen né ra biên, nhìn Tốt biên của Đỏ.
 20|A|Pháo vừa đi thì hai chiếc Xe ở lộ ấy nhìn thẳng mặt nhau.
 20|B|Lộ hai đã thông từ đầu tới cuối. Quý vị cầm Đỏ, có đổi Xe không?
+20|B|Pháo ra biên thì cũng tạo được một mũi nhìn sang Tốt biên, nhưng cánh ấy lại bớt người giữ.
 21|C|Xe 8 tiến 5! Xe Đỏ lao hết bàn cờ, ăn chiếc Xe Đen!
 21|B|Đây là nước máy chọn, vì ăn trước thì con Mã Đen phải quay về đáy để ăn lại.
 22|C|Hồi Kỵ Trảm Xa! Mã 3 thoái 2, Mã Đen lùi về, hạ chiếc Xe Đỏ!
@@ -110,32 +112,33 @@
 72|B|Hai bên cùng thả một người lính đi vào đất địch, xem ai tới trước!
 73|A|Mã 3 tiến 2, Mã Đỏ sang sông, nhìn khẩu Pháo trước cung.
 74|B|Pháo 6 thoái 1, khẩu Pháo ấy lùi về, nước hay, không để Mã bắt được nhịp.
+74|A|Lùi một ô mà vừa tránh Mã vừa che Tướng, Đen vẫn đang giữ rất vững.
 75|A|Mã 2 tiến 3, Mã Đỏ tiến thêm bước nữa, đứng ngay bên hông cung Đen.
 76|B|Tốt 2 bình 3, Tốt Đen đi ngang, máy muốn dùng Pháo quấy phá hơn.
 77|A|Sĩ 5 tiến 4, Đỏ nhấc Sĩ, mở lối cho Tướng, đúng nước máy chọn.
-78|A|Tốt 3 bình 4, Tốt Đen lại đi ngang, nhìn khẩu Pháo giữa.
-79|B|Pháo 5 tiến 3, Pháo Đỏ vọt lên ba ô, tránh Tốt mà vẫn nhìn Sĩ.
+78|B|Tốt 3 bình 4, Tốt Đen lại đi ngang, nhìn khẩu Pháo giữa.
+79|A|Pháo 5 tiến 3, Pháo Đỏ vọt lên ba ô, tránh Tốt mà vẫn nhìn Sĩ.
 80|A|Pháo 1 thoái 2, Pháo Đen lùi về sát nhà.
 81|B|Sĩ 6 tiến 5, Đỏ lên chiếc Sĩ thứ hai, máy muốn đánh nhanh hơn bằng Pháo 6 bình 3.
 82|A|Pháo 1 bình 4, Pháo Đen sang lộ sườn che bên trái.
-83|A|Pháo 5 bình 3, Pháo Đỏ bỗng rời giữa, nhìn thẳng chiếc Tượng góc.
+83|B|Pháo 5 bình 3, Pháo Đỏ bỗng rời giữa, nhìn thẳng chiếc Tượng góc.
 83|B|Máy khen là nước hay, đang đánh giữa mà chuyển cánh thì hàng thủ khó xoay kịp.
-84|B|Sĩ 5 tiến 4, Đen nhấc Sĩ lên, chỗ đỡ thì có mà góc Tượng thì trống.
+84|A|Sĩ 5 tiến 4, Đen nhấc Sĩ lên, chỗ đỡ thì có mà góc Tượng thì trống.
 84|B|Tượng góc của Đen không ai canh. Quý vị cầm Đỏ, sẽ làm gì?
 85|A|Pháo 3 tiến 3, chiếu! Pháo Đỏ bay xuống đáy, ăn chiếc Tượng.
 85|B|Đỏ được Tượng lại được nhịp, sức ép trên cung Đen lớn dần.
-86|A|Sĩ 6 tiến 5, Sĩ Đen còn lại lên giữa, nước đỡ hay nhất.
+86|B|Sĩ 6 tiến 5, Sĩ Đen còn lại lên giữa, nước đỡ hay nhất.
 87|A|Mã 3 thoái 4, Mã Đỏ lùi một bước, nhìn cả hai chiếc Sĩ.
 88|B|Tốt 4 bình 5, Tốt Đen vào giữa, dọa ăn Tượng Đỏ.
 89|A|Pháo 6 bình 9, Pháo Đỏ còn lại chạy ra biên, tìm đường lên đáy.
 89|A|Ở biên, khẩu Pháo có một con đường thẳng xuống tận đáy bàn.
-90|B|Tướng 5 bình 6, Tướng Đen bước sang bên, tránh trước.
+90|A|Tướng 5 bình 6, Tướng Đen bước sang bên, tránh trước.
 91|A|Pháo 3 thoái 6, Pháo Đỏ rút về nhìn con Tốt, máy ghi là kém chính xác.
 91|B|Máy muốn Pháo 9 tiến 7 để đánh tiếp ở đáy, nhưng nhổ được cái gai trong nhà thì cũng nhẹ người.
 92|C|Tiểu Binh Phá Tượng! Tốt 5 tiến 1, Tốt Đen đổi mạng, ăn một chiếc Tượng!
 93|C|Lấp Cổng Thu Tốt! Tượng 7 tiến 5, Tượng Đỏ kia bay về, ăn lại Tốt!
 93|A|Đen không còn con Tốt nào, nghĩa là từ đây khó mà thắng được nữa, chỉ còn mong hòa.
-94|A|Sĩ 5 tiến 6, Sĩ Đen lên cao, tránh mũi Mã.
+94|B|Sĩ 5 tiến 6, Sĩ Đen lên cao, tránh mũi Mã.
 95|C|Mã 4 tiến 6! Mã Đỏ vẫn ăn được một chiếc Sĩ!
 96|C|Pháo 4 tiến 3! Pháo Đen cũng kịp ăn lại một con Tốt!
 96|A|Đỏ còn Mã, hai Pháo, một Tốt, Đen còn Mã, hai Pháo, một Sĩ, một Tượng.
@@ -149,6 +152,7 @@
 103|A|Mã 6 thoái 8, Mã Đỏ lùi, nhìn khẩu Pháo Đen.
 103|B|Đỏ không vội, vì Đen không còn Tốt thì cũng chẳng dọa lại được bao nhiêu.
 104|A|Pháo 4 thoái 2, Pháo Đen lùi hai ô, lại nhìn Tốt Đỏ.
+104|B|Khẩu pháo đen lặng lẽ lùi lại, canh đúng con đường người lính đỏ phải đi qua!
 105|A|Tốt 2 tiến 1, Tốt Đỏ tiến tiếp, chỉ còn cách đáy hai hàng.
 106|A|Pháo 4 thoái 1, Pháo Đen lùi thêm một ô, bám sát.
 107|A|Tốt 2 bình 3, Tốt Đỏ bước ngang, nhìn khẩu Pháo kia, máy đồng ý.
@@ -157,15 +161,15 @@
 109|B|Mã 8 thoái 6, Mã Đỏ lùi, nhìn Pháo và Tượng, dù máy thích đưa Pháo biên xuống đáy hơn.
 110|A|Pháo 6 bình 1, Pháo Đen chạy ra biên.
 111|A|Mã 6 tiến 7, Mã Đỏ nhảy sang bên kia, nhìn luôn khẩu Pháo và chiếc Sĩ.
-112|B|Pháo 1 tiến 3, Pháo Đen lại tránh.
+112|A|Pháo 1 tiến 3, Pháo Đen lại tránh.
 112|A|Phần hơn lúc này không lớn, máy chấm Đen vẫn còn cửa hòa thật sự.
 113|B|Pháo 3 thoái 1, Pháo Đỏ lùi một ô, chờ dịp đổi quân.
 114|B|Pháo 1 bình 6, Pháo Đen vào lộ sườn trước cung Đỏ, máy muốn đưa Mã về hơn.
 115|B|Pháo 3 bình 4, Pháo Đỏ sang đối mặt, mời đổi ngay.
-116|A|Mã 6 tiến 4, Mã Đen lên đỡ cho Pháo.
+116|B|Mã 6 tiến 4, Mã Đen lên đỡ cho Pháo.
 117|A|Pháo 4 tiến 2, Pháo Đỏ ăn Pháo Đen.
 118|A|Mã 4 tiến 6, Mã Đen ăn lại, mỗi bên chỉ còn một Pháo, một Mã.
-118|B|Đỏ còn thêm con Tốt gần đáy và hàng Sĩ Tượng đầy đủ hơn, đó là toàn bộ vốn liếng để thắng.
+118|A|Đỏ còn thêm con Tốt gần đáy và hàng Sĩ Tượng đầy đủ hơn, đó là toàn bộ vốn liếng để thắng.
 119|A|Pháo 9 tiến 7, Pháo Đỏ từ biên xuống sâu, nhìn chiếc Sĩ giữa.
 120|A|Mã 6 thoái 4, Mã Đen lùi về, nhìn chiếc Tượng.
 121|A|Mã 7 thoái 6, Mã Đỏ cũng lùi, nhìn Tượng Đen.

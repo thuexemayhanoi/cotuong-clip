@@ -24,6 +24,7 @@
 9|B|Đỏ né, vì trong lối Quá Cung Pháo chiếc Xe này là quân tấn công quan trọng nhất.
 10|A|Pháo 2 bình 4, Pháo Đen kia cũng vào lộ sườn đối diện, nhìn lại Sĩ Đỏ.
 10|B|Hai bên cùng đứng dòm vào sân nhà nhau, qua hai khe cửa hẹp!
+10|B|Pháo Đen đứng đối diện với Pháo Đỏ qua hai khe hẹp, cả hai chiếc Sĩ góc đều bị nhìn.
 11|B|Mã 8 tiến 9, Mã Đỏ còn lại ra biên, máy thích đẩy Tốt biên trước cho nó rộng chỗ.
 11|B|Đi trước hay đi sau một nước Tốt chỉ khác nhau chút ít, nhưng cờ cao cấp là gom từng chút ít.
 12|A|Mã 2 tiến 3, Mã Đen cũng lên nốt, quân hai bên đã ra gần đủ.
@@ -58,7 +59,8 @@
 24|C|Tốt 7 tiến 1! Tốt Đen ăn, và nhìn luôn chiếc Xe Đỏ!
 24|B|Máy muốn đổi Xe trước rồi mới tính, còn ăn thế này thì Xe Đỏ được mời sang chỗ đẹp.
 25|C|Xe 4 bình 3! Xe Đỏ quét ngang ăn lại, nhìn thẳng con Mã Đen!
-25|B|Máy khen là nước hay, hai Xe rời nhau mà phần hơn của Đỏ vẫn còn nguyên.
+25|A|Máy khen là nước hay, hai Xe rời nhau mà phần hơn của Đỏ vẫn còn nguyên.
+25|A|Bàn cờ vừa thoáng ra, và chiếc Xe đứng đúng chỗ sẽ được lợi nhiều nhất.
 26|A|Mã 7 tiến 6, Mã Đen nhảy ra bờ sông, nhìn Tốt giữa.
 26|B|Mã sang sông thì dọa được Tốt, nhưng cũng xa cung thêm một bước.
 27|A|Tốt 7 tiến 1, Đỏ lại đẩy Tốt lộ bảy, chạm mặt cặp Tốt thứ hai.
@@ -97,7 +99,7 @@
 39|A|Con Mã đứng ở đó vừa nhìn Tốt, vừa nhìn Xe, vừa nhìn đôi Sĩ, không ăn nó thì chết.
 40|C|Pháo 6 bình 3! Pháo Đen phải quay sang bắt ngay con Mã ấy!
 41|A|Mã 8 tiến 6, Mã Đỏ còn lại nhảy vào thế chỗ, nhìn luôn khẩu Pháo và chiếc Tượng.
-41|A|Máy khen là nước hay, quân này vừa ngã thì quân kia đã đứng vào hàng.
+41|B|Máy khen là nước hay, quân này vừa ngã thì quân kia đã đứng vào hàng.
 41|B|Ngựa trước vừa gục, ngựa sau đã phi tới, không để đường trống một nhịp!
 42|B|Pháo 4 tiến 2, Pháo Đen lên hai ô, máy muốn đưa Xe lên đỡ hơn.
 42|A|Hai Pháo Đen phải đứng cạnh nhau mà đỡ nhau, chẳng còn khẩu nào đi đánh được.
@@ -106,6 +108,7 @@
 43|B|Chiến xa đỏ quay đầu, đèn rọi thẳng vào con ngựa đang nấp trong góc sân!
 44|A|Pháo 3 bình 4, Pháo Đen sang nhìn Mã Đỏ, bỏ luôn con Mã nhà cho nó đổi mạng.
 44|B|Kẻ lạc trong rừng không ai cứu, chỉ có tiếng tù và vọng lại từ xa!
+44|B|Đen tính đổi Mã lấy Mã cho nhẹ, nhưng đổi xong thì trung lộ lại không còn ai giữ.
 45|C|Xe 8 thoái 1! Xe Đỏ lùi một ô, bắt gọn con Mã lạc đường!
 46|C|Pháo sau tiến 2! Pháo Đen cũng ăn được con Mã Đỏ đang đứng trước cung!
 46|A|Bốn con Mã trên bàn bây giờ đều đã rời trận, đường đi của Xe và Pháo rộng hẳn ra.
@@ -117,7 +120,7 @@
 49|A|Xe 8 tiến 4, Xe Đỏ lên bờ sông, nhìn chiếc Tượng ngoài sông, máy lại ghi là sai lầm.
 49|A|Nước mạnh hơn là Xe 8 bình 6, nhìn thẳng vào Xe Đen trong cung, còn đi thế này thì Đen có thêm thời gian.
 50|A|Pháo 4 bình 3, Pháo Đen lập tức sang lộ bảy, vừa che vừa nhìn chiếc Tượng Đỏ.
-50|B|Máy khen là nước hay, vì nó khiến Đỏ phải chọn, giữ Tượng hay tiếp tục đánh.
+50|A|Máy khen là nước hay, vì nó khiến Đỏ phải chọn, giữ Tượng hay tiếp tục đánh.
 51|B|Xe 8 bình 7, Xe Đỏ sang nhìn cả Pháo lẫn Tượng, máy thích lên Tượng giữ nhà hơn.
 51|B|Đỏ để ngỏ chiếc Tượng nhà, vì nếu Đen ham ăn thì chiếc Xe trong cung sẽ gặp nạn.
 52|A|Xe 1 bình 2, Xe Đen chạy sang lộ hai, nhìn khẩu Pháo Đỏ ở nhà, lại một nước đỡ hay.
@@ -143,14 +146,14 @@
 61|A|Pháo 6 bình 4, Pháo Đỏ ăn luôn khẩu Pháo ấy.
 61|A|Đỏ bây giờ có Xe với đôi Pháo, Đen còn Xe với một Pháo, và cung thì thiếu Sĩ.
 61|B|Hàng rào đổ từng tấm một, gió đã lùa vào tới ngai vàng!
-62|A|Trường Xa Gõ Cổng, Xe 2 tiến 8, chiếu! Xe Đen cũng lao xuống đáy, đánh trả.
-62|B|Một nước chiếu để thở, biết là khó mà vẫn đánh, đó là tinh thần của người ngồi bên kia bàn.
+62|B|Trường Xa Gõ Cổng, Xe 2 tiến 8, chiếu! Xe Đen cũng lao xuống đáy, đánh trả.
+62|A|Một nước chiếu để thở, biết là khó mà vẫn đánh, đó là tinh thần của người ngồi bên kia bàn.
 63|B|Sĩ Khép Góc Cung, Sĩ 5 thoái 6, Sĩ Đỏ lùi về đỡ, nước duy nhất hợp lệ.
 64|A|Tướng 5 bình 4, Tướng Đen tranh thủ bước sang bên, rời trung lộ.
-65|A|Pháo 4 thoái 7, chiếu! Pháo Đỏ từ đáy chạy hết về nhà, vừa thoát vừa chiếu.
+65|B|Pháo 4 thoái 7, chiếu! Pháo Đỏ từ đáy chạy hết về nhà, vừa thoát vừa chiếu.
 65|A|Khẩu Pháo ấy đã ăn Xe, ăn Sĩ, ăn Pháo, rồi ung dung về nhà không một vết xước.
 66|B|Vua Rời Trướng Cũ, Tướng 4 tiến 1, Tướng Đen bước lên, máy muốn lùi Tượng che hơn.
-67|B|Pháo 4 bình 6, Pháo Đỏ sang đúng lộ có Tướng Đen, chờ ngòi.
+67|A|Pháo 4 bình 6, Pháo Đỏ sang đúng lộ có Tướng Đen, chờ ngòi.
 67|A|Pháo đứng đó thì chỉ cần một quân lọt vào giữa là thành chiếu, Tướng Đen lúc nào cũng phải lo.
 68|A|Xe 2 thoái 3, Xe Đen lùi về, nhìn Tốt giữa của Đỏ.
 68|B|Xe về vừa giữ được Tướng, vừa dọa được Tốt, đây vẫn là quân làm việc giỏi nhất của Đen.

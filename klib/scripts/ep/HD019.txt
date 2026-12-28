@@ -29,6 +29,7 @@
 12|A|Xe 8 tiến 4, Xe Đen cũng lên bờ sông, canh không cho Mã Đỏ đi tiếp.
 12|A|Khai cuộc xong, máy chấm Đỏ nhỉnh hơn, vì quân ra nhanh và đứng gần giữa.
 12|B|Hai bên đứng nhìn nhau qua khúc sông, mỗi bên một cỗ xe, một con ngựa!
+12|A|Từ hàng sông, Xe Đen nhìn được cả con Mã Đỏ lẫn khẩu Pháo sắp ra trận.
 13|A|Pháo 8 bình 7, Pháo Đỏ sang lộ ba, đứng rình sau con Tốt nhà.
 13|A|Pháo và Tốt đứng một hàng dọc, đẩy Tốt đi lúc nào thì Pháo có đường bắn lúc ấy.
 14|A|Tốt 3 tiến 1, Tốt Đen lên chạm mặt, muốn đổi cho thoáng.
@@ -50,6 +51,7 @@
 21|B|Máy khen nước này vì nó đơn giản, giữ nhà xong thì chiếc Xe góc lập tức có việc.
 22|A|Xe 1 bình 8, Đen dồn Xe thứ hai sang cùng lộ, hai Xe chồng nhau.
 22|B|Hai Xe một lộ thì mạnh, nhưng cánh bên kia chẳng còn ai canh, máy muốn lên Sĩ hơn.
+22|B|Đen muốn đánh, nhưng muốn đánh thì cung nhà phải yên trước đã, mà lúc này thì chưa.
 23|A|Xe 1 bình 4, Xe góc của Đỏ sang lộ sườn, nhìn khẩu Pháo Đen trước cung.
 23|A|Cả hai Xe Đỏ đã có lộ, trong khi hai Xe Đen lại chen nhau trên một con đường.
 24|A|Sĩ 6 tiến 5, Đen lên Sĩ, và nước này lại bị chê là chậm.
@@ -126,7 +128,7 @@
 62|A|Tướng 5 thoái 1, Tướng Đen lại chui về đáy.
 63|A|Gõ Thành Từ Góc Bể, Pháo 9 tiến 1, chiếu! Pháo trở lại góc.
 64|A|Tướng 5 tiến 1, Tướng Đen lại phải bước lên.
-65|A|Pháo 9 thoái 1, chiếu! Pháo lùi, vẫn đúng nhịp ấy.
+65|B|Pháo 9 thoái 1, chiếu! Pháo lùi, vẫn đúng nhịp ấy.
 66|A|Tướng 5 thoái 1, Tướng Đen lại về chỗ.
 66|B|Lên một bước, xuống một bước, vua đen đi cầu thang chưa kịp nghỉ!
 67|B|Pháo 6 bình 4, Đỏ đổi nhịp, đưa khẩu Pháo kia nhìn thẳng chiếc Xe Đen.
@@ -159,6 +161,7 @@
 87|A|Tốt 7 tiến 1, Tốt Đỏ sang sông, bước đầu tiên của chuyến đi dài.
 87|B|Người lính nhỏ xắn quần lội nước, trên vai vác cả hy vọng của quân đỏ!
 88|A|Xe 5 tiến 1, Xe Đen xuống một ô, nhìn cả Tượng lẫn Tốt biên.
+88|A|Đen còn một Xe, một Pháo, nên chỉ cần hai quân ấy phối hợp được là Đỏ cũng phải lo.
 89|B|Tốt 7 tiến 1, Tốt Đỏ tiến thêm, máy muốn bước ngang vào trong hơn.
 90|A|Pháo 4 tiến 4, Pháo Đen lao sang đất Đỏ, nhìn Tốt biên.
 90|B|Đen không chịu ngồi chờ, dồn Xe, Pháo sang cung Đỏ để tìm nước chiếu.

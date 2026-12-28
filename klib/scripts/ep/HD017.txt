@@ -111,7 +111,7 @@
 44|A|Phải lên chiếc Sĩ bên kia mới đúng, vì Sĩ này đi thì Tượng góc mất người giữ.
 44|B|Cùng là một cánh cửa, đóng nhầm bên thì gió vẫn lùa vào!
 44|A|Hai chiếc Sĩ nhìn giống nhau, mà chiếc nào ở lại góc mới là câu hỏi của cả hàng thủ.
-45|B|Tượng 7 tiến 9, Tượng Đỏ ra biên, bỏ lỡ một nhịp, máy cũng ghi là sai lầm.
+45|A|Tượng 7 tiến 9, Tượng Đỏ ra biên, bỏ lỡ một nhịp, máy cũng ghi là sai lầm.
 45|A|Nước mạnh là Tốt 5 tiến 1, thúc Tốt giữa sang ngay, còn nước này thì cho Đen thêm thời gian.
 45|B|Hai bên cùng đi chậm một nhịp, và người đi sau có cơ hội sửa lại.
 45|B|Một cơ hội trôi qua ngoài cửa sổ, người trong nhà đang mải kéo rèm!
@@ -131,6 +131,7 @@
 50|A|Mã 6 tiến 4, Mã Đen lao vào giữa trận, nhìn cùng lúc ba quân Đỏ.
 50|A|Đang thua quân thì phải làm cho thế cờ rối lên, đó là cách chống đỡ đúng.
 50|B|Con ngựa đen nhảy vào giữa vòng vây, đá tung bụi về bốn phía!
+50|B|Ba quân Đỏ cùng bị nhìn, nhưng Đỏ chỉ cần chọn đúng quân quan trọng nhất để giữ.
 51|A|Xe 7 thoái 1, Xe Đỏ lùi một ô, nhìn con Mã, máy khen là nước hay.
 51|B|Hơn một quân rồi thì Đỏ chỉ cần giữ cho quân mình khỏi bị bắt đôi.
 52|C|Mã 4 thoái 3! Mã Đen quay lại ăn Mã Đỏ, đứng ngay dưới mũi Xe!

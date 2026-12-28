@@ -44,6 +44,7 @@
 10|A|Mã 8 tiến 7, Mã Đen vẫn cứ ra, đứng cạnh khẩu Pháo của mình.
 10|A|Giờ thì Đen có đôi Mã đứng hai bên, thế trận cân đối và kín đáo.
 10|B|Hai con ngựa đen đã đóng yên, chỉ còn chờ tiếng trống!
+10|A|Mã trong chuồng ra được thì khẩu Pháo Đỏ vừa lên coi như mất một nửa công việc.
 11|A|Mã 2 tiến 3, Đỏ cũng lên nốt con Mã thứ hai.
 11|A|Quân nhẹ đã ra hết, chỉ còn hai chiếc Xe ở góc là chưa nhúc nhích.
 11|A|Hai con Mã đứng cân hai bên, Tốt giữa có người canh, Đỏ có thể yên tâm mở cờ.
@@ -57,12 +58,13 @@
 13|B|Tốt 7 tiến 1, Đỏ đẩy Tốt lộ bảy, mời đổi với Tốt lộ ba của Đen.
 13|A|Đổi được con Tốt ấy thì con Mã bên trái của Đỏ có đường nhảy ra.
 13|B|Hai mũi giáo chạm nhau giữa sông, và chuyện lớn bắt đầu từ đây!
-13|B|Con Tốt vừa lên thì cũng tự đặt mình trước mũi Tốt Đen, ai ăn ai bây giờ là chuyện của nhịp.
+13|A|Con Tốt vừa lên thì cũng tự đặt mình trước mũi Tốt Đen, ai ăn ai bây giờ là chuyện của nhịp.
 14|C|Tốt 7 tiến 1! Đen không ăn mà đẩy luôn con Tốt bên cánh kia!
 14|A|Bàn cờ lúc này có hai cặp Tốt cùng đối đầu, ăn cặp nào trước là cả một bài toán.
 14|A|Nước này khiến Đỏ khó xử, vì ăn bên này thì bên kia mở, và ngược lại.
 14|B|Một câu hỏi được trả lời bằng một câu hỏi khác, sắc như dao!
 14|C|Bốn mũi giáo chĩa vào nhau giữa dòng, chỉ cần một tiếng hô là máu đổ!
+14|B|Nếu Đỏ ăn Tốt này thì Đen ăn Tốt kia, và cái được cái mất rất khó đếm.
 15|C|Tốt 3 tiến 1! Đỏ ăn Tốt, và Tốt Đỏ đã đứng trên đất Đen!
 15|B|Tượng Đen có thể ăn lại con Tốt này, đó là nước nhiều người sẽ đi theo phản xạ.
 15|B|Nhưng cờ hay ở chỗ biết quên phản xạ đi một chút.
@@ -91,6 +93,7 @@
 19|A|Khi đối thủ đã chìa quân ra, do dự một nhịp có khi còn hại hơn là ăn nhầm.
 19|B|Người ta mời mà không ăn, đến lúc muốn ăn thì canh đã nguội!
 19|B|Tượng lên thì nhìn được con Tốt Đen, nhưng con Tốt ấy chỉ cần bước thêm một bước là thoát.
+19|B|Tượng lên thì Đỏ chắc nhà hơn, nhưng nhịp ấy lại trao sang tay đối phương.
 20|C|Tốt 3 tiến 1! Tốt Đen xuống thêm một bước, tránh Tượng và dọa ăn Mã Đỏ!
 20|A|Con Tốt lộ ba ấy đi bốn nước, và nước nào cũng gây chuyện.
 20|A|Giờ mỗi bên đều có một con Mã đang nằm dưới mũi Tốt của đối phương.
@@ -111,6 +114,7 @@
 23|A|Đỏ lo cho con Mã trái, vì nó mà mất nữa thì coi như lỗ hết.
 23|B|Khẩu Pháo quay đầu chữa cháy, lửa thì đã lan sang gian bên cạnh!
 23|A|Tốt Đen đã sang sông sâu, để lâu thì nó còn nguy hiểm hơn cả một con Mã.
+23|B|Pháo đỏ chạy đi chạy về, còn quân đen thì mỗi lúc một gần!
 24|A|Mã 3 tiến 4, Mã Đen nhảy vào giữa bàn, bỏ luôn con Tốt làm mồi.
 24|A|Từ đây nó nhìn vào Tốt giữa, và chỉ cách cung Đỏ hai bước nhảy.
 24|A|Đen không đòi lại quân ngay, mà gọi thêm một quân nữa vào trận.
@@ -129,6 +133,7 @@
 26|A|Máy chấm đây là nước hay, vì nước kia để Đỏ có thời gian cân lại thế cờ.
 26|B|Đếm lại, Đỏ có 2 mã, Đen có 1 mã, nhưng Đen hơn Tốt và hơn hẳn về vị trí.
 26|C|Chiến xa đen gầm lên, nuốt gọn người lính vừa gây họa!
+26|A|Hai Xe Đen giờ đều nhìn sang đất Đỏ, trong khi Xe Đỏ bên phải mới đi được đúng một bước.
 27|C|Xe 1 bình 6! Xe Đỏ sang lộ sườn, đuổi con Mã giữa bàn!
 27|A|Đây là nước chống đỡ tốt nhất, tìm việc cho đối thủ thay vì ngồi chờ.
 27|B|Lưỡi gươm đỏ chém ngang, chí ít cũng bắt ngựa đen phải giật mình!

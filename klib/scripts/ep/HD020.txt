@@ -106,7 +106,8 @@
 41|B|Càng đi sâu thì Tốt càng khó bị bắt, vì quân lớn của Đen đều đang ở phía trước.
 41|B|Người lính nhỏ luồn qua vườn sau, không ai trong nhà để ý!
 42|B|Tốt 3 tiến 1, Đen đẩy Tốt lộ ba, tìm một chút phản công.
-43|B|Tốt 8 bình 7, Tốt Đỏ bước ngang, nhìn khẩu Pháo Đen, máy khen là nước hay.
+42|B|Đen cũng cần một con Tốt đi xa như thế, vì chỉ có phản công mới kéo lại được nhịp.
+43|A|Tốt 8 bình 7, Tốt Đỏ bước ngang, nhìn khẩu Pháo Đen, máy khen là nước hay.
 43|B|Người lính nhỏ đứng ngay dưới chân khẩu đại bác, đưa tay sờ thử nòng!
 44|A|Pháo 3 bình 4, Pháo Đen né sang lộ sườn, cũng là nước hay.
 44|B|Hai bên thay nhau đi nước hay, nhưng khoảng cách thì không hẹp lại được nữa.

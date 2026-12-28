@@ -48,6 +48,7 @@
 16|B|Hai cỗ chiến xa đen đã rời bến, bên đỏ thì vẫn đang tìm chìa khóa!
 17|A|Tốt 3 tiến 1, Đỏ đẩy Tốt chạm mặt Tốt Đen, buộc phải nói chuyện ngay.
 17|A|Khi chậm chân hơn thì phải mở cờ ra, để quân mình có chỗ mà đi.
+17|A|Đổi được con Tốt này thì con Mã đầu tiên của Đỏ mới thôi bị khóa chân.
 18|A|Tốt 7 tiến 1, Tốt Đen ăn Tốt và đứng luôn trên đất Đỏ.
 18|A|Máy lại chấm nước này kém chính xác, muốn Xe 9 bình 8 hơn, đưa Xe ra lộ trước.
 18|B|Ăn Tốt thì có quân, nhưng cũng giúp Đỏ mở lộ cho Xe của mình.

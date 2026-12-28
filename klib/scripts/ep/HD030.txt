@@ -28,7 +28,7 @@
 10|A|Pháo 2 bình 1, Pháo Đen dạt ra biên, nhìn Tốt biên và nhường lộ cho Xe.
 10|B|Pháo đen lách ra mép bàn, trả lại con đường lớn cho xe nhà!
 11|A|Tốt 7 tiến 1, Đỏ đẩy Tốt lộ bảy, mở đường cho Mã.
-11|A|Tốt lên đúng lúc, vì con Mã phía sau đang chờ đúng bước ấy.
+11|B|Tốt lên đúng lúc, vì con Mã phía sau đang chờ đúng bước ấy.
 12|A|Tốt 7 tiến 1, Đen cũng đẩy Tốt lộ bảy bên mình.
 12|A|Khai cuộc xong, máy chấm Đỏ nhỉnh hơn một chút, đúng phần của người đi trước.
 12|A|Con Mã Đỏ bên trái đã có đường ra bờ sông. Quý vị cầm Đỏ, cho nó đi ngay chứ?
@@ -40,6 +40,7 @@
 14|A|Sĩ lên thì khẩu Pháo lộ sườn có lưng tựa, và Tướng cũng có một tấm che.
 15|A|Xe 2 tiến 6, Xe Đỏ vượt sông, đứng ở hàng Tốt, nhìn Tốt giữa và Tốt biên.
 15|B|Xe, Mã, Pháo của Đỏ cùng nhìn về trung lộ, Đen phải tính từng nhịp.
+15|A|Đỏ dồn sức vào giữa rất sớm, vì khi hai Mã Đen vừa lên thì trung lộ là nơi dễ vỡ nhất.
 16|B|Xe 9 bình 8, Xe Đen góc kia ra ngay sau lưng Xe Đỏ, mời đổi.
 16|B|Đổi Xe thì Đen nhẹ gánh trung lộ, nên lời mời này rất thật lòng.
 17|A|Xe 2 bình 3, Xe Đỏ né sang một lộ, nhìn cùng lúc bốn quân Đen.
@@ -110,6 +111,7 @@
 45|A|Mã 4 tiến 5, Mã Đỏ nhảy vào giữa, muốn đứng cùng Pháo mà đánh.
 45|B|Máy muốn nó nhảy sang bên kia, gần cung hơn, nhưng dù sao Đỏ vẫn đang tìm cách tấn công.
 45|B|Kém một chiếc Xe mà vẫn tiến, đó là khí thế của người đang giữ ngôi vua!
+45|A|Pháo ở giữa, Mã ở giữa, chỉ cần thêm một chiếc Xe nhập cuộc là cung Đen rất khó yên.
 46|A|Pháo 1 bình 6, Pháo Đen quay vào lộ sườn, nhìn chiếc Xe Đỏ còn lại.
 46|A|Hai khẩu Pháo Đen cùng dồn về lộ sườn và lộ bảy, vừa che vừa chờ dịp bắn xuống đáy.
 47|B|Xe 4 bình 6, Xe Đỏ né sang bên trái, nhìn chiếc Sĩ góc.
