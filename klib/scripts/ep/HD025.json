@@ -1,0 +1,194 @@
+{
+ "code": "HD025",
+ "source": "history/HD025",
+ "history": "HD025",
+ "brand": "Kỳ Đài Phong Vân",
+ "title": "Bỏ quân lật thế cờ",
+ "opening": "",
+ "seconds": [
+  900,
+  1500
+ ],
+ "chapters": {
+  "0": "Ván cờ có thật",
+  "1": "Pháo đầu quen thuộc",
+  "12": "Pháo Đen sang sông",
+  "19": "Tốt Đỏ mời đổi",
+  "23": "Xe Đỏ ăn Tượng",
+  "27": "Nước Xe định mệnh",
+  "31": "Mã Đỏ vào cung",
+  "38": "Tốt giữa Đen tiến",
+  "45": "Đen sẩy tay",
+  "49": "Hai bên thu quân",
+  "55": "Bốn lần sẩy tay",
+  "60": "Đen bỏ Xe",
+  "66": "Hiệp ba mươi ba"
+ },
+ "windows": [
+  [
+   20,
+   23
+  ],
+  [
+   28,
+   31
+  ],
+  [
+   57,
+   58
+  ],
+  [
+   60,
+   62
+  ],
+  [
+   64,
+   66
+  ]
+ ],
+ "branches": {
+  "21": {
+   "line": [
+    "f4e4",
+    "g4g3"
+   ],
+   "text": [
+    "Nếu Xe Đỏ né vào giữa bằng Xe 4 bình 5.",
+    "Đen đáp Tốt 7 tiến 1, Tốt Đen đi tiếp, và Đỏ thua thiệt nhiều."
+   ],
+   "back": "Ván thật, Xe Đỏ ăn Tốt cho gọn."
+  },
+  "24": {
+   "line": [
+    "i7e7",
+    "f0e1"
+   ],
+   "text": [
+    "Nếu Pháo Đen vào giữa bằng Pháo 9 bình 5.",
+    "Đỏ đáp Sĩ 4 tiến 5, Xe Đỏ có đường về, Đỏ hơn nhiều hơn."
+   ],
+   "back": "Ván thật, Pháo Đen chặn ngay sau lưng Xe."
+  },
+  "27": {
+   "line": [
+    "d0e1",
+    "c7e8"
+   ],
+   "text": [
+    "Đo sâu thêm, máy chọn Sĩ 6 tiến 5, khép Sĩ cho chắc nhà.",
+    "Đen đáp Mã 3 thoái 5, và phần hơn vẫn nằm bên Đỏ."
+   ],
+   "back": "Ván thật, Xe Đỏ tiến lên đúng một ô, và gặp nạn."
+  },
+  "30": {
+   "line": [
+    "g7e7",
+    "b1b9"
+   ],
+   "text": [
+    "Nếu Đen chưa ăn Xe mà đi Pháo 7 bình 5.",
+    "Đỏ đáp Xe 8 tiến 8, Đỏ ăn trước, và ván cờ lật ngược."
+   ],
+   "back": "Ván thật, Xe Đen ăn Xe, không chờ một nhịp."
+  },
+  "33": {
+   "line": [
+    "e2e3",
+    "g7e7"
+   ],
+   "text": [
+    "Máy thử Pháo 5 tiến 1, nhích Pháo lên giữ sức ép.",
+    "Đen đáp Pháo 7 bình 5, Đen vẫn hơn nhưng phải lo trung lộ."
+   ],
+   "back": "Ván thật, Đỏ lên Sĩ trước."
+  },
+  "41": {
+   "line": [
+    "g9g8",
+    "e5e4"
+   ],
+   "text": [
+    "Theo máy, Đỏ nên đi Xe 3 thoái 1, Xe lùi về một ô.",
+    "Đen đáp Tốt 5 tiến 1, Đen hơn, nhưng Đỏ còn đủ đường xoay."
+   ],
+   "back": "Ván thật, Xe Đỏ chạy ra biên."
+  },
+  "46": {
+   "line": [
+    "g3e4",
+    "g9g8"
+   ],
+   "text": [
+    "Nước mạnh nhất của Đen là Mã 7 thoái 5, Mã lùi vào trong.",
+    "Đỏ đáp Xe 3 thoái 1, và Đen gần như chắc thắng."
+   ],
+   "back": "Ván thật, Xe Đen đi đuổi Mã, cho Đỏ được thở."
+  },
+  "53": {
+   "line": [
+    "b4a6",
+    "i5d5"
+   ],
+   "text": [
+    "Nếu Đỏ cho con Mã kia đi bằng Mã 8 tiến 9.",
+    "Đen đáp Pháo 9 bình 4, Đen lại hơn thêm một bậc."
+   ],
+   "back": "Ván thật, Mã Đỏ nhảy ra đúng chỗ."
+  },
+  "56": {
+   "line": [
+    "g3i4",
+    "g5g8"
+   ],
+   "text": [
+    "Chỉ cần Đen đi Mã 7 thoái 9, Mã quay về đỡ Pháo.",
+    "Đỏ đáp Xe 3 tiến 3, và phần hơn vẫn trọn vẹn bên Đen."
+   ],
+   "back": "Ván thật, Tốt Đen bước ngang, khẩu Pháo mất."
+  },
+  "59": {
+   "line": [
+    "g5g4",
+    "f7f2"
+   ],
+   "text": [
+    "Nếu Đỏ đi Xe 3 thoái 1, Xe lùi một ô ăn con Tốt gan lì.",
+    "Đen đáp Xe 6 tiến 5, Đỏ thắng thế rõ rệt."
+   ],
+   "back": "Ván thật, Xe Đỏ rời lộ đi đuổi Mã."
+  },
+  "62": {
+   "line": [
+    "e6e1",
+    "b2g2"
+   ],
+   "text": [
+    "Nếu Đen vội ăn Sĩ bằng Xe 5 tiến 5.",
+    "Đỏ đáp Pháo 8 bình 3, và Đỏ lại là bên thắng thế."
+   ],
+   "back": "Ván thật, Mã Đen chiếu trước, giữ chặt nhịp tấn công."
+  },
+  "66": {
+   "line": [
+    "f2d3",
+    "b2e2"
+   ],
+   "text": [
+    "Nếu Mã Đen quay ra bằng Mã 6 thoái 4.",
+    "Đỏ đáp Pháo 8 bình 5, Đỏ thoát được và hơn hẳn quân."
+   ],
+   "back": "Ván thật, Xe Đen ăn Sĩ, khép luôn vòng vây."
+  }
+ },
+ "pauses": {
+  "23": 8,
+  "28": 8,
+  "45": 8,
+  "57": 8,
+  "60": 8,
+  "13": 8,
+  "55": 8
+ },
+ "engine_panel": true,
+ "whole_film": true
+}

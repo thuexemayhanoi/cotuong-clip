@@ -1,0 +1,138 @@
+{
+ "code": "HD022",
+ "source": "history/HD022",
+ "history": "HD022",
+ "brand": "Kỳ Đài Phong Vân",
+ "title": "Vòng cuối ở Hồng Kông",
+ "opening": "",
+ "seconds": [
+  900,
+  1500
+ ],
+ "chapters": {
+  "0": "Ván cờ có thật",
+  "1": "Pháo đầu vào trận",
+  "13": "Xe Đỏ lùi về sông",
+  "21": "Bốn quân chạm nhau",
+  "27": "Mưa đổi quân",
+  "37": "Pháo Đỏ ăn Tốt",
+  "44": "Xe Đen canh Mã",
+  "52": "Pháo Đen ăn Tốt",
+  "59": "Pháo Đỏ sang sông",
+  "69": "Chiếu rồi lại về",
+  "79": "Đi vòng quanh",
+  "90": "Đen lùi Pháo",
+  "100": "Một nước quên nhà"
+ },
+ "windows": [
+  [
+   22,
+   26
+  ],
+  [
+   27,
+   32
+  ],
+  [
+   37,
+   39
+  ],
+  [
+   52,
+   52
+  ],
+  [
+   98,
+   101
+  ]
+ ],
+ "branches": {
+  "23": {
+   "line": [
+    "h4i4",
+    "h5h8"
+   ],
+   "text": [
+    "Nếu Xe Đỏ tránh sang bên bằng Xe 2 bình 1.",
+    "Đen đáp Pháo 8 thoái 3, và người dễ đánh hơn lại là Đen."
+   ],
+   "back": "Ván thật, Xe Đỏ ăn Tốt, vừa thoát vừa có nhịp."
+  },
+  "27": {
+   "line": [
+    "c2e1",
+    "c9d9"
+   ],
+   "text": [
+    "Máy thử Mã 7 thoái 5, Mã Đỏ lùi vào trong giữ thế.",
+    "Đen đáp Xe 3 bình 4, Đỏ vẫn nhỉnh hơn và còn nhiều quân để đánh."
+   ],
+   "back": "Ván thật, Mã Đỏ tiến lên, và hai bên đổi gần hết."
+  },
+  "39": {
+   "line": [
+    "d6b6",
+    "c5e5"
+   ],
+   "text": [
+    "Nếu Đỏ quên ăn lại mà đi Xe 6 bình 8.",
+    "Đen đáp Pháo 3 bình 5, Đỏ mất đứt một khẩu Pháo."
+   ],
+   "back": "Ván thật, Xe Đỏ ăn Mã ngay."
+  },
+  "70": {
+   "line": [
+    "i5d5",
+    "d4d5"
+   ],
+   "text": [
+    "Nếu Đen dùng Pháo che bằng Pháo 9 bình 4.",
+    "Đỏ đáp Xe 6 tiến 1, bắt gọn khẩu Pháo ấy, và ván cờ xong sớm."
+   ],
+   "back": "Ván thật, Tướng Đen về giữa, nước đỡ đúng."
+  },
+  "84": {
+   "line": [
+    "b6d6",
+    "d4d6"
+   ],
+   "text": [
+    "Nếu Đen lấy Xe che bằng Xe 2 bình 4.",
+    "Đỏ đáp Xe 6 tiến 2, Đen mất luôn chiếc Xe."
+   ],
+   "back": "Ván thật, Tướng Đen lại về giữa, không sập bẫy."
+  },
+  "88": {
+   "line": [
+    "b6d6",
+    "d4d6"
+   ],
+   "text": [
+    "Nếu Đen mỏi mà che bằng Xe 2 bình 4.",
+    "Đỏ đáp Xe 6 tiến 2, và thế hòa mất ngay trong một nước."
+   ],
+   "back": "Ván thật, Tướng Đen vẫn đỡ đúng cách cũ."
+  },
+  "100": {
+   "line": [
+    "e9d9",
+    "b2d2"
+   ],
+   "text": [
+    "Đo sâu thêm, máy còn thấy Tướng 5 bình 4, cho Tướng tự bước ra trước.",
+    "Đỏ đáp Xe 8 bình 6, Đỏ chỉ hơn chút ít, ván cờ còn dài."
+   ],
+   "back": "Ván thật, Pháo Đen dạt vào trong, quên mất cánh trái."
+  }
+ },
+ "pauses": {
+  "22": 8,
+  "37": 8,
+  "69": 8,
+  "90": 8,
+  "100": 8,
+  "77": 8
+ },
+ "engine_panel": true,
+ "whole_film": true
+}

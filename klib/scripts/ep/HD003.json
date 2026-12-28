@@ -1,0 +1,171 @@
+{
+ "code": "HD003",
+ "source": "history/HD003",
+ "history": "HD003",
+ "brand": "Kỳ Đài Phong Vân",
+ "title": "Bỏ Mã giành cúp",
+ "opening": "",
+ "seconds": [
+  900,
+  1500
+ ],
+ "chapters": {
+  "0": "Ván cờ có thật",
+  "1": "Xe Đỏ qua sông",
+  "10": "Mã Đen Bàn Hà",
+  "15": "Hai ngựa cùng tiến",
+  "18": "Mời đổi Xe",
+  "25": "Mã Đỏ ăn Tốt",
+  "30": "Đen đẩy Tốt",
+  "33": "Xe Pháo bày lại",
+  "38": "Khúc ngoặt",
+  "41": "Pháo Đỏ vào giữa",
+  "47": "Mã Đỏ nhảy vào cung",
+  "51": "Vây Tướng Đen",
+  "57": "Hiệp hai mươi chín"
+ },
+ "windows": [
+  [
+   14,
+   15
+  ],
+  [
+   23,
+   28
+  ],
+  [
+   40,
+   44
+  ],
+  [
+   47,
+   51
+  ],
+  [
+   52,
+   55
+  ]
+ ],
+ "branches": {
+  "9": {
+   "line": [
+    "b0c2",
+    "c6c5"
+   ],
+   "text": [
+    "Máy thử Mã 8 tiến 7, Đỏ lên Mã thay vì đẩy Tốt.",
+    "Đen đáp Tốt 3 tiến 1, hai bên vẫn ngang ngửa, chỉ khác lối đi."
+   ],
+   "back": "Ván thật, Đỏ chọn đẩy Tốt mở lộ."
+  },
+  "14": {
+   "line": [
+    "h7h5",
+    "b2b1"
+   ],
+   "text": [
+    "Nếu Đen đổi sang Pháo 8 tiến 2, đưa Pháo lên thay cho Mã.",
+    "Đỏ đáp Pháo 8 thoái 1, và phần nhỉnh hơn nghiêng về Đỏ."
+   ],
+   "back": "Ván thật, Mã Đen lao vào ăn Tốt."
+  },
+  "17": {
+   "line": [
+    "e2f2",
+    "h7g7"
+   ],
+   "text": [
+    "Phương án của máy là Pháo 5 bình 4, Pháo Đỏ rời giữa để tránh mũi Mã.",
+    "Đen đáp Pháo 8 bình 7, hai bên bám nhau từng nhịp."
+   ],
+   "back": "Ván thật, Đỏ khép Sĩ, chắc nhà trước."
+  },
+  "24": {
+   "line": [
+    "g3e2",
+    "g8f8"
+   ],
+   "text": [
+    "Nếu Đen ham ăn Pháo bằng Mã 7 tiến 5.",
+    "Đỏ có Xe 3 bình 4, Xe Đỏ thoát ra an toàn, Đen mất trắng một Xe."
+   ],
+   "back": "Ván thật, Đen đổi Xe cho sòng phẳng."
+  },
+  "27": {
+   "line": [
+    "d4f3",
+    "d8d5"
+   ],
+   "text": [
+    "Máy thử Mã 6 thoái 4, Mã Đỏ lùi về cho yên.",
+    "Đen đáp Xe 4 tiến 3, và phần hơn chuyển hẳn sang Đen."
+   ],
+   "back": "Ván thật, Mã Đỏ tiến lên ăn Tốt."
+  },
+  "31": {
+   "line": [
+    "e2d2",
+    "g4h4"
+   ],
+   "text": [
+    "Theo máy, Đỏ nên đi Pháo 5 bình 6, nhắm khẩu Pháo sang lộ sườn.",
+    "Đen đáp Tốt 7 bình 8, và Đỏ giữ được phần hơn rõ hơn hẳn."
+   ],
+   "back": "Ván thật, Đỏ đẩy Tốt sang sông."
+  },
+  "40": {
+   "line": [
+    "b7a7",
+    "d5d6"
+   ],
+   "text": [
+    "Máy thử Pháo 2 bình 1, Đen rút Pháo né mũi Mã trước đã.",
+    "Đỏ đáp Tốt 6 tiến 1, Đỏ vẫn hơn nhưng ván cờ còn dài."
+   ],
+   "back": "Ván thật, Pháo Đen ăn luôn con Mã."
+  },
+  "44": {
+   "line": [
+    "c3e3",
+    "c4c7"
+   ],
+   "text": [
+    "Nếu Đen bỏ Tốt biên mà đi Xe 3 bình 5.",
+    "Đỏ có Pháo 7 tiến 3, đòn đánh đến nhanh hơn nữa."
+   ],
+   "back": "Ván thật, Pháo Đen ăn Tốt cho có thêm quân."
+  },
+  "48": {
+   "line": [
+    "a5e5",
+    "c4c9"
+   ],
+   "text": [
+    "Máy cho Đen cố thêm bằng Pháo 1 bình 5, lấy Pháo bịt trung lộ.",
+    "Đỏ đáp Pháo 7 tiến 5, và Đỏ vẫn thắng thế, chỉ là chậm hơn."
+   ],
+   "back": "Ván thật, Đen lên Sĩ, và lưới sập xuống."
+  },
+  "5": {
+   "line": [
+    "g3g4",
+    "c6c5"
+   ],
+   "text": [
+    "Máy thử một lối khác, Tốt 3 tiến 1, chưa vội ra Xe.",
+    "Đen đáp Tốt 3 tiến 1, hai bên vẫn ngang nhau, chỉ là cờ đi chậm hơn."
+   ],
+   "back": "Ván thật, Đỏ ra Xe ngay."
+  }
+ },
+ "pauses": {
+  "24": 8,
+  "41": 8,
+  "47": 8,
+  "51": 8,
+  "14": 8,
+  "38": 8
+ },
+ "engine_panel": true,
+ "whole_film": true
+}

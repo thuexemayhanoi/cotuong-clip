@@ -801,6 +801,10 @@ def check(code):
     for x, (low, high) in SHARE.items():
         require(low <= share[x] <= high, ("Tỷ lệ", x, round(share[x], 3)))
     seconds = estimate(n, lines, [[spoken(t) for t in b["text"] + [b["back"]]] for b in branches.values()])
+    if data.get("whole_film"):
+        # Loạt HD: đếm trọn phim người xem thấy, gồm INTRO KÊNH, GIÔNG và các ô câu đố, không chỉ phần lời.
+        from .brand_intro import FRAMES, STORM_FRAMES
+        seconds += (FRAMES + STORM_FRAMES) / 30 + sum(int(v) for v in data.get("pauses", {}).values())
     low, high = seconds_range(data)
     require(low <= seconds <= high, ("Ước thời lượng", round(seconds), low, high))
     return dict(

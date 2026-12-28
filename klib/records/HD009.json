@@ -1,0 +1,136 @@
+{
+ "id": "HD009",
+ "red": {
+  "name": "Triệu Quốc Vinh",
+  "zh": "赵国荣",
+  "team": "Hắc Long Giang"
+ },
+ "black": {
+  "name": "Lại Lý Huynh",
+  "zh": "赖理兄",
+  "team": "Việt Nam"
+ },
+ "event": "Cúp Hàn Tín 2010",
+ "event_zh": "2010年淮阴·韩信杯象棋国际名人赛",
+ "year": 2010,
+ "date": "2010-05-30",
+ "place": "Hoài An, Giang Tô",
+ "round": null,
+ "result": "0-1",
+ "moves": [
+  "c3c4",
+  "b7c7",
+  "h2e2",
+  "c9e7",
+  "h0g2",
+  "c6c5",
+  "b0a2",
+  "c5c4",
+  "i0h0",
+  "i9i8",
+  "a0b0",
+  "i8d8",
+  "e2e6",
+  "d9e8",
+  "e6i6",
+  "h9i7",
+  "d0e1",
+  "b9a7",
+  "h0h4",
+  "g6g5",
+  "h4c4",
+  "d8d6",
+  "i6i4",
+  "a7c6",
+  "c4e4",
+  "a9b9",
+  "g0e2",
+  "i7h5",
+  "i4h4",
+  "d6d1",
+  "b2b7",
+  "b9d9",
+  "b7b9",
+  "d9d6",
+  "b9a9",
+  "e9d9",
+  "h4h7",
+  "c7h7",
+  "a2c3",
+  "d1c1",
+  "c3a2",
+  "h5g3",
+  "e4h4",
+  "c1c2",
+  "h4h7",
+  "d6d1",
+  "h7h6",
+  "g3e2",
+  "g2h0",
+  "c6b4",
+  "a9f9",
+  "e8f9",
+  "h6f6",
+  "f9e8",
+  "e1d2",
+  "d1d0",
+  "e0e1",
+  "c2d2",
+  "h0f1",
+  "e2g1",
+  "a2c3",
+  "d2d1",
+  "c3d1",
+  "b4c2",
+  "e1e2",
+  "d0e0"
+ ],
+ "sources": [
+  {
+   "site": "dpxq.com",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván dpxq.com, bản sao trong qp-corpus, ván số 80894.",
+   "moves": "c3c4b7c7h2e2c9e7h0g2c6c5b0a2c5c4i0h0i9i8a0b0i8d8e2e6d9e8e6i6h9i7d0e1b9a7h0h4g6g5h4c4d8d6i6i4a7c6c4e4a9b9g0e2i7h5i4h4d6d1b2b7b9d9b7b9d9d6b9a9e9d9h4h7c7h7a2c3d1c1c3a2h5g3e4h4c1c2h4h7d6d1h7h6g3e2g2h0c6b4a9f9e8f9h6f6f9e8e1d2d1d0e0e1c2d2h0f1e2g1a2c3d2d1c3d1b4c2e1e2d0e0",
+   "ends_at": 66,
+   "result": "0-1"
+  },
+  {
+   "site": "vietcotuong.com",
+   "url": "https://github.com/chasoft/community-xiangqi-games-database",
+   "note": "Kho cộng đồng vietcotuong.com trên GitHub: tournaments/2010年-淮阴-韩信杯-国际名人赛-决赛/五六名慢棋决赛-黑龙江赵国荣-负-越南赖理兄",
+   "moves": "c3c4b7c7h2e2c9e7h0g2c6c5b0a2c5c4i0h0i9i8a0b0i8d8e2e6d9e8e6i6h9i7d0e1b9a7h0h4g6g5h4c4d8d6i6i4a7c6c4e4a9b9g0e2i7h5i4h4d6d1b2b7b9d9b7b9d9d6b9a9e9d9h4h7c7h7a2c3d1c1c3a2h5g3e4h4c1c2h4h7d6d1h7h6g3e2g2h0c6b4a9f9e8f9h6f6f9e8e1d2d1d0e0e1c2d2h0f1e2g1a2c3d2d1c3d1b4c2e1e2d0e0",
+   "ends_at": 66,
+   "result": "0-1"
+  }
+ ],
+ "context": [
+  {
+   "text": "Đây là ván tranh hạng 5 và hạng 6, đấu ngày cuối giải 30 tháng 5 năm 2010.",
+   "url": "https://github.com/chasoft/community-xiangqi-games-database"
+  },
+  {
+   "text": "Triệu Quốc Vinh vô địch cá nhân toàn quốc các năm 1990, 1992, 1995 và 2008.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人锦标赛"
+  },
+  {
+   "text": "Triệu Quốc Vinh vô địch thế giới năm 1991.",
+   "url": "https://zh.wikipedia.org/wiki/世界象棋锦标赛"
+  },
+  {
+   "text": "Lại Lý Huynh sinh năm 1990.",
+   "url": "https://mistboard.com/players/lai-ly-huynh"
+  },
+  {
+   "text": "Lại Lý Huynh lần đầu vô địch quốc gia Việt Nam vào năm 2013.",
+   "url": "https://vi.wikipedia.org/wiki/Giải_vô_địch_cờ_tướng_Việt_Nam"
+  },
+  {
+   "text": "Lại Lý Huynh vô địch thế giới năm 2025.",
+   "url": "https://zh.wikipedia.org/wiki/世界象棋锦标赛"
+  }
+ ],
+ "notes": [
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Hai trang trùng từng nước; không loại trừ khả năng cùng một gốc xa."
+ ]
+}

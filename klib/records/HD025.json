@@ -1,0 +1,136 @@
+{
+ "id": "HD025",
+ "red": {
+  "name": "Triệu Quốc Vinh",
+  "zh": "赵国荣",
+  "team": "Hắc Long Giang"
+ },
+ "black": {
+  "name": "Tôn Dũng Chinh",
+  "zh": "孙勇征",
+  "team": "Thượng Hải"
+ },
+ "event": "Giải cá nhân toàn quốc Trung Quốc 1999",
+ "event_zh": "1999年全国象棋个人赛",
+ "year": 1999,
+ "date": "1999-11-17",
+ "place": "Trấn Giang, Giang Tô",
+ "round": "11",
+ "result": "0-1",
+ "moves": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "i9h9",
+  "i0h0",
+  "b9c7",
+  "b0a2",
+  "g6g5",
+  "b2c2",
+  "a9b9",
+  "a0b0",
+  "b7b3",
+  "h0h4",
+  "h7i7",
+  "h4f4",
+  "h9h8",
+  "a3a4",
+  "h8b8",
+  "g3g4",
+  "g5g4",
+  "f4g4",
+  "g7h5",
+  "g4g9",
+  "i7g7",
+  "g0i2",
+  "b8h8",
+  "b0b1",
+  "b3e3",
+  "g2e3",
+  "b9b1",
+  "e3d5",
+  "c7e8",
+  "d0e1",
+  "b1b7",
+  "e2e3",
+  "h5g3",
+  "i2g4",
+  "e6e5",
+  "c2f2",
+  "h8h6",
+  "g9i9",
+  "g7g5",
+  "a2b4",
+  "g5i5",
+  "i9g9",
+  "h6d6",
+  "g9g5",
+  "e5e4",
+  "e3d3",
+  "d6e6",
+  "f2b2",
+  "b7f7",
+  "d5b6",
+  "e8d6",
+  "i3i4",
+  "e4f4",
+  "i4i5",
+  "f4g4",
+  "g5d5",
+  "f7f0",
+  "e0f0",
+  "g3h1",
+  "f0e0",
+  "h1f2",
+  "e0d0",
+  "e6e1"
+ ],
+ "sources": [
+  {
+   "site": "dpxq.com",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván dpxq.com, bản sao trong qp-corpus, ván số 25792.",
+   "moves": "h2e2h9g7h0g2i9h9i0h0b9c7b0a2g6g5b2c2a9b9a0b0b7b3h0h4h7i7h4f4h9h8a3a4h8b8g3g4g5g4f4g4g7h5g4g9i7g7g0i2b8h8b0b1b3e3g2e3b9b1e3d5c7e8d0e1b1b7e2e3h5g3i2g4e6e5c2f2h8h6g9i9g7g5a2b4g5i5i9g9h6d6g9g5e5e4e3d3d6e6f2b2b7f7d5b6e8d6i3i4e4f4i4i5f4g4g5d5f7f0e0f0g3h1f0e0h1f2e0d0e6e1",
+   "ends_at": 66,
+   "result": "0-1"
+  },
+  {
+   "site": "wxf-xiangqi.org",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván Liên đoàn Cờ tướng Thế giới, bản sao trong qp-corpus.",
+   "moves": "h2e2h9g7h0g2i9h9i0h0b9c7b0a2g6g5b2c2a9b9a0b0b7b3h0h4h7i7h4f4h9h8a3a4h8b8g3g4g5g4f4g4g7h5g4g9i7g7g0i2b8h8b0b1b3e3g2e3b9b1e3d5c7e8d0e1b1b7e2e3h5g3i2g4e6e5c2f2h8h6g9i9g7g5a2b4g5i5i9g9h6d6g9g5e5e4e3d3d6e6f2b2b7f7d5b6e8d6i3i4e4f4i4i5f4g4g5d5f7f0e0f0g3h1f0e0h1f2e0d0e6e1",
+   "ends_at": 66,
+   "result": "0-1"
+  },
+  {
+   "site": "vietcotuong.com",
+   "url": "https://github.com/chasoft/community-xiangqi-games-database",
+   "note": "Kho cộng đồng vietcotuong.com trên GitHub: opening/五七炮对屏风-7-黑胜局/黑龙江-赵国荣-负-上海-孙勇征",
+   "moves": "h2e2h9g7h0g2i9h9i0h0b9c7b0a2g6g5b2c2a9b9a0b0b7b3h0h4h7i7h4f4h9h8a3a4h8b8g3g4g5g4f4g4g7h5g4g9i7g7g0i2b8h8b0b1b3e3g2e3b9b1e3d5c7e8d0e1b1b7e2e3h5g3i2g4e6e5c2f2h8h6g9i9g7g5a2b4g5i5i9g9h6d6g9g5e5e4e3d3d6e6f2b2b7f7d5b6e8d6i3i4e4f4i4i5f4g4g5d5f7f0e0f0g3h1f0e0h1f2e0d0e6e1",
+   "ends_at": 66,
+   "result": "0-1"
+  }
+ ],
+ "context": [
+  {
+   "text": "Ván đấu ở vòng 11, ngày 17 tháng 11 năm 1999.",
+   "url": "https://github.com/chasoft/community-xiangqi-games-database"
+  },
+  {
+   "text": "Triệu Quốc Vinh vô địch cá nhân toàn quốc các năm 1990, 1992, 1995 và 2008.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人锦标赛"
+  },
+  {
+   "text": "Tôn Dũng Chinh vô địch cá nhân toàn quốc năm 2011.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人锦标赛"
+  },
+  {
+   "text": "Hiệp hội Cờ tướng Trung Quốc công bố ngày 12 tháng 1 năm 2025: Tôn Dũng Chinh bị cấm thi đấu 4 năm 3 tháng. Thông báo không nêu ván này.",
+   "url": "https://m.thepaper.cn/newsDetail_forward_29909706"
+  }
+ ],
+ "notes": [
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Hai trang trùng từng nước; không loại trừ khả năng cùng một gốc xa."
+ ]
+}

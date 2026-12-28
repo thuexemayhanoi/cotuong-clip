@@ -1,0 +1,163 @@
+{
+ "code": "HD018",
+ "source": "history/HD018",
+ "history": "HD018",
+ "brand": "Kỳ Đài Phong Vân",
+ "title": "Vòng cuối ở Kuching",
+ "opening": "",
+ "seconds": [
+  900,
+  1500
+ ],
+ "chapters": {
+  "0": "Ván cờ có thật",
+  "1": "Phi Tượng mở màn",
+  "15": "Tốt chạm Tốt",
+  "23": "Mã Đỏ vượt sông",
+  "29": "Đổi hết Xe",
+  "41": "Tàn cuộc bốn Pháo",
+  "57": "Pháo Đỏ vào giữa",
+  "73": "Mã Đỏ vây cung",
+  "85": "Pháo Đỏ ăn Tượng",
+  "97": "Tốt Đỏ đi xa",
+  "113": "Bớt quân dần dần",
+  "126": "Hai lần sơ sẩy",
+  "139": "Ngôi vô địch"
+ },
+ "windows": [
+  [
+   15,
+   16
+  ],
+  [
+   21,
+   23
+  ],
+  [
+   28,
+   32
+  ],
+  [
+   46,
+   48
+  ],
+  [
+   92,
+   96
+  ],
+  [
+   135,
+   137
+  ]
+ ],
+ "branches": {
+  "22": {
+   "line": [
+    "g6g5",
+    "b9b7"
+   ],
+   "text": [
+    "Nếu Đen chưa ăn lại mà đi Tốt 7 tiến 1.",
+    "Đỏ đáp Xe 8 thoái 2, Xe Đỏ rút ra, và Đen mất trắng một Xe."
+   ],
+   "back": "Ván thật, Mã Đen lùi về ăn lại ngay."
+  },
+  "67": {
+   "line": [
+    "g4h6",
+    "f7f8"
+   ],
+   "text": [
+    "Phương án mạnh hơn của Đỏ là Mã 3 tiến 2, Mã sang sông đánh luôn.",
+    "Đen đáp Pháo 6 thoái 1, Pháo lùi về giữ, và Đỏ vẫn hơn rõ."
+   ],
+   "back": "Ván thật, Tốt Đỏ bước sang nhường đường cho Pháo."
+  },
+  "70": {
+   "line": [
+    "f3d4",
+    "g4h6"
+   ],
+   "text": [
+    "Máy thử Mã 6 thoái 4, Đen gọi Mã về nhà trước.",
+    "Đỏ đáp Mã 3 tiến 2, Đỏ hơn nhưng Đen còn đủ người gác."
+   ],
+   "back": "Ván thật, Đen kéo Pháo về."
+  },
+  "86": {
+   "line": [
+    "e9e8",
+    "g8f6"
+   ],
+   "text": [
+    "Nếu Tướng Đen bước lên bằng Tướng 5 tiến 1.",
+    "Đỏ đáp Mã 3 thoái 4, và cung Đen tan rất nhanh."
+   ],
+   "back": "Ván thật, chiếc Sĩ còn lại lên che, chắc hơn nhiều."
+  },
+  "96": {
+   "line": [
+    "f8e8",
+    "d7b6"
+   ],
+   "text": [
+    "Nếu Đen quên con Tốt mà đi Pháo 6 bình 5.",
+    "Đỏ đáp Mã 6 thoái 8, Đỏ còn nguyên hai Tốt, thắng thế rõ rệt."
+   ],
+   "back": "Ván thật, Pháo Đen ăn ngay con Tốt ấy."
+  },
+  "126": {
+   "line": [
+    "c5e7",
+    "a8b8"
+   ],
+   "text": [
+    "Theo máy, Đen giữ được bằng Tượng 3 thoái 5, Tượng về lại hàng giữa.",
+    "Đỏ đáp Pháo 9 bình 8, Đỏ chỉ hơn một chút, ván cờ còn dài."
+   ],
+   "back": "Ván thật, Mã Đen lùi về, và cửa sau hé mở."
+  },
+  "131": {
+   "line": [
+    "a8a1",
+    "d7e7"
+   ],
+   "text": [
+    "Phương án của máy là Pháo 9 thoái 7, Pháo Đỏ quay về thủ trước.",
+    "Đen đáp Pháo 4 bình 5, và phần hơn vẫn nằm trọn bên Đỏ."
+   ],
+   "back": "Ván thật, Mã Đỏ lùi sớm một nhịp."
+  },
+  "134": {
+   "line": [
+    "e7a7",
+    "f0e1"
+   ],
+   "text": [
+    "Đen còn có Pháo 5 bình 1, Pháo chạy hẳn ra biên.",
+    "Đỏ đáp Sĩ sau tiến 5, Đỏ vẫn phải kiên nhẫn đi tìm đường thắng."
+   ],
+   "back": "Ván thật, Pháo Đen chỉ nhích lên một ô."
+  },
+  "137": {
+   "line": [
+    "f6e4",
+    "c5a7"
+   ],
+   "text": [
+    "Nếu Đỏ ham ăn Mã bằng Mã 4 thoái 5.",
+    "Đen đáp Tượng 3 thoái 1, và ván cờ trở về gần như hòa."
+   ],
+   "back": "Ván thật, Mã Đỏ vào chiếu, giữ nguyên thế thắng."
+  }
+ },
+ "pauses": {
+  "21": 8,
+  "41": 8,
+  "85": 8,
+  "126": 8,
+  "135": 8
+ },
+ "engine_panel": true,
+ "whole_film": true
+}

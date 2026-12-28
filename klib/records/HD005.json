@@ -1,0 +1,102 @@
+{
+ "id": "HD005",
+ "red": {
+  "name": "Tào Nham Lỗi",
+  "zh": "曹岩磊",
+  "team": "Trung Quốc"
+ },
+ "black": {
+  "name": "Lại Lý Huynh",
+  "zh": "赖理兄",
+  "team": "Việt Nam"
+ },
+ "event": "Trận mười ván Cúp Xuân Khâu Đại Diệp",
+ "event_zh": "2026年春丘大叶杯象棋大师十番棋战",
+ "year": 2026,
+ "date": "2026-01-05",
+ "place": "Trịnh Châu",
+ "round": null,
+ "result": "0-1",
+ "moves": [
+  "b0c2",
+  "c6c5",
+  "b2a2",
+  "b9c7",
+  "a0b0",
+  "a9b9",
+  "g3g4",
+  "b7b3",
+  "h2h4",
+  "h9g7",
+  "h0g2",
+  "g9e7",
+  "c3c4",
+  "g6g5",
+  "g4g5",
+  "c5c4",
+  "g5g6",
+  "h7h5",
+  "c0e2",
+  "c4c3",
+  "g6g7",
+  "i9g9",
+  "h4h3",
+  "c7d5",
+  "i0i1",
+  "g9g7",
+  "i1d1",
+  "b9b5",
+  "c2e1",
+  "g7g3",
+  "h3h1",
+  "d5f4",
+  "d1d4",
+  "f4h3",
+  "h1f1",
+  "b5f5"
+ ],
+ "sources": [
+  {
+   "site": "xiangqiqipu.com",
+   "url": "https://www.xiangqiqipu.com/Category/View-45287.html",
+   "note": "Đọc ngày 28/12/2026, đủ nước và kết quả.",
+   "moves": "b0c2c6c5b2a2b9c7a0b0a9b9g3g4b7b3h2h4h9g7h0g2g9e7c3c4g6g5g4g5c5c4g5g6h7h5c0e2c4c3g6g7i9g9h4h3c7d5i0i1g9g7i1d1b9b5c2e1g7g3h3h1d5f4d1d4f4h3h1f1b5f5",
+   "ends_at": 36,
+   "result": "0-1"
+  },
+  {
+   "site": "dpxq.com",
+   "url": "https://mistboard.com/study/lFuIFiQp/Yy4o37SW",
+   "note": "Dữ liệu dpxq.com hiển thị trên mistboard.com, đọc ngày 28/12/2026.",
+   "moves": "b0c2c6c5b2a2b9c7a0b0a9b9g3g4b7b3h2h4h9g7h0g2g9e7c3c4g6g5g4g5c5c4g5g6h7h5c0e2c4c3g6g7i9g9h4h3c7d5i0i1g9g7i1d1b9b5c2e1g7g3h3h1d5f4d1d4f4h3h1f1b5f5",
+   "ends_at": 36,
+   "result": "0-1"
+  }
+ ],
+ "context": [
+  {
+   "text": "Đây là ván 8 trong trận đấu 10 ván, ngày 5 tháng 1 năm 2026.",
+   "url": "https://mistboard.com/broadcast/xiangqi/2026-chunqiu-dayie-ten-game-match"
+  },
+  {
+   "text": "Trước ván này trận đấu có 5 ván hòa và Tào Nham Lỗi thắng 2 ván, là ván 4 và ván 7.",
+   "url": "https://mistboard.com/players/lai-ly-huynh"
+  },
+  {
+   "text": "Đây là ván thắng duy nhất của Lại Lý Huynh trong trận; chung cuộc Tào Nham Lỗi thắng 3 ván, hai bên hòa 6 ván.",
+   "url": "https://mistboard.com/players/lai-ly-huynh"
+  },
+  {
+   "text": "Trận đấu mở hơn ba tháng sau khi Lại Lý Huynh vô địch thế giới 2025.",
+   "url": "https://mistboard.com/zh-hans/blog/lai-ly-huynh"
+  },
+  {
+   "text": "Hiệp hội Cờ tướng Trung Quốc công bố ngày 12 tháng 1 năm 2025: Tào Nham Lỗi bị khiển trách. Thông báo không nêu ván này.",
+   "url": "https://m.thepaper.cn/newsDetail_forward_29909706"
+  }
+ ],
+ "notes": [
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Hai trang trùng từng nước; không loại trừ khả năng cùng một gốc xa."
+ ]
+}

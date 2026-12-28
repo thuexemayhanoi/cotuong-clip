@@ -1,0 +1,119 @@
+{
+ "id": "HD003",
+ "red": {
+  "name": "Trịnh Duy Đồng",
+  "zh": "郑惟桐",
+  "team": "Trung Quốc"
+ },
+ "black": {
+  "name": "Vương Thiên Nhất",
+  "zh": "王天一",
+  "team": "Trung Quốc"
+ },
+ "event": "Chung kết Cúp Bích Quế Viên lần 10",
+ "event_zh": "2021年第10届碧桂园杯全国象棋冠军邀请赛决赛",
+ "year": 2021,
+ "date": null,
+ "place": null,
+ "round": null,
+ "result": "1-0",
+ "moves": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "i9h9",
+  "i0h0",
+  "g6g5",
+  "h0h6",
+  "b9c7",
+  "c3c4",
+  "g7f5",
+  "b0c2",
+  "a9a8",
+  "h6f6",
+  "f5g3",
+  "c2d4",
+  "h9h8",
+  "d0e1",
+  "a8f8",
+  "f6h6",
+  "h7e7",
+  "h6g6",
+  "h8g8",
+  "g6g8",
+  "f8g8",
+  "b2c2",
+  "g8d8",
+  "d4c6",
+  "d8d6",
+  "a0b0",
+  "g5g4",
+  "c4c5",
+  "e7g7",
+  "b0b4",
+  "d6d3",
+  "c2c4",
+  "d3c3",
+  "c0a2",
+  "g4f4",
+  "c5d5",
+  "g7g2",
+  "e2e6",
+  "b7a7",
+  "e6e5",
+  "a7a3",
+  "e3e4",
+  "a3a5",
+  "c6e7",
+  "d9e8",
+  "e7c8",
+  "e9d9",
+  "c4d4",
+  "e8d7",
+  "d5c5",
+  "c7d5",
+  "b4b7",
+  "f9e8",
+  "e5e6"
+ ],
+ "sources": [
+  {
+   "site": "xiangqiqipu.com",
+   "url": "https://www.xiangqiqipu.com/Category/View-31857.html",
+   "note": "Đọc ngày 28/12/2026, đủ nước và kết quả.",
+   "moves": "h2e2h9g7h0g2i9h9i0h0g6g5h0h6b9c7c3c4g7f5b0c2a9a8h6f6f5g3c2d4h9h8d0e1a8f8f6h6h7e7h6g6h8g8g6g8f8g8b2c2g8d8d4c6d8d6a0b0g5g4c4c5e7g7b0b4d6d3c2c4d3c3c0a2g4f4c5d5g7g2e2e6b7a7e6e5a7a3e3e4a3a5c6e7d9e8e7c8e9d9c4d4e8d7d5c5c7d5b4b7f9e8e5e6",
+   "ends_at": 57,
+   "result": "1-0"
+  },
+  {
+   "site": "xiangqimates.com",
+   "url": "http://xiangqimates.com/2021/12/15/2112151/",
+   "note": "Bài báo tiếng Nhật chép đủ kỳ phổ, đọc ngày 28/12/2026.",
+   "moves": "h2e2h9g7h0g2i9h9i0h0g6g5h0h6b9c7c3c4g7f5b0c2a9a8h6f6f5g3c2d4h9h8d0e1a8f8f6h6h7e7h6g6h8g8g6g8f8g8b2c2g8d8d4c6d8d6a0b0g5g4c4c5e7g7b0b4d6d3c2c4d3c3c0a2g4f4c5d5g7g2e2e6b7a7e6e5a7a3e3e4a3a5c6e7d9e8e7c8e9d9c4d4e8d7d5c5c7d5b4b7f9e8e5e6",
+   "ends_at": 57,
+   "result": "1-0"
+  }
+ ],
+ "context": [
+  {
+   "text": "Đây là ván cờ nhanh của trận chung kết; thắng ván này Trịnh Duy Đồng đoạt cúp.",
+   "url": "http://xiangqimates.com/2021/12/15/2112151/"
+  },
+  {
+   "text": "Trịnh Duy Đồng vô địch cá nhân toàn quốc các năm 2014 và 2015; Vương Thiên Nhất vô địch các năm 2012, 2016, 2019 và 2023.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人锦标赛"
+  },
+  {
+   "text": "Hiệp hội Cờ tướng Trung Quốc công bố ngày 19 tháng 9 năm 2024: Vương Thiên Nhất bị cấm thi đấu suốt đời. Thông báo không nêu ván này.",
+   "url": "https://m.thepaper.cn/newsdetail_forward_28787795"
+  },
+  {
+   "text": "Hiệp hội Cờ tướng Trung Quốc công bố ngày 12 tháng 1 năm 2025: Trịnh Duy Đồng bị cấm thi đấu suốt đời. Thông báo không nêu ván này.",
+   "url": "https://m.thepaper.cn/newsDetail_forward_29909706"
+  }
+ ],
+ "notes": [
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Hai trang trùng từng nước; không loại trừ khả năng cùng một gốc xa."
+ ]
+}

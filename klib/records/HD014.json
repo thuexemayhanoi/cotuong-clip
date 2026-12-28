@@ -1,0 +1,127 @@
+{
+ "id": "HD014",
+ "red": {
+  "name": "Hứa Ngân Xuyên",
+  "zh": "许银川",
+  "team": "Trung Quốc"
+ },
+ "black": {
+  "name": "Nguyễn Thành Bảo",
+  "zh": "阮成保",
+  "team": "Việt Nam"
+ },
+ "event": "Giải vô địch thế giới lần 10",
+ "event_zh": "2007年第10届世界象棋锦标赛",
+ "year": 2007,
+ "date": "2007-10-17",
+ "place": "Ma Cao",
+ "round": "2",
+ "result": "1-0",
+ "moves": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "i9h9",
+  "i0h0",
+  "b9c7",
+  "b0a2",
+  "c6c5",
+  "b2c2",
+  "c7b5",
+  "h0h6",
+  "g9e7",
+  "a0a1",
+  "a9a8",
+  "a1f1",
+  "a8d8",
+  "g3g4",
+  "d8d2",
+  "c2c1",
+  "d2b2",
+  "g2f4",
+  "b5c3",
+  "e2g2",
+  "c3a2",
+  "g2a2",
+  "h7h8",
+  "f4g6",
+  "h8a8",
+  "h6h9",
+  "g7h9",
+  "f1d1",
+  "a8g8",
+  "a2a6",
+  "h9g7",
+  "g6i7",
+  "g8g4",
+  "d1d8",
+  "b2c2",
+  "a6c6",
+  "c2b2",
+  "g0e2",
+  "g4g3",
+  "c6a6",
+  "b2c2",
+  "c1g1",
+  "f9e8",
+  "d8d6",
+  "b7b0",
+  "a6e6",
+  "g7e6",
+  "i7g8",
+  "e9f9",
+  "d6e6",
+  "c2e2",
+  "f0e1",
+  "f9f8",
+  "g1f1",
+  "e2g2",
+  "e6f6",
+  "e8f7",
+  "f6g6"
+ ],
+ "sources": [
+  {
+   "site": "dpxq.com",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván dpxq.com, bản sao trong qp-corpus, ván số 25225.",
+   "moves": "h2e2h9g7h0g2i9h9i0h0b9c7b0a2c6c5b2c2c7b5h0h6g9e7a0a1a9a8a1f1a8d8g3g4d8d2c2c1d2b2g2f4b5c3e2g2c3a2g2a2h7h8f4g6h8a8h6h9g7h9f1d1a8g8a2a6h9g7g6i7g8g4d1d8b2c2a6c6c2b2g0e2g4g3c6a6b2c2c1g1f9e8d8d6b7b0a6e6g7e6i7g8e9f9d6e6c2e2f0e1f9f8g1f1e2g2e6f6e8f7f6g6",
+   "ends_at": 61,
+   "result": "1-0"
+  },
+  {
+   "site": "wxf-xiangqi.org",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván Liên đoàn Cờ tướng Thế giới, bản sao trong qp-corpus.",
+   "moves": "h2e2h9g7h0g2i9h9i0h0b9c7b0a2c6c5b2c2c7b5h0h6g9e7a0a1a9a8a1f1a8d8g3g4d8d2c2c1d2b2g2f4b5c3e2g2c3a2g2a2h7h8f4g6h8a8h6h9g7h9f1d1a8g8a2a6h9g7g6i7g8g4d1d8b2c2a6c6c2b2g0e2g4g3c6a6b2c2c1g1f9e8d8d6b7b0a6e6g7e6i7g8e9f9d6e6c2e2f0e1f9f8g1f1e2g2e6f6e8f7f6g6",
+   "ends_at": 61,
+   "result": "1-0"
+  },
+  {
+   "site": "vietcotuong.com",
+   "url": "https://github.com/chasoft/community-xiangqi-games-database",
+   "note": "Kho cộng đồng vietcotuong.com trên GitHub: tournaments/2007年-第10届世界象棋锦标赛-(230局)/中国-许银川-胜-越南-阮成保",
+   "moves": "h2e2h9g7h0g2i9h9i0h0b9c7b0a2c6c5b2c2c7b5h0h6g9e7a0a1a9a8a1f1a8d8g3g4d8d2c2c1d2b2g2f4b5c3e2g2c3a2g2a2h7h8f4g6h8a8h6h9g7h9f1d1a8g8a2a6h9g7g6i7g8g4d1d8b2c2a6c6c2b2g0e2g4g3c6a6b2c2c1g1f9e8d8d6b7b0a6e6g7e6i7g8e9f9d6e6c2e2f0e1f9f8g1f1e2g2e6f6e8f7f6g6",
+   "ends_at": 61,
+   "result": "1-0"
+  }
+ ],
+ "context": [
+  {
+   "text": "Hứa Ngân Xuyên vô địch giải này.",
+   "url": "https://zh.wikipedia.org/wiki/世界象棋锦标赛"
+  },
+  {
+   "text": "Hứa Ngân Xuyên vô địch thế giới các năm 1999, 2003 và 2007.",
+   "url": "https://zh.wikipedia.org/wiki/世界象棋锦标赛"
+  },
+  {
+   "text": "Nguyễn Thành Bảo vô địch quốc gia Việt Nam năm 2007.",
+   "url": "https://vi.wikipedia.org/wiki/Giải_vô_địch_cờ_tướng_Việt_Nam"
+  }
+ ],
+ "notes": [
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Hai trang trùng từng nước; không loại trừ khả năng cùng một gốc xa."
+ ]
+}

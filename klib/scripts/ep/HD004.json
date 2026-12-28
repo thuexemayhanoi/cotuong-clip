@@ -1,0 +1,175 @@
+{
+ "code": "HD004",
+ "source": "history/HD004",
+ "history": "HD004",
+ "brand": "Kỳ Đài Phong Vân",
+ "title": "Ba tiếng ở Houston",
+ "opening": "",
+ "seconds": [
+  900,
+  1500
+ ],
+ "chapters": {
+  "0": "Ván cờ có thật",
+  "1": "Pháo đầu gặp đôi Mã",
+  "14": "Mã Đen ăn Tốt",
+  "23": "Bốn mũi giằng co",
+  "39": "Đổi Mã lấy Mã",
+  "52": "Đổi quân liên hoàn",
+  "69": "Đỏ hơn một Mã",
+  "79": "Tốt Đỏ phá Tượng",
+  "94": "Mưa đòn trước cung",
+  "107": "Xe Mã vây thành",
+  "125": "Lời mời đổi Xe",
+  "142": "Cơ hội vàng",
+  "163": "Đi tìm đường thắng",
+  "206": "Hòa cờ"
+ },
+ "windows": [
+  [
+   21,
+   25
+  ],
+  [
+   39,
+   41
+  ],
+  [
+   52,
+   55
+  ],
+  [
+   79,
+   83
+  ],
+  [
+   94,
+   98
+  ],
+  [
+   126,
+   127
+  ]
+ ],
+ "branches": {
+  "22": {
+   "line": [
+    "h8h9",
+    "e2g4"
+   ],
+   "text": [
+    "Nếu Đen không ăn lại mà đi Xe 8 thoái 1.",
+    "Đỏ đáp Tượng 5 tiến 3, Đen mất trắng một Xe, ván cờ coi như xong."
+   ],
+   "back": "Ván thật, Xe Đen ăn lại ngay."
+  },
+  "25": {
+   "line": [
+    "d4f3",
+    "f4f3"
+   ],
+   "text": [
+    "Nếu Đỏ rút về bằng Mã 6 thoái 4.",
+    "Đen đáp Xe 6 tiến 1, Mã Đỏ mắc kẹt và Đen hơn hẳn."
+   ],
+   "back": "Ván thật, Mã Đỏ tiến lên ăn Tốt, vừa thoát vừa có quân."
+  },
+  "44": {
+   "line": [
+    "g8c8",
+    "d3g3"
+   ],
+   "text": [
+    "Theo máy, Đen nên đổi Pháo bằng Pháo sau bình 3.",
+    "Đỏ đáp Pháo 6 bình 3, Đỏ vẫn hơn nhưng Đen còn chống được."
+   ],
+   "back": "Ván thật, Đen lùi Sĩ, và mở ra một cơ hội cho Đỏ."
+  },
+  "59": {
+   "line": [
+    "e2g4",
+    "f4g4"
+   ],
+   "text": [
+    "Nếu Đỏ nhảy Tượng bằng Tượng 5 tiến 3 thay vì bước Tướng.",
+    "Đen đáp Xe 6 bình 7, và người thắng thế lại là Đen."
+   ],
+   "back": "Ván thật, Tướng Đỏ bước sang bên, đúng một nước duy nhất."
+  },
+  "96": {
+   "line": [
+    "e8f7",
+    "d0d1"
+   ],
+   "text": [
+    "Nếu Đen che Sĩ bằng Sĩ 5 tiến 6 thay vì đánh tiếp.",
+    "Đỏ đáp Tướng 6 tiến 1, Đen không còn gì để chống."
+   ],
+   "back": "Ván thật, Xe Đen ăn Sĩ, tìm đường sống ngay trước cung."
+  },
+  "127": {
+   "line": [
+    "f5g5",
+    "h7h0"
+   ],
+   "text": [
+    "Nếu Đỏ ham Tốt mà đi Tốt 4 bình 3.",
+    "Đen đáp Xe 8 tiến 7, Xe Đen thoát ra, và Đỏ thua ngược."
+   ],
+   "back": "Ván thật, Mã Đỏ ăn lại Xe cho sòng phẳng."
+  },
+  "143": {
+   "line": [
+    "e0e1",
+    "e8f7"
+   ],
+   "text": [
+    "Phương án mạnh nhất của Đỏ là Tướng 5 tiến 1, bước Tướng một ô.",
+    "Đen đáp Sĩ 5 tiến 6, và Đỏ thắng thế rõ rệt."
+   ],
+   "back": "Ván thật, Mã Đỏ lùi về đuổi Tốt."
+  },
+  "146": {
+   "line": [
+    "c9e7",
+    "g6e7"
+   ],
+   "text": [
+    "Nếu Đen kéo Tượng bằng Tượng 3 tiến 5.",
+    "Đỏ đáp Mã 3 tiến 5, Đen sẽ mất hết đường giữ."
+   ],
+   "back": "Ván thật, Tướng Đen chui vào giữa, đúng lúc."
+  },
+  "164": {
+   "line": [
+    "a3a2",
+    "c9a8"
+   ],
+   "text": [
+    "Nếu Đen thúc Tốt bằng Tốt 1 tiến 1.",
+    "Đỏ đáp Mã 7 thoái 9, bắt gọn con Tốt cuối và thắng dễ."
+   ],
+   "back": "Ván thật, Tốt Đen bước ngang, giữ được mạng."
+  },
+  "188": {
+   "line": [
+    "c3c2",
+    "d0d1"
+   ],
+   "text": [
+    "Nếu Tốt Đen liều xuống bằng Tốt 3 tiến 1.",
+    "Đỏ đáp Tướng 6 tiến 1, và cung Đen không còn ai cứu."
+   ],
+   "back": "Ván thật, Tốt Đen bước ngang thêm lần nữa."
+  }
+ },
+ "pauses": {
+  "14": 8,
+  "41": 8,
+  "94": 8,
+  "126": 8,
+  "143": 8
+ },
+ "engine_panel": true,
+ "whole_film": true
+}

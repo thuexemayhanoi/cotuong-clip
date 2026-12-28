@@ -1,0 +1,139 @@
+{
+ "id": "HD017",
+ "red": {
+  "name": "Hứa Ngân Xuyên",
+  "zh": "许银川",
+  "team": "Quảng Đông"
+ },
+ "black": {
+  "name": "Diêm Văn Thanh",
+  "zh": "阎文清",
+  "team": "Hà Bắc"
+ },
+ "event": "Giải vô địch thế giới lần 6",
+ "event_zh": "1999年第06届世界象棋锦标赛",
+ "year": 1999,
+ "date": "1999-11-01",
+ "place": "Thượng Hải",
+ "round": null,
+ "result": "1-0",
+ "moves": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "i9h9",
+  "i0h0",
+  "g6g5",
+  "h0h6",
+  "b9c7",
+  "b0c2",
+  "c6c5",
+  "a0a1",
+  "b7b6",
+  "h6h4",
+  "c9e7",
+  "c3c4",
+  "h7h5",
+  "a1d1",
+  "d9e8",
+  "d1d8",
+  "a9c9",
+  "g3g4",
+  "b6b5",
+  "g2f4",
+  "c5c4",
+  "g4g5",
+  "e7g5",
+  "f4h5",
+  "c4c3",
+  "h4c4",
+  "h9h5",
+  "c4c3",
+  "g5e7",
+  "c3c4",
+  "b5c5",
+  "c2b4",
+  "h5g5",
+  "b4c6",
+  "c9d9",
+  "d8d9",
+  "e8d9",
+  "e3e4",
+  "g5d5",
+  "d0e1",
+  "f9e8",
+  "c0a2",
+  "g7f5",
+  "b2b5",
+  "d5d6",
+  "c4c5",
+  "f5d4",
+  "c5c4",
+  "d4c6",
+  "e2c2",
+  "d6d5",
+  "c4c6",
+  "d5b5",
+  "c2c7",
+  "b5b7",
+  "c6c3",
+  "i6i5",
+  "c7c4",
+  "b7b0",
+  "e1d0",
+  "b0b5",
+  "c3g3",
+  "e8f9",
+  "g3e3",
+  "d9e8",
+  "c4c2",
+  "a6a5",
+  "c2e2",
+  "b5b4",
+  "e4e5"
+ ],
+ "sources": [
+  {
+   "site": "dpxq.com",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván dpxq.com, bản sao trong qp-corpus, ván số 36088.",
+   "moves": "h2e2h9g7h0g2i9h9i0h0g6g5h0h6b9c7b0c2c6c5a0a1b7b6h6h4c9e7c3c4h7h5a1d1d9e8d1d8a9c9g3g4b6b5g2f4c5c4g4g5e7g5f4h5c4c3h4c4h9h5c4c3g5e7c3c4b5c5c2b4h5g5b4c6c9d9d8d9e8d9e3e4g5d5d0e1f9e8c0a2g7f5b2b5d5d6c4c5f5d4c5c4d4c6e2c2d6d5c4c6d5b5c2c7b5b7c6c3i6i5c7c4b7b0e1d0b0b5c3g3e8f9g3e3d9e8c4c2a6a5c2e2b5b4e4e5",
+   "ends_at": 73,
+   "result": "1-0"
+  },
+  {
+   "site": "wxf-xiangqi.org",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván Liên đoàn Cờ tướng Thế giới, bản sao trong qp-corpus.",
+   "moves": "h2e2h9g7h0g2i9h9i0h0g6g5h0h6b9c7b0c2c6c5a0a1b7b6h6h4c9e7c3c4h7h5a1d1d9e8d1d8a9c9g3g4b6b5g2f4c5c4g4g5e7g5f4h5c4c3h4c4h9h5c4c3g5e7c3c4b5c5c2b4h5g5b4c6c9d9d8d9e8d9e3e4g5d5d0e1f9e8c0a2g7f5b2b5d5d6c4c5f5d4c5c4d4c6e2c2d6d5c4c6d5b5c2c7b5b7c6c3i6i5c7c4b7b0e1d0b0b5c3g3e8f9g3e3d9e8c4c2a6a5c2e2b5b4e4e5",
+   "ends_at": 73,
+   "result": "1-0"
+  },
+  {
+   "site": "vietcotuong.com",
+   "url": "https://github.com/chasoft/community-xiangqi-games-database",
+   "note": "Kho cộng đồng vietcotuong.com trên GitHub: selected-games/93-Van-Co-Hay-Co-Binh-Luan/sg-20120510-1999wc-xu-yinchuan-w-yan-wenqing-c24",
+   "moves": "h2e2h9g7h0g2i9h9i0h0g6g5h0h6b9c7b0c2c6c5a0a1b7b6h6h4c9e7c3c4h7h5a1d1d9e8d1d8a9c9g3g4b6b5g2f4c5c4g4g5e7g5f4h5c4c3h4c4h9h5c4c3g5e7c3c4b5c5c2b4h5g5b4c6c9d9d8d9e8d9e3e4g5d5d0e1f9e8c0a2g7f5b2b5d5d6c4c5f5d4c5c4d4c6e2c2d6d5c4c6d5b5c2c7b5b7c6c3i6i5c7c4b7b0e1d0b0b5c3g3e8f9g3e3d9e8c4c2a6a5c2e2b5b4e4e5",
+   "ends_at": 73,
+   "result": "1-0"
+  }
+ ],
+ "context": [
+  {
+   "text": "Hứa Ngân Xuyên vô địch giải này, chức vô địch thế giới đầu tiên của anh.",
+   "url": "https://zh.wikipedia.org/wiki/世界象棋锦标赛"
+  },
+  {
+   "text": "Hứa Ngân Xuyên vô địch thế giới các năm 1999, 2003 và 2007.",
+   "url": "https://zh.wikipedia.org/wiki/世界象棋锦标赛"
+  },
+  {
+   "text": "Trước giải này các nhà vô địch thế giới là Lữ Khâm, Triệu Quốc Vinh và Từ Thiên Hồng.",
+   "url": "https://zh.wikipedia.org/wiki/世界象棋锦标赛"
+  }
+ ],
+ "notes": [
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Hai trang trùng từng nước; không loại trừ khả năng cùng một gốc xa."
+ ]
+}
