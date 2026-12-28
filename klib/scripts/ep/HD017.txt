@@ -34,6 +34,7 @@
 13|B|Nhường một bước mà không mất gì, vì Đen cũng phải tốn một nước Pháo để đuổi.
 14|A|Tượng 3 tiến 5, Đen lên Tượng giữa.
 14|A|Tượng lên thì con Tốt lộ ba có thêm quân đỡ, Đỏ mà đổi Tốt thì Tượng ăn lại được.
+14|B|Voi đen bước vào giữa sân, đứng im như một bức tường!
 15|A|Tốt 7 tiến 1, Đỏ thúc Tốt chạm mặt Tốt Đen, mở lối cho Mã.
 15|A|Hai Tốt đứng mặt đối mặt, ai ăn trước thì giúp bên kia mở lộ, nên chưa ai vội.
 16|A|Pháo 8 tiến 2, Pháo Đen lên hẳn bờ sông, đỡ Tốt và đối mặt Xe Đỏ.
@@ -109,6 +110,7 @@
 44|A|Sĩ 6 tiến 5, Đen lên Sĩ bên phải, và máy ghi là sai lầm.
 44|A|Phải lên chiếc Sĩ bên kia mới đúng, vì Sĩ này đi thì Tượng góc mất người giữ.
 44|B|Cùng là một cánh cửa, đóng nhầm bên thì gió vẫn lùa vào!
+44|A|Hai chiếc Sĩ nhìn giống nhau, mà chiếc nào ở lại góc mới là câu hỏi của cả hàng thủ.
 45|B|Tượng 7 tiến 9, Tượng Đỏ ra biên, bỏ lỡ một nhịp, máy cũng ghi là sai lầm.
 45|A|Nước mạnh là Tốt 5 tiến 1, thúc Tốt giữa sang ngay, còn nước này thì cho Đen thêm thời gian.
 45|B|Hai bên cùng đi chậm một nhịp, và người đi sau có cơ hội sửa lại.
@@ -159,6 +161,7 @@
 64|A|Xe 2 thoái 5, Xe Đen quay về hàng sông.
 64|B|Chiến xa đen ghé qua ngai vàng một thoáng, rồi lại phải quay về giữ cổng!
 65|A|Xe 7 bình 3, Xe Đỏ sang lộ khác, nhìn chiếc Tượng góc.
+65|B|Đỏ không đuổi Xe Đen, mà đi tìm chỗ yếu khác, vì hơn quân thì thời gian đứng về phía mình.
 66|A|Sĩ 5 thoái 6, Đen lùi Sĩ, giữ hàng đáy.
 67|B|Xe 3 bình 5, Xe Đỏ vào giữa, dù máy muốn lùi Pháo trước.
 67|A|Xe vào giữa vừa giữ được Tốt nhà, vừa ghim được Tốt Đen trước mặt.

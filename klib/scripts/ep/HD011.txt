@@ -50,6 +50,7 @@
 20|A|Tốt 7 tiến 1, Tốt Đen tiến lên khiêu khích, và máy ghi là sai lầm.
 20|A|Nước nên đi là Pháo 8 tiến 5, đưa Pháo sang sông gây rối, còn Tốt thì chưa vội.
 20|A|Con Tốt ấy bị cả Tốt lẫn Mã Đỏ cùng nhìn, đi lên là đi vào chỗ mất.
+20|B|Người lính đen bước lên một mình, sau lưng chưa có ai kịp theo!
 21|A|Tốt 3 tiến 1, Đỏ ăn luôn, và con Tốt Đỏ bây giờ đứng ngay bờ sông.
 21|A|Được một Tốt, mà lại mở được lộ cho Mã, Đỏ lãi cả hai đường.
 22|B|Mã 7 tiến 8, Mã Đen lao ra bờ sông, nhìn Tốt biên và chặn ngay trước Xe Đỏ.
@@ -94,6 +95,7 @@
 37|B|Máy khen, vì chỉ có nước này giữ được tất cả các quân đang bị dọa.
 38|C|Xe 4 bình 6! Xe Đen quét ngang, ăn một con Mã Đỏ!
 38|B|Nhưng Xe đứng đó thì đối mặt với Xe Đỏ, máy bảo nên lao xuống chứ đừng ăn.
+38|A|Hai chiếc Xe cùng đứng trên một hàng, ai ăn trước cũng phải tính xem bên kia còn gì để đòi.
 39|C|Xe 4 tiến 2! Xe Đỏ ăn luôn chiếc Xe ấy, không chần chừ!
 39|A|Đổi Mã lấy Xe là đổi rất lời, chỉ còn xem khẩu Pháo giữa có chạy kịp không.
 40|C|Xe 8 bình 5! Chiếc Xe Đen còn lại sang ngang, ăn khẩu Pháo Đỏ!
@@ -165,6 +167,7 @@
 70|B|Hai con ngựa đen thay nhau vồ, chiến xa đỏ vẫn chưa chịu rời giữa sân!
 71|B|Xe 5 tiến 1, Xe Đỏ lên một ô, thoát mũi Mã mà lại nhìn hai con Tốt và chiếc Sĩ.
 71|B|Đen có một nước chiếu. Quý vị cầm Đen, có đi ngay không?
+71|A|Xe giữ trung lộ thì Tướng Đen không dám về giữa, hàng thủ Đen cứ thế mà đứng lệch.
 72|A|Hỏa Ấn Trung Tâm, Pháo 4 bình 5, chiếu! Pháo Đen vào giữa.
 72|B|Máy muốn Mã 6 tiến 7, đưa Mã xuống sâu trước, vì chiếu sớm thì Đỏ chỉ việc che.
 73|A|Sĩ 4 tiến 5, Sĩ Đỏ lên che, máy khen là nước hay, vững như bàn thạch.

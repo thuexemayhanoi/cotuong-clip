@@ -34,13 +34,14 @@
 12|B|Khẩu Pháo ấy bị Xe Đỏ nhìn, nhưng Xe Đen phía sau cũng nhìn lại, ăn là đổi.
 12|B|Quý vị cầm Đỏ, nên đuổi khẩu Pháo ấy ngay hay lo việc khác?
 13|A|Xe 2 tiến 4, Xe Đỏ lên bờ sông, canh khẩu Pháo Đen còn lại.
+13|A|Xe đứng ở hàng này thì hai cánh nhà Đỏ đều có người trông, khẩu Pháo Đen hết đường đi ngang.
 14|B|Pháo 8 bình 9, Pháo ấy né ra biên, nhìn Tốt biên của Đỏ.
 14|A|Pháo ra biên thì Xe Đen có đường thẳng, hai Xe lại nhìn nhau trên một lộ.
 15|A|Xe 2 bình 4, Xe Đỏ sang lộ sườn, nhìn chiếc Sĩ Đen, tránh luôn việc đổi Xe.
 15|A|Đỏ đang nhỉnh hơn một chút, nên giữ Xe lại thì ván cờ còn nhiều chuyện để nói.
 15|B|Chiến xa đỏ bẻ lái sang bên, không muốn đụng đầu quá sớm!
 16|A|Xe 8 tiến 1, Xe Đen nhấc lên một ô, định chạy sang cánh kia.
-16|B|Hàng thấp này là lối đi vòng, chỉ một nhịp nữa là Xe có mặt ở cánh kia.
+16|A|Hàng thấp này là lối đi vòng, chỉ một nhịp nữa là Xe có mặt ở cánh kia.
 17|B|Tốt 9 tiến 1, Đỏ đẩy Tốt biên, cho con Mã nằm biên có lối thở.
 17|B|Tốt lên thì Mã biên có đường ra bờ sông, nhưng Đỏ cũng mất một nhịp ở chỗ khác.
 18|A|Xe 8 bình 2, Xe Đen chạy ngang, chồng hai Xe trên cùng một lộ.
@@ -54,11 +55,12 @@
 21|A|Máy khen là nước hay, Xe vừa thoát, vừa có quân, vừa có nhịp.
 22|A|Mã 7 tiến 8, Mã Đen nhảy ra bờ sông, bỏ ngỏ chiếc Tượng góc.
 22|B|Tượng góc của Đen không ai giữ. Quý vị cầm Đỏ, ăn ngay hay cho Mã đuổi trước?
+22|B|Đen đưa Mã ra đánh ngay, chấp nhận để hở một góc, đúng lối của người thích tấn công.
 23|C|Truy Ngà Tới Đáy! Xe 3 tiến 5, Xe Đỏ chạy hết lộ, ăn chiếc Tượng!
 23|B|Đỏ hơn một Tượng, nhưng Xe cũng đi rất xa nhà, đó là hai mặt của một nước cờ.
 23|B|Từ đáy bàn, Xe nhìn ngang sang chiếc Sĩ, nhưng phía sau lưng nó thì trống.
 24|B|Pháo 9 bình 7, Pháo Đen từ biên quay vào, chặn sau lưng Xe Đỏ và nhìn sang Tượng bên kia.
-24|B|Máy khen là nước hay, vì Xe Đỏ bây giờ bị cắt mất đường về.
+24|A|Máy khen là nước hay, vì Xe Đỏ bây giờ bị cắt mất đường về.
 24|B|Cỗ chiến xa vào kho lấy đồ, vừa quay ra thì cửa đã bị chặn!
 25|B|Tượng 3 tiến 1, Tượng Đỏ né ra biên, máy thì muốn đưa Xe chạy sang bên hơn.
 25|B|Xe Đỏ có thể ăn khẩu Pháo ấy, nhưng Mã Đen ở bờ sông sẽ ăn lại Xe, nên chưa ai vội.
@@ -70,6 +72,7 @@
 27|B|Nước nên đi là Tốt 7 tiến 1, đẩy Tốt đuổi Pháo từ phía sau, chứ đưa Xe lại gần thì trúng kế.
 27|A|Xe Đỏ vừa rời đáy thì đứng ngay trước mũi Xe Đen, chỉ còn mỗi khẩu Pháo ngăn ở giữa.
 27|B|Giữa hai Xe chỉ có khẩu Pháo Đen. Quý vị cầm Đen, cho Pháo đi đâu?
+27|B|Khẩu Pháo ấy trông như đang bị bắt, mà thật ra nó đang ngồi trên lò xo.
 28|C|Dẫn Binh Phá Binh! Pháo 2 bình 5, chiếu! Pháo Đen quét ngang, ăn Tốt giữa!
 28|A|Pháo vừa đi thì Xe Đen phía sau nhìn thẳng vào Xe Đỏ, một nước mà hai mũi cùng nổ.
 28|C|Cả bàn cờ nghiêng đi trong một tiếng nổ!
@@ -83,11 +86,12 @@
 31|A|Mã, Pháo cùng nằm một trục giữa, đó là đòn quen mà lúc nào cũng khó đỡ.
 32|A|Mã 3 thoái 5, Mã Đen lùi vào giữa cung che chiếu.
 32|B|Ngựa đen chui vào tận trong cung, đứng chắn trước mặt nhà vua!
+32|B|Mã vào cung thì đỡ được chiếu, nhưng Tướng và hai chiếc Sĩ cũng bị nó bịt chật lối.
 33|B|Sĩ 6 tiến 5, Đỏ lên Sĩ, máy muốn nhích Pháo giữa lên một ô hơn.
 33|B|Sĩ lên thì cung kín hơn, nhưng Pháo giữa chậm mất một nhịp, mà nhịp thì đang rất quý.
 34|A|Xe 2 thoái 6, Xe Đen ở sâu rút về, giữ hàng Tốt.
 34|A|Đang hơn quân thì đưa Xe về trông nhà là lựa chọn chắc chắn, máy cũng đồng ý.
-35|A|Pháo 5 tiến 1, Pháo Đỏ nhích lên, nhìn con Mã trong cung, bây giờ thì đã chậm một nhịp.
+35|B|Pháo 5 tiến 1, Pháo Đỏ nhích lên, nhìn con Mã trong cung, bây giờ thì đã chậm một nhịp.
 35|B|Khẩu pháo đỏ nâng nòng lên một nấc, nhắm vào con ngựa đang nép dưới ngai vàng!
 36|A|Mã 8 tiến 7, Mã Đen kia nhảy sang sông, nhìn chiếc Tượng biên.
 36|A|Con Mã này không đỡ nhà, mà đi thẳng sang quấy phá, để Đỏ không rảnh tay đánh trung lộ.
@@ -95,6 +99,7 @@
 37|A|Tượng về giữa cũng là để khóa bớt đường nhảy của con Mã vừa sang.
 38|A|Tốt 5 tiến 1, Đen đẩy Tốt giữa, chẹn đường khẩu Pháo Đỏ.
 38|A|Con Tốt này sẽ còn đi rất xa, và sẽ khiến cả hai bên cùng đau đầu.
+38|A|Tốt giữa lên thì Pháo Đỏ không còn nhìn thông được nữa, một nước vừa thủ vừa công.
 39|B|Pháo 7 bình 4, Pháo Đỏ sang lộ sườn, máy thích cho con Mã biên vào trận hơn.
 39|B|Pháo chuyển cánh để tìm đường mới, nhưng quân nhẹ còn lại thì vẫn nằm im ngoài biên.
 40|A|Xe 8 tiến 2, Xe Đen lên hai ô, máy cũng chưa hài lòng.
@@ -109,8 +114,9 @@
 43|B|Nếu Xe ăn con Mã này thì con Mã kia có đường, Đỏ đang đánh đổi bằng nhịp.
 44|A|Pháo 7 bình 9, Pháo Đen sang biên, nhìn cả Mã lẫn chiếc Xe Đỏ.
 44|A|Xe Đỏ đang bị nhìn từ dưới lên. Quý vị cầm Đỏ, đưa Xe đi đâu?
+44|B|Khẩu pháo đen lùi ra mép bàn, một mắt nhắm ngựa, một mắt nhắm xe!
 45|A|Xe 1 bình 3, Xe Đỏ quay lại chỗ cũ, nhìn chiếc Sĩ, đúng nước duy nhất.
-45|B|Dù vậy phần hơn của Đen vẫn rất rõ, chỉ cần tiếp tục đi chắc tay.
+45|A|Dù vậy phần hơn của Đen vẫn rất rõ, chỉ cần tiếp tục đi chắc tay.
 45|B|Chiến xa đỏ lại chạy về chỗ cũ, như người quên chìa khóa!
 46|B|Xe 8 bình 4, nhưng Xe Đen lại rời vị trí, đuổi Mã, và máy ghi là sai lầm nặng.
 46|A|Nước mạnh là Mã 7 thoái 5, cho Mã nhảy vào trong, còn bây giờ thì mất hơn nửa phần lãi.
@@ -118,10 +124,10 @@
 47|A|Xe 3 thoái 4, Xe Đỏ lùi bốn ô, nhìn Tốt giữa và khẩu Pháo Đen.
 47|B|Máy muốn đưa Pháo sang cánh hơn, nhưng Xe về được bờ sông thì cũng dễ thở.
 47|A|Từ bờ sông, Xe nhìn được Tốt giữa lẫn khẩu Pháo ngoài biên, đỡ hơn hẳn lúc nằm sâu bên đất Đen.
-48|A|Tốt 5 tiến 1, Tốt giữa của Đen sang sông, nhìn thẳng khẩu Pháo, máy khen là nước hay.
+48|B|Tốt 5 tiến 1, Tốt giữa của Đen sang sông, nhìn thẳng khẩu Pháo, máy khen là nước hay.
 48|A|Tốt sang sông mà có hai Xe đứng sau thì ai cũng phải nhường.
-49|B|Pháo 5 bình 6, Pháo Đỏ né sang lộ sườn, nhìn lại chiếc Xe.
-49|A|Pháo rời giữa thì Tướng Đỏ mất một lớp che trên trung lộ, đó là cái giá sẽ trả ở cuối ván.
+49|A|Pháo 5 bình 6, Pháo Đỏ né sang lộ sườn, nhìn lại chiếc Xe.
+49|B|Pháo rời giữa thì Tướng Đỏ mất một lớp che trên trung lộ, đó là cái giá sẽ trả ở cuối ván.
 50|A|Xe 4 bình 5, Xe Đen vào giữa, đứng sau lưng con Tốt.
 50|B|Xe đen chen vào giữa đường lớn, đứng ngay sau lưng người lính dẫn đầu!
 51|A|Pháo 4 bình 8, Pháo Đỏ kia sang cánh, nhìn chiếc Xe Đen còn lại.
@@ -134,22 +140,23 @@
 54|A|Mã 5 tiến 4, Mã Đen trong cung cuối cùng cũng bước ra ngoài.
 54|B|Máy vẫn chấm Đen hơn, nhưng không còn nhiều như trước.
 54|B|Cả bàn cờ căng như sợi dây đàn, chỉ cần chạm nhẹ là đứt!
-54|B|Quân đứng trong cung mà ra được ngoài thì cả hai chiếc Sĩ cũng dễ thở.
+54|A|Quân đứng trong cung mà ra được ngoài thì cả hai chiếc Sĩ cũng dễ thở.
 54|B|Pháo Đen ngoài biên đang trông vào một con Mã. Quý vị cầm Đỏ, có nên đẩy Tốt đuổi nó không?
 55|B|Tốt 1 tiến 1, Đỏ đẩy Tốt biên đuổi Pháo, và máy ghi là sai lầm.
 55|B|Máy muốn Pháo 8 tiến 1, đưa Pháo lên canh, vì con Mã Đen kia cũng đang nhìn chỗ ấy.
 56|A|Tốt 5 bình 6, thế mà Đen lại bỏ mặc khẩu Pháo, đẩy Tốt sang nhìn Tượng, sai lầm còn nặng hơn.
-56|A|Chỉ cần Mã 7 thoái 9, cho Mã lùi về đỡ là giữ được phần hơn, còn thế này thì cân lật ngược.
+56|B|Chỉ cần Mã 7 thoái 9, cho Mã lùi về đỡ là giữ được phần hơn, còn thế này thì cân lật ngược.
 56|B|Khẩu Pháo Đen ở biên bị bỏ quên. Quý vị cầm Đỏ, có ăn không?
 57|C|Tốt 1 tiến 1! Tốt Đỏ ăn Pháo, và lần đầu tiên sau ba mươi nước, Đỏ hơn!
 57|C|Gió đổi chiều giữa trận, cờ đỏ vừa rũ xuống lại tung bay!
+57|A|Lấy được Pháo, Đỏ cân lại gần đủ vốn, và máy chấm Đỏ thắng thế.
 58|C|Tốt 6 bình 7! Tốt Đen cũng ăn được chiếc Tượng, đứng ngay cạnh Xe Đỏ!
 58|A|Máy ghi là sai lầm nữa của Đen, muốn lùi Xe về thủ hơn, vì Xe Đỏ đang nhìn con Tốt này.
 58|A|Nghĩa là Đỏ đang thắng thế, chỉ cần đi đúng.
 58|C|Lính đen giật sập cột cổng bên trái, voi đỏ ngã nhào xuống sân!
 59|B|Xe 3 bình 6, Xe Đỏ lại sang ngang đuổi Mã, và đây là sai lầm nặng nhất ván.
-59|B|Nước đúng là Xe 3 thoái 1, còn Xe vừa rời lộ thì cung Đỏ hở ra đúng một khe.
-59|A|Vậy là hai bên mắc bốn sai lầm trong năm nước, và phần hơn đổi chủ hai lần.
+59|A|Nước đúng là Xe 3 thoái 1, còn Xe vừa rời lộ thì cung Đỏ hở ra đúng một khe.
+59|B|Vậy là hai bên mắc bốn sai lầm trong năm nước, và phần hơn đổi chủ hai lần.
 59|B|Sĩ góc của Đỏ đang bị Xe nhìn. Quý vị cầm Đen, có dám đổi cả một Xe không?
 60|C|Xuyên Sông Bạt Vệ! Xe 6 tiến 7, chiếu! Xe Đen lao xuống đáy ăn Sĩ, chui vào miệng Tướng!
 60|A|Đây là thí Xe, Tướng Đỏ chỉ còn 1 nước hợp lệ là ăn nó.
@@ -162,8 +169,9 @@
 63|B|Tướng quay về giữa là đường tốt nhất, nhưng con Mã vẫn chưa hết nước chiếu.
 64|C|Liên Kỵ Thúc Thành! Mã 8 thoái 6, chiếu! Mã lùi một bước, chiếu thêm lần nữa, nhìn luôn cả Pháo!
 64|C|Vó ngựa gõ dồn trên nền gạch, tiếng chiếu nối tiếng chiếu!
-65|B|Tướng 5 bình 6, Tướng Đỏ chạy sang bên kia, trước mặt vẫn là Xe Đen chờ sẵn trên trung lộ.
+65|A|Tướng 5 bình 6, Tướng Đỏ chạy sang bên kia, trước mặt vẫn là Xe Đen chờ sẵn trên trung lộ.
 65|B|Vua đỏ chạy hết hiên này sang hiên kia, cửa nào cũng thấy bóng ngựa!
+65|A|Bên này thì có Xe canh, bên kia thì có Mã rình, Tướng Đỏ chỉ còn biết chọn chỗ ít hiểm hơn.
 66|C|Xé Bức Rèm Son! Xe 5 tiến 5, Xe Đen ăn nốt chiếc Sĩ cuối cùng!
 66|A|Đỏ còn đủ Xe, hai Mã, hai Pháo, nhưng không quân nào về kịp để che Tướng.
 66|A|Kỳ phổ dừng ở hiệp 33, Tôn Dũng Chinh thắng.

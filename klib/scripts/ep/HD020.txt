@@ -23,6 +23,7 @@
 8|B|Xe góc đi ngang thì nhanh, nhưng đứng thấp, lát nữa sẽ thấy cái dở của nó.
 9|A|Tốt 9 tiến 1, Đỏ đẩy Tốt biên, một nước rất nhỏ mà sẽ là khởi đầu của cả câu chuyện.
 9|B|Hãy nhìn kỹ người lính đứng ở mép bàn này, lát nữa sẽ gặp lại!
+9|B|Tốt biên lên thì Mã biên có đường ra, và con Tốt cũng bắt đầu chuyến đi của nó.
 10|A|Xe 1 bình 4, Xe Đen sang lộ sườn, nhìn Sĩ Đỏ.
 10|B|Từ lộ sườn, Xe vừa dọa cung vừa canh con đường của Mã Đỏ bên phải.
 11|A|Mã 2 tiến 3, Mã Đỏ thứ hai lên, giữ Tốt giữa.
@@ -51,6 +52,7 @@
 20|B|Pháo đi thì Mã góc lộ ra, nhưng Đen có thêm một mục tiêu ở bên kia sông.
 21|A|Xe 2 tiến 4, Xe Đỏ lên bờ sông, nhìn con Mã Đen còn nằm góc.
 21|B|Máy tiếc, vì Tốt 9 tiến 1 thì con Tốt biên đi được ngay, còn nước này để mất Tốt lộ ba.
+21|B|Đỏ muốn đuổi con Mã góc ngay, nhưng đuổi xong thì Tốt nhà lại không ai trông.
 22|C|Cờ Hồng Vượt Ải! Pháo 7 tiến 4, Pháo Đen lao sang ăn Tốt, nhìn thẳng chiếc Tượng!
 22|A|Tốt đổi Tốt, hai bên lại ngang nhau, và khẩu Pháo Đen cũng cắm được vào đất Đỏ.
 23|A|Tượng 3 tiến 1, Tượng Đỏ nhảy ra biên, tránh trước.
@@ -127,6 +129,7 @@
 52|B|Đen cũng dọa lại, vì trong thế kém thì dừng tay một nhịp là hết cơ hội.
 53|A|Tốt sau tiến 1, con Tốt phía sau lại sang sông, đúng nước máy chọn.
 53|B|Người lính thứ hai nối bước người thứ nhất, cả đường làng rậm rịch bước chân!
+53|A|Hai con Tốt sâu và một con Mã, ba quân ấy đã lọt hẳn vào phía sau hàng thủ Đen.
 54|A|Sĩ 4 tiến 5, Đen lên chiếc Sĩ kia, cố vá lại hàng rào.
 54|A|Một chiếc Sĩ lùi, một chiếc Sĩ lên, hàng rào cứ vá bên này lại hở bên kia.
 55|A|Xe 2 thoái 6, Xe Đỏ ở đáy rút hẳn về nhà, nhìn khẩu Pháo Đen còn lại.
@@ -145,6 +148,7 @@
 62|B|Trống giục đằng trước, mà khói thì bốc lên ở đằng sau!
 63|A|Tốt sau tiến 1, Tốt Đỏ phía sau tiến lên, máy lại tiếc cho Đỏ.
 63|B|Nước mạnh hơn là Xe 2 bình 5, cho Xe quét thẳng vào giữa, nhưng Tốt tới thì cũng rất nặng.
+63|A|Con Tốt đi trước đã sát cung, con đi sau thì vừa tới hàng của nó, càng lúc càng nặng.
 64|A|Xe 6 bình 7, Xe Đen sang nhìn con Mã Đỏ, tìm quân mà đổi.
 64|B|Tốt Đỏ đang đứng cạnh chiếc Tượng góc. Quý vị cầm Đỏ, ăn Tượng hay cứu Mã?
 65|C|Tốt trước tiến 1! Tốt Đỏ ăn Tượng, xuống tận đáy bàn cờ!
