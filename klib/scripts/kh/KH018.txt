@@ -40,7 +40,7 @@
 14|A|@, Xe Đen phóng một mạch sáu ô, cắm thẳng vào hàng Tốt Đỏ.
 14|B|Kỳ Tiên cũng rút kiếm, một mình một ngựa xông vào giữa trại địch!
 15|A|@, Đỏ bình tĩnh nhấc Xe góc lên hai ô, giữ lấy hàng quân bên trong.
-15|A|Chiếc Xe ấy nằm cùng hàng với hai khẩu Pháo và con Mã, ai động vào cũng phải dè chừng.
+15|B|Chiếc Xe ấy nằm cùng hàng với hai khẩu Pháo và con Mã, ai động vào cũng phải dè chừng.
 16|A|@, Xe Đen lách sang ngang, đứng kẹp giữa Mã và Pháo của Đỏ.
 16|A|Trên đầu Xe là con Mã, dưới chân Xe là khẩu Pháo, chỗ đứng thật chênh vênh.
 16|B|Đi giữa hai lằn đạn mà mặt không đổi sắc!
@@ -77,7 +77,7 @@
 29|B|Né đòn mà vẫn kiếm được mồi, bước chân này quá khéo!
 29|A|Đen giờ còn 3 tốt, Đỏ còn 4 tốt, một chút lợi nhỏ mà để tới tàn cuộc thì rất lớn.
 30|A|@, Pháo Đen ở biên lùi một ô, xếp lại đội hình trong nhà.
-30|A|Pháo lùi về hàng ấy thì che được cả một dãy phía trước cung.
+30|B|Pháo lùi về hàng ấy thì che được cả một dãy phía trước cung.
 31|A|@, Pháo Đỏ chạy sang đứng sau lưng con Mã, cùng một đường thẳng.
 31|A|Đây là cái bẫy giấu kín, Mã mà rời đi thì Pháo nhìn thẳng vào Mã Đen.
 31|B|Kiếm giấu trong ô, chỉ chờ lúc bật chốt!
@@ -85,7 +85,7 @@
 32|B|Sau mười sáu hiệp, thanh kiếm này cuối cùng cũng rời khỏi vỏ!
 33|A|@, Đỏ đưa nốt khẩu Pháo giữa sang, hai Pháo chồng nhau trên một lộ.
 33|B|Song Pháo một nòng, hai luồng hỏa chưởng dồn vào một điểm!
-33|A|Uy lực thì có, nhưng trung lộ từ đây bỏ trống, sức ép lên Tướng Đen nhẹ hẳn.
+33|B|Uy lực thì có, nhưng trung lộ từ đây bỏ trống, sức ép lên Tướng Đen nhẹ hẳn.
 34|A|@, Sĩ Đen lui về chỗ cũ, trải rộng hàng quân cho khẩu Pháo phía sau.
 34|B|Mở cửa hậu cho gió vào, ai ngờ lại là một thế thủ!
 35|A|@, Mã Đỏ rút về, và cái bẫy bật mở, Pháo nhắm ngay Mã Đen.
@@ -98,7 +98,7 @@
 38|A|@, Tốt Đen qua sông, đứng sát ngay sau con Mã để đỡ.
 38|B|Lính nhỏ chạy tới kịp lúc, giữ được mạng cho kỵ binh!
 39|A|@, Xe Đỏ sang ngang, đứng thẳng hàng với cặp Pháo và con Mã.
-39|A|Bốn quân Đỏ cùng nằm trên hai hàng thấp, chặt chẽ mà hơi thiếu sức vươn.
+39|B|Bốn quân Đỏ cùng nằm trên hai hàng thấp, chặt chẽ mà hơi thiếu sức vươn.
 40|A|@, Tượng Đen bay vào giữa, lấp lại trung lộ.
 40|A|Đỏ vẫn cầm thế chủ động, chỉ cần Xe tiến lên là Đen còn vất vả dài.
 40|B|Nhưng cờ hay ở chỗ đó, gió có thể đổi chiều chỉ sau một nước!
@@ -132,9 +132,9 @@
 53|A|@, Đỏ đưa Tốt vào sát Tốt giữa, bước hụt thứ hai liền ngay sau đó.
 53|A|Hai con Tốt đứng cạnh nhau rất đẹp mắt, nhưng nhà thì đang cháy ở phía sau.
 53|B|Quân tiên phong đã đi quá xa, ai ở lại giữ thành đây?
-53|A|Nhìn lại quân nhà Đỏ, Mã nằm góc, Xe đứng xa, chỉ còn đôi Pháo loay hoay trước cung.
+53|B|Nhìn lại quân nhà Đỏ, Mã nằm góc, Xe đứng xa, chỉ còn đôi Pháo loay hoay trước cung.
 54|A|@, Xe Đen phóng năm ô, cắm vào sát bên cung Đỏ.
-54|A|Xe nhìn sang bên là khẩu Pháo, nhìn xuống dưới là chiếc Sĩ, Mã nhà lại ở ngay gần.
+54|B|Xe nhìn sang bên là khẩu Pháo, nhìn xuống dưới là chiếc Sĩ, Mã nhà lại ở ngay gần.
 54|B|Xe Mã liên thủ, kiếm trước đao sau, Hồ Vinh Hoa đã chuyển sang phản công!
 55|A|@, Pháo Đỏ lui một ô, mượn Pháo kia làm ngòi để nhắm lại chiếc Xe.
 55|B|Trong thế kẹt mà vẫn tìm ra đòn đáp, chàng trai trẻ thật không tầm thường!
@@ -159,7 +159,7 @@
 64|A|@, Tướng Đen bước ra ngoài, và đây lại là một nước hở sườn.
 64|B|Cơ hội đang ở ngay trước mắt. Quý vị cầm Đỏ, có nhìn thấy đường gỡ không?
 65|A|@, Đỏ tham một chiếc Sĩ, Pháo nhảy qua đầu Tướng để ăn.
-65|A|Ăn được Sĩ thì sướng, nhưng khẩu Pháo từ đây lạc hẳn vào góc xa.
+65|B|Ăn được Sĩ thì sướng, nhưng khẩu Pháo từ đây lạc hẳn vào góc xa.
 65|B|Miếng ngon trước mắt thường là miếng có lưỡi câu!
 66|A|@, Sĩ Đen nhô cao, chắn ngay trước nòng Pháo vừa ăn quân.
 66|B|Tay áo phất một cái, đường bắn đã bị che kín!

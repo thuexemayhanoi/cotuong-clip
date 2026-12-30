@@ -93,6 +93,9 @@ def soi(code):
     L.require = gather
     try:
         got = L.check(code)
+        for tone, low, high in (("A", 0.56, 0.64), ("B", 0.275, 0.34), ("C", 0.073, 0.12)):
+            if not low <= got["share"][tone] <= high:  # tỷ lệ đo trên tiếng thật lệch lời khoảng 1,5 điểm
+                errors.append(("Tỷ lệ nên nằm trong", tone, low, high, got["share"][tone]))
         if got["seconds"] < 935:  # dựng thật ngắn hơn ước lượng khoảng 3%, luật tập dài cần đủ 900 giây
             errors.append(("Ước thời lượng nên từ 935 giây", got["seconds"]))
     except Exception as e:

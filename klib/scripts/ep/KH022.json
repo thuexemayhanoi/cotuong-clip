@@ -1,0 +1,194 @@
+{
+ "code": "KH022",
+ "source": "history/KH022",
+ "history": "KH022",
+ "brand": "Kỳ Đài Phong Vân",
+ "title": "Một Tốt lật cung vàng",
+ "opening": "",
+ "seconds": [
+  900,
+  1500
+ ],
+ "whole_film": true,
+ "chapters": {
+  "0": "Ván cờ có thật",
+  "1": "Người cũ trên đài",
+  "9": "Xe Đỏ vượt sông",
+  "14": "Xe Đen vào hang",
+  "20": "Trung lộ nổi lửa",
+  "28": "Xe đổi lấy Xe",
+  "33": "Hai tiếng pháo giữa",
+  "38": "Một nhịp lạc bước",
+  "46": "Kiếm gãy còn ngựa",
+  "54": "Tốt đổi lấy Sĩ",
+  "61": "Mã Tốt hợp lực",
+  "73": "Ngựa liều đổi ngựa",
+  "77": "Vua Đỏ dạo bước",
+  "87": "Đòn cuối trong cung",
+  "93": "Thu kiếm vào vỏ"
+ },
+ "windows": [
+  [
+   28,
+   30
+  ],
+  [
+   33,
+   36
+  ],
+  [
+   46,
+   47
+  ],
+  [
+   55,
+   60
+  ],
+  [
+   73,
+   76
+  ],
+  [
+   87,
+   91
+  ]
+ ],
+ "pauses": {
+  "33": 7,
+  "87": 9
+ },
+ "branches": {
+  "24": {
+   "line": [
+    "h5i3",
+    "h6h1"
+   ],
+   "text": [
+    "Nếu Đen cho Mã 8 tiến 9 chạy trước, ăn luôn con Tốt biên.",
+    "Đỏ đáp Xe 2 thoái 5 đổi Xe, Đỏ chỉ hơn được một chút."
+   ],
+   "back": "Ván thật, Tốt Đen ham ăn, và con Mã bị bỏ quên."
+  },
+  "27": {
+   "line": [
+    "h6g6",
+    "h5g7"
+   ],
+   "text": [
+    "Nếu Đỏ đuổi theo khẩu Pháo bằng Xe 2 bình 3.",
+    "Đen đáp Mã 8 thoái 7 chạy thoát, và Đỏ lại là bên kém thế."
+   ],
+   "back": "Ván thật, Mã Đỏ đứng chắn giữa đèo, giữ chặt cả hai phía."
+  },
+  "28": {
+   "line": [
+    "g3g2",
+    "e5e6"
+   ],
+   "text": [
+    "Nếu Đen mặc kệ con Mã, đi Tốt 7 tiến 1.",
+    "Đỏ đáp Tốt 5 tiến 1 phá luôn trung lộ, Đen nguy cấp hơn nhiều."
+   ],
+   "back": "Ván thật, Mã Đen chạy ra, chấp nhận đổi Xe."
+  },
+  "30": {
+   "line": [
+    "i3g4",
+    "e5e6"
+   ],
+   "text": [
+    "Nếu Đen tham con Mã, đi Mã 9 thoái 7 mà quên lấy lại Xe.",
+    "Đỏ đáp Tốt 5 tiến 1, vừa hơn Xe vừa phá cung, trận đấu xong ngay."
+   ],
+   "back": "Ván thật, Mã Đen lấy lại Xe, món nợ này không thể chờ."
+  },
+  "35": {
+   "line": [
+    "e5e6",
+    "h1i3"
+   ],
+   "text": [
+    "Nếu Đỏ ăn con Mã giữa bằng Tốt 5 tiến 1.",
+    "Đen đáp Mã 8 thoái 9 chạy về, hai bên lại ngang ngửa."
+   ],
+   "back": "Ván thật, Pháo Đỏ nổ thêm một tiếng, giữ nguyên sức ép giữa cung."
+  },
+  "38": {
+   "line": [
+    "b7g7",
+    "c2e3"
+   ],
+   "text": [
+    "Nếu Đen đưa Pháo sang cánh phải bằng Pháo 2 bình 7.",
+    "Đỏ đáp Mã 7 tiến 5, Đỏ hơn thế nhưng Đen còn chống được lâu."
+   ],
+   "back": "Ván thật, Xe Đen ra nhầm phía, con Mã trong góc vẫn kẹt."
+  },
+  "41": {
+   "line": [
+    "e3d5",
+    "b7f7"
+   ],
+   "text": [
+    "Nếu Mã Đỏ nhảy sang phía kia bằng Mã 5 tiến 6.",
+    "Đen đáp Pháo 2 bình 6 về giữ, và đòn tấn công chậm hẳn lại."
+   ],
+   "back": "Ván thật, Mã đứng kề Tốt, ba quân nắm lại thành một."
+  },
+  "43": {
+   "line": [
+    "a0b0",
+    "b9b0"
+   ],
+   "text": [
+    "Nếu Đỏ ra Xe nhầm đường bằng Xe 9 bình 8.",
+    "Đen đáp Xe 2 tiến 9 ăn mất, coi như tặng không cả một chiếc Xe."
+   ],
+   "back": "Ván thật, Xe Đỏ chiếm lộ sườn, chỗ đứng đẹp nhất bàn."
+  },
+  "47": {
+   "line": [
+    "f5e7",
+    "f9e8"
+   ],
+   "text": [
+    "Nếu Đỏ quên lấy lại Xe, cho Mã 4 tiến 5 nhảy vào cung.",
+    "Đen đáp Sĩ 6 tiến 5 đỡ kín, phần hơn của Đỏ gần như tan hết."
+   ],
+   "back": "Ván thật, Tốt Đỏ đâm Xe, sòng phẳng và gọn gàng."
+  },
+  "75": {
+   "line": [
+    "b9b6",
+    "e6f4"
+   ],
+   "text": [
+    "Nếu Đỏ chậm tay đi Pháo 8 thoái 3, chưa lấy lại con Mã.",
+    "Đen đáp Mã 5 tiến 6 chạy mất, trận đấu bỗng gần như cân bằng."
+   ],
+   "back": "Ván thật, Mã Đỏ thu nợ ngay, lại còn chiếu Tướng."
+  },
+  "89": {
+   "line": [
+    "d8d9",
+    "e9f9"
+   ],
+   "text": [
+    "Nếu Đỏ ăn Pháo ngay bằng Tốt 6 tiến 1.",
+    "Đen đáp Tướng 5 bình 6 thoát ra, và Đỏ mất gần hết phần hơn."
+   ],
+   "back": "Ván thật, Tốt bước ngang chiếu Tướng, để dành khẩu Pháo cho con Mã."
+  },
+  "91": {
+   "line": [
+    "e8f8",
+    "f9f8"
+   ],
+   "text": [
+    "Nếu Đỏ đuổi tiếp bằng Tốt 5 bình 4, dâng con Tốt vào miệng Tướng.",
+    "Đen đáp Tướng 6 tiến 1 ăn Tốt, và mọi công sức đổ sông đổ biển."
+   ],
+   "back": "Ván thật, Mã Đỏ ăn Pháo, chắc chắn và lạnh lùng."
+  }
+ }
+}

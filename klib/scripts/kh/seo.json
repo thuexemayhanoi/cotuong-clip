@@ -101,5 +101,57 @@
   "angle": "Lý Lai Quần phế chiếc Xe cuối cùng ngay trước mặt Tướng Đen để tìm đường sống, nhưng người gõ cửa ngai vàng lại là một con Tốt.",
   "ask": "Theo quý vị, công đầu trận này thuộc về Xe, về Pháo, hay về Tốt? Hãy viết ở phần bình luận nhé!",
   "next": "KH022"
+ },
+ "KH022": {
+  "title": "Cờ tướng Pháo đầu phá Bình Phong Mã: Liễu Đại Hoa vs Hồ Vinh Hoa 1989",
+  "cover": "MỘT TỐT VÀO CUNG",
+  "keyword": "cờ tướng pháo đầu phá bình phong mã",
+  "more": [
+   "liễu đại hoa vs hồ vinh hoa",
+   "kỳ tiên hồ vinh hoa",
+   "bình phong mã",
+   "pháo đầu",
+   "cờ tướng hay"
+  ],
+  "playlist": "Khai cuộc qua ván danh thủ",
+  "opening": "Pháo đầu đối Bình Phong Mã",
+  "angle": "Con Tốt giữa của Liễu Đại Hoa đi từ nhà tới tận cung vàng: đổi Xe, ăn Sĩ, rồi chiếu Tướng.",
+  "ask": "Theo quý vị, nước nào của con Tốt Đỏ là đáng nể nhất? Hãy viết ở phần bình luận nhé!",
+  "next": "KH004"
+ },
+ "KH004": {
+  "title": "Nghệ thuật cờ tướng: Lý Lai Quần phế Pháo hạ Hồ Vinh Hoa năm 1990",
+  "cover": "PHẾ PHÁO CHIẾU BÍ",
+  "keyword": "nghệ thuật cờ tướng",
+  "more": [
+   "hồ vinh hoa vs lý lai quần",
+   "kỳ tiên hồ vinh hoa",
+   "kỳ thánh lý lai quần",
+   "phản cung mã",
+   "phi tượng cục",
+   "cờ tướng hay"
+  ],
+  "playlist": "Phế Xe & đòn phối hợp",
+  "opening": "Phi Tượng đối Pháo góc cung",
+  "angle": "Lý Lai Quần cho Pháo lao vào chỗ chết để cạy tung chiếc Sĩ giữa, rồi chiếu bí Hồ Vinh Hoa ngay trên bàn ở hiệp 35.",
+  "ask": "Quý vị có thấy nước phế Pháo trước khi nó xảy ra không? Hãy viết ở phần bình luận nhé!",
+  "next": "KH013"
+ },
+ "KH013": {
+  "title": "Nghệ thuật cờ tướng: Phế Mã, Liễu Đại Hoa vs Hồ Vinh Hoa 1991",
+  "cover": "PHẾ MÃ ĐUỔI VUA",
+  "keyword": "nghệ thuật cờ tướng",
+  "more": [
+   "liễu đại hoa vs hồ vinh hoa",
+   "kỳ tiên hồ vinh hoa",
+   "đơn đề mã",
+   "phi tượng cục",
+   "cờ tướng hay"
+  ],
+  "playlist": "Phế Xe & đòn phối hợp",
+  "opening": "Phi Tượng đối Phi Tượng",
+  "angle": "Liễu Đại Hoa phế Mã vào giữa đám Sĩ, rồi đuổi Tướng của Hồ Vinh Hoa chạy vòng quanh cung suốt hơn hai mươi hiệp.",
+  "ask": "Quý vị có dám phế con Mã ấy không, khi trong tay đã kém một quân? Hãy viết ở phần bình luận nhé!",
+  "next": "KH006"
  }
 }
