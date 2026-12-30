@@ -1,0 +1,139 @@
+{
+ "id": "KH019",
+ "red": {
+  "name": "Hứa Ngân Xuyên",
+  "zh": "许银川",
+  "team": "Quảng Đông"
+ },
+ "black": {
+  "name": "Lữ Khâm",
+  "zh": "吕钦",
+  "team": "Quảng Đông"
+ },
+ "event": "Giải cờ nhanh truyền hình Kênh Thể thao Quảng Đông 2001",
+ "event_zh": "2001年广东体育频道电视快棋赛",
+ "year": 2001,
+ "date": "2001-01-10",
+ "place": null,
+ "round": null,
+ "result": "1-0",
+ "moves": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "i9h9",
+  "i0h0",
+  "g6g5",
+  "h0h6",
+  "b9c7",
+  "c3c4",
+  "h7i7",
+  "h6g6",
+  "i7i8",
+  "b2d2",
+  "a9b9",
+  "b0c2",
+  "b7a7",
+  "e3e4",
+  "i8g8",
+  "g6f6",
+  "g8e8",
+  "d2d1",
+  "g7h5",
+  "f6f3",
+  "h9h7",
+  "d1e1",
+  "b9b5",
+  "a0b0",
+  "b5b0",
+  "c2b0",
+  "h7g7",
+  "b0c2",
+  "g5g4",
+  "g3g4",
+  "g7g4",
+  "f3f2",
+  "g9e7",
+  "c2e3",
+  "g4g5",
+  "e1g1",
+  "g5b5",
+  "e3g4",
+  "e8g8",
+  "e4e5",
+  "d9e8",
+  "g1i1",
+  "e6e5",
+  "g4h6",
+  "g8g0",
+  "f0e1",
+  "e5e4",
+  "i1i6",
+  "b5g5",
+  "g2i1",
+  "e9d9",
+  "i1g0",
+  "g5g0",
+  "e1f0",
+  "h5f4",
+  "f2f3",
+  "d9e9",
+  "i6i9",
+  "g0g9",
+  "h6g8",
+  "e9d9",
+  "f3d3",
+  "e8d7",
+  "e2d2",
+  "d9d8",
+  "i9i8",
+  "f9e8",
+  "d3g3",
+  "e4d4",
+  "g8e7"
+ ],
+ "sources": [
+  {
+   "site": "dpxq.com",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván dpxq.com, bản sao trong qp-corpus, ván số 946.",
+   "moves": "h2e2h9g7h0g2i9h9i0h0g6g5h0h6b9c7c3c4h7i7h6g6i7i8b2d2a9b9b0c2b7a7e3e4i8g8g6f6g8e8d2d1g7h5f6f3h9h7d1e1b9b5a0b0b5b0c2b0h7g7b0c2g5g4g3g4g7g4f3f2g9e7c2e3g4g5e1g1g5b5e3g4e8g8e4e5d9e8g1i1e6e5g4h6g8g0f0e1e5e4i1i6b5g5g2i1e9d9i1g0g5g0e1f0h5f4f2f3d9e9i6i9g0g9h6g8e9d9f3d3e8d7e2d2d9d8i9i8f9e8d3g3e4d4g8e7",
+   "ends_at": 73,
+   "result": "1-0"
+  },
+  {
+   "site": "wxf-xiangqi.org",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván Liên đoàn Cờ tướng Thế giới, bản sao trong qp-corpus và wukong-xiangqi (tệp 25887).",
+   "moves": "h2e2h9g7h0g2i9h9i0h0g6g5h0h6b9c7c3c4h7i7h6g6i7i8b2d2a9b9b0c2b7a7e3e4i8g8g6f6g8e8d2d1g7h5f6f3h9h7d1e1b9b5a0b0b5b0c2b0h7g7b0c2g5g4g3g4g7g4f3f2g9e7c2e3g4g5e1g1g5b5e3g4e8g8e4e5d9e8g1i1e6e5g4h6g8g0f0e1e5e4i1i6b5g5g2i1e9d9i1g0g5g0e1f0h5f4f2f3d9e9i6i9g0g9h6g8e9d9f3d3e8d7e2d2d9d8i9i8f9e8d3g3e4d4g8e7",
+   "ends_at": 73,
+   "result": "1-0"
+  }
+ ],
+ "context": [
+  {
+   "text": "Ván đấu ngày 10 tháng 1 năm 2001.",
+   "url": "https://github.com/zhengguozi/qp-corpus"
+  },
+  {
+   "text": "Hứa Ngân Xuyên vô địch cá nhân toàn quốc các năm 1993, 1996, 1998, 2001, 2006 và 2009.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人锦标赛"
+  },
+  {
+   "text": "Hứa Ngân Xuyên vô địch thế giới các năm 1999, 2003 và 2007.",
+   "url": "https://zh.wikipedia.org/wiki/世界象棋锦标赛"
+  },
+  {
+   "text": "Lữ Khâm vô địch cá nhân toàn quốc các năm 1986, 1988, 1999, 2003 và 2004.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人锦标赛"
+  },
+  {
+   "text": "Lữ Khâm vô địch thế giới các năm 1990, 1995, 1997, 2001 và 2005.",
+   "url": "https://zh.wikipedia.org/wiki/世界象棋锦标赛"
+  }
+ ],
+ "notes": [
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Hai kho trùng từng nước; không loại trừ khả năng cùng một gốc xa."
+ ]
+}
