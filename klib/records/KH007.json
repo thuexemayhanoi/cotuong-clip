@@ -1,0 +1,153 @@
+{
+ "id": "KH007",
+ "red": {
+  "name": "Hồ Vinh Hoa",
+  "zh": "胡荣华",
+  "team": "Thượng Hải"
+ },
+ "black": {
+  "name": "Lý Lai Quần",
+  "zh": "李来群",
+  "team": "Hà Bắc"
+ },
+ "event": "Cúp Ngũ Dương lần 3 năm 1983",
+ "event_zh": "1983年第03届五羊杯全国象棋冠军邀请赛",
+ "year": 1983,
+ "date": "1983-01-21",
+ "place": null,
+ "round": null,
+ "result": "1-0",
+ "moves": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "g6g5",
+  "c3c4",
+  "i9h9",
+  "b0c2",
+  "b9c7",
+  "i0i1",
+  "c9e7",
+  "i1f1",
+  "h7i7",
+  "b2b4",
+  "g7h5",
+  "f1h1",
+  "b7b5",
+  "c2d4",
+  "i7h7",
+  "h1f1",
+  "h5g3",
+  "e2e6",
+  "c7e6",
+  "d4e6",
+  "d9e8",
+  "f1f3",
+  "g3h5",
+  "c4c5",
+  "c6c5",
+  "b4e4",
+  "c5c4",
+  "a0b0",
+  "b5b4",
+  "e4e5",
+  "h7g7",
+  "f3f8",
+  "a9a7",
+  "f8f4",
+  "b4f4",
+  "b0b9",
+  "e8d9",
+  "e6g7",
+  "e7c9",
+  "g7h9",
+  "h5g3",
+  "b9b6",
+  "f4g4",
+  "g2i1",
+  "g4h4",
+  "b6h6",
+  "h4h1",
+  "d0e1",
+  "a7f7",
+  "h6g6",
+  "f7f5",
+  "g6e6",
+  "d9e8",
+  "h9g7",
+  "f5f7",
+  "g7i8",
+  "g9i7",
+  "e6c6",
+  "e9d9",
+  "c6c9",
+  "d9d8",
+  "c9c4",
+  "f7d7",
+  "c4c2",
+  "h1h8",
+  "i1g2",
+  "d7d5",
+  "e5e6",
+  "d5d6",
+  "e6e5",
+  "g3f5",
+  "g2f4",
+  "g5g4",
+  "c2c8",
+  "d8d9",
+  "c8c9",
+  "d9d8",
+  "e5d5",
+  "d6e6",
+  "f4d3",
+  "f5e3",
+  "d5b5",
+  "e6b6",
+  "b5b2"
+ ],
+ "sources": [
+  {
+   "site": "dpxq.com",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván dpxq.com, bản sao trong qp-corpus, ván số 29182.",
+   "moves": "h2e2h9g7h0g2g6g5c3c4i9h9b0c2b9c7i0i1c9e7i1f1h7i7b2b4g7h5f1h1b7b5c2d4i7h7h1f1h5g3e2e6c7e6d4e6d9e8f1f3g3h5c4c5c6c5b4e4c5c4a0b0b5b4e4e5h7g7f3f8a9a7f8f4b4f4b0b9e8d9e6g7e7c9g7h9h5g3b9b6f4g4g2i1g4h4b6h6h4h1d0e1a7f7h6g6f7f5g6e6d9e8h9g7f5f7g7i8g9i7e6c6e9d9c6c9d9d8c9c4f7d7c4c2h1h8i1g2d7d5e5e6d5d6e6e5g3f5g2f4g5g4c2c8d8d9c8c9d9d8e5d5d6e6f4d3f5e3d5b5e6b6b5b2",
+   "ends_at": 87,
+   "result": "1-0"
+  },
+  {
+   "site": "wxf-xiangqi.org",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván Liên đoàn Cờ tướng Thế giới, bản sao trong qp-corpus và wukong-xiangqi (tệp 2042).",
+   "moves": "h2e2h9g7h0g2g6g5c3c4i9h9b0c2b9c7i0i1c9e7i1f1h7i7b2b4g7h5f1h1b7b5c2d4i7h7h1f1h5g3e2e6c7e6d4e6d9e8f1f3g3h5c4c5c6c5b4e4c5c4a0b0b5b4e4e5h7g7f3f8a9a7f8f4b4f4b0b9e8d9e6g7e7c9g7h9h5g3b9b6f4g4g2i1g4h4b6h6h4h1d0e1a7f7h6g6f7f5g6e6d9e8h9g7f5f7g7i8g9i7e6c6e9d9c6c9d9d8c9c4f7d7c4c2h1h8i1g2d7d5e5e6d5d6e6e5g3f5g2f4g5g4c2c8d8d9c8c9d9d8e5d5d6e6f4d3f5e3d5b5e6b6b5b2",
+   "ends_at": 87,
+   "result": "1-0"
+  }
+ ],
+ "context": [
+  {
+   "text": "Ván đấu ngày 21 tháng 1 năm 1983.",
+   "url": "https://github.com/zhengguozi/qp-corpus"
+  },
+  {
+   "text": "Hồ Vinh Hoa vô địch cá nhân toàn quốc lần đầu năm 1960; từ 1960 đến 1979 ông giành 10 chức vô địch cá nhân liên tiếp.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人赛"
+  },
+  {
+   "text": "Hồ Vinh Hoa vô địch cá nhân toàn quốc lần cuối năm 2000, lúc 55 tuổi.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Lý Lai Quần thắng 8 ván, hòa 5 ván và vô địch cá nhân toàn quốc năm 1982, Hồ Vinh Hoa đứng thứ hai.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Cúp Ngũ Dương lần thứ tư tổ chức tháng 1 năm 1984, có Hồ Vinh Hoa, Dương Quan Lân, Liễu Đại Hoa và Lý Lai Quần; Lý Lai Quần vô địch.",
+   "url": "https://www.ourgame.com/news/db/46/45929.html"
+  }
+ ],
+ "notes": [
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Hai kho trùng từng nước; không loại trừ khả năng cùng một gốc xa."
+ ]
+}

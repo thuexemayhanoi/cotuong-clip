@@ -1,0 +1,192 @@
+{
+ "code": "KH010",
+ "source": "history/KH010",
+ "history": "KH010",
+ "brand": "Kỳ Đài Phong Vân",
+ "title": "Tham một Sĩ, mất cả trận",
+ "opening": "",
+ "seconds": [
+  900,
+  1500
+ ],
+ "whole_film": true,
+ "chapters": {
+  "0": "Ván cờ có thật",
+  "1": "Pháo đầu gõ cửa",
+  "10": "Song Xe vượt sông",
+  "19": "Trống trận dồn dập",
+  "25": "Vờn nhau giữa sân",
+  "29": "Hụt một bước chân",
+  "35": "Trả xong món nợ",
+  "43": "Kiếm khách giữ thành",
+  "50": "Xe Đen vờn cửa",
+  "58": "Tham Sĩ gặp họa",
+  "65": "Lấy ngựa thu công",
+  "70": "Đổi kiếm trong cung",
+  "81": "Thu kiếm vào vỏ"
+ },
+ "windows": [
+  [
+   19,
+   23
+  ],
+  [
+   31,
+   34
+  ],
+  [
+   39,
+   42
+  ],
+  [
+   58,
+   62
+  ],
+  [
+   70,
+   74
+  ],
+  [
+   75,
+   79
+  ]
+ ],
+ "pauses": {
+  "33": 7,
+  "59": 9
+ },
+ "branches": {
+  "18": {
+   "line": [
+    "f9e8",
+    "h6g6"
+   ],
+   "text": [
+    "Nếu Đen khép cửa trước bằng Sĩ 6 tiến 5.",
+    "Đỏ đáp Xe 2 bình 3 ép vào con Mã, Đen vẫn còn đủ sức chống đỡ."
+   ],
+   "back": "Ván thật, Xe Đen lách sang, để nhà sau hở một khe."
+  },
+  "23": {
+   "line": [
+    "h6f6",
+    "f9e8"
+   ],
+   "text": [
+    "Nếu Đỏ chần chừ, đi Xe 2 bình 4 mà chưa lấy lại quân.",
+    "Đen đáp Sĩ 6 tiến 5, nhà cửa kín lại, và thế trận gần như cân bằng."
+   ],
+   "back": "Ván thật, Xe Đỏ ăn Mã ngay, chiếm luôn đường giữa."
+  },
+  "25": {
+   "line": [
+    "e6g6",
+    "i9g9"
+   ],
+   "text": [
+    "Nếu Đỏ đánh liền tay bằng Xe 5 bình 3, đè lên con Mã.",
+    "Đen đáp Xe 9 bình 7 để đỡ, và Đỏ giữ thế ép rất nặng."
+   ],
+   "back": "Ván thật, Đỏ kéo Pháo vào giữa trước, chậm hơn một nhịp."
+  },
+  "29": {
+   "line": [
+    "c6e7",
+    "c9e7"
+   ],
+   "text": [
+    "Nếu Đỏ mạnh dạn đi Mã 7 tiến 5, lao thẳng vào ăn Tượng giữa.",
+    "Đen đáp Tượng 3 tiến 5 ăn lại, nhưng cung đã vỡ, và Đỏ hơn rất rõ."
+   ],
+   "back": "Ván thật, con Mã quay đầu, và cơ hội trôi qua."
+  },
+  "32": {
+   "line": [
+    "g5g4",
+    "g3g4"
+   ],
+   "text": [
+    "Nếu Đen chỉ đẩy Tốt 7 tiến 1, tìm đường gỡ ở cánh phải.",
+    "Đỏ đáp Tốt 3 tiến 1 ăn Tốt, Đỏ thắng thế thật rõ ràng."
+   ],
+   "back": "Ván thật, Pháo Đen nhảy vào giữa sân, lật lại cả bàn cờ."
+  },
+  "33": {
+   "line": [
+    "a0a3",
+    "b3a3"
+   ],
+   "text": [
+    "Nếu Đỏ bình tĩnh đi Xe sau tiến 3, lấy Xe đuổi Xe.",
+    "Đen đáp Xe 2 bình 1 đổi quân, thế trận vẫn ngang ngửa."
+   ],
+   "back": "Ván thật, Mã Đỏ liều mình xông vào hông cung."
+  },
+  "34": {
+   "line": [
+    "e9f9",
+    "f7g9"
+   ],
+   "text": [
+    "Nếu Đen né bằng Tướng 5 bình 6, không dám ăn Mã.",
+    "Đỏ đáp Mã 4 tiến 3 ăn luôn chiếc Xe, trận đấu kết thúc tại đây."
+   ],
+   "back": "Ván thật, Sĩ Đen kéo ngã con Mã, hóa giải trong chớp mắt."
+  },
+  "45": {
+   "line": [
+    "e2c2",
+    "h6h2"
+   ],
+   "text": [
+    "Nếu Đỏ đi Pháo 5 bình 7, đưa Pháo sang đỡ cho cánh kia.",
+    "Đen đáp Pháo 8 tiến 4 ép xuống, Đỏ khó chịu nhưng chưa nguy."
+   ],
+   "back": "Ván thật, Tượng Đỏ chạy ra biên."
+  },
+  "58": {
+   "line": [
+    "h9h4",
+    "f3f7"
+   ],
+   "text": [
+    "Nếu Đen nhịn được, chỉ đi Xe 8 tiến 5 đưa thêm quân vào trận.",
+    "Đỏ đáp Xe 4 tiến 4, hai bên vẫn cân bằng tuyệt đối."
+   ],
+   "back": "Ván thật, miếng mồi ngon quá, Pháo Đen không bỏ qua."
+  },
+  "60": {
+   "line": [
+    "g7f5",
+    "f7f5"
+   ],
+   "text": [
+    "Nếu Đen cứu theo cách khác bằng Mã 7 tiến 6, thí con Mã.",
+    "Đỏ đáp Xe 4 thoái 2 ăn Mã, Đỏ hơn nhưng trận đấu còn dài."
+   ],
+   "back": "Ván thật, Pháo Đen bỏ đi tìm đòn chiếu."
+  },
+  "61": {
+   "line": [
+    "f7g7",
+    "b1b0"
+   ],
+   "text": [
+    "Nếu Đỏ ăn Mã ngay bằng Xe 4 bình 3, nhìn thì rất đáng đồng tiền.",
+    "Đen đáp Pháo 2 tiến 1, và bỗng dưng Đen lại thoát hiểm."
+   ],
+   "back": "Ván thật, Tướng Đỏ bước ra trước, chắc chắn hơn nhiều."
+  },
+  "71": {
+   "line": [
+    "h0f1",
+    "h1f1"
+   ],
+   "text": [
+    "Nếu Đỏ lo giữ nhà bằng Mã 2 tiến 4.",
+    "Đen đáp Xe 8 bình 6 ăn Mã, và người nguy lại chính là Đỏ."
+   ],
+   "back": "Ván thật, Xe Đỏ chiếu trước, không nhường nửa nhịp."
+  }
+ }
+}

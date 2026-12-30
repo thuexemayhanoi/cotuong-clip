@@ -1,0 +1,159 @@
+{
+ "id": "KH014",
+ "red": {
+  "name": "Hồ Vinh Hoa",
+  "zh": "胡荣华",
+  "team": "Thượng Hải"
+ },
+ "black": {
+  "name": "Liễu Đại Hoa",
+  "zh": "柳大华",
+  "team": "Hồ Bắc"
+ },
+ "event": "Cúp Ngũ Dương lần 2 năm 1982",
+ "event_zh": "1982年第02届五羊杯全国象棋冠军邀请赛",
+ "year": 1982,
+ "date": "1982-01-09",
+ "place": null,
+ "round": null,
+ "result": "1-0",
+ "moves": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "i9h9",
+  "c3c4",
+  "g6g5",
+  "b0c2",
+  "b9c7",
+  "i0h0",
+  "b7b3",
+  "e3e4",
+  "h7h3",
+  "e4e5",
+  "d9e8",
+  "e5d5",
+  "c9e7",
+  "f0e1",
+  "b3c3",
+  "c2e3",
+  "a9b9",
+  "b2c2",
+  "c3g3",
+  "c4c5",
+  "b9b3",
+  "c5c6",
+  "c7b9",
+  "d5d6",
+  "h3e3",
+  "h0h9",
+  "g7h9",
+  "g2e3",
+  "b3e3",
+  "a0b0",
+  "b9a7",
+  "b0b7",
+  "g3a3",
+  "c6b6",
+  "e3c3",
+  "c2a2",
+  "h9g7",
+  "b6a6",
+  "c3d3",
+  "e2g2",
+  "g7f5",
+  "d6e6",
+  "g5g4",
+  "a6a7",
+  "d3g3",
+  "g0e2",
+  "f5h4",
+  "g2g4",
+  "a3i3",
+  "e6e7",
+  "i3i0",
+  "e0f0",
+  "g3f3",
+  "f0e0",
+  "f3g3",
+  "e0f0",
+  "g3f3",
+  "f0e0",
+  "f3g3",
+  "e0f0",
+  "e8d9",
+  "a2c2",
+  "g3e3",
+  "e7f7",
+  "e3f3",
+  "f0e0",
+  "f3g3",
+  "e0f0",
+  "g3f3",
+  "f0e0",
+  "f3g3",
+  "e0f0",
+  "g3f3",
+  "f0e0",
+  "f3f4",
+  "c2c9",
+  "d9e8",
+  "b7b9",
+  "f4f7",
+  "g4e4",
+  "e9d9",
+  "c9c1",
+  "d9d8",
+  "e4d4",
+  "f7f3",
+  "d4d2"
+ ],
+ "sources": [
+  {
+   "site": "dpxq.com",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván dpxq.com, bản sao trong qp-corpus, ván số 29174.",
+   "moves": "h2e2h9g7h0g2i9h9c3c4g6g5b0c2b9c7i0h0b7b3e3e4h7h3e4e5d9e8e5d5c9e7f0e1b3c3c2e3a9b9b2c2c3g3c4c5b9b3c5c6c7b9d5d6h3e3h0h9g7h9g2e3b3e3a0b0b9a7b0b7g3a3c6b6e3c3c2a2h9g7b6a6c3d3e2g2g7f5d6e6g5g4a6a7d3g3g0e2f5h4g2g4a3i3e6e7i3i0e0f0g3f3f0e0f3g3e0f0g3f3f0e0f3g3e0f0e8d9a2c2g3e3e7f7e3f3f0e0f3g3e0f0g3f3f0e0f3g3e0f0g3f3f0e0f3f4c2c9d9e8b7b9f4f7g4e4e9d9c9c1d9d8e4d4f7f3d4d2",
+   "ends_at": 89,
+   "result": "1-0"
+  },
+  {
+   "site": "wxf-xiangqi.org",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván Liên đoàn Cờ tướng Thế giới, bản sao trong qp-corpus và wukong-xiangqi (tệp 847).",
+   "moves": "h2e2h9g7h0g2i9h9c3c4g6g5b0c2b9c7i0h0b7b3e3e4h7h3e4e5d9e8e5d5c9e7f0e1b3c3c2e3a9b9b2c2c3g3c4c5b9b3c5c6c7b9d5d6h3e3h0h9g7h9g2e3b3e3a0b0b9a7b0b7g3a3c6b6e3c3c2a2h9g7b6a6c3d3e2g2g7f5d6e6g5g4a6a7d3g3g0e2f5h4g2g4a3i3e6e7i3i0e0f0g3f3f0e0f3g3e0f0g3f3f0e0f3g3e0f0e8d9a2c2g3e3e7f7e3f3f0e0f3g3e0f0g3f3f0e0f3g3e0f0g3f3f0e0f3f4c2c9d9e8b7b9f4f7g4e4e9d9c9c1d9d8e4d4f7f3d4d2",
+   "ends_at": 89,
+   "result": "1-0"
+  }
+ ],
+ "context": [
+  {
+   "text": "Ván đấu ngày 9 tháng 1 năm 1982.",
+   "url": "https://github.com/zhengguozi/qp-corpus"
+  },
+  {
+   "text": "Hồ Vinh Hoa vô địch cá nhân toàn quốc lần đầu năm 1960; từ 1960 đến 1979 ông giành 10 chức vô địch cá nhân liên tiếp.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人赛"
+  },
+  {
+   "text": "Hồ Vinh Hoa vô địch cá nhân toàn quốc lần cuối năm 2000, lúc 55 tuổi.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Người vô địch cá nhân toàn quốc năm 1980 là Liễu Đại Hoa.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人赛"
+  },
+  {
+   "text": "Cúp Ngũ Dương lần thứ nhất tổ chức tháng 1 năm 1981, mời Hồ Vinh Hoa, Dương Quan Lân và Liễu Đại Hoa; Liễu Đại Hoa vô địch.",
+   "url": "https://www.ourgame.com/news/db/46/45929.html"
+  },
+  {
+   "text": "Cuối năm 1981, Hồ Vinh Hoa thắng Liễu Đại Hoa và giành Cúp Ngũ Dương lần thứ hai.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  }
+ ],
+ "notes": [
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Hai kho trùng từng nước; không loại trừ khả năng cùng một gốc xa."
+ ]
+}

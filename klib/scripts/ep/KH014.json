@@ -1,0 +1,159 @@
+{
+ "code": "KH014",
+ "source": "history/KH014",
+ "history": "KH014",
+ "brand": "Kỳ Đài Phong Vân",
+ "title": "Tiểu binh phá thành",
+ "opening": "",
+ "seconds": [
+  900,
+  1500
+ ],
+ "whole_film": true,
+ "chapters": {
+  "0": "Ván cờ có thật",
+  "1": "Pháo đầu khai chưởng",
+  "10": "Song Pháo quá hà",
+  "19": "Ngựa đứng giữa trận",
+  "28": "Mưa kiếm giữa đình",
+  "33": "Đất trống người thưa",
+  "45": "Tiểu binh vượt ải",
+  "52": "Một Tốt đổi thành",
+  "55": "Nhà vua chạy vòng",
+  "64": "Vá áo giữa bão",
+  "78": "Lỡ một nhịp thở",
+  "83": "Hỏa chưởng cuối cùng",
+  "89": "Thu kiếm vào vỏ"
+ },
+ "windows": [
+  [
+   28,
+   32
+  ],
+  [
+   51,
+   53
+  ],
+  [
+   56,
+   60
+  ],
+  [
+   68,
+   72
+  ],
+  [
+   79,
+   83
+  ],
+  [
+   85,
+   85
+  ]
+ ],
+ "pauses": {
+  "53": 7,
+  "79": 8
+ },
+ "branches": {
+  "20": {
+   "line": [
+    "h9h5",
+    "a0b0"
+   ],
+   "text": [
+    "Nếu Đen đưa nhầm chiếc Xe kia bằng Xe 8 tiến 4.",
+    "Đỏ đáp Xe 9 bình 8 chiếm ngay đường thẳng, Đen bị ép cả cánh."
+   ],
+   "back": "Ván thật, chiếc Xe góc ra trước, giữ vững thế cân bằng."
+  },
+  "23": {
+   "line": [
+    "d5d6",
+    "e6e5"
+   ],
+   "text": [
+    "Nếu Đỏ đẩy con Tốt bên kia bằng Tốt 6 tiến 1.",
+    "Đen đáp Tốt 5 tiến 1 mở toang đường giữa, Đỏ kém thế ngay."
+   ],
+   "back": "Ván thật, Tốt lộ bảy qua sông mới đúng nhịp."
+  },
+  "30": {
+   "line": [
+    "g5g4",
+    "h9h6"
+   ],
+   "text": [
+    "Nếu Đen mải đi Tốt 7 tiến 1 mà quên lấy lại chiếc Xe.",
+    "Đỏ đáp Xe 2 thoái 3 chạy thoát, Đen mất trắng cả một Xe."
+   ],
+   "back": "Ván thật, Mã Đen quay đầu chém Xe, không thiếu một đồng."
+  },
+  "32": {
+   "line": [
+    "h9g7",
+    "e3d5"
+   ],
+   "text": [
+    "Nếu Đen thu quân bằng Mã 8 tiến 7 mà chưa đòi con Mã.",
+    "Đỏ đáp Mã 5 tiến 6 nhảy thẳng vào đất Đen, và Đỏ hơn hẳn."
+   ],
+   "back": "Ván thật, Xe Đen ăn Mã, đổi cho sạch sân."
+  },
+  "34": {
+   "line": [
+    "b9d8",
+    "c6c7"
+   ],
+   "text": [
+    "Nếu con Mã Đen chạy vào trong bằng Mã 2 tiến 4.",
+    "Đỏ đáp Tốt 7 tiến 1, hai con Tốt Đỏ tràn vào sát cung."
+   ],
+   "back": "Ván thật, Mã nhảy ra biên, tránh xa bầy lính áo đỏ."
+  },
+  "41": {
+   "line": [
+    "d6e6",
+    "g7e6"
+   ],
+   "text": [
+    "Nếu Đỏ ăn ngay Tốt giữa bằng Tốt 6 bình 5.",
+    "Đen đáp Mã 7 tiến 5 ăn lại, con Tốt quý nhất trận mất sớm."
+   ],
+   "back": "Ván thật, Đỏ ăn Tốt biên, để dành con Tốt kia cho việc lớn."
+  },
+  "52": {
+   "line": [
+    "a3e3",
+    "g4f4"
+   ],
+   "text": [
+    "Nếu Đen đưa Pháo vào giữa bằng Pháo 1 bình 5, ghìm con Tốt lại.",
+    "Đỏ đáp Pháo 3 bình 4, và trận đấu vẫn còn ngang ngửa."
+   ],
+   "back": "Ván thật, Pháo Đen ra biên nhặt Tốt, bỏ ngỏ cổng thành."
+  },
+  "59": {
+   "line": [
+    "b7b9",
+    "e8d9"
+   ],
+   "text": [
+    "Nếu Đỏ nhìn ra cửa thắng, đi ngay Xe 8 tiến 2 xuống đáy.",
+    "Đen đáp Sĩ 5 thoái 4 đỡ đòn, nhưng thành đã vỡ, Đỏ thắng thế."
+   ],
+   "back": "Ván thật, Tướng Đỏ lại bước ra, cơ hội trôi qua lần nữa."
+  },
+  "74": {
+   "line": [
+    "f3e3",
+    "c2c9"
+   ],
+   "text": [
+    "Nếu Đen sốt ruột đổi nhịp, đi Xe 6 bình 5 hỏi Tượng giữa.",
+    "Đỏ đáp Pháo 7 tiến 7 chiếu ở hàng đáy, và trận đấu kết thúc rất nhanh."
+   ],
+   "back": "Ván thật, Xe Đen vẫn kiên nhẫn giữ nguyên điệu múa."
+  }
+ }
+}
