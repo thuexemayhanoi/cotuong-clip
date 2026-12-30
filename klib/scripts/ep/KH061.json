@@ -1,0 +1,117 @@
+{
+ "code": "KH061",
+ "source": "history/KH061",
+ "history": "KH061",
+ "brand": "Kỳ Đài Phong Vân",
+ "title": "Không Xe vẫn vây thành",
+ "opening": "",
+ "seconds": [
+  900,
+  1500
+ ],
+ "whole_film": true,
+ "chapters": {
+  "0": "Ván cờ có thật",
+  "1": "Tốt dò đường",
+  "9": "Mở lộ hai cánh",
+  "14": "Đổi Xe đáy sâu",
+  "22": "Pháo Đỏ vào vườn",
+  "34": "Hai bên nhặt Tốt",
+  "41": "Ngựa Đỏ quay về",
+  "50": "Bốn quân ngã xuống",
+  "56": "Pháo Đen gõ đáy",
+  "64": "Song Mã kẹp cung",
+  "76": "Pháo chém Sĩ giữa",
+  "82": "Vòng chiếu ngựa Đen",
+  "88": "Bước hụt của Đen",
+  "93": "Song Pháo khóa vua",
+  "101": "Người lính cuối cùng"
+ },
+ "windows": [
+  [
+   14,
+   15
+  ],
+  [
+   20,
+   21
+  ],
+  [
+   51,
+   56
+  ],
+  [
+   58,
+   63
+  ],
+  [
+   76,
+   78
+  ],
+  [
+   91,
+   96
+  ]
+ ],
+ "pauses": {
+  "57": 8,
+  "89": 9
+ },
+ "branches": {
+  "15": {
+   "line": [
+    "c4c5",
+    "h0g0"
+   ],
+   "text": [
+    "Nếu Đỏ để đó mà đi Tốt 7 tiến 1.",
+    "Đen đáp Xe 8 bình 7 ăn thêm Tượng, chiếc Xe ấy vừa sống vừa phá nhà."
+   ],
+   "back": "Ván thật, Mã Đỏ lấy lại ngay, mỗi bên còn một chiếc Xe."
+  },
+  "53": {
+   "line": [
+    "h6h3",
+    "c5d5"
+   ],
+   "text": [
+    "Nếu Đỏ mải đuổi con Mã, đi Pháo 2 thoái 3.",
+    "Đen đáp Xe 3 bình 4 chạy thoát, và Đỏ thua trắng một chiếc Xe."
+   ],
+   "back": "Ván thật, Mã Đỏ lấy lại Xe, từ đây trên bàn không còn chiếc Xe nào."
+  },
+  "55": {
+   "line": [
+    "f3d2",
+    "a5g5"
+   ],
+   "text": [
+    "Nếu Đỏ đem ngựa về che, đi Mã 4 thoái 6.",
+    "Đen đáp Pháo trước bình 7, bắn mất con Tốt cuối cùng của Đỏ."
+   ],
+   "back": "Ván thật, Tướng tự lùi, giữ lại người lính duy nhất."
+  },
+  "58": {
+   "line": [
+    "a7c7",
+    "g0e2"
+   ],
+   "text": [
+    "Nước chắc hơn là Pháo sau bình 3, đánh chéo sang Tượng.",
+    "Đỏ đáp Tượng 3 tiến 5, và hai bên gần như cân bằng."
+   ],
+   "back": "Ván thật, Đen được một chiếc Sĩ, nhưng Đỏ lại được một nhịp quý."
+  },
+  "63": {
+   "line": [
+    "b6b0",
+    "c2b0"
+   ],
+   "text": [
+    "Nếu Đỏ đem Pháo về đỡ, đi Pháo 8 thoái 6.",
+    "Đen đáp Mã 3 tiến 2, ăn luôn khẩu Pháo ấy, và Đỏ sụp đổ."
+   ],
+   "back": "Ván thật, chỉ cần rút chân voi ra, lửa tự tắt."
+  }
+ }
+}
