@@ -18,18 +18,18 @@ Dấu XQW1: dùng sổ đăng ký chung trên Drive của chủ kênh, đợt n�
 | STT | Ngày 21:30 | Mã | Tiêu đề | Trạng thái |
 |---|---|---|---|---|
 | 1 | 31/12/2026 | KH008 | Phế Xe rồi thắng ở hiệp 37: Hồ Vinh Hoa vs Lữ Khâm 1993 · Cờ tướng hay | Đã hẹn, `UlIUSc7k3uE` |
-| 2 | 1/1/2027 | KH018 | Hồ Vinh Hoa dùng Bình Phong Mã hạ Hứa Ngân Xuyên năm 1992 · Cờ tướng hay | Đã viết lời |
-| 3 | 2/1/2027 | KH007 | Phế Xe, Hồ Vinh Hoa hạ Lý Lai Quần năm 1983 · Cờ tướng hay | Đã viết lời |
+| 2 | 1/1/2027 | KH018 | Hồ Vinh Hoa dùng Bình Phong Mã hạ Hứa Ngân Xuyên năm 1992 · Cờ tướng hay | Đã hẹn, `0iIxSfB_0Nw` |
+| 3 | 2/1/2027 | KH007 | Phế Xe, Hồ Vinh Hoa hạ Lý Lai Quần năm 1983 · Cờ tướng hay | Đã hẹn, `uQV7cGWYPrA` |
 | 4 | 3/1/2027 | KH010 | Cờ tướng hay: Kỳ Thánh Lý Lai Quần vs Kỳ Tiên Hồ Vinh Hoa 1988 | Đã viết lời |
 | 5 | 4/1/2027 | KH014 | Cờ tướng Pháo đầu phá Bình Phong Mã: Hồ Vinh Hoa hạ Liễu Đại Hoa năm 1982 | Đã viết lời |
 | 6 | 5/1/2027 | KH031 | Phế Xe ở hiệp 38: Lý Lai Quần vs Hồ Vinh Hoa 1986 · Cờ tướng hay | Đã viết lời |
 | 7 | 6/1/2027 | KH022 | Cờ tướng Pháo đầu phá Bình Phong Mã: Liễu Đại Hoa vs Hồ Vinh Hoa 1989 | Đã viết lời |
 | 8 | 7/1/2027 | KH004 | Nghệ thuật cờ tướng: Lý Lai Quần phế Pháo hạ Hồ Vinh Hoa năm 1990 | Đã viết lời |
-| 9 | 8/1/2027 | KH013 | Nghệ thuật cờ tướng: Phế Mã, Liễu Đại Hoa vs Hồ Vinh Hoa 1991 | Chờ |
-| 10 | 9/1/2027 | KH006 | Phế Pháo ở hiệp 36: Hồ Vinh Hoa vs Lý Lai Quần 1983 · Nghệ thuật cờ tướng | Chờ |
-| 11 | 10/1/2027 | KH036 | Cờ tướng hay: Kỳ Thánh Lý Lai Quần hạ Kỳ Tiên Hồ Vinh Hoa, 1985 | Chờ |
-| 12 | 11/1/2027 | KH019 | Cờ tướng Pháo đầu phá Bình Phong Mã: Hứa Ngân Xuyên vs Lữ Khâm 2001 | Chờ |
-| 13 | 12/1/2027 | KH017 | Cờ tướng danh thủ: Kỳ Tiên Hồ Vinh Hoa vs Lữ Khâm 2001 | Chờ |
+| 9 | 8/1/2027 | KH013 | Nghệ thuật cờ tướng: Phế Mã, Liễu Đại Hoa vs Hồ Vinh Hoa 1991 | Đã viết lời |
+| 10 | 9/1/2027 | KH006 | Phế Pháo ở hiệp 36: Hồ Vinh Hoa vs Lý Lai Quần 1983 · Nghệ thuật cờ tướng | Đã viết lời |
+| 11 | 10/1/2027 | KH036 | Cờ tướng hay: Kỳ Thánh Lý Lai Quần hạ Kỳ Tiên Hồ Vinh Hoa, 1985 | Đã viết lời |
+| 12 | 11/1/2027 | KH019 | Cờ tướng Pháo đầu phá Bình Phong Mã: Hứa Ngân Xuyên vs Lữ Khâm 2001 | Đã viết lời |
+| 13 | 12/1/2027 | KH017 | Cờ tướng danh thủ: Kỳ Tiên Hồ Vinh Hoa vs Lữ Khâm 2001 | Đã viết lời |
 | 14 | 13/1/2027 | KH061 | Cờ tướng hay năm 1982: Kỳ Tiên Hồ Vinh Hoa hạ Kỳ Ma Dương Quan Lân sau 54 hiệp | Chờ |
 | 15 | 14/1/2027 | KH012 | Phế Xe, có dám không? Từ Thiên Hồng vs Lý Lai Quần 1990 · Cờ tướng hay | Chờ |
 | 16 | 15/1/2027 | KH027 | Cờ tướng tàn cuộc: Triệu Quốc Vinh vs Hồ Vinh Hoa 1989, bên Đỏ thắng ở hiệp 37 | Chờ |
