@@ -1,0 +1,162 @@
+{
+ "code": "KH015",
+ "source": "history/KH015",
+ "history": "KH015",
+ "brand": "Kỳ Đài Phong Vân",
+ "title": "Hai vó ngựa khóa vua",
+ "opening": "",
+ "seconds": [
+  900,
+  1500
+ ],
+ "whole_film": true,
+ "chapters": {
+  "0": "Ván cờ có thật",
+  "1": "Pháo đầu mở trận",
+  "10": "Xe Đen giữ sông",
+  "17": "Đổi cặp Pháo đầu",
+  "24": "Ngựa Đen liều mạng",
+  "33": "Ngựa Đỏ lên cao",
+  "43": "Người lính đi bộ",
+  "53": "Tốt chém Sĩ đáy",
+  "58": "Đen tràn quân xuống",
+  "66": "Tốt Đen áp cung",
+  "73": "Đổi Xe dưới đáy",
+  "82": "Pháo Đen gõ cửa",
+  "93": "Hai ngựa lên đường",
+  "101": "Đao kề hai cung",
+  "107": "Hai vó ngựa khóa vua"
+ },
+ "windows": [
+  [
+   17,
+   18
+  ],
+  [
+   22,
+   27
+  ],
+  [
+   53,
+   57
+  ],
+  [
+   73,
+   76
+  ],
+  [
+   101,
+   105
+  ],
+  [
+   107,
+   109
+  ]
+ ],
+ "pauses": {
+  "52": 8,
+  "72": 8,
+  "106": 9
+ },
+ "branches": {
+  "18": {
+   "line": [
+    "h5g3",
+    "f1f3"
+   ],
+   "text": [
+    "Nếu Đen để đó, nhảy tiếp Mã 8 tiến 7.",
+    "Đỏ đáp Xe 4 tiến 2 đuổi luôn con Mã, và Đen kém hẳn một khẩu Pháo."
+   ],
+   "back": "Ván thật, một đổi một, mỗi bên còn 1 pháo."
+  },
+  "22": {
+   "line": [
+    "e6e5",
+    "f3g3"
+   ],
+   "text": [
+    "Nếu Đen mải ăn con Tốt giữa, đi Tốt 5 tiến 1.",
+    "Đỏ đáp Xe 4 bình 3, chém luôn con Mã, và trận đấu ngả hẳn sang Đỏ."
+   ],
+   "back": "Ván thật, Tốt Đen kịp tới đỡ, Mã đứng vững giữa đất Đỏ."
+  },
+  "33": {
+   "line": [
+    "f2f1",
+    "d1b1"
+   ],
+   "text": [
+    "Nên hỏi khẩu Pháo Đen trước, bằng Xe 4 thoái 1.",
+    "Đen đáp Pháo 4 bình 2 chạy đi, và Đỏ vẫn giữ phần hơn."
+   ],
+   "back": "Ván thật, Đỏ muốn đánh nhanh, cho Mã đi trước."
+  },
+  "56": {
+   "line": [
+    "d9e8",
+    "e3d5"
+   ],
+   "text": [
+    "Cần kíp là Sĩ 4 tiến 5, che cửa cho vua trước.",
+    "Đỏ đáp Mã 5 tiến 6 xông lên, Đỏ hơn, nhưng Đen còn giữ được nhà."
+   ],
+   "back": "Ván thật, Đen đi Tốt, và mất luôn con ngựa."
+  },
+  "65": {
+   "line": [
+    "c2e3",
+    "f3e3"
+   ],
+   "text": [
+    "Nếu Đỏ lấy Mã mà che, đi Mã 7 tiến 5.",
+    "Đen đáp Tốt 6 bình 5 ăn luôn con Mã, và cục diện đảo ngược."
+   ],
+   "back": "Ván thật, Sĩ đứng ra chắn, Mã vẫn còn nguyên."
+  },
+  "75": {
+   "line": [
+    "d8e8",
+    "e9e8"
+   ],
+   "text": [
+    "Nếu Đỏ ham chiếc Sĩ, đi Xe 6 bình 5.",
+    "Đen đáp Tướng 5 tiến 1, vua Đen tự tay bắt Xe, và Đỏ hết sạch đòn."
+   ],
+   "back": "Ván thật, Đỏ chọn đổi Xe, giữ chắc phần hơn quân."
+  },
+  "76": {
+   "line": [
+    "f8f9",
+    "g9h9"
+   ],
+   "text": [
+    "Nếu Đen đem Pháo ra che, đi Pháo 6 thoái 1.",
+    "Đỏ đáp Xe 3 bình 2, rút ra an toàn, và Đen thua đứt một chiếc Xe."
+   ],
+   "back": "Ván thật, một đổi một, mỗi bên còn một chiếc Xe."
+  },
+  "94": {
+   "line": [
+    "b5b1",
+    "d1d2"
+   ],
+   "text": [
+    "Đánh trước thì tốt hơn, đi Xe 2 tiến 4 chiếu ngay.",
+    "Đỏ đáp Tướng 6 tiến 1, hai bên vẫn còn đuổi nhau, Đỏ chỉ hơn chút ít."
+   ],
+   "back": "Ván thật, chiếc Sĩ rời giữa, cửa nhà Đen mở ra đúng lúc ngựa tới."
+  },
+  "100": {
+   "line": [
+    "b1b2",
+    "d2d1"
+   ],
+   "text": [
+    "Muốn giữ nhịp thì phải chiếu tiếp, đi Xe 2 thoái 1.",
+    "Đỏ đáp Tướng 6 thoái 1, và cuộc rượt đuổi còn kéo dài."
+   ],
+   "back": "Ván thật, Đen dừng tay một nhịp, chỉ một nhịp ấy thôi."
+  }
+ }
+}
