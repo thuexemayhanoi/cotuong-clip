@@ -105,6 +105,7 @@
 33|C|@! Pháo Đỏ vẫn bắn, con Mã Đen đổ xuống!
 33|A|Đen chỉ còn 1 mã, còn 2 xe, 2 pháo, 4 tốt, đang tạm kém một quân.
 33|B|Thuốc nổ bén lửa rồi, không ai dập được nữa!
+33|C|Khói trùm kín cánh phải, không còn thấy bờm ngựa đâu!
 34|C|@! Pháo Đen chớp thời cơ, bay xuyên bàn cờ, chém bật chiếc Sĩ Đỏ!
 34|A|Đây chính là mũi đánh giấu từ lúc nãy, Xe làm ngòi, Pháo lao thẳng xuống cung.
 34|B|Tấm khiên hạ xuống, mũi tên đã ở trong màn vua!
@@ -228,6 +229,7 @@
 73|C|Dứt Sĩ Ép Vua! @, chiếu! Xe Đỏ chém bay chiếc Sĩ cuối cùng, kề ngay sườn Tướng!
 73|A|Đen còn 2 xe, 1 mã, 2 pháo, mà không quân nào về kịp.
 73|B|Năm người lính giỏi nhất, đều đang ở ngoài thành!
+73|C|Lưỡi kiếm dừng lại, chỉ cách áo bào đúng một ô!
 74|A|@, Tướng Đen trèo lên, chỉ có một đường ấy.
 74|B|Một bậc thang cuối, phía trên là trời đêm!
 74|A|Hàng đáy đã có Pháo canh, bên sườn lại có Mã rình, vua Đen kẹt ở giữa.
