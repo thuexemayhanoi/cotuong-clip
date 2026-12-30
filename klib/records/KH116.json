@@ -1,0 +1,152 @@
+{
+ "id": "KH116",
+ "red": {
+  "name": "Triệu Quốc Vinh",
+  "zh": "赵国荣",
+  "team": "Hắc Long Giang"
+ },
+ "black": {
+  "name": "Hồ Vinh Hoa",
+  "zh": "胡荣华",
+  "team": "Thượng Hải"
+ },
+ "event": "Giải đối kháng siêu sao Nam Bắc Cúp Ngân hàng Hợp tác 1990",
+ "event_zh": "1990年合作银行杯南北超级棋星对抗赛",
+ "year": 1990,
+ "date": "1990-09-02",
+ "place": null,
+ "round": null,
+ "result": "0-1",
+ "moves": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "i9h9",
+  "i0h0",
+  "b9c7",
+  "c3c4",
+  "g6g5",
+  "h0h6",
+  "h7i7",
+  "h6g6",
+  "i7i8",
+  "b0c2",
+  "d9e8",
+  "b2a2",
+  "i8g8",
+  "g6f6",
+  "g7h5",
+  "a0b0",
+  "a9b9",
+  "f6f8",
+  "b7b8",
+  "f8f3",
+  "b8b1",
+  "g2e1",
+  "h5g3",
+  "e2g2",
+  "g9e7",
+  "c2d4",
+  "h9h4",
+  "e1c2",
+  "b1b3",
+  "e3e4",
+  "h4e4",
+  "c0e2",
+  "b3b5",
+  "d0e1",
+  "g5g4",
+  "d4c6",
+  "g8g6",
+  "c4c5",
+  "e7c5",
+  "g2h2",
+  "g4h4",
+  "f3c3",
+  "c9e7",
+  "c6e7",
+  "c5e7",
+  "c3g3",
+  "b5g5",
+  "b0b9",
+  "c7b9",
+  "g3d3",
+  "b9c7",
+  "h2i2",
+  "e4g4",
+  "e0d0",
+  "g4g3",
+  "d3g3",
+  "g6g3",
+  "i2i6",
+  "c7d5",
+  "c2d4",
+  "d5f4",
+  "d4f5",
+  "g3d3",
+  "f5e7",
+  "e8d7",
+  "e7g8",
+  "e9d9",
+  "i6a6",
+  "d3d6",
+  "d0e0",
+  "g5e5",
+  "a6c6",
+  "f4d3",
+  "a2c2",
+  "d3b4",
+  "c6e6",
+  "b4c2",
+  "e6h6",
+  "f9e8",
+  "g8i7",
+  "c2a3",
+  "i7g6",
+  "e5e6"
+ ],
+ "sources": [
+  {
+   "site": "dpxq.com",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván dpxq.com, bản sao trong qp-corpus, ván số 89320.",
+   "moves": "h2e2h9g7h0g2i9h9i0h0b9c7c3c4g6g5h0h6h7i7h6g6i7i8b0c2d9e8b2a2i8g8g6f6g7h5a0b0a9b9f6f8b7b8f8f3b8b1g2e1h5g3e2g2g9e7c2d4h9h4e1c2b1b3e3e4h4e4c0e2b3b5d0e1g5g4d4c6g8g6c4c5e7c5g2h2g4h4f3c3c9e7c6e7c5e7c3g3b5g5b0b9c7b9g3d3b9c7h2i2e4g4e0d0g4g3d3g3g6g3i2i6c7d5c2d4d5f4d4f5g3d3f5e7e8d7e7g8e9d9i6a6d3d6d0e0g5e5a6c6f4d3a2c2d3b4c6e6b4c2e6h6f9e8g8i7c2a3i7g6e5e6",
+   "ends_at": 86,
+   "result": "0-1"
+  },
+  {
+   "site": "wxf-xiangqi.org",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván Liên đoàn Cờ tướng Thế giới, bản sao trong qp-corpus và wukong-xiangqi (tệp 1720).",
+   "moves": "h2e2h9g7h0g2i9h9i0h0b9c7c3c4g6g5h0h6h7i7h6g6i7i8b0c2d9e8b2a2i8g8g6f6g7h5a0b0a9b9f6f8b7b8f8f3b8b1g2e1h5g3e2g2g9e7c2d4h9h4e1c2b1b3e3e4h4e4c0e2b3b5d0e1g5g4d4c6g8g6c4c5e7c5g2h2g4h4f3c3c9e7c6e7c5e7c3g3b5g5b0b9c7b9g3d3b9c7h2i2e4g4e0d0g4g3d3g3g6g3i2i6c7d5c2d4d5f4d4f5g3d3f5e7e8d7e7g8e9d9i6a6d3d6d0e0g5e5a6c6f4d3a2c2d3b4c6e6b4c2e6h6f9e8g8i7c2a3i7g6e5e6",
+   "ends_at": 86,
+   "result": "0-1"
+  }
+ ],
+ "context": [
+  {
+   "text": "Ván đấu ngày 2 tháng 9 năm 1990.",
+   "url": "https://github.com/zhengguozi/qp-corpus"
+  },
+  {
+   "text": "Triệu Quốc Vinh vô địch cá nhân toàn quốc các năm 1990, 1992, 1995 và 2008.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人锦标赛"
+  },
+  {
+   "text": "Triệu Quốc Vinh vô địch thế giới năm 1991.",
+   "url": "https://zh.wikipedia.org/wiki/世界象棋锦标赛"
+  },
+  {
+   "text": "Hồ Vinh Hoa vô địch cá nhân toàn quốc lần đầu năm 1960; từ 1960 đến 1979 ông giành 10 chức vô địch cá nhân liên tiếp.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人赛"
+  },
+  {
+   "text": "Hồ Vinh Hoa vô địch cá nhân toàn quốc lần cuối năm 2000, lúc 55 tuổi.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  }
+ ],
+ "notes": [
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Hai kho trùng từng nước; không loại trừ khả năng cùng một gốc xa."
+ ]
+}

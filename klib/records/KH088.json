@@ -1,0 +1,153 @@
+{
+ "id": "KH088",
+ "red": {
+  "name": "Lý Lai Quần",
+  "zh": "李来群",
+  "team": "Hà Bắc"
+ },
+ "black": {
+  "name": "Liễu Đại Hoa",
+  "zh": "柳大华",
+  "team": "Hồ Bắc"
+ },
+ "event": "Cúp Ngũ Dương lần 5 năm 1985",
+ "event_zh": "1985年第05届五羊杯全国象棋冠军邀请赛",
+ "year": 1985,
+ "date": "1985-01-13",
+ "place": null,
+ "round": null,
+ "result": "1-0",
+ "moves": [
+  "h2e2",
+  "b9c7",
+  "h0g2",
+  "h9g7",
+  "i0h0",
+  "i9h9",
+  "c3c4",
+  "g6g5",
+  "h0h6",
+  "h7i7",
+  "h6g6",
+  "i7i8",
+  "b0a2",
+  "h9h4",
+  "e3e4",
+  "d9e8",
+  "b2c2",
+  "i8g8",
+  "g6f6",
+  "g5g4",
+  "a0b0",
+  "a9b9",
+  "g3g4",
+  "h4g4",
+  "b0b6",
+  "c9e7",
+  "c4c5",
+  "b7a7",
+  "b6c6",
+  "c7d9",
+  "a2c3",
+  "g7h5",
+  "f6f5",
+  "h5g3",
+  "c3b5",
+  "g3e4",
+  "c6e6",
+  "e4d2",
+  "e0e1",
+  "a7a8",
+  "e6f6",
+  "g8f8",
+  "f5d5",
+  "d2e4",
+  "f6f4",
+  "g4f4",
+  "g2f4",
+  "e8f7",
+  "f4g6",
+  "f8e8",
+  "c5c6",
+  "e4g3",
+  "b5d6",
+  "e8e2",
+  "g0e2",
+  "f9e8",
+  "d5d3",
+  "b9b1",
+  "e1e0",
+  "g3f1",
+  "d6c8",
+  "e9f9",
+  "d0e1",
+  "d9b8",
+  "g6h8",
+  "f9f8",
+  "c2c4",
+  "e8d7",
+  "c4f4",
+  "f8e8",
+  "f4e4",
+  "e7g5",
+  "h8f7",
+  "a8c8",
+  "f7e5",
+  "g9e7",
+  "e5d7",
+  "e7g9",
+  "d7e5",
+  "g9e7",
+  "c6c7",
+  "b1b4",
+  "c7c8",
+  "b4e4",
+  "c8d8",
+  "e8e9",
+  "e5f7"
+ ],
+ "sources": [
+  {
+   "site": "dpxq.com",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván dpxq.com, bản sao trong qp-corpus, ván số 85847.",
+   "moves": "h2e2b9c7h0g2h9g7i0h0i9h9c3c4g6g5h0h6h7i7h6g6i7i8b0a2h9h4e3e4d9e8b2c2i8g8g6f6g5g4a0b0a9b9g3g4h4g4b0b6c9e7c4c5b7a7b6c6c7d9a2c3g7h5f6f5h5g3c3b5g3e4c6e6e4d2e0e1a7a8e6f6g8f8f5d5d2e4f6f4g4f4g2f4e8f7f4g6f8e8c5c6e4g3b5d6e8e2g0e2f9e8d5d3b9b1e1e0g3f1d6c8e9f9d0e1d9b8g6h8f9f8c2c4e8d7c4f4f8e8f4e4e7g5h8f7a8c8f7e5g9e7e5d7e7g9d7e5g9e7c6c7b1b4c7c8b4e4c8d8e8e9e5f7",
+   "ends_at": 87,
+   "result": "1-0"
+  },
+  {
+   "site": "wxf-xiangqi.org",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván Liên đoàn Cờ tướng Thế giới, bản sao trong qp-corpus và wukong-xiangqi (tệp 894).",
+   "moves": "h2e2b9c7h0g2h9g7i0h0i9h9c3c4g6g5h0h6h7i7h6g6i7i8b0a2h9h4e3e4d9e8b2c2i8g8g6f6g5g4a0b0a9b9g3g4h4g4b0b6c9e7c4c5b7a7b6c6c7d9a2c3g7h5f6f5h5g3c3b5g3e4c6e6e4d2e0e1a7a8e6f6g8f8f5d5d2e4f6f4g4f4g2f4e8f7f4g6f8e8c5c6e4g3b5d6e8e2g0e2f9e8d5d3b9b1e1e0g3f1d6c8e9f9d0e1d9b8g6h8f9f8c2c4e8d7c4f4f8e8f4e4e7g5h8f7a8c8f7e5g9e7e5d7e7g9d7e5g9e7c6c7b1b4c7c8b4e4c8d8e8e9e5f7",
+   "ends_at": 87,
+   "result": "1-0"
+  }
+ ],
+ "context": [
+  {
+   "text": "Ván đấu ngày 13 tháng 1 năm 1985.",
+   "url": "https://github.com/zhengguozi/qp-corpus"
+  },
+  {
+   "text": "Lý Lai Quần thắng 8 ván, hòa 5 ván và vô địch cá nhân toàn quốc năm 1982, Hồ Vinh Hoa đứng thứ hai.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  },
+  {
+   "text": "Cúp Ngũ Dương lần thứ tư tổ chức tháng 1 năm 1984, có Hồ Vinh Hoa, Dương Quan Lân, Liễu Đại Hoa và Lý Lai Quần; Lý Lai Quần vô địch.",
+   "url": "https://www.ourgame.com/news/db/46/45929.html"
+  },
+  {
+   "text": "Người vô địch cá nhân toàn quốc năm 1980 là Liễu Đại Hoa.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人赛"
+  },
+  {
+   "text": "Cúp Ngũ Dương lần thứ nhất tổ chức tháng 1 năm 1981, mời Hồ Vinh Hoa, Dương Quan Lân và Liễu Đại Hoa; Liễu Đại Hoa vô địch.",
+   "url": "https://www.ourgame.com/news/db/46/45929.html"
+  }
+ ],
+ "notes": [
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Hai kho trùng từng nước; không loại trừ khả năng cùng một gốc xa."
+ ]
+}

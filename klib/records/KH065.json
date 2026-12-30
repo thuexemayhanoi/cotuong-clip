@@ -1,0 +1,147 @@
+{
+ "id": "KH065",
+ "red": {
+  "name": "Lữ Khâm",
+  "zh": "吕钦",
+  "team": "Quảng Đông"
+ },
+ "black": {
+  "name": "Liễu Đại Hoa",
+  "zh": "柳大华",
+  "team": "Hồ Bắc"
+ },
+ "event": "Cúp Ngân Lệ lần 10 năm 1999",
+ "event_zh": "1999年第10届银荔杯象棋争霸赛",
+ "year": 1999,
+ "date": "1999-05-10",
+ "place": null,
+ "round": null,
+ "result": "1-0",
+ "moves": [
+  "h2e2",
+  "h9g7",
+  "h0g2",
+  "i9h9",
+  "i0h0",
+  "b9c7",
+  "b0a2",
+  "g6g5",
+  "b2c2",
+  "b7b5",
+  "h0h6",
+  "g7f5",
+  "a0b0",
+  "a9b9",
+  "b0b4",
+  "c9e7",
+  "h6f6",
+  "f5g3",
+  "f6h6",
+  "h9h8",
+  "a3a4",
+  "b9b8",
+  "c2c6",
+  "h7g7",
+  "h6h8",
+  "b8h8",
+  "b4b5",
+  "g3e2",
+  "c0e2",
+  "g7g2",
+  "a2b4",
+  "h8d8",
+  "b5b7",
+  "d8d4",
+  "c3c4",
+  "c7e8",
+  "c6i6",
+  "e8c9",
+  "b7b6",
+  "d4d5",
+  "b6a6",
+  "d5e5",
+  "b4c6",
+  "e5e3",
+  "c6d8",
+  "e3i3",
+  "d8f7",
+  "e9e8",
+  "a6e6",
+  "c9b7",
+  "e6b6",
+  "b7d8",
+  "d0e1",
+  "e8f8",
+  "f7h8",
+  "f8e8",
+  "b6d6",
+  "g2h2",
+  "h8f9",
+  "e8e9",
+  "f9g7",
+  "d8f7",
+  "i6e6",
+  "e7c9",
+  "d6d7",
+  "h2h7",
+  "e0d0",
+  "i3e3",
+  "d7d9",
+  "e9e8",
+  "e6i6",
+  "e3i3",
+  "i6a6",
+  "i3i6",
+  "d9d8",
+  "e8e9",
+  "a6a9",
+  "c9a7",
+  "d8d9",
+  "e9e8",
+  "a9g9"
+ ],
+ "sources": [
+  {
+   "site": "dpxq.com",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván dpxq.com, bản sao trong qp-corpus, ván số 570.",
+   "moves": "h2e2h9g7h0g2i9h9i0h0b9c7b0a2g6g5b2c2b7b5h0h6g7f5a0b0a9b9b0b4c9e7h6f6f5g3f6h6h9h8a3a4b9b8c2c6h7g7h6h8b8h8b4b5g3e2c0e2g7g2a2b4h8d8b5b7d8d4c3c4c7e8c6i6e8c9b7b6d4d5b6a6d5e5b4c6e5e3c6d8e3i3d8f7e9e8a6e6c9b7e6b6b7d8d0e1e8f8f7h8f8e8b6d6g2h2h8f9e8e9f9g7d8f7i6e6e7c9d6d7h2h7e0d0i3e3d7d9e9e8e6i6e3i3i6a6i3i6d9d8e8e9a6a9c9a7d8d9e9e8a9g9",
+   "ends_at": 81,
+   "result": "1-0"
+  },
+  {
+   "site": "wxf-xiangqi.org",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván Liên đoàn Cờ tướng Thế giới, bản sao trong qp-corpus và wukong-xiangqi (tệp 25843).",
+   "moves": "h2e2h9g7h0g2i9h9i0h0b9c7b0a2g6g5b2c2b7b5h0h6g7f5a0b0a9b9b0b4c9e7h6f6f5g3f6h6h9h8a3a4b9b8c2c6h7g7h6h8b8h8b4b5g3e2c0e2g7g2a2b4h8d8b5b7d8d4c3c4c7e8c6i6e8c9b7b6d4d5b6a6d5e5b4c6e5e3c6d8e3i3d8f7e9e8a6e6c9b7e6b6b7d8d0e1e8f8f7h8f8e8b6d6g2h2h8f9e8e9f9g7d8f7i6e6e7c9d6d7h2h7e0d0i3e3d7d9e9e8e6i6e3i3i6a6i3i6d9d8e8e9a6a9c9a7d8d9e9e8a9g9",
+   "ends_at": 81,
+   "result": "1-0"
+  }
+ ],
+ "context": [
+  {
+   "text": "Ván đấu ngày 10 tháng 5 năm 1999.",
+   "url": "https://github.com/zhengguozi/qp-corpus"
+  },
+  {
+   "text": "Lữ Khâm vô địch cá nhân toàn quốc các năm 1986, 1988, 1999, 2003 và 2004.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人锦标赛"
+  },
+  {
+   "text": "Lữ Khâm vô địch thế giới các năm 1990, 1995, 1997, 2001 và 2005.",
+   "url": "https://zh.wikipedia.org/wiki/世界象棋锦标赛"
+  },
+  {
+   "text": "Người vô địch cá nhân toàn quốc năm 1980 là Liễu Đại Hoa.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人赛"
+  },
+  {
+   "text": "Cúp Ngũ Dương lần thứ nhất tổ chức tháng 1 năm 1981, mời Hồ Vinh Hoa, Dương Quan Lân và Liễu Đại Hoa; Liễu Đại Hoa vô địch.",
+   "url": "https://www.ourgame.com/news/db/46/45929.html"
+  }
+ ],
+ "notes": [
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Hai kho trùng từng nước; không loại trừ khả năng cùng một gốc xa."
+ ]
+}
