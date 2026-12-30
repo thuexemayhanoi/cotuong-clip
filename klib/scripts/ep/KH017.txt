@@ -74,7 +74,7 @@
 32|B|Lùi ra tới cổng, vẫn ngoái lại nhìn vào trong!
 33|A|Xe 6 tiến 5, Xe Đỏ phóng thẳng vào sát cung Đen.
 33|B|Khách vào nhà ta, thì ta cũng sang nhà khách!
-33|A|Xe đứng ở đây thì chiếc Sĩ và chiếc Tượng của Đen đều không dám nhúc nhích.
+33|A|Xe đứng sát bên cung thế này, Đen phải dè chừng từng nước ở hai hàng cuối.
 34|A|Mã 8 thoái 6, Mã Đen quay về bờ sông mình, vì ở nhà đang có việc.
 34|B|Nghe tiếng chó sủa sau lưng, ngựa vội quay đầu!
 35|A|Tốt 7 tiến 1, Đỏ đẩy Tốt sang sông, lại chìa ra cho Đen ăn.
