@@ -1,0 +1,128 @@
+{
+ "code": "KH036",
+ "source": "history/KH036",
+ "history": "KH036",
+ "brand": "Kỳ Đài Phong Vân",
+ "title": "Một con Mã đổi hai chiếc Tượng",
+ "opening": "",
+ "seconds": [
+  900,
+  1500
+ ],
+ "whole_film": true,
+ "chapters": {
+  "0": "Ván cờ có thật",
+  "1": "Voi trắng ra sân",
+  "8": "Xe Đen vượt sông",
+  "15": "Hai Xe chạm mặt",
+  "23": "Pháo bay qua sông",
+  "34": "Bỏ lỡ một nhịp",
+  "42": "Xe Đỏ rẽ ra biên",
+  "51": "Vua Đen lên lầu",
+  "54": "Bốn bước lạc đường",
+  "61": "Ngựa Đen ngã trước",
+  "70": "Pháo Đen gõ cửa",
+  "77": "Mượn ngựa làm ngòi",
+  "81": "Một Mã đổi hai Tượng",
+  "88": "Chiếc Xe đi lạc",
+  "91": "Lưới khép giữa cung"
+ },
+ "windows": [
+  [
+   21,
+   24
+  ],
+  [
+   32,
+   33
+  ],
+  [
+   47,
+   51
+  ],
+  [
+   57,
+   61
+  ],
+  [
+   81,
+   85
+  ],
+  [
+   89,
+   93
+  ]
+ ],
+ "pauses": {
+  "36": 8,
+  "80": 10
+ },
+ "branches": {
+  "22": {
+   "line": [
+    "i7i3",
+    "h5h9"
+   ],
+   "text": [
+    "Nếu Đen chưa vội bắt lại Xe, đi Pháo 9 tiến 4 ăn Tốt.",
+    "Đỏ đáp Xe 2 tiến 4 chém nốt chiếc Xe đáy, và Đen thua ngay tại chỗ."
+   ],
+   "back": "Ván thật, Xe Đen lấy lại đủ vốn, mỗi bên còn một chiếc Xe."
+  },
+  "37": {
+   "line": [
+    "c6e7",
+    "c9e7"
+   ],
+   "text": [
+    "Nước mạnh nhất là Mã 7 tiến 5, lao thẳng vào ăn Tượng giữa.",
+    "Đen đáp Tượng 3 tiến 5 ăn Mã, thì khẩu Pháo Đỏ phía sau có đường bắn sập con Mã Đen."
+   ],
+   "back": "Ván thật, chiếc Tượng thoát nạn, nhưng chỉ là thoát tạm thôi."
+  },
+  "55": {
+   "line": [
+    "g8i9",
+    "e8e9"
+   ],
+   "text": [
+    "Mạnh hơn là Mã 3 tiến 1, mở đường cho Xe chiếu ngay lập tức.",
+    "Đen đáp Tướng 5 thoái 1, và Đỏ vẫn giữ trọn thế công."
+   ],
+   "back": "Ván thật, Pháo Đỏ rời chỗ quá sớm, Đen được một hơi thở."
+  },
+  "56": {
+   "line": [
+    "c7e6",
+    "g8i7"
+   ],
+   "text": [
+    "Lối thoát nằm ở con Mã sau, đi Mã sau tiến 5 về giữa.",
+    "Đỏ đáp Mã 3 thoái 1, và hai bên gần như trở lại thế cân bằng."
+   ],
+   "back": "Ván thật, con Mã sau đứng nguyên chỗ cũ, và nó sẽ không bao giờ rời đi được nữa."
+  },
+  "82": {
+   "line": [
+    "g6g7",
+    "e7f5"
+   ],
+   "text": [
+    "Nếu Đen không ăn, mà đi Xe 7 thoái 1 giữ hàng.",
+    "Đỏ đáp Mã 5 thoái 4 chiếu Tướng, Đỏ thắng còn nhanh hơn nữa."
+   ],
+   "back": "Ván thật, Tượng Đen buộc phải ăn, dù biết phía sau còn một con Mã."
+  },
+  "88": {
+   "line": [
+    "e8f9",
+    "h7e7"
+   ],
+   "text": [
+    "Cố thủ thì phải đi Sĩ 5 thoái 6, khép kín hàng đáy.",
+    "Đỏ đáp Xe 2 bình 5, Đỏ vẫn hơn hẳn, nhưng Đen còn cầm cự được."
+   ],
+   "back": "Ván thật, hàng đáy bên ấy trống trơn, mà kiếm Đỏ thì đã ở ngay bên trên."
+  }
+ }
+}
