@@ -34,7 +34,7 @@ Dấu XQW1: dùng sổ đăng ký chung trên Drive của chủ kênh, đợt n�
 | 15 | 14/1/2027 | KH012 | Phế Xe, có dám không? Từ Thiên Hồng vs Lý Lai Quần 1990 · Cờ tướng hay | Đã hẹn, `CDb_5lJMgTs` |
 | 16 | 15/1/2027 | KH027 | Cờ tướng tàn cuộc: Triệu Quốc Vinh vs Hồ Vinh Hoa 1989, bên Đỏ thắng ở hiệp 37 | Đã hẹn, `lRSemuk8XUs` |
 | 17 | 16/1/2027 | KH055 | Cờ tướng Pháo đầu phá Bình Phong Mã: Hồ Vinh Hoa hạ Triệu Quốc Vinh năm 1992 | Đã hẹn, `2rCkStvAmF0` |
-| 18 | 17/1/2027 | KH062 | Hứa Ngân Xuyên dùng Bình Phong Mã hạ Liễu Đại Hoa năm 2009 · Cờ tướng hay | Đã viết lời |
+| 18 | 17/1/2027 | KH062 | Hứa Ngân Xuyên dùng Bình Phong Mã hạ Liễu Đại Hoa năm 2009 · Cờ tướng hay | Có gói SEO |
 | 19 | 18/1/2027 | KH041 | Cờ tướng tàn cuộc: Lữ Khâm vs Hứa Ngân Xuyên 1999, bên Đỏ thắng ở hiệp 50 | Đã viết lời |
 | 20 | 19/1/2027 | KH059 | Cờ tướng tàn cuộc: Liễu Đại Hoa hạ Hồ Vinh Hoa ở hiệp 54, năm 1985 | Đã viết lời |
 | 21 | 20/1/2027 | KH015 | Pháo đầu Mã đội: Liễu Đại Hoa vs Dương Quan Lân 1983, bên Đỏ thắng · Cờ tướng hay | Đã viết lời |
@@ -50,7 +50,7 @@ Dấu XQW1: dùng sổ đăng ký chung trên Drive của chủ kênh, đợt n�
 | 31 | 30/1/2027 | KH088 | Cờ tướng Pháo đầu phá Bình Phong Mã: Lý Lai Quần vs Liễu Đại Hoa 1985 | Đã viết lời |
 | 32 | 31/1/2027 | KH074 | Cờ tướng tàn cuộc: Triệu Quốc Vinh hạ Hồ Vinh Hoa ở hiệp 52, năm 1990 | Đã viết lời |
 | 33 | 1/2/2027 | KH113 | Cờ tướng Pháo đầu phá Bình Phong Mã: Hứa Ngân Xuyên hạ Liễu Đại Hoa năm 2000 | Đã viết lời |
-| 34 | 2/2/2027 | KH069 | Bình Phong Mã, đi hậu vẫn thắng: Liễu Đại Hoa vs Lý Lai Quần 1988 · Cờ tướng hay | Chờ |
+| 34 | 2/2/2027 | KH069 | Bình Phong Mã, đi hậu vẫn thắng: Liễu Đại Hoa vs Lý Lai Quần 1988 · Cờ tướng hay | Đã viết lời |
 | 35 | 3/2/2027 | KH078 | Thuận Pháo: Dương Quan Lân vs Hồ Vinh Hoa 1982, bên Đen thắng · Cờ tướng hay | Chờ |
 | 36 | 4/2/2027 | KH035 | Nghệ thuật cờ tướng: Phế Pháo, Triệu Quốc Vinh vs Lữ Khâm 1997 | Chờ |
 | 37 | 5/2/2027 | KH195 | Cờ tướng hay: Nguyễn Thành Bảo vs Hứa Ngân Xuyên 2010 | Chờ |

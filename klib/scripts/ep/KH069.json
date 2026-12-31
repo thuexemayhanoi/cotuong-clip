@@ -3,7 +3,7 @@
  "source": "history/KH069",
  "history": "KH069",
  "brand": "Kỳ Đài Phong Vân",
- "title": "Kiếm Hiệp Kỳ Đài",
+ "title": "Lũ Tốt tràn bờ",
  "opening": "",
  "seconds": [
   900,
@@ -11,9 +11,185 @@
  ],
  "whole_film": true,
  "chapters": {
-  "0": "Ván cờ có thật"
+  "0": "Ván cờ có thật",
+  "1": "Pháo đầu mở trận",
+  "10": "Tốt biên lên đường",
+  "16": "Mã Đen sang sông",
+  "22": "Pháo Đen chặn lộ",
+  "26": "Tốt Đen tràn bờ",
+  "31": "Tốt ngồi giữa ruộng",
+  "36": "Khẩu Pháo bỏ đi",
+  "42": "Xe Đen bẻ ngà",
+  "49": "Nước dâng từng tấc",
+  "60": "Hai bên cùng hụt",
+  "65": "Tốt Đen vào cung",
+  "70": "Pháo Đen làm mồi",
+  "76": "Vỡ đê"
  },
- "windows": [],
- "pauses": {},
- "branches": {}
+ "windows": [
+  [
+   27,
+   30
+  ],
+  [
+   36,
+   36
+  ],
+  [
+   39,
+   42
+  ],
+  [
+   46,
+   48
+  ],
+  [
+   73,
+   78
+  ],
+  [
+   80,
+   82
+  ]
+ ],
+ "pauses": {
+  "25": 8,
+  "45": 8,
+  "59": 8,
+  "72": 9
+ },
+ "branches": {
+  "12": {
+   "line": [
+    "b7a7",
+    "a0b0"
+   ],
+   "text": [
+    "Nếu Đen kéo Pháo ra biên, đi Pháo 2 bình 1.",
+    "Đỏ đáp Xe 9 bình 8, chiếc Xe góc ra lộ thoáng, và Đỏ dễ đánh hơn."
+   ],
+   "back": "Ván thật, Mã nhảy lên trước, ba quân Đen đứng thẳng một hàng."
+  },
+  "26": {
+   "line": [
+    "h3h4",
+    "f4g6"
+   ],
+   "text": [
+    "Nếu Đen chỉ lùi Pháo, đi Pháo 8 thoái 1.",
+    "Đỏ đáp Mã 4 tiến 3, ăn Tốt mà vào trận, và Đỏ hơn rõ."
+   ],
+   "back": "Ván thật, Đen bỏ mặc con Mã, đổi lấy một đợt sóng."
+  },
+  "37": {
+   "line": [
+    "h0h3",
+    "h9h3"
+   ],
+   "text": [
+    "Nên đi Xe 2 tiến 3, ăn Pháo rồi đổi Xe cho nhẹ gánh.",
+    "Đen đáp Xe 8 tiến 6 ăn lại, và hai bên vẫn còn cân nhau."
+   ],
+   "back": "Ván thật, Pháo rời giữa, trung lộ của Đỏ không còn quân trấn."
+  },
+  "39": {
+   "line": [
+    "b2g2",
+    "g5g4"
+   ],
+   "text": [
+    "Nếu Đỏ kéo Pháo sang phải, đi Pháo 8 bình 3.",
+    "Đen đáp Tốt 7 tiến 1, lấn tới sát con Mã, Đỏ càng nguy hơn."
+   ],
+   "back": "Ván thật, Đỏ ăn Pháo, chấp nhận đổi luôn chiếc Xe."
+  },
+  "41": {
+   "line": [
+    "b2c2",
+    "h3e3"
+   ],
+   "text": [
+    "Nếu Đỏ không ăn Xe ngay, đi Pháo 8 bình 7.",
+    "Đen đáp Xe 8 bình 5, vừa chạy vừa ăn Tốt giữa, Đỏ trắng tay."
+   ],
+   "back": "Ván thật, Mã Đỏ ăn liền, mỗi bên còn một Xe."
+  },
+  "43": {
+   "line": [
+    "h3f4",
+    "c3c2"
+   ],
+   "text": [
+    "Nên đi Mã 2 tiến 4, đưa Mã ra giữ đồng trước đã.",
+    "Đen đáp Xe 3 tiến 1, Đen hơn một chút, mà Đỏ còn đủ sức chống."
+   ],
+   "back": "Ván thật, Pháo về giữa, hai con Mã vẫn nằm trong góc."
+  },
+  "47": {
+   "line": [
+    "a1b1",
+    "d7b7"
+   ],
+   "text": [
+    "Nên đi Xe 9 bình 8, đứng lại mà chặn con Tốt.",
+    "Đen đáp Pháo 4 bình 2, lên giữ Tốt, Đen hơn mà Đỏ còn đỡ được."
+   ],
+   "back": "Ván thật, Xe đi xa, con Tốt ở nhà không ai ngăn nữa."
+  },
+  "60": {
+   "line": [
+    "f3g3",
+    "i3i4"
+   ],
+   "text": [
+    "Hay hơn là Tốt 6 bình 7, quay lại nhốt chặt con Mã góc.",
+    "Đỏ đáp Tốt 1 tiến 1, chẳng làm gì được, và Đen giữ trọn phần hơn."
+   ],
+   "back": "Ván thật, Đen nhả ra một khe, cho Mã Đỏ có lối thở."
+  },
+  "61": {
+   "line": [
+    "i1g2",
+    "d7d5"
+   ],
+   "text": [
+    "Nên đi Mã 1 tiến 3 ngay, thoát ra khỏi góc.",
+    "Đen đáp Pháo 4 tiến 2, vẫn hơn, nhưng Đỏ còn cầm cự lâu dài."
+   ],
+   "back": "Ván thật, Đỏ lên Sĩ trước, khe hở vừa mở đã khép lại."
+  },
+  "73": {
+   "line": [
+    "c2e3",
+    "c7c5"
+   ],
+   "text": [
+    "Nên nhịn lại, đi Mã 7 tiến 5, về giữ lấy giữa nhà.",
+    "Đen đáp Pháo 3 tiến 2, Đỏ kém, nhưng con đê trong chưa vỡ."
+   ],
+   "back": "Ván thật, Xe Đỏ ăn Pháo, và cánh phải không còn ai trông."
+  },
+  "74": {
+   "line": [
+    "g7f5",
+    "g2i1"
+   ],
+   "text": [
+    "Nếu Đen lại đi Mã, đi Mã 7 tiến 6.",
+    "Đỏ đáp Mã 3 thoái 1, con Mã chạy thoát, và thế cờ đảo ngược."
+   ],
+   "back": "Ván thật, Đen ăn liền tay, một khẩu Pháo đổi lấy một cửa thành."
+  },
+  "78": {
+   "line": [
+    "g2d2",
+    "c7c4"
+   ],
+   "text": [
+    "Nếu Đen thong thả, đi Xe 7 bình 4.",
+    "Đỏ đáp Xe 7 thoái 3, về kịp giữ nhà, và hai bên gần cân."
+   ],
+   "back": "Ván thật, Đen đánh dồn, không cho Đỏ kịp tát nước."
+  }
+ }
 }
