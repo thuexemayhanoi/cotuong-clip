@@ -134,7 +134,7 @@
 47|C|@! Kiếm khí đỏ phóng tới, bóng áo đen cũng rơi theo!
 47|A|Đổi một Mã lấy một Mã, chiếc Xe Đỏ đứng giữa bàn cờ rất oai.
 >47|d4c4 f5g3|Nếu Đỏ chỉ lo chạy Xe, đi Xe 6 bình 7.|Đen đáp Mã 6 tiến 7, thoát sang đất Đỏ, và Đỏ thua trắng một quân.|Ván thật, Đỏ trả đòn liền, không để nợ.
-48|A|@, Xe Đen lao ra đấu tay đôi.
+48|C|@! Kiếm đen từ mép đài lao ra, thách đấu tay đôi!
 48|B|Kiếm đen từ mép đài phi thẳng tới, không vòng vèo!
 48|A|Xe Đen không giữ nhà nữa, mà mời Xe Đỏ đổi ngay.
 49|C|@! Kiếm đỏ chém trước, thanh kiếm đen gãy trên sàn đài!
@@ -151,7 +151,7 @@
 53|C|Cờ Hồng Vượt Ải! @, chiếu! Hỏa chưởng bay qua đầu đệ tử, đốt cháy Tốt giữa!
 53|A|Đen còn 2 tốt, vua Đen thì đang phải tìm cách đỡ.
 53|B|Chưởng này đánh ngay chính giữa, sàn đài nóng rực lên!
-54|A|@! Pháo Đen vào giữa, lấy chưởng đỡ chưởng.
+54|C|@! Chưởng đen đẩy thẳng vào giữa, lấy chưởng đỡ chưởng!
 >54|f9e8 c4c5|Nếu Đen lấy Sĩ mà đỡ, đi Sĩ sau tiến 5.|Đỏ đáp Xe 7 tiến 1, ăn luôn con Mã, và trận đấu nghiêng hẳn sang Đỏ.|Ván thật, Pháo ra che, vừa giữ vua, vừa giữ được Mã.
 54|B|Hai lòng bàn tay chạm nhau, nền đài nứt một đường!
 55|A|@, Pháo Đỏ thu về cạnh cung.
@@ -212,7 +212,7 @@
 75|A|Xe đi khỏi lộ này, trước mặt vua Đỏ chỉ còn mỗi khẩu Pháo.
 76|C|@, chiếu! Hỏa chưởng đen từ xa đẩy tới, xuyên qua vai người hầu!
 76|A|Đen có Sĩ làm ngòi, vua Đỏ thì đứng ngay đúng cột ấy.
-77|A|@! Pháo Đỏ lấy thân che cho vua.
+77|C|@! Chưởng đỏ giơ lên, lấy cả thân mình che cho vua!
 77|B|Lão tiền bối giơ tay đỡ, hai chưởng dính chặt vào nhau!
 78|C|@, chiếu! Người hầu áo đen lùi một bước, chưởng thứ hai lại xuyên tới!
 >78|d8b8 h2h9|Nếu Đen kéo Pháo đi nơi khác, đi Pháo 4 bình 2.|Đỏ đáp Xe 2 tiến 7, đánh thẳng xuống đáy, và hai bên lại ngang.|Ván thật, chỉ một bước Sĩ mà thành thêm một lần chiếu.
