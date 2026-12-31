@@ -61,7 +61,7 @@ Dấu XQW1: dùng sổ đăng ký chung trên Drive của chủ kênh, đợt n�
 | 42 | 10/2/2027 | KH122 | Cờ tướng Pháo đầu phá Bình Phong Mã: Hứa Ngân Xuyên vs Triệu Quốc Vinh 1994 | Đã hẹn, `rLAgQlEYxMs` |
 | 43 | 11/2/2027 | KH138 | Hứa Ngân Xuyên dùng Bình Phong Mã hạ Liễu Đại Hoa năm 2011 · Cờ tướng hay | Đã viết lời |
 | 44 | 12/2/2027 | KH071 | Thuận Pháo, ai chậm một nhịp? Từ Thiên Hồng vs Lý Lai Quần 1992 · Cờ tướng hay | Có gói SEO |
-| 45 | 13/2/2027 | KH136 | Phế Mã ở hiệp 55: Dương Quan Lân vs Liễu Đại Hoa 1984 · Nghệ thuật cờ tướng | Đã viết lời |
+| 45 | 13/2/2027 | KH136 | Phế Mã ở hiệp 55: Dương Quan Lân vs Liễu Đại Hoa 1984 · Nghệ thuật cờ tướng | Có gói SEO |
 | 46 | 14/2/2027 | KH150 | Trận cờ tướng hay năm 1983: Kỳ Tiên Hồ Vinh Hoa hạ Triệu Quốc Vinh sau 42 hiệp | Đã viết lời |
 | 47 | 15/2/2027 | KH145 | Cờ tướng tàn cuộc: Liễu Đại Hoa vs Dương Quan Lân 1982, bên Đỏ thắng ở hiệp 51 | Đã viết lời |
 | 48 | 16/2/2027 | KH175 | Cao thủ đánh cờ tướng: Liễu Đại Hoa hạ Lữ Khâm, 2000 | Đã viết lời |
