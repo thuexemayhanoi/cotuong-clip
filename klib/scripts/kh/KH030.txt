@@ -1,0 +1,241 @@
+#title Đứt dây giữa trời
+#chapters 0=Triền đê nổi gió|1=Hai phường diều|12=Diều sáo lùi dây|21=Sợi dây đầu tiên đứt|27=Diều Đen lấn gió|33=Gió xoay ba chiều|41=Diều Đỏ lên cao|48=Buộc nhầm nút dây|59=Lỡ tay thả dây|63=Hai bên thu dây|69=Lặng gió|73=Chủ diều bước hụt|77=Diều Đen sà xuống|82=Quấn chặt chân đê|88=Dây siết từng vòng|96=Diều rơi trong gió
+#windows 21-24|60-62|65-68|82-86|88-92|94-94
+#pauses 32=8|58=8|72=8|81=8|90=9
+0|A|Đây là ván đấu có thật ngày 26 tháng 9 năm 1975, Lưu Điện Trung gặp Hồ Vinh Hoa ở Đại hội Thể thao toàn quốc.
+0|B|Triền đê lộng gió, hai phường diều kéo ra, dây nào cũng vuốt nhựa sắc như dao!
+0|A|Lưu Điện Trung cầm quân Đỏ đi trước, Hồ Vinh Hoa cầm quân Đen.
+0|B|Chiều nay gió sẽ đổi chiều không biết bao nhiêu lần, mời quý vị ngửa mặt lên trời!
+1|A|@, Pháo Đỏ vào giữa.
+1|A|Hồ Vinh Hoa lúc này đang giữ ngôi vô địch toàn quốc suốt một chuỗi dài từ năm 1960.
+1|B|Phường áo đỏ thả con diều sáo lên trước, tiếng sáo vi vu khắp cánh đồng!
+1|A|Lưu Điện Trung cầm Đỏ, chọn lối đánh thẳng vào giữa ngay từ đầu.
+2|A|@, Mã Đen ra quân.
+2|B|Phường áo đen thả con diều én, đuôi chẻ đôi, lượn một vòng!
+3|A|@, Mã Đỏ ra quân.
+3|B|Diều én đỏ cũng bay lên, hai con én lướt qua mặt nhau!
+4|A|@, Xe Đen ra lộ tám.
+4|B|Con diều đại bàng đen căng gió, kéo người giữ dây trượt đi mấy bước!
+5|A|@, Xe Đỏ ra lộ hai.
+5|B|Đại bàng đỏ cất cánh theo, sải cánh che cả một khoảng nắng!
+6|A|@, Đen đẩy Tốt lộ bảy.
+6|A|Con Tốt nhích lên là để con Mã phía sau có đường nhảy ra bờ sông.
+6|B|Một con diều giấy nhỏ màu đen lên theo, bay sát ngọn tre!
+7|A|@, Xe Đỏ qua sông ngay.
+7|A|Lên Mã bên trái trước thì đều quân hơn, Đỏ chọn cách ép sớm.
+7|B|Đại bàng đỏ nhân cơn gió mạnh, vượt hẳn sang bên kia đê!
+8|A|@, Mã Đen thứ hai ra, thành Bình Phong Mã.
+8|B|Hai con én đen bay song song, đuôi gần chạm nhau!
+9|A|@, Đỏ đẩy Tốt lộ bảy.
+9|A|Đưa khẩu Pháo bên trái sang thì giữ được thế trước, đẩy Tốt là hai bên cân bằng.
+9|B|Con diều giấy đỏ đầu tiên lên trời, dây ngắn mà bay rất chắc!
+10|A|@, Pháo Đen dạt ra biên, mời đổi Xe.
+10|A|Lối này người chơi cờ gọi là bình Pháo đổi Xe, xưa nay vẫn được chuộng.
+10|B|Con diều sáo đen tránh sang bên, để hai con đại bàng nhìn thẳng vào nhau!
+11|A|@, Xe Đỏ không đổi, sang ngắm con Mã.
+11|B|Đại bàng đỏ chao cánh né, bóng nó trùm lên lưng con én!
+12|A|@, Pháo Đen lùi một ô.
+12|A|Nước lùi này là để lấy đà, lát nữa Pháo chạy ngang sau lưng Mã nhà.
+12|B|Người thả diều sáo đen thu dây lại, dây kêu ro ro trong ống!
+13|A|@, Mã Đỏ thứ hai ra quân.
+13|B|Con én đỏ thứ hai rời tay người thả, chao một vòng lấy gió!
+14|A|@, Sĩ Đen lên giữa.
+14|B|Bên đen có người chạy ra giữ cọc, cọc cắm sâu xuống đất đê!
+15|A|@, Pháo Đỏ dạt ra biên trái.
+15|A|Pháo tránh đi là chiếc Xe góc trái có đường thông để ra.
+15|B|Diều sáo đỏ thứ hai dạt sang trái, nhường khoảng trời rộng phía sau!
+16|A|@, Pháo Đen chạy ngang, ngắm chiếc Xe Đỏ qua lưng Mã.
+16|B|Diều sáo đen luồn dưới bụng con én nhà, thổi thẳng vào mặt đại bàng!
+17|A|@! Xe Đỏ tránh sang một cột.
+17|A|Nước tránh này rất vừa, đi chỗ khác là Đen được dịp đuổi tiếp.
+17|B|Đại bàng đỏ nghiêng cánh, sợi dây đen vút qua sát bụng!
+18|A|@, Mã Đen phóng ra biên bờ sông.
+18|A|Cho chiếc Xe góc ra trước thì cân hơn, Mã đi lúc này con Tốt giữa hơi hở.
+18|B|Én đen vút lên một mạch, đuôi quất vào gió nghe đen đét!
+19|A|@, Xe Đỏ góc trái ra lộ tám.
+19|B|Con đại bàng đỏ còn lại cũng rời mặt đất, đất cát bay mù!
+20|A|@! Xe Đen góc cũng ra đối mặt.
+20|B|Thêm một đôi đại bàng nữa lên trời, bốn cánh lớn chia bốn góc!
+21|C|@, chiếu! Diều sáo đỏ lao xuống, sợi dây nhựa cứa đứt con diều giấy giữa trời!
+21|A|Đen còn 4 tốt, lùi con Mã phải về giữa trước thì đỡ mất Pháo hơn.
+22|C|@! Én đen quay đầu cắt ngang, diều sáo đỏ đứt dây bay mất hút!
+>22|g9e7 e6a6|Nếu Đen lên Tượng đỡ, đi Tượng 7 tiến 5.|Đỏ đáp Pháo 5 bình 9, ăn luôn con Tốt biên, và Đỏ hơn.|Ván thật, Mã Đen ăn Pháo ngay.
+22|A|Đỏ còn 1 pháo, đổi như vậy thì Đỏ phải ăn lại thật nhanh.
+23|C|@! Đại bàng đỏ bổ xuống, con én ấy gãy cánh rơi giữa ruộng!
+23|A|Đen còn 1 mã, một đổi một, thế cờ vẫn chưa ai hơn ai.
+24|C|Cờ Hồng Vượt Ải! @! Diều sáo đen lướt qua đầu diều nhà, cứa đứt một con diều giấy đỏ!
+24|A|Đỏ còn 4 tốt, đẩy con Tốt lộ bảy qua sông thì còn mạnh hơn, nhưng ăn thế này cũng thích tay.
+24|B|Mấy con diều đứt dây chao đảo, trẻ con chạy theo dưới ruộng!
+25|A|@, Tượng Đỏ lên giữa.
+25|B|Người giữ cọc đỏ đóng thêm một cái cọc giữa bãi!
+26|A|@, Tốt Đen qua sông.
+26|B|Con diều giấy đen bám theo sau, bé xíu mà gan lì!
+27|A|@, Mã Đỏ bên trái lên bờ sông.
+27|A|Cho Xe bên trái sang sông đuổi Mã Đen thì đều tay hơn, nước này nhường thế cho Đen.
+27|B|Én đỏ bay lên, không để ý dưới bụng đã có sợi dây giăng sẵn!
+28|A|@, Mã Đen nhảy sang sông.
+28|A|Mã với Tốt, với Pháo, ba quân Đen đứng chùm bên đất Đỏ.
+28|B|Én đen, diều giấy, diều sáo quây lại một góc trời!
+28|B|Từ dưới đê nhìn lên chỉ thấy đen kịt một mảng!
+29|A|@, Xe Đỏ lùi về đuổi Mã.
+29|B|Đại bàng đỏ gập cánh quay về, đuổi đám diều lạ khỏi sân nhà!
+30|A|@, Pháo Đen bên kia lặn xuống sát đáy.
+30|B|Con diều sáo thứ hai của bên đen hạ thấp, gần chạm mặt đê!
+30|A|Pháo nằm sát đáy rình chiếc Xe góc, nhưng ở đó một mình cũng mỏng.
+31|A|Kỵ Binh Bắt Chốt Trống! @, Mã Đỏ nhảy lên ăn Tốt.
+31|A|Đen còn 3 tốt, nhưng lùi con Mã phải về phòng thì cần hơn.
+31|B|Én đỏ đớp thêm một con diều giấy, mê mồi mà bay xa!
+32|A|@, Xe Đen lên hai ô, bỏ lỡ dịp đánh.
+32|A|Cho Xe chạy một mạch xuống sát đáy Đỏ thì Đỏ rất khó đỡ.
+32|B|Quý vị cầm Đỏ. Đen vừa đi chậm, con Mã bên đất người nên ở hay nên về?
+33|A|@, Pháo Đỏ sang cạnh cung, và đây là nước hỏng nặng.
+>33|c6e5 g9e7|Nếu Đỏ lùi Mã về giữa, đi Mã 7 thoái 5.|Đen đáp Tượng 7 tiến 5, và Đỏ còn hơn một chút.|Ván thật, Pháo Đỏ dạt đi, con Mã xa nhà vẫn lơ lửng.
+33|B|Người thả diều đỏ kéo nhầm dây, con én ngoài xa chao nghiêng!
+34|A|@, Xe Đen phóng qua sông.
+34|A|Chỉ cần đi ngắn hai ô là giữ được phần hơn, đi xa thế này là hụt.
+34|B|Đại bàng đen lao vọt qua mục tiêu, gió giật ngược cả đuôi!
+35|A|@! Mã Đỏ rút về giữa sông.
+>35|g2e1 b1d1|Nếu Đỏ lùi con Mã kia, đi Mã 3 thoái 5.|Đen đáp Pháo 2 bình 4, và Đỏ lại kém.|Ván thật, Đỏ gọi đúng con Mã cần gọi.
+35|B|Én đỏ kịp quay đầu, lướt sát mặt nước ruộng mà về!
+35|A|Mã về giữa sông là vừa thoát thân, vừa nhìn xuống con Tốt Đen đang ở đất nhà.
+36|A|@, Pháo Đen lùi một ô, lại sai một nhịp.
+36|A|Mấy nước liền hai bên thay nhau đi hụt, gió đổi chiều chóng cả mặt.
+36|B|Người thả diều đen giật dây quá tay, con diều sáo lộn nhào một vòng!
+37|A|@! Mã Đỏ ăn con Tốt qua sông.
+37|A|Đen còn 2 tốt, con Mã Đỏ đi một vòng ăn hai con mà vẫn bình yên.
+37|B|Con diều giấy gan lì ấy đứt dây, rơi lả tả xuống chân đê!
+38|A|@, Mã Đen phải lùi về.
+38|B|Én đen mỏi cánh, lượn lùi về phía rặng tre!
+39|A|@, Mã Đỏ lại tiến lên đuổi theo.
+39|B|Hai con én rượt nhau trên bờ sông, dây chằng chịt như mạng nhện!
+40|A|@! Xe Đen sang chặn.
+>40|g3f3 d2d5|Nếu Đen lo Pháo trước, đi Pháo 7 bình 6.|Đỏ đáp Pháo 6 tiến 3, và Đỏ hơn rõ.|Ván thật, Xe Đen chặn ngay con Mã.
+41|A|@, Mã Đỏ lùi về bờ sông Đen.
+41|B|Én đỏ hạ thấp, đậu ngay mép nước bên kia!
+42|A|@, Mã Đen rút hẳn về trước cung.
+42|B|Én đen bay về đậu trước cọc nhà, cánh xếp lại!
+43|A|@, con Tốt lộ bảy của Đỏ qua sông.
+43|A|Đỏ có con Tốt sang sông trước, lúc này đang nhỉnh hơn một chút.
+43|B|Giờ tới lượt con diều giấy đỏ bay sang bên kia, phấp phới sau lưng con én!
+44|A|@, Xe Đen lao thẳng xuống sát cung Đỏ.
+44|B|Đại bàng đen bổ xuống tận chân đê, người xem né dạt!
+45|A|@, Xe Đỏ sang ngắm khẩu Pháo Đen.
+45|B|Đại bàng đỏ chuyển hướng, mỏ nhắm vào con diều sáo đen!
+46|A|@, Pháo Đen tránh sang một cột.
+46|A|Đưa chiếc Xe dưới kia vào cung thì gắt hơn, chạy Pháo là chỉ biết đỡ.
+46|B|Diều sáo đen dạt sang, tiếng sáo ngắt quãng!
+47|A|@, Mã Đỏ lùi về đứng cạnh Xe nhà.
+47|B|Én đỏ với đại bàng đỏ kề cánh, gió nâng cả hai cùng lên!
+47|A|Quân Đỏ dần gom lại quanh hàng sông, Đen thì mỗi quân một ngả.
+48|A|@, Tượng Đen dạt ra biên.
+48|A|Tượng rời đáy thì cung mất một lớp che, cho Mã nhảy lên mới đúng.
+48|B|Bên đen buộc lại cọc, mà nút buộc lỏng tay một bên!
+49|A|@, Xe Đỏ đuổi theo Pháo.
+49|B|Bóng đại bàng phủ xuống, con diều sáo lại chạy!
+50|A|@, Pháo Đen lại lách về.
+51|A|@, Xe Đỏ cũng quay về.
+51|B|Diều sáo né qua né lại, đại bàng lượn theo từng nhịp!
+52|A|@, Pháo Đen lại chạy sang.
+52|A|Đuổi qua đuổi lại một hồi, Đỏ bỏ không đuổi nữa mà đánh hướng khác.
+53|A|@, Xe Đỏ phóng vào đất Đen.
+53|A|Xe này vừa nhìn con Mã trước cung, vừa nhìn con Tượng biên.
+53|B|Đại bàng đỏ bỏ con diều sáo, lao vụt sang tận cọc dây bên kia!
+54|A|@, Pháo Đen lặn xuống hàng dưới.
+54|B|Con diều sáo ấy hạ thấp, nấp sau lưng đại bàng nhà!
+55|A|Quét Ngà Qua Sông! @, Xe Đỏ ăn Tượng.
+55|A|Đen còn 1 tượng, dù cho Mã xông lên trước thì còn mạnh hơn.
+55|B|Một cọc dây bên đen bật gốc, đất bắn tung cả lên!
+56|A|@, Pháo Đen lách vào cạnh Xe nhà, sai lầm nặng.
+>56|e7f5 f4d3|Nếu Đen cho Mã ra, đi Mã 5 tiến 6.|Đỏ đáp Mã 4 thoái 6, và Đen vẫn giữ được.|Ván thật, con Mã trước cung nằm im chịu đòn.
+56|B|Hai dây diều đen vướng vào nhau, gỡ không ra!
+57|A|@, Pháo Đỏ tiến lên ngang hàng Tốt Đen.
+57|A|Pháo sắp kê vào giữa, mà đứng giữa ấy là con Mã với ông vua Đen.
+57|B|Con diều sáo đỏ cuối cùng leo lên, tiếng sáo gắt hẳn lại!
+57|A|Khẩu Pháo cuối cùng của Đỏ nằm im từ lâu, giờ mới lên tiếng.
+58|A|@, Xe Đen kéo về ngắm khẩu Pháo ấy.
+58|B|Quý vị cầm Đỏ. Đang hơn hẳn, nên kê Pháo vào giữa hay che cho Pháo?
+58|A|Đen lấy Xe đuổi Pháo, nhưng đúng ra Mã phải chạy khỏi cột giữa.
+59|A|@, Đỏ đẩy Tốt ra che, và phần hơn bay mất.
+>59|d6e6 g1g0|Nếu Đỏ đưa Pháo vào giữa, đi Pháo 6 bình 5.|Đen đáp Pháo 7 tiến 1, và Đỏ vẫn hơn hẳn.|Ván thật, con Tốt đứng ra che, mà che không nổi.
+59|B|Người giữ dây đỏ lỡ tay thả một vòng, sợi dây chùng xuống giữa gió!
+60|C|@! Đại bàng đen quạt cánh, con diều giấy đỏ xé làm đôi!
+>60|b2g2 d6b6|Nếu Đen lấy Pháo ăn Mã, đi Pháo 2 bình 7.|Đỏ đáp Pháo 6 bình 8, ăn luôn chiếc Xe, và Đỏ hơn to.|Ván thật, Xe Đen ăn Tốt, lại ngắm luôn khẩu Pháo.
+60|A|Đỏ còn 3 tốt, chiếc Xe ấy lại đứng ngay cạnh khẩu Pháo Đỏ.
+61|C|Xuất Thành Diệt Hỏa! @! Đại bàng đỏ dưới chân đê vọt lên, diều sáo đen đứt lìa khỏi dây!
+61|A|Đen còn 1 pháo, hai bên đua nhau ăn, chẳng ai kịp giữ.
+62|C|@! Đại bàng đen đáp trả, tiếng sáo đỏ tắt ngấm giữa trời!
+62|A|Đỏ hết pháo, sau mấy nhát cắt, hai bên lại bằng nhau.
+63|A|@, Xe Đỏ sang ngang.
+63|B|Đại bàng đỏ lượn một vòng rộng, nhìn xem còn gì trên trời!
+64|A|@, Mã Đen nhảy ra, mời đổi.
+64|B|Én đen liều mình bay thẳng tới trước mặt đối thủ!
+65|C|@! Én đỏ lao vào, hai con én quấn lấy nhau, én đen đứt dây trước!
+65|A|Đen hết mã, nhưng con Mã Đỏ vừa ăn cũng không ai che.
+66|C|@, chiếu! Diều sáo đen sà xuống tận chân đê, dây quất ngang mặt chủ diều đỏ!
+67|A|@, Sĩ Đỏ lên giữa đỡ.
+67|B|Người giữ cọc đỏ lao ra, lấy cánh tay gạt sợi dây!
+68|C|@! Đại bàng đen vòng lại, con én đỏ vừa thắng cũng rơi theo!
+>68|g0g6 b2c2|Nếu Đen lấy Pháo ăn Mã, đi Pháo 7 thoái 6.|Đỏ đáp Xe 8 bình 7, và Đỏ hơn rõ.|Ván thật, Xe Đen ăn Mã, Pháo vẫn ở dưới đáy.
+68|A|Đỏ còn 1 mã, hai bên đều còn đôi Xe, Đen thêm một Pháo, Đỏ thêm một Mã.
+69|A|@, Tượng Đỏ bay sang sông che cột.
+69|A|Tượng đứng đấy là chắn chiếc Xe Đen, không cho nó đánh xuống con Mã.
+69|B|Người giữ cọc đỏ giơ tấm liếp che gió, che luôn con én cuối!
+70|A|@, Pháo Đen dạt ra góc.
+70|B|Diều sáo đen lướt ra tận cuối triền đê, treo mình ở đó chờ thời!
+71|A|@, Xe Đỏ sang mời đổi.
+71|B|Hai con đại bàng đối mặt, sải cánh gần chạm nhau!
+72|A|@, Xe Đen tránh sang cột bên cạnh.
+72|B|Quý vị cầm Đỏ. Gió vừa lặng, thế đang ngang, nên giữ dây hay nên bước ra?
+73|A|@, vua Đỏ bước sang phải, và đây là nước mất ván.
+>73|h7h4 g1g0|Nếu Đỏ rút Xe về giữ, đi Xe 2 thoái 3.|Đen đáp Xe trước tiến 1, và hai bên vẫn ngang.|Ván thật, vua bước ra, còn con Tượng sang sông thì không ai giữ.
+73|B|Chủ phường diều đỏ bước xuống mép đê, chân giẫm phải bùn trơn!
+74|A|@, Xe Đen ăn Tượng, Đỏ còn 1 tượng.
+74|A|Hai Xe Đen giờ chung một cột, khẩu Pháo thì nằm chờ ở góc đáy.
+74|B|Tấm liếp che gió rách toạc, cả ba con diều đen cùng nhìn xuống!
+75|A|@, Xe Đỏ sang ngắm con Tượng đáy của Đen.
+75|A|Rút Xe về giữ con Mã nhà mới phải, vì chỗ hở nằm ngay bên mình.
+75|B|Đại bàng đỏ bay đi đánh cọc người ta, chân đê nhà mình bỏ trống!
+76|A|@, Xe Đen phía sau lùi về giữ đáy.
+76|B|Một con đại bàng đen bay về nhà, con kia vẫn rình dưới chân đê!
+77|A|@, Xe Đỏ còn lại cũng phóng lên.
+77|A|Hai Xe Đỏ đều lên cao, vua Đỏ chỉ còn đôi Sĩ với con Tượng xa.
+78|A|@, Sĩ Đen lùi về che hàng đáy.
+79|A|@, Mã Đỏ nhảy lên bờ sông.
+79|B|Con én đỏ cuối cùng bay lên, gió đã ngược chiều nó!
+80|A|@, Sĩ Đen thứ hai lên giữa.
+80|A|Nhà Đen kín rồi, giờ thì đánh, không phải nhìn trước ngó sau nữa.
+80|B|Bên đen đóng cọc xong xuôi, xoa tay nhìn sang bên kia đê!
+81|A|@, Xe Đỏ quay ra ngắm con Tốt biên.
+81|B|Quý vị cầm Đen. Xe đang ở hàng dưới, Pháo ở góc, đòn đầu tiên đánh thế nào?
+82|C|Đáy Thành Nhất Tuyến! @, chiếu! Đại bàng đen sà sát mặt đất, dây quấn một vòng quanh chân đê!
+82|B|Bụi đất bốc mù, người xem dưới đê cùng ồ lên một tiếng!
+83|A|Vua Rời Trướng Cũ! @, vua Đỏ bước lên một bậc.
+83|B|Chủ phường đỏ nhảy lên bậc trên, tay vẫn nắm chặt cuộn dây!
+84|C|@! Diều sáo đen từ góc xa bay ngang, người giữ cọc bên đỏ ngã ngửa!
+84|A|Đỏ còn 1 sĩ, kéo Xe lên một ô thì siết chặt hơn, song ăn thế này Đỏ cũng rất nguy.
+85|C|@! Đại bàng đỏ cắn thêm được một con diều giấy ngoài biên!
+85|A|Đen còn 1 tốt, Đỏ gỡ được chút nào hay chút ấy.
+86|C|@, chiếu! Diều sáo đen nhích lên, dây sượt qua vai người đứng giữa!
+87|A|@, Sĩ Đỏ tránh ra góc.
+87|A|Lui xuống thì đỡ hơn, bước lên là cung trống cả hai hàng dưới.
+87|B|Người giữ cọc cuối cùng chạy ra mép đê, bỏ lại chủ một mình!
+88|C|Cô Kiếm Qua Sông! @, chiếu! Đại bàng đen thứ hai từ tận bên kia lao về, gió rít như roi quất!
+89|A|@, vua Đỏ lên tới bậc cao nhất.
+89|B|Lên thêm bậc nữa, mà trên ấy gió còn mạnh hơn!
+89|A|Vua đứng ở bậc trên cùng, trước mặt là sông, sau lưng là hai Xe Đen.
+90|A|@, Tượng Đen lên giữa.
+90|A|Đen đang chiếu mà vẫn dừng lại vá nhà một nhịp, chắc tới từng li.
+90|B|Quý vị cầm Đỏ. Được một nhịp để thở, Xe nào nên về cứu vua?
+91|A|@, Xe Đỏ nhích sang một cột, lại hỏng nặng.
+>91|i6g6 g0f0|Nếu Đỏ đưa Xe sang chặn cột, đi Xe 1 bình 3.|Đen đáp Xe trước bình 6, chiếu tiếp, và Đỏ còn gượng được.|Ván thật, Xe Đỏ dừng thiếu đúng một cột.
+92|C|@, chiếu! Đại bàng đen dưới đáy trườn sang, sợi dây siết thêm một vòng!
+93|A|@, vua Đỏ lui vào giữa.
+93|B|Chủ phường đỏ chạy dọc bậc đê, chân đã vướng dây!
+94|C|Sóng Kiếm Cuối Thành! @, chiếu! Đại bàng ấy bám theo từng bước, dây kéo căng như dây đàn!
+>94|f0c0 h6g6|Nếu Đen ham ăn Tượng, đi Xe 6 bình 3.|Đỏ đáp Xe 2 bình 3, chặn được một chiếc Xe, và Đỏ còn kéo dài.|Ván thật, Đen chiếu tiếp, không ham.
+95|A|@, vua Đỏ quay lại chỗ cũ.
+95|A|Cung không còn Sĩ nào che dưới, vua đi qua đi lại chỉ có một hàng ngang.
+96|A|@, Xe Đen kia cũng xuống đáy.
+96|A|Nước này không chiếu, mà hai Xe một Pháo khép kín hết, Đỏ chỉ còn đỡ được dăm ba nước.
+96|A|Lưu Điện Trung dừng cờ ở hiệp 48, Hồ Vinh Hoa thắng.
+96|B|Chiều tắt nắng, sợi dây cuối cùng đứt, con diều đỏ chao mấy vòng rồi chìm sau rặng tre!
