@@ -1,0 +1,239 @@
+0|A|Đây là ván đấu có thật năm 2008, Triệu Quốc Vinh gặp Vạn Xuân Lâm ở giải hạng A toàn quốc.
+0|B|Đêm mưa, nhóm nghĩa sĩ áo đỏ bị giam oan dưới thủy lao, nước đã ngập tới đầu gối!
+0|A|Triệu Quốc Vinh cầm quân Đỏ đi trước, Vạn Xuân Lâm cầm quân Đen.
+0|B|Quý vị nhớ giùm con Tốt giữa của Đỏ, đó là cậu bé đưa cơm, chẳng cai ngục nào để ý!
+1|A|Pháo 2 bình 5, Pháo Đỏ vào giữa.
+1|A|Triệu Quốc Vinh cũng chính là nhà vô địch cá nhân toàn quốc của năm 2008.
+1|B|Quả cầu sắt lăn ra giữa phòng giam, xích kêu loảng xoảng!
+2|A|Mã 2 tiến 3, Mã Đen ra giữ.
+2|A|Đưa con Mã bên kia ra trước thì phổ biến hơn, nước này cũng chơi được.
+2|B|Ngoài song sắt, một con chó săn đen vểnh tai nghe ngóng!
+3|A|Mã 2 tiến 3, Mã Đỏ ra quân.
+3|B|Một nghĩa sĩ đứng dậy, vặn cổ tay, gông gỗ nứt một đường!
+4|A|Pháo 8 bình 6, Pháo Đen sang cột sáu.
+4|B|Cai ngục dời chiếc chuông báo động sang đầu hành lang!
+5|A|Tốt 3 tiến 1, Đỏ đẩy Tốt lộ ba.
+5|B|Bó đuốc đầu tiên của nhóm nghĩa sĩ được thắp lên, khói cay xè mắt!
+6|A|Tốt 3 tiến 1, Đen cũng đẩy Tốt lộ ba của mình.
+6|B|Hai bó đuốc hai bên hành lang cùng cháy, bóng người nhảy múa trên tường!
+7|A|Mã 3 tiến 4, Mã Đỏ lên bờ sông.
+7|A|Đưa con Mã bên kia ra biên thì kín đáo hơn, lên sông là muốn đánh sớm.
+7|B|Nghĩa sĩ trèo lên bệ đá, mặt đã sát khung cửa sổ!
+8|A|Sĩ 6 tiến 5, Sĩ Đen lên giữa.
+8|B|Ngục chủ áo đen sai người cài thêm một ổ khóa!
+9|A|Xe 1 tiến 1, Xe Đỏ nhấc lên một ô.
+9|A|Cho Mã ăn luôn Tốt giữa thì giữ được phần nhỉnh hơn, ra Xe là chậm mà chắc.
+9|B|Đại hiệp cầm gậy sắt bẻ gông, đứng thẳng lưng trong nước!
+10|A|Tượng 7 tiến 5, Tượng Đen lên giữa.
+10|B|Một chấn song sắt nữa sập xuống, chắn ngay trước cửa ngục!
+11|C|Thiết Kỵ Xuyên Hà! Mã 4 tiến 5! Nghĩa sĩ tung người qua khung cửa, đạp tắt bó đuốc giữa hành lang!
+11|A|Đen còn 4 tốt, nhưng đưa con Mã kia ra trước mới giữ được phần hơn.
+12|C|Truy Phong Đổi Kỵ! Mã 3 tiến 5! Chó săn đen xổ lồng, vồ ngã nghĩa sĩ ngay trên bậc đá!
+12|A|Đỏ còn 1 mã, nhưng khẩu Pháo giữa đã ngắm sẵn chỗ ấy.
+13|C|Cờ Hồng Vượt Ải! Pháo 5 tiến 4! Quả cầu sắt bay qua đầu cậu bé đưa cơm, nện con chó săn văng vào vách!
+13|A|Đen còn 1 mã, Pháo Đỏ giờ đứng ngay trước cửa nhà Đen.
+14|A|Mã 8 tiến 7, Mã Đen còn lại ra quân.
+14|A|Con Mã này muốn đuổi Pháo Đỏ, mà vướng khẩu Pháo nhà đứng ngay bên cạnh.
+14|B|Con chó săn thứ hai gầm gừ, nhưng dây xích còn mắc vào chân chuông!
+15|A|Xe 1 bình 4, Xe Đỏ sang ngắm khẩu Pháo Đen.
+15|B|Đại hiệp lội nước sang ngang, gậy sắt chỉ thẳng chiếc chuông!
+16|A|Xe 9 bình 6, Xe Đen ra đứng sau giữ.
+16|B|Cai ngục thứ nhất tuốt đao, đứng áp lưng vào chuông!
+17|A|Pháo 5 thoái 1, Pháo Đỏ lùi một ô.
+17|A|Lùi thêm một ô nữa thì an toàn hơn, chỗ này vẫn còn trong tầm bị đuổi.
+17|B|Quả cầu sắt lăn lùi lại một vòng, nước bắn tung tóe!
+18|A|Pháo 6 tiến 1, Pháo Đen nhấc lên một ô.
+18|A|Pháo ấy còn có thể nhảy thẳng sang sân Đỏ, dừng ở đây là hơi hiền.
+18|B|Chuông báo động nhích ra giữa hành lang, dây chuông căng như dây đàn!
+19|A|Tượng 7 tiến 5, Tượng Đỏ lên giữa.
+19|A|Lên Sĩ trước thì cân bằng hơn, chỗ này Đỏ bắt đầu hụt nhịp.
+19|B|Nghĩa sĩ kê hòn đá lớn chặn cửa cống, nước vẫn cứ dâng!
+20|A|Pháo 2 bình 4, Pháo Đen thứ hai chạy sang cột bốn.
+20|B|Chiếc chuông thứ hai treo lên, hai chuông canh hai đầu hành lang!
+20|A|Quý vị cầm Đỏ. Xe đang nhìn thẳng khẩu Pháo, nên giữ chỗ hay chuyển sang cột khác?
+21|A|Xe 4 bình 6, Xe Đỏ rời cột bốn, một nước sai lớn.
+21|A|Cho khẩu Pháo bên trái lên trước thì vẫn cân, Xe vừa đi là cột ấy bỏ trống.
+21|B|Đại hiệp rẽ nhầm hành lang, sau lưng cánh cửa sắt sập xuống đánh rầm!
+22|A|Pháo 6 bình 5! Pháo Đen lấn vào giữa.
+22|A|Một nước mà mở đường cho Xe phía sau, lại chặn luôn đầu Pháo Đỏ.
+22|B|Chuông báo động rung lên, nước trong ngục dâng tới ngực!
+23|A|Mã 8 tiến 7, Mã Đỏ cuối cùng ra quân.
+23|B|Nghĩa sĩ cuối cùng cởi trói, đứng giữ thùng thuốc súng cho khỏi ướt!
+24|A|Xe 1 bình 2! Xe Đen còn lại ra ngắm Pháo.
+24|B|Cai ngục thứ hai soi đèn, ánh đèn rọi đúng vào thùng thuốc súng!
+25|A|Xe 9 bình 8, Xe Đỏ góc trái ra giữ.
+25|B|Nữ hiệp roi dài bước tới, đứng che trước ánh đèn!
+26|A|Xe 2 tiến 6! Xe Đen xuống sát Pháo.
+26|B|Lưỡi đao dí tới sát thùng thuốc súng, chỉ cách một tấc!
+27|A|Xe 6 tiến 4, Xe Đỏ kia lên sông giữ Pháo.
+27|A|Hai Xe Đỏ mỗi chiếc phải giữ một khẩu Pháo, chẳng chiếc nào rảnh.
+27|B|Đại hiệp chạy tới đỡ quả cầu sắt, nữ hiệp giữ thùng thuốc, chẳng ai rảnh tay!
+28|A|Xe 6 tiến 5, Xe Đen lên ngắm Tốt.
+28|A|Lên thêm một ô nữa thì còn gắt hơn, nhưng thế này Đỏ cũng đủ khó thở.
+28|B|Cai ngục thứ nhất đi dọc hành lang, đao cạo vào tường tóe lửa!
+29|A|Pháo 5 bình 2, Pháo Đỏ giữa bỏ sang cánh phải.
+29|A|Lên Sĩ giữ nhà trước thì đỡ hơn, Pháo đi là cột giữa mất người canh.
+29|B|Quả cầu sắt lăn sang phòng bên, để hở cửa giữa!
+30|C|Kéo Lưới Thu Binh! Xe 2 bình 3! Đao đen phạt ngang, một bó đuốc của nghĩa sĩ rơi xuống nước tắt ngấm!
+30|A|Đỏ còn 4 tốt, Xe Đen ăn xong lại ngắm luôn con Mã cuối.
+31|A|Pháo 2 thoái 3! Pháo Đỏ lùi về giữ Mã từ xa.
+31|A|Pháo mượn con Tượng giữa làm ngòi, ai ăn Mã thì Pháo ăn lại.
+31|B|Quả cầu sắt lăn về, xích căng ngang che cho nghĩa sĩ cuối cùng!
+32|C|Xe 6 bình 7! Đao thứ hai chém tới, thêm một bó đuốc nữa tắt phụt!
+32|A|Đỏ còn 3 tốt, cả hai cánh đều tối om.
+33|A|Sĩ 6 tiến 5, Sĩ Đỏ lên giữa.
+33|B|Trong bóng tối, đại ca áo đỏ dựa lưng vào vách, ra dấu im lặng!
+34|A|Xe 7 tiến 2, Xe Đen xuống ngắm Pháo Đỏ.
+34|B|Cai ngục lội xuống nước, đao khua tìm quả cầu sắt trong bóng tối!
+35|A|Pháo 2 tiến 5, Pháo Đỏ chạy ngược sang sân Đen.
+35|B|Quả cầu sắt lao qua đầu cai ngục, rơi ngay cạnh chuồng chó!
+36|A|Xe 7 thoái 3, Xe Đen rút về bờ sông, mời đổi Xe.
+36|B|Cai ngục thứ nhất quay ngược lên, đao chĩa ngang vào đại hiệp!
+37|A|Xe 6 thoái 3, Xe Đỏ tránh, lùi về giữ Mã.
+37|A|Cho Pháo ăn luôn Tượng giữa thì hay hơn, lùi về đây là giữ người trước đã.
+37|B|Đại hiệp lùi một mạch, gậy sắt chống cạnh người anh em!
+38|A|Tướng 5 bình 6, vua Đen bước sang bên.
+38|A|Vua rời cột giữa là để tránh khẩu Pháo Đỏ đang lăm le bên cánh phải.
+38|B|Ngục chủ áo đen đổi ghế, khoanh chân ngồi sau hai ổ khóa!
+39|A|Tốt 5 tiến 1, Tốt giữa của Đỏ bắt đầu bước.
+39|A|Cho Xe lên hai ô thì vững hơn, song con Tốt này rồi sẽ là nhân vật chính.
+39|B|Cậu bé đưa cơm xách giỏ tre, bước từng bước dọc hành lang!
+40|A|Tốt 3 tiến 1, Tốt Đen cũng bước sang sông.
+40|A|Cho Pháo sang cánh trái thì nặng đòn hơn, đẩy Tốt là còn chậm.
+40|B|Một tên lính canh cầm đuốc đi ngược lại, nhìn cậu bé rồi bỏ qua!
+41|A|Pháo 8 tiến 7, Pháo Đỏ trái lao vào đáy.
+41|A|Đứng ở đó, Pháo nằm sát con Tượng góc, chưa đe ai nhưng rất khó đuổi.
+41|B|Thùng thuốc súng trôi theo dòng nước, mắc lại ngay dưới chân ngục chủ!
+41|A|Quý vị cầm Đen. Đang hơn thế nhiều, nên đánh tiếp bằng Pháo hay bằng Tốt?
+42|A|Tốt 3 bình 4, Tốt Đen sang ngang làm ngòi cho Pháo, một nước sai lớn.
+42|A|Cho Pháo lao thẳng xuống sân Đỏ mới đúng, con Tốt này chỉ là tự dâng mồi.
+42|B|Tên lính cầm đuốc hăm hở chắn đường đại hiệp, không biết mình đứng một mình!
+43|C|Xe 6 tiến 2! Gậy sắt vung ngang, tên lính văng xuống nước, bó đuốc tắt xèo!
+43|A|Đen còn 3 tốt, nhưng con Mã Đỏ phía sau vừa mất người giữ.
+44|C|Xe 3 tiến 1! Đao đen chém xuống, nghĩa sĩ cuối cùng ngã vào bóng tối!
+44|A|Đỏ hết mã, đổi lại Pháo Đỏ có thời gian ra tay.
+45|C|Pháo 2 bình 5! Quả cầu sắt nhảy qua đầu chó săn, chấn song giữa cong queo rồi bật tung!
+45|A|Đen còn 1 tượng, sau loạt đổi quân này hai bên gần như ngang lại.
+46|A|Pháo 5 bình 6, Pháo Đen sang che cột vua.
+46|A|Gọi Xe về cánh trái thì tốt hơn, từ đây thế Đen bắt đầu rối.
+46|B|Chiếc chuông thứ nhất kéo sang che trước mặt ngục chủ!
+47|A|Xe 8 tiến 6, Xe Đỏ trái chạy lên ngắm Pháo ấy.
+47|B|Nữ hiệp roi dài lướt trên mặt nước, đầu roi quất vút vào vành chuông!
+48|A|Xe 7 bình 6, Xe Đen về giữ.
+48|A|Rút Pháo lùi lại một ô thì chắc hơn, Xe đứng đây lại dễ bị Tốt đuổi.
+48|B|Cai ngục chạy về đỡ chuông, giày sũng nước lép nhép!
+49|A|Tốt 5 tiến 1! Tốt giữa sang sông, ngắm luôn chiếc Xe.
+49|A|Quân nhỏ nhất bàn đuổi quân lớn nhất bàn.
+49|B|Cậu bé đưa cơm đặt giỏ xuống ngay cạnh chân cai ngục, cười toe!
+50|A|Xe 6 tiến 2, Xe Đen phải tránh xuống.
+50|B|Cai ngục giật mình nhảy lùi, vấp phải xích ngã chúi!
+51|A|Pháo 5 bình 4! Pháo Đỏ sang ngay trước mặt vua Đen.
+51|A|Pháo mượn khẩu Pháo Đen làm ngòi mà ngắm chiếc Xe phía dưới.
+51|B|Quả cầu sắt lăn tới sát ghế ngục chủ, ghế rung bần bật!
+52|A|Pháo 6 bình 4, Pháo Đen sang ngang, chui vào giữa hai quân Đỏ.
+52|A|Sang thêm một cột nữa thì còn né được, dừng ở đây là đứng ngay trước mũi Xe.
+52|A|Quý vị cầm Đỏ. Pháo mình cũng đang bị ngắm, nên chạy hay nên ăn trước?
+53|C|Xe 6 tiến 2! Gậy sắt bổ thẳng, chiếc chuông thứ nhất vỡ toang, tiếng ngân tắt lịm!
+53|A|Đen còn 1 pháo, hai Xe Đỏ giờ đứng cùng một hàng trên đất Đen.
+54|C|Xe 6 thoái 4! Đao đen hất ngược, quả cầu sắt đứt xích lăn tòm xuống giếng!
+54|A|Đỏ còn 1 pháo, là khẩu vẫn nằm im dưới đáy bên trái.
+55|A|Tốt 5 tiến 1, Tốt giữa tiến thêm một bước.
+55|A|Cho Xe dạt sang bảy cũng hay, nhưng cứ để cậu bé đi tiếp đã.
+55|B|Cậu bé xách giỏ qua cánh cửa thứ hai, còn cúi đầu chào lính gác!
+56|A|Pháo 4 bình 1, Pháo Đen dạt ra biên.
+56|A|Sang gần hơn thì còn giúp được nhà, ra tận đây là đứng ngoài cuộc.
+56|B|Chiếc chuông còn lại bị kéo ra góc tối, chẳng ai gõ!
+57|A|Tốt 5 bình 4, Tốt Đỏ sang ngang, lại ngắm Xe.
+57|B|Cai ngục vừa ngồi xuống thở, giỏ cơm lại đặt ngay bên cạnh!
+58|A|Xe 6 bình 3, Xe Đen lánh sang cánh trái.
+58|B|Cai ngục đành bưng đao đi chỗ khác, miệng lẩm bẩm sợ dính canh!
+59|A|Tốt 4 bình 3, Tốt Đỏ ăn luôn Tốt Đen.
+59|A|Đen còn 2 tốt, con Tốt này giờ đứng ngay dưới mõm con Mã.
+59|B|Cậu bé tiện tay thổi tắt thêm một bó đuốc trên vách!
+60|A|Mã 7 thoái 8, Mã Đen phải lùi về đáy.
+60|B|Chó săn đánh hơi thấy mùi cơm, bối rối lùi vào góc chuồng!
+61|A|Pháo 8 bình 9, Pháo Đỏ dạt vào góc bàn.
+61|A|Bay sang ăn luôn Sĩ Đen thì mạnh hơn, vào góc là để nằm yên chờ dịp.
+61|B|Thùng thuốc súng trôi vào góc tường, nằm im dưới lớp rêu!
+62|A|Xe sau tiến 4, Xe Đen phía sau lao xuống, sai một nước lớn.
+62|A|Đen cần gọi Xe về giữ nhà, đằng này lại thêm một chiếc nữa bỏ đi.
+62|B|Cả hai cai ngục cùng chạy ra ngoài, ngục chủ ngồi trơ với hai ổ khóa!
+63|A|Xe 6 bình 5, Xe Đỏ vào giữa, ngắm Sĩ.
+63|B|Đại hiệp gõ gậy vào ổ khóa thứ nhất, nghe một tiếng cạch!
+64|A|Xe sau thoái 5! Xe Đen chạy một mạch về giữ.
+64|B|Cai ngục thứ hai quay đầu chạy bán sống bán chết, vừa kịp chặn cửa!
+65|A|Tốt 3 bình 4, Tốt Đỏ dịch sang bên, lỡ nhịp nặng.
+65|B|Cậu bé đứng gãi đầu, không biết đưa cơm phòng nào!
+66|A|Xe trước thoái 5, Xe Đen còn lại cũng về.
+66|B|Hai cai ngục lại đủ đôi, đao gác chéo trước cửa!
+67|A|Xe 8 bình 6, Xe Đỏ trái sang đứng cạnh Xe kia.
+67|A|Hai Xe Đỏ kề vai nhau, cùng nhìn về phía hai con Sĩ Đen.
+67|B|Nữ hiệp và đại hiệp đứng cạnh nhau, hít một hơi thật sâu!
+68|A|Mã 8 tiến 7, Mã Đen lại nhảy ra.
+68|A|Cho Xe trước sang cột bốn thì chặn được ngay một chiếc, Mã ra đây chưa giúp được vua.
+68|A|Quý vị cầm Đỏ. Hai Xe đã sẵn sàng, có nên thí một chiếc để phá cửa không?
+69|C|Xe 5 tiến 2! Gậy sắt nện nát ổ khóa thứ nhất, đại hiệp lao cả người vào cửa!
+69|A|Đen còn 1 sĩ, Đỏ chấp nhận mất luôn chiếc Xe này.
+70|C|Xe sau bình 5! Đao đen chém ngang, đại hiệp áo đỏ ngã xuống ngay ngưỡng cửa!
+70|A|Đỏ còn 1 xe, nhưng cửa đã vỡ một nửa.
+71|C|Lưỡng Lộ Thoát Kiếm! Xe 6 tiến 3, chiếu! Roi dài quấn lấy ổ khóa cuối cùng, giật một cái bung ra!
+71|A|Đen hết sĩ, trước mặt vua không còn cánh cửa nào.
+71|B|Cánh cửa ngục nghiêng hẳn sang một bên, gió đêm ùa vào!
+72|A|Tướng 6 tiến 1! vua Đen bước lên.
+72|B|Ngục chủ nhảy khỏi ghế, vạt áo vướng vào mảnh khóa vỡ!
+73|A|Xe 6 bình 3! Xe Đỏ chạy sang ngắm Mã.
+73|B|Roi dài quét dọc chân tường, chó săn cụp đuôi ép sát vách!
+74|A|Xe 5 thoái 1! Xe Đen lùi về đối mặt.
+75|C|Hồi Xa Ép Độc Lộ! Xe 3 thoái 1, chiếu! Roi vút trở lại, quất ngang trước mũi ngục chủ!
+76|A|Tướng 6 thoái 1, vua Đen chỉ còn một ô để lùi.
+77|C|Sóng Kiếm Cuối Thành! Xe 3 tiến 1, chiếu! Ngọn roi thứ hai đuổi theo, ngói trên đầu ngục chủ rơi lả tả!
+78|A|Tướng 6 tiến 1, vua Đen lại bước lên.
+78|B|Ngục chủ nhảy lên nhảy xuống như giẫm phải than hồng!
+79|C|Xe 3 bình 5! Roi dài quấn cổ tay cai ngục, giật phăng thanh đao ném xuống nước!
+79|A|Đen còn 1 xe, giá để Pháo góc ăn thì Đỏ còn giữ được thế mạnh hơn.
+79|A|Quý vị cầm Đen. Thế cờ vừa trở lại cân bằng, nên đi Xe hay đi Mã?
+80|A|Mã 7 tiến 8, Mã Đen nhảy lên, một nước sai rất nặng.
+80|B|Chó săn tuột xích chạy ra ngoài mưa, bỏ chủ ở lại!
+81|A|Xe 5 bình 6, Xe Đỏ sang bên trái vua.
+81|A|Sang đuổi Mã thì được nhiều hơn, song Đỏ vẫn đang nắm phần thắng.
+81|B|Nữ hiệp lướt sang bên kia ghế, roi cuộn trong tay chờ dịp!
+82|A|Tướng 6 bình 5! vua Đen về cột giữa.
+83|A|Tướng 5 bình 6, vua Đỏ bước sang bên.
+83|A|Vua Đỏ đứng cùng cột với Xe mình, như một người đứng sau tiếp sức.
+83|B|Đại ca áo đỏ đẩy tảng đá, bước ra khỏi phòng giam!
+84|A|Tượng 3 tiến 5, Tượng Đen còn lại lên giữa.
+84|B|Chấn song cuối cùng được dựng lên, xiêu vẹo giữa cửa!
+85|A|Xe 6 thoái 1, chiếu! Xe Đỏ lùi một ô.
+85|B|Đầu roi gõ xuống sàn một nhịp!
+86|A|Tướng 5 thoái 1, vua Đen lùi về đáy.
+87|A|Xe 6 tiến 1, chiếu! Xe Đỏ lại tiến.
+88|A|Tướng 5 tiến 1, vua Đen lại lên.
+88|B|Ngục chủ chạy lên rồi chạy xuống, thở hồng hộc!
+89|A|Xe 6 thoái 1, chiếu! Xe Đỏ lại lùi.
+90|A|Tướng 5 thoái 1, vua Đen lại về đáy.
+90|A|Mấy nước vừa rồi chỉ là gõ nhịp, giờ mới tới lượt nhân vật chính.
+91|A|Tốt 4 tiến 1! Tốt Đỏ bước lên, sát cung vua.
+91|B|Cậu bé đưa cơm gõ cửa phòng ngục chủ, giỏ tre vẫn còn bốc khói!
+92|A|Mã 8 thoái 6! Mã Đen quay về cứu.
+92|B|Chó săn ướt sũng chạy ngược về, đứng chắn trước giỏ cơm!
+93|A|Xe 6 bình 8, Xe Đỏ dạt sang cánh trái.
+93|A|Tiến thêm một ô cũng được, sang đây là nhắm vào đáy nhà Đen.
+93|B|Nữ hiệp lùi ra xa mấy bước, lấy đà cho cú quất cuối!
+94|A|Tượng 5 tiến 3, Tượng Đen bỏ đi, sai nặng thêm lần nữa.
+94|B|Chấn song cuối cùng tự đổ, nước rút ào ào qua cửa!
+95|A|Tốt 4 tiến 1, Tốt Đỏ vào hẳn trong cung.
+95|A|Con Tốt ấy đi bộ từ sân nhà mà tới được đây, chưa một lần bị bắt.
+95|B|Cậu bé bước qua ngưỡng cửa, đặt giỏ cơm lên bàn ngục chủ!
+96|A|Xe 3 bình 4, chiếu! Xe Đen gắng đòn cuối.
+96|B|Cai ngục tay không lao ra, chụp hụt vạt áo đại ca áo đỏ!
+97|A|Tướng 6 bình 5! vua Đỏ bước về giữa là xong.
+98|A|Tướng 5 bình 4! vua Đen lách sang bên.
+98|A|Quý vị cầm Đỏ. Tốt đã giữ một bên, giờ chiếu từ đâu cho vua hết chỗ?
+99|A|Đáy Thành Nhất Tuyến! Xe 8 tiến 1, chiếu! Xe Đỏ vào tận đáy.
+99|B|Roi dài quét sát chân tường, ngục chủ nhảy dựng lên!
+100|A|Tướng 4 tiến 1, vua Đen chỉ còn một ô.
+101|A|Xe 8 thoái 3, Xe Đỏ rút ba ô, ngắm con Mã đang canh cửa.
+101|A|Mã mà mất thì Tốt với Xe cùng khép lại, vua Đen không còn ai che.
+101|A|Vạn Xuân Lâm dừng cờ ở hiệp 51, Triệu Quốc Vinh thắng.
+101|A|Đỏ từng bị ép tới nghẹt thở suốt hai chục lượt mà vẫn lật ngược được ván cờ.
+101|B|Mưa tạnh, cửa ngục mở toang, cậu bé đưa cơm bước ra trước tiên, miệng huýt sáo!
