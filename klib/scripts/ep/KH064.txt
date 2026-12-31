@@ -1,0 +1,231 @@
+0|A|Đây là ván đấu có thật năm 2001, Hồ Vinh Hoa gặp Triệu Nhữ Quyền ở giải vô địch thế giới.
+0|B|Hai quán ăn đầu phố thi tài, một bếp lửa đỏ, một bếp khói đen, nồi niêu bay loạn xạ!
+0|A|Hồ Vinh Hoa cầm quân Đỏ đi trước, Triệu Nhữ Quyền cầm quân Đen.
+0|B|Bên đỏ là một lão bếp trưởng râu bạc, bên đen là một đầu bếp trẻ nhanh tay lẹ mắt!
+1|A|Pháo 2 bình 5, Pháo Đỏ vào giữa.
+1|A|Năm trước đó, Hồ Vinh Hoa vô địch quốc gia ở tuổi 55, lần cuối cùng trong đời cờ.
+1|B|Lão bếp trưởng nhấc chảo đặt lên lò giữa, lửa phụt cao quá đầu!
+2|A|Mã 8 tiến 7, Mã Đen ra giữ.
+2|B|Cậu bồi bàn áo đen quàng khăn, nhảy phắt lên chiếc ghế dài!
+3|A|Mã 2 tiến 3, Mã Đỏ cũng ra.
+3|B|Bồi bàn áo đỏ bưng khay chạy ra, chân lướt trên nền gạch ướt!
+4|A|Xe 9 bình 8, Xe Đen ra trước.
+4|B|Đầu bếp trẻ rút con dao phay, chém thử một nhát vào không khí!
+5|A|Xe 1 bình 2, Xe Đỏ ra đối mặt.
+5|A|Hai Xe nhìn nhau cùng một cột, giữa đường là khẩu Pháo Đen.
+5|B|Lão bếp trưởng cũng rút dao, lưỡi dao soi rõ cả hàng râu!
+6|A|Tốt 7 tiến 1, Đen đẩy Tốt lộ bảy.
+6|B|Một quả ớt lăn ra khỏi rổ, dừng ngay mép bàn!
+7|A|Xe 2 tiến 6, Xe Đỏ qua sông.
+7|A|Cho con Mã còn lại ra trước thì mềm mỏng hơn, đi Xe là muốn đánh sớm.
+7|B|Dao phay đỏ cắm phập xuống thớt của bếp bên kia!
+7|B|Đầu bếp trẻ nhìn con dao rung rung trên thớt nhà mình, nuốt nước bọt!
+8|A|Mã 2 tiến 3, Mã Đen thứ hai ra quân, thành thế Bình Phong Mã.
+8|A|Hai con Mã đứng hai bên như hai tấm bình phong che cho Tốt giữa.
+8|B|Cậu bồi thứ hai kéo tấm rèm, che kín cửa bếp đen!
+9|A|Mã 8 tiến 7, Mã Đỏ còn lại ra quân.
+9|B|Bồi bàn đỏ thứ hai buộc tạp dề, tay cầm chiếc muôi to như cái xẻng!
+10|A|Tốt 3 tiến 1, Đen đẩy Tốt lộ ba.
+10|B|Thêm một quả ớt nữa lăn ra, đứng đối xứng hai bên!
+11|A|Xe 9 tiến 1, Xe Đỏ ở góc nhấc lên một ô.
+11|A|Xe này đi ngang, còn Xe kia đi dọc, hai đường không vướng nhau.
+11|B|Lão bếp trưởng với tay lấy thêm con dao thứ hai trên vách!
+11|A|Hai Xe cùng ra được sớm, đó là cái lợi của người đi trước.
+12|A|Pháo 2 tiến 1, Pháo Đen nhấc lên, ngắm Xe Đỏ.
+12|A|Lên Tượng trước thì chắc hơn, nhưng đuổi được Xe cũng là một nước có duyên.
+12|B|Đầu bếp trẻ hất chảo dầu nóng, con dao đỏ phải nhấc vội khỏi thớt!
+13|A|Xe 2 thoái 2, Xe Đỏ lùi về bờ sông.
+13|B|Dao đỏ thu về nửa sân, lưỡi còn bám một vệt mỡ!
+14|A|Tượng 3 tiến 5, Tượng Đen lên giữa.
+14|A|Lên Sĩ trước thì kín cửa hơn, đi Tượng cũng chưa mất gì nhiều.
+14|B|Vại dưa muối được lăn ra giữa bếp, chắn trước lò!
+15|A|Tốt 3 tiến 1, Đỏ đẩy Tốt lộ ba, mời ăn.
+15|B|Một củ gừng già lăn tới, chạm đúng vào quả ớt!
+16|C|Tốt 7 tiến 1! Ớt cay đè bẹp củ gừng, nước gừng bắn lên tận xà nhà!
+16|A|Đỏ còn 4 tốt, nhưng quả ớt kia đang đứng ngay trước mũi Xe.
+17|C|Xe 2 bình 3! Dao phay đỏ quét ngang mặt bàn, quả ớt đứt làm đôi!
+17|A|Đen còn 4 tốt, đổi đều, Xe Đỏ lại được đứng giữa đường.
+18|A|Mã 7 tiến 6, Mã Đen lên bờ sông.
+18|A|Cho Mã nhảy ra phía ngoài thì ổn hơn, vào giữa thế này dễ bị đuổi.
+18|B|Cậu bồi đen nhảy từ ghế lên bàn, khay trên tay không rớt một giọt!
+18|B|Lưỡi dao đỏ vừa quét tới, cậu bồi đã ở chỗ khác rồi!
+19|A|Tốt 5 tiến 1, Đỏ đẩy Tốt giữa.
+19|A|Cho Xe góc sang ngang thì giữ được phần nhỉnh hơn, đẩy Tốt là hai bên lại ngang.
+19|B|Củ gừng to nhất được lăn ra giữa bàn, ai cũng nheo mắt!
+20|A|Pháo 8 bình 6, Pháo Đen sang nấp sau lưng Mã.
+20|A|Đẩy khẩu Pháo kia lên trước thì trúng nhịp hơn một chút.
+20|B|Chiếc chảo đen thứ hai trượt tới, đứng ngay sau lưng cậu bồi!
+20|A|Pháo đứng sau Mã thì vừa giữ Mã, vừa nhìn thẳng sang sân Đỏ.
+21|A|Tốt 5 tiến 1, Tốt Đỏ lại tiến, bước hẳn sang sông.
+21|B|Củ gừng lăn thẳng qua mép bàn bên kia, thách thức cả rổ ớt!
+21|A|Ba quân của hai bên giờ chen nhau quanh con Tốt này.
+22|A|Bạt Chốt Giữa Dòng! Tốt 5 tiến 1! Tốt Đen ăn luôn.
+22|A|Đỏ còn 3 tốt, đổi lại cả cột giữa đã thoáng.
+22|B|Một quả ớt nhảy lên đè củ gừng xuống, bếp đen reo ầm!
+23|A|Xe 3 tiến 1, Xe Đỏ lên một ô, ngắm Mã.
+23|A|Lên hẳn hai ô thì mạnh hơn, dừng ở đây là Đen kịp đỡ.
+23|B|Lưỡi dao đỏ kề sát ống quần cậu bồi đen!
+23|B|Đám ớt với gừng dạt cả ra hai bên, nhường chỗ cho lưỡi dao!
+24|A|Pháo 2 bình 6! Pháo Đen chạy sang giữ.
+24|A|Hai khẩu Pháo Đen chồng lên nhau sau lưng con Mã, ăn vào là bị ăn lại.
+24|B|Hai chiếc chảo úp chồng, dựng thành tấm khiên cho cậu bồi!
+25|A|Pháo 8 tiến 4, Pháo Đỏ lên hàng Tốt Đen.
+25|A|Cho Xe nhích thêm một ô thì hay hơn, Pháo lên lúc này là hơi rộng tay.
+25|B|Nồi lẩu đỏ được bưng sang tận quầy của bếp bên kia!
+26|A|Tốt 5 tiến 1, Tốt giữa của Đen qua sông.
+26|A|Lên Sĩ trước thì chắc nhà, nhưng Tốt qua sông rồi thì cũng đáng ngại.
+26|B|Quả ớt vừa thắng trận lăn tiếp, sang hẳn sân bên đỏ!
+26|A|Con Tốt đứng giữa cột giữa, che luôn tầm nhìn của Pháo Đỏ.
+27|A|Xe 3 tiến 1! Xe Đỏ lên một ô, ngắm khẩu Pháo phía trước.
+27|B|Dao phay gõ keng vào chiếc chảo ngoài cùng, dầu sôi văng tứ phía!
+28|A|Pháo trước bình 4, Pháo Đen chạy ngang.
+28|A|Pháo ấy còn một nước gắt hơn, là lao thẳng xuống đáy ăn Sĩ Đỏ.
+28|B|Chiếc chảo trượt qua mặt bàn, dừng cạnh bát tương!
+28|B|Lão bếp trưởng nhếch mép, lưỡi dao bám theo sát nút!
+29|A|Xe 3 bình 4, Xe Đỏ bám theo, một mình ngắm cả ba quân.
+29|A|Trên là khẩu Pháo, dưới là con Mã, bên cạnh lại thêm khẩu Pháo nữa.
+29|B|Lão bếp trưởng xoay lưỡi dao một vòng, ba món trên bàn đều trong tầm chặt!
+29|A|Quý vị cầm Đen. Ba quân cùng bị ngắm, nên cứu quân nào trước?
+30|A|Mã 6 tiến 4, Mã Đen nhảy sang ngắm Mã Đỏ, bỏ mặc khẩu Pháo.
+30|A|Cho Xe lên bờ sông thì còn giữ được thế cân, nước này là chọn lối đôi công.
+30|B|Cậu bồi đen tung khăn, nhảy thẳng vào giữa bếp đỏ!
+31|C|Xe 4 bình 6! Dao phay đỏ bổ xuống, chiếc chảo đen vỡ làm hai mảnh!
+31|A|Đen còn 1 pháo, Xe Đỏ ăn xong lại ngắm tiếp con Mã phía dưới.
+31|B|Dầu sôi chảy tràn mặt bàn, khách ngồi hàng đầu phải co chân lên!
+32|C|Mã 4 tiến 3! Cậu bồi đen đá phăng chiếc khay, bồi bàn đỏ ngã chổng vó!
+32|A|Đỏ còn 1 mã, nhưng nước lên Sĩ giữ nhà mới là nước cần, ăn thế này là quá đà.
+33|A|Xe 9 tiến 1! Xe Đỏ ở góc nhấc lên, vừa tránh vừa ngắm Mã.
+33|B|Con dao thứ hai của lão bếp trưởng giờ mới lóe lên!
+33|A|Con Mã Đen ăn được một quân mà giờ hết đường lui.
+34|C|Mã trước tiến 4! Cậu bồi đen cùng đường nhảy lên bếp chính, đá bay chiếc vung nồi!
+34|A|Đỏ còn 1 sĩ, con Mã Đen đứng sát ngay bên vua.
+35|C|Tướng 5 bình 6! Lão bếp trưởng áo đỏ vung muôi, cậu bồi đen bay qua cửa sổ!
+35|A|Đen còn 1 mã, tính ra Đỏ hơn một quân mà hụt một Sĩ một Tốt.
+36|A|Xe 8 tiến 6, Xe Đen lao xuống sân Đỏ.
+36|B|Dao phay đen lướt dọc bàn, liếc qua mấy củ gừng còn sót!
+36|A|Xe này vừa nhìn hai con Tốt Đỏ, vừa chờ dịp quay vào giữa.
+37|A|Pháo 5 thoái 2, Pháo giữa lùi hẳn về đáy.
+37|A|Vua đã dạt sang bên, khẩu Pháo ngồi luôn vào chỗ vua để giữ nhà.
+37|B|Chiếc chảo lớn được kéo về sát vách, lửa vặn nhỏ lại!
+38|A|Sĩ 4 tiến 5, Sĩ Đen lên giữa.
+38|B|Đầu bếp trẻ đậy vung nồi, lau mồ hôi trên trán!
+38|A|Hai bên cùng khép cửa, sau trận đổi quân ai cũng cần một hơi thở.
+39|A|Xe 9 bình 5, Xe Đỏ vào cột giữa.
+39|A|Con Tốt Đen bên này sông đang đứng một mình trước mặt Xe.
+39|B|Con dao thứ hai trượt vào giữa bàn, gõ nhịp trước quả ớt đang nằm!
+40|A|Mã 3 tiến 2, Mã Đen lên sông.
+40|B|Cậu bồi còn lại trèo lên quầy, mắt đảo quanh tìm chỗ nhảy!
+40|A|Mã này đi khỏi thì cánh trái của Đen chỉ còn mỗi chiếc Xe góc.
+41|A|Xe 5 bình 8! Xe Đỏ quay sang ngắm con Mã.
+41|A|Mã Đen bị Xe đẩy từ dưới, phía trên lại vướng Pháo Đỏ.
+41|B|Con dao thứ hai đổi hướng, chỉ thẳng vào gót giày cậu bồi!
+42|A|Kỵ Binh Bắt Chốt Trống! Mã 2 tiến 3, Mã Đen ăn Tốt mà thoát.
+42|A|Đỏ còn 2 tốt, song Xe Đen ở góc lẽ ra nên ra trận trước.
+42|B|Cậu bồi vừa chạy vừa tiện chân giẫm nát một củ gừng!
+43|A|Pháo 8 tiến 3, Pháo Đỏ lao thẳng vào đáy.
+43|A|Pháo đứng ngay cạnh Xe góc, chiếc Xe ấy hết đường chạy ngang.
+43|B|Nồi lẩu đỏ ập tới chân tường, khói phủ kín con dao còn treo trên vách!
+44|A|Sĩ 5 tiến 4! Sĩ Đen chéo lên, chặn đường Xe Đỏ.
+44|B|Chiếc vung dựng nghiêng, vừa kịp đỡ lưỡi dao đang bổ xuống!
+45|A|Mã 3 thoái 5, Mã Đỏ lùi về giữa cung.
+45|A|Nhấc khẩu Pháo giữa lên một ô thì nặng đòn hơn, Mã về là chậm mà kín.
+45|B|Bồi bàn đỏ còn lại chạy về đứng cạnh lão bếp trưởng!
+45|A|Đứng ở đó, Mã giữ được cả hai bên sườn cho vua.
+46|A|Sĩ 6 tiến 5, Sĩ Đen còn lại lên giữa.
+46|B|Hai chiếc vung chồng nhau, bếp đen đóng kín cửa!
+46|A|Đen có đủ Sĩ Tượng, muốn phá cửa này không dễ.
+47|A|Xe 6 thoái 3, Xe Đỏ rút một mạch về, đòi đổi Xe.
+47|A|Xe vừa nhìn Mã bên này, vừa nhìn Xe bên kia, Đen buộc phải chọn.
+47|B|Dao đỏ bay ngược về nhà, chắn ngang giữa hai món đồ của bếp đen!
+47|A|Quý vị cầm Đen. Mã với Xe cùng bị ngắm, nên cứu bên nào?
+47|B|Đầu bếp trẻ nhìn trái rồi lại nhìn phải, không biết giằng lại món nào!
+48|C|Xe 8 bình 4, chiếu! Dao phay đen chém tới, hai lưỡi dao chạm nhau tóe lửa rồi văng mất một!
+48|A|Đỏ còn 1 xe, nhưng con Mã đứng ở giữa cung đã chờ sẵn để ăn lại.
+49|C|Mã Về Bẻ Kiếm! Mã 5 tiến 6! Bồi bàn đỏ hất khay, dao đen gãy cán rơi xuống chậu!
+49|A|Đen còn 1 xe, đổi xong thì cái lợi hơn quân của Đỏ càng lộ rõ.
+49|A|Trên bàn giờ mỗi bên một Xe một Mã, riêng Đỏ còn đủ đôi Pháo.
+50|A|Tốt 3 tiến 1, Đen đẩy Tốt lộ ba sang sông.
+50|A|Đẩy con Tốt biên thì chắc hơn một nhịp, con này đi là để Mã Đỏ rảnh chân.
+50|B|Một quả ớt nữa lăn qua mép bàn, đứng cạnh cậu bồi đen!
+51|A|Mã 6 tiến 5! Mã Đỏ bật lên giữa bàn.
+51|A|Một chân ngắm Pháo, một chân ngắm Sĩ, chân nữa lại ngắm Tốt.
+51|B|Bồi bàn đỏ nhảy lên giữa bàn tiệc, muôi trong tay quay tít!
+52|A|Pháo 6 thoái 2, Pháo Đen lùi xuống đáy, chưa khéo.
+52|A|Cho Pháo tiến xuống dưới thì còn vùng vẫy, vào đáy là nằm đúng tầm Pháo Đỏ.
+52|B|Chiếc chảo đen cuối cùng núp sau lưng đầu bếp trẻ!
+52|B|Bồi bàn đỏ huýt sáo một tiếng, chỉ tay về phía nồi lẩu!
+53|C|Pháo 8 bình 4! Nồi lẩu đỏ văng qua đầu đầu bếp trẻ, úp trọn chiếc chảo cuối cùng!
+53|A|Đen hết pháo, ngòi của phát này lại chính là vua Đen.
+54|C|Ngự Giá Thu Pháo! Tướng 5 bình 6! Đầu bếp trẻ nổi giận, tự tay đập vỡ nồi lẩu!
+54|A|Đỏ còn 1 pháo, nhưng cho Sĩ ăn lại mới đúng, vua ra bên là dễ cảm lạnh.
+55|A|Pháo 5 tiến 1, Pháo Đỏ nhấc lên một ô.
+55|B|Lão bếp trưởng nhấc chiếc chảo cuối cùng, thổi bùng ngọn lửa!
+55|A|Pháo ở đáy thì chỉ giữ nhà, nhấc lên là chuẩn bị đi đánh.
+56|A|Xe 1 bình 3, Xe góc của Đen giờ mới ra.
+56|B|Con dao treo trên vách từ đầu buổi, giờ mới có người rút xuống!
+57|A|Pháo 5 bình 2, Pháo Đỏ dạt sang cánh phải.
+57|A|Cả cánh ấy đang vắng tanh, Pháo sắp có một đường chạy thẳng.
+57|B|Chiếc chảo đỏ trượt dọc mép bàn, dầu sôi lách tách!
+57|B|Đầu bếp trẻ chưa kịp nhìn sang bên ấy, tay vẫn còn dính nước lẩu!
+58|A|Xe 3 tiến 4, Xe Đen lên sông ngắm Mã.
+58|B|Dao đen kề ngang hông bồi bàn đỏ, chỉ còn cách một cái ghế!
+58|A|Đen bắt đầu phản công, nhưng cánh phải của mình lại chưa ai trông.
+59|C|Pháo 2 tiến 8, chiếu! Chảo lửa đỏ phóng vút tới chân tường, lửa táp qua vại dưa vào mặt đầu bếp trẻ!
+60|A|Tượng 7 tiến 9, Tượng Đen nhảy đi, Pháo Đỏ mất luôn ngòi.
+60|B|Vại dưa lăn tránh sang bên, ngọn lửa tắt ngấm giữa chừng!
+60|A|Pháo muốn chiếu phải có đúng một ngòi, ngòi đi thì đòn tan.
+61|A|Mã 5 tiến 3, Mã Đỏ nhảy lên tiếp.
+61|A|Cho Xe lao tới đáy ngay thì gọn hơn, Mã lên cũng ngắm được cả đôi Tượng.
+61|B|Bồi bàn đỏ thoát lưỡi dao, nhảy phốc lên nóc tủ!
+61|A|Đứng ở đây, con Mã nhìn được cả hai vại dưa cùng lúc.
+62|A|Tướng 6 bình 5, vua Đen quay về giữa.
+62|B|Đầu bếp trẻ chạy về bên lò, chụp lấy đôi đũa cả!
+62|A|Quý vị cầm Đỏ. Nên ăn Tượng ngay hay cho Xe vào đáy trước?
+63|C|Mã 3 tiến 1! Bồi bàn đỏ từ nóc tủ nhảy xuống, vại dưa vỡ toang, nước dưa lênh láng!
+63|A|Đen còn 1 tượng, đổi lại Mã Đỏ bị kéo ra tận biên.
+64|A|Xe 3 bình 7! Xe Đen quay sang nhìn Tượng Đỏ.
+64|B|Dao đen lật ngược lưỡi, nhắm thẳng vại dưa bên bếp đỏ!
+64|A|Đen không giữ nữa mà tìm đường đánh trả, nước này rất lì.
+65|A|Pháo 2 bình 1, Pháo Đỏ dạt vào góc.
+65|A|Đỏ nhường luôn con Tượng, để Pháo với Mã đứng chung một cánh.
+65|B|Chảo đỏ trượt vào góc bếp, nấp cạnh đống bát chưa rửa!
+66|C|Truy Ngà Tới Đáy! Xe 7 tiến 5! Dao đen chém một mạch tới vách, vại dưa đỏ vỡ tung!
+66|A|Đỏ còn 1 tượng, Xe Đen vào tận đáy là bắt đầu thấy nguy.
+67|A|Tướng 6 bình 5, vua Đỏ bước vào giữa.
+67|A|Cho Xe sang giữ Sĩ thì chắc hơn, vua đi thế này là mất thêm quân.
+67|B|Lão bếp trưởng đổi chỗ, tay vẫn khuấy nồi như không có chuyện gì!
+67|A|Ở giữa thì vua thoáng hơn, chỉ tiếc chiếc Sĩ bên cạnh đang bị nhòm ngó.
+68|C|Xe 7 bình 6, chiếu! Dao đen hất tung chiếc vung cuối cùng, hơi nước xộc vào râu lão bếp trưởng!
+68|A|Đỏ hết sĩ, trước mặt vua chẳng còn quân nào che.
+69|A|Tướng 5 tiến 1! vua Đỏ ung dung bước lên.
+69|B|Lão bếp trưởng bước qua đống vung vỡ, phủi râu một cái!
+69|A|Quý vị cầm Đen. Xe đang ở sân Đỏ, nên ở lại đánh hay chạy về giữ nhà?
+70|A|Xe 6 thoái 7, Xe Đen chạy về, sai nặng.
+70|B|Dao đen bay ngược về bếp, bỏ mặc lão bếp trưởng đứng đó!
+70|A|Xe về mà không chặn được Mã với Pháo Đỏ đang ở sát nách.
+71|C|Trường Xa Gõ Cổng! Xe 8 tiến 7, chiếu! Dao đỏ lao một mạch tới chân tường, cắm cạnh tai đầu bếp trẻ!
+71|A|Vừa rồi Đen sai, giờ đến lượt Đỏ sai lại, cả hai bếp đều cuống.
+72|A|Sĩ 5 thoái 4! Sĩ Đen lùi xuống che.
+72|B|Chiếc vung sứt mẻ dựng vội lên, lưỡi dao đập vào kêu choang!
+72|A|Sĩ lùi về đúng cạnh vua, chắn ngay giữa Xe với vua.
+73|C|Mã 1 tiến 2, chiếu! Bồi bàn đỏ nhảy vào sát tường, chảo lửa phía sau mượn vai mà phun!
+73|A|Mã đứng giữa làm ngòi cho Pháo, hai quân phối hợp một đòn.
+74|A|Tượng 5 thoái 7! Tượng Đen lùi về chặn thêm một lớp.
+74|B|Vại dưa cuối cùng lăn về chắn ngang, lửa táp vào thành vại xèo xèo!
+74|A|Quý vị cầm Đỏ. Trước mặt Pháo giờ có hai lớp chắn, làm sao chiếu tiếp?
+75|C|Liên Kỵ Thúc Thành! Mã 2 thoái 3, chiếu! Bồi bàn đỏ nhảy vụt ra, ngọn lửa mượn vại dưa phun thẳng tới!
+75|A|Mã rời đi thì chỉ còn một ngòi, Pháo lại chiếu, có điều Xe lùi một ô mới là đòn dứt điểm.
+76|A|Tượng 7 tiến 9! Tượng Đen lại nhảy đi.
+76|B|Vại dưa vừa lăn tới lại phải lăn đi, chóng cả mặt!
+76|A|Hết ngòi thì Pháo Đỏ lại câm, Đen thoát thêm một đòn nữa.
+77|A|Mã 3 tiến 2! chiếu! Mã Đỏ lại nhảy vào chỗ cũ.
+77|B|Bồi bàn đỏ chạy vào chạy ra, khách ngồi xem cười nghiêng ngả!
+78|A|Song Bình Tắt Lửa! Tượng 9 thoái 7! Tượng Đen cũng lại quay về.
+78|A|Bốn lượt liền, Mã ra thì Tượng ra, Mã vào thì Tượng vào.
+78|B|Vại dưa lần này nứt một đường dài, nước dưa rỉ xuống nền!
+79|A|Xe 8 thoái 1, Xe Đỏ lùi đúng một ô, thôi không chiếu nữa.
+79|A|Lùi sâu hơn cũng thắng, nhưng một ô này là cắt luôn lối đi của vua Đen.
+79|B|Lưỡi dao đỏ đặt nhẹ ngang cửa bếp, bếp đen không ai dám bước ra!
+79|A|Triệu Nhữ Quyền dừng cờ ở hiệp 40, Hồ Vinh Hoa thắng.
+79|A|Đỏ hết cả Sĩ mà vẫn thắng, vì Xe, Mã, Pháo cùng dồn hết sang sân Đen.
+79|B|Lão bếp trưởng thái một lát gừng thả vào bát, mùi cay thơm lừng cả con phố!

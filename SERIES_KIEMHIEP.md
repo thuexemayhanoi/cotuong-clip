@@ -72,7 +72,7 @@ Dấu XQW1: dùng sổ đăng ký chung trên Drive của chủ kênh, đợt n�
 | 53 | 21/2/2027 | KH001 | Phế Xe ở hiệp 51: Lưu Điện Trung vs Trương Cường 2000 · Cờ tướng hay | Đã viết lời |
 | 54 | 22/2/2027 | KH025 | Phế Xe, Diêm Văn Thanh hạ Đào Hán Minh năm 2011 · Cờ tướng hay | Đã viết lời |
 | 55 | 23/2/2027 | KH026 | Cờ tướng hay năm 1988: Kỳ Thánh Lý Lai Quần hạ Vạn Xuân Lâm sau 44 hiệp | Đã viết lời |
-| 56 | 24/2/2027 | KH064 | Cờ tướng Pháo đầu phá Bình Phong Mã: Hồ Vinh Hoa vs Triệu Nhữ Quyền 2001 | Chờ |
+| 56 | 24/2/2027 | KH064 | Cờ tướng Pháo đầu phá Bình Phong Mã: Hồ Vinh Hoa vs Triệu Nhữ Quyền 2001 | Đã viết lời |
 | 57 | 25/2/2027 | KH029 | Bình Phong Mã phản công: Lưu Điện Trung vs Lữ Khâm 1987 · Cờ tướng hay | Chờ |
 | 58 | 26/2/2027 | KH042 | Phế Xe, có dám không? Triệu Quốc Vinh vs Vạn Xuân Lâm 2008 · Cờ tướng hay | Chờ |
 | 59 | 27/2/2027 | KH023 | Cao thủ đánh cờ tướng: Lưu Điện Trung vs Triệu Quốc Vinh 1984 | Chờ |
