@@ -3,7 +3,7 @@
  "source": "history/KH151",
  "history": "KH151",
  "brand": "Kỳ Đài Phong Vân",
- "title": "Kiếm Hiệp Kỳ Đài",
+ "title": "Con ngựa ngủ quên",
  "opening": "",
  "seconds": [
   900,
@@ -11,9 +11,187 @@
  ],
  "whole_film": true,
  "chapters": {
-  "0": "Ván cờ có thật"
+  "0": "Ván cờ có thật",
+  "1": "Pháo đầu mở cửa",
+  "9": "Hai bên dàn quân",
+  "17": "Tốt Đen bước hụt",
+  "24": "Pháo Đen vượt sông",
+  "33": "Vua Đỏ ra hiên",
+  "37": "Mã đổi Mã",
+  "42": "Đen chuyển sang công",
+  "46": "Bẻ ngà gọi vua",
+  "52": "Vua Đỏ chạy vòng",
+  "58": "Bốn chiếc Xe xoay",
+  "66": "Pháo Đen xếp chồng",
+  "72": "Đỏ hết voi giữ nhà",
+  "78": "Pháo Đen tìm góc",
+  "84": "Một bước ra biên",
+  "87": "Pháo gầm giữa cung"
  },
- "windows": [],
- "pauses": {},
- "branches": {}
+ "windows": [
+  [
+   22,
+   23
+  ],
+  [
+   37,
+   41
+  ],
+  [
+   46,
+   51
+  ],
+  [
+   54,
+   57
+  ],
+  [
+   59,
+   61
+  ],
+  [
+   85,
+   89
+  ]
+ ],
+ "pauses": {
+  "36": 8,
+  "57": 8,
+  "83": 9,
+  "86": 8
+ },
+ "branches": {
+  "38": {
+   "line": [
+    "c5c2",
+    "d4c2"
+   ],
+   "text": [
+    "Nếu Đen ham bắt Pháo, đi Xe 3 tiến 3.",
+    "Đỏ đáp Mã 6 thoái 7 ăn lại chiếc Xe, và Đỏ thắng thế ngay."
+   ],
+   "back": "Ván thật, Đen chọn ăn Mã, giữ nguyên hai chiếc Xe."
+  },
+  "53": {
+   "line": [
+    "f1f2",
+    "d1d2"
+   ],
+   "text": [
+    "Nếu vua trèo lên cao nữa, đi Tướng 4 tiến 1.",
+    "Đen đáp Xe 4 thoái 1, ăn Sĩ mà vẫn chiếu, thì Đỏ nguy lắm."
+   ],
+   "back": "Ván thật, vua lùi xuống, mất Sĩ mà chưa mất nhà."
+  },
+  "58": {
+   "line": [
+    "a7f7",
+    "g6e6"
+   ],
+   "text": [
+    "Nếu Đen đưa khẩu kia, đi Pháo sau bình 6.",
+    "Đỏ đáp Xe sau bình 5, chiếm ngay lộ giữa, và Đỏ lại hơn."
+   ],
+   "back": "Ván thật, Pháo Đen chọn đúng cột, bắt Xe Đỏ phải chạy."
+  },
+  "60": {
+   "line": [
+    "f2f9",
+    "g9f9"
+   ],
+   "text": [
+    "Nếu Đen rút Xe về che, đi Xe 6 thoái 7.",
+    "Đỏ đáp Xe trước bình 4 ăn luôn, Đen mất trắng một chiếc Xe."
+   ],
+   "back": "Ván thật, chỉ cần một người hầu bước lùi là đủ."
+  },
+  "61": {
+   "line": [
+    "e0e1",
+    "g1g6"
+   ],
+   "text": [
+    "Nếu vua Đỏ tự chạy, đi Tướng 5 tiến 1.",
+    "Đen đáp Pháo 7 thoái 5, bắn trúng ngay chiếc Xe Đỏ."
+   ],
+   "back": "Ván thật, Xe Đỏ vừa chiếu vừa ra khỏi tầm Pháo, rất gọn."
+  },
+  "62": {
+   "line": [
+    "a7e7",
+    "e6e7"
+   ],
+   "text": [
+    "Nếu Đen lấy Pháo mà che, đi Pháo 1 bình 5.",
+    "Đỏ đáp Xe 5 tiến 1 ăn mất Pháo, và Đen hỏng cả trận."
+   ],
+   "back": "Ván thật, người hầu ra đỡ, giữ được cả hai khẩu Pháo."
+  },
+  "71": {
+   "line": [
+    "h5h0",
+    "i0h0"
+   ],
+   "text": [
+    "Nếu Đỏ lấy Xe che, đi Xe 2 thoái 5.",
+    "Đen đáp Xe 9 bình 8 ăn Xe, rồi vua Đỏ bị dồn tới đường cùng."
+   ],
+   "back": "Ván thật, vua tự bước lên, và chiếc Xe còn nguyên."
+  },
+  "77": {
+   "line": [
+    "e1e0",
+    "g1e1"
+   ],
+   "text": [
+    "Nếu vua chạy ngược xuống, đi Tướng 5 thoái 1.",
+    "Đen đáp Pháo 7 bình 5, khóa chặt cửa giữa, Đỏ lại thua thế."
+   ],
+   "back": "Ván thật, vua leo lên gác thượng, và ở đó lại yên."
+  },
+  "80": {
+   "line": [
+    "c1b1",
+    "h5c5"
+   ],
+   "text": [
+    "Nếu Đen lỡ tay, đi Xe trước bình 2.",
+    "Đỏ đáp Xe 2 bình 7, ép vào cột của chiếc Xe nhà, Đỏ hơn hẳn."
+   ],
+   "back": "Ván thật, Pháo Đen xuống đúng hàng, chưa bên nào hơn bên nào."
+  },
+  "84": {
+   "line": [
+    "c1c2",
+    "e2e1"
+   ],
+   "text": [
+    "Phải đi Xe trước thoái 1, chiếu cho vua Đỏ không yên.",
+    "Đỏ đáp Tướng 5 thoái 1, và hai bên vẫn còn giằng co."
+   ],
+   "back": "Ván thật, Xe Đen rời vị trí, vua Đỏ được rảnh đúng một nhịp."
+  },
+  "85": {
+   "line": [
+    "c6e6",
+    "e8d9"
+   ],
+   "text": [
+    "Nếu Đỏ nóng ruột bắn trước, đi Pháo 7 bình 5.",
+    "Đen đáp Sĩ 5 thoái 4, đỡ được phát đầu, trận còn dài."
+   ],
+   "back": "Ván thật, Đỏ gọi ngựa dậy trước, rồi mới châm ngòi."
+  },
+  "87": {
+   "line": [
+    "e5c5",
+    "e9d9"
+   ],
+   "text": [
+    "Nếu Đỏ dời Xe trước, đi Xe 5 bình 7.",
+    "Đen đáp Tướng 5 bình 4 chạy thoát, và đường thắng còn xa."
+   ],
+   "back": "Ván thật, tiếng Pháo gọi vua lại, không cho đi đâu."
+  }
+ }
 }
