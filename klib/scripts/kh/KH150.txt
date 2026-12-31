@@ -1,0 +1,245 @@
+#title Đôi ưng săn vua
+#chapters 0=Đỉnh núi tuyết|1=Hai đàn thú|10=Ưng già đậu bìa rừng|19=Thợ săn giăng lưới|26=Cắn nhau ven suối|30=Ưng đen cất cánh|37=Ưng lượn vòng quanh|44=Sói đen áp sát|49=Con ưng nấp đá|55=Ngựa lùi một bước|61=Hai ưng đổi chỗ|67=Cửa hang bỏ ngỏ|70=Ưng già lao xuống|75=Đỏ gượng dậy|80=Vòng lượn cuối|84=Tuyết rơi kín hang
+#windows 27-30|35-36|56-58|65-66|70-74|82-84
+#pauses 40=8|54=8|68=9|76=8|83=9
+0|A|Đây là ván đấu có thật ngày 6 tháng 6 năm 1983, Triệu Quốc Vinh gặp Hồ Vinh Hoa ở giải đồng đội toàn quốc.
+0|B|Đỉnh núi tuyết, gió rít qua khe đá, hai con ưng đen đậu im trên cành khô!
+0|A|Triệu Quốc Vinh cầm quân Đỏ đi trước, Hồ Vinh Hoa cầm quân Đen.
+0|B|Một con sẽ bỏ mạng, một con sẽ bay tới cùng, xin quý vị nhìn cho kỹ đôi cánh ấy!
+1|A|@, Pháo Đỏ vào giữa.
+1|A|Triệu Quốc Vinh về sau là nhà vô địch thế giới năm 1991.
+1|B|Người thợ săn áo đỏ nhóm lửa trước cửa hang, bóng đổ dài trên tuyết!
+2|A|@, Mã Đen ra quân.
+2|A|Hồ Vinh Hoa vô địch toàn quốc lần đầu năm 1960, rồi giữ ngôi suốt một chuỗi dài.
+2|B|Bên kia vực, một con sói đen ngẩng đầu hú dài!
+3|A|@, Mã Đỏ ra quân.
+3|B|Ngựa đỏ giậm vó, tuyết tung lên mù mịt!
+4|A|@, Pháo Đen nép sang cạnh cung.
+4|B|Con ưng trẻ rỉa cánh, nép mình sau tảng đá!
+5|A|@, Xe Đỏ ra lộ hai.
+5|A|Xe ra đường thông sớm, sau này chạy cánh nào cũng kịp.
+5|B|Con hổ đỏ rời hang, từng bước lún sâu trong tuyết!
+6|A|@, Mã Đen thứ hai ra, thành thế Phản Cung Mã.
+6|A|Khẩu Pháo đứng giữa hai Mã, thế này nhún nhường mà rất dẻo.
+6|B|Con sói thứ hai lặng lẽ chạy tới, đứng canh hai bên cánh ưng!
+7|A|@, Pháo Đỏ thứ hai sang cạnh cung.
+7|A|Đẩy Tốt giữa lên thì gắt hơn, còn đi Pháo là chọn lối chắc.
+7|B|Người thợ săn cắm thêm một cây đuốc, lửa cháy phần phật!
+8|A|@, Xe Đen ra lộ hai.
+8|B|Con gấu đen bên kia vực cũng thức giấc, lắc mình rũ tuyết!
+9|A|@, Mã Đỏ thứ hai ra quân.
+9|B|Ngựa đỏ thứ hai chạy ra, hơi thở bốc khói!
+10|A|@, Pháo Đen thứ hai dạt hẳn ra biên.
+10|A|Khẩu Pháo biên này nhìn thì hiền, mà cả ván sẽ xoay quanh nó.
+10|B|Con ưng già bay ra tận bìa rừng, đậu trên cành cao nhất!
+10|A|Pháo tránh ra, đường của chiếc Xe Đen phía sau cũng thông suốt.
+11|A|@, Đỏ đẩy Tốt lộ bảy.
+11|B|Chú chó săn đỏ được thả ra, mũi dí sát mặt tuyết!
+12|A|@, Tượng Đen lên giữa.
+12|B|Đàn voi rừng đen khép lại, che kín cửa hang!
+13|A|@, Mã Đỏ nhảy lên bờ sông.
+13|A|Từ bờ sông, con Mã này nhìn sang được cả hai cánh của Đen.
+13|B|Ngựa đỏ phóng tới mép suối, dừng phắt lại!
+14|A|@, Đen đẩy Tốt lộ bảy.
+14|B|Một con cáo đen thò mõm ra khỏi bụi!
+15|A|@, Xe Đỏ qua sông, đứng ngang hàng Tốt Đen.
+15|B|Hổ đỏ nhảy qua suối băng, gầm một tiếng vang núi!
+16|A|@, Sĩ Đen lên giữa.
+16|A|Đen lo cung vua trước, chưa vội đuổi chiếc Xe vừa sang.
+16|B|Trong hang đen, người giữ lửa kê thêm một tảng đá!
+16|B|Khói bốc lên từ khe đá, không ai biết bên trong có bao nhiêu người!
+17|A|@, Xe Đỏ góc trái nhấc lên hai ô.
+17|B|Con hổ đỏ thứ hai cũng vươn vai, bước ra khỏi chỗ ngủ!
+18|A|@, Xe Đen thứ hai ra sau lưng Mã nhà.
+18|B|Gấu đen thứ hai lầm lũi đi vòng sau rặng thông!
+19|A|@, Pháo Đỏ sang lộ bảy, nấp sau con Tốt.
+19|A|Cho Xe bình sang lộ ba thì gắt hơn, nhưng Pháo này cũng đang rình một miếng.
+19|B|Thợ săn áo đỏ căng dây cung, mũi tên chĩa qua lưng chó săn!
+20|A|@, Xe Đen lên bờ sông.
+20|A|Tới đây hai bên đã ngang nhau, chưa ai hở chỗ nào.
+20|B|Gấu đen ra tới bờ suối, bốn mắt nhìn nhau với ngựa đỏ!
+21|A|Cờ Hồng Vượt Ải! @, Pháo Đỏ bay qua sông ăn Tốt.
+21|A|Đen còn 4 tốt, khẩu Pháo ấy đứng ngay trước mặt con Mã Đen.
+21|B|Mũi tên đỏ bay vút qua suối, bụi lau đen đổ rạp!
+22|A|@, Đen đẩy Tốt biên.
+22|A|Gọi Xe sang dọa Mã ngay thì hơn, nhưng Tốt biên nhích lên, khẩu Pháo phía sau cũng thoáng hơn.
+22|B|Cành cây ngoài bìa rừng rung nhẹ, con ưng duỗi cánh!
+23|A|@, Xe Đỏ đứng sau con Tốt lộ bảy.
+23|A|Rút con Mã bên phải vào giữa thì giữ được phần hơn, đi thế này là hai bên ngang.
+23|B|Hổ đỏ thứ hai nằm phục sau lưng chó săn, đuôi khẽ quét tuyết!
+24|A|@, Xe Đen sang đối mặt con Mã Đỏ.
+24|B|Gấu đen chồm tới, vuốt giơ lên trước mặt ngựa!
+25|A|@! Xe Đỏ lùi về hàng sông, giữ lấy con Mã.
+>25|d4f3 g7f5|Nếu Đỏ lùi Mã về, đi Mã 6 thoái 4.|Đen đáp Mã 7 tiến 6, chiếm luôn bờ sông, và Đen hơn hẳn.|Ván thật, Xe Đỏ về giữ Mã, hai bên vẫn ngang.
+25|B|Hổ đỏ quay về đứng cạnh ngựa, gầm gừ không cho ai lại gần!
+26|A|@, Mã Đen nhảy lên, đòi đổi.
+26|A|Dời chiếc Xe phía sau sang cánh bên thì êm hơn, đòi đổi là chấp nhận va chạm.
+26|B|Sói đen lao xuống sườn dốc, nhe nanh trước mặt ngựa đỏ!
+26|B|Hai cái bóng quấn lấy nhau, tuyết dưới chân nát vụn!
+27|C|@! Ngựa đỏ tung vó đá trước, sói đen ngã lăn xuống suối!
+>27|c6c9 e7c9|Nếu Đỏ ham ăn Tượng, đi Pháo 7 tiến 3.|Đen đáp Tượng 5 thoái 3, ăn lại Pháo, và Đỏ lỗ nặng.|Ván thật, Đỏ đổi Mã, một lấy một.
+27|A|Đen còn 1 mã, là con đang bị khẩu Pháo Đỏ chặn trước mặt.
+28|C|@! Gấu đen vung một chưởng, ngựa đỏ gục ngay bên bờ băng!
+28|A|Đỏ còn 1 mã, đổi xong thì hai bên vẫn đều.
+29|A|@, Xe Đỏ vào thay chỗ con Mã.
+29|A|Đưa chiếc Xe phía sau vào mới khéo, vì giờ cánh kia không còn ai trông.
+29|B|Hổ đỏ bước vào chỗ ngựa ngã, lông gáy dựng đứng!
+30|C|Khai Hỏa Đôi Bờ! @! Ưng già ngoài bìa rừng bổ nhào, quắp gọn con thỏ đỏ!
+30|A|Đỏ còn 4 tốt, khẩu Pháo biên từ đây không chịu nằm yên nữa.
+31|A|@, Xe Đỏ nhích lên đuổi Pháo.
+31|B|Hổ đỏ thứ hai chồm lên vồ, chỉ bắt được mấy sợi lông!
+31|A|Xe đứng cùng hàng với Pháo, bắt nó phải chọn chỗ mà bay.
+32|A|@, Pháo Đen lùi một bước, mà lại thành dọa.
+32|A|Pháo mượn con Tốt Đỏ làm ngòi, nhìn thẳng sang chiếc Xe Đỏ cùng hàng.
+32|B|Ưng đen vỗ cánh một cái, đổi sang cành khác, mắt vẫn nhìn xuống!
+33|A|@, con Tốt Đỏ qua sông, tháo luôn cái ngòi.
+33|B|Chó săn đỏ nhảy qua suối, sủa vang cả khu rừng!
+34|A|@, con Tốt Đen cũng qua sông.
+34|B|Cáo đen nhảy qua bên này, đuôi quét một vệt dài trên tuyết!
+34|A|Đen thí con Tốt này để kéo quân Đỏ lệch khỏi chỗ đứng.
+35|C|@! Chó giữ hang đỏ xông ra, cắn cổ con cáo!
+35|A|Đen còn 3 tốt, song dùng Xe chặn lại thì chắc hơn là ăn.
+36|C|@! Ưng già bay ngang qua đầu hổ, bốc luôn chó giữ hang lên trời!
+36|A|Đỏ còn 3 tốt, khẩu Pháo vừa mượn chính chiếc Xe Đỏ làm ngòi.
+37|A|@, Tượng Đỏ dạt ra biên.
+37|A|Pháo Đen đang nhìn qua con Mã xuống Tượng đáy, nên Tượng phải tránh.
+37|B|Voi rừng đỏ giật mình, chạy dạt ra mép vực!
+37|B|Trên cao, ưng già vẫn lượn, chưa hề đậu lại lấy hơi!
+38|A|@, Pháo Đen lại xuống một ô, dọa chiếc Xe kia.
+38|A|Vẫn khẩu Pháo ấy, lần này mượn con Tốt giữa Đỏ làm ngòi.
+38|B|Ưng đen hạ thấp, bóng cánh lướt qua lưng con hổ thứ hai!
+39|A|@, Xe Đỏ tránh lên hàng sông.
+39|B|Hổ đỏ lùi về đứng cạnh nhau, hai con cùng ngước nhìn trời!
+39|A|Hai Xe Đỏ cùng hàng, giữ nhau rất chắc, thế cờ vẫn còn cân.
+40|A|@, Đen đẩy Tốt biên bên này.
+40|B|Quý vị cầm Đỏ. Thế cờ đang ngang, nước này nên giữ nhà hay nên đánh?
+40|B|Hai bên đều nín thở, chỉ nghe tiếng băng nứt dưới chân!
+41|A|@, Pháo giữa Đỏ dạt ra biên.
+41|A|Lên con Sĩ giữ nhà trước thì hơn, Pháo rời giữa là cung vua mất người canh.
+41|B|Thợ săn nhổ cây đuốc trước hang, mang ra tận bìa rừng!
+42|A|@, Xe Đen phía sau lên hàng sông.
+42|A|Hai Xe Đen giờ chung một hàng ngang, đường nào cũng qua được.
+42|B|Hai con gấu đen sóng vai đi xuống dốc, tuyết lở theo từng bước!
+43|A|@, con Tốt Đỏ bên sông đi ngang ra ngoài.
+43|A|Đỏ định ăn con Tốt biên, nhưng tiến Xe lên lúc này mới đúng nhịp.
+43|B|Chó săn đỏ đánh hơi thấy mồi, bỏ bầy chạy ra mép rừng!
+44|A|@, Xe Đen lao xuống sát con Mã Đỏ.
+44|B|Gấu đen lặng lẽ tới gần, ngựa đỏ run cả bốn vó!
+45|A|@, Xe Đỏ lùi về giữ hàng dưới.
+45|B|Hổ đỏ quay đầu chạy về hang, cửa hang lạnh ngắt!
+45|A|Cho chiếc Xe kia sang chặn thì tốt hơn, lùi về là bắt đầu bị động.
+46|A|@, Xe Đen chạy ngang, đứng kề khẩu Pháo Đỏ biên.
+46|A|Con Tượng đáy còn giữ được khẩu Pháo ấy, nên Đen chưa ăn được.
+46|B|Gấu đen băng qua tuyết, khịt mũi bên cây đuốc!
+47|A|@, con Tốt Đỏ ăn con Tốt biên Đen.
+47|A|Đen còn 2 tốt, Đỏ hơn một con, nhưng quân Đỏ thì nằm rải rác.
+47|B|Chó săn đỏ chộp thêm một con mồi, ở tít tận bìa rừng xa!
+48|A|@, Mã Đen lùi về đáy.
+48|A|Đưa Xe vào giữa thì mạnh hơn, lùi Mã là tránh cho khỏi vướng.
+48|B|Con sói đen cuối cùng quay về hang, nằm liếm vết thương!
+49|A|@, con Tốt Đỏ tiến thêm một bước.
+>49|c6c2 g5c5|Nếu Đỏ kéo Pháo về, đi Pháo 7 thoái 4.|Đen đáp Xe 7 bình 3, đuổi theo, và Đỏ chỉ kém một chút.|Ván thật, Đỏ đẩy Tốt, và kém nhiều hơn.
+49|B|Chó săn đỏ chạy càng lúc càng xa, chủ gọi không nghe thấy!
+50|A|@, khẩu Pháo Đen cạnh cung giờ mới động.
+50|A|Cho nó phóng sâu sang đất Đỏ thì đau hơn, nhưng đứng cột này cũng rất gắt.
+50|B|Con ưng trẻ nép sau tảng đá bấy lâu, giờ bung cánh bay lên!
+51|A|@, Xe Đỏ sang phải.
+51|A|Bên cánh này Đen có hai Pháo một Xe cùng cột, Đỏ thì chỉ có con Mã.
+51|B|Hổ đỏ chạy sang vách bên kia, nơi hai cánh ưng cùng lượn!
+52|A|@, Xe Đen lại quay sang biên trái.
+52|A|Rút khẩu Pháo trước về giữ thế thì hơn, sang biên thì Đỏ có dịp thở.
+52|B|Gấu đen rẽ tuyết quay lại, lần theo dấu chân chó săn!
+52|B|Đêm xuống dần, chỉ còn thấy những đốm mắt đỏ trong rừng!
+53|A|@, Xe Đỏ lùi một ô đuổi Pháo.
+53|B|Hổ đỏ nhảy lên vồ con ưng trước mặt, vuốt sượt qua đuôi!
+53|A|Đỏ bắt được nhịp này, nếu đi đúng nước sau thì vẫn còn giữ được.
+54|A|@, Pháo Đen phía trước rút về hàng sông.
+54|A|Hai Pháo xếp một cột, khẩu trước làm ngòi cho khẩu sau ngắm con Mã Đỏ.
+54|B|Quý vị cầm Đỏ. Con Mã đang bị ngắm, nên chạy lối nào?
+55|A|@, Mã Đỏ lùi hẳn về đáy.
+>55|h3h9 e8f9|Nếu Đỏ chiếu trước, đi Xe 2 tiến 6.|Đen đáp Sĩ 5 thoái 6, và hai bên gần như ngang.|Ván thật, Mã Đỏ lùi về đáy, và Đen hơn hẳn.
+55|B|Ngựa đỏ quay đầu chạy vào góc núi, tự nhốt mình trong hốc đá!
+55|A|Nhảy lên phía trước cũng còn hơn, chứ lùi vào góc là con Mã bị nhốt.
+56|C|Hỏa Ấn Trung Tâm! @, chiếu! Ưng già sà vào giữa trời, bóng cánh trùm lên cửa hang đỏ!
+57|A|@! Sĩ Đỏ lên giữa đỡ.
+57|A|Con Sĩ này lên thì đỡ hơn con Sĩ bên kia, Đỏ vẫn còn chống được.
+57|B|Tảng đá lăn ra chặn cửa, lửa trong hang chao đảo!
+58|C|@! Gấu đen tát một cái, chó săn đỏ lăn xuống vực!
+58|A|Đỏ còn 2 tốt, công đi xa bấy lâu của con Tốt ấy coi như hết.
+59|A|@, Pháo Đỏ lùi về bờ sông.
+59|B|Thợ săn thu tên, chạy ngược về hang trong gió rít!
+60|A|@, Xe Đen phóng qua sông.
+60|A|Xe này nhìn con Tốt giữa của Đỏ, lại chặn luôn đường khẩu Pháo biên.
+60|B|Gấu đen nhảy một bước dài qua suối, mặt băng nứt toác!
+61|A|@, Pháo Đỏ chạy ngang sang cánh phải.
+61|A|Pháo sang đây là để kéo vào giữa, che cho ông vua đang bị ngắm.
+61|B|Người thợ săn chạy men suối, tìm chỗ nấp mà bắn!
+61|B|Gió đổi hướng liên tục, tên bắn ra cũng không biết bay về đâu!
+62|A|@, Pháo Đen giữa bay sang cột ba.
+62|A|Khẩu Pháo ấy mượn chiếc Xe Đỏ làm ngòi, ngắm con Tượng dưới đáy.
+62|B|Ưng già nghiêng cánh lượn sang trái, mắt khóa chặt con voi già!
+63|A|@, Pháo Đỏ vào giữa.
+63|B|Một mũi tên đỏ đặt lên dây, nhắm thẳng hang đen!
+63|A|Hai Pháo Đỏ thì một ở giữa, một ở biên, chưa giúp được gì cho nhau.
+64|A|@, Pháo Đen xuống thấp thêm hai ô.
+64|A|Pháo với Xe Đen đứng chung một hàng, cách cung Đỏ có vài bước chân.
+64|B|Ưng già hạ xuống sát ngọn cây, tuyết trên cành rơi lả tả!
+65|C|Trường Xa Gõ Cổng! @, chiếu! Hổ đỏ liều mình nhảy vực, vồ thẳng vào hang đen!
+66|A|Sĩ Khép Góc Cung! @! Sĩ Đen lùi về che.
+66|B|Người giữ lửa bên đen đẩy tảng đá, cửa hang sập kín!
+67|A|@, Xe Đỏ lùi về ngang hàng Tốt.
+67|A|Nhấc con Mã đáy lên lúc này mới đúng, vì nó nằm chết trong góc đã lâu.
+67|B|Hổ đỏ hụt miếng, quay ra, để lại vết vuốt trên đá!
+68|A|@, khẩu Pháo Đen thứ hai lặn sâu vào sát cung Đỏ.
+68|A|Pháo này mượn con Sĩ giữa làm ngòi, ngắm chiếc Xe Đỏ phía bên kia.
+68|B|Quý vị cầm Đỏ. Hai Pháo Đen đã vào hai bên, nước này không được sai!
+68|B|Ưng trẻ đậu ngay mép cửa hang, móng bấm vào đá kêu ken két!
+69|A|@, Sĩ Đỏ lùi về góc.
+>69|h0f1 b2i2|Nếu Đỏ nhấc con Mã đáy, đi Mã 2 tiến 4.|Đen đáp Xe 2 bình 9, ăn con Tượng biên, nhưng Đỏ còn đỡ được.|Ván thật, Sĩ Đỏ lùi, cung trống hẳn một cửa.
+69|A|Sĩ lùi thì khẩu Pháo bên này mất ngòi, nhưng khẩu Pháo bên kia lại được dịp.
+69|B|Tảng đá trước hang đỏ vừa lăn đi, gió tuyết ùa vào!
+70|C|@, chiếu! Ưng già gập cánh lao thẳng xuống, xé toạc lưng con voi đỏ!
+>70|g1g8 h6g6|Nếu Đen rút Pháo về, đi Pháo 7 thoái 7.|Đỏ đáp Xe 2 bình 3, đuổi theo, và Đỏ dễ thở hơn nhiều.|Ván thật, Pháo Đen đổi mạng lấy Tượng.
+70|A|Đỏ còn 1 tượng, là con ngoài biên, chẳng che được gì cho vua.
+71|C|@! Hổ đỏ quay lại táp mạnh, ưng già rũ cánh trên nền tuyết!
+>71|d0e1 g1c1|Nếu Đỏ không ăn Pháo, đi Sĩ 6 tiến 5.|Đen đáp Pháo 7 bình 3, ăn mất chiếc Xe, và Đỏ thua ngay.|Ván thật, Xe Đỏ ăn Pháo rồi tính sau.
+71|A|Đen còn 1 pháo, con ưng còn lại vẫn đang đậu sát bên hang.
+72|C|Kéo Lưới Thu Binh! @, chiếu! Gấu đen đạp nát hàng rào giữa, đứng sừng sững trước cửa hang!
+>72|e6e5 e4d4|Nếu Đen đuổi Pháo trước, đi Tốt 5 tiến 1.|Đỏ đáp Pháo 5 bình 6, chạy thoát, và Đỏ còn cầm cự được.|Ván thật, Xe Đen ăn Tốt, lại chiếu luôn.
+72|A|Đỏ còn 1 tốt, khẩu Pháo giữa thì kẹt ngay sau lưng chiếc Xe ấy.
+73|A|@, Sĩ Đỏ lại phải lên giữa.
+73|B|Người giữ hang đỏ ôm tảng đá chạy ra, tuyết ngập tới gối!
+74|C|@! Gấu đen quay người, bẻ gãy cây cung đỏ làm đôi!
+>74|f9e8 h6h9|Nếu Đen lo giữ nhà, đi Sĩ 6 tiến 5.|Đỏ đáp Xe 2 tiến 3, chiếu vào đáy, và phần hơn của Đen mất gần hết.|Ván thật, Xe Đen ăn Pháo ngay, không chờ.
+74|A|Đỏ còn 1 pháo, Đen hơn hẳn một quân, Xe lại đứng giữa bàn cờ.
+75|A|@, Pháo Đỏ biên phóng lên đất Đen.
+75|B|Thợ săn còn một mũi tên, bắn vọt sang tận hang bên kia!
+75|A|Đỏ còn hai Xe một Pháo đều ở bên đất Đen, nhà thì chẳng còn ai.
+76|A|@, Sĩ Đen lên giữa.
+76|B|Quý vị cầm Đen. Còn hai Xe một Pháo, nên gọi quân nào về trước?
+76|A|Đen che kín cung mình trước, rồi mới quay sang tính sổ.
+77|A|@, Xe Đỏ dưới đáy phóng lên.
+77|A|Rút Pháo về giữ nhà thì bền hơn, giờ cả hai Xe Đỏ đều đứng xa vua.
+77|B|Hai con hổ đỏ cùng rời hang, để chủ nhà ngồi lại một mình!
+78|A|@, khẩu Pháo Đen cuối cùng lùi ra hai ô.
+78|A|Lùi ra là để tìm đường vào giữa, đứng sau chiếc Xe nhà.
+78|B|Con ưng còn lại cất cánh, kêu một tiếng xé gió!
+79|A|@, Xe Đỏ bên phải nhích sang trong.
+79|A|Nhấc con Mã đáy lên thì còn kéo dài được, con Mã ấy tới giờ vẫn nằm im.
+79|B|Trong hốc đá, ngựa đỏ cựa mình mà không sao ra nổi!
+80|A|@, Pháo Đen lượn hẳn sang biên bên kia.
+80|A|Vào giữa luôn thì nhanh hơn, nhưng đường nào cũng dẫn tới ông vua Đỏ.
+80|B|Ưng đen bay một vòng rộng quanh núi, tuyết cuộn theo cánh!
+81|A|@, Xe Đỏ chạy ra biên đuổi Pháo.
+>81|a8d8 c9a7|Nếu Đỏ kéo Pháo vào trong, đi Pháo 9 bình 6.|Đen đáp Tượng 3 tiến 1, và Đỏ còn gượng thêm được ít lâu.|Ván thật, Xe Đỏ mải đuổi, cung càng vắng.
+81|B|Hổ đỏ đuổi theo cái bóng trên tuyết, càng chạy càng xa hang!
+81|A|Vua Đỏ lúc này chỉ còn đôi Sĩ, Tượng biên thì đứng ngó.
+82|C|@, chiếu! Ưng đen thu cánh, từ mép rừng bổ thẳng vào giữa cửa hang!
+83|A|@, Sĩ Đỏ bước lên né.
+83|A|Pháo Đen đứng trước, Xe Đen đứng sau, cả hai cùng một cột với vua Đỏ.
+83|B|Quý vị cầm Đen. Chỉ cần Pháo tránh ra là Xe chiếu, tránh sang đâu thì hết đường?
+84|C|@, chiếu! Ưng đen vút sang bên, để lộ con gấu đứng sững ngay sau lưng!
+>84|e3f3 f2e1|Nếu Đen tránh sang phía bên kia, đi Pháo 5 bình 6.|Đỏ đáp Sĩ 4 thoái 5, che kịp, và còn phải đánh thêm.|Ván thật, Pháo sang bên này, hai lối cùng khóa.
+84|A|Đỏ có kéo Sĩ về che, thì chiếc Xe Đen còn lại xuống đáy là hết.
+84|A|Triệu Quốc Vinh dừng cờ ở hiệp 42, Hồ Vinh Hoa thắng.
+84|B|Tuyết rơi kín cửa hang, trên cành khô chỉ còn một con ưng đứng gác!
