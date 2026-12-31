@@ -1,0 +1,232 @@
+0|A|Đây là ván đấu có thật năm 1984, Lưu Điện Trung gặp Triệu Quốc Vinh ở giải đồng đội toàn quốc.
+0|B|Đêm gió lớn, một lão hiệp áo đỏ biệt danh Hỏa Long kéo quân lên đốt trại Hắc Phong!
+0|A|Lưu Điện Trung cầm quân Đỏ đi trước, Triệu Quốc Vinh cầm quân Đen.
+0|B|Quý vị cứ để mắt tới khẩu Pháo Đỏ bên phải, nó chính là lão Hỏa Long!
+1|A|Pháo 2 bình 5, Pháo Đỏ vào giữa.
+1|A|Cuối ván này Đỏ không còn một con Tốt nào, mà vẫn thắng.
+1|B|Lão hiệp xoa hai lòng bàn tay, một đốm lửa bùng lên giữa đêm!
+2|A|Mã 8 tiến 7, Mã Đen ra giữ.
+2|B|Trên trại, một con ngựa ô được dắt ra khỏi chuồng!
+2|A|Con Mã này về sau chạy nhiều nhất bên Đen, mà cũng ngã sớm nhất.
+3|A|Mã 2 tiến 3, Mã Đỏ cũng ra.
+3|B|Dưới chân núi, chiến mã đỏ gõ móng xuống đá tóe lửa!
+4|A|Xe 9 bình 8, Xe Đen ra trước.
+4|B|Đao khách của trại nhảy xuống khỏi vọng gác, đao đeo sau lưng!
+4|A|Hai bên ra quân nhanh, chưa ai nhường ai bước nào.
+5|A|Xe 1 bình 2, Xe Đỏ ra đối mặt.
+5|B|Đại đao áo đỏ cũng bước lên, hai người nhìn nhau qua khe núi!
+6|A|Pháo 8 tiến 4, Pháo Đen xuống sát hàng Tốt Đỏ.
+6|A|Đẩy Tốt lộ bảy thì lành hơn, đưa Pháo xuống là chặn đường Xe Đỏ ngay từ đầu.
+6|B|Máy bắn đá thứ nhất đẩy ra lưng chừng dốc, chắn ngang lối lên!
+7|A|Tốt 3 tiến 1, Đỏ đẩy Tốt lộ ba.
+7|A|Tốt lên là để con Mã phía sau có đường nhảy ra sông.
+7|B|Một toán lính áo đỏ vác cờ tiến lên, dọn đường cho chiến mã!
+7|A|Khẩu Pháo Đen vừa xuống lập tức có thêm hàng xóm.
+8|A|Pháo 2 bình 5, Pháo Đen còn lại cũng vào giữa.
+8|B|Máy bắn đá thứ hai dựng giữa sân trại, nhìn thẳng xuống lão Hỏa Long!
+8|A|Hai khẩu Pháo cùng chiếm cột giữa, thế cờ này thường đánh rất nhanh.
+9|A|Mã 8 tiến 7, Mã Đỏ thứ hai ra quân.
+9|A|Đẩy thêm Tốt lộ bảy thì thoáng hơn, con Mã này ra là đứng chật một chút.
+9|B|Chiến mã nhỏ buộc sau lều cũng được thắng yên!
+10|A|Mã 2 tiến 3, Mã Đen thứ hai cũng ra.
+10|B|Thêm một con ngựa ô chạy ra, đứng canh bên kia máy bắn đá!
+10|A|Hai con Mã Đen đứng hai bên giữ chắc con Tốt giữa.
+11|A|Xe 9 bình 8, Xe Đỏ góc trái ra quân.
+11|A|Cho con Mã phải nhảy lên sông trước thì nhanh hơn, ra Xe cũng không mất gì.
+11|B|Một người cầm trường thương từ trong sương bước ra, giáp sắt lạnh ngắt!
+11|A|Xe này đứng sau khẩu Pháo cùng cánh, làm chỗ dựa cho nó tiến lên.
+12|A|Tốt 3 tiến 1, Đen đẩy Tốt lộ ba.
+12|B|Một toán lính canh xách giáo xuống dốc, chặn lối mòn phía tây!
+13|A|Mã 3 tiến 4, Mã Đỏ lên bờ sông.
+13|A|Đưa khẩu Pháo trái lên trước thì chủ động hơn, Mã lên sông là đứng vào giữa trận.
+13|B|Chiến mã đỏ phi tới bờ suối, nước bắn lên quá bụng ngựa!
+14|A|Xe 1 tiến 1, Xe Đen góc trái nhấc lên một ô.
+14|A|Cho Xe sang ngang thì thoát được sớm, đi thế này Xe vẫn nằm trong góc.
+14|B|Đầu mục cầm rìu vươn vai, bước khỏi lều của mình!
+14|B|Tay rìu nhổ nước bọt vào lòng bàn tay, nhìn quanh tìm việc!
+15|A|Pháo 8 tiến 6, Pháo Đỏ bên trái lao lên sát Xe Đen.
+15|A|Lên Sĩ giữ nhà trước thì cũng ngang, Pháo lên đây là nhốt chiếc Xe ấy lại.
+15|B|Đệ tử của lão Hỏa Long trèo tường, giơ đuốc ngay trước mặt tay rìu!
+16|A|Tốt 1 tiến 1, Đen đẩy Tốt biên.
+16|A|Nhích Pháo xuống thêm một ô thì khó chịu hơn, đẩy Tốt biên là chậm.
+16|B|Vài tên lính canh rời hàng rào, lững thững đi xuống suối!
+17|A|Pháo 5 bình 4, Pháo Đỏ rời cột giữa.
+17|A|Lùi con Mã bên trái về thì giữ được nhiều phần hơn, Pháo dạt sang là tìm chỗ đánh khác.
+17|B|Lão Hỏa Long bỏ chỗ cũ, men theo vách đá mà đi vòng!
+18|C|Dẫn Binh Phá Binh! Pháo 8 bình 3! Tảng đá đen nảy qua đầu một toán lính, đè bẹp toán lính đứng xa hơn!
+18|A|Đỏ còn 4 tốt, nhưng Pháo Đen đi khỏi thì hai chiếc Xe nhìn thẳng nhau.
+18|B|Tiếng đá lăn ầm ầm, cả sườn núi rung lên!
+19|C|Cửu Bậc Đổi Xa! Xe 2 tiến 9! Đại đao đỏ phi một mạch lên đỉnh dốc, đao khách của trại ngã ngay dưới vọng gác!
+19|A|Đen còn 1 xe, cột bên phải bỗng trống thông thốc.
+20|C|Hồi Kỵ Trảm Xa! Mã 7 thoái 8! Ngựa ô quay ngoắt lại, hai vó sau đá văng đại đao xuống khe!
+20|A|Đỏ còn 1 xe, đổi xong mỗi bên chỉ còn đúng một chiếc.
+20|B|Dưới khe chỉ còn vọng lại tiếng thép va vào đá!
+21|A|Tượng 7 tiến 5, Tượng Đỏ lên giữa tránh Pháo Đen.
+21|A|Cho Mã nhảy tới ăn Tốt cũng được, song con Tượng góc đang bị khẩu Pháo kia ngắm.
+21|B|Lính áo đỏ khiêng tấm phản gỗ ra giữa sân, dựng làm khiên!
+21|A|Từ đây ván cờ rẽ sang một nhịp khác, chậm mà hiểm.
+22|A|Mã 8 tiến 9, Mã Đen nhảy ra biên.
+22|B|Con ngựa ô chạy men hàng rào, đứng thở trên mỏm đá!
+22|A|Con Mã vừa ăn Xe xong phải tìm chỗ khác, vì đứng ở đáy thì chẳng làm được gì.
+23|A|Tốt 3 tiến 1, Đỏ đẩy Tốt sang sông, chấp nhận mất.
+23|A|Lên Sĩ trước thì chắc hơn, thí Tốt này là để mở đường cho Pháo.
+23|B|Toán lính đỏ hô một tiếng, xông thẳng qua suối giữa làn tên!
+24|A|Tốt 7 tiến 1, Tốt Đen ăn ngay.
+24|A|Đỏ còn 3 tốt, đổi lại cả lộ ba bên phải đã có ngòi.
+24|B|Toán lính đỏ ngã giữa suối, lính canh trại đen reo hò!
+25|A|Pháo 4 bình 3, Pháo Đỏ dạt sang đúng cột ấy.
+25|A|Con Tốt Đen vừa ăn quân lại thành cái ngòi, sau lưng nó là con Tượng góc.
+25|B|Lão Hỏa Long dừng chân dưới chân dốc, ngẩng nhìn chòi canh cao nhất!
+25|A|Bốn quân cùng nằm trên một cột, chỉ chờ một mồi lửa.
+26|A|Tốt 7 tiến 1, Tốt Đen đi tiếp, ngắm Mã Đỏ.
+26|A|Đẩy con Tốt lộ ba bên kia thì vẫn cân, đi con này là tiến vào chỗ có người đón.
+26|B|Lính canh hăng máu lội qua suối, vung giáo dọa chiến mã đỏ!
+26|B|Chiến mã đỏ không nhúc nhích, chỉ vẫy đuôi một cái!
+27|C|Tượng 5 tiến 3! Tấm phản gỗ đổ sập xuống, lính canh bẹp dí giữa suối!
+27|A|Đen còn 4 tốt, con Tượng này giờ lại đứng đúng cột của Pháo mình.
+28|A|Tốt 1 tiến 1, Tốt biên Đen lặng lẽ qua sông.
+28|A|Đen cũng có quân riêng của mình, con Tốt này sắp ăn được Tốt biên Đỏ.
+28|B|Toán lính canh phía tây lặng lẽ lội qua khúc suối cạn!
+29|C|Pháo 3 tiến 7, chiếu! Lão Hỏa Long đạp lên tấm phản, bay một mạch lên dốc, chòi canh bùng cháy như bó đuốc!
+29|A|Đen còn 1 tượng, Pháo Đỏ giờ đứng tận đáy nhà Đen.
+29|B|Tàn lửa bay đầy trời, cả trại Hắc Phong thức giấc cùng một lúc!
+30|A|Sĩ 6 tiến 5! Sĩ Đen lên giữa đỡ.
+30|B|Trong trại nháo nhào, một cận vệ kéo trùm trại nấp sau rào tre!
+30|A|Sĩ rời hàng đáy là đòn chiếu mất ngòi, đỡ đúng cách nhất.
+31|A|Tượng trước thoái 5, Tượng Đỏ quay về giữa.
+31|B|Tấm phản lại dựng về chỗ cũ, cháy sém một góc!
+31|A|Tượng xong việc thì về, nhà Đỏ lại kín như cũ.
+32|A|Tốt 1 tiến 1, Tốt biên Đen ăn Tốt biên Đỏ.
+32|A|Đỏ còn 2 tốt, nhưng một Tượng thì đắt hơn một Tốt biên nhiều.
+32|B|Bên kia núi, một toán lính áo đỏ nữa bị đánh úp!
+33|A|Pháo 3 bình 1, Pháo Đỏ dạt vào góc, ngắm con Tốt biên qua lưng Mã.
+33|B|Lão Hỏa Long ngồi vắt vẻo trên cột cổng, lửa trong tay vẫn cháy!
+33|A|Pháo vào góc là để chờ, về sau chính chỗ này sinh ra đòn chiếu.
+34|A|Pháo 3 bình 2, Pháo Đen chen vào giữa Xe với Pháo Đỏ.
+34|A|Pháo Đỏ bên trái mất người giữ, chiếc Xe Đen đứng cạnh sắp ăn được nó.
+34|B|Máy bắn đá lăn ngang, cắt đường tiếp viện của cậu đệ tử!
+35|A|Xe 8 tiến 1, Xe Đỏ nhích lên một ô, tìm đường khác.
+35|A|Quý vị cầm Đen. Khẩu Pháo Đỏ kề bên không còn ai giữ, có ăn được không?
+35|B|Người cầm trường thương thấy lối bị chặn, lặng lẽ rẽ sang bên!
+36|C|Xe 1 bình 2! Lưỡi rìu phạt ngang, cậu đệ tử của lão Hỏa Long rơi khỏi tường trại!
+36|A|Đỏ còn 1 pháo, từ giờ chỉ còn một mình lão Hỏa Long.
+36|B|Bó đuốc của cậu lăn dưới đất, cháy leo lét rồi tắt!
+37|A|Xe 8 bình 2! Xe Đỏ chạy ngang cả bàn sang cánh phải.
+37|B|Người cầm trường thương không ngoảnh lại, chạy vòng sang cổng phía đông!
+37|A|Đỏ mất Pháo mà không quay lại, vì cánh phải bàn cờ bên nhà Đen đang bỏ trống.
+38|C|Pháo 2 bình 9! Tảng đá đen nảy qua đầu lính, nghiền nát thêm một toán áo đỏ!
+38|A|Đỏ còn 1 tốt, nhưng ăn lúc này là hở nhà, lùi Pháo về giữ mới đúng.
+38|B|Trong trại không ai để ý, cổng phía đông chẳng còn một bóng lính!
+39|C|Trường Xa Gõ Cổng! Xe 2 tiến 8, chiếu! Trường thương đâm thẳng một mạch từ chân núi tới cổng trại!
+40|A|Sĩ 5 thoái 6, Sĩ Đen lùi về che, không còn cách nào khác.
+40|B|Cận vệ thụt lùi một bước, tay vẫn giơ rào tre che chủ!
+41|C|Hồi Đao Tái Kích! Xe 2 thoái 1, chiếu! Trường thương thu về, nhường chỗ cho lửa của lão Hỏa Long tạt ngang mặt trùm trại!
+41|A|Xe lùi một ô thì khẩu Pháo trong góc tự nhiên có ngòi mà chiếu.
+42|A|Sĩ 6 tiến 5! Sĩ Đen lại lên giữa, lửa mất chỗ bám.
+42|B|Cận vệ kéo trùm trại nằm rạp xuống, ngọn lửa bay sượt qua nóc lều!
+42|A|Cứ thêm một quân, bớt một quân, Đen giữ được cái mạng cho vua.
+43|A|Mã 4 tiến 2, Mã Đỏ nhảy lên phối hợp.
+43|B|Chiến mã đỏ vọt qua suối, bờm bén một tia lửa!
+43|A|Mã với Xe đứng sát nhau, sắp có đòn đánh đôi.
+44|A|Xe 2 tiến 6, Xe Đen chạy thẳng xuống sân Đỏ.
+44|A|Cho Mã biên quay vào thì tốt hơn, Xe đi là lại thêm một người bỏ trại.
+44|B|Đầu mục cầm rìu bỏ trại chạy xuống núi, nhằm con chiến mã nhỏ!
+45|A|Mã 2 tiến 3, Mã Đỏ vào sát cung vua.
+45|A|Cho Xe chiếu thêm một nước trước thì mạnh hơn, Mã vào đây cũng đã đủ đáng sợ.
+45|B|Chiến mã đỏ nhảy qua hàng rào, đứng ngay cạnh lều chỉ huy!
+46|A|Mã 9 thoái 7! Mã Đen quay về cứu.
+46|B|Con ngựa ô từ mỏm đá lao về, chắn trước mũi trường thương!
+46|A|Mã đứng đúng cạnh Xe Đỏ thì chặn được, nhưng cũng đứng vào chỗ chết.
+47|C|Xe 2 bình 3! Trường thương xuyên tới, ngựa ô quỵ xuống trước lều!
+47|A|Đen còn 1 mã, Đỏ đã gỡ lại đủ số quân.
+47|B|Trường thương rút ra, mũi thép còn cách trùm trại đúng ba bước!
+48|A|Sĩ 5 tiến 6! Sĩ Đen chéo lên cho thoáng.
+48|B|Rào tre được dựng nghiêng, vừa đủ che một bên lều!
+48|A|Sĩ đi khỏi thì vua Đen mới có thêm chỗ mà xoay.
+49|C|Đáy Thành Nhất Tuyến! Xe 3 tiến 1, chiếu! Trường thương chọc thẳng vào đáy trại, cọc lều gãy răng rắc!
+49|A|Thật ra để Pháo ăn trước thì gọn hơn, chiếu lúc này là để vua Đen có chỗ bước.
+50|A|Tướng 5 tiến 1, vua Đen bước lên.
+50|B|Trùm Hắc Phong chui khỏi lều, chân trần, tay xách mỗi chiếc giày!
+50|A|Quý vị cầm Đỏ. Xe chiếu tiếp hay để Pháo quay về ăn khẩu Pháo Đen?
+50|A|Vua đã rời hàng đáy, từ đây ba bề đều có quân Đỏ.
+51|C|Pháo 1 thoái 6! Lão Hỏa Long từ cột cổng nhảy xuống, một chưởng đốt cháy máy bắn đá dưới chân núi!
+51|A|Đen còn 1 pháo, là khẩu đứng ngay trước mặt vua mình.
+52|C|Xe 2 bình 3! Lưỡi rìu bổ xuống, chiến mã nhỏ của phe đỏ ngã lăn ra bãi cỏ!
+52|A|Đỏ còn 1 mã, từ giờ mỗi bên một Xe, một Mã, một Pháo.
+52|B|Tay rìu gầm lên, vung rìu tìm đối thủ tiếp theo!
+53|A|Mã 3 thoái 4, Mã Đỏ lùi ra ngắm Pháo giữa.
+53|A|Cho Xe lùi một ô chiếu trước thì nặng tay hơn, Mã lùi là hơi nhẹ.
+53|B|Chiến mã lớn quay đầu, phì khói về phía máy bắn đá cuối cùng!
+53|A|Hai quân cùng dòm ngó một khẩu Pháo, Đen lại phải lo đỡ.
+54|A|Xe 3 bình 4! Xe Đen dạt sang ngắm Sĩ.
+54|B|Tay rìu lẻn tới sát hàng rào của phe đỏ, rìu giơ quá đầu!
+54|A|Đen muốn đánh trả ngay, và chỗ yếu của Đỏ đúng là hàng Sĩ ấy.
+55|A|Sĩ 4 tiến 5, Sĩ Đỏ lên giữa đỡ.
+55|A|Cứ chiếu một nước rồi hãy đỡ thì hơn nhiều, Đỏ lại bỏ lỡ một nhịp.
+55|B|Người canh cửa áo đỏ gài then, chặn lưỡi rìu ngoài hàng rào!
+56|A|Xe 4 thoái 5, Xe Đen rút một mạch về giữ Pháo.
+56|B|Tay rìu nghe tiếng kêu cứu, bỏ hàng rào chạy ngược lên núi!
+56|A|Từ đầu ván tới giờ, chiếc Xe này chạy đi rồi chạy về đúng một vòng.
+57|A|Xe 3 thoái 1, chiếu! Xe Đỏ lùi một ô.
+57|B|Trường thương xoay ngang, mũi thép dừng trước ngực trùm trại!
+58|A|Tướng 5 thoái 1, vua Đen lùi về đáy.
+58|B|Trùm trại chui ngược vào lều, chiếc giày rơi lại ngoài sân!
+58|A|Lên rồi lại xuống, vua Đen chưa có lúc nào được ngồi yên.
+59|A|Pháo 1 bình 2, Pháo Đỏ dạt sang cột hai.
+59|A|Pháo nhìn thẳng một đường lên đáy nhà Đen, không ai chắn.
+59|B|Lão Hỏa Long phủi tro trên áo, lại nhìn lên đỉnh núi!
+59|A|Quý vị cầm Đen. Pháo Đỏ sắp bay lên đáy, nên lên Sĩ hay nhảy Mã?
+60|A|Mã 3 tiến 4, Mã Đen nhảy ra, sai một nước lớn.
+60|B|Con ngựa ô còn lại sợ lửa, phi ra ngoài bãi trống!
+61|A|Pháo 2 tiến 6, Pháo Đỏ bay lên tận đáy.
+61|A|Cho Xe chiếu trước còn mạnh hơn, nhưng Pháo lên đây là đủ một gọng kìm.
+61|B|Lão Hỏa Long lướt qua đầu ngọn cây, đáp xuống sau lưng trại!
+61|A|Khoảng trống phía sau lưng vua Đen giờ đã có người ngồi.
+62|A|Pháo 5 tiến 4, Pháo Đen ăn con Tốt cuối cùng của Đỏ.
+62|A|Đỏ hết tốt, còn đúng Xe, Mã, Pháo với đủ Sĩ Tượng.
+62|B|Toán lính áo đỏ cuối cùng cũng gục, ngoài suối không còn ngọn cờ nào!
+63|A|Mã 4 tiến 2, Mã Đỏ nhảy lên lại.
+63|A|Ba quân Đỏ giờ chụm cả vào một góc bên trên.
+63|B|Chiến mã đỏ băng qua khói, đứng cạnh lão hiệp và người cầm thương!
+63|A|Mã chỉ còn một bước nhảy nữa là chiếu được vua.
+64|A|Pháo 5 bình 9, Pháo Đen chạy ra biên, sai nặng nhất ván.
+64|A|Đen cần lên Sĩ giữ vua ngay, đằng này lại tính chuyện đi đánh.
+64|B|Máy bắn đá cuối cùng lăn xuống núi, bỏ trống cả sân trại!
+64|A|Quý vị cầm Đỏ. Xe chiếu ngay hay lùi Pháo xuống trước?
+65|C|Xe 3 tiến 1, chiếu! Trường thương lại cắm phập vào vách lều, vải lều bốc khói!
+65|A|Lùi Pháo xuống trước mới là nước dứt điểm, chiếu trước thì vua Đen còn chạy được.
+65|B|Trùm trại lăn một vòng dưới đất, râu cháy mất một nửa!
+66|A|Tướng 5 tiến 1, vua Đen bước lên.
+66|B|Trùm trại lại phóng ra sân, lần này mất nốt chiếc giày còn lại!
+66|A|Vua Đen lại đứng đúng chỗ từng đứng lúc trước, có điều nhà đã vắng hơn.
+67|A|Pháo 2 thoái 1, Pháo Đỏ lùi một ô, cùng hàng với vua.
+67|A|Chỉ cần thêm một cái ngòi nữa là Pháo ấy chiếu được.
+67|B|Lão Hỏa Long dang hai tay, hai vòng lửa quay tít trên không!
+68|C|Gõ Thành Từ Góc Bể! Pháo 9 tiến 3, chiếu! Tảng đá cuối cùng rơi trúng góc sân áo đỏ, đất đá bay tung tóe!
+68|A|Đòn này nghe to mà không sâu, vua Đen dạt sang bên trước thì còn đỡ hơn.
+69|A|Tượng 3 tiến 1! Tượng Đỏ nhảy ra biên, Pháo Đen mất ngòi.
+69|B|Lính đỏ nhấc tấm phản bên góc chạy đi, tảng đá lăn vào chỗ trống!
+69|A|Tượng đi một bước mà Pháo Đen câm luôn, đỡ rất gọn.
+70|A|Tướng 5 bình 4, vua Đen dạt sang bên.
+70|B|Trùm trại chạy vòng sau đống củi, mặt lem nhem tro bụi!
+70|A|Tránh được ngòi thì tránh, nhưng càng đi vua càng xa quân nhà.
+71|A|Xe 3 bình 5! Xe Đỏ chiếm cột giữa.
+71|A|Vua Đen muốn về giữa cũng không được nữa.
+71|B|Người cầm trường thương đứng giữa sân trại, xoay cán thương một vòng!
+71|B|Bốn phía sân trại chỉ còn lửa với khói, không ai dám lại gần!
+72|A|Xe 4 bình 2, Xe Đen bỏ cột vua, sai thêm lần nữa.
+72|A|Cho Xe chắn vào giữa thì còn đánh lâu, bỏ đi là vua đứng trơ.
+72|B|Tay rìu tính vòng ra sau, vừa đi khỏi là trùm trại gọi thất thanh!
+73|C|Lưỡng Lộ Thoát Kiếm! Xe 5 thoái 1, chiếu! Trường thương quét sát chân, trùm trại nhảy cẫng lên!
+74|A|Tướng 4 tiến 1, vua Đen lại phải bước lên cao hơn.
+74|B|Trùm trại trèo lên đống củi, dưới chân khói đã bốc nghi ngút!
+74|A|Vua đứng trên cao nhất cung thì không còn đường lên nữa.
+75|C|Xe 5 thoái 2! Trường thương vừa đuổi vừa tiện tay hất toán lính canh giữa sân xuống suối!
+75|A|Đen còn 3 tốt, cột giữa giờ sạch bong không vật cản.
+76|A|Tướng 4 thoái 1, vua Đen lùi xuống một bước.
+76|B|Đống củi sập xuống, trùm trại tuột theo, tay chới với!
+77|C|Xe 5 bình 6, chiếu! Trường thương đảo ngang, chặn đúng đường lùi cuối cùng của trùm trại!
+77|A|Vua sang giữa thì Mã Đỏ nhảy vào chiếu hết, đứng yên đỡ thì cũng chỉ thêm vài nhịp.
+77|A|Triệu Quốc Vinh dừng cờ ở hiệp 39, Lưu Điện Trung thắng.
+77|A|Đỏ không còn một con Tốt, nhưng Xe, Mã, Pháo cùng dồn một chỗ thì đáng giá hơn.
+77|B|Trời hửng sáng, trại Hắc Phong chỉ còn làn khói mỏng, lão Hỏa Long thổi tắt đốm lửa trên đầu ngón tay!

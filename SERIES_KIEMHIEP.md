@@ -75,7 +75,7 @@ Dấu XQW1: dùng sổ đăng ký chung trên Drive của chủ kênh, đợt n�
 | 56 | 24/2/2027 | KH064 | Cờ tướng Pháo đầu phá Bình Phong Mã: Hồ Vinh Hoa vs Triệu Nhữ Quyền 2001 | Đã viết lời |
 | 57 | 25/2/2027 | KH029 | Bình Phong Mã phản công: Lưu Điện Trung vs Lữ Khâm 1987 · Cờ tướng hay | Đã viết lời |
 | 58 | 26/2/2027 | KH042 | Phế Xe, có dám không? Triệu Quốc Vinh vs Vạn Xuân Lâm 2008 · Cờ tướng hay | Đã viết lời |
-| 59 | 27/2/2027 | KH023 | Cao thủ đánh cờ tướng: Lưu Điện Trung vs Triệu Quốc Vinh 1984 | Chờ |
+| 59 | 27/2/2027 | KH023 | Cao thủ đánh cờ tướng: Lưu Điện Trung vs Triệu Quốc Vinh 1984 | Đã viết lời |
 | 60 | 28/2/2027 | KH077 | Cờ tướng Pháo đầu phá Bình Phong Mã: Hồ Vinh Hoa hạ Triệu Nhữ Quyền năm 1982 | Chờ |
 | 61 | 1/3/2027 | KH044 | Bình Phong Mã, đi hậu vẫn thắng: Lữ Khâm vs Lý Lai Quần 1980 · Cờ tướng hay | Chờ |
 | 62 | 2/3/2027 | KH047 | Phế Xe, Vu Ấu Hoa hạ Lưu Điện Trung năm 2002 · Cờ tướng hay | Chờ |
