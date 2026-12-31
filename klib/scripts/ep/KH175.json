@@ -3,7 +3,7 @@
  "source": "history/KH175",
  "history": "KH175",
  "brand": "Kỳ Đài Phong Vân",
- "title": "Kiếm Hiệp Kỳ Đài",
+ "title": "Khinh công đêm trăng",
  "opening": "",
  "seconds": [
   900,
@@ -11,9 +11,177 @@
  ],
  "whole_film": true,
  "chapters": {
-  "0": "Ván cờ có thật"
+  "0": "Trăng trên mái ngói",
+  "1": "Hai phái lên nóc",
+  "12": "Phi tiêu đầu tiên",
+  "19": "Đạp vỡ ba viên ngói",
+  "25": "Người nhảy, kẻ rình",
+  "33": "Một đao hai hướng",
+  "38": "Đổi tiêu lấy người",
+  "42": "Bóng đen sang mái đỏ",
+  "51": "Va nhau giữa trời",
+  "54": "Trưởng môn thót tim",
+  "65": "Trưởng môn bước ra",
+  "71": "Hai viên ngói cuối",
+  "77": "Cuộc đua thầm lặng",
+  "86": "Trượt chân một nhịp",
+  "93": "Đao từ đầu hồi",
+  "97": "Sập mái phái Đen"
  },
- "windows": [],
- "pauses": {},
- "branches": {}
+ "windows": [
+  [
+   22,
+   24
+  ],
+  [
+   38,
+   39
+  ],
+  [
+   51,
+   53
+  ],
+  [
+   59,
+   62
+  ],
+  [
+   71,
+   72
+  ],
+  [
+   97,
+   101
+  ]
+ ],
+ "pauses": {
+  "32": 8,
+  "44": 8,
+  "58": 8,
+  "85": 8,
+  "92": 9
+ },
+ "branches": {
+  "39": {
+   "line": [
+    "h0h7",
+    "a2e2"
+   ],
+   "text": [
+    "Nếu Đỏ không ăn lại, đi Xe 2 tiến 7.",
+    "Đen đáp Pháo 1 bình 5, ăn luôn khẩu Pháo giữa, và Đỏ thua to."
+   ],
+   "back": "Ván thật, Pháo Đỏ ăn Pháo, đổi cho đủ."
+  },
+  "45": {
+   "line": [
+    "g2f4",
+    "h8h7"
+   ],
+   "text": [
+    "Nếu Đỏ nhảy Mã vội, đi Mã 3 tiến 4.",
+    "Đen đáp Pháo 8 tiến 1, và hai bên gần như ngang."
+   ],
+   "back": "Ván thật, Đỏ kê chắc giữa nhà rồi mới tính."
+  },
+  "52": {
+   "line": [
+    "d4f3",
+    "e6g7"
+   ],
+   "text": [
+    "Nếu Đen chạy Mã, đi Mã 4 tiến 6.",
+    "Đỏ đáp Mã 5 tiến 3, Mã Đỏ lao vào sát cung, và Đen nguy to."
+   ],
+   "back": "Ván thật, Mã Đen quay về đổi mạng."
+  },
+  "53": {
+   "line": [
+    "c4e4",
+    "h9h6"
+   ],
+   "text": [
+    "Nếu Đỏ mải đưa Pháo vào giữa, đi Pháo 7 bình 5.",
+    "Đen đáp Xe 8 tiến 3, giữ lấy Mã, và Đỏ lại kém."
+   ],
+   "back": "Ván thật, Xe Đỏ ăn Mã ngay."
+  },
+  "59": {
+   "line": [
+    "d6d2",
+    "h9h4"
+   ],
+   "text": [
+    "Nếu Đỏ kéo Pháo về trước, đi Pháo 6 thoái 4.",
+    "Đen đáp Xe 8 tiến 5, và Đỏ vẫn giữ phần hơn."
+   ],
+   "back": "Ván thật, Đỏ ăn Tượng, phần hơn vơi đi."
+  },
+  "60": {
+   "line": [
+    "f9e8",
+    "d6e6"
+   ],
+   "text": [
+    "Nếu Đen lên con Sĩ kia, đi Sĩ 6 tiến 5.",
+    "Đỏ đáp Pháo 6 bình 5, kê vào giữa, và Đen hỏng hẳn."
+   ],
+   "back": "Ván thật, Đen chọn đúng con Sĩ cần lên."
+  },
+  "62": {
+   "line": [
+    "d1d4",
+    "d6i6"
+   ],
+   "text": [
+    "Nếu Đen rút Xe đuổi Pháo, đi Xe 4 thoái 3.",
+    "Đỏ đáp Pháo 6 bình 1, ăn con Tốt biên, và Đỏ hơn hẳn."
+   ],
+   "back": "Ván thật, Mã Đen ăn Tượng, trả đũa ngay."
+  },
+  "70": {
+   "line": [
+    "c1a0",
+    "d6a6"
+   ],
+   "text": [
+    "Nếu Đen cho Mã chạy vào góc, đi Mã 3 tiến 1.",
+    "Đỏ đáp Pháo 6 bình 9, nhìn dọc cả cánh biên, và Đen khổ hơn."
+   ],
+   "back": "Ván thật, Mã Đen lùi ra chỗ thoáng."
+  },
+  "72": {
+   "line": [
+    "h1h3",
+    "g1g3"
+   ],
+   "text": [
+    "Nếu Đen rút Pháo về trước, đi Pháo 8 thoái 2.",
+    "Đỏ đáp Pháo 3 tiến 2, đuổi theo, và Đỏ hơn rõ."
+   ],
+   "back": "Ván thật, Xe Đen ăn Tốt giữa trước đã."
+  },
+  "92": {
+   "line": [
+    "d7b8",
+    "a4b4"
+   ],
+   "text": [
+    "Nếu Đen kéo Mã về giữ, đi Mã 4 thoái 2.",
+    "Đỏ đáp Xe 9 bình 8, đuổi Mã, và Đen vẫn còn chống được."
+   ],
+   "back": "Ván thật, Xe Đen bỏ đi, cánh trái không còn ai canh."
+  },
+  "96": {
+   "line": [
+    "c3e3",
+    "e2e7"
+   ],
+   "text": [
+    "Nếu Đen kéo Xe về giữa, đi Xe 3 bình 5.",
+    "Đỏ đáp Pháo 5 tiến 5, ăn ngay con Tượng, và Đen vỡ luôn."
+   ],
+   "back": "Ván thật, Đen dạt Xe ra, bỏ hẳn con Tượng."
+  }
+ }
 }

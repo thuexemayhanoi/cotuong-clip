@@ -64,7 +64,7 @@ Dấu XQW1: dùng sổ đăng ký chung trên Drive của chủ kênh, đợt n�
 | 45 | 13/2/2027 | KH136 | Phế Mã ở hiệp 55: Dương Quan Lân vs Liễu Đại Hoa 1984 · Nghệ thuật cờ tướng | Đã viết lời |
 | 46 | 14/2/2027 | KH150 | Trận cờ tướng hay năm 1983: Kỳ Tiên Hồ Vinh Hoa hạ Triệu Quốc Vinh sau 42 hiệp | Đã viết lời |
 | 47 | 15/2/2027 | KH145 | Cờ tướng tàn cuộc: Liễu Đại Hoa vs Dương Quan Lân 1982, bên Đỏ thắng ở hiệp 51 | Đã viết lời |
-| 48 | 16/2/2027 | KH175 | Cao thủ đánh cờ tướng: Liễu Đại Hoa hạ Lữ Khâm, 2000 | Chờ |
+| 48 | 16/2/2027 | KH175 | Cao thủ đánh cờ tướng: Liễu Đại Hoa hạ Lữ Khâm, 2000 | Đã viết lời |
 | 49 | 17/2/2027 | KH003 | Cờ tướng Pháo đầu phá Bình Phong Mã: Lưu Điện Trung vs Hồ Vinh Hoa 2005 | Chờ |
 | 50 | 18/2/2027 | KH005 | Phế Xe, có dám không? Liễu Đại Hoa vs Lưu Điện Trung 2000 · Cờ tướng hay | Chờ |
 | 51 | 19/2/2027 | KH030 | Bình Phong Mã, đi hậu vẫn thắng: Lưu Điện Trung vs Hồ Vinh Hoa 1975 · Cờ tướng hay | Chờ |
