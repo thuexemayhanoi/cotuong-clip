@@ -575,5 +575,20 @@
   "angle": "Dương Quan Lân, người ba lần vô địch trước năm 1960, gặp Hồ Vinh Hoa, người giữ ngôi suốt mười lần sau đó, và con Mã Đen điểm đúng một huyệt.",
   "ask": "Theo quý vị, Đỏ bỏ lỡ cơ hội lớn nhất ở nước nào? Hãy viết ở phần bình luận nhé!",
   "next": "KH035"
+ },
+ "KH035": {
+  "title": "Bỏ Ngỏ Cửa Sau, Mất Trọn Trận Đấu",
+  "cover": "CỬA SAU BỎ NGỎ",
+  "keyword": "nghệ thuật cờ tướng",
+  "more": [
+   "lữ khâm vs triệu quốc vinh",
+   "phi tượng cục",
+   "cờ tướng hay"
+  ],
+  "playlist": "Phế Xe & đòn phối hợp",
+  "opening": "Phi Tượng Cục đối Pháo giữa",
+  "angle": "Đen dồn quân đánh cửa trước, để Xe Pháo Đỏ lọt vào góc sau",
+  "ask": "Pháo Đỏ đã nằm dưới đáy, Đen nên che chỗ nào trước?",
+  "next": "KH195"
  }
 }
