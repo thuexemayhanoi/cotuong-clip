@@ -3,7 +3,7 @@
  "source": "history/KH074",
  "history": "KH074",
  "brand": "Kỳ Đài Phong Vân",
- "title": "Kiếm Hiệp Kỳ Đài",
+ "title": "Ngựa đêm gõ cửa",
  "opening": "",
  "seconds": [
   900,
@@ -11,9 +11,187 @@
  ],
  "whole_film": true,
  "chapters": {
-  "0": "Ván cờ có thật"
+  "0": "Ván cờ có thật",
+  "1": "Ngựa ra biên trước",
+  "9": "Pháo Đen lên bờ",
+  "13": "Đôi Xe đầu ngã",
+  "21": "Hai Xe cuối cùng",
+  "29": "Bốn ngựa hai súng",
+  "38": "Ngựa Đen sang sông",
+  "46": "Tranh nhau hạt lúa",
+  "55": "Vua Đỏ rời ghế",
+  "60": "Tiếng gõ đầu tiên",
+  "65": "Ngựa Đỏ vào thành",
+  "72": "Tiếng gõ thứ hai",
+  "80": "Gõ mãi không thôi",
+  "92": "Con ngựa thứ hai",
+  "97": "Tượng về nhầm chỗ",
+  "100": "Cửa bật tung"
  },
- "windows": [],
- "pauses": {},
- "branches": {}
+ "windows": [
+  [
+   13,
+   15
+  ],
+  [
+   19,
+   20
+  ],
+  [
+   24,
+   28
+  ],
+  [
+   62,
+   63
+  ],
+  [
+   92,
+   96
+  ],
+  [
+   100,
+   104
+  ]
+ ],
+ "pauses": {
+  "18": 8,
+  "70": 8,
+  "86": 9,
+  "96": 8
+ },
+ "branches": {
+  "14": {
+   "line": [
+    "h5h0",
+    "i0h0"
+   ],
+   "text": [
+    "Nếu Đen lấy Pháo bắn Mã trước, đi Pháo 8 tiến 5.",
+    "Đỏ đáp Xe 1 bình 2 ăn lại, chiếc Xe góc nhà bỗng ra trận sớm."
+   ],
+   "back": "Ván thật, Đen ăn Xe ngay, mỗi bên còn đúng một chiếc."
+  },
+  "25": {
+   "line": [
+    "g4g5",
+    "h0h2"
+   ],
+   "text": [
+    "Nếu Đỏ mải đẩy Tốt, đi Tốt 3 tiến 1.",
+    "Đen đáp Xe 8 thoái 2, rút êm khỏi đáy, và Đỏ thua trắng một Xe."
+   ],
+   "back": "Ván thật, Đỏ ăn lại, từ đây trên bàn không còn chiếc Xe nào."
+  },
+  "61": {
+   "line": [
+    "f0e0",
+    "e6e5"
+   ],
+   "text": [
+    "Nếu vua lùi vào ghế giữa, đi Tướng 4 bình 5.",
+    "Đen đáp Tốt 5 tiến 1, ăn mất con Tốt vừa qua sông, Đen hơn rõ."
+   ],
+   "back": "Ván thật, vua bước lên thềm, Mã Đỏ vẫn còn giữ được Tốt."
+  },
+  "71": {
+   "line": [
+    "i5a5",
+    "h1g3"
+   ],
+   "text": [
+    "Nên đi Pháo 1 bình 9, ăn con Tốt cuối của Đen trước đã.",
+    "Đen đáp Mã 8 thoái 7, vẫn chiếu, nhưng Đỏ còn cầm cự được."
+   ],
+   "back": "Ván thật, hai con ngựa đỏ cùng ở xa, trong nhà chỉ còn Sĩ Tượng."
+  },
+  "75": {
+   "line": [
+    "e1f2",
+    "b3b0"
+   ],
+   "text": [
+    "Nếu Sĩ bước hướng kia, đi Sĩ 5 tiến 4.",
+    "Đen đáp Pháo 2 tiến 3, xuống thẳng đáy, Đỏ nguy hơn gấp bội."
+   ],
+   "back": "Ván thật, người hầu chọn đúng phía mà chặn."
+  },
+  "78": {
+   "line": [
+    "b3b1",
+    "c8d6"
+   ],
+   "text": [
+    "Sắc hơn là Pháo 2 tiến 2, đứng ngay cạnh con Mã.",
+    "Đỏ đáp Mã trước thoái 6, vội quay về, mà Đen vẫn giữ trọn phần hơn."
+   ],
+   "back": "Ván thật, Pháo xuống hơi sâu, cho Đỏ thêm một chút hy vọng."
+  },
+  "84": {
+   "line": [
+    "a5a4",
+    "e5f3"
+   ],
+   "text": [
+    "Nếu Đen dừng tay mà đẩy Tốt, đi Tốt 1 tiến 1.",
+    "Đỏ đáp Mã 5 thoái 4, về kịp bên vua, thế lại dễ thở."
+   ],
+   "back": "Ván thật, Đen gõ không ngừng, con Mã Đỏ không có lúc nào chạy về."
+  },
+  "87": {
+   "line": [
+    "e5f3",
+    "a5a4"
+   ],
+   "text": [
+    "Phải đi Mã 5 thoái 4, đứng sát ngay trước mặt vua.",
+    "Đen đáp Tốt 1 tiến 1, và hai bên còn đánh nhau dài dài."
+   ],
+   "back": "Ván thật, Mã đứng xa hơn một chút, và một chút ấy là tất cả."
+  },
+  "90": {
+   "line": [
+    "a5a4",
+    "g4i3"
+   ],
+   "text": [
+    "Nếu Đen thôi gõ, đi Tốt 1 tiến 1.",
+    "Đỏ đáp Mã 3 thoái 1, chặn đúng lối đi của ngựa Đen, gần như hòa."
+   ],
+   "back": "Ván thật, Đen không cho Đỏ một hơi thở nào."
+  },
+  "93": {
+   "line": [
+    "e1d0",
+    "e0d2"
+   ],
+   "text": [
+    "Nên đi Sĩ 5 thoái 6, giữ người hầu ở dưới.",
+    "Đen đáp Mã 5 thoái 4, ăn mất chiếc Sĩ kia, Đỏ vẫn khổ mà lâu hơn."
+   ],
+   "back": "Ván thật, Sĩ bước ra ngoài, trong nhà chẳng còn ai đỡ."
+  },
+  "94": {
+   "line": [
+    "e0d2",
+    "c4e2"
+   ],
+   "text": [
+    "Dứt khoát hơn là Mã 5 thoái 4, ăn Sĩ ngay.",
+    "Đỏ đáp Tượng 7 thoái 5, chạy về che, nhưng Đen đã hơn rất nhiều."
+   ],
+   "back": "Ván thật, Đen chiếu thêm một tiếng, rồi mới ăn."
+  },
+  "97": {
+   "line": [
+    "g4i3",
+    "b1b0"
+   ],
+   "text": [
+    "Nên đi Mã 3 thoái 1, chặn lối của con ngựa ngoài hiên.",
+    "Đen đáp Pháo 2 tiến 1, xuống đáy, Đỏ kém, nhưng chưa đổ ngay."
+   ],
+   "back": "Ván thật, voi về tới nơi, lại đứng đúng trước vó ngựa."
+  }
+ }
 }
