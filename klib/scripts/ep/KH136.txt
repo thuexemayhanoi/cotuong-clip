@@ -1,0 +1,264 @@
+0|A|Đây là ván đấu có thật ngày 12 tháng 1 năm 1984, Dương Quan Lân gặp Liễu Đại Hoa ở Cúp Ngũ Dương.
+0|B|Đêm ấy bão về trên sông, hai thủy trại cùng nhổ neo!
+0|A|Dương Quan Lân cầm quân Đỏ đi trước, Liễu Đại Hoa cầm quân Đen.
+0|B|Thuyền đỏ sẽ thủng, sẽ chìm nửa thân, mà cuối cùng vẫn tới bến, xin mời quý vị xem!
+1|A|Pháo 2 bình 5, Pháo Đỏ vào giữa.
+1|A|Dương Quan Lân là nhà vô địch toàn quốc Trung Quốc từ năm 1956.
+1|B|Trại đỏ kéo khẩu súng lớn ra mũi thuyền, bạt che bay phần phật!
+2|A|Mã 2 tiến 3, Mã Đen ra quân.
+2|A|Liễu Đại Hoa vô địch toàn quốc năm 1980, rồi vô địch Cúp Ngũ Dương lần đầu tiên.
+2|B|Bên kia sông, tay bơi áo đen nhảy ùm xuống nước!
+3|A|Mã 2 tiến 3, Mã Đỏ ra quân.
+3|B|Tay bơi áo đỏ cũng lao xuống, đầu nhấp nhô giữa sóng!
+4|A|Pháo 8 bình 6, Pháo Đen nép sang cạnh cung.
+4|B|Trại đen không kéo súng ra mũi, giấu nó sau mạn thuyền!
+5|A|Xe 1 bình 2, Xe Đỏ ra lộ hai.
+5|B|Chiếc thuyền chiến đỏ thứ nhất rời bến, mái chèo rẽ nước!
+6|A|Mã 8 tiến 7, Mã Đen thứ hai ra quân, thành thế Phản Cung Mã.
+6|A|Khẩu Pháo nằm giữa hai con Mã, thế này kín đáo mà rất dễ bật lại.
+7|A|Mã 8 tiến 9, Mã Đỏ thứ hai ra biên.
+7|A|Đẩy Tốt giữa lên thì gắt hơn, Mã biên là lối đi chậm mà chắc.
+7|B|Tay bơi đỏ thứ hai men theo mép bờ, tránh dòng xiết!
+8|A|Tốt 7 tiến 1, Đen đẩy Tốt lộ bảy.
+8|B|Một chiếc thuyền nan đen lách ra khỏi đám lau!
+9|A|Pháo 8 bình 6, Pháo Đỏ thứ hai sang cạnh cung.
+9|A|Hai Pháo Đỏ đứng lộ năm lộ sáu, nên lối này gọi là Ngũ Lục Pháo.
+9|B|Khẩu súng đỏ thứ hai cũng dời chỗ, nòng ướt sũng nước mưa!
+10|A|Xe 1 bình 2, Xe Đen ra lộ hai.
+10|B|Thuyền chiến đen nhổ neo, đèn mũi thuyền sáng quắc!
+11|A|Xe 9 bình 8, Xe Đỏ thứ hai cũng ra.
+11|B|Chiếc đỏ thứ hai ra theo, hai ngọn đèn nhìn nhau qua màn mưa!
+12|A|Tượng 7 tiến 5, Tượng Đen lên giữa.
+12|B|Trại đen hạ hàng cọc gỗ, chắn trước cửa bến!
+13|A|Xe 8 tiến 6, Xe Đỏ sang sông, đứng ngang hàng Tốt Đen.
+13|A|Xe đứng đây là chặn luôn khẩu Pháo Đen, không cho nó nhìn qua cánh này.
+13|B|Thuyền đỏ vượt giữa dòng, cắm sào ngay trước mũi súng đen!
+14|A|Sĩ 6 tiến 5, Sĩ Đen lên giữa.
+14|B|Bên đen đóng thêm một cọc, nước dội vào nghe ầm ầm!
+15|A|Tốt 7 tiến 1, Đỏ đẩy Tốt lộ bảy.
+15|B|Thuyền nan đỏ lặng lẽ đi trước, dò từng khúc nông sâu!
+16|A|Mã 7 tiến 6, Mã Đen nhảy lên bờ sông.
+16|B|Tay bơi áo đen trồi lên giữa dòng, vuốt nước trên mặt!
+17|A|Xe 2 tiến 6, Xe Đỏ thứ hai cũng qua sông.
+17|A|Hai Xe Đỏ cùng đứng một hàng ngang, trông rất oai.
+17|B|Hai thuyền đỏ dàn hàng, sóng vỗ hai bên mạn trắng xóa!
+18|A|Tốt 9 tiến 1, Đen đẩy Tốt biên.
+18|A|Đẩy con Tốt lộ bảy qua sông mới đúng nhịp, đẩy Tốt biên thì lơi mất một nước.
+18|B|Quý vị cầm Đỏ. Hai Xe đã qua sông, nước này nên dồn tiếp bằng quân nào?
+19|A|Xe 2 bình 4, Xe Đỏ chen vào giữa Pháo và Mã Đen.
+19|A|Gọi con Mã biên lên thì mạnh hơn, còn chen thế này Đen có chỗ thoát.
+19|B|Thuyền đỏ thúc mũi vào giữa trại đen, hai bên mạn cọ nhau kèn kẹt!
+20|C|Kỵ Binh Bắt Chốt Trống! Mã 6 tiến 7! Tay bơi đen lặn một hơi, đánh úp chiếc thuyền nan!
+20|A|Đỏ còn 4 tốt, Mã Đen đứng đấy lại ngắm luôn khẩu Pháo giữa.
+21|C|Pháo 5 tiến 4! Súng đỏ nhảy qua đầu thuyền nhà, nổ tung một chiếc thuyền nan đen!
+21|A|Lùi Pháo một bước thì giữ được thế, còn bắn lên là chấp nhận đổi quân.
+22|C|Mã 3 tiến 5! Tay bơi đen thứ hai trèo lên, xô cả khẩu súng đỏ xuống sông!
+22|A|Đỏ còn 1 pháo, Đen thì vẫn đủ đôi Pháo.
+23|C|Xe 4 bình 5! Thuyền đỏ quật ngang mái chèo, tay bơi ấy chìm nghỉm!
+23|A|Đen còn 1 mã, đổi một lấy một, nhưng từ đây Đen đi trước nửa nhịp.
+24|A|Xe 2 tiến 1, Xe Đen nhấc lên một ô.
+24|B|Thuyền chiến đen đổi hướng, buồm căng phồng vì gió!
+25|A|Mã 9 thoái 7, Mã Đỏ biên lùi về hàng dưới.
+25|A|Con Mã này đi vòng để tìm đường lên lại, hơi tốn thời gian.
+25|B|Tay bơi đỏ quay về bến, lấy hơi cho lượt sau!
+26|A|Xe 2 bình 4, Xe Đen sang cạnh cung.
+26|B|Mái chèo đen khua ba nhịp, thuyền đã nằm sát mạn bến!
+27|A|Sĩ 6 tiến 5, Sĩ Đỏ lên giữa.
+27|B|Trại đỏ đóng cọc giữ thuyền, mưa quất rát mặt!
+28|A|Xe 4 tiến 4, Xe Đen phóng qua sông.
+28|A|Xe Đen nhìn xuống khẩu Pháo Đỏ, may mà con Sĩ giữa còn giữ được nó.
+28|B|Thuyền đen rẽ sóng lao sang, đèn mũi rọi thẳng vào bến đỏ!
+29|A|Kéo Lưới Thu Binh! Xe 5 bình 7, Xe Đỏ quét ngang ăn Tốt.
+29|A|Đen còn 3 tốt, về số quân thì Đỏ nhỉnh hơn, về chỗ đứng thì chưa.
+29|B|Thuyền đỏ quăng lưới một vòng, kéo gọn chiếc thuyền nan!
+30|A|Pháo 2 bình 4, Pháo Đen đứng sau lưng Xe nhà.
+30|A|Pháo sau Xe trước, cùng nhìn xuống khẩu Pháo Đỏ, thế này rất khó chịu.
+30|B|Súng đen kê sau thuyền đen, cùng một đường ngắm!
+31|A|Pháo 6 bình 9, Pháo Đỏ dạt ra biên.
+31|A|Cho Mã nhảy lên dọa Xe mới hay, Pháo ra biên là nhường mất khu giữa.
+31|B|Súng đỏ kéo ra tận đuôi thuyền, bên mạn nước bắt đầu rỉ vào!
+32|A|Tốt 9 tiến 1, Tốt biên Đen qua sông.
+32|A|Để con Tốt lộ bảy sang trước thì đau hơn, nhưng Đen vẫn đang nắm thế.
+32|B|Thuyền nan đen cưỡi sóng vượt sang, nhẹ như chiếc lá!
+33|A|Tốt 9 tiến 1, Đỏ đẩy Tốt biên.
+33|B|Trong thuyền đỏ, người tát nước, người chèo, không ai nói câu nào!
+34|A|Pháo 6 bình 7, Pháo Đen sang lộ bảy.
+34|A|Pháo này nhìn dọc xuống con Mã Đỏ, chỉ chờ quân nhà dạt ra.
+34|B|Khẩu súng đen thứ hai xoay nòng, tìm một khe hở!
+35|A|Mã 7 tiến 8, Mã Đỏ nhảy lên dọa Xe.
+35|B|Tay bơi đỏ vọt lên khỏi mặt nước, vung dao chém dây buồm!
+36|A|Xe 4 tiến 1, Xe Đen tiến một ô, tránh rồi dọa ngược.
+36|A|Tiến sâu luôn thì gọn hơn, nhưng thế Đen lúc này đi kiểu gì cũng dễ.
+36|B|Thuyền đen nghiêng mình né, mũi thuyền lại chĩa vào tay bơi!
+37|A|Pháo 9 tiến 1, Pháo Đỏ nhích lên, mượn con Mã làm ngòi ngắm Xe.
+37|B|Súng đỏ đuôi thuyền ngóc nòng, bắn một phát dọa!
+38|A|Xe 4 tiến 2, Xe Đen lặn sâu vào sát cung Đỏ.
+38|B|Thuyền đen luồn hẳn vào bến đỏ, nằm im trong bóng tối!
+39|A|Mã 8 thoái 6, Mã Đỏ lùi về che trước cung.
+39|B|Tay bơi đỏ bơi ngược về, đứng chắn ngay cửa bến!
+40|A|Mã 7 thoái 8, Mã Đen quay về bờ sông nhà.
+40|A|Mã rút đi là khẩu Pháo phía sau lộ ra, ngắm thẳng con Mã Đỏ bên này.
+40|B|Tay bơi đen lặn mất, để lại một họng súng phía sau!
+41|A|Mã 3 thoái 1, Mã Đỏ phải nhảy ra biên.
+41|A|Gọi Xe về đuổi con Mã Đen thì đỡ hơn, còn Mã ra biên là hết việc làm.
+41|B|Nước đã ngập tới mắt cá, thuyền đỏ chúi hẳn một bên!
+42|A|Tốt 7 tiến 1! Con Tốt lộ bảy của Đen cũng qua sông.
+42|A|Hai Tốt Đen đã sang, con Mã Đen thì đang lấy đà.
+42|B|Lại thêm một chiếc thuyền nan đen, đèn lập lòe như ma trơi!
+43|A|Xe 7 bình 2, Xe Đỏ sang ngang đuổi Mã.
+43|A|Lên Tượng lo nhà trước thì hơn, vì con Mã ấy đằng nào cũng chạy tới.
+43|B|Thuyền đỏ quay ngang rượt theo, sóng tạt ướt hết đèn!
+44|A|Mã 8 tiến 6! Mã Đen nhảy sang sông, đứng cùng hàng với hai con Tốt.
+44|B|Ba bóng đen kề vai giữa dòng, sóng cũng phải tránh sang bên!
+45|A|Mã 6 tiến 5, Mã Đỏ rời cửa cung, nhảy lên giữa.
+45|B|Tay bơi đỏ bỏ bến, một mình bơi ra chặn giữa dòng!
+46|A|Tốt 9 bình 8, Tốt biên Đen đi ngang vào.
+46|A|Tiến thẳng ăn con Tốt biên Đỏ mới là đắt, đi ngang thì hiền quá.
+46|B|Mấy chiếc thuyền nan buộc vào nhau, kết thành cái bè đen!
+47|A|Xe 8 bình 6, Xe Đỏ đối mặt chiếc Xe Đen nằm vùng.
+47|B|Thuyền đỏ quay mũi, rọi đèn vào đúng chỗ thuyền đen đang nấp!
+48|A|Xe 4 bình 2, Xe Đen lánh sang bên.
+48|B|Thuyền đen tắt đèn, trôi sang khúc tối bên cạnh!
+49|A|Tượng 3 tiến 5, Tượng Đỏ lên giữa.
+49|B|Trại đỏ đóng thêm cọc trước cửa, lấy áo nhét vào chỗ thủng!
+50|A|Xe 2 tiến 1, Xe Đen xuống tận đáy.
+50|A|Xe đứng cạnh con Tượng đáy, chưa chiếu được, nhưng Đỏ phải dè chừng.
+51|A|Sĩ 5 thoái 6, Sĩ Đỏ lui về góc.
+51|A|Để Mã giữa nhảy lên thì chủ động hơn, lui Sĩ là đành chịu trận.
+51|B|Người giữ cọc lùi một bước, lưng dựa hẳn vào mạn thuyền!
+52|A|Xe 2 thoái 3, Xe Đen lùi lại, dọa một lúc hai nơi.
+52|A|Bên này là Pháo Đỏ, bên kia là con Tốt giữa, Xe Đen ngắm cả hai.
+52|B|Thuyền đen quay đầu, sóng hất tung cả hai phía!
+53|C|Khai Hỏa Đôi Bờ! Pháo 9 tiến 3! Súng đỏ nổ rền từ đuôi thuyền, thuyền nan đen bên kia sông cháy rụi!
+53|A|Đen còn 2 tốt, Pháo Đỏ vừa ăn vừa thoát.
+54|C|Xe 2 bình 5! Thuyền đen húc thẳng vào giữa, chiếc thuyền nan đỏ vỡ đôi!
+54|A|Đỏ còn 3 tốt, mà Xe Đen thì đã đứng sau lưng con Mã Đỏ.
+55|A|Xe 6 thoái 2, Xe Đỏ lùi về bờ sông, giữ lấy con Mã.
+55|B|Thuyền đỏ áp vào, chìa mái chèo cho tay bơi bám!
+56|A|Pháo 7 bình 6, Pháo Đen về cạnh cung.
+56|A|Chiếc Xe Đen ở góc ngủ từ đầu tới giờ, đánh thức nó mới là hay nhất.
+57|A|Sĩ 6 tiến 5, Sĩ Đỏ lại lên giữa.
+57|B|Cọc đỏ đóng lại chỗ cũ, tay ai cũng rớm máu!
+58|A|Xe 9 bình 7, giờ thì Xe Đen góc mới chịu ra.
+58|A|Ra thẳng phía trước thì đánh được ngay, còn ra ngang vẫn chậm một nhịp.
+58|B|Chiếc thuyền chiến cuối cùng của trại đen giong buồm!
+59|A|Pháo 9 thoái 1, Pháo Đỏ lùi một ô.
+59|A|Đẩy con Tốt lộ bảy sang sông thì tốt hơn, vì lúc này Đỏ rất cần thêm quân.
+59|B|Súng đỏ kéo lùi, thuốc súng ướt mất một nửa!
+60|A|Xe 5 bình 9, Xe Đen quét ngang ăn Tốt biên.
+60|A|Đỏ còn 2 tốt, chiếc Xe ấy lại nhìn xuống con Mã biên.
+60|B|Thuyền đen lướt một vòng, thêm một chiếc thuyền nan đỏ biến mất!
+61|A|Mã 1 thoái 3, Mã Đỏ lùi xuống đáy tránh Xe.
+61|B|Tay bơi đỏ nín thở, chìm xuống tận đáy sông!
+62|A|Xe 9 thoái 2, Xe Đen lùi về hàng sông, nhìn suốt sang Pháo Đỏ.
+62|A|Pháo ấy có con Tốt biên đứng dưới giữ, nên chưa mất được.
+63|A|Mã 3 tiến 4, Mã Đỏ từ đáy lại chui lên.
+63|B|Đáy sông có người đạp chân, bọt nước sủi lên trắng xóa!
+64|A|Xe 9 bình 5, Xe Đen vào giữa, ngắm con Mã Đỏ đầu đàn.
+64|A|Có Xe Đỏ đứng cạnh giữ rồi, nên nước này dọa mà không ăn được.
+64|B|Đèn thuyền đen rọi vào giữa dòng, tay bơi đỏ vẫn không lùi!
+65|A|Xe 2 bình 4, Xe Đỏ bên phải áp sát Pháo Đen.
+65|B|Thuyền đỏ còn lại chen vào giữa súng đen và tay bơi đen!
+66|A|Pháo 4 bình 2, Pháo Đen sang cánh kia.
+67|A|Xe 6 tiến 2, Xe Đỏ tiến lên, hai Xe lại chung một hàng.
+67|B|Hai thuyền đỏ gặp nhau, buộc chung một sợi thừng!
+68|A|Xe 5 bình 2, Xe Đen sang ngang.
+68|B|Thuyền đen dạt qua bên, tìm chỗ nước êm mà đánh!
+69|A|Tốt 7 tiến 1, con Tốt lộ bảy của Đỏ qua sông, đuổi Xe Đen.
+69|A|Cho Pháo tiến sâu ngay thì gọn hơn, nhưng con Tốt này về sau rất có ích.
+69|B|Chiếc thuyền nan đỏ bé tẹo chạm mũi vào thuyền chiến đen!
+70|A|Xe 2 tiến 1, Xe Đen tránh xuống, ngắm con Tốt biên.
+70|B|Thuyền đen nhường đường, nhưng mắt đã nhìn sang chỗ khác!
+71|A|Pháo 9 tiến 4, Pháo Đỏ lao tận góc đất Đen.
+71|A|Lùi Xe về giữ mới đúng, còn Pháo đi một mình vào góc là hỏng.
+71|B|Khẩu súng đỏ trôi tuột vào tận bến đen, mắc cạn giữa bãi lầy!
+72|A|Xe 2 bình 1! Xe Đen ăn nốt con Tốt biên.
+72|A|Đỏ còn 1 tốt, và chiếc Xe ấy lại đang nhìn dọc lên khẩu Pháo góc.
+73|A|Pháo 9 bình 8, Pháo Đỏ dạt sang một ô.
+74|A|Xe 1 thoái 5, Xe Đen về tận đáy nhà đuổi theo.
+74|B|Thuyền đen quay về bến, đuổi bắt khẩu súng lạc!
+75|A|Pháo 8 thoái 1, Pháo Đỏ lùi một bước.
+75|B|Súng đỏ lăn trong bùn, bánh xe kêu ken két!
+76|A|Xe 1 bình 2, Xe Đen đuổi tiếp.
+77|A|Pháo 8 bình 9! Pháo Đỏ lại né ra biên.
+77|A|Trốn như vậy mà mấy nước liền Đen không bắt được, Pháo vẫn còn sống.
+77|B|Ba lần chụp, ba lần trượt, súng đỏ vẫn nằm chỏng chơ trên bãi!
+78|C|Pháo 2 tiến 7, chiếu! Súng đen trôi thẳng xuống đáy bến đỏ, nổ một tiếng rung trời!
+79|A|Tượng Bay Nghênh Kiếm! Tượng 7 tiến 9, Tượng Đỏ bay đi, tháo mất cái ngòi.
+79|A|Lui con Sĩ giữa thì chắc hơn, vì Tượng đi rồi con Tượng giữa hết người giữ.
+80|C|Mã 6 tiến 5! Tay bơi đen ngoi lên, nhổ phăng cái cọc giữa cửa bến!
+80|A|Đỏ còn 1 tượng, thế trận lúc này nghiêng hẳn về Đen.
+81|A|Xe 6 thoái 4, Xe Đỏ lùi về đuổi con Mã.
+81|B|Thuyền đỏ quay ngược lại, chèo như điên về cứu bến!
+82|A|Mã 5 thoái 6, Mã Đen lùi ra, và đây là chỗ Đen lơi tay.
+82|A|Kéo khẩu Pháo đáy vào đánh tiếp thì Đỏ rất khó sống, lùi Mã là cho thở.
+82|B|Quý vị cầm Đỏ. Con Mã giữa vừa được thở, cho nó nhảy vào đâu thì đau nhất?
+83|A|Mã 5 tiến 6! Mã Đỏ nhảy lên trước cung Đen.
+83|A|Con Mã này cùng lúc ngắm Pháo Đen và con Sĩ giữa.
+83|B|Tay bơi đỏ lặn một mạch qua sông, trồi lên giữa trại đen!
+84|A|Pháo 2 thoái 7, Pháo Đen vội chạy về giữ nhà.
+84|B|Súng đen dưới bến đỏ phải kéo ngược về, trống trận lạc nhịp!
+85|A|Xe 6 bình 8, Xe Đỏ sang ngang, nhìn dọc cột có Pháo và Xe Đen.
+85|B|Gió đổi chiều thật rồi, buồm đỏ bắt đầu căng lên!
+86|A|Xe 2 tiến 1, Xe Đen nhấc lên dọa Pháo.
+86|A|Để Pháo tiến lên cản thì hơn, dọa Pháo lúc này chỉ giúp nó về nhà.
+87|A|Pháo 9 thoái 4, Pháo Đỏ rút về hàng sông nhà.
+87|B|Khẩu súng mắc cạn được sóng kéo ra, trôi về với chủ!
+88|A|Pháo 2 tiến 3, Pháo Đen sang sông.
+88|A|Tới đây hai bên đã ngang nhau, bao nhiêu phần hơn của Đen trôi sạch.
+88|B|Mưa ngớt, thuyền đỏ vẫn nổi, bên đen bắt đầu sốt ruột!
+89|A|Tốt 7 bình 8, con Tốt Đỏ đi ngang, chen vào giữa Xe và Pháo Đen.
+89|B|Chiếc thuyền nan cuối cùng của trại đỏ chen vào giữa thuyền lớn và súng đen!
+90|A|Mã 6 thoái 4, Mã Đen lùi về giữa sông.
+91|A|Xe 4 bình 1, Xe Đỏ ra biên.
+91|A|Từ biên, Xe này sẵn sàng tiến thẳng xuống đáy mà chiếu.
+91|B|Một thuyền đỏ lặng lẽ tách đoàn, nép vào bờ lau!
+92|A|Pháo 2 bình 4, Pháo Đen sang cột có con Mã Đỏ, và đây là nước hỏng.
+92|A|Đen định bắn con Mã, mà khẩu Pháo kia lại nằm ngay trước vó nó.
+92|B|Quý vị cầm Đỏ. Con Mã đang bị ngắm, chạy hay đổi mạng?
+93|C|Kỵ Binh Lạc Tuyến! Mã 6 tiến 4, chiếu! Tay bơi đỏ ôm chầm khẩu súng đen, kéo nó chìm xuống nước!
+94|C|Sĩ 5 tiến 6! Cọc đen đổ xuống, tay bơi đỏ mất hút trong bọt sóng!
+94|A|Đỏ còn 1 mã, Đen còn 1 pháo, nhưng con Sĩ giữa đã rời chỗ, trước mặt vua Đen trống một ô.
+95|A|Xe 8 bình 6! Xe Đỏ sang ngay cột ấy, ngắm khẩu Pháo cuối.
+95|B|Thuyền đỏ không kịp thương tiếc, chèo thẳng tới khẩu súng còn lại!
+96|C|Xe 2 tiến 3! Thuyền đen đâm chìm chiếc thuyền nan cuối cùng của trại đỏ!
+96|A|Đỏ hết tốt, đổi lại khẩu Pháo Đen vẫn nằm nguyên trong tầm Xe.
+97|C|Xe 6 tiến 2! Thuyền đỏ húc tới, khẩu súng cuối cùng của trại đen rơi tõm xuống sông!
+97|A|Đen hết pháo, Đỏ thì vẫn còn đủ hai Xe, một Mã, một Pháo.
+98|A|Xe 7 tiến 4, Xe Đen lên giữ hàng sông.
+98|B|Thuyền đen còn lại trôi ra giữa dòng, quên mất dưới nước còn người!
+99|A|Mã 4 tiến 5! Mã Đỏ nhảy lên giữa, dọa chiếc Xe ấy.
+99|B|Tay bơi đỏ cuối cùng trồi lên, tay bám ngay mạn thuyền đen!
+100|C|Trường Xa Gõ Cổng! Xe 2 tiến 5, chiếu! Thuyền đen liều chết lao xuống tận đáy bến đỏ!
+101|A|Sĩ 5 thoái 6, Sĩ Đỏ lui về che.
+101|A|Kéo con Tượng biên về che thì đẹp hơn, vì Sĩ giữa đi rồi cung lại trống.
+102|A|Xe 7 bình 5! Chiếc Xe bị dọa chạy vào giữa, dọa ngược con Mã.
+102|B|Thuyền đen giãy mạnh, suýt hất tay bơi đỏ xuống nước!
+103|C|Đao Biên Vọng Thành! Xe 1 tiến 3, chiếu! Thuyền đỏ nép bờ lau giờ lao vút ra, đâm thẳng cửa trại đen!
+104|A|Vua Rời Trướng Cũ! Tướng 5 tiến 1, vua Đen bước lên một bậc.
+104|B|Chủ trại đen nhảy khỏi buồng lái, đứng giữa mưa!
+105|C|Xe 1 bình 6! Mái chèo đỏ quét một đường, cây cọc ngay cạnh chủ trại gãy lìa!
+105|A|Đen còn 1 sĩ, nhưng lùi Xe một ô mà chiếu nữa thì còn mạnh hơn.
+106|A|Xe 2 thoái 5, Xe Đen từ đáy rút về.
+106|B|Quý vị cầm Đỏ. Đen vừa đi hỏng, việc đầu tiên nên làm là gì?
+107|A|Tượng 9 tiến 7, Đỏ nhấc con Tượng biên lên.
+107|B|Bão chưa tan hẳn, thuyền đỏ lại chòng chành một phen!
+108|A|Tốt 7 bình 6! Tốt Đen đi ngang, chạm vào Mã Đỏ.
+108|B|Chiếc bè đen trôi tới, đè lên tay bơi đỏ!
+109|A|Sĩ 4 tiến 5, Sĩ Đỏ lên giữa.
+109|A|Đỏ bỏ con Mã, lo cho vua mình yên trước đã.
+110|C|Tốt 6 bình 5! Bè đen lật úp, tay bơi đỏ cuối cùng chìm theo!
+110|A|Đỏ hết mã, còn hai Xe với một Pháo, vẫn thừa sức đánh.
+111|A|Xe sau thoái 2! Xe Đỏ phía sau lùi hai ô.
+111|A|Xe tránh ra, khẩu Pháo biên liền nhìn qua con Tượng nhà, ngắm con Tốt Đen.
+111|B|Một thuyền giữ cửa trại, một thuyền lùi lấy đà!
+112|A|Xe 2 bình 1, Xe Đen đi đuổi Pháo.
+112|B|Quý vị cầm Đỏ. Cánh nào của Đen không còn ai canh?
+113|A|Xe sau bình 1! Xe Đỏ phía sau chạy ngang ra biên.
+113|B|Mái chèo cuối cùng vung lên, nước bắn cao quá đầu!
+114|A|Tốt 8 bình 9, Tốt Đen dạt ra biên cản đường.
+114|B|Chiếc thuyền nan đen cuối bến liều mình chắn sóng!
+115|C|Xe 1 tiến 2! Thuyền đỏ cán qua, không chậm lấy một nhịp, trại đen trống hoác trước mắt!
+115|A|Xe này lên thêm mấy ô là chiếu, Xe kia đã khóa sẵn lối lui của vua Đen.
+115|A|Liễu Đại Hoa dừng cờ ở hiệp 58, Dương Quan Lân thắng.
+115|B|Trời hửng sáng, con thuyền đỏ rách tả tơi, từ từ cập bến!
