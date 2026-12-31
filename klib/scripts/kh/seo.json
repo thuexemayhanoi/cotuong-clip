@@ -269,7 +269,7 @@
   "opening": "Tiên nhân chỉ lộ đối Tốt để Pháo",
   "angle": "Triệu Quốc Vinh giấu một khẩu Pháo ở cửa hông, rồi dùng chính chiếc Sĩ của mình làm ngòi nổ để hạ Hồ Vinh Hoa.",
   "ask": "Nếu cầm quân Đen ở hiệp 29, quý vị đi Tượng, đi Xe hay đi Mã? Hãy viết ở phần bình luận nhé!",
-  "next": "KH039"
+  "next": "KH055"
  },
  "KH055": {
   "title": "Phế Mã ở hiệp 22: Hồ Vinh Hoa vs Triệu Quốc Vinh, Cúp Ngân Lệ 1992 | Nghệ thuật cờ tướng",
@@ -450,8 +450,8 @@
   "next": "KH131"
  },
  "KH131": {
-  "title": "Không còn Xe vẫn thắng: Hồ Vinh Hoa vs Lữ Khâm 1996 | Nghệ thuật cờ tướng",
-  "cover": "KHÔNG XE VẪN THẮNG",
+  "title": "Song Pháo chồng nòng: Hồ Vinh Hoa vs Lữ Khâm 1996 | Nghệ thuật cờ tướng",
+  "cover": "SONG PHÁO CHỒNG NÒNG",
   "keyword": "cờ tướng danh thủ",
   "more": [
    "hồ vinh hoa vs lữ khâm",
@@ -462,7 +462,7 @@
   ],
   "playlist": "Ván cờ tướng kinh điển",
   "opening": "Phi Tượng đối Quá Cung Pháo",
-  "angle": "Từ hiệp 22 trên bàn không còn chiếc Xe nào, và Hồ Vinh Hoa chỉ dùng hai Mã, hai Pháo để phá thành của Lữ Khâm.",
+  "angle": "Từ hiệp 22 trên bàn không còn chiếc Xe nào, và Hồ Vinh Hoa dùng hai khẩu Pháo chồng nòng trước ngai để phá thành của Lữ Khâm.",
   "ask": "Không còn Xe, quý vị tin Mã hơn hay tin Pháo hơn? Hãy viết ở phần bình luận nhé!",
   "next": "KH101"
  },
@@ -480,5 +480,20 @@
   "angle": "Lý Lai Quần gục ngã trước Liễu Đại Hoa ở ván này, nhưng cuối giải chính ông mới là người vô địch Cúp Ngũ Dương lần 4.",
   "ask": "Quý vị sẽ gỡ thế thua của Đỏ từ nước nào? Hãy viết ở phần bình luận nhé!",
   "next": "KH133"
+ },
+ "KH133": {
+  "title": "Múa vòng rồi sập bẫy: Liễu Đại Hoa vs Triệu Quốc Vinh 1983 | Nghệ thuật cờ tướng",
+  "cover": "MÚA VÒNG RỒI SẬP BẪY",
+  "keyword": "nghệ thuật cờ tướng",
+  "more": [
+   "bình phong mã",
+   "pháo đầu",
+   "cờ tướng hay"
+  ],
+  "playlist": "Phế Xe & đòn phối hợp",
+  "opening": "Pháo đầu đối Bình Phong Mã, Tả Pháo quá hà",
+  "angle": "Hai lần thế cờ lặp vòng, hai lần Liễu Đại Hoa là người bước ra trước, và lần thứ hai thì ông bước đúng vào bẫy của Triệu Quốc Vinh.",
+  "ask": "Nếu cầm quân Đỏ, quý vị đi tiếp vòng lặp để hòa hay liều đánh thắng? Hãy viết ở phần bình luận nhé!",
+  "next": "KH088"
  }
 }
