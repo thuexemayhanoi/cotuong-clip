@@ -3,7 +3,7 @@
  "source": "history/KH110",
  "history": "KH110",
  "brand": "Kỳ Đài Phong Vân",
- "title": "Kiếm Hiệp Kỳ Đài",
+ "title": "Hai anh lính phá cung",
  "opening": "",
  "seconds": [
   900,
@@ -11,9 +11,188 @@
  ],
  "whole_film": true,
  "chapters": {
-  "0": "Ván cờ có thật"
+  "0": "Ván cờ có thật",
+  "1": "Pháo đầu mở trận",
+  "9": "Pháo Đỏ lên bờ",
+  "15": "Mã Đỏ cướp Tốt",
+  "22": "Xe Đen vượt sông",
+  "28": "Pháo Đen về đáy",
+  "33": "Hai Tốt Đỏ sánh vai",
+  "37": "Đổi Pháo lấy đường",
+  "42": "Pháo Đen sẩy chân",
+  "47": "Sáu quân đổi mạng",
+  "53": "Anh lính lên đường",
+  "60": "Vua Đỏ bị gõ cửa",
+  "64": "Hai cuộc chạy đua",
+  "71": "Bẻ cánh cửa đầu",
+  "77": "Lính thứ hai tới",
+  "79": "Tốt vào giữa cung",
+  "85": "Quét sạch sân nhà"
  },
- "windows": [],
- "pauses": {},
- "branches": {}
+ "windows": [
+  [
+   19,
+   21
+  ],
+  [
+   47,
+   52
+  ],
+  [
+   60,
+   63
+  ],
+  [
+   71,
+   75
+  ],
+  [
+   79,
+   82
+  ],
+  [
+   85,
+   90
+  ]
+ ],
+ "pauses": {
+  "36": 8,
+  "49": 8,
+  "70": 8,
+  "78": 9
+ },
+ "branches": {
+  "42": {
+   "line": [
+    "g5g4",
+    "b5b6"
+   ],
+   "text": [
+    "Nên đi Tốt 7 tiến 1, tạo thế phản đòn bên cánh phải.",
+    "Đỏ đáp Tốt 8 tiến 1, hai bên đua nhau, và Đen còn cầm cự tốt."
+   ],
+   "back": "Ván thật, Pháo rời chỗ kín, để hở cả hàng ngang phía sau."
+  },
+  "51": {
+   "line": [
+    "f6f4",
+    "d4f4"
+   ],
+   "text": [
+    "Nếu Đỏ mải tính chuyện đổi Xe, đi Xe 4 thoái 2.",
+    "Đen đáp Xe 4 bình 6, đổi luôn, và phần hơn của Đỏ tan sạch."
+   ],
+   "back": "Ván thật, Đỏ ăn Mã trước, rồi mọi chuyện tính sau."
+  },
+  "52": {
+   "line": [
+    "g6g8",
+    "g2f4"
+   ],
+   "text": [
+    "Nếu Đen chỉ rút Pháo về, đi Pháo 7 thoái 2.",
+    "Đỏ đáp Mã 3 tiến 4, con Mã thoát nạn, Đen mất trắng một quân."
+   ],
+   "back": "Ván thật, Pháo Đen kịp đổi, quân số lại về mức ngang."
+  },
+  "61": {
+   "line": [
+    "e2g0",
+    "g2c2"
+   ],
+   "text": [
+    "Nếu Đỏ lấy Tượng mà đỡ, đi Tượng 5 thoái 3.",
+    "Đen đáp Pháo 7 bình 3, đổi góc bắn, và thế trận lật ngược."
+   ],
+   "back": "Ván thật, vua tự bước lên, con voi giữa nhà vẫn ở nguyên chỗ."
+  },
+  "63": {
+   "line": [
+    "f1f2",
+    "h1h2"
+   ],
+   "text": [
+    "Nếu vua ham trèo cao, đi Tướng 4 tiến 1.",
+    "Đen đáp Xe 8 thoái 1, áp sát ngay hàng ấy, và hai bên thành ngang nhau."
+   ],
+   "back": "Ván thật, vua xuống một bậc, nhẹ như người đi dạo."
+  },
+  "69": {
+   "line": [
+    "e2g0",
+    "h0g0"
+   ],
+   "text": [
+    "Nếu Đỏ lại nghĩ tới con voi, đi Tượng 5 thoái 3.",
+    "Đen đáp Xe 8 bình 7, ăn luôn Tượng mà vẫn chiếu, Đỏ thua chắc."
+   ],
+   "back": "Ván thật, vua đi đúng con đường cũ, không sai một bước."
+  },
+  "70": {
+   "line": [
+    "h0h1",
+    "f1f0"
+   ],
+   "text": [
+    "Nên đi Xe 8 thoái 1, cứ chiếu cho vua Đỏ không rảnh.",
+    "Đỏ đáp Tướng 4 thoái 1, Đỏ hơn, nhưng chưa rảnh tay làm gì."
+   ],
+   "back": "Ván thật, Đen dừng tay trước, và hai anh lính chỉ chờ có thế."
+  },
+  "72": {
+   "line": [
+    "e8d7",
+    "f6f9"
+   ],
+   "text": [
+    "Phải đi Sĩ 5 tiến 4, bắt ngay anh lính vừa vào.",
+    "Đỏ đáp Xe 4 tiến 3, chiếu vua, Đỏ hơn mà trận còn dài."
+   ],
+   "back": "Ván thật, Đen để yên con Tốt ấy, và nó đi tiếp."
+  },
+  "73": {
+   "line": [
+    "f6f2",
+    "e8d7"
+   ],
+   "text": [
+    "Nếu Đỏ rút Xe về giữ nhà, đi Xe 4 thoái 4.",
+    "Đen đáp Sĩ 5 tiến 4, bắt được anh lính, phần hơn vơi đi quá nửa."
+   ],
+   "back": "Ván thật, Đỏ chấp nhận mất Pháo, để anh lính được sống."
+  },
+  "76": {
+   "line": [
+    "g3g8",
+    "c6c7"
+   ],
+   "text": [
+    "Nếu Đen lùi sâu hơn, đi Xe 7 thoái 5.",
+    "Đỏ đáp Tốt 7 tiến 1, anh thứ hai cũng tới hiên, Đen càng ngặt."
+   ],
+   "back": "Ván thật, Xe Đen đứng ngang hàng Tượng, còn che được đôi chút."
+  },
+  "84": {
+   "line": [
+    "g7g1",
+    "f1f0"
+   ],
+   "text": [
+    "Nếu Đen lao xuống chiếu, đi Xe 7 tiến 6.",
+    "Đỏ đáp Tướng 4 thoái 1, và Đen không còn đòn nào nữa."
+   ],
+   "back": "Ván thật, Pháo Đen lấy thân mình chắn đường kiếm."
+  },
+  "86": {
+   "line": [
+    "e7c5",
+    "h8f8"
+   ],
+   "text": [
+    "Nếu Đen chạy Tượng, đi Tượng 5 tiến 3.",
+    "Đỏ đáp Xe 2 bình 4, khóa chặt bên sườn cung, xong rất nhanh."
+   ],
+   "back": "Ván thật, Đen chiếu trước, mong vua Đỏ đi lạc một bước."
+  }
+ }
 }

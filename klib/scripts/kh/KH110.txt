@@ -1,0 +1,247 @@
+#title Hai anh lính phá cung
+#chapters 0=Ván cờ có thật|1=Pháo đầu mở trận|9=Pháo Đỏ lên bờ|15=Mã Đỏ cướp Tốt|22=Xe Đen vượt sông|28=Pháo Đen về đáy|33=Hai Tốt Đỏ sánh vai|37=Đổi Pháo lấy đường|42=Pháo Đen sẩy chân|47=Sáu quân đổi mạng|53=Anh lính lên đường|60=Vua Đỏ bị gõ cửa|64=Hai cuộc chạy đua|71=Bẻ cánh cửa đầu|77=Lính thứ hai tới|79=Tốt vào giữa cung|85=Quét sạch sân nhà
+#windows 19-21|47-52|60-63|71-75|79-82|85-90
+#pauses 36=8|49=8|70=8|78=9
+0|A|Đây là ván đấu có thật, Kỳ Tiên Hồ Vinh Hoa gặp Từ Thiên Hồng.
+0|B|Hôm nay không có đao to búa lớn, chỉ có hai anh lính đi bộ vào tận ngai vua!
+0|A|Hồ Vinh Hoa cầm quân Đỏ đi trước, Từ Thiên Hồng cầm quân Đen.
+0|B|Đường thì xa, chân thì chậm, mà không ai cản nổi, mời quý vị vào Cúp Ngũ Dương lần 11!
+1|A|@, Pháo Đỏ vào giữa.
+1|B|Súng kê trước cổng, khói thuốc còn chưa bén!
+2|A|@, Mã Đen bên phải ra quân.
+2|B|Ngựa đen bước ra thềm, đuôi phẩy nhẹ!
+3|A|@, Mã Đỏ đáp lễ.
+3|B|Hai con ngựa gật đầu chào nhau, mỗi con một bên bờ!
+4|A|@, Xe Đen ra lộ tám.
+4|B|Lưỡi đao đen rời giá, soi thử dưới nắng mai!
+5|A|@, Đỏ đẩy Tốt lộ bảy lên trước.
+5|A|Quý vị nhớ giúp con Tốt này, nó là anh lính thứ nhất.
+5|B|Anh lính xốc lại ba lô, bước bước đầu tiên của một chặng đường dài!
+6|A|@, Đen cũng đẩy Tốt lộ bảy.
+6|B|Bên kia bờ cũng có một anh lính, đứng chống giáo nhìn sang!
+7|A|@, Mã Đỏ còn lại nhảy lên sau lưng Tốt.
+7|B|Ngựa đi sau lính, hai thầy trò dắt nhau ra bến!
+8|A|@, Pháo Đen ra biên, nhường lộ cho Xe.
+8|B|Súng đen lăn về góc sân, chừa ra một lối đi rộng!
+9|A|@, Pháo Đỏ thứ hai lên bờ sông.
+9|A|Pháo đứng ngang hàng với Tốt, cùng nhau giữ bến nước.
+9|B|Súng thứ hai kéo ra tận mép nước, bánh xe lún trong bùn!
+10|A|@, Tượng Đen lên giữa.
+10|B|Voi đen đứng dậy, che kín gian giữa như một bức vách!
+10|A|Đen dựng nhà rất vững, chưa vội đánh trả.
+11|A|@, Mã Đỏ lên bờ sông, đứng sát bên Tốt.
+11|B|Ngựa, lính, súng xếp một hàng, soi bóng xuống dòng nước!
+12|A|@, Sĩ Đen lên giữa.
+12|B|Người hầu áo đen khép vạt, đứng chắn trước ghế chủ!
+13|A|@, Xe Đỏ góc phải nhích lên một ô.
+13|A|Xe này sẽ chạy ngang hàng hai, muốn sang lộ nào cũng được.
+13|B|Kiếm rút khỏi vỏ một gang, chưa vội khoe ánh thép!
+14|A|@, Mã Đen ra biên.
+14|B|Con ngựa đen thứ hai chọn mé tường mà đứng!
+14|A|Mã ngoài biên nhìn vào con Tốt lộ ba, vừa giữ, vừa chờ.
+15|A|Kỵ Binh Bắt Chốt Trống! @! Mã Đỏ vượt sông, ăn con Tốt lộ ba.
+15|A|Đen còn 4 tốt, Đỏ vẫn đủ 5 tốt.
+15|B|Qua sông một bước, trong miệng đã ngậm được bó lúa!
+16|A|@, Đen đẩy Tốt biên, dọn chỗ cho Mã.
+16|A|Nước này hơi chậm, vì Mã Đỏ đứng đó vẫn chưa ai đuổi.
+16|B|Anh lính đen nhấc chân lên, mắt vẫn liếc con ngựa lạ!
+17|A|@, Đỏ cũng đẩy Tốt biên lên chạm mặt.
+17|A|Còn đây là anh lính thứ hai, xuất phát từ tận mép bàn cờ.
+17|B|Anh này ở xóm ngoài, nhà xa hơn, nên phải dậy sớm hơn!
+18|A|@, Pháo Đen sang cạnh cung, đứng kề ngựa nhà.
+18|B|Súng đen kéo sát chân tường, chờ khách bước hụt!
+18|A|Đen không đuổi Mã, mà muốn mời nó đổi mạng.
+19|C|@! Mã Đỏ lao thẳng ra biên, hai con ngựa cùng gầm lên!
+19|A|Đen còn 1 mã, và chiếc Xe góc phải ra tay ngay.
+20|C|@! Xe Đen chồm xuống, con ngựa đỏ ngã đè lên con ngựa đen!
+20|A|Mỗi bên giờ còn 1 mã, nhìn quân số thì vẫn cân.
+20|B|Bụi tan, chỉ còn lưỡi đao đứng giữa hai cái bóng!
+21|C|Đổi Cờ Mé Nước! @! Anh lính thứ hai bước qua sông, tay không cướp được giáo!
+21|A|Đen còn 3 tốt, Đỏ đủ 5 tốt, hai con Tốt Đỏ đã sẵn sàng lên đường.
+21|B|Ngựa thì đổi ngựa, còn lính thì qua được sông!
+22|A|@, Xe Đen lao xuống phần sân Đỏ.
+22|A|Đen muốn đánh vào con Mã Đỏ, trước khi Đỏ kịp gom quân.
+22|B|Đao đen băng qua bến, chém rạp cả một vạt lau!
+22|B|Đao bám sát mép áo, chực giật con ngựa cuối cùng!
+23|A|@, Pháo giữa Đỏ dời sang cạnh cung.
+23|B|Khẩu súng đầu cổng kéo vào hiên, đổi thế công thành thế thủ!
+24|A|@, Mã Đen lên bờ sông.
+24|A|Đen đưa Mã lên để bảo vệ Tốt, cũng là để tìm đường qua sông.
+24|B|Ngựa đen ra tới mép nước, cúi đầu ngửi vết chân lạ!
+25|A|@, Tượng Đỏ lên giữa.
+25|A|Nhà Đỏ bây giờ kín đáo, Mã có Tượng che, Pháo có Sĩ dựa.
+25|B|Voi trắng ngồi xuống giữa nhà, cổng trước cổng sau đều yên!
+26|A|@, Xe Đen ngoài biên sang lộ hai, chặn đường Pháo Đỏ.
+26|B|Lưỡi đao thứ hai đặt ngang cổ súng, không nói một lời!
+27|A|@, Xe Đỏ góc trái lên bờ sông, giữ Pháo.
+27|A|Xe đứng sau lưng con Tốt biên, vừa giữ người, vừa giữ súng.
+27|B|Kiếm khách đứng cạnh khẩu súng, vỗ vai anh lính đằng trước!
+28|A|@, Pháo Đen lùi về tận đáy.
+28|B|Súng già lui vào buồng trong, ngắm ra qua khe cửa!
+28|A|Pháo ở đáy nhìn dọc xuống Pháo Đỏ, giữa hai khẩu chưa có ai đứng.
+29|A|@, Xe Đỏ kia chạy ngang sang lộ bốn.
+29|B|Thanh kiếm còn lại lướt dọc hiên nhà, đứng chắn trước mặt ngựa đen!
+29|A|Xe này nhìn thẳng lên con Mã Đen đang đứng bên bờ sông.
+30|A|@! Mã Đen nhảy xuống, ăn con Tốt lộ ba của Đỏ.
+30|A|Đỏ còn 4 tốt, Đen còn 3 tốt.
+30|B|Ngựa đen cũng biết cướp lúa, ngậm xong thì ngẩng lên thách thức!
+31|A|@, Xe Đỏ nhấc lên, đứng cạnh con Mã ấy.
+31|B|Kiếm áp vào bờm, hỏi khẽ rằng ăn đã no chưa!
+32|A|@, Pháo Đen về lộ bảy, giữ Mã từ xa.
+32|A|Trước mặt Pháo là Tốt nhà, rồi mới tới con Mã, dây này khá chắc.
+32|B|Súng đen rời góc sân, kê sau lưng người lính nhà!
+33|A|@, anh lính thứ nhất bước qua sông.
+33|B|Ống quần xắn cao, giáo vác ngang vai, anh lội qua dòng nước lạnh!
+33|A|Tốt qua sông rồi thì đi ngang được, sức mạnh tăng gấp đôi.
+34|A|@, Xe Đen lùi một ô, ngắm cả hàng bờ sông.
+34|B|Đao rê dọc bờ sông, tìm xem anh nào đi lẻ!
+35|A|@, anh lính thứ hai rẽ sang, đứng sát vai anh thứ nhất.
+35|A|Hai Tốt đứng liền nhau thì tự che cho nhau, Xe Đen không ăn được con nào.
+35|B|Hai anh em gặp nhau bên kia sông, khoác vai cười một tiếng!
+36|A|@, Xe Đen né sang lộ bốn.
+36|B|Quý vị cầm Đỏ. Trước mặt có Xe, có Pháo nằm cùng một cột, đánh sao đây?
+36|A|Xe Đen lùi vào lộ có Pháo nhà, vô tình lại thành cái ngòi.
+37|A|@! Pháo Đỏ bay qua đầu chiếc Xe, bắn trúng khẩu Pháo dưới đáy.
+37|A|Đen còn 1 pháo, nhưng Pháo Đỏ này vào đó thì cũng không về được.
+37|B|Khe cửa hẹp mấy, viên đạn của lão tướng cũng lọt qua!
+38|A|@! Xe Đen lùi về, ăn lại ngay.
+38|A|Mỗi bên giờ còn 2 xe, 1 mã, 1 pháo, chỉ khác là Tốt Đỏ đã qua sông.
+38|B|Súng đổi súng, hai tiếng nổ cách nhau đúng một nhịp thở!
+39|A|@, Sĩ Đỏ lên giữa.
+39|B|Người hầu trẻ bước lên, nhà cửa lại kín như cũ!
+40|A|@, Xe Đen kia vào lộ bốn, chồng lên Xe nhà.
+40|B|Hai lưỡi đao xếp một hàng dọc, lưỡi này đẩy lưỡi kia!
+40|A|Đen dồn cả hai Xe vào một lộ, dọa đánh thẳng xuống.
+41|A|@, Pháo Đỏ sang lộ bảy, đứng sau lưng anh lính thứ nhất.
+41|A|Tốt đi trước, Pháo đi sau, đẩy nhau tiến lên thì khó ai chặn.
+41|B|Súng đặt sau lưng lính, thổi hơi ấm cho anh đi tiếp!
+42|A|@, Pháo Đen nhích lên một ô, và nước này sẩy chân.
+>42|g5g4 b5b6|Nên đi Tốt 7 tiến 1, tạo thế phản đòn bên cánh phải.|Đỏ đáp Tốt 8 tiến 1, hai bên đua nhau, và Đen còn cầm cự tốt.|Ván thật, Pháo rời chỗ kín, để hở cả hàng ngang phía sau.
+42|B|Người pháo thủ bước ra hóng gió, quên cài then cửa sau!
+43|A|@! Xe Đỏ phóng theo biên, vào ngang hàng Tượng Đen.
+43|B|Then chưa cài thì kiếm đã luồn vào tới bếp!
+43|A|Xe này nhìn suốt hàng ba của Đen, từ biên vào tới Tượng.
+44|A|@, Đen đẩy Tốt biên, chưa tìm được cách gỡ.
+44|B|Người lính ngoài bìa nhấp nhổm, mà việc trong nhà thì đang gấp!
+45|A|@, Xe Đỏ thứ hai cũng đâm sâu, đứng cạnh Sĩ Đen.
+45|A|Hai Xe Đỏ một dọc một ngang, cung Đen bắt đầu ngột ngạt.
+45|B|Một thanh kề cửa bếp, một thanh kề cửa buồng, chủ nhà ngồi giữa!
+46|A|@, Xe Đen phía sau bước lên, xin đổi Xe cho nhẹ gánh.
+46|B|Ngột quá không chịu nổi, đao đen bước ra đòi so găng!
+46|A|Đổi Xe xong thì bớt nguy, nhưng Sĩ Đen sẽ phải rời chỗ.
+47|C|@! Xe Đỏ nhận lời, chém thẳng vào chiếc Xe Đen!
+47|B|Hai lưỡi thép chạm nhau, lửa tóe sáng cả gian buồng!
+48|C|@! Sĩ Đen vung gậy, thanh kiếm đỏ rơi xuống sân!
+48|A|Mỗi bên còn 1 xe, 1 mã, 1 pháo, Đỏ 4 tốt, Đen 3 tốt.
+49|A|@, Xe Đỏ lùi hai ô, ngắm ngay khẩu Pháo vừa sẩy chân.
+49|B|Quý vị cầm Đen. Pháo đang bị nhìn, Mã đang ở bên đất người, cứu ai?
+49|A|Khẩu Pháo ấy đứng giữa Xe Đỏ và con Tốt nhà, né sang đâu cũng khó.
+50|C|@! Mã Đen không chạy nữa, lao thẳng vào con voi giữa nhà!
+50|A|Đỏ còn 1 tượng, nhưng con Mã ấy cũng hết đường lui.
+51|C|Lưỡng Giác Cản Kỵ! @! Con voi thứ hai xông lên, quật ngã ngựa đen!
+51|B|Hai con voi, một ngã, một đứng, nhà vẫn chưa sập!
+>51|f6f4 d4f4|Nếu Đỏ mải tính chuyện đổi Xe, đi Xe 4 thoái 2.|Đen đáp Xe 4 bình 6, đổi luôn, và phần hơn của Đỏ tan sạch.|Ván thật, Đỏ ăn Mã trước, rồi mọi chuyện tính sau.
+52|C|Cờ Hồng Vượt Ải! @! Pháo Đen bay qua đầu lính, lấy mạng con ngựa đỏ cuối cùng!
+>52|g6g8 g2f4|Nếu Đen chỉ rút Pháo về, đi Pháo 7 thoái 2.|Đỏ đáp Mã 3 tiến 4, con Mã thoát nạn, Đen mất trắng một quân.|Ván thật, Pháo Đen kịp đổi, quân số lại về mức ngang.
+52|A|Mỗi bên còn 1 xe, 1 pháo, và từ đây tới cuối là chuyện của những anh lính.
+52|B|Ngựa hết, voi vơi, sân đấu chỉ còn tiếng giày của lính!
+53|A|@, anh lính thứ nhất bước thêm một bước.
+53|B|Bước chân đều đều, chẳng nhanh, mà cũng chẳng dừng!
+53|A|Đỏ bỏ lỡ nước Xe vào giữa, nhưng Tốt đi thì chẳng bao giờ phí.
+54|A|@, Xe Đen chạy sang cánh phải, tìm đường đánh vua.
+54|B|Lính người vào nhà ta, thì ta cũng cho đao vào nhà người!
+55|A|@, vua Đỏ bước sang bên, đứng thẳng cột với Xe nhà.
+55|A|Vua đứng đó thì Xe Đỏ càng thêm sức, nhưng hàng đáy lại trống.
+55|B|Chủ nhà bước ra hiên, đứng ngóng theo bóng hai anh lính!
+56|A|@, Sĩ Đen còn lại lên giữa.
+56|B|Người hầu cuối cùng khoác áo giáp, bước ra giữa cửa!
+57|A|@, anh lính thứ nhất rẽ vào, đứng ngay trước mặt Sĩ Đen.
+57|B|Anh dừng lại trước hiên, đặt giáo xuống, gõ nhẹ vào cột nhà!
+58|A|@, Đen đẩy Tốt giữa.
+58|B|Bên này cũng cho một người lên đường, hơi muộn, nhưng đành vậy!
+59|A|@, anh lính thứ hai rẽ vào lộ bảy, theo chân anh thứ nhất.
+59|B|Anh em đi trước đi sau, dấu giày sau đè lên dấu giày trước!
+60|C|@, chiếu! Xe Đen lao xuống đáy, mũi đao xé gió hỏi vua Đỏ!
+60|A|Vua Đỏ đứng ở hàng đáy trống, có hai cách để tránh.
+61|A|Vua Rời Trướng Cũ! @, vua Đỏ bước lên một bậc.
+>61|e2g0 g2c2|Nếu Đỏ lấy Tượng mà đỡ, đi Tượng 5 thoái 3.|Đen đáp Pháo 7 bình 3, đổi góc bắn, và thế trận lật ngược.|Ván thật, vua tự bước lên, con voi giữa nhà vẫn ở nguyên chỗ.
+61|B|Đao tới nơi thì ghế đã trống, chủ nhà đứng trên thềm!
+62|C|Hồi Đao Tái Kích! @, chiếu! Xe Đen lùi một ô, lưỡi đao lại vung tiếp!
+62|A|Đuổi một nhát chưa trúng thì đuổi hai, Đen cần từng nhịp một.
+63|A|@, vua Đỏ lại bước xuống.
+>63|f1f2 h1h2|Nếu vua ham trèo cao, đi Tướng 4 tiến 1.|Đen đáp Xe 8 thoái 1, áp sát ngay hàng ấy, và hai bên thành ngang nhau.|Ván thật, vua xuống một bậc, nhẹ như người đi dạo.
+63|B|Lên một bậc, xuống một bậc, lão vương coi đao như gió!
+64|A|@, Đen quay sang đẩy Tốt lộ bảy, mở cuộc chạy đua.
+64|A|Bây giờ bên nào cũng có lính lên đường, chỉ khác là Đỏ đi trước mấy bước.
+64|B|Đao đen thu về, nhường đường cho người lính chạy bộ!
+65|A|@, anh lính thứ hai tiến tiếp.
+65|B|Mặc ai gõ cửa nhà mình, hai anh cứ cắm cúi mà đi!
+65|A|Tốt lên hàng này là chỉ còn cách cung vua hai bước chân.
+66|A|@, Tốt Đen cũng tiến, xuống ngang hàng Tốt Đỏ.
+66|B|Người lính đen chạy gấp, thở phì phò phía bên kia bàn cờ!
+66|A|Tốt Đen ăn được con Tốt biên hay Tốt giữa, thì Đỏ mới phải lo.
+67|A|@! Pháo Đỏ lùi một ô, về đúng hàng con Tốt ấy.
+67|A|Giữa Pháo và Tốt Đen có con Tốt giữa làm ngòi, bắn lúc nào cũng được.
+67|B|Súng lùi một bước, nòng quay ngang, chờ người chạy vội!
+68|A|@, chiếu! Xe Đen lại xuống đáy gọi vua.
+68|B|Lại tiếng gõ cửa quen tai, vua nghe mãi cũng thành nhàm!
+69|A|@, vua Đỏ lại lên thềm.
+>69|e2g0 h0g0|Nếu Đỏ lại nghĩ tới con voi, đi Tượng 5 thoái 3.|Đen đáp Xe 8 bình 7, ăn luôn Tượng mà vẫn chiếu, Đỏ thua chắc.|Ván thật, vua đi đúng con đường cũ, không sai một bước.
+69|B|Vẫn bậc thềm ấy, vẫn đôi dép ấy, vua lại bước lên!
+70|A|@, Xe Đen lùi về giữ Tốt, và buông mất thế quấy vua.
+>70|h0h1 f1f0|Nên đi Xe 8 thoái 1, cứ chiếu cho vua Đỏ không rảnh.|Đỏ đáp Tướng 4 thoái 1, Đỏ hơn, nhưng chưa rảnh tay làm gì.|Ván thật, Đen dừng tay trước, và hai anh lính chỉ chờ có thế.
+70|B|Quý vị cầm Đỏ. Anh lính đang đứng trước hiên, trước mặt là người gác cửa, làm gì?
+71|C|@! Anh lính thứ nhất vung giáo, người gác cửa ngã ngang bậc thềm!
+71|A|Đen còn 1 sĩ, 2 tượng, và con Tốt Đỏ đã đứng trong cung.
+71|B|Từ một xóm nghèo bên sông, anh đã đứng trong nhà vua!
+72|A|@, Pháo Đen dạt ra biên.
+>72|e8d7 f6f9|Phải đi Sĩ 5 tiến 4, bắt ngay anh lính vừa vào.|Đỏ đáp Xe 4 tiến 3, chiếu vua, Đỏ hơn mà trận còn dài.|Ván thật, Đen để yên con Tốt ấy, và nó đi tiếp.
+72|B|Giặc đã vào tới nhà, mà người còn kéo súng ra vườn!
+73|C|@! Pháo Đỏ khai hỏa, người lính đen đang chạy gục giữa đường!
+>73|f6f2 e8d7|Nếu Đỏ rút Xe về giữ nhà, đi Xe 4 thoái 4.|Đen đáp Sĩ 5 tiến 4, bắt được anh lính, phần hơn vơi đi quá nửa.|Ván thật, Đỏ chấp nhận mất Pháo, để anh lính được sống.
+73|A|Đen còn 2 tốt, và khẩu Pháo Đỏ biết rõ mình không về nữa.
+74|C|@! Xe Đen chém xuống, khẩu súng cuối cùng của Đỏ vỡ đôi!
+74|A|Đỏ chỉ còn 1 xe với 4 tốt, Đen còn 1 xe, 1 pháo, 2 tốt.
+74|B|Đếm quân thì Đỏ thiếu, mà nhìn vào cung Đen thì lạnh gáy!
+74|A|Đây là chỗ hay nhất trận, mất Pháo mà thế lại càng sáng.
+75|A|@! Anh lính thứ nhất bước sâu thêm, đứng ngang vai Sĩ Đen.
+75|B|Anh không ngoảnh lại nhìn khẩu súng, chỉ lau mắt rồi đi!
+76|A|@, Xe Đen lùi vội về giữ nhà.
+76|B|Đao chạy ngược về, nghe tiếng giày lính vang trong nhà mình!
+>76|g3g8 c6c7|Nếu Đen lùi sâu hơn, đi Xe 7 thoái 5.|Đỏ đáp Tốt 7 tiến 1, anh thứ hai cũng tới hiên, Đen càng ngặt.|Ván thật, Xe Đen đứng ngang hàng Tượng, còn che được đôi chút.
+77|A|@, anh lính thứ hai cũng tới nơi.
+77|A|Hai Tốt, một Xe, vây lấy một vua, một Sĩ, hai Tượng.
+77|B|Người đi sau tới hiên, thấy anh mình đứng bên trong vẫy tay!
+78|A|@, Pháo Đen sang lộ tám, định quay về.
+78|B|Quý vị cầm Đỏ. Anh thứ nhất đứng cạnh Sĩ, cạnh vua, bước nào đáng giá nhất?
+78|A|Pháo mà về được hàng đáy, thì may ra mới cản nổi hai con Tốt.
+79|C|Tốt Lấn Giữa Cung! @, chiếu! Anh lính bước vào chính giữa, đẩy ngã người hầu cuối cùng!
+79|A|Đen hết Sĩ, và vua phải tự mình ra tay.
+80|C|@! Vua Đen rút gươm, anh lính thứ nhất ngã xuống ngay trước ngai!
+80|A|Đỏ còn 3 tốt, một con Tốt đổi lấy cả hai Sĩ, thật quá rẻ.
+80|B|Đi hết một đời, chỉ để mở cho người sau một cánh cửa!
+81|C|@, chiếu! Xe Đỏ theo cánh cửa ấy ập vào!
+81|B|Thanh kiếm im lặng nãy giờ, bây giờ mới lên tiếng!
+82|A|@, vua Đen lùi về đáy, quanh mình không còn ai.
+82|B|Ghế sau lưng là tường, trước mặt là mũi kiếm!
+83|A|@, anh lính thứ hai bước tiếp vào hàng trong.
+83|B|Anh nhặt cây giáo của người đi trước, rồi đi nốt đoạn đường còn lại!
+84|A|@! Pháo Đen lùi về che, một nước cầm cự.
+84|B|Người pháo thủ già ôm súng chạy về, đứng dang tay trước mũi kiếm!
+>84|g7g1 f1f0|Nếu Đen lao xuống chiếu, đi Xe 7 tiến 6.|Đỏ đáp Tướng 4 thoái 1, và Đen không còn đòn nào nữa.|Ván thật, Pháo Đen lấy thân mình chắn đường kiếm.
+85|C|@! Xe Đỏ không khách sáo, khẩu Pháo cuối cùng của Đen tan tành!
+85|A|Đen chỉ còn 1 xe, 2 tốt, 2 tượng.
+86|C|@, chiếu! Xe Đen vớt vát một nhát từ xa!
+86|B|Đường cùng, đao đen vẫn còn dám ra đòn!
+>86|e7c5 h8f8|Nếu Đen chạy Tượng, đi Tượng 5 tiến 3.|Đỏ đáp Xe 2 bình 4, khóa chặt bên sườn cung, xong rất nhanh.|Ván thật, Đen chiếu trước, mong vua Đỏ đi lạc một bước.
+87|A|@, Sĩ Đỏ bước ra đỡ, gọn gàng.
+87|B|Người hầu già giơ tay áo, gạt lưỡi đao sang một bên!
+88|A|@, vua Đen chạy sang sườn.
+88|B|Vua đen lần theo vách tường, tìm một khe cửa!
+89|A|@, Xe Đỏ dạt sang, đứng kề anh lính thứ hai.
+89|A|Xe với Tốt đứng sát nhau, một hàng ngang chắn kín lối về.
+89|B|Kiếm khách với anh lính đứng cạnh nhau, nhà này coi như đã đổi chủ!
+90|C|Xuyên Sông Bạt Vệ! @, chiếu! Xe Đen chém nốt một Sĩ Đỏ, nhát đao cuối cùng của trận!
+91|A|@, vua Đỏ bước về giữa, và Từ Thiên Hồng dừng cờ ở hiệp 46.
+91|A|Hồ Vinh Hoa thắng, dù suốt chặng cuối bên Đỏ không còn khẩu Pháo nào.
+91|B|Đao kiếm gãy đầy sân, người bước vào cung vua lại là một anh lính đi bộ!
