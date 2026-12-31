@@ -3,7 +3,7 @@
  "source": "history/KH111",
  "history": "KH111",
  "brand": "Kỳ Đài Phong Vân",
- "title": "Kiếm Hiệp Kỳ Đài",
+ "title": "Đi giữa mưa tên",
  "opening": "",
  "seconds": [
   900,
@@ -11,9 +11,186 @@
  ],
  "whole_film": true,
  "chapters": {
-  "0": "Ván cờ có thật"
+  "0": "Chiều cuối năm",
+  "1": "Phi Tượng ra quân",
+  "9": "Tốt chạm bên sông",
+  "16": "Bốn Xe rời đài",
+  "30": "Mã Pháo dàn lại",
+  "40": "Pháo Đỏ vào sâu",
+  "50": "Mũi tên đầu tiên",
+  "58": "Kỵ xạ áp sát",
+  "67": "Tốt già lên dốc",
+  "75": "Pháo đổi Pháo",
+  "84": "Mưa tên trút xuống",
+  "94": "Một nhịp chậm",
+  "100": "Hai Sĩ ngã xuống",
+  "113": "Trời hửng nắng",
+  "119": "Bước cuối của Tốt"
  },
- "windows": [],
- "pauses": {},
- "branches": {}
+ "windows": [
+  [
+   24,
+   29
+  ],
+  [
+   75,
+   78
+  ],
+  [
+   84,
+   88
+  ],
+  [
+   96,
+   100
+  ],
+  [
+   108,
+   112
+  ],
+  [
+   119,
+   123
+  ]
+ ],
+ "pauses": {
+  "42": 8,
+  "94": 8,
+  "114": 8,
+  "122": 9
+ },
+ "branches": {
+  "25": {
+   "line": [
+    "b2d2",
+    "f1h1"
+   ],
+   "text": [
+    "Nếu Đỏ quên ăn lại, đi Pháo 8 bình 6.",
+    "Đen đáp Xe 6 bình 8, chạy thoát rồi dọa luôn con Mã, và Đỏ thua đứt."
+   ],
+   "back": "Ván thật, Mã ăn Xe, hai bên lại đều."
+  },
+  "29": {
+   "line": [
+    "f1d2",
+    "f4f5"
+   ],
+   "text": [
+    "Nếu Đỏ ham nhảy con Mã kia, đi Mã 4 tiến 6.",
+    "Đen đáp Xe 6 thoái 1, rút êm, và Đỏ thiếu hẳn một chiếc Xe."
+   ],
+   "back": "Ván thật, Mã Đỏ quay lại ăn, sòng phẳng."
+  },
+  "35": {
+   "line": [
+    "f4e6",
+    "g7f5"
+   ],
+   "text": [
+    "Nên đi Mã trước tiến 5, ngựa nhảy thẳng vào giữa.",
+    "Đen đáp Mã 7 tiến 6, cũng nhảy ra đỡ, mà Đỏ giữ phần hơn rõ hơn."
+   ],
+   "back": "Ván thật, Đỏ đẩy con Tốt, con Tốt này về sau mới lên tiếng."
+  },
+  "43": {
+   "line": [
+    "f1h2",
+    "f9f6"
+   ],
+   "text": [
+    "Nên đi Mã 4 tiến 2, ra cánh phải đang vắng.",
+    "Đen đáp Pháo 6 tiến 3, đuổi Pháo Đỏ, mà Đỏ vẫn hơn khá rõ."
+   ],
+   "back": "Ván thật, ngựa sang trái, phần hơn mỏng đi."
+  },
+  "74": {
+   "line": [
+    "i3i0",
+    "e0e1"
+   ],
+   "text": [
+    "Bắn luôn Pháo 9 tiến 3 thì gắt hơn, chiếu từ góc bể.",
+    "Đỏ đáp Tướng 5 tiến 1, vua phải bước ra, và Đen gỡ gần hòa."
+   ],
+   "back": "Ván thật, Đen chọn đổi quân trước."
+  },
+  "76": {
+   "line": [
+    "i3i0",
+    "h4h0"
+   ],
+   "text": [
+    "Nếu Đen vội bắn trước, đi Pháo 9 tiến 3.",
+    "Đỏ đáp Pháo sau thoái 4, về đỡ ngay tại góc, và Đen mất trắng một Pháo."
+   ],
+   "back": "Ván thật, Mã Đen ăn lại cho đủ."
+  },
+  "89": {
+   "line": [
+    "h5h1",
+    "g3h1"
+   ],
+   "text": [
+    "Nếu Đỏ gọi Pháo về đỡ, đi Pháo 2 thoái 4.",
+    "Đen đáp Mã 7 tiến 8, ăn luôn khẩu Pháo ấy, và Đỏ sụp đổ."
+   ],
+   "back": "Ván thật, vua tự né, không nhờ ai."
+  },
+  "94": {
+   "line": [
+    "f1d2",
+    "e0d0"
+   ],
+   "text": [
+    "Nên đi Mã 6 thoái 4, chiếu tiếp cho liền tay.",
+    "Đỏ đáp Tướng 5 bình 6, và hai bên gần như ngang nhau."
+   ],
+   "back": "Ván thật, Đen gọi thêm ngựa, mưa tên ngớt đúng một nhịp."
+  },
+  "95": {
+   "line": [
+    "h5e5",
+    "c9e7"
+   ],
+   "text": [
+    "Đi Pháo 2 bình 5 thì khéo hơn, chiếu một tiếng lấy nhịp.",
+    "Đen đáp Tượng sau tiến 5, phải lo đỡ, và Đỏ giữ được thế trên."
+   ],
+   "back": "Ván thật, ngựa đi rồi, vua Đỏ lại một mình trong mưa."
+  },
+  "106": {
+   "line": [
+    "f2d3",
+    "e1d1"
+   ],
+   "text": [
+    "Đi Mã 6 thoái 4 thì khó đỡ hơn, chiếu từ phía trước mặt.",
+    "Đỏ đáp Tướng 5 bình 6, vẫn sống, nhưng Đen còn giữ được thế đánh."
+   ],
+   "back": "Ván thật, cùng một đường tên, bắn mãi thì người ta quen."
+  },
+  "111": {
+   "line": [
+    "f0e1",
+    "h1f0"
+   ],
+   "text": [
+    "Nếu Đỏ lấy Sĩ mà đỡ, đi Sĩ 4 tiến 5.",
+    "Đen đáp Mã 8 tiến 6, ngựa vào đúng chỗ Sĩ vừa đi, và Đỏ hết đường chạy."
+   ],
+   "back": "Ván thật, một ô đất phân chia sống chết."
+  },
+  "112": {
+   "line": [
+    "i0g0",
+    "d1d2"
+   ],
+   "text": [
+    "Nếu Đen dời Pháo mà chiếu, đi Pháo 9 bình 7.",
+    "Đỏ đáp Tướng 6 tiến 1, vua leo lên cao, và Đen hết tên để bắn."
+   ],
+   "back": "Ván thật, Đen ăn nốt con Sĩ."
+  }
+ }
 }
