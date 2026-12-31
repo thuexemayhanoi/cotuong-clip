@@ -37,8 +37,8 @@ Dấu XQW1: dùng sổ đăng ký chung trên Drive của chủ kênh, đợt n�
 | 18 | 17/1/2027 | KH062 | Hứa Ngân Xuyên dùng Bình Phong Mã hạ Liễu Đại Hoa năm 2009 · Cờ tướng hay | Đã hẹn, `OzMdTQqpcPI` |
 | 19 | 18/1/2027 | KH041 | Cờ tướng tàn cuộc: Lữ Khâm vs Hứa Ngân Xuyên 1999, bên Đỏ thắng ở hiệp 50 | Đã hẹn, `hVHj0Kehlfk` |
 | 20 | 19/1/2027 | KH059 | Cờ tướng tàn cuộc: Liễu Đại Hoa hạ Hồ Vinh Hoa ở hiệp 54, năm 1985 | Đã hẹn, `d286oBX3-Lg` |
-| 21 | 20/1/2027 | KH015 | Pháo đầu Mã đội: Liễu Đại Hoa vs Dương Quan Lân 1983, bên Đỏ thắng · Cờ tướng hay | Có gói SEO |
-| 22 | 21/1/2027 | KH075 | Cờ tướng tàn cuộc: Hồ Vinh Hoa vs Liễu Đại Hoa 1983, bên Đen thắng ở hiệp 60 | Có gói SEO |
+| 21 | 20/1/2027 | KH015 | Pháo đầu Mã đội: Liễu Đại Hoa vs Dương Quan Lân 1983, bên Đỏ thắng · Cờ tướng hay | Đã hẹn, `GVYRug9I4oQ` |
+| 22 | 21/1/2027 | KH075 | Cờ tướng tàn cuộc: Hồ Vinh Hoa vs Liễu Đại Hoa 1983, bên Đen thắng ở hiệp 60 | Đã hẹn, `6s_kYVKj57k` |
 | 23 | 22/1/2027 | KH116 | Bình Phong Mã, đi hậu vẫn thắng: Triệu Quốc Vinh vs Hồ Vinh Hoa 1990 · Cờ tướng hay | Đã viết lời |
 | 24 | 23/1/2027 | KH137 | Cờ tướng tàn cuộc: Hứa Ngân Xuyên vs Hồ Vinh Hoa 2000, bên Đỏ thắng ở hiệp 50 | Đã viết lời |
 | 25 | 24/1/2027 | KH151 | Cờ tướng hay: Từ Thiên Hồng hạ Kỳ Tiên Hồ Vinh Hoa, 1994 | Đã viết lời |
