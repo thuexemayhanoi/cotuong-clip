@@ -1,0 +1,239 @@
+0|A|Đây là ván đấu có thật năm 1980, Lữ Khâm gặp Lý Lai Quần ở giải cá nhân toàn quốc.
+0|B|Một ngày gió lớn, gã đao khách biệt danh Cuồng Phong bước vào làng chài ven biển!
+0|A|Lữ Khâm cầm quân Đỏ đi trước, Lý Lai Quần cầm quân Đen.
+0|B|Quý vị cứ để mắt tới chiếc Xe Đen bên phải, đao gã quét tới đâu là gió cuốn tới đó!
+1|A|Pháo 2 bình 5, Pháo Đỏ vào giữa.
+1|A|Về sau, cả hai người đều lên ngôi vô địch cá nhân toàn quốc.
+1|B|Khẩu thần công của làng được đẩy ra giữa bến, nòng quay ra biển!
+2|A|Mã 8 tiến 7, Mã Đen ra giữ.
+2|B|Ngoài khơi có tiếng vó, một con ngựa đen cưỡi sóng mà vào!
+3|A|Mã 2 tiến 3, Mã Đỏ cũng ra.
+3|B|Con ngựa hồng của làng hí vang, dậm chân trên cát ướt!
+3|A|Khai cuộc quen thuộc, hai bên chưa có gì phải tranh cãi.
+4|A|Xe 9 bình 8, Xe Đen ra trước.
+4|B|Cuồng Phong nhảy xuống khỏi mũi thuyền, áo choàng bay phần phật!
+5|A|Xe 1 bình 2, Xe Đỏ ra đối mặt.
+5|B|Kiếm khách giữ làng bước tới, mũi kiếm cắm xuống cát!
+5|A|Hai Xe cùng cột, ai rời ra trước là người kia được đường.
+6|A|Mã 2 tiến 3, Mã Đen thứ hai ra, thành Bình Phong Mã.
+6|A|Đẩy Tốt lộ bảy trước cũng tương đương, đằng nào rồi cũng phải đi.
+6|B|Thêm một con ngựa đen nữa lội lên bờ, lắc nước khỏi bờm!
+7|A|Tốt 7 tiến 1, Đỏ đẩy Tốt lộ bảy.
+7|A|Đẩy Tốt bên kia thì sắc hơn, đi bên này là mở đường cho con Mã trái.
+7|B|Chiếc thuyền thúng đầu tiên bị sóng đẩy ra khỏi bến!
+8|A|Tốt 7 tiến 1, Đen cũng đẩy Tốt lộ bảy.
+8|B|Phía áo đen cũng đẩy một chiếc thuyền nhỏ ra đón sóng!
+9|A|Xe 2 tiến 6, Xe Đỏ qua sông.
+9|A|Xe đứng ngay hàng Tốt Đen, ép chặt cánh phải của đối phương.
+9|B|Kiếm khách lội qua lạch nước, tới tận mạn thuyền áo đen!
+10|A|Pháo 8 bình 9, Pháo Đen dạt ra biên, mời đổi Xe.
+10|B|Cuồng Phong khoanh tay, nhếch mép mời người kia ra chiêu!
+10|A|Đỏ mà đổi thì mất công Xe đi đường xa, nên thường là tránh.
+11|A|Xe 2 bình 3, Xe Đỏ tránh sang ngắm Mã.
+11|B|Kiếm khách không thèm nhìn, gươm chỉ sang con ngựa đen bên cạnh!
+12|A|Pháo 9 thoái 1, Pháo Đen lùi một ô, chuẩn bị chạy ngang.
+12|B|Quả cầu sấm lăn ra đuôi thuyền, ì ầm như trời sắp mưa!
+13|A|Mã 8 tiến 7, Mã Đỏ thứ hai ra quân.
+13|B|Con ngựa hồng nhỏ hơn cũng được thả khỏi chuồng!
+13|A|Đủ hai con Mã rồi, Đỏ bắt đầu tính chuyện qua sông.
+14|A|Sĩ 4 tiến 5, Sĩ Đen lên giữa.
+14|B|Người áo đen buộc chặt dây buồm, cả con thuyền đứng vững hẳn!
+15|A|Mã 7 tiến 6, Mã Đỏ nhảy lên bờ sông.
+15|A|Cho Pháo dạt ra biên trước thì giữ được nhiều phần hơn, Mã lên sớm là hơi vội.
+15|B|Ngựa hồng nhỏ phi dọc mép nước, bọt sóng trắng xóa sau lưng!
+16|A|Pháo 9 bình 7, Pháo Đen chạy ngang, nấp sau Mã mà ngắm Xe.
+16|B|Quả cầu sấm trườn tới sau lưng con ngựa đen, nhắm thẳng kiếm khách!
+17|A|Xe 3 bình 4! Xe Đỏ tránh sang cột bốn.
+17|B|Kiếm khách nghe tiếng ì ầm, xoay người né sang mạn bên kia!
+17|A|Từ đây chiếc Xe này đóng đô luôn trên đất Đen.
+18|A|Tượng 3 tiến 5, Tượng Đen lên giữa.
+18|A|Cho Xe lên đuổi Mã ngay thì hay hơn, lên Tượng là cho Đỏ thêm một nhịp.
+18|B|Một tấm ván chắn sóng dựng lên trước mũi thuyền!
+19|A|Pháo 8 bình 6, Pháo Đỏ trái đứng sau lưng Mã.
+19|B|Khẩu thần công thứ hai kê ngay sau đuôi ngựa hồng nhỏ!
+20|A|Xe 8 tiến 5, Xe Đen lên bờ sông, ngắm Mã Đỏ.
+20|A|Lùi khẩu Pháo còn lại về thì chắc hơn, nhưng gã đao khách không quen đứng chờ.
+20|B|Cuồng Phong rút đao, một luồng gió quét ngang mặt nước!
+21|A|Tốt 3 tiến 1, Đỏ đẩy Tốt lộ ba chặn ngang.
+21|A|Cho Xe góc ra trước thì hơn rõ, con Tốt này lên là để bị ăn.
+21|B|Một chiếc thuyền thúng liều mạng chèo ra chắn gió!
+21|B|Người chèo thuyền thúng nhắm tịt mắt, gió đã rít bên tai!
+22|A|Xe 8 bình 7, Xe Đen ăn luôn Tốt.
+22|A|Đỏ còn 4 tốt, Xe ăn xong lại ngắm con Mã phía dưới.
+22|B|Gió giật một cái, chiếc thuyền thúng lộn mấy vòng rồi mất hút!
+23|A|Mã 3 tiến 4, Mã Đỏ bên phải lên sông, đứng cạnh Xe Đen.
+23|A|Hai con Mã Đỏ cùng đứng một hàng giữa sông, đẹp mà hơi chông chênh.
+23|B|Hai con ngựa hồng đứng song song trên bãi cát, bờm tung ngược!
+24|A|Pháo 2 tiến 3! Pháo Đen xuống sông, mượn con Tốt Đỏ làm ngòi.
+24|B|Quả cầu sấm thứ hai lăn sát mặt nước, chớp lóe bên trong vỏ!
+24|A|Cứ mượn quân của người ta mà bắn, Pháo Đen đi rất khéo.
+25|A|Tượng 3 tiến 1, Tượng Đỏ ra biên đuổi Xe.
+25|B|Trai làng vác cột chòi lá chạy ra mép biển, chắn trước ngọn gió!
+26|A|Xe 7 bình 8, Xe Đen dạt sang bên.
+26|A|Lùi xuống thêm một ô thì dai hơn, dạt sang đây là cho Đỏ mở đường Pháo.
+26|B|Cuồng Phong né sang bên, vạt áo quét một vệt dài trên cát!
+27|A|Pháo 5 bình 3! Pháo Đỏ giữa sang cột ba, ngắm Mã.
+27|B|Khẩu thần công quay nòng, nhắm vào con ngựa đen đầu đàn!
+27|A|Con Tốt Đen đứng giữa đường vô tình thành cái ngòi.
+28|A|Mã 7 tiến 8, Mã Đen nhảy tránh, để lộ khẩu Pháo phía sau.
+28|B|Ngựa đen vọt đi như tên bắn, sau lưng chỉ còn quả cầu sấm!
+29|C|Pháo 3 tiến 6! Thần công gầm lên, quả cầu sấm nổ tung ngay đuôi thuyền!
+29|A|Đen còn 1 pháo, nhưng khẩu còn lại đã kịp ngắm Mã Đỏ.
+29|B|Khói trắng phủ kín mặt biển, sóng vỗ ầm ầm vào mạn thuyền!
+30|C|Pháo 2 bình 4! Quả cầu sấm thứ hai bật khỏi mặt nước, ngựa hồng nhỏ ngã xuống bãi cát!
+30|A|Đỏ còn 1 mã, hai bên đổi quân nhanh tới mức không kịp thở.
+31|A|Mã 4 tiến 6, con Mã còn lại nhảy lên, ngắm Mã Đen.
+31|B|Ngựa hồng lớn nổi giận, phóng thẳng lên sàn thuyền áo đen!
+31|A|Mã Đỏ vào đây vừa ngắm Mã, vừa ngắm cả Tượng giữa.
+32|C|Pháo 4 tiến 4! Quả cầu sấm nảy qua khẩu thần công, đánh bật một trai làng khỏi cửa nhà trưởng làng!
+32|A|Đỏ còn 1 sĩ, Pháo Đen lao vào sát bên vua.
+33|C|Ngự Giá Thu Pháo! Tướng 5 bình 6! Trưởng làng áo đỏ vung lưới, trùm kín quả cầu sấm cuối cùng!
+33|A|Đen hết pháo, nhưng vua Đỏ đã rời khỏi chỗ ngồi.
+33|B|Quả cầu xì khói trong lưới, trưởng làng dập mãi mới tắt!
+34|A|Xe 8 bình 4! Xe Đen chạy ngang, kẹp cả Mã lẫn Pháo Đỏ.
+34|A|Một chiếc Xe ngắm trên ngắm dưới, dưới nữa là vua Đỏ.
+34|B|Cuồng Phong xoay đao trên đầu, gió cuốn thành vòi giữa làng!
+35|C|Mã 6 tiến 7! Ngựa hồng đá hậu một cú, con ngựa đen trên sàn thuyền rơi tõm xuống biển!
+35|A|Đen còn 1 mã, giá cho Mã nhảy lên bên trái thì Đỏ còn giữ được phần hơn.
+36|C|Xe 4 tiến 2, chiếu! Đao gió bổ thẳng xuống, khẩu thần công thứ hai lật ngửa bánh lên trời!
+36|A|Đỏ còn 1 pháo, gió đã thổi tới tận thềm nhà trưởng làng.
+36|B|Bánh xe thần công quay tít trên không, kêu kẽo kẹt!
+37|A|Tướng 6 bình 5, vua Đỏ quay vào giữa.
+37|B|Trưởng làng chạy vào giữa nhà, tay còn cầm mảnh lưới cháy!
+38|A|Xe 1 tiến 2, Xe Đen góc trái giờ mới ra, ngắm Mã.
+38|B|Sư đệ của Cuồng Phong mở chiếc quạt sắt, bước xuống khỏi thuyền!
+38|A|Quý vị cầm Đỏ. Mã đang bị ngắm, nên ăn Sĩ ở giữa hay ăn Tốt giữa?
+38|A|Đen giờ mới có đủ hai Xe, mà Đỏ thì vẫn chỉ có một chiếc ra trận.
+39|C|Mã 7 thoái 5! Ngựa hồng nhảy lánh sang bên, tiện vó đạp tan một chiếc thuyền nhỏ áo đen!
+39|A|Đen còn 4 tốt, tiếc là ăn Sĩ thì mới giữ được thế cân.
+40|A|Xe 1 bình 4, hai Xe Đen dồn vào một cột.
+40|A|Đẩy Tốt lộ bảy cũng tốt, mà dồn Xe thế này thì đe chiếu hết ngay ở đáy.
+40|B|Gã cầm đao đứng trước, gã cầm quạt đứng sau, gió mạnh gấp đôi!
+40|B|Cát bay mù trời, cả làng phải lấy nón che mặt!
+41|A|Sĩ 4 tiến 5! Sĩ Đỏ lên giữa đỡ kịp.
+41|B|Trai làng còn lại lao ra ôm cột cửa, tóc dựng ngược vì gió!
+42|A|Quét Ngà Qua Sông! Xe trước bình 9! Xe Đen quét ngang ăn Tượng biên.
+42|A|Đỏ còn 1 tượng, Xe Đen đi ăn mà vẫn giữ được thế ép.
+42|B|Một nhát đao gió, chòi canh ngoài mép biển bay lên như chiếc lá!
+43|A|Xe 9 bình 8, Xe Đỏ trái giờ mới ra quân.
+43|A|Lên hẳn hai ô thì chặn được Xe Đen, ra thế này là lỡ mất một nhịp quý.
+43|B|Ngư phủ vác mái chèo sắt mở cửa lều, bị gió đẩy lùi ba bước!
+44|A|Tốt 7 tiến 1, Tốt Đen qua sông.
+44|A|Con Tốt Đen này chặn luôn đường xuống của khẩu Pháo Đỏ.
+44|B|Thuyền nhỏ áo đen lướt qua đầu sóng, tiến sát bờ!
+45|A|Pháo 3 thoái 3, Pháo Đỏ lùi về ba ô.
+45|A|Cho Xe lên hai ô thì chống đỡ tốt hơn, Pháo lùi về là hết đường chọi.
+45|B|Khẩu thần công cuối cùng lùi về mép nước, nòng run lên trong gió!
+46|C|Đao Biên Vọng Thành! Xe 9 tiến 2, chiếu! Cuồng Phong nhảy ra đầu gió, thổi thốc một luồng dọc hiên nhà trưởng làng!
+46|A|Bên phải vua Đỏ không còn quân nào che, cả hàng đáy trống trơn.
+47|A|Sĩ 5 thoái 4! Sĩ Đỏ lùi xuống đỡ.
+47|B|Trai làng nằm rạp xuống thềm, ngói bay vèo vèo trên đầu!
+47|A|Đỡ xong một nhịp, cánh phải vẫn chưa biết trông vào ai.
+48|C|Xe 9 thoái 3! Đao gió vòng về, hất tung chiếc thuyền thúng đậu cuối bến!
+48|A|Đỏ còn 3 tốt, cánh phải của làng giờ chẳng còn gì đứng vững.
+48|B|Mấy tấm lưới phơi trên sào cũng bay theo, treo lơ lửng trên ngọn dừa!
+49|A|Xe 8 tiến 3, Xe Đỏ trái lên hàng Tốt.
+49|B|Ngư phủ vác mái chèo sắt chạy tới, chống xuống cát mà giữ!
+49|A|Xe này đứng giữ hàng ngang, nhưng vướng con Tốt giữa của nhà mình.
+50|A|Xe 4 tiến 1, Xe Đen kia lên ép con Mã giữa.
+50|A|Kéo Tượng ra biên trước thì kín hơn, đi Xe là muốn khóa hẳn con Mã.
+50|B|Quạt sắt phẩy một cái, ngựa hồng đứng khựng giữa luồng gió!
+51|A|Tượng 7 tiến 5, Tượng Đỏ cuối cùng lên giữa.
+51|B|Người làng kéo chòi lá vào sát hiên, chèn đá xung quanh cho chắc!
+51|A|Tượng lên giữa để nối với Sĩ, che lại được một nửa căn nhà.
+52|A|Tượng 5 thoái 3, Tượng Đen lùi về góc, hớ một nhịp lớn.
+52|A|Tượng đi là hở hàng đáy bên trái, Xe Đỏ có đường chạy lên.
+52|A|Quý vị cầm Đỏ. Cơ hội hiếm hoi đây, nên cho quân nào lên?
+52|B|Tấm ván chắn sóng trôi ra xa, mũi thuyền áo đen hở một khoảng!
+53|A|Tốt 7 tiến 1, Đỏ đẩy Tốt sang sông, bỏ lỡ mất.
+53|B|Chiếc thuyền thúng chèo ngược gió, sóng đánh tới đâu trôi tới đó!
+54|A|Tượng 7 tiến 5! Tượng Đen góc kia lên giữa vá ngay chỗ hở.
+54|B|Một tấm ván khác được đóng vào ngay, búa nện chan chát!
+55|A|Tốt 7 bình 6, Tốt Đỏ sang ngang.
+55|A|Đi thẳng ăn Tốt Đen thì còn cầm cự được lâu hơn, sang ngang là chạm vào Xe Đen.
+55|B|Thuyền thúng quay ngang, dạt thẳng vào chỗ gã cầm quạt!
+56|C|Xe 4 tiến 1! Quạt sắt xòe ra quạt một nhát, chiếc thuyền thúng vỡ thành từng mảnh tre!
+56|A|Đỏ còn 2 tốt, chiếc Xe Đen thứ hai cũng bắt đầu biết ăn.
+57|A|Mã 5 tiến 7, Mã Đỏ rời giữa bàn, lại sai thêm.
+57|A|Cho Xe sang đuổi Mã Đen thì còn đỡ, Mã đi lên là bỏ mặc cả nhà phía sau.
+57|B|Ngựa hồng phi lên đồi, chạy ra khỏi vùng gió, cũng chạy ra khỏi trận!
+58|A|Xe 9 tiến 1! Xe Đen lùi một ô, ngắm Tượng giữa.
+58|B|Cuồng Phong hạ thấp đao, gió là là trên mặt cát!
+58|A|Tượng giữa mà mất thì nhà Đỏ không còn gì che gió.
+59|C|Tượng Tiến Bạt Cờ! Tượng 5 tiến 3! Chiếc chòi lá cuối cùng đổ ập xuống, đè nát một chiếc thuyền nhỏ áo đen!
+59|A|Đen còn 3 tốt, con Tượng này ăn xong thì đứng tận ngoài sông.
+60|A|Xe 9 bình 4, Xe Đen chạy vào cùng cột với Xe kia.
+60|B|Hai gã lại đứng thẳng hàng, gió hú lên như còi!
+60|A|Hai Xe chồng nhau trên một cột, y như thế trận lúc nãy.
+61|A|Sĩ 4 tiến 5, Sĩ Đỏ lại lên giữa.
+61|B|Trai làng lại ôm chặt cột cửa, hai chân bay lên khỏi đất!
+62|A|Xe trước bình 3, Xe Đen phía trước dạt sang tìm lối chiếu.
+62|B|Gió đang thổi từ trước mặt, bỗng vòng ra sau hông nhà!
+62|A|Quý vị cầm Đỏ. Tượng ở xa, Mã ở xa, nên gọi quân nào về trước?
+63|A|Tướng 5 bình 4, vua Đỏ bước sang bên.
+63|A|Gọi Tượng về giữa thì che được nhiều hơn, vua đi một mình là dễ bị đuổi.
+63|B|Trưởng làng mở cửa hông, định lẻn sang nhà bên!
+64|A|Xe 3 tiến 2, chiếu! Xe Đen lao xuống đáy.
+64|B|Một luồng gió tạt vào chân, trưởng làng phải bám lấy mái hiên!
+64|A|Vua vừa ra khỏi giữa là bị đuổi ngay.
+65|A|Tướng 4 tiến 1, vua Đỏ bước lên.
+65|B|Cửa hông bật tung, ông lại phải nhảy lên bậc trên!
+66|A|Xe 3 bình 8! Xe Đen chạy ngang cả đáy sang cánh phải.
+66|A|Đi một hơi từ bên này sang bên kia, chẳng còn ai cản.
+66|B|Cuồng Phong chạy vòng quanh nhà, gió xoáy thành hình trôn ốc!
+67|A|Tốt 5 tiến 1! Đỏ đẩy Tốt giữa để thông hàng ngang.
+67|B|Chiếc thuyền thúng giữa sân tự chèo tới, nhường lối cho người trong nhà chạy ra!
+68|A|Xe 8 thoái 1, chiếu! Xe Đen lùi một ô.
+68|B|Gió đổi chiều, tạt thẳng vào mặt từ phía biển!
+69|A|Tướng 4 thoái 1, vua Đỏ lùi xuống.
+69|B|Trưởng làng thụt vào nhà, cánh cửa đập rầm rầm!
+70|A|Sóng Kiếm Cuối Thành! Xe 8 tiến 1, chiếu! Xe Đen lại xuống đáy.
+70|A|Chiếu lên chiếu xuống, vua Đỏ không được đứng yên một nhịp.
+71|A|Tướng 4 tiến 1, vua Đỏ lại lên.
+71|B|Trong nhà cũng gió, ngoài hiên cũng gió, chẳng biết đứng đâu!
+71|A|Quý vị cầm Đen. Chiếu mãi chưa xong, có quân nào ăn được miễn phí không?
+72|C|Xe 4 bình 7! Quạt sắt chém ngang, khẩu thần công cuối cùng trượt dài xuống nước!
+72|A|Đỏ hết pháo, con Tượng ngoài sông cũng không giữ nổi nó.
+73|A|Xe 8 bình 6! Xe Đỏ trái sang giữ cột sáu.
+73|B|Ngư phủ cầm mái chèo sắt nhảy tới, chắn trước hiên!
+74|A|Xe 7 bình 4, Xe Đen quay sang đòi đổi.
+74|B|Gã cầm quạt xoay người lại, quạt sắt xòe đủ mười nan!
+75|A|Xe 4 thoái 3! Xe Đỏ kia lùi về giữ.
+75|B|Kiếm khách cũng chạy về, hai người dựa lưng vào nhau!
+76|C|Xe 4 tiến 2! Quạt sắt va vào mái chèo, ngư phủ bị thổi bay lên ngọn dừa!
+76|A|Đỏ còn 1 xe, may mà chiếc kia đứng sẵn để ăn lại.
+76|B|Mái chèo sắt cắm xuống cát, rung bần bật!
+77|C|Xe 4 bình 6! Kiếm khách lao tới, chiếc quạt sắt rách làm đôi, gã sư đệ rơi xuống biển!
+77|A|Đen còn 1 xe, đổi xong thì bên Đỏ càng ít người giữ nhà.
+77|B|Dưới nước chỉ còn chiếc quạt rách nổi lềnh bềnh!
+78|A|Xe 8 bình 7, Xe Đen dạt sang ngắm Tượng.
+78|B|Cuồng Phong đứng một mình giữa sân, gió vẫn không yếu đi chút nào!
+78|B|Gã nhìn quanh, còn mỗi một mái lá là chưa bay!
+79|A|Sĩ 5 tiến 6, Sĩ Đỏ chéo lên.
+79|B|Trai làng leo lên mái giữ mấy viên ngói còn sót!
+80|A|Xe 7 thoái 1, chiếu! Xe Đen lùi một ô.
+80|A|Chỉ còn một chiếc Xe mà nó vẫn đuổi vua không nghỉ.
+81|A|Tướng 4 thoái 1, vua Đỏ lùi xuống.
+81|B|Trưởng làng chui xuống gầm phản, gió vẫn lùa vào tận nơi!
+82|A|Đáy Thành Nhất Tuyến! Xe 7 tiến 1, chiếu! Xe Đen lại vào đáy.
+82|B|Đao gió gõ cửa sau, rồi lại gõ cửa trước!
+83|A|Tướng 4 tiến 1, vua Đỏ lại lên.
+83|B|Ông vừa ló đầu ra thì chiếc nón lá đã bay mất!
+84|C|Xe 7 thoái 4! Đao gió cuốn ngược lên, chiếc chòi lá xiêu vẹo tan thành rơm rạ!
+84|A|Đỏ hết tượng, gã đao khách này đã đi gần khắp làng.
+85|A|Mã 7 thoái 9, Mã Đỏ lùi ra biên ăn Tốt.
+85|A|Đen còn 2 tốt, nhưng Xe vào giữa giữ vua mới là việc gấp.
+85|A|Quý vị cầm Đen. Còn con Mã chờ từ lâu bên sông, gọi nó vào chưa?
+86|C|Mã 8 tiến 7, chiếu! Ngựa đen từ mép sóng phóng vào, cát bắn tung lên mặt trưởng làng!
+87|A|Tướng 4 bình 5, vua Đỏ bước vào giữa.
+87|B|Trưởng làng lảo đảo ra giữa sân, bốn phía đều là gió!
+87|A|Vua về giữa thì lại gặp đúng đường Xe Đen đang mở.
+88|C|Hoành Xa Ép Chính Môn! Xe 7 bình 5, chiếu! Đao gió quét qua sân, chiếc thuyền thúng giữa nhà lật úp!
+88|A|Đỏ còn 1 tốt, là con nằm tận ngoài biên bên trái.
+89|A|Tướng 5 bình 6, vua Đỏ dạt sang bên.
+89|B|Trưởng làng ngồi bệt xuống bãi cát, nhìn quanh chẳng còn mái nhà nào!
+90|A|Mã 7 thoái 6, Mã Đen lùi về lấy thế.
+90|A|Đỏ còn một Xe, một Mã, một Sĩ, mà vua thì đứng giữa trời.
+90|A|Lữ Khâm dừng cờ ở hiệp 45, Lý Lai Quần thắng.
+90|A|Riêng chiếc Xe Đen bên phải đã đi hơn hai chục nước, một mình ăn sáu quân.
+90|B|Cuồng Phong tra đao vào vỏ, gió ngừng thổi, mặt biển phẳng lặng như gương!
