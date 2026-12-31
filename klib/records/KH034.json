@@ -1,0 +1,132 @@
+{
+ "id": "KH034",
+ "red": {
+  "name": "Bốc Phượng Ba",
+  "zh": "卜凤波",
+  "team": "Liêu Ninh"
+ },
+ "black": {
+  "name": "Lữ Khâm",
+  "zh": "吕钦",
+  "team": "Quảng Đông"
+ },
+ "event": "Giải đồng đội toàn quốc 1986",
+ "event_zh": "1986年全国象棋团体赛",
+ "year": 1986,
+ "date": "1986-05-08",
+ "place": null,
+ "round": null,
+ "result": "0-1",
+ "moves": [
+  "h2e2",
+  "h9g7",
+  "g3g4",
+  "i9h9",
+  "h0g2",
+  "h7i7",
+  "b0c2",
+  "b7e7",
+  "a0b0",
+  "b9c7",
+  "c3c4",
+  "a9a8",
+  "i0i1",
+  "h9h5",
+  "i1f1",
+  "g6g5",
+  "f1f4",
+  "a8d8",
+  "b2a2",
+  "d8d1",
+  "c2d4",
+  "c6c5",
+  "c4c5",
+  "g5g4",
+  "f4g4",
+  "h5c5",
+  "f0e1",
+  "c5c4",
+  "g4g7",
+  "d1d4",
+  "g7g9",
+  "d4g4",
+  "g9g4",
+  "c4g4",
+  "b0b8",
+  "i7g7",
+  "b8g8",
+  "g4g3",
+  "a2b2",
+  "d9e8",
+  "e2c2",
+  "c7b5",
+  "g0e2",
+  "c9a7",
+  "b2b3",
+  "g3g5",
+  "c2b2",
+  "b5d4",
+  "b3b7",
+  "e8f7",
+  "b7f7",
+  "d4f3",
+  "f7f4",
+  "e6e5",
+  "i3i4",
+  "a7c5",
+  "a3a4",
+  "e7e6",
+  "b2c2",
+  "c5e7",
+  "e0f0",
+  "f9e8",
+  "f0e0",
+  "e6c6",
+  "g2h0",
+  "e5e4",
+  "e3e4",
+  "g5g0",
+  "e1f0",
+  "f3d2",
+  "e0e1",
+  "g0g1",
+  "f4f1",
+  "c6c8"
+ ],
+ "sources": [
+  {
+   "site": "dpxq.com",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván dpxq.com, bản sao trong qp-corpus, ván số 85904.",
+   "moves": "h2e2h9g7g3g4i9h9h0g2h7i7b0c2b7e7a0b0b9c7c3c4a9a8i0i1h9h5i1f1g6g5f1f4a8d8b2a2d8d1c2d4c6c5c4c5g5g4f4g4h5c5f0e1c5c4g4g7d1d4g7g9d4g4g9g4c4g4b0b8i7g7b8g8g4g3a2b2d9e8e2c2c7b5g0e2c9a7b2b3g3g5c2b2b5d4b3b7e8f7b7f7d4f3f7f4e6e5i3i4a7c5a3a4e7e6b2c2c5e7e0f0f9e8f0e0e6c6g2h0e5e4e3e4g5g0e1f0f3d2e0e1g0g1f4f1c6c8",
+   "ends_at": 74,
+   "result": "0-1"
+  },
+  {
+   "site": "wxf-xiangqi.org",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván Liên đoàn Cờ tướng Thế giới, bản sao trong qp-corpus và wukong-xiangqi (tệp 25502).",
+   "moves": "h2e2h9g7g3g4i9h9h0g2h7i7b0c2b7e7a0b0b9c7c3c4a9a8i0i1h9h5i1f1g6g5f1f4a8d8b2a2d8d1c2d4c6c5c4c5g5g4f4g4h5c5f0e1c5c4g4g7d1d4g7g9d4g4g9g4c4g4b0b8i7g7b8g8g4g3a2b2d9e8e2c2c7b5g0e2c9a7b2b3g3g5c2b2b5d4b3b7e8f7b7f7d4f3f7f4e6e5i3i4a7c5a3a4e7e6b2c2c5e7e0f0f9e8f0e0e6c6g2h0e5e4e3e4g5g0e1f0f3d2e0e1g0g1f4f1c6c8",
+   "ends_at": 74,
+   "result": "0-1"
+  }
+ ],
+ "context": [
+  {
+   "text": "Ván đấu ngày 8 tháng 5 năm 1986.",
+   "url": "https://github.com/zhengguozi/qp-corpus"
+  },
+  {
+   "text": "Lữ Khâm vô địch cá nhân toàn quốc các năm 1986, 1988, 1999, 2003 và 2004.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人锦标赛"
+  },
+  {
+   "text": "Lữ Khâm vô địch thế giới các năm 1990, 1995, 1997, 2001 và 2005.",
+   "url": "https://zh.wikipedia.org/wiki/世界象棋锦标赛"
+  }
+ ],
+ "notes": [
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Hai kho trùng từng nước; không loại trừ khả năng cùng một gốc xa."
+ ]
+}

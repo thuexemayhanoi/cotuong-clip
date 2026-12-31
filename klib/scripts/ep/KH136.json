@@ -1,0 +1,19 @@
+{
+ "code": "KH136",
+ "source": "history/KH136",
+ "history": "KH136",
+ "brand": "Kỳ Đài Phong Vân",
+ "title": "Kiếm Hiệp Kỳ Đài",
+ "opening": "",
+ "seconds": [
+  900,
+  1500
+ ],
+ "whole_film": true,
+ "chapters": {
+  "0": "Ván cờ có thật"
+ },
+ "windows": [],
+ "pauses": {},
+ "branches": {}
+}

@@ -1,0 +1,150 @@
+{
+ "id": "KH150",
+ "red": {
+  "name": "Triệu Quốc Vinh",
+  "zh": "赵国荣",
+  "team": "Hắc Long Giang"
+ },
+ "black": {
+  "name": "Hồ Vinh Hoa",
+  "zh": "胡荣华",
+  "team": "Thượng Hải"
+ },
+ "event": "Giải đồng đội toàn quốc 1983",
+ "event_zh": "1983年全国象棋团体赛",
+ "year": 1983,
+ "date": "1983-06-06",
+ "place": null,
+ "round": null,
+ "result": "0-1",
+ "moves": [
+  "h2e2",
+  "b9c7",
+  "h0g2",
+  "h7f7",
+  "i0h0",
+  "h9g7",
+  "b2d2",
+  "a9b9",
+  "b0c2",
+  "b7a7",
+  "c3c4",
+  "g9e7",
+  "c2d4",
+  "g6g5",
+  "h0h6",
+  "f9e8",
+  "a0a2",
+  "i9g9",
+  "d2c2",
+  "b9b5",
+  "c2c6",
+  "a6a5",
+  "a2c2",
+  "b5d5",
+  "h6h4",
+  "g7f5",
+  "d4f5",
+  "d5f5",
+  "h4d4",
+  "a7a3",
+  "c2c3",
+  "a3a4",
+  "c4c5",
+  "g5g4",
+  "g3g4",
+  "a4g4",
+  "g0i2",
+  "g4g3",
+  "c3c4",
+  "i6i5",
+  "e2a2",
+  "g9g5",
+  "c5b5",
+  "f5f2",
+  "c4c1",
+  "f2b2",
+  "b5a5",
+  "c7b9",
+  "a5a6",
+  "f7g7",
+  "d4h4",
+  "g5a5",
+  "h4h3",
+  "g3g5",
+  "g2h0",
+  "g5e5",
+  "f0e1",
+  "a5a6",
+  "c6c4",
+  "a6a3",
+  "c4g4",
+  "e5c5",
+  "g4e4",
+  "c5c3",
+  "h3h9",
+  "e8f9",
+  "h9h6",
+  "g7g1",
+  "e1f0",
+  "c3c0",
+  "c1c0",
+  "a3e3",
+  "f0e1",
+  "e3e4",
+  "a2a8",
+  "d9e8",
+  "c0c6",
+  "g1g3",
+  "h6f6",
+  "g3a3",
+  "c6a6",
+  "a3e3",
+  "e1f2",
+  "e3c3"
+ ],
+ "sources": [
+  {
+   "site": "dpxq.com",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván dpxq.com, bản sao trong qp-corpus, ván số 23657.",
+   "moves": "h2e2b9c7h0g2h7f7i0h0h9g7b2d2a9b9b0c2b7a7c3c4g9e7c2d4g6g5h0h6f9e8a0a2i9g9d2c2b9b5c2c6a6a5a2c2b5d5h6h4g7f5d4f5d5f5h4d4a7a3c2c3a3a4c4c5g5g4g3g4a4g4g0i2g4g3c3c4i6i5e2a2g9g5c5b5f5f2c4c1f2b2b5a5c7b9a5a6f7g7d4h4g5a5h4h3g3g5g2h0g5e5f0e1a5a6c6c4a6a3c4g4e5c5g4e4c5c3h3h9e8f9h9h6g7g1e1f0c3c0c1c0a3e3f0e1e3e4a2a8d9e8c0c6g1g3h6f6g3a3c6a6a3e3e1f2e3c3",
+   "ends_at": 84,
+   "result": "0-1"
+  },
+  {
+   "site": "wxf-xiangqi.org",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván Liên đoàn Cờ tướng Thế giới, bản sao trong qp-corpus và wukong-xiangqi (tệp 1802).",
+   "moves": "h2e2b9c7h0g2h7f7i0h0h9g7b2d2a9b9b0c2b7a7c3c4g9e7c2d4g6g5h0h6f9e8a0a2i9g9d2c2b9b5c2c6a6a5a2c2b5d5h6h4g7f5d4f5d5f5h4d4a7a3c2c3a3a4c4c5g5g4g3g4a4g4g0i2g4g3c3c4i6i5e2a2g9g5c5b5f5f2c4c1f2b2b5a5c7b9a5a6f7g7d4h4g5a5h4h3g3g5g2h0g5e5f0e1a5a6c6c4a6a3c4g4e5c5g4e4c5c3h3h9e8f9h9h6g7g1e1f0c3c0c1c0a3e3f0e1e3e4a2a8d9e8c0c6g1g3h6f6g3a3c6a6a3e3e1f2e3c3",
+   "ends_at": 84,
+   "result": "0-1"
+  }
+ ],
+ "context": [
+  {
+   "text": "Ván đấu ngày 6 tháng 6 năm 1983.",
+   "url": "https://github.com/zhengguozi/qp-corpus"
+  },
+  {
+   "text": "Triệu Quốc Vinh vô địch cá nhân toàn quốc các năm 1990, 1992, 1995 và 2008.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人锦标赛"
+  },
+  {
+   "text": "Triệu Quốc Vinh vô địch thế giới năm 1991.",
+   "url": "https://zh.wikipedia.org/wiki/世界象棋锦标赛"
+  },
+  {
+   "text": "Hồ Vinh Hoa vô địch cá nhân toàn quốc lần đầu năm 1960; từ 1960 đến 1979 ông giành 10 chức vô địch cá nhân liên tiếp.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人赛"
+  },
+  {
+   "text": "Hồ Vinh Hoa vô địch cá nhân toàn quốc lần cuối năm 2000, lúc 55 tuổi.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  }
+ ],
+ "notes": [
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Hai kho trùng từng nước; không loại trừ khả năng cùng một gốc xa."
+ ]
+}

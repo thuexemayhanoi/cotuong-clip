@@ -1,0 +1,143 @@
+{
+ "id": "KH035",
+ "red": {
+  "name": "Triệu Quốc Vinh",
+  "zh": "赵国荣",
+  "team": "Hắc Long Giang"
+ },
+ "black": {
+  "name": "Lữ Khâm",
+  "zh": "吕钦",
+  "team": "Quảng Đông"
+ },
+ "event": "Giải danh nhân Cúp Lâm Hà 1997",
+ "event_zh": "1997年林河杯象棋名人战",
+ "year": 1997,
+ "date": "1997-11-05",
+ "place": null,
+ "round": null,
+ "result": "1-0",
+ "moves": [
+  "g0e2",
+  "h7e7",
+  "h0g2",
+  "h9g7",
+  "i0h0",
+  "i9h9",
+  "b0c2",
+  "g6g5",
+  "c3c4",
+  "b7c7",
+  "c2b4",
+  "g7f5",
+  "f0e1",
+  "h9h3",
+  "a3a4",
+  "f5d4",
+  "h2i2",
+  "h3g3",
+  "a0a1",
+  "c6c5",
+  "c0a2",
+  "c5c4",
+  "a2c4",
+  "c7d7",
+  "i2i6",
+  "g5g4",
+  "i6i9",
+  "a9a8",
+  "h0h9",
+  "a8g8",
+  "i9g9",
+  "e9e8",
+  "e1f0",
+  "b9c7",
+  "a1h1",
+  "e7e3",
+  "g2e3",
+  "g3e3",
+  "h1h7",
+  "e8d8",
+  "b2d2",
+  "d9e8",
+  "b4c6",
+  "d7d2",
+  "h7c7",
+  "d4c6",
+  "c7c8",
+  "d8d7",
+  "c8c7",
+  "d7d8",
+  "c7c8",
+  "d8d7",
+  "c8c7",
+  "d7d8",
+  "c7c8",
+  "d8d7",
+  "c8c6",
+  "e3d3",
+  "c6c7",
+  "d7d8",
+  "c7c8",
+  "d8d7",
+  "h9h7",
+  "c9e7",
+  "c8c7",
+  "d7d8",
+  "h7e7",
+  "d2c2",
+  "c4a2",
+  "d3d0",
+  "e0e1",
+  "g8g9",
+  "c7c8",
+  "d8d9",
+  "c8c9",
+  "d9d8",
+  "e7a7"
+ ],
+ "sources": [
+  {
+   "site": "dpxq.com",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván dpxq.com, bản sao trong qp-corpus, ván số 52490.",
+   "moves": "g0e2h7e7h0g2h9g7i0h0i9h9b0c2g6g5c3c4b7c7c2b4g7f5f0e1h9h3a3a4f5d4h2i2h3g3a0a1c6c5c0a2c5c4a2c4c7d7i2i6g5g4i6i9a9a8h0h9a8g8i9g9e9e8e1f0b9c7a1h1e7e3g2e3g3e3h1h7e8d8b2d2d9e8b4c6d7d2h7c7d4c6c7c8d8d7c8c7d7d8c7c8d8d7c8c7d7d8c7c8d8d7c8c6e3d3c6c7d7d8c7c8d8d7h9h7c9e7c8c7d7d8h7e7d2c2c4a2d3d0e0e1g8g9c7c8d8d9c8c9d9d8e7a7",
+   "ends_at": 77,
+   "result": "1-0"
+  },
+  {
+   "site": "wxf-xiangqi.org",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván Liên đoàn Cờ tướng Thế giới, bản sao trong qp-corpus và wukong-xiangqi (tệp 7156).",
+   "moves": "g0e2h7e7h0g2h9g7i0h0i9h9b0c2g6g5c3c4b7c7c2b4g7f5f0e1h9h3a3a4f5d4h2i2h3g3a0a1c6c5c0a2c5c4a2c4c7d7i2i6g5g4i6i9a9a8h0h9a8g8i9g9e9e8e1f0b9c7a1h1e7e3g2e3g3e3h1h7e8d8b2d2d9e8b4c6d7d2h7c7d4c6c7c8d8d7c8c7d7d8c7c8d8d7c8c7d7d8c7c8d8d7c8c6e3d3c6c7d7d8c7c8d8d7h9h7c9e7c8c7d7d8h7e7d2c2c4a2d3d0e0e1g8g9c7c8d8d9c8c9d9d8e7a7",
+   "ends_at": 77,
+   "result": "1-0"
+  }
+ ],
+ "context": [
+  {
+   "text": "Ván đấu ngày 5 tháng 11 năm 1997.",
+   "url": "https://github.com/zhengguozi/qp-corpus"
+  },
+  {
+   "text": "Triệu Quốc Vinh vô địch cá nhân toàn quốc các năm 1990, 1992, 1995 và 2008.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人锦标赛"
+  },
+  {
+   "text": "Triệu Quốc Vinh vô địch thế giới năm 1991.",
+   "url": "https://zh.wikipedia.org/wiki/世界象棋锦标赛"
+  },
+  {
+   "text": "Lữ Khâm vô địch cá nhân toàn quốc các năm 1986, 1988, 1999, 2003 và 2004.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人锦标赛"
+  },
+  {
+   "text": "Lữ Khâm vô địch thế giới các năm 1990, 1995, 1997, 2001 và 2005.",
+   "url": "https://zh.wikipedia.org/wiki/世界象棋锦标赛"
+  }
+ ],
+ "notes": [
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Hai kho trùng từng nước; không loại trừ khả năng cùng một gốc xa."
+ ]
+}

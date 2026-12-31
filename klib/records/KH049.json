@@ -1,0 +1,143 @@
+{
+ "id": "KH049",
+ "red": {
+  "name": "Dương Quan Lân",
+  "zh": "杨官璘",
+  "team": "Quảng Đông"
+ },
+ "black": {
+  "name": "Từ Thiên Hồng",
+  "zh": "徐天红",
+  "team": "Giang Tô"
+ },
+ "event": "Giải cá nhân toàn quốc 1983",
+ "event_zh": "1983年全国象棋个人赛",
+ "year": 1983,
+ "date": "1983-11-17",
+ "place": null,
+ "round": null,
+ "result": "1-0",
+ "moves": [
+  "h2e2",
+  "h7e7",
+  "h0g2",
+  "h9g7",
+  "i0h0",
+  "b9c7",
+  "b0a2",
+  "i9i8",
+  "h0h6",
+  "c6c5",
+  "h6g6",
+  "c7d5",
+  "g3g4",
+  "c5c4",
+  "c3c4",
+  "i8c8",
+  "d0e1",
+  "c8c4",
+  "b2d2",
+  "d9e8",
+  "a3a4",
+  "c4c6",
+  "a0b0",
+  "a9a7",
+  "g6g5",
+  "d5b6",
+  "a2b4",
+  "b7b4",
+  "c0a2",
+  "b4d4",
+  "g5g7",
+  "e7b7",
+  "b0a0",
+  "b6a4",
+  "g7g9",
+  "b7g7",
+  "g9h9",
+  "a4c3",
+  "h9h6",
+  "c3b1",
+  "h6g6",
+  "g7e7",
+  "e2e6",
+  "a7b7",
+  "g0e2",
+  "b7b2",
+  "g2f4",
+  "i6i5",
+  "a2c4",
+  "c6b6",
+  "d2d0",
+  "b2b3",
+  "f4d5",
+  "b6d6",
+  "d5f6",
+  "b1d0",
+  "a0d0",
+  "e9d9",
+  "e6e5",
+  "d4d3",
+  "g4g5",
+  "e7e3",
+  "e5i5",
+  "d6d4",
+  "f6d5",
+  "b3b7",
+  "g6c6",
+  "e8d7",
+  "c6c9",
+  "d9d8",
+  "c9c8",
+  "d8d9",
+  "c8c9",
+  "d9d8",
+  "c9c8",
+  "d8d9",
+  "d5e7",
+  "d9e9",
+  "e7g8",
+  "e9d9",
+  "i5i8"
+ ],
+ "sources": [
+  {
+   "site": "dpxq.com",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván dpxq.com, bản sao trong qp-corpus, ván số 23693.",
+   "moves": "h2e2h7e7h0g2h9g7i0h0b9c7b0a2i9i8h0h6c6c5h6g6c7d5g3g4c5c4c3c4i8c8d0e1c8c4b2d2d9e8a3a4c4c6a0b0a9a7g6g5d5b6a2b4b7b4c0a2b4d4g5g7e7b7b0a0b6a4g7g9b7g7g9h9a4c3h9h6c3b1h6g6g7e7e2e6a7b7g0e2b7b2g2f4i6i5a2c4c6b6d2d0b2b3f4d5b6d6d5f6b1d0a0d0e9d9e6e5d4d3g4g5e7e3e5i5d6d4f6d5b3b7g6c6e8d7c6c9d9d8c9c8d8d9c8c9d9d8c9c8d8d9d5e7d9e9e7g8e9d9i5i8",
+   "ends_at": 81,
+   "result": "1-0"
+  },
+  {
+   "site": "wxf-xiangqi.org",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván Liên đoàn Cờ tướng Thế giới, bản sao trong qp-corpus và wukong-xiangqi (tệp 6921).",
+   "moves": "h2e2h7e7h0g2h9g7i0h0b9c7b0a2i9i8h0h6c6c5h6g6c7d5g3g4c5c4c3c4i8c8d0e1c8c4b2d2d9e8a3a4c4c6a0b0a9a7g6g5d5b6a2b4b7b4c0a2b4d4g5g7e7b7b0a0b6a4g7g9b7g7g9h9a4c3h9h6c3b1h6g6g7e7e2e6a7b7g0e2b7b2g2f4i6i5a2c4c6b6d2d0b2b3f4d5b6d6d5f6b1d0a0d0e9d9e6e5d4d3g4g5e7e3e5i5d6d4f6d5b3b7g6c6e8d7c6c9d9d8c9c8d8d9c8c9d9d8c9c8d8d9d5e7d9e9e7g8e9d9i5i8",
+   "ends_at": 81,
+   "result": "1-0"
+  }
+ ],
+ "context": [
+  {
+   "text": "Ván đấu ngày 17 tháng 11 năm 1983.",
+   "url": "https://github.com/zhengguozi/qp-corpus"
+  },
+  {
+   "text": "Dương Quan Lân vô địch cá nhân toàn quốc các năm 1956, 1957 và 1959.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人赛"
+  },
+  {
+   "text": "Từ Thiên Hồng vô địch cá nhân toàn quốc năm 1989.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人锦标赛"
+  },
+  {
+   "text": "Từ Thiên Hồng vô địch thế giới năm 1993.",
+   "url": "https://zh.wikipedia.org/wiki/世界象棋锦标赛"
+  }
+ ],
+ "notes": [
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Hai kho trùng từng nước; không loại trừ khả năng cùng một gốc xa."
+ ]
+}

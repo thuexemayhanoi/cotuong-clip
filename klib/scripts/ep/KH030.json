@@ -1,0 +1,19 @@
+{
+ "code": "KH030",
+ "source": "history/KH030",
+ "history": "KH030",
+ "brand": "Kỳ Đài Phong Vân",
+ "title": "Kiếm Hiệp Kỳ Đài",
+ "opening": "",
+ "seconds": [
+  900,
+  1500
+ ],
+ "whole_film": true,
+ "chapters": {
+  "0": "Ván cờ có thật"
+ },
+ "windows": [],
+ "pauses": {},
+ "branches": {}
+}

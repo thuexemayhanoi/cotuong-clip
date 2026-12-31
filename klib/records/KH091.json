@@ -1,0 +1,145 @@
+{
+ "id": "KH091",
+ "red": {
+  "name": "Từ Thiên Hồng",
+  "zh": "徐天红",
+  "team": "Giang Tô"
+ },
+ "black": {
+  "name": "Hồ Vinh Hoa",
+  "zh": "胡荣华",
+  "team": "Thượng Hải"
+ },
+ "event": "Giải đồng đội toàn quốc 1985",
+ "event_zh": "1985年全国象棋团体赛",
+ "year": 1985,
+ "date": "1985-04-15",
+ "place": null,
+ "round": null,
+ "result": "0-1",
+ "moves": [
+  "h2e2",
+  "h9g7",
+  "g3g4",
+  "i9h9",
+  "h0g2",
+  "h7i7",
+  "b0c2",
+  "c6c5",
+  "b2b6",
+  "g9e7",
+  "i0i1",
+  "b9c7",
+  "i1d1",
+  "c7b5",
+  "a0a1",
+  "f9e8",
+  "g2f4",
+  "a9a8",
+  "f4d5",
+  "a8c8",
+  "b6g6",
+  "e6e5",
+  "e2e5",
+  "c8c6",
+  "g4g5",
+  "c6e6",
+  "e5f5",
+  "e7g5",
+  "f5f6",
+  "e6e5",
+  "g6a6",
+  "h9f9",
+  "a6a5",
+  "g7e6",
+  "e3e4",
+  "e5e4",
+  "d1e1",
+  "e4e1",
+  "d0e1",
+  "b5c3",
+  "c2e3",
+  "b7g7",
+  "c0e2",
+  "i7i3",
+  "e1d2",
+  "c3d5",
+  "e3d5",
+  "i3i5",
+  "a1f1",
+  "c5c4",
+  "f6f5",
+  "g5i7",
+  "d5b6",
+  "i5a5",
+  "b6c8",
+  "e6d8",
+  "f5e5",
+  "e8d7",
+  "f1g1",
+  "g7g5",
+  "e5c5",
+  "f9f6",
+  "c5c9",
+  "d9e8",
+  "e2c4",
+  "e9f9",
+  "g1g3",
+  "a5e5",
+  "c9a9",
+  "f6f0",
+  "e0e1",
+  "f0f4",
+  "c4a2",
+  "f4e4",
+  "e1d1",
+  "e5d5",
+  "g3d3",
+  "d5d4",
+  "a9a4"
+ ],
+ "sources": [
+  {
+   "site": "dpxq.com",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván dpxq.com, bản sao trong qp-corpus, ván số 88864.",
+   "moves": "h2e2h9g7g3g4i9h9h0g2h7i7b0c2c6c5b2b6g9e7i0i1b9c7i1d1c7b5a0a1f9e8g2f4a9a8f4d5a8c8b6g6e6e5e2e5c8c6g4g5c6e6e5f5e7g5f5f6e6e5g6a6h9f9a6a5g7e6e3e4e5e4d1e1e4e1d0e1b5c3c2e3b7g7c0e2i7i3e1d2c3d5e3d5i3i5a1f1c5c4f6f5g5i7d5b6i5a5b6c8e6d8f5e5e8d7f1g1g7g5e5c5f9f6c5c9d9e8e2c4e9f9g1g3a5e5c9a9f6f0e0e1f0f4c4a2f4e4e1d1e5d5g3d3d5d4a9a4",
+   "ends_at": 79,
+   "result": "0-1"
+  },
+  {
+   "site": "wxf-xiangqi.org",
+   "url": "https://github.com/zhengguozi/qp-corpus",
+   "note": "Kho ván Liên đoàn Cờ tướng Thế giới, bản sao trong qp-corpus và wukong-xiangqi (tệp 6444).",
+   "moves": "h2e2h9g7g3g4i9h9h0g2h7i7b0c2c6c5b2b6g9e7i0i1b9c7i1d1c7b5a0a1f9e8g2f4a9a8f4d5a8c8b6g6e6e5e2e5c8c6g4g5c6e6e5f5e7g5f5f6e6e5g6a6h9f9a6a5g7e6e3e4e5e4d1e1e4e1d0e1b5c3c2e3b7g7c0e2i7i3e1d2c3d5e3d5i3i5a1f1c5c4f6f5g5i7d5b6i5a5b6c8e6d8f5e5e8d7f1g1g7g5e5c5f9f6c5c9d9e8e2c4e9f9g1g3a5e5c9a9f6f0e0e1f0f4c4a2f4e4e1d1e5d5g3d3d5d4a9a4",
+   "ends_at": 79,
+   "result": "0-1"
+  }
+ ],
+ "context": [
+  {
+   "text": "Ván đấu ngày 15 tháng 4 năm 1985.",
+   "url": "https://github.com/zhengguozi/qp-corpus"
+  },
+  {
+   "text": "Từ Thiên Hồng vô địch cá nhân toàn quốc năm 1989.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人锦标赛"
+  },
+  {
+   "text": "Từ Thiên Hồng vô địch thế giới năm 1993.",
+   "url": "https://zh.wikipedia.org/wiki/世界象棋锦标赛"
+  },
+  {
+   "text": "Hồ Vinh Hoa vô địch cá nhân toàn quốc lần đầu năm 1960; từ 1960 đến 1979 ông giành 10 chức vô địch cá nhân liên tiếp.",
+   "url": "https://zh.wikipedia.org/wiki/全国象棋个人赛"
+  },
+  {
+   "text": "Hồ Vinh Hoa vô địch cá nhân toàn quốc lần cuối năm 2000, lúc 55 tuổi.",
+   "url": "https://www.wxf-xiangqi.org/images/hangzhou-chess/0101_Ji_Benhan_620192019.pdf"
+  }
+ ],
+ "notes": [
+  "Quyền: chuỗi nước và kết quả là dữ kiện của ván đấu; không chép chú thích, bình luận, điểm máy hay hình của nguồn.",
+  "Hai kho trùng từng nước; không loại trừ khả năng cùng một gốc xa."
+ ]
+}
