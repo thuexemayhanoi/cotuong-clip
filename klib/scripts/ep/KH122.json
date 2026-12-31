@@ -3,7 +3,7 @@
  "source": "history/KH122",
  "history": "KH122",
  "brand": "Kỳ Đài Phong Vân",
- "title": "Kiếm Hiệp Kỳ Đài",
+ "title": "Đại náo tửu lâu",
  "opening": "",
  "seconds": [
   900,
@@ -11,9 +11,187 @@
  ],
  "whole_film": true,
  "chapters": {
-  "0": "Ván cờ có thật"
+  "0": "Đêm trước năm mới",
+  "1": "Khách vào quán",
+  "10": "Bàn bên cửa sổ",
+  "17": "Kiếm Đỏ rời bàn",
+  "24": "Lời qua tiếng lại",
+  "30": "Chén bay bát vỡ",
+  "36": "Đổi chỗ rút kiếm",
+  "42": "Một chén quá tay",
+  "49": "Đánh lên lầu hai",
+  "56": "Kẻ lấy người trả",
+  "61": "Leo lên mái ngói",
+  "67": "Ba đòn trên mái",
+  "73": "Quán vắng tanh",
+  "79": "Hai người còn lại",
+  "85": "Dồn vào góc bếp",
+  "93": "Cửa sau khép lại"
  },
- "windows": [],
- "pauses": {},
- "branches": {}
+ "windows": [
+  [
+   30,
+   35
+  ],
+  [
+   43,
+   47
+  ],
+  [
+   49,
+   53
+  ],
+  [
+   56,
+   60
+  ],
+  [
+   67,
+   70
+  ],
+  [
+   93,
+   97
+  ]
+ ],
+ "pauses": {
+  "41": 8,
+  "66": 8,
+  "84": 8,
+  "92": 8
+ },
+ "branches": {
+  "32": {
+   "line": [
+    "b6b8",
+    "f8f3"
+   ],
+   "text": [
+    "Nếu Đen quay về đuổi Xe, đi Pháo 2 thoái 2.",
+    "Đỏ đáp Xe 4 thoái 5, rút êm, và Đen mất trắng con Mã vừa rồi."
+   ],
+   "back": "Ván thật, Đen lật luôn cái bàn giữa quán."
+  },
+  "35": {
+   "line": [
+    "e2e5",
+    "h4g4"
+   ],
+   "text": [
+    "Nếu Đỏ ham chiếu trước, đi Pháo 5 tiến 3.",
+    "Đen đáp Xe 8 bình 7, chạy thoát mà còn ăn Tốt, và Đỏ thua thiệt ngay."
+   ],
+   "back": "Ván thật, Mã ăn Xe, mỗi bên còn một thanh kiếm."
+  },
+  "37": {
+   "line": [
+    "h4i2",
+    "b6b3"
+   ],
+   "text": [
+    "Nếu Đỏ kéo ngựa về, đi Mã 2 thoái 1.",
+    "Đen đáp Pháo 2 tiến 3, áp sát ngay, và Đen chiếm phần hơn."
+   ],
+   "back": "Ván thật, Đỏ giữ ngựa ở lại, lấy kiếm che lưng."
+  },
+  "41": {
+   "line": [
+    "g0i2",
+    "g4f4"
+   ],
+   "text": [
+    "Nếu Đỏ lo lên Tượng, đi Tượng 3 tiến 1.",
+    "Đen đáp Xe 7 bình 6, chiếm luôn cột cạnh cung, và Đỏ bị ép."
+   ],
+   "back": "Ván thật, Đỏ đuổi Pháo, đòi lại món nợ."
+  },
+  "42": {
+   "line": [
+    "c5c4",
+    "h6g6"
+   ],
+   "text": [
+    "Nên đi Tốt 3 tiến 1, đẩy Tốt qua sông, chặn trước.",
+    "Đỏ đáp Xe 2 bình 3, ăn Pháo, nhưng Đen có Tốt đã qua sông mà gỡ."
+   ],
+   "back": "Ván thật, Pháo lên một ô, chẳng che được ai."
+  },
+  "45": {
+   "line": [
+    "g6g7",
+    "e4g4"
+   ],
+   "text": [
+    "Nếu Đỏ ăn luôn con Mã, đi Xe 3 tiến 1.",
+    "Đen đáp Pháo 5 bình 7, dọa ngược chiếc Xe, và phần hơn mỏng đi nhiều."
+   ],
+   "back": "Ván thật, Đỏ né một nhịp rồi mới ăn tiếp."
+  },
+  "53": {
+   "line": [
+    "g7g9",
+    "g4g9"
+   ],
+   "text": [
+    "Nếu Đỏ lao Xe xuống đáy, đi Xe 3 tiến 2.",
+    "Đen đáp Pháo 7 thoái 5, bắn mất chiếc Xe, và Đỏ thua ngược."
+   ],
+   "back": "Ván thật, Đỏ lùi lại ăn Tốt, không ham."
+  },
+  "59": {
+   "line": [
+    "e0e1",
+    "i3i1"
+   ],
+   "text": [
+    "Nếu Đỏ cho vua chạy, đi Tướng 5 tiến 1.",
+    "Đen đáp Xe 9 tiến 2, đuổi tới nơi, và Đỏ mất gần hết phần hơn."
+   ],
+   "back": "Ván thật, Sĩ đi đúng ô, vua ngồi yên."
+  },
+  "69": {
+   "line": [
+    "b9b6",
+    "c9c7"
+   ],
+   "text": [
+    "Nếu Đỏ rút Xe về, đi Xe 8 thoái 3.",
+    "Đen đáp Pháo 3 tiến 2, khẩu Pháo sống sót, và Đỏ mất sạch phần hơn."
+   ],
+   "back": "Ván thật, Đỏ ăn lại đủ, không thiếu một đồng."
+  },
+  "84": {
+   "line": [
+    "a3a0",
+    "e1d0"
+   ],
+   "text": [
+    "Nên đi Xe 1 tiến 3, chiếu một nhịp để tìm đường về.",
+    "Đỏ đáp Sĩ 5 thoái 6, đỡ được, nhưng Đen còn kịp quay Xe về giữ nhà."
+   ],
+   "back": "Ván thật, Đen lấy một con Tốt, trả giá bằng cả cung vua."
+  },
+  "87": {
+   "line": [
+    "h9h5",
+    "d9e8"
+   ],
+   "text": [
+    "Nếu Đỏ rút Xe ra, đi Xe 2 thoái 4.",
+    "Đen đáp Sĩ 4 tiến 5, khép cửa lại kịp, và Đỏ mất đà."
+   ],
+   "back": "Ván thật, Xe giữ đáy, Mã vào tiếp, không cho thở."
+  },
+  "93": {
+   "line": [
+    "h8h6",
+    "e7e8"
+   ],
+   "text": [
+    "Nếu Đỏ dùng Xe mà ép, đi Xe 2 thoái 2.",
+    "Đen đáp Tướng 5 thoái 1, vua tụt xuống được một tầng, dễ thở hơn hẳn."
+   ],
+   "back": "Ván thật, Mã chiếu, Xe giữ nguyên tầng dưới."
+  }
+ }
 }
