@@ -3,7 +3,7 @@
  "source": "history/KH078",
  "history": "KH078",
  "brand": "Kỳ Đài Phong Vân",
- "title": "Kiếm Hiệp Kỳ Đài",
+ "title": "Hai đời minh chủ",
  "opening": "",
  "seconds": [
   900,
@@ -11,9 +11,186 @@
  ],
  "whole_film": true,
  "chapters": {
-  "0": "Ván cờ có thật"
+  "0": "Ván cờ có thật",
+  "1": "Hai Pháo cùng chiều",
+  "9": "Xe Đỏ lên trước",
+  "16": "Hai bên thu chưởng",
+  "25": "Tượng bước ra biên",
+  "31": "Đỏ nắm thế công",
+  "39": "Hai chưởng cùng hụt",
+  "46": "Năm chiêu liền tay",
+  "51": "Kiếm Đen vào cung",
+  "57": "Pháo đổi Pháo",
+  "64": "Xe Đen quay về",
+  "68": "Mã Đen điểm huyệt",
+  "76": "Pháo Đen vận công",
+  "82": "Kiếm dừng giữa sông",
+  "83": "Đòn sau cùng"
  },
- "windows": [],
- "pauses": {},
- "branches": {}
+ "windows": [
+  [
+   14,
+   15
+  ],
+  [
+   32,
+   33
+  ],
+  [
+   46,
+   50
+  ],
+  [
+   53,
+   57
+  ],
+  [
+   76,
+   78
+  ],
+  [
+   83,
+   84
+  ]
+ ],
+ "pauses": {
+  "38": 8,
+  "52": 8,
+  "67": 8,
+  "81": 9
+ },
+ "branches": {
+  "40": {
+   "line": [
+    "b7b1",
+    "c3b1"
+   ],
+   "text": [
+    "Nên đi Pháo 2 tiến 6, đánh sâu thêm một tầng.",
+    "Đỏ đáp Mã 7 thoái 8 ăn Pháo, rồi Xe Đen ăn lại Mã, Đen nhẹ gánh hẳn."
+   ],
+   "back": "Ván thật, Pháo dừng nửa đường, để hở một cú đánh rất nặng."
+  },
+  "41": {
+   "line": [
+    "f5h6",
+    "i7h7"
+   ],
+   "text": [
+    "Phải đi Mã 4 tiến 2, chọc thẳng vào khẩu Pháo phía sau.",
+    "Đen đáp Xe 9 bình 8, che thế nào cũng hở, và Đỏ gần như nắm chắc trận đấu."
+   ],
+   "back": "Ván thật, cơ hội lớn nhất của Dương Quan Lân trôi qua."
+  },
+  "46": {
+   "line": [
+    "c5b3",
+    "d4c4"
+   ],
+   "text": [
+    "Nếu Đen mải đuổi Xe, đi Mã 3 tiến 2.",
+    "Đỏ đáp Xe 6 bình 7, nhẹ nhàng tránh, và Đỏ đánh ngay vào chỗ hở."
+   ],
+   "back": "Ván thật, Đen ăn Mã trước, ra tay rất dứt khoát."
+  },
+  "47": {
+   "line": [
+    "d4c4",
+    "f5g3"
+   ],
+   "text": [
+    "Nếu Đỏ chỉ lo chạy Xe, đi Xe 6 bình 7.",
+    "Đen đáp Mã 6 tiến 7, thoát sang đất Đỏ, và Đỏ thua trắng một quân."
+   ],
+   "back": "Ván thật, Đỏ trả đòn liền, không để nợ."
+  },
+  "50": {
+   "line": [
+    "c5b3",
+    "f7f4"
+   ],
+   "text": [
+    "Nếu Đen quên ăn lại, đi Mã 3 tiến 2.",
+    "Đỏ đáp Xe 4 thoái 3, rút êm về nhà, và Đen mất trắng một chiếc Xe."
+   ],
+   "back": "Ván thật, Sĩ Đen ra tay, mỗi bên còn một thanh kiếm."
+  },
+  "54": {
+   "line": [
+    "f9e8",
+    "c4c5"
+   ],
+   "text": [
+    "Nếu Đen lấy Sĩ mà đỡ, đi Sĩ sau tiến 5.",
+    "Đỏ đáp Xe 7 tiến 1, ăn luôn con Mã, và trận đấu nghiêng hẳn sang Đỏ."
+   ],
+   "back": "Ván thật, Pháo ra che, vừa giữ vua, vừa giữ được Mã."
+  },
+  "68": {
+   "line": [
+    "b7c7",
+    "c2c8"
+   ],
+   "text": [
+    "Nếu Đen ham con Mã trước mặt, đi Xe 2 bình 3.",
+    "Đỏ đáp Pháo 7 tiến 6, bắn trả khẩu Pháo, và hai bên lại ngang nhau."
+   ],
+   "back": "Ván thật, Đen bỏ miếng ngon, chọn điểm huyệt vua."
+  },
+  "73": {
+   "line": [
+    "d3c3",
+    "c8c2"
+   ],
+   "text": [
+    "Nếu Xe Đỏ giữ từ phía trên, đi Xe 6 bình 7.",
+    "Đen đáp Pháo 3 tiến 6, mượn chính chiếc Xe ấy làm ngòi, bắn mất Pháo."
+   ],
+   "back": "Ván thật, Xe đứng cạnh, Pháo Đỏ tạm yên."
+  },
+  "78": {
+   "line": [
+    "d8b8",
+    "h2h9"
+   ],
+   "text": [
+    "Nếu Đen kéo Pháo đi nơi khác, đi Pháo 4 bình 2.",
+    "Đỏ đáp Xe 2 tiến 7, đánh thẳng xuống đáy, và hai bên lại ngang."
+   ],
+   "back": "Ván thật, chỉ một bước Sĩ mà thành thêm một lần chiếu."
+  },
+  "80": {
+   "line": [
+    "e8f9",
+    "h2f2"
+   ],
+   "text": [
+    "Nếu Đen lại động tới Sĩ, đi Sĩ 5 thoái 6.",
+    "Đỏ đáp Xe 2 bình 4, về giữ nhà kịp, và phần hơn của Đen vơi gần hết."
+   ],
+   "back": "Ván thật, Pháo lùi xa thêm, chưởng càng nặng."
+  },
+  "82": {
+   "line": [
+    "e8d7",
+    "d4f5"
+   ],
+   "text": [
+    "Nếu Đen lại đi Sĩ, đi Sĩ 5 tiến 4.",
+    "Đỏ đáp Mã 6 tiến 4, con Mã nhảy thoát, và Đỏ gần như gỡ được."
+   ],
+   "back": "Ván thật, Xe Đen chặn sẵn, Mã Đỏ đứng cũng chết, chạy cũng chết."
+  },
+  "84": {
+   "line": [
+    "e9d9",
+    "e1d2"
+   ],
+   "text": [
+    "Nếu Đen vội ăn lại khẩu Pháo, đi Tướng 5 bình 4.",
+    "Đỏ đáp Sĩ 5 tiến 6, che lại được vua, và hai bên gần như ngang."
+   ],
+   "back": "Ván thật, Đen chém Mã mà chiếu, khẩu Pháo Đỏ thì chưa kịp về nhà."
+  }
+ }
 }
