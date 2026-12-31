@@ -66,7 +66,7 @@ Dấu XQW1: dùng sổ đăng ký chung trên Drive của chủ kênh, đợt n�
 | 47 | 15/2/2027 | KH145 | Cờ tướng tàn cuộc: Liễu Đại Hoa vs Dương Quan Lân 1982, bên Đỏ thắng ở hiệp 51 | Đã viết lời |
 | 48 | 16/2/2027 | KH175 | Cao thủ đánh cờ tướng: Liễu Đại Hoa hạ Lữ Khâm, 2000 | Đã viết lời |
 | 49 | 17/2/2027 | KH003 | Cờ tướng Pháo đầu phá Bình Phong Mã: Lưu Điện Trung vs Hồ Vinh Hoa 2005 | Đã viết lời |
-| 50 | 18/2/2027 | KH005 | Phế Xe, có dám không? Liễu Đại Hoa vs Lưu Điện Trung 2000 · Cờ tướng hay | Chờ |
+| 50 | 18/2/2027 | KH005 | Phế Xe, có dám không? Liễu Đại Hoa vs Lưu Điện Trung 2000 · Cờ tướng hay | Đã viết lời |
 | 51 | 19/2/2027 | KH030 | Bình Phong Mã, đi hậu vẫn thắng: Lưu Điện Trung vs Hồ Vinh Hoa 1975 · Cờ tướng hay | Chờ |
 | 52 | 20/2/2027 | KH009 | Phế Xe ở hiệp 40: Lữ Khâm vs Lưu Điện Trung 1999 · Cờ tướng hay | Chờ |
 | 53 | 21/2/2027 | KH001 | Phế Xe ở hiệp 51: Lưu Điện Trung vs Trương Cường 2000 · Cờ tướng hay | Chờ |
