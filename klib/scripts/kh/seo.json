@@ -840,5 +840,20 @@
   "angle": "Lữ Khâm bỏ hẳn một Xe để chạy đua, rồi dùng Mã với Pháo khép cung vua của Lưu Điện Trung ở hiệp 43.",
   "ask": "Lượt 83 Đỏ lùi Pháo trước hay nhảy Mã trước, quý vị đoán đúng không? Hãy viết ở phần bình luận nhé!",
   "next": "KH001"
+ },
+ "KH001": {
+  "title": "Mặt nạ đổi màu: Lưu Điện Trung vs Trương Cường 2000 | Nghệ thuật cờ tướng",
+  "cover": "MẶT NẠ ĐỔI MÀU",
+  "keyword": "phế xe",
+  "more": [
+   "phản cung mã",
+   "pháo đầu",
+   "cờ tướng hay"
+  ],
+  "playlist": "Phế Xe & đòn phối hợp",
+  "opening": "Pháo Đầu đối Phản Cung Mã",
+  "angle": "Phần hơn đổi tay hết lần này tới lần khác, cuối cùng Trương Cường bỏ một Xe dưới đáy để kéo vua Đỏ vào đúng cột có Pháo.",
+  "ask": "Quý vị đếm được mấy lần đổi thế trong ván này? Hãy viết ở phần bình luận nhé!",
+  "next": "KH025"
  }
 }
