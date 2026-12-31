@@ -56,7 +56,7 @@ Dấu XQW1: dùng sổ đăng ký chung trên Drive của chủ kênh, đợt n�
 | 37 | 5/2/2027 | KH195 | Cờ tướng hay: Nguyễn Thành Bảo vs Hứa Ngân Xuyên 2010 | Đã viết lời |
 | 38 | 6/2/2027 | KH066 | Nghệ thuật cờ tướng: Hứa Ngân Xuyên phế Mã hạ Vương Bân năm 2004 | Đã viết lời |
 | 39 | 7/2/2027 | KH081 | Bình Phong Mã phản công: Đào Hán Minh vs Hứa Ngân Xuyên 2012 · Cờ tướng hay | Đã viết lời |
-| 40 | 8/2/2027 | KH093 | Cờ tướng tàn cuộc: Hứa Ngân Xuyên vs Liễu Đại Hoa 2003, bên Đỏ thắng ở hiệp 58 | Chờ |
+| 40 | 8/2/2027 | KH093 | Cờ tướng tàn cuộc: Hứa Ngân Xuyên vs Liễu Đại Hoa 2003, bên Đỏ thắng ở hiệp 58 | Đã viết lời |
 | 41 | 9/2/2027 | KH111 | Cờ tướng tàn cuộc: Hồ Vinh Hoa hạ Liễu Đại Hoa ở hiệp 62, năm 1993 | Chờ |
 | 42 | 10/2/2027 | KH122 | Cờ tướng Pháo đầu phá Bình Phong Mã: Hứa Ngân Xuyên vs Triệu Quốc Vinh 1994 | Chờ |
 | 43 | 11/2/2027 | KH138 | Hứa Ngân Xuyên dùng Bình Phong Mã hạ Liễu Đại Hoa năm 2011 · Cờ tướng hay | Chờ |

@@ -3,7 +3,7 @@
  "source": "history/KH093",
  "history": "KH093",
  "brand": "Kỳ Đài Phong Vân",
- "title": "Kiếm Hiệp Kỳ Đài",
+ "title": "Ba quân vây thành",
  "opening": "",
  "seconds": [
   900,
@@ -11,9 +11,187 @@
  ],
  "whole_film": true,
  "chapters": {
-  "0": "Ván cờ có thật"
+  "0": "Hai vị lên thành",
+  "1": "Dàn quân dưới lũy",
+  "10": "Xe hai bên ra sông",
+  "17": "Pháo đổi lấy Mã",
+  "28": "Hai Xe Đen chồng",
+  "34": "Xe đổi lấy Xe",
+  "42": "Pháo Đen lấn sông",
+  "48": "Một bước quá đà",
+  "55": "Tan khói còn ba",
+  "62": "Dựng thang dưới lũy",
+  "71": "Chưởng gõ cổng chính",
+  "78": "Vòng vây siết lại",
+  "87": "Đuổi con Tốt biên",
+  "94": "Ngựa Đỏ trèo thành",
+  "103": "Vua Đen ra ngoài",
+  "109": "Ba quân cùng vào"
  },
- "windows": [],
- "pauses": {},
- "branches": {}
+ "windows": [
+  [
+   19,
+   23
+  ],
+  [
+   34,
+   38
+  ],
+  [
+   49,
+   54
+  ],
+  [
+   55,
+   57
+  ],
+  [
+   101,
+   102
+  ],
+  [
+   109,
+   113
+  ]
+ ],
+ "pauses": {
+  "47": 8,
+  "70": 8,
+  "105": 8,
+  "114": 8
+ },
+ "branches": {
+  "22": {
+   "line": [
+    "c7b7",
+    "a7e7"
+   ],
+   "text": [
+    "Nếu Đen mải đưa Pháo sang bên, đi Pháo 3 bình 2.",
+    "Đỏ đáp Pháo 9 bình 5, quét ngang ăn luôn con Tượng giữa, và thành vỡ sớm."
+   ],
+   "back": "Ván thật, Xe Đen ra tay ngay, giữ được góc thành."
+  },
+  "36": {
+   "line": [
+    "c7c0",
+    "e2c0"
+   ],
+   "text": [
+    "Nếu Đen ham con Tượng dưới đáy, đi Pháo 3 tiến 7.",
+    "Đỏ đáp Tượng 5 thoái 7, ăn lại Pháo, và Đen lỗ nặng."
+   ],
+   "back": "Ván thật, Đen đổi Xe, giữ lại thế cân."
+  },
+  "38": {
+   "line": [
+    "c7c2",
+    "a4f4"
+   ],
+   "text": [
+    "Nếu Đen quên ăn lại, đi Pháo 3 tiến 5.",
+    "Đỏ đáp Xe 9 bình 4, ung dung chạy thoát, và Đen thiếu một chiếc Xe."
+   ],
+   "back": "Ván thật, Tốt Đen ăn Xe, lại còn sang được sông."
+  },
+  "48": {
+   "line": [
+    "c7c6",
+    "i3i6"
+   ],
+   "text": [
+    "Nên đi Pháo 3 tiến 1, đứng ở hàng Tốt mà giữ.",
+    "Đỏ đáp Pháo 1 tiến 3, đổi Tốt, và hai bên gần như ngang nhau."
+   ],
+   "back": "Ván thật, Pháo lên quá một ô, cả hàng Tốt phía sau mất người giữ."
+  },
+  "49": {
+   "line": [
+    "f4h5",
+    "c5c6"
+   ],
+   "text": [
+    "Nếu Đỏ cho ngựa đi trước, đi Mã 4 tiến 2.",
+    "Đen đáp Pháo 3 thoái 1, lùi về đúng chỗ cần giữ, và cơ hội trôi mất."
+   ],
+   "back": "Ván thật, Đỏ bắn liền, trúng ngay chỗ hở."
+  },
+  "51": {
+   "line": [
+    "i6e6",
+    "e5e3"
+   ],
+   "text": [
+    "Nếu Đỏ cũng bắn vào giữa, đi Pháo 1 bình 5.",
+    "Đen đáp Pháo 5 tiến 2, ăn Tốt trước, và phần hơn của Đỏ mất sạch."
+   ],
+   "back": "Ván thật, ngựa lùi một bước, giăng sẵn một cái bẫy."
+  },
+  "53": {
+   "line": [
+    "g2e3",
+    "d4e4"
+   ],
+   "text": [
+    "Nếu Đỏ ăn khẩu Pháo giữa trước, đi Mã 3 tiến 5.",
+    "Đen đáp Xe 4 bình 5, bắt lại con Mã kia, và Đỏ chỉ hơn chút đỉnh."
+   ],
+   "back": "Ván thật, Đỏ ăn đúng thứ tự, con trước con sau."
+  },
+  "55": {
+   "line": [
+    "f5f6",
+    "e3h3"
+   ],
+   "text": [
+    "Nếu Đỏ lo cho Xe trước, đi Xe 4 tiến 1.",
+    "Đen đáp Pháo 5 bình 8, khẩu Pháo chạy thoát, và hai bên lại ngang."
+   ],
+   "back": "Ván thật, cái bẫy sập xuống, Đen hết Pháo."
+  },
+  "57": {
+   "line": [
+    "i6h6",
+    "i4i6"
+   ],
+   "text": [
+    "Đưa Pháo tránh đi thì gọn hơn, Pháo 1 bình 2.",
+    "Đen đáp Xe 9 thoái 2, quay ra đuổi, mà Đỏ vẫn giữ nguyên phần hơn."
+   ],
+   "back": "Ván thật, Đỏ cho Xe đứng cùng hàng, giữ chắc trước đã."
+  },
+  "59": {
+   "line": [
+    "i6e6",
+    "i7g8"
+   ],
+   "text": [
+    "Bắn Tốt giữa ngay thì đẹp hơn, Pháo 1 bình 5.",
+    "Đen đáp Mã 9 thoái 7, chạy về giữ thành, mà Đỏ đã có thêm một Tốt."
+   ],
+   "back": "Ván thật, Đỏ gọi ngựa lên trước, đủ mặt ba quân."
+  },
+  "106": {
+   "line": [
+    "g5g4",
+    "c3c2"
+   ],
+   "text": [
+    "Nên đi Tốt 7 tiến 1, để Mã ở lại giữ vua.",
+    "Đỏ đáp Pháo 7 thoái 1, vẫn hơn hẳn, nhưng Đen còn cầm cự được thêm."
+   ],
+   "back": "Ván thật, Mã đi rồi, chung quanh vua chỉ còn Sĩ với Tượng."
+  },
+  "107": {
+   "line": [
+    "c3f3",
+    "f6g6"
+   ],
+   "text": [
+    "Vào cột vua ngay thì nhanh hơn, Pháo 7 bình 4.",
+    "Đen đáp Xe 6 bình 7, chạy khỏi cột ấy, và Đỏ đánh tiếp rất dễ."
+   ],
+   "back": "Ván thật, Đỏ lùi rồi mới vào, chậm một nhịp mà chắc."
+  }
+ }
 }
