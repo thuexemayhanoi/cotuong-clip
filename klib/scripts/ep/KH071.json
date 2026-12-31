@@ -3,7 +3,7 @@
  "source": "history/KH071",
  "history": "KH071",
  "brand": "Kỳ Đài Phong Vân",
- "title": "Kiếm Hiệp Kỳ Đài",
+ "title": "Đêm hội pháo",
  "opening": "",
  "seconds": [
   900,
@@ -11,9 +11,186 @@
  ],
  "whole_film": true,
  "chapters": {
-  "0": "Ván cờ có thật"
+  "0": "Đêm hội mở màn",
+  "1": "Hai bên treo đèn",
+  "10": "Pháo Đen sang sông",
+  "15": "Nổ ngay cổng hội",
+  "19": "Đèn Đỏ lên cao",
+  "24": "Bước hụt bên cầu",
+  "30": "Nhặt đèn rơi",
+  "37": "Vua Đỏ ra xem",
+  "43": "Pháo nổ liên hồi",
+  "49": "Kiếm Đỏ vòng sau",
+  "54": "Vua chạy quanh sân",
+  "61": "Ngựa Đỏ quay đầu",
+  "66": "Rèm hội cháy hết",
+  "75": "Ngựa vào chân cổng",
+  "79": "Vua châm ngòi"
  },
- "windows": [],
- "pauses": {},
- "branches": {}
+ "windows": [
+  [
+   15,
+   18
+  ],
+  [
+   27,
+   29
+  ],
+  [
+   43,
+   48
+  ],
+  [
+   60,
+   62
+  ],
+  [
+   66,
+   70
+  ],
+  [
+   81,
+   85
+  ]
+ ],
+ "pauses": {
+  "24": 8,
+  "52": 8,
+  "74": 8,
+  "82": 9
+ },
+ "branches": {
+  "18": {
+   "line": [
+    "g0g1",
+    "h9g9"
+   ],
+   "text": [
+    "Nếu Đen mải rút Pháo, đi Pháo 7 thoái 1.",
+    "Đỏ đáp Xe 2 bình 3, ăn tiếp con Tượng ngay cạnh, và Đen vỡ trận."
+   ],
+   "back": "Ván thật, Mã Đen lùi về ăn Xe."
+  },
+  "25": {
+   "line": [
+    "d4d2",
+    "e7h7"
+   ],
+   "text": [
+    "Nếu Đỏ lùi Xe, đi Xe 6 thoái 2.",
+    "Đen đáp Pháo 5 bình 8, chuyển Pháo ra đỡ, và hai bên lại ngang."
+   ],
+   "back": "Ván thật, Đỏ tiến đúng một ô, vừa đủ."
+  },
+  "27": {
+   "line": [
+    "c4c5",
+    "e7h7"
+   ],
+   "text": [
+    "Nếu Đỏ đẩy Tốt trước, đi Tốt 7 tiến 1.",
+    "Đen đáp Pháo 5 bình 8, gỡ ra được, và phần hơn của Đỏ tan mất."
+   ],
+   "back": "Ván thật, Đỏ ăn ngay khi còn nóng."
+  },
+  "28": {
+   "line": [
+    "e7h7",
+    "f5h5"
+   ],
+   "text": [
+    "Nếu Đen quên ăn lại, đi Pháo 5 bình 8.",
+    "Đỏ đáp Xe 4 bình 2, đuổi tiếp khẩu Pháo, và Đen lỗ hẳn một quân."
+   ],
+   "back": "Ván thật, Tốt Đen ăn Mã, đổi cho đủ."
+  },
+  "29": {
+   "line": [
+    "f5g5",
+    "g0g4"
+   ],
+   "text": [
+    "Nếu Đỏ cho Xe dạt sang, đi Xe 4 bình 3.",
+    "Đen đáp Pháo 7 thoái 4, khẩu Pháo dưới đáy chạy về được, và hai bên ngang."
+   ],
+   "back": "Ván thật, Đỏ ăn Tốt, giữ chỗ giữa."
+  },
+  "47": {
+   "line": [
+    "e2f2",
+    "a3c3"
+   ],
+   "text": [
+    "Nếu Đỏ lấy Pháo che vua, đi Pháo 5 bình 4.",
+    "Đen đáp Pháo 1 bình 3, dọa sang con Tượng, và phần hơn của Đỏ gần hết."
+   ],
+   "back": "Ván thật, Sĩ ra đỡ, Pháo giữa vẫn nguyên chỗ."
+  },
+  "53": {
+   "line": [
+    "f2e1",
+    "h3h0"
+   ],
+   "text": [
+    "Nếu Đỏ kéo Sĩ về giữ, đi Sĩ 4 thoái 5.",
+    "Đen đáp Xe 8 tiến 3, chiếu luôn, và Đỏ bị giữ chân lại."
+   ],
+   "back": "Ván thật, Đỏ đã tính, vua chạy được thì cứ để chiếu."
+  },
+  "63": {
+   "line": [
+    "f1f0",
+    "i3e3"
+   ],
+   "text": [
+    "Nếu Đỏ cho vua chạy xuống, đi Tướng 4 thoái 1.",
+    "Đen đáp Pháo sau bình 5, kê Pháo vào giữa, và Đen gỡ được khá nhiều."
+   ],
+   "back": "Ván thật, Sĩ lùi một ô, che vừa khít."
+  },
+  "75": {
+   "line": [
+    "b5b3",
+    "e0d0"
+   ],
+   "text": [
+    "Nếu Đỏ kéo Xe về giữ, đi Xe 8 thoái 2.",
+    "Đen đáp Xe 5 bình 4, thoát thân, và Đỏ lại phải đánh từ đầu."
+   ],
+   "back": "Ván thật, Mã Đỏ vào trước, không cho Đen nghỉ."
+  },
+  "77": {
+   "line": [
+    "e2e7",
+    "e0g0"
+   ],
+   "text": [
+    "Nếu Đỏ bắn Tượng trước, đi Pháo 5 tiến 5.",
+    "Đen đáp Xe 5 bình 7, tránh khỏi cột giữa, và Đen còn cầm cự được."
+   ],
+   "back": "Ván thật, Xe Đỏ vào, ba quân cùng nhìn một chỗ."
+  },
+  "81": {
+   "line": [
+    "e2e7",
+    "f0b0"
+   ],
+   "text": [
+    "Nếu Đỏ đánh vào giữa, đi Pháo 5 tiến 5.",
+    "Đen đáp Pháo trước bình 2, ăn mất khẩu Pháo dưới đáy, và Đen dễ thở hơn."
+   ],
+   "back": "Ván thật, Pháo Đỏ ra tay trước đúng một nhịp."
+  },
+  "83": {
+   "line": [
+    "e2e7",
+    "e9f9"
+   ],
+   "text": [
+    "Nếu Đỏ bắn Tượng mà chiếu, đi Pháo 5 tiến 5.",
+    "Đen đáp Tướng 5 bình 6, vua tránh kịp, và còn phải đánh thêm."
+   ],
+   "back": "Ván thật, vua Đỏ làm ngòi, Pháo ăn Pháo."
+  }
+ }
 }
