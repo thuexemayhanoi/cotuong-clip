@@ -47,8 +47,8 @@ Dấu XQW1: dùng sổ đăng ký chung trên Drive của chủ kênh, đợt n�
 | 28 | 27/1/2027 | KH131 | Cờ tướng danh thủ năm 1996: Kỳ Tiên Hồ Vinh Hoa hạ Lữ Khâm sau 43 hiệp | Đã hẹn, `oeAKy2xIiUk` |
 | 29 | 28/1/2027 | KH101 | Trận cờ tướng hay năm 1984: Liễu Đại Hoa hạ Kỳ Thánh Lý Lai Quần sau 53 hiệp | Đã hẹn, `2IlRt5ZssVw` |
 | 30 | 29/1/2027 | KH133 | Nghệ thuật cờ tướng: Triệu Quốc Vinh phế Pháo hạ Liễu Đại Hoa năm 1983 | Đã hẹn, `iL_JxhVyCf8` |
-| 31 | 30/1/2027 | KH088 | Cờ tướng Pháo đầu phá Bình Phong Mã: Lý Lai Quần vs Liễu Đại Hoa 1985 | Có gói SEO |
-| 32 | 31/1/2027 | KH074 | Cờ tướng tàn cuộc: Triệu Quốc Vinh hạ Hồ Vinh Hoa ở hiệp 52, năm 1990 | Đã viết lời |
+| 31 | 30/1/2027 | KH088 | Cờ tướng Pháo đầu phá Bình Phong Mã: Lý Lai Quần vs Liễu Đại Hoa 1985 | Đã hẹn, `iuXBmO8Z1Ww` |
+| 32 | 31/1/2027 | KH074 | Cờ tướng tàn cuộc: Triệu Quốc Vinh hạ Hồ Vinh Hoa ở hiệp 52, năm 1990 | Đã hẹn, `y_oHL_AVFzw` |
 | 33 | 1/2/2027 | KH113 | Cờ tướng Pháo đầu phá Bình Phong Mã: Hứa Ngân Xuyên hạ Liễu Đại Hoa năm 2000 | Đã viết lời |
 | 34 | 2/2/2027 | KH069 | Bình Phong Mã, đi hậu vẫn thắng: Liễu Đại Hoa vs Lý Lai Quần 1988 · Cờ tướng hay | Đã viết lời |
 | 35 | 3/2/2027 | KH078 | Thuận Pháo: Dương Quan Lân vs Hồ Vinh Hoa 1982, bên Đen thắng · Cờ tướng hay | Đã viết lời |
