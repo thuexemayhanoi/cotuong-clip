@@ -3,7 +3,7 @@
  "source": "history/KH113",
  "history": "KH113",
  "brand": "Kỳ Đài Phong Vân",
- "title": "Kiếm Hiệp Kỳ Đài",
+ "title": "Dỡ mái bắt vua",
  "opening": "",
  "seconds": [
   900,
@@ -11,9 +11,187 @@
  ],
  "whole_film": true,
  "chapters": {
-  "0": "Ván cờ có thật"
+  "0": "Ván cờ có thật",
+  "1": "Pháo đầu mở trận",
+  "11": "Pháo Đỏ lên bờ",
+  "16": "Mã Đen sang sông",
+  "23": "Đôi Xe chạm mặt",
+  "29": "Mã đổi lấy Mã",
+  "35": "Ngựa Đỏ húc tường",
+  "38": "Nhà không còn vách",
+  "45": "Pháo thổi gió lùa",
+  "51": "Kiếm gõ cửa đáy",
+  "57": "Pháo Đen quay về",
+  "61": "Bẻ cánh cửa đầu",
+  "67": "Hai Pháo cùng thổi",
+  "73": "Đen đánh trả liều",
+  "77": "Cánh cửa cuối cùng",
+  "81": "Vua ngồi giữa trời"
  },
- "windows": [],
- "pauses": {},
- "branches": {}
+ "windows": [
+  [
+   23,
+   24
+  ],
+  [
+   29,
+   30
+  ],
+  [
+   35,
+   39
+  ],
+  [
+   67,
+   72
+  ],
+  [
+   74,
+   79
+  ],
+  [
+   81,
+   85
+  ]
+ ],
+ "pauses": {
+  "34": 8,
+  "52": 8,
+  "66": 8,
+  "84": 8
+ },
+ "branches": {
+  "24": {
+   "line": [
+    "g3f5",
+    "d4f5"
+   ],
+   "text": [
+    "Nếu Đen chưa vội ăn lại, đi Mã 7 thoái 6.",
+    "Đỏ đáp Mã 6 tiến 4, ăn luôn con Mã, Đen mất cả Xe lẫn ngựa."
+   ],
+   "back": "Ván thật, Đen trả đòn ngay, mỗi bên còn một Xe."
+  },
+  "30": {
+   "line": [
+    "g7g6",
+    "g2i1"
+   ],
+   "text": [
+    "Nếu Đen chỉ nhích Pháo, đi Pháo trước tiến 1.",
+    "Đỏ đáp Mã 3 thoái 1, con Mã chạy thoát, và Đỏ lời trọn một quân."
+   ],
+   "back": "Ván thật, Pháo Đen bắn trúng đích, quân số lại đều."
+  },
+  "36": {
+   "line": [
+    "g8i8",
+    "e7c6"
+   ],
+   "text": [
+    "Nếu Đen không ăn lại, đi Pháo sau bình 9.",
+    "Đỏ đáp Mã 5 thoái 7, ăn thêm con Tốt rồi ung dung rút lui."
+   ],
+   "back": "Ván thật, Tượng lên ăn Mã, nhưng nó lại đứng đúng chỗ kiếm đang chờ."
+  },
+  "37": {
+   "line": [
+    "c3c6",
+    "b5f5"
+   ],
+   "text": [
+    "Nếu Đỏ ham con Tốt trước mặt, đi Pháo 7 tiến 3.",
+    "Đen đáp Xe 2 bình 6, giữ được voi, và Đỏ mất ngựa mà chẳng được gì."
+   ],
+   "back": "Ván thật, một con Mã đổi hai con Tượng, nhà Đen không còn vách."
+  },
+  "52": {
+   "line": [
+    "g8g9",
+    "i6i9"
+   ],
+   "text": [
+    "Nếu Đen kéo Pháo về che, đi Pháo sau thoái 1.",
+    "Đỏ đáp Pháo 1 tiến 3, Xe với Pháo cùng đè hàng đáy, Đỏ hơn hẳn."
+   ],
+   "back": "Ván thật, Sĩ về góc, cánh cửa nhỏ ấy giữ được một lúc."
+  },
+  "54": {
+   "line": [
+    "e9e8",
+    "i9i8"
+   ],
+   "text": [
+    "Nếu vua Đen chạy lên, đi Tướng 5 tiến 1.",
+    "Đỏ đáp Pháo 1 thoái 1, vẫn chiếu theo, và vua không có chỗ trú."
+   ],
+   "back": "Ván thật, vua ngồi yên, để Xe đi canh súng."
+  },
+  "62": {
+   "line": [
+    "f8f3",
+    "f9f3"
+   ],
+   "text": [
+    "Nếu Pháo Đen bắn Pháo Đỏ, đi Pháo 6 tiến 5.",
+    "Đỏ đáp Pháo 4 thoái 6, ăn lại, hai bên đổi Pháo, Đỏ vẫn hơn."
+   ],
+   "back": "Ván thật, Đen giữ lấy cánh cửa cuối cùng."
+  },
+  "67": {
+   "line": [
+    "g9g7",
+    "f8f9"
+   ],
+   "text": [
+    "Mạnh hơn nữa là Pháo 3 thoái 2, chưa cần ăn vội.",
+    "Đen đáp Pháo 6 thoái 1, chạy về che, và Đỏ giữ trọn phần hơn."
+   ],
+   "back": "Ván thật, Đỏ ăn Tốt, Đen được một chút dễ thở."
+  },
+  "68": {
+   "line": [
+    "g6g9",
+    "g5e5"
+   ],
+   "text": [
+    "Nếu Đen lấy Xe mà che, đi Xe 7 thoái 3.",
+    "Đỏ đáp Pháo 3 bình 5, thổi thêm một luồng vào giữa, và nhà sập ngay."
+   ],
+   "back": "Ván thật, Pháo về đỡ, thanh đao vẫn còn tự do."
+  },
+  "70": {
+   "line": [
+    "e9d9",
+    "g0e2"
+   ],
+   "text": [
+    "Nên né sang bên, đi Tướng 5 bình 4.",
+    "Đỏ đáp Tượng 3 tiến 5, lên giữ nhà, và hai bên gần như ngang."
+   ],
+   "back": "Ván thật, Mã ăn Pháo, mà nó cũng đứng ngay trước mũi giáo."
+  },
+  "71": {
+   "line": [
+    "e3e5",
+    "e8f7"
+   ],
+   "text": [
+    "Nếu Đỏ lấy Pháo mà ăn, đi Pháo 5 tiến 2.",
+    "Đen đáp Sĩ 5 tiến 6, gỡ được ngòi, và hai bên lại ngang."
+   ],
+   "back": "Ván thật, Tốt ăn Mã, khẩu Pháo phía sau vẫn còn đường bắn."
+  },
+  "77": {
+   "line": [
+    "e3e2",
+    "a3e3"
+   ],
+   "text": [
+    "Nếu Đỏ chần chừ, đi Pháo 5 thoái 1.",
+    "Đen đáp Pháo 1 bình 5, đánh ngược vào giữa, và Đen lại hơn."
+   ],
+   "back": "Ván thật, Đỏ ăn Sĩ trước, có Pháo đứng sau nên vua không dám ăn lại."
+  }
+ }
 }
