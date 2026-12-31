@@ -3,7 +3,7 @@
  "source": "history/KH137",
  "history": "KH137",
  "brand": "Kỳ Đài Phong Vân",
- "title": "Kiếm Hiệp Kỳ Đài",
+ "title": "Lão tướng và người trẻ",
  "opening": "",
  "seconds": [
   900,
@@ -11,9 +11,175 @@
  ],
  "whole_film": true,
  "chapters": {
-  "0": "Ván cờ có thật"
+  "0": "Ván cờ có thật",
+  "1": "Tốt dò đường",
+  "9": "Hai bên bày trận",
+  "17": "Tốt Đen đi trước ngã",
+  "25": "Xe Đỏ giữ sông",
+  "29": "Một nhịp hai mạng",
+  "35": "Tốt Đỏ dạo bước",
+  "43": "Săn khẩu Pháo cuối",
+  "50": "Xe Đen tham ngà",
+  "57": "Pháo Đỏ giữ lộ",
+  "63": "Hai ngựa so chân",
+  "75": "Ngựa Đỏ vào sân",
+  "82": "Vua Đen lên gác",
+  "88": "Chiếc Xe lạc bước",
+  "93": "Pháo gầm lộ Tướng"
  },
- "windows": [],
- "pauses": {},
- "branches": {}
+ "windows": [
+  [
+   22,
+   23
+  ],
+  [
+   29,
+   34
+  ],
+  [
+   48,
+   49
+  ],
+  [
+   54,
+   55
+  ],
+  [
+   82,
+   85
+  ],
+  [
+   94,
+   99
+  ]
+ ],
+ "pauses": {
+  "28": 8,
+  "47": 8,
+  "91": 9,
+  "98": 8
+ },
+ "branches": {
+  "31": {
+   "line": [
+    "e3e4",
+    "g7g2"
+   ],
+   "text": [
+    "Nếu Đỏ mải đẩy Tốt giữa, đi Tốt 5 tiến 1.",
+    "Đen đáp Pháo 7 tiến 5, bắn trúng con Mã Đỏ, và phần hơn mất đi quá nửa."
+   ],
+   "back": "Ván thật, Mã Đỏ lùi một bước, thoát khỏi đường đạn."
+  },
+  "34": {
+   "line": [
+    "e8d9",
+    "e2e6"
+   ],
+   "text": [
+    "Nếu Đen chỉ lo giải chiếu, đi Sĩ 5 thoái 4.",
+    "Đỏ đáp Pháo 5 tiến 4 ăn Tốt chiếu tiếp, và Đen mất cả Xe lẫn thế."
+   ],
+   "back": "Ván thật, Mã Đen lấy lại Xe, mỗi bên còn một chiếc."
+  },
+  "35": {
+   "line": [
+    "g5g6",
+    "g7i7"
+   ],
+   "text": [
+    "Mạnh hơn là Tốt 3 tiến 1, đuổi luôn khẩu Pháo Đen.",
+    "Đen đáp Pháo 7 bình 9 né ra biên, và Đỏ giữ trọn phần hơn."
+   ],
+   "back": "Ván thật, Đỏ đi giữa trước, cho Đen được một nhịp."
+  },
+  "46": {
+   "line": [
+    "h7h2",
+    "h3h2"
+   ],
+   "text": [
+    "Nếu Đen bắn đổi ngay, đi Pháo 8 tiến 5.",
+    "Đỏ đáp Xe 2 thoái 1 ăn lại, rồi quay sang bắt nốt con Mã trong góc."
+   ],
+   "back": "Ván thật, Pháo Đen chờ thêm một nhịp, để đổi cho có lời hơn."
+  },
+  "48": {
+   "line": [
+    "h1f0",
+    "i2i7"
+   ],
+   "text": [
+    "Nếu Đen cho Mã ăn Sĩ, đi Mã 8 tiến 6.",
+    "Đỏ đáp Pháo 1 tiến 5, bắn mất khẩu Pháo Đen, và Đen thua quân."
+   ],
+   "back": "Ván thật, Pháo đổi Pháo, lão tướng tính không sai một ly."
+  },
+  "50": {
+   "line": [
+    "e4f4",
+    "h3h1"
+   ],
+   "text": [
+    "Nếu Đen đi bắt con Tốt, bằng Xe 5 bình 6.",
+    "Đỏ đáp Xe 2 thoái 2, nhấc luôn con Mã trong góc, và Đỏ thắng thế rõ."
+   ],
+   "back": "Ván thật, Xe Đen giữ được cho con Mã ấy sống thêm vài nhịp."
+  },
+  "55": {
+   "line": [
+    "f5f6",
+    "g4i4"
+   ],
+   "text": [
+    "Nếu Đỏ chậm một nhịp, đi Tốt 4 tiến 1.",
+    "Đen đáp Xe 7 bình 9 quay về chỗ canh cũ, và hai bên lại cân bằng."
+   ],
+   "back": "Ván thật, Xe Đỏ ra tay đúng lúc, không cho Đen kịp ngoảnh lại."
+  },
+  "65": {
+   "line": [
+    "f3c3",
+    "c7d5"
+   ],
+   "text": [
+    "Nếu Đỏ đuổi con Mã Đen trước, đi Xe 4 bình 7.",
+    "Đen đáp Mã 3 tiến 4 chạy lên trung lộ, và Đỏ mất đi khá nhiều phần hơn."
+   ],
+   "back": "Ván thật, Đỏ gỡ cho Mã nhà ra trước, chậm mà chắc."
+  },
+  "81": {
+   "line": [
+    "f6e4",
+    "b4e4"
+   ],
+   "text": [
+    "Nếu Đỏ ăn Mã ngay, đi Mã 4 thoái 5.",
+    "Đen đáp Xe 2 bình 5 ăn lại, quân vơi đi, và Đỏ khó thắng nhanh."
+   ],
+   "back": "Ván thật, Đỏ giữ con Mã lại, vì nó còn việc quan trọng hơn."
+  },
+  "92": {
+   "line": [
+    "g9i7",
+    "i3b3"
+   ],
+   "text": [
+    "Nên để vua yên, và đi Tượng 7 tiến 9 gỡ rối.",
+    "Đỏ đáp Xe 1 bình 8 đánh vòng sang, Đỏ hơn, nhưng Đen còn cầm cự được."
+   ],
+   "back": "Ván thật, vua Đen bước đúng vào lộ mà khẩu Pháo Đỏ quen thuộc nhất."
+  },
+  "98": {
+   "line": [
+    "g9i7",
+    "d2d0"
+   ],
+   "text": [
+    "Nếu Đen chạy Tượng, đi Tượng 7 tiến 9.",
+    "Đỏ đáp Pháo 6 thoái 2 lấy chỗ cho Xe, và đòn cuối cũng chỉ chậm một nhịp."
+   ],
+   "back": "Ván thật, Xe Đen đi bắt Mã, để lộ Tướng trống không."
+  }
+ }
 }
