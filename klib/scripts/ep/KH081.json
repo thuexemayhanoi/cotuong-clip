@@ -3,7 +3,7 @@
  "source": "history/KH081",
  "history": "KH081",
  "brand": "Kỳ Đài Phong Vân",
- "title": "Kiếm Hiệp Kỳ Đài",
+ "title": "Ngọn đèn bên sông",
  "opening": "",
  "seconds": [
   900,
@@ -11,9 +11,187 @@
  ],
  "whole_film": true,
  "chapters": {
-  "0": "Ván cờ có thật"
+  "0": "Đêm bên bờ sông",
+  "1": "Hai bên thắp đèn",
+  "10": "Tốt biên lên đường",
+  "15": "Xe Đỏ ra sông",
+  "21": "Bốn Xe rời đài",
+  "29": "Pháo nhặt Tốt",
+  "34": "Ngựa Đen áp sát",
+  "41": "Hai bên dò bóng",
+  "47": "Vua Đen ra hiên",
+  "51": "Đèn qua sông",
+  "59": "Đổi ngay giữa sông",
+  "65": "Chỉ còn sáu quân",
+  "70": "Pháo Đen đứng gác",
+  "74": "Đèn soi tận mặt",
+  "82": "Đèn vào sân",
+  "86": "Đèn dụ vua ra"
  },
- "windows": [],
- "pauses": {},
- "branches": {}
+ "windows": [
+  [
+   13,
+   14
+  ],
+  [
+   22,
+   23
+  ],
+  [
+   27,
+   32
+  ],
+  [
+   35,
+   36
+  ],
+  [
+   59,
+   64
+  ],
+  [
+   86,
+   88
+  ]
+ ],
+ "pauses": {
+  "50": 8,
+  "65": 8,
+  "82": 8,
+  "85": 9
+ },
+ "branches": {
+  "23": {
+   "line": [
+    "h4h5",
+    "f4f0"
+   ],
+   "text": [
+    "Nếu Đỏ ham khẩu Pháo trước mặt, đi Xe 2 tiến 1.",
+    "Đen đáp Xe 6 tiến 4, kiếm lao thẳng xuống cung, và Đỏ thua đứt."
+   ],
+   "back": "Ván thật, Đỏ lấy lại Xe, không tham."
+  },
+  "28": {
+   "line": [
+    "g6g5",
+    "h9h7"
+   ],
+   "text": [
+    "Nếu Đen quên ăn lại, đi Tốt 7 tiến 1.",
+    "Đỏ đáp Xe 2 thoái 2, rút về bình yên, và Đen thiếu hẳn một chiếc Xe."
+   ],
+   "back": "Ván thật, Mã Đen về đúng lúc, bàn cờ sạch bóng Xe."
+  },
+  "36": {
+   "line": [
+    "f5e5",
+    "f4e2"
+   ],
+   "text": [
+    "Nếu Đen kéo Pháo vào giữa, đi Pháo 6 bình 5.",
+    "Đỏ đáp Mã 4 thoái 5, ngựa lui về nhà, và Đen mất trắng một khẩu Pháo."
+   ],
+   "back": "Ván thật, Đen lấy Mã trả nợ Pháo."
+  },
+  "51": {
+   "line": [
+    "b4c6",
+    "e5e4"
+   ],
+   "text": [
+    "Nên đi Mã 8 tiến 7, nhảy sang bên kia sông.",
+    "Đen đáp Tốt 5 tiến 1, hai bên cùng đánh, và Đỏ còn thế để giằng co."
+   ],
+   "back": "Ván thật, ngựa lùi, để Tốt Đen rảnh đường qua sông."
+  },
+  "64": {
+   "line": [
+    "g5i4",
+    "c5b5"
+   ],
+   "text": [
+    "Nếu Đen ham Tốt biên, đi Mã 7 tiến 9.",
+    "Đỏ đáp Pháo 7 bình 8, khẩu Pháo chạy thoát, và người hơn quân lại là Đỏ."
+   ],
+   "back": "Ván thật, Tượng Đen ăn Pháo, đâu ra đấy."
+  },
+  "66": {
+   "line": [
+    "e4d4",
+    "c4a3"
+   ],
+   "text": [
+    "Đi Tốt 5 bình 4 thì chắc tay hơn, lấy Tốt đuổi Mã.",
+    "Đỏ đáp Mã 7 thoái 9, ngựa phải dạt ra biên, và Đen thong thả tiến lên."
+   ],
+   "back": "Ván thật, ngựa đi trước, đèn đi sau."
+  },
+  "71": {
+   "line": [
+    "h9h8",
+    "g5f5"
+   ],
+   "text": [
+    "Nên đi Pháo 2 thoái 1, gọi khẩu Pháo về dần.",
+    "Đen đáp Pháo 7 bình 6, vẫn hơn, nhưng Đỏ còn chỗ để đỡ."
+   ],
+   "back": "Ván thật, Mã Đỏ mải tiến, sau lưng không còn ai."
+  },
+  "74": {
+   "line": [
+    "i6i5",
+    "i4i5"
+   ],
+   "text": [
+    "Nếu Đen quay ra đẩy Tốt biên, đi Tốt 9 tiến 1.",
+    "Đỏ đáp Tốt 1 tiến 1, đổi Tốt, và Đen gần như hết đường thắng."
+   ],
+   "back": "Ván thật, Đen không rời mắt khỏi vua Đỏ."
+  },
+  "82": {
+   "line": [
+    "g1f3",
+    "f0e0"
+   ],
+   "text": [
+    "Nếu Đen cho Mã chiếu, đi Mã 7 thoái 6.",
+    "Đỏ đáp Tướng 4 bình 5, vua về giữa an toàn, và Đen phải làm lại từ đầu."
+   ],
+   "back": "Ván thật, Đen kiên nhẫn, cho Tốt đi thêm một bước."
+  },
+  "83": {
+   "line": [
+    "f0f1",
+    "g3f3"
+   ],
+   "text": [
+    "Phải đi Tướng 4 tiến 1, cho vua bước lên trước.",
+    "Đen đáp Tốt 7 bình 6, vẫn hơn, nhưng Đỏ còn chống được khá lâu."
+   ],
+   "back": "Ván thật, Pháo về rất nhanh, mà về nhầm chỗ."
+  },
+  "86": {
+   "line": [
+    "i6i5",
+    "h4g4"
+   ],
+   "text": [
+    "Nếu Đen lại đẩy Tốt biên, đi Tốt 9 tiến 1.",
+    "Đỏ đáp Pháo 2 bình 3, nhìn thẳng cột có con Tốt, và mọi công sức đổ xuống sông."
+   ],
+   "back": "Ván thật, Đen thí luôn ngọn đèn của mình."
+  },
+  "88": {
+   "line": [
+    "c9e7",
+    "h4e4"
+   ],
+   "text": [
+    "Nếu Đen đi một nước Tượng, đi Tượng sau tiến 5.",
+    "Đỏ đáp Pháo 2 bình 5, chiếu ngược lại, và trận đấu trở về hòa."
+   ],
+   "back": "Ván thật, ngựa vào đúng chỗ, một mũi tên hai đích."
+  }
+ }
 }
