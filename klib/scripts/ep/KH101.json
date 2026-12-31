@@ -3,7 +3,7 @@
  "source": "history/KH101",
  "history": "KH101",
  "brand": "Kỳ Đài Phong Vân",
- "title": "Kiếm Hiệp Kỳ Đài",
+ "title": "Thua trận, thắng giải",
  "opening": "",
  "seconds": [
   900,
@@ -11,9 +11,188 @@
  ],
  "whole_film": true,
  "chapters": {
-  "0": "Ván cờ có thật"
+  "0": "Ván cờ có thật",
+  "1": "Voi trước Pháo sau",
+  "14": "Mã Đen sang sông",
+  "21": "Pháo Đỏ lùi biên",
+  "27": "Đổi Xe giữa trận",
+  "31": "Pháo Đỏ ăn lúa",
+  "38": "Mã Đen về giữa",
+  "45": "Khẩu Pháo hớ hênh",
+  "50": "Bốn quân một thở",
+  "56": "Ngựa Đen nằm vùng",
+  "63": "Hai bước lỡ nhịp",
+  "68": "Xe Đen gõ cửa",
+  "76": "Sân nhà Đỏ cháy",
+  "84": "Tốt Đen xuống đáy",
+  "92": "Tốt vào giữa cung",
+  "98": "Bẻ ngà gọi vua",
+  "104": "Ngựa nằm vùng dậy"
  },
- "windows": [],
- "pauses": {},
- "branches": {}
+ "windows": [
+  [
+   27,
+   28
+  ],
+  [
+   31,
+   35
+  ],
+  [
+   50,
+   54
+  ],
+  [
+   76,
+   78
+  ],
+  [
+   82,
+   83
+  ],
+  [
+   92,
+   97
+  ]
+ ],
+ "pauses": {
+  "26": 8,
+  "49": 8,
+  "75": 8,
+  "91": 9
+ },
+ "branches": {
+  "28": {
+   "line": [
+    "g3e2",
+    "c0e2"
+   ],
+   "text": [
+    "Nếu Đen ham phá Tượng, đi Mã 7 tiến 5.",
+    "Đỏ đáp Tượng 7 tiến 5 ăn lại, và Đen mất trắng một chiếc Xe."
+   ],
+   "back": "Ván thật, Đen ăn Xe trước, mỗi bên còn một chiếc."
+  },
+  "39": {
+   "line": [
+    "e6e5",
+    "d1d5"
+   ],
+   "text": [
+    "Nếu Pháo chỉ lùi một ô, đi Pháo 5 thoái 1.",
+    "Đen đáp Xe 4 thoái 4, đứng kề bên mà bắt, Đỏ càng khó thêm."
+   ],
+   "back": "Ván thật, Pháo về hẳn đất nhà, tạm thời yên ổn."
+  },
+  "45": {
+   "line": [
+    "b4a6",
+    "b6b2"
+   ],
+   "text": [
+    "Nên đi Mã 8 tiến 9, tự mình nhảy ra khỏi gọng kìm.",
+    "Đen đáp Pháo 2 tiến 4, Đen hơn, nhưng Đỏ còn đủ quân để chống."
+   ],
+   "back": "Ván thật, Pháo đứng sang đó, lại thành thêm một mục tiêu."
+  },
+  "50": {
+   "line": [
+    "g3i2",
+    "h4h2"
+   ],
+   "text": [
+    "Nếu Đen chạy con Mã bên kia trước, đi Mã 7 tiến 9.",
+    "Đỏ đáp Xe 2 thoái 2, về giữ nhà kịp, và Đen lỡ mất nhịp."
+   ],
+   "back": "Ván thật, Đen ăn Pháo ngay, không cho Đỏ kịp trở tay."
+  },
+  "51": {
+   "line": [
+    "h4f4",
+    "b6b4"
+   ],
+   "text": [
+    "Nếu Đỏ không ăn lại, đi Xe 2 bình 4.",
+    "Đen đáp Pháo 2 tiến 2, có thêm quân mà vẫn giữ thế, Đỏ hết cách."
+   ],
+   "back": "Ván thật, Đỏ đổi được một Mã, nhưng nhà thì đã trống."
+  },
+  "52": {
+   "line": [
+    "b2b3",
+    "d4f4"
+   ],
+   "text": [
+    "Nếu Đen lùi Xe lại, đi Xe 2 thoái 1.",
+    "Đỏ đáp Xe 6 bình 4, chắn được cánh phải, phần hơn của Đen vơi quá nửa."
+   ],
+   "back": "Ván thật, Mã Đen né sang, mở toang nòng Pháo phía sau."
+  },
+  "56": {
+   "line": [
+    "i2g1",
+    "f2f1"
+   ],
+   "text": [
+    "Nếu Mã nhảy vào trong, đi Mã 9 tiến 7.",
+    "Đỏ đáp Xe 4 thoái 1, đuổi sát ngay, và Mã Đen thành ra khó xử."
+   ],
+   "back": "Ván thật, Mã nằm góc này thì Xe Đỏ không với tới."
+  },
+  "63": {
+   "line": [
+    "d2e1",
+    "g2a2"
+   ],
+   "text": [
+    "Nên đi Sĩ 6 thoái 5, khép cửa lại đã.",
+    "Đen đáp Pháo 7 bình 1, hai bên đổi Pháo, Đen hơn mà nhà Đỏ còn kín."
+   ],
+   "back": "Ván thật, Tốt đi lên, vua Đỏ hết người che trước mặt."
+  },
+  "65": {
+   "line": [
+    "d2e1",
+    "b6b4"
+   ],
+   "text": [
+    "Vẫn nên đi Sĩ 6 thoái 5, khép nốt cánh cửa.",
+    "Đen đáp Pháo 2 tiến 2, siết từ từ, Đỏ vẫn còn cầm cự được."
+   ],
+   "back": "Ván thật, Xe lùi, Sĩ vẫn ở ngoài, trung lộ không ai trông."
+  },
+  "69": {
+   "line": [
+    "f0e1",
+    "g2e2"
+   ],
+   "text": [
+    "Nếu Đỏ lấy Sĩ mà đỡ, đi Sĩ 4 tiến 5.",
+    "Đen đáp Pháo 7 bình 5, chồng thêm một nòng nữa, và Đỏ sập ngay."
+   ],
+   "back": "Ván thật, Xe tự lấy thân che, còn kéo dài được trận đấu."
+  },
+  "78": {
+   "line": [
+    "g2g1",
+    "b0b2"
+   ],
+   "text": [
+    "Nếu Đen mải đẩy Tốt, đi Tốt 7 tiến 1.",
+    "Đỏ đáp Xe 8 tiến 2, giữ được cả Pháo, và phần hơn vơi đi một nửa."
+   ],
+   "back": "Ván thật, Đen ăn ngay, Đỏ không còn khẩu Pháo nào."
+  },
+  "92": {
+   "line": [
+    "d5d4",
+    "f2f1"
+   ],
+   "text": [
+    "Nếu Đen còn dè dặt, đi Xe 4 tiến 1.",
+    "Đỏ đáp Xe 4 thoái 1, ăn mất con Tốt, và trận đấu còn dài lắm."
+   ],
+   "back": "Ván thật, một con Tốt đổi lấy Sĩ cuối, cung Đỏ trống trơn."
+  }
+ }
 }
